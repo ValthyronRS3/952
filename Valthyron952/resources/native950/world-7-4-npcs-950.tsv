@@ -1,0 +1,67 @@
+# world-7-4: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 3584..4095, y 2048..2559.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 41 rows over 12 distinct ids and 3 regions; 31 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 3924..4046, y 2120..2164.
+# Wiki pages this block draws from, most pins first:
+#   [[Tortle]] x22; [[Whale's Maw islander]] x15; [[Crested Sillago Snatcher]] x1; [[Sea Witch Kaula]] x1
+#   [[Ted (Whale's Maw)]] x1; [[The Whaler]] x1
+23554	4044	2131	0	0	Crested Sillago Snatcher	world-7-4
+23035	4046	2135	0	0	Hubbub (contracts)	world-7-4
+23009	3950	2161	0	0	Sea Witch Kaula	world-7-4
+22963	4026	2160	0	0	Ted	world-7-4
+22997	3924	2136	0	0	Tortle	world-7-4
+22997	3932	2133	0	0	Tortle	world-7-4
+22997	3933	2129	0	0	Tortle	world-7-4
+22997	3933	2137	0	0	Tortle	world-7-4
+22997	3935	2126	0	0	Tortle	world-7-4
+22997	3935	2141	0	0	Tortle	world-7-4
+22997	3938	2142	0	0	Tortle	world-7-4
+22997	3939	2132	0	0	Tortle	world-7-4
+22997	3940	2120	0	0	Tortle	world-7-4
+22997	3941	2144	0	0	Tortle	world-7-4
+22997	3942	2142	0	0	Tortle	world-7-4
+22997	3943	2124	0	0	Tortle	world-7-4
+22997	3944	2140	0	0	Tortle	world-7-4
+22997	3944	2145	0	0	Tortle	world-7-4
+22997	3945	2136	0	0	Tortle	world-7-4
+22997	3947	2130	0	0	Tortle	world-7-4
+22997	3948	2138	0	0	Tortle	world-7-4
+22997	3950	2124	0	0	Tortle	world-7-4
+22997	3950	2128	0	0	Tortle	world-7-4
+22997	3950	2141	0	0	Tortle	world-7-4
+22997	3951	2134	0	0	Tortle	world-7-4
+22997	3954	2129	0	0	Tortle	world-7-4
+24024	3968	2143	0	0	Whale's Maw islander	world-7-4
+24027	3971	2124	0	0	Whale's Maw islander	world-7-4
+24029	3971	2162	0	0	Whale's Maw islander	world-7-4
+24026	3974	2133	0	0	Whale's Maw islander	world-7-4
+24023	3982	2159	0	0	Whale's Maw islander	world-7-4
+24025	3983	2142	0	0	Whale's Maw islander	world-7-4
+24027	3985	2121	0	0	Whale's Maw islander	world-7-4
+24028	3986	2133	0	0	Whale's Maw islander	world-7-4
+24023	4000	2138	0	0	Whale's Maw islander	world-7-4
+24029	4004	2150	0	0	Whale's Maw islander	world-7-4
+24027	4014	2124	0	0	Whale's Maw islander	world-7-4
+24026	4015	2164	0	0	Whale's Maw islander	world-7-4
+24029	4031	2132	0	0	Whale's Maw islander	world-7-4
+24025	4031	2145	0	0	Whale's Maw islander	world-7-4
+24028	4031	2163	0	0	Whale's Maw islander	world-7-4

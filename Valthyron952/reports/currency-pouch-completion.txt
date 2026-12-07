@@ -1,0 +1,58 @@
+Currency pouch completion — 2026-10-02
+
+Implementation
+- Retained and completed the existing revision-950 registry: 78 table-66 rows,
+  four standard categories, premium tab, eight favourites, backpack/loadout popups.
+- Added guarded quantity withdrawals, premium inventory 795, bond counts, saved
+  premium state (tag 232), and strict validation alongside the existing tag 231.
+- Deposits and withdrawals stage saved state and inventory together. Full inventory,
+  capacity limits, stale replies, controller refusals and callback mutations do not
+  silently consume currency. Fresh revenant enhancers contribute 1,000 charges;
+  partially used enhancers contribute their remaining charges.
+- Connected pouch spending to generic currency shops, Archaeology research/relics/
+  guild purchases, Rosalina's shop and unlocks, Herby Werby rewards and purchases,
+  the Agility Arena ticket exchange, Slayer VIP selection and Farming requests.
+- Existing currency owners remain authoritative. Added Beans, Contract credits and
+  Crux Eqal favour reads and one-time migration from earlier shadow pouch balances.
+- Cache pins include premium objects, native menu scripts and popup/bond controls.
+
+Validation
+- 14 JUnit tests passed: currency pouch (6), shop currency policy (4), native
+  inventory menu policy (4).
+- Currency pouch: 68 checks, including encrypted interface and quantity inputs.
+- Archaeology Guild Shop: 115 checks.
+- Agility Arena shop: 106 checks and 121 encrypted inputs.
+- Herb bag: 78 checks.
+- Herby Werby: 60 checks (targeted D&D pass-2 section).
+- Shop safety: 2,523 checks, 632 encrypted inputs, 18,553 decoded frames.
+- Money pouch: passed, 1,727 parsed encrypted frames.
+- Slayer: passed, 116 combat ticks and 315 encrypted frames.
+- Acceptance logs: ../../logs/currency-completion-Native950*Acceptance.log
+- JUnit XML: ../build/test-results/test/
+
+Build and runtime
+- Java compilation, selected tests, resources and jar completed successfully.
+- Built jar copied into ../../OpenNXT/runtime/lib/valthyron-952-1.0-UNTRACKED.jar.
+- Built/deployed SHA-256: B96C2F07D53046E354AF5ECF8E14C80BCE28C2E8337B937AFF519A99C0260C51
+- Previous runtime jar: ../../temp/currency-pouch/completion-backup/valthyron-952-runtime-before.jar
+- Restart a running server to load the rebuilt package. No server restart performed.
+
+Boundaries
+- Bond/premium-token deposit, display, persistence and withdrawal are implemented.
+  Redemption and bond conversion do not consume anything and explain that the
+  corresponding reward/account service is not configured. No membership, paid
+  entitlements or new economy rules were invented.
+- The pouch provides bounded balance/credit/debit APIs for stored currencies;
+  activities or account services absent from this server are separate systems.
+- Verification uses the paired cache and headless native packet fixtures. This is
+  not a visual inspection of a logged-in retail client or a real account save.
+
+Reference material
+https://runescape.wiki/w/Currency_pouch
+https://runescape.wiki/w/Revenant_drop_enhancer
+Native revision-950 cache table 66 and client scripts 12774, 14963–14968,
+3521/3523, 12405–12410 (current cache controls menu/layout compatibility).
+
+Lobby override rebuild: completed successfully (Build-950Lobby.ps1).
+
+Close-window follow-up: explicitly initializes native 550x400 frame, title and X through CS8420 with central slot1007; restores layout on close; handles CLOSE_MODAL with opening-echo grace. Currency acceptance now passes71 checks (logs/currency-pouch-close-fix.log).

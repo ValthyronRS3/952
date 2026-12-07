@@ -1,0 +1,723 @@
+# Modern-area authored NPC population for revision 950 (Menaphos, Anachronia,
+# the City of Um and the Archaeology dig sites).
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/ModernAreaTableGenerator.java and re-run, do not hand-edit.
+# Source: the four phase-1 harvest TSVs in temp/skills4/npcpass/, whose coordinates come
+# verbatim from RuneScape Wiki {{NPC map}} / {{LocLine}} / {{Map}} / {{Maplink}} pins. See
+# temp/skills4/npcpass/<area>-report.md for the per-area provenance and
+# temp/skills4/npcpass/PHASE2-RESULT.md for every decision made here.
+#
+# Anachronia coordinates carry the frame transform real = wiki + (1536,-1920), applied
+# once in phase 1 and NOT re-applied here.
+#
+# 679 harvested rows -> 685 placed rows over 365 distinct ids:
+#   -2 duplicate (npcId,x,y,plane) across the anachronia/digsites files
+#   -4 mutually exclusive City of Um fallen heroes (one per world in retail)
+#   -4 second pins of a character retail shows once:
+#       26404 @5426,2339,0: Giles tutorial form; the persistent base-camp Giles 26406 stands 38 tiles east
+#       26728 @5201,2372,0: Farmers' Market rotating buyer shell; Native950Pof places the three buyer shells 26727-26729
+#       24609 @3086,2696,0: the musician pinned by [[On Carpet's Wings]]; his own page pins 3088,2694
+#       24552 @3214,2668,0: Meena pinned by [[Money making guide/Buying feathers]]; her own page pins 3214,2664
+#   -0 duplicates created by the varbit-shell substitution
+#   +16 Anachronia rows the harvest missed (NPCSPAWNS3 anachronia, 29 Sep 2026: Ruby harvest,
+#     Goob, the cactus-patch Tool leprechaun, Liara at the Asuran Arsenal heist)
+#   86 rows re-pointed from an Anachronia varbit shell to its transform child,
+#     because a transform base cannot be created at all (NPC.createNative950Diagnostic).
+#
+# No tile is shifted. Where the 950 clip map reports the wiki's tile blocked the NPC still
+# stands on it, exactly as the wiki draws it; PHASE2-RESULT.md lists all of them.
+# wanderRadius is the phase-1 authoring choice, not wiki data (0 fixed, 2 creature spawn
+# points, 8 Big Game Hunter arena centres); addAuthoredNpc rejects anything above 8.
+# Menaphite citizens and workers wander 2 (NPCSPAWNS pass, 29 Sep 2026: retail crowd).
+# Every id is SHA-256 pinned in modern-area-npcs-950.properties and its cacheName is
+# re-checked against the live definition at load.
+# --- um: 57 rows ---
+30186	1111	1777	1	0	'No Gums' Murray	um
+30204	1108	1776	1	0	Angurvadal	um
+30350	1143	1836	1	0	Austin	um
+30391	1124	1772	1	0	Aya	um
+30386	1125	1772	1	0	Bart	um
+30404	1126	1770	3	0	Benny	um
+30342	1130	1777	1	0	Crunchy	um
+30410	1103	1678	1	0	Deano	um
+30288	1103	1776	1	0	Death	um
+30801	1158	1844	1	0	Deryn	um
+30352	1150	1772	1	0	Doctor Gehirn	um
+30348	1124	1743	1	0	Dominique	um
+30294	1121	1833	1	0	Ed	um
+30297	1040	1751	1	0	Ferryman	um
+30297	1091	1830	1	0	Ferryman	um
+30297	1085	1783	1	0	Ferryman	um
+30297	1095	1723	1	0	Ferryman	um
+30297	1166	1849	1	0	Ferryman	um
+30316	1131	1811	1	0	Former Master Crafter	um
+30346	1130	1785	1	0	Frank	um
+30389	1122	1772	1	0	Grant	um
+30324	1155	1846	1	0	Hazelmere	um
+30406	1170	1785	1	0	Hemlock	um
+30402	1128	1768	3	0	Joe	um
+30170	1080	1810	1	0	Kharen	um
+30183	1111	1775	1	0	Lady Grey	um
+30400	1128	1771	3	0	Lin	um
+30289	1035	1763	1	0	Malignius Mortifer	um
+30356	1148	1762	1	0	Mick Casey	um
+30414	1116	1789	3	0	Mod Raven	um
+30344	1122	1777	1	0	Muncher	um
+30387	1125	1772	1	0	Phantom cocktail	um
+30337	1127	1772	3	2	Rat	um
+30337	1116	1743	1	2	Rat	um
+30337	1138	1789	1	2	Rat	um
+30337	1116	1836	1	2	Rat	um
+30337	1124	1809	1	2	Rat	um
+30337	1132	1797	1	2	Rat	um
+30337	1133	1841	1	2	Rat	um
+30337	1087	1742	1	2	Rat	um
+30408	1170	1775	1	0	Retired tool leprechaun	um
+30412	1010	1698	1	0	Sammy	um
+30340	1147	1732	1	0	Selene	um
+30423	1203	2017	0	0	Seradoomin	um
+30394	1137	1743	1	0	Seth	um
+30422	1169	2027	0	0	Spicy Flower	um
+30326	1148	1896	1	0	Tavia	um
+30259	1040	1785	1	0	Ted	um
+30799	1147	1795	1	0	Thalmund	um
+30310	1078	1723	1	0	The Spirit of Accomplishment	um
+30312	1077	1715	1	0	The Spirit of Mastery	um
+30194	1115	1775	1	0	The Spirit of Rhythm	um
+30318	1161	1845	1	0	Turael	um
+30424	1184	2032	0	0	Wall	um
+30396	1127	1769	1	0	Zanik	um
+30299	1107	1737	1	0	Zanker	um
+30190	1112	1776	1	0	Zommy 'Brains' Walker	um
+# --- anachronia: 301 rows ---
+26427	5431	2333	0	0	Alpheus	anachronia
+13130	5509	2414	0	0	Amphibious jadinko	anachronia
+13130	5512	2411	0	0	Amphibious jadinko	anachronia
+13130	5512	2418	0	0	Amphibious jadinko	anachronia
+13130	5515	2415	0	0	Amphibious jadinko	anachronia
+13130	5516	2420	0	0	Amphibious jadinko	anachronia
+13130	5524	2400	0	0	Amphibious jadinko	anachronia
+13130	5525	2397	0	0	Amphibious jadinko	anachronia
+13130	5526	2392	0	0	Amphibious jadinko	anachronia
+13130	5529	2395	0	0	Amphibious jadinko	anachronia
+13130	5529	2399	0	0	Amphibious jadinko	anachronia
+26448	5612	2458	0	0	Ancient Zygomite elder	anachronia
+13142	5295	2283	0	0	Aquatic jadinko	anachronia
+13142	5298	2287	0	0	Aquatic jadinko	anachronia
+13142	5301	2281	0	0	Aquatic jadinko	anachronia
+13142	5302	2291	0	0	Aquatic jadinko	anachronia
+13142	5307	2289	0	0	Aquatic jadinko	anachronia
+13142	5538	2358	0	0	Aquatic jadinko	anachronia
+13142	5538	2361	0	0	Aquatic jadinko	anachronia
+13142	5540	2363	0	0	Aquatic jadinko	anachronia
+13142	5540	2366	0	0	Aquatic jadinko	anachronia
+13142	5543	2364	0	0	Aquatic jadinko	anachronia
+26430	5338	2336	0	8	Arcane apoterrasaur	anachronia
+26907	5443	2499	0	2	Archaeologist	anachronia
+26915	5447	2506	0	0	Archaeologist	anachronia
+26412	5452	2358	0	0	Armour store assistant	anachronia
+26434	5597	2278	0	8	Asciatops	anachronia
+26432	5412	2270	0	8	Bagrada rex	anachronia
+5151	5237	2335	0	0	Ben	anachronia
+5152	5300	2295	0	0	Bill	anachronia
+5082	5285	2348	0	2	Black warlock	anachronia
+5082	5286	2362	0	2	Black warlock	anachronia
+5082	5297	2354	0	2	Black warlock	anachronia
+5082	5534	2203	0	2	Black warlock	anachronia
+5082	5548	2197	0	2	Black warlock	anachronia
+5082	5558	2209	0	2	Black warlock	anachronia
+5082	5598	2146	0	2	Black warlock	anachronia
+5082	5603	2174	0	2	Black warlock	anachronia
+5082	5611	2162	0	2	Black warlock	anachronia
+5082	5612	2104	0	2	Black warlock	anachronia
+5082	5614	2110	0	2	Black warlock	anachronia
+5082	5614	2133	0	2	Black warlock	anachronia
+5082	5619	2145	0	2	Black warlock	anachronia
+5082	5626	2163	0	2	Black warlock	anachronia
+5082	5629	2173	0	2	Black warlock	anachronia
+5082	5630	2099	0	2	Black warlock	anachronia
+26468	5567	2335	0	0	Bruce	anachronia
+26560	5507	2541	0	2	Brutish dinosaur	anachronia
+26560	5518	2550	0	2	Brutish dinosaur	anachronia
+26560	5531	2542	0	2	Brutish dinosaur	anachronia
+26560	5544	2537	0	2	Brutish dinosaur	anachronia
+26560	5557	2534	0	2	Brutish dinosaur	anachronia
+26575	5469	2490	0	2	Camouflaged jadinko	anachronia
+26575	5473	2482	0	2	Camouflaged jadinko	anachronia
+26575	5475	2491	0	2	Camouflaged jadinko	anachronia
+26575	5480	2488	0	2	Camouflaged jadinko	anachronia
+26575	5494	2474	0	2	Camouflaged jadinko	anachronia
+26575	5496	2476	0	2	Camouflaged jadinko	anachronia
+26575	5496	2482	0	2	Camouflaged jadinko	anachronia
+26575	5498	2461	0	2	Camouflaged jadinko	anachronia
+26575	5498	2470	0	2	Camouflaged jadinko	anachronia
+26575	5498	2473	0	2	Camouflaged jadinko	anachronia
+26575	5503	2475	0	2	Camouflaged jadinko	anachronia
+13155	5319	2503	0	0	Cannibal jadinko	anachronia
+13155	5321	2498	0	0	Cannibal jadinko	anachronia
+13155	5323	2502	0	0	Cannibal jadinko	anachronia
+13155	5328	2511	0	0	Cannibal jadinko	anachronia
+13155	5340	2516	0	0	Cannibal jadinko	anachronia
+13155	5345	2516	0	0	Cannibal jadinko	anachronia
+13155	5346	2498	0	0	Cannibal jadinko	anachronia
+13155	5351	2517	0	0	Cannibal jadinko	anachronia
+13155	5354	2506	0	0	Cannibal jadinko	anachronia
+13155	5362	2518	0	0	Cannibal jadinko	anachronia
+13155	5367	2525	0	0	Cannibal jadinko	anachronia
+13155	5372	2530	0	0	Cannibal jadinko	anachronia
+13155	5373	2523	0	0	Cannibal jadinko	anachronia
+13154	5352	2543	0	0	Carrion jadinko	anachronia
+13154	5354	2538	0	0	Carrion jadinko	anachronia
+13154	5355	2540	0	0	Carrion jadinko	anachronia
+13154	5356	2543	0	0	Carrion jadinko	anachronia
+13154	5569	2164	0	0	Carrion jadinko	anachronia
+13154	5574	2169	0	0	Carrion jadinko	anachronia
+13154	5588	2160	0	0	Carrion jadinko	anachronia
+13154	5594	2162	0	0	Carrion jadinko	anachronia
+13154	5595	2156	0	0	Carrion jadinko	anachronia
+13154	5596	2159	0	0	Carrion jadinko	anachronia
+13154	5601	2159	0	0	Carrion jadinko	anachronia
+26471	5525	2350	0	0	Clint	anachronia
+13119	5442	2253	0	0	Common jadinko	anachronia
+13119	5446	2256	0	0	Common jadinko	anachronia
+13119	5447	2252	0	0	Common jadinko	anachronia
+13119	5451	2266	0	0	Common jadinko	anachronia
+13119	5451	2272	0	0	Common jadinko	anachronia
+13119	5486	2260	0	0	Common jadinko	anachronia
+13119	5487	2270	0	0	Common jadinko	anachronia
+13119	5491	2247	0	0	Common jadinko	anachronia
+13119	5493	2255	0	0	Common jadinko	anachronia
+13119	5696	2389	0	0	Common jadinko	anachronia
+13119	5697	2377	0	0	Common jadinko	anachronia
+13119	5699	2369	0	0	Common jadinko	anachronia
+13119	5701	2386	0	0	Common jadinko	anachronia
+13119	5705	2368	0	0	Common jadinko	anachronia
+13119	5706	2380	0	0	Common jadinko	anachronia
+26435	5665	2340	0	8	Corbicula rex	anachronia
+26565	5586	2123	0	0	Devil's snare	anachronia
+26565	5589	2131	0	0	Devil's snare	anachronia
+26565	5596	2112	0	0	Devil's snare	anachronia
+26565	5600	2128	0	0	Devil's snare	anachronia
+26565	5604	2119	0	0	Devil's snare	anachronia
+26565	5666	2246	0	0	Devil's snare	anachronia
+26565	5672	2253	0	0	Devil's snare	anachronia
+26565	5683	2246	0	0	Devil's snare	anachronia
+26565	5696	2261	0	0	Devil's snare	anachronia
+26565	5705	2264	0	0	Devil's snare	anachronia
+26565	5710	2223	0	0	Devil's snare	anachronia
+26565	5716	2238	0	0	Devil's snare	anachronia
+26565	5719	2225	0	0	Devil's snare	anachronia
+26565	5722	2232	0	0	Devil's snare	anachronia
+26574	5526	2291	0	2	Diseased jadinko	anachronia
+26574	5531	2287	0	2	Diseased jadinko	anachronia
+26574	5533	2290	0	2	Diseased jadinko	anachronia
+26574	5538	2287	0	2	Diseased jadinko	anachronia
+26574	5546	2285	0	2	Diseased jadinko	anachronia
+26574	5549	2290	0	2	Diseased jadinko	anachronia
+26574	5553	2286	0	2	Diseased jadinko	anachronia
+26574	5554	2292	0	2	Diseased jadinko	anachronia
+26574	5693	2470	0	2	Diseased jadinko	anachronia
+26574	5697	2470	0	2	Diseased jadinko	anachronia
+26574	5698	2465	0	2	Diseased jadinko	anachronia
+26574	5701	2465	0	2	Diseased jadinko	anachronia
+13131	5413	2285	0	0	Draconic jadinko	anachronia
+13131	5413	2289	0	0	Draconic jadinko	anachronia
+13131	5415	2281	0	0	Draconic jadinko	anachronia
+13131	5418	2287	0	0	Draconic jadinko	anachronia
+13131	5419	2283	0	0	Draconic jadinko	anachronia
+26429	5432	2334	0	0	Eliza	anachronia
+26559	5483	2530	0	2	Feral Dinosaur	anachronia
+26559	5490	2522	0	2	Feral Dinosaur	anachronia
+26559	5504	2521	0	2	Feral Dinosaur	anachronia
+26559	5516	2512	0	2	Feral Dinosaur	anachronia
+26559	5527	2520	0	2	Feral Dinosaur	anachronia
+26559	5537	2514	0	2	Feral Dinosaur	anachronia
+26559	5546	2516	0	2	Feral Dinosaur	anachronia
+26559	5551	2506	0	2	Feral Dinosaur	anachronia
+26559	5563	2508	0	2	Feral Dinosaur	anachronia
+26559	5573	2502	0	2	Feral Dinosaur	anachronia
+26417	5437	2317	0	0	Gem store assistant	anachronia
+26408	5466	2335	0	0	General store assistant	anachronia
+26406	5464	2335	0	0	Giles	anachronia
+26568	5594	2351	0	2	Golden poison frog	anachronia
+26568	5601	2359	0	2	Golden poison frog	anachronia
+26568	5602	2353	0	2	Golden poison frog	anachronia
+26568	5603	2349	0	2	Golden poison frog	anachronia
+5075	5324	2354	0	2	Golden warbler	anachronia
+5075	5331	2349	0	2	Golden warbler	anachronia
+5075	5335	2354	0	2	Golden warbler	anachronia
+5075	5341	2349	0	2	Golden warbler	anachronia
+5075	5660	2475	0	2	Golden warbler	anachronia
+5075	5664	2482	0	2	Golden warbler	anachronia
+5075	5665	2488	0	2	Golden warbler	anachronia
+5075	5667	2477	0	2	Golden warbler	anachronia
+5075	5671	2486	0	2	Golden warbler	anachronia
+7010	5518	2204	0	2	Grenwall	anachronia
+7010	5523	2200	0	2	Grenwall	anachronia
+7010	5525	2204	0	2	Grenwall	anachronia
+7010	5529	2202	0	2	Grenwall	anachronia
+7010	5549	2465	0	2	Grenwall	anachronia
+7010	5550	2470	0	2	Grenwall	anachronia
+7010	5553	2462	0	2	Grenwall	anachronia
+7010	5555	2468	0	2	Grenwall	anachronia
+7010	5556	2464	0	2	Grenwall	anachronia
+26419	5414	2341	0	0	Guard	anachronia
+26421	5414	2337	0	0	Guard	anachronia
+26423	5417	2329	0	0	Guard	anachronia
+26423	5427	2378	0	0	Guard	anachronia
+26425	5460	2366	0	0	Guard	anachronia
+23171	5337	2207	0	2	Hermit crab	anachronia
+23171	5337	2220	0	2	Hermit crab	anachronia
+13143	5413	2392	0	0	Igneous jadinko	anachronia
+13143	5417	2399	0	0	Igneous jadinko	anachronia
+13143	5419	2394	0	0	Igneous jadinko	anachronia
+13143	5421	2400	0	0	Igneous jadinko	anachronia
+13143	5421	2408	0	0	Igneous jadinko	anachronia
+13143	5646	2141	0	0	Igneous jadinko	anachronia
+13143	5647	2146	0	0	Igneous jadinko	anachronia
+13143	5650	2142	0	0	Igneous jadinko	anachronia
+13143	5652	2146	0	0	Igneous jadinko	anachronia
+26397	5429	2330	0	0	Irwinsson	anachronia
+26548	5201	2372	0	0	Irwinsson	anachronia
+26563	5583	2269	0	0	Lampenflora	anachronia
+26563	5584	2279	0	0	Lampenflora	anachronia
+26563	5588	2258	0	0	Lampenflora	anachronia
+26563	5592	2282	0	0	Lampenflora	anachronia
+26563	5593	2267	0	0	Lampenflora	anachronia
+26563	5602	2259	0	0	Lampenflora	anachronia
+26563	5606	2277	0	0	Lampenflora	anachronia
+26563	5613	2282	0	0	Lampenflora	anachronia
+26563	5614	2266	0	0	Lampenflora	anachronia
+26563	5617	2275	0	0	Lampenflora	anachronia
+26563	5620	2260	0	0	Lampenflora	anachronia
+26558	5460	2354	0	0	Laniakea	anachronia
+26558	5668	2138	0	0	Laniakea	anachronia
+26567	5582	2383	0	0	Liverworts	anachronia
+26567	5584	2399	0	0	Liverworts	anachronia
+26567	5597	2387	0	0	Liverworts	anachronia
+26567	5605	2414	0	0	Liverworts	anachronia
+26567	5608	2381	0	0	Liverworts	anachronia
+26567	5615	2390	0	0	Liverworts	anachronia
+26567	5615	2402	0	0	Liverworts	anachronia
+26567	5615	2415	0	0	Liverworts	anachronia
+26566	5276	2385	0	0	Luminous snaggler	anachronia
+26566	5278	2410	0	0	Luminous snaggler	anachronia
+26566	5279	2398	0	0	Luminous snaggler	anachronia
+26566	5286	2374	0	0	Luminous snaggler	anachronia
+26566	5288	2393	0	0	Luminous snaggler	anachronia
+26566	5288	2404	0	0	Luminous snaggler	anachronia
+26566	5290	2384	0	0	Luminous snaggler	anachronia
+26566	5290	2418	0	0	Luminous snaggler	anachronia
+26437	5481	2405	0	8	Malletops	anachronia
+26402	5467	2336	0	0	Mr Mordaut	anachronia
+26469	5515	2326	0	0	Natasha	anachronia
+26436	5586	2416	0	8	Oculi apoterrasaur	anachronia
+26438	5534	2457	0	8	Pavosaurus rex	anachronia
+7012	5307	2252	0	2	Pawya	anachronia
+7012	5308	2259	0	2	Pawya	anachronia
+7012	5310	2255	0	2	Pawya	anachronia
+7012	5311	2258	0	2	Pawya	anachronia
+26569	5576	2360	0	2	Phantasmal poison frog	anachronia
+26569	5584	2364	0	2	Phantasmal poison frog	anachronia
+26569	5592	2338	0	2	Phantasmal poison frog	anachronia
+26569	5598	2341	0	2	Phantasmal poison frog	anachronia
+26569	5600	2335	0	2	Phantasmal poison frog	anachronia
+26725	5200	2374	0	0	Prehistoric Potterington	anachronia
+26562	5627	2185	0	2	Ripper dinosaur	anachronia
+26562	5636	2186	0	2	Ripper dinosaur	anachronia
+26562	5663	2190	0	2	Ripper dinosaur	anachronia
+26562	5682	2187	0	2	Ripper dinosaur	anachronia
+26562	5691	2198	0	2	Ripper dinosaur	anachronia
+26562	5694	2177	0	2	Ripper dinosaur	anachronia
+26414	5430	2365	0	0	Rune store assistant	anachronia
+28973	5305	2296	0	0	Salusan	anachronia
+26431	5468	2212	0	8	Scimitops	anachronia
+26467	5560	2351	0	0	Scott	anachronia
+26573	5712	2288	0	2	Shadow jadinko	anachronia
+26573	5714	2302	0	2	Shadow jadinko	anachronia
+26573	5720	2292	0	2	Shadow jadinko	anachronia
+26573	5721	2302	0	2	Shadow jadinko	anachronia
+26573	5724	2294	0	2	Shadow jadinko	anachronia
+26573	5724	2298	0	2	Shadow jadinko	anachronia
+26573	5727	2290	0	2	Shadow jadinko	anachronia
+27287	5456	2349	0	0	Sharrigan	anachronia
+26570	5591	2365	0	2	Sky-blue poison frog	anachronia
+26570	5604	2331	0	2	Sky-blue poison frog	anachronia
+26570	5612	2336	0	2	Sky-blue poison frog	anachronia
+26570	5612	2397	0	2	Sky-blue poison frog	anachronia
+26570	5614	2360	0	2	Sky-blue poison frog	anachronia
+26570	5615	2348	0	2	Sky-blue poison frog	anachronia
+26399	5444	2362	0	0	Spa owner	anachronia
+26433	5532	2274	0	8	Spicati apoterrasaur	anachronia
+26470	5512	2339	0	0	Stan	anachronia
+26726	5199	2373	0	0	Stan the sheepdog	anachronia
+26466	5562	2327	0	0	Steve	anachronia
+26571	5487	2096	0	0	Strange bird	anachronia
+26465	5551	2317	0	0	Tony	anachronia
+26561	5392	2542	0	2	Venomous dinosaur	anachronia
+26561	5397	2537	0	2	Venomous dinosaur	anachronia
+26561	5404	2519	0	2	Venomous dinosaur	anachronia
+26561	5404	2540	0	2	Venomous dinosaur	anachronia
+26561	5416	2522	0	2	Venomous dinosaur	anachronia
+26561	5425	2520	0	2	Venomous dinosaur	anachronia
+26561	5428	2536	0	2	Venomous dinosaur	anachronia
+26561	5436	2540	0	2	Venomous dinosaur	anachronia
+26561	5437	2528	0	2	Venomous dinosaur	anachronia
+26410	5464	2322	0	0	Weapon store assistant	anachronia
+26576	5485	2164	0	2	Yellow salamander	anachronia
+26576	5490	2159	0	2	Yellow salamander	anachronia
+26576	5491	2155	0	2	Yellow salamander	anachronia
+26576	5494	2163	0	2	Yellow salamander	anachronia
+26576	5500	2154	0	2	Yellow salamander	anachronia
+26576	5500	2160	0	2	Yellow salamander	anachronia
+26576	5502	2165	0	2	Yellow salamander	anachronia
+26576	5504	2163	0	2	Yellow salamander	anachronia
+26576	5507	2160	0	2	Yellow salamander	anachronia
+26576	5508	2164	0	2	Yellow salamander	anachronia
+26576	5511	2168	0	2	Yellow salamander	anachronia
+5085	5278	2365	0	2	Ruby harvest	anachronia
+5085	5284	2353	0	2	Ruby harvest	anachronia
+5085	5291	2343	0	2	Ruby harvest	anachronia
+5085	5314	2397	0	2	Ruby harvest	anachronia
+5085	5318	2409	0	2	Ruby harvest	anachronia
+5085	5319	2383	0	2	Ruby harvest	anachronia
+5085	5328	2318	0	2	Ruby harvest	anachronia
+5085	5329	2336	0	2	Ruby harvest	anachronia
+5085	5330	2345	0	2	Ruby harvest	anachronia
+5085	5345	2314	0	2	Ruby harvest	anachronia
+5085	5345	2327	0	2	Ruby harvest	anachronia
+5085	5351	2348	0	2	Ruby harvest	anachronia
+5085	5358	2333	0	2	Ruby harvest	anachronia
+5156	5472	2559	0	0	Goob	anachronia
+7564	5473	2557	0	0	Tool leprechaun	anachronia
+17489	5698	2123	0	0	Liara	anachronia
+# --- menaphos: 247 rows ---
+21877	3105	2855	0	0	Acca Gielinor	menaphos
+21321	3101	2860	0	0	Kara-Meir	menaphos
+21318	3097	2866	0	0	Scopulus	menaphos
+21822	3110	2854	0	0	Tunks	menaphos
+21104	3095	2868	0	0	Wizard Chambers	menaphos
+24517	2127	6944	0	0	Acenath	menaphos
+24519	2127	6942	0	0	Bes	menaphos
+24518	2127	6943	0	0	Eshe	menaphos
+24495	2126	6940	0	0	Menaphite royal guard	menaphos
+24494	2126	6946	0	0	Menaphite royal guard	menaphos
+24495	2151	6940	0	0	Menaphite royal guard	menaphos
+24495	2151	6946	0	0	Menaphite royal guard	menaphos
+24520	2127	6941	0	0	Selma	menaphos
+24516	2127	6945	0	0	Sergeant Wadjmos	menaphos
+24635	2107	6757	1	0	Kohnen the librarian	menaphos
+24659	3196	2770	0	0	Ambassador Jabari	menaphos
+24698	3113	2746	0	0	Amunemen	menaphos
+24703	3109	2725	0	0	Anhur	menaphos
+24407	3180	2744	0	0	Anukat	menaphos
+24711	3090	2723	0	0	Banafrit	menaphos
+24763	3224	2729	0	0	Challenge Mistress Rashida	menaphos
+24666	3242	2729	0	0	Coenus	menaphos
+24490	3171	2729	0	0	Commander Akhomet (Imperial)	menaphos
+24609	3088	2694	0	0	Imperial district musician	menaphos
+24780	3230	2729	0	0	Impling collector	menaphos
+24643	3194	2770	0	0	Jack of Spades	menaphos
+24707	3098	2699	0	0	Jhonatan	menaphos
+24503	3104	2693	0	0	Menaphite accountant	menaphos
+24512	3095	2731	0	2	Menaphite citizen	menaphos
+24507	3096	2731	0	2	Menaphite citizen	menaphos
+24455	3115	2744	0	2	Menaphite citizen	menaphos
+24456	3115	2745	0	2	Menaphite citizen	menaphos
+24457	3115	2747	0	2	Menaphite citizen	menaphos
+24458	3116	2746	0	2	Menaphite citizen	menaphos
+24505	3133	2701	0	2	Menaphite citizen	menaphos
+24506	3179	2698	0	2	Menaphite citizen	menaphos
+24438	3226	2725	0	2	Menaphite citizen	menaphos
+24439	3227	2726	0	2	Menaphite citizen	menaphos
+24437	3227	2732	0	2	Menaphite citizen	menaphos
+24441	3227	2733	0	2	Menaphite citizen	menaphos
+24736	3117	2756	0	0	Menaphite guard	menaphos
+24738	3167	2693	0	0	Menaphite guard	menaphos
+24738	3167	2695	0	0	Menaphite guard	menaphos
+24738	3168	2727	0	0	Menaphite guard	menaphos
+24738	3168	2731	0	0	Menaphite guard	menaphos
+24665	3170	2726	0	0	Menaphite guard	menaphos
+24665	3170	2732	0	0	Menaphite guard	menaphos
+24735	3175	2734	0	0	Menaphite guard	menaphos
+24734	3197	2719	0	0	Menaphite guard	menaphos
+24737	3200	2726	0	0	Menaphite guard	menaphos
+24739	3200	2732	0	0	Menaphite guard	menaphos
+24739	3205	2711	0	0	Menaphite guard	menaphos
+24739	3209	2711	0	0	Menaphite guard	menaphos
+24738	3214	2725	0	0	Menaphite guard	menaphos
+24738	3214	2733	0	0	Menaphite guard	menaphos
+24665	3224	2714	0	0	Menaphite guard	menaphos
+24665	3230	2714	0	0	Menaphite guard	menaphos
+24535	3236	2739	0	0	Menaphite guard	menaphos
+24665	3242	2728	0	0	Menaphite guard	menaphos
+24665	3242	2730	0	0	Menaphite guard	menaphos
+5277	3249	2727	0	0	Menaphite guard	menaphos
+5277	3249	2729	0	0	Menaphite guard	menaphos
+5277	3249	2731	0	0	Menaphite guard	menaphos
+24665	3259	2728	0	0	Menaphite guard	menaphos
+24665	3259	2730	0	0	Menaphite guard	menaphos
+24775	3260	2729	0	0	Menaphite guard	menaphos
+24499	3158	2768	0	0	Menaphite military recruiter	menaphos
+24422	3095	2724	0	0	Qat	menaphos
+24607	3227	2721	0	0	Ric the trader	menaphos
+24706	3096	2697	0	0	Sabrina	menaphos
+24796	3173	2765	0	0	Tool leprechaun	menaphos
+24795	3174	2762	0	0	Zahra	menaphos
+24406	3203	2780	0	0	Assistant Librarian Subotai	menaphos
+24762	3232	2776	0	0	Azibo	menaphos
+24543	3233	2757	0	0	Banker	menaphos
+24545	3235	2756	0	0	Banker	menaphos
+24544	3235	2765	0	0	Banker	menaphos
+24546	3237	2765	0	0	Banker	menaphos
+24416	3246	2800	0	0	Catsanova	menaphos
+24548	3215	2775	0	0	Fish trader	menaphos
+24547	3221	2789	0	0	Gem trader	menaphos
+24540	3234	2757	0	0	Grand Exchange clerk	menaphos
+24539	3234	2765	0	0	Grand Exchange clerk	menaphos
+24542	3235	2755	0	0	Grand Exchange clerk	menaphos
+24541	3236	2765	0	0	Grand Exchange clerk	menaphos
+24487	3195	2771	0	0	Grand Vizier Ehsan (Merchant)	menaphos
+15910	3197	2771	0	0	Grand Vizier Hassan	menaphos
+24694	3253	2783	0	0	Imhapi	menaphos
+1994	3218	2831	0	0	Jackal	menaphos
+1994	3220	2830	0	0	Jackal	menaphos
+1994	3220	2833	0	0	Jackal	menaphos
+1994	3221	2831	0	0	Jackal	menaphos
+24687	3241	2793	0	0	Khattak	menaphos
+24549	3231	2788	0	0	Lamp trader	menaphos
+24696	3210	2795	0	0	Lisah	menaphos
+24502	3208	2754	0	0	Menaphite architect	menaphos
+24743	3240	2761	0	0	Menaphite beggar	menaphos
+24743	3240	2762	0	0	Menaphite beggar	menaphos
+24511	3237	2805	0	2	Menaphite citizen	menaphos
+24446	3238	2741	0	2	Menaphite citizen	menaphos
+24448	3239	2740	0	2	Menaphite citizen	menaphos
+24448	3248	2758	0	2	Menaphite citizen	menaphos
+24447	3249	2759	0	2	Menaphite citizen	menaphos
+24452	3255	2782	0	2	Menaphite citizen	menaphos
+24452	3255	2783	0	2	Menaphite citizen	menaphos
+24450	3255	2785	0	2	Menaphite citizen	menaphos
+24453	3256	2783	0	2	Menaphite citizen	menaphos
+24451	3256	2784	0	2	Menaphite citizen	menaphos
+24504	3236	2749	0	0	Menaphite dentist	menaphos
+24665	3198	2774	0	0	Menaphite guard	menaphos
+24665	3200	2774	0	0	Menaphite guard	menaphos
+24737	3205	2747	0	0	Menaphite guard	menaphos
+24664	3205	2810	0	0	Menaphite guard	menaphos
+24537	3206	2808	0	0	Menaphite guard	menaphos
+24536	3208	2808	0	0	Menaphite guard	menaphos
+24737	3209	2747	0	0	Menaphite guard	menaphos
+24664	3209	2810	0	0	Menaphite guard	menaphos
+24665	3224	2744	0	0	Menaphite guard	menaphos
+24665	3230	2744	0	0	Menaphite guard	menaphos
+24733	3230	2752	0	0	Menaphite guard	menaphos
+24739	3250	2760	0	0	Menaphite guard	menaphos
+24484	3210	2787	0	0	Menaphite marketeer	menaphos
+24482	3213	2784	0	0	Menaphite marketeer	menaphos
+24481	3214	2779	0	0	Menaphite marketeer	menaphos
+24483	3217	2781	0	0	Menaphite marketeer	menaphos
+24478	3221	2780	0	0	Menaphite marketeer	menaphos
+24477	3226	2788	0	0	Menaphite marketeer	menaphos
+24485	3229	2770	0	0	Menaphite marketeer	menaphos
+24480	3233	2783	0	0	Menaphite marketeer	menaphos
+24476	3233	2787	0	0	Menaphite marketeer	menaphos
+24498	3196	2795	0	0	Menaphite perfume seller	menaphos
+24460	3212	2761	0	0	Menaphite royal guard	menaphos
+24460	3212	2763	0	0	Menaphite royal guard	menaphos
+24691	3186	2801	0	0	Menhet	menaphos
+24610	3224	2782	0	0	Merchant district musician	menaphos
+24699	3234	2779	0	0	Nefertari	menaphos
+24647	3196	2769	0	0	Osman	menaphos
+24704	3229	2791	0	0	Pia	menaphos
+24701	3236	2799	0	0	Psamtik	menaphos
+24764	3226	2797	0	0	Qaseem	menaphos
+2300	3243	2821	0	0	Rug merchant	menaphos
+24695	3212	2762	0	0	Septhys	menaphos
+24551	3244	2782	0	0	Shop assistant	menaphos
+24550	3245	2787	0	0	Shopkeeper	menaphos
+24528	3210	2784	0	0	Urluk	menaphos
+24489	3179	2649	0	0	'Admiral' Wadud (Ports)	menaphos
+24714	3169	2614	0	0	Adoratrice Haruko	menaphos
+24434	3171	2614	0	0	Aminishi gem trader	menaphos
+24553	3178	2647	0	0	Bartender	menaphos
+24689	3189	2625	0	0	Captain Harkhebi	menaphos
+24688	3158	2625	0	0	Charnak	menaphos
+24463	3244	2664	0	0	Crablet	menaphos
+24705	3168	2651	0	0	Danlozep	menaphos
+24432	3171	2613	0	0	Gullible tourist	menaphos
+24697	3200	2656	0	0	Henutemipet	menaphos
+24715	3171	2611	0	0	Hieromonk Genjiro	menaphos
+24716	3170	2614	0	0	Hisamitsu	menaphos
+24718	3194	2615	0	0	Lokkir	menaphos
+24708	3216	2704	0	0	Makhredrup	menaphos
+24552	3214	2664	0	0	Meena	menaphos
+24509	3166	2655	0	2	Menaphite citizen	menaphos
+24507	3171	2647	0	2	Menaphite citizen	menaphos
+24508	3195	2637	0	2	Menaphite citizen	menaphos
+24443	3204	2629	0	2	Menaphite citizen	menaphos
+24438	3204	2659	0	2	Menaphite citizen	menaphos
+24446	3216	2627	0	2	Menaphite citizen	menaphos
+24449	3217	2626	0	2	Menaphite citizen	menaphos
+24438	3217	2679	0	2	Menaphite citizen	menaphos
+24445	3218	2642	0	2	Menaphite citizen	menaphos
+24440	3218	2680	0	2	Menaphite citizen	menaphos
+24442	3222	2667	0	2	Menaphite citizen	menaphos
+24444	3228	2667	0	2	Menaphite citizen	menaphos
+24446	3230	2667	0	2	Menaphite citizen	menaphos
+24449	3231	2666	0	2	Menaphite citizen	menaphos
+24448	3231	2674	0	2	Menaphite citizen	menaphos
+24447	3232	2675	0	2	Menaphite citizen	menaphos
+24665	3162	2639	0	0	Menaphite guard	menaphos
+24665	3162	2643	0	0	Menaphite guard	menaphos
+24739	3169	2616	0	0	Menaphite guard	menaphos
+24739	3171	2616	0	0	Menaphite guard	menaphos
+24739	3171	2620	0	0	Menaphite guard	menaphos
+24739	3173	2616	0	0	Menaphite guard	menaphos
+24739	3185	2619	0	0	Menaphite guard	menaphos
+24534	3187	2619	0	0	Menaphite guard	menaphos
+24533	3187	2641	0	0	Menaphite guard	menaphos
+24739	3189	2619	0	0	Menaphite guard	menaphos
+24496	3194	2672	0	0	Menaphite plover herder	menaphos
+22946	3232	2664	0	0	Navigator Jemi	menaphos
+24409	3149	2647	0	0	Oedipuss	menaphos
+24712	3180	2616	0	0	Olivia	menaphos
+24612	3141	2647	0	0	Port district musician	menaphos
+24570	3122	2631	0	0	Portmaster Kags	menaphos
+24570	3271	2646	0	0	Portmaster Kags	menaphos
+24608	3173	2646	0	0	Pub musician	menaphos
+22942	3231	2664	0	0	Quartermaster Gully	menaphos
+24461	3217	2701	0	0	Raja	menaphos
+24693	3184	2676	0	0	Rhotep	menaphos
+24435	3171	2613	0	0	Riddler crab	menaphos
+24462	3242	2664	0	0	Scarablet	menaphos
+24717	3172	2614	0	0	Sensei Hakase	menaphos
+24713	3166	2615	0	0	Strykewyrm Jim	menaphos
+24730	3140	2662	0	0	Trader Crewmember	menaphos
+24731	3143	2662	0	0	Trader Crewmember	menaphos
+24433	3173	2613	0	0	Tuai Leit gem trader	menaphos
+24488	3151	2790	0	0	Batal (Worker)	menaphos
+24709	3147	2773	0	0	Danwad	menaphos
+1008	3132	2803	0	0	Hamid	menaphos
+24702	3144	2813	0	0	Inhamat	menaphos
+24690	3169	2800	0	0	Khamud	menaphos
+24710	3138	2774	0	0	Kharl	menaphos
+24686	3163	2793	0	0	Malala	menaphos
+24743	3160	2782	0	0	Menaphite beggar	menaphos
+24500	3165	2815	0	0	Menaphite embalmer	menaphos
+24497	3151	2799	0	0	Menaphite forge worker	menaphos
+24501	3131	2797	0	0	Menaphite gardener	menaphos
+24739	3150	2815	0	0	Menaphite guard	menaphos
+24737	3153	2803	0	0	Menaphite guard	menaphos
+24739	3162	2814	0	0	Menaphite guard	menaphos
+24740	3170	2795	0	0	Menaphite guard	menaphos
+24740	3170	2799	0	0	Menaphite guard	menaphos
+24740	3171	2794	0	0	Menaphite guard	menaphos
+24740	3171	2800	0	0	Menaphite guard	menaphos
+24665	3177	2795	0	0	Menaphite guard	menaphos
+24665	3177	2799	0	0	Menaphite guard	menaphos
+24538	3179	2797	0	0	Menaphite guard	menaphos
+24741	3145	2807	0	2	Menaphite worker	menaphos
+24742	3156	2811	0	2	Menaphite worker	menaphos
+24741	3160	2808	0	2	Menaphite worker	menaphos
+24741	3161	2805	0	2	Menaphite worker	menaphos
+24700	3150	2796	0	0	Sennefer	menaphos
+24414	3172	2803	0	0	Shebit	menaphos
+24692	3157	2772	0	0	Tefibi	menaphos
+24611	3155	2794	0	0	Worker district musician	menaphos
+1994	3212	2863	0	0	Jackal	menaphos
+1994	3213	2866	0	0	Jackal	menaphos
+1994	3215	2863	0	0	Jackal	menaphos
+1994	3216	2865	0	0	Jackal	menaphos
+1994	3216	2868	0	0	Jackal	menaphos
+1994	3238	2845	0	0	Jackal	menaphos
+1994	3240	2845	0	0	Jackal	menaphos
+1994	3241	2843	0	0	Jackal	menaphos
+1994	3241	2847	0	0	Jackal	menaphos
+24431	3141	2843	0	0	Jess the human	menaphos
+24417	3141	2853	0	0	The Postcat	menaphos
+3675	3215	2841	0	0	Vulture	menaphos
+3675	3217	2845	0	0	Vulture	menaphos
+3675	3220	2841	0	0	Vulture	menaphos
+# --- digsites: 80 rows ---
+26966	3352	3195	0	0	Dr Nabanik	digsites
+26897	3351	3191	0	0	Dafi	digsites
+26896	3361	3197	0	0	Farhad	digsites
+26899	3375	3198	0	0	Munsim	digsites
+26890	3368	3194	0	0	Intern	digsites
+26889	3376	3189	0	0	Intern	digsites
+26983	2439	7599	0	0	Ghost legionary	digsites
+26983	2440	7569	0	0	Ghost legionary	digsites
+26983	2476	7569	0	0	Ghost legionary	digsites
+26983	2489	7574	0	0	Ghost legionary	digsites
+26983	2489	7577	0	0	Ghost legionary	digsites
+26983	2494	7596	0	0	Ghost legionary	digsites
+26984	2479	7589	0	0	Ghost praetorian	digsites
+26984	2645	7579	0	0	Ghost praetorian	digsites
+26906	2429	7601	0	0	Viko	digsites
+26968	2438	7585	0	0	Liam	digsites
+26952	3264	3507	0	0	Movario	digsites
+26944	3780	3216	0	0	Golden butterfly	digsites
+26885	3728	3221	0	0	Trainee	digsites
+26886	3766	3211	0	0	Trainee	digsites
+26985	2678	3402	0	0	Gee'ka	digsites
+26993	2525	7157	1	0	Famine	digsites
+26995	2406	7188	1	0	Taka'ara	digsites
+26988	2487	7211	1	0	Kree'gal	digsites
+26989	2485	7222	1	0	Len'ulen	digsites
+26990	2550	7131	1	0	Gere'dyl	digsites
+26991	2420	7092	1	0	Jay'uu	digsites
+26992	2344	7246	1	0	Kal'arma	digsites
+26900	2420	2816	0	0	Jogre	digsites
+26901	2423	2818	0	0	Jogre	digsites
+26904	2399	2816	0	0	Ogre	digsites
+26902	2394	2837	0	0	Ogre	digsites
+26905	2429	2827	0	0	Ogre shaman	digsites
+26903	2384	2818	0	0	Orge	digsites
+26997	2418	2833	0	0	Zanik	digsites
+26931	3325	3375	0	0	Acting Guildmaster Reiniger	digsites
+26892	3351	3360	0	0	Assistant Professor	digsites
+26894	3342	3362	0	0	Associate Professor	digsites
+26895	3350	3356	0	0	Professor	digsites
+26843	3342	3385	0	0	Velucia	digsites
+26933	3385	3388	0	0	Drew	digsites
+26934	3363	3380	0	0	Easty	digsites
+26935	3385	3384	0	0	Helen	digsites
+26936	3350	3399	0	0	Museum guard	digsites
+26937	3320	3382	0	0	Ezreal	digsites
+26932	3320	3374	0	0	Matty Ock	digsites
+26938	3365	3354	0	0	Head of Research	digsites
+26380	3328	3383	0	0	Seth Minas (site manager)	digsites
+26381	3325	3381	0	0	Guildmaster Tony	digsites
+26885	3348	3375	0	0	Trainee	digsites
+26886	3348	3387	0	0	Trainee	digsites
+26919	3380	3382	0	0	Trainee	digsites
+26884	3350	3408	0	0	Trainee	digsites
+618	3351	3345	0	0	Examiner	digsites
+4566	3354	3346	0	0	Examiner	digsites
+4567	3357	3345	0	0	Examiner	digsites
+619	3363	3346	0	0	Terry Balando	digsites
+4568	3364	3355	0	0	Researcher	digsites
+620	3375	3371	0	0	Panning guide	digsites
+4648	3382	3372	0	0	Panning archaeologist	digsites
+4569	3387	3379	0	0	Panning archaeologist	digsites
+23572	3377	3404	0	0	Celia Diggory	digsites
+616	3377	3402	0	0	Dorian (student)	digsites
+615	3335	3411	0	0	Eduardo (student)	digsites
+617	3357	3426	0	0	Katarina (student)	digsites
+613	3337	3414	0	0	Dig Site workman	digsites
+613	3358	3423	0	0	Dig Site workman	digsites
+613	3376	3442	0	0	Dig Site workman	digsites
+4564	3355	3434	0	0	Dig Site winch operator	digsites
+4565	3378	3445	0	0	Dig Site winch operator	digsites
+1912	3380	3442	0	0	Elissa	digsites
+5249	3318	3440	0	0	Captain Errdo	digsites
+1925	3213	2957	0	0	Eblis	digsites
+22345	2893	3417	0	0	Artiefax	digsites
+7051	2547	2852	0	0	Chief Tess	digsites
+17136	3183	3417	0	0	Soran, Emissary of Zaros	digsites
+26920	2923	9701	0	0	Isaura	digsites
+26921	2991	700	2	0	Lowse	digsites
+26922	2961	3346	0	0	Sir Atcha	digsites
+2567	2953	3224	0	0	Wise Old Man	digsites

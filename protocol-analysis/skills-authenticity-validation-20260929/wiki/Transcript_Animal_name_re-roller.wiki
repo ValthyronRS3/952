@@ -1,0 +1,16 @@
+{{Dialogue|item}}
+
+==Using on an animal==
+* {{tselect|Are you sure?}}
+** {{topt|Yes, pick a different name.}}
+*** {{RSFont|colour=white|The animal is now called '[Name]'!}}
+*** {{tact|popup}}
+**** {{popup|The animal is now called<br>'[Name]'!}}
+*** {{tcond|If the player is carrying more name re-rollers:}}
+**** {{tselect|Are you happy with [Name]?}}
+***** {{topt|Yes}}
+****** {{tact|end}}
+***** {{topt|No (re-roll)}}
+****** {{tact|initial}}
+** {{topt|No, leave their name as is.}}
+*** {{tact|end}}

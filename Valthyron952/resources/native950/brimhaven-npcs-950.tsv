@@ -1,0 +1,93 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 2 of 70 rows are blocked.
+#
+# 70 source rows -> 70 placed rows over 33 distinct ids (0 duplicate id+tile, 0 refused).
+#
+# NPCSPAWNS2 brimhaven-musapoint (29 Sep 2026), hand-edited against the current RS3 wiki: +3 Pirate 183
+# (2802,3164 / 2806,3185 / 2811,3198 - [[Pirate]] pins the harvest cut off at x 2800); -1 Sandy 3112 at 2787,3176
+# (that tile is the Distracted Sandy 3113, a Hand in the Sand quest state; default world = one Sandy at 2788,3176).
+# See temp/npcspawns2/status/brimhaven-musapoint-report.md.
+793	2793	3188	0	0	Alfonse the waiter	brimhaven
+735	2797	3155	0	0	Bartender	brimhaven
+16842	2794	3196	0	0	Cap'n Arnav	brimhaven
+794	2790	3191	0	0	Charlie the cook	brimhaven
+380	2772	3225	0	0	Customs officer	brimhaven
+3227	2763	3186	0	0	Dell Monti	brimhaven
+2330	2766	3212	0	0	Garth	brimhaven
+4562	2799	3202	0	0	Praistan Ebola	brimhaven
+151	2755	3156	0	0	Fly trap	brimhaven
+151	2761	3155	0	0	Fly trap	brimhaven
+788	2776	3186	0	0	Garv	brimhaven
+792	2774	3192	0	5	Grip	brimhaven
+99	2784	3191	0	5	Guard dog	brimhaven
+99	2784	3197	0	5	Guard dog	brimhaven
+99	2787	3195	0	5	Guard dog	brimhaven
+510	2779	3211	0	0	Hajedy	brimhaven
+62	2767	3204	0	5	Jungle spider	brimhaven
+62	2768	3210	0	5	Jungle spider	brimhaven
+846	2791	3182	0	0	Kangai Mau	brimhaven
+1171	2770	3169	0	0	Lubufu	brimhaven
+132	2732	3176	0	5	Monkey	brimhaven
+132	2742	3159	0	5	Monkey	brimhaven
+132	2755	3170	0	5	Monkey	brimhaven
+132	2758	3178	0	5	Monkey	brimhaven
+132	2783	3175	0	5	Monkey	brimhaven
+6347	2789	3183	0	5	Pirate	brimhaven
+183	2791	3187	0	5	Pirate	brimhaven
+6348	2792	3161	0	5	Pirate	brimhaven
+6346	2793	3157	0	5	Pirate	brimhaven
+183	2793	3167	0	5	Pirate	brimhaven
+6348	2794	3183	0	5	Pirate	brimhaven
+6348	2795	3157	0	5	Pirate	brimhaven
+6349	2795	3162	0	5	Pirate	brimhaven
+6346	2796	3168	0	5	Pirate	brimhaven
+6346	2796	3188	0	5	Pirate	brimhaven
+6350	2797	3160	0	5	Pirate	brimhaven
+6347	2797	3165	0	5	Pirate	brimhaven
+6349	2798	3186	0	5	Pirate	brimhaven
+6350	2799	3182	0	5	Pirate	brimhaven
+183	2802	3164	0	5	Pirate	brimhaven
+183	2806	3185	0	5	Pirate	brimhaven
+183	2811	3198	0	5	Pirate	brimhaven
+799	2761	3191	0	5	Pirate Guard	brimhaven
+799	2770	3194	0	5	Pirate Guard	brimhaven
+799	2776	3190	0	5	Pirate Guard	brimhaven
+799	2776	3198	0	5	Pirate Guard	brimhaven
+799	2778	3194	0	5	Pirate Guard	brimhaven
+799	2778	3198	0	5	Pirate Guard	brimhaven
+108	2715	3218	0	5	Poison Scorpion	brimhaven
+108	2719	3223	0	5	Poison Scorpion	brimhaven
+108	2720	3212	0	5	Poison Scorpion	brimhaven
+108	2722	3220	0	5	Poison Scorpion	brimhaven
+108	2724	3215	0	5	Poison Scorpion	brimhaven
+108	2728	3223	0	5	Poison Scorpion	brimhaven
+108	2734	3220	0	5	Poison Scorpion	brimhaven
+3112	2788	3176	0	0	Sandy	brimhaven
+1595	2745	3152	0	0	Saniboch	brimhaven
+16843	2793	3220	0	0	Shark	brimhaven
+8640	2738	3196	0	0	Strange plant	brimhaven
+406	2777	3213	0	0	Theh Orses	brimhaven
+8	2785	3179	0	5	Thief	brimhaven
+8	2796	3177	0	5	Thief	brimhaven
+7558	2764	3210	0	0	Tool leprechaun	brimhaven
+191	2723	3159	0	5	Wandering warrior	brimhaven
+191	2724	3158	0	5	Wandering warrior	brimhaven
+191	2724	3161	0	5	Wandering warrior	brimhaven
+191	2725	3163	0	5	Wandering warrior	brimhaven
+191	2728	3158	0	5	Wandering warrior	brimhaven
+191	2729	3158	0	5	Wandering warrior	brimhaven
+191	2729	3164	0	5	Wandering warrior	brimhaven
+191	2730	3162	0	5	Wandering warrior	brimhaven
+191	2731	3161	0	5	Wandering warrior	brimhaven

@@ -1,0 +1,231 @@
+{{External|os}}
+{{Otheruses|the items that monsters drop when they die|the function that allows players to remove items from their inventories|Drop}}
+{{HasCalculator|Calculator:Combat/Drop Rate}}
+[[File:Dragon remains.png|thumb|200px|Remains (drops) of an [[iron dragon]].]]
+'''Drops''', also known as '''Loot''', are the [[items]] that [[monsters]] leave behind for the player that killed them when they die, or when they are defeated. These items may then be picked up by [[player]]s. Drops often include [[bones]], [[coins]], [[charms]], and other items.
+
+Most monsters have "100%-chance drops", which is an item or items that are ''always'' dropped by that monster upon defeat or death. 100%-chance drops are most commonly a monster's [[remains]] such as bones or demonic ashes. Certain monsters may have more than one type of 100%-chance drops, however; a common example of this are [[metal dragons]], who drop [[dragon bones]] as well as metal salvage corresponding to their composite metal.
+
+Large monsters (those that take up more than one [[Game square|square]]) may drop their drops in the south-westernmost square they occupied. This also applies to any [[Ranged]] ammunition that falls to the ground when ranging those monsters.
+
+==Drop ownership==
+Typically, the player who attacked a monster first will see that monster's drop before other players. This does not apply to some specific monsters, such as bosses. This mechanic applies to [[Ironman Mode]] accounts in the same way as standard accounts.
+
+Drops are invisible to other players for the first {{Ticks|100}}, after which time, anyone will be able to see (and take) the item if it is tradeable. Drops will then remain on the ground for another {{Ticks|200}}, after which they will disappear.
+
+There are two basic types of monsters: [[Tagging|taggable]] and untaggable. Taggable monsters will give their drops to the first player who attacked it. Most untaggable monsters will give their drops to the player who dealt the most damage. Ironman Mode players must deal the most damage on the monster to receive the drop, even if they tagged it first. Some bosses, such as [[Vorago]], have unique mechanics that distribute the drops with a more complex algorithm, yet others, such as [[Araxxi]] and the [[Liberation of Mazcab]] bosses, are looted with a [[coffer system]], giving drops to every player who participated independently.
+
+==Drop tables==
+When a monster dies, it will roll most of its [[drop table]]s to see if a player should obtain an item, and then which item they should obtain.
+
+===100% drop===
+These are the items that a monster is guaranteed to drop when it dies. Items on this table are usually [[remains]] such as bones and ashes, but there is no strict limitation to what can appear on this drop table. While all items on this table have a drop chance of "Always", not every item with an "Always" drop chance is a 100% drop; i.e., some items, such as the [[First dragonkin journal]], are guaranteed as a drop on the first kill, but are not obtainable afterwards. This distinction keeps one-off items from being classed here; such items are usually tertiary drops.
+
+===Charms===
+[[Charms]] are dropped by a large selection of monsters. Charms are dropped alongside the other drops.
+
+===Main drops===
+Generally most monsters possess a drop table when they die, which in turn rolls a drop in the main drop table. Bosses are generally guaranteed to have one roll on the main drop table, especially chest-style bosses such as [[Araxxi]]. A few select monsters and bosses will have multiple main drop tables, and will roll once on each table when they are killed.
+
+===Tertiary drops===
+Tertiary drops are a separate table that is rolled for alongside the main drop. Unlike the main drop, multiple tertiary drops can be obtained in a single kill; however, similarly classed items cannot be obtained at the same time; e.g., if a [[spirit sapphire]] is obtained as a tertiary drop, it is impossible to also obtain a [[spirit ruby]], but this roll will have no effect on obtaining a clue scroll.
+
+===Rare drop table===
+The [[rare drop table]] is an extra table of drops that can be rolled alongside the main drop. The items available on the rare drop table are the same across every monster. However, not every monster has access to the rare drop table.
+
+===Universal drops===
+Universal drops are a class of items that can be obtained by nearly every monster. This category only includes the [[Mimic kill token]]. Drops on this table usually follow a time release mechanic; e.g. if a token was obtained as a drop, it will not be possible to obtain another for several minutes. This time gate is universal as well, being closed by, for example, skilling and obtaining a token. Mimic kill tokens are added to the inventory when obtained during skilling but appear on the ground when dropped by a monster.
+
+==Drop rate==
+All items have a chance of being dropped that can be expressed as a number, their '''drop rate'''. Drop rates are not necessarily a guarantee; an item with a drop rate of "1 in 5" does not equate to "This item will be dropped after 5 kills." In almost every case (with the notable exception of boss pets with [[Boss_pets#Mechanics|thresholds]] and drops with [[Bad_luck_mitigation#Combat|bad luck mitigation]]), each kill is an independent, separate roll against the drop rate. With that in mind, likelihood of receiving a drop with known rate in a particular number of kills can still be approximated using probabilistic methods.
+
+===Binomial model===
+One such method is using a {{Wp|binomial distribution}} to model monster kills. Binomial distributions describe the results of a large number of independent trials with common likelihood; this describes the majority of monster drops. More formally, a binomial distribution models the likelihood of receiving a particular number of successes <math>k</math> in <math>n</math> trials, where each trial has an equal percent chance of occurring <math>p</math>, where <math>0\leq 1\leq p</math>. The binomial distribution defined as follows, where <math>\Pr(X=k)</math> is defined as the probability of seeing exactly <math>k</math> successes:
+:<math>\Pr(X=k) = \binom n k p^k(1-p)^{n-k}</math>
+for <math>k=0, 1, 2, ..., n</math>, {{nbsp|2}}where
+:<math>\binom n k =\frac{n!}{k!(n-k)!}</math>
+is the binomial coefficient. Because this describes the probability of seeing ''exactly'' <math>k</math> successes, it actually isn't quite what we want. We are interested in ''at least'' <math>k</math> successes, especially when <math>k=1</math> (in other words, obtaining ''at least one'' drop). To address this, we can simplify by considering the complement of the probability that we get exactly zero drops:
+:<math>\Pr(X\geq1) = 1-\Pr(X=0).</math>
+Indeed, substituting 0 for <math>k</math>, we obtain the simplified:
+:<math> 1-\binom n 0 p^0(1-p)^{n-0} = 1 - (1 - p)^n.</math>
+Thus, our final equation for the expected amount of drops of an item with drop rate <math>p</math> in <math>n</math> kills is:
+:<math>Pr(X\geq1) = 1-(1-p)^n.</math>
+
+As an example, it is known that the drop rate of an [[abyssal whip]] is <math>\frac{1}{1024} \approx 0.000977</math>. If we want to know the probability of receiving at least one abyssal whip in a slayer task of 234 demons, we can solve directly:
+:<math>1 - (1 - \frac{1}{1024})^{234} \approx 0.2044.</math>
+As a result, we conclude that during our slayer task, we have about a 20.45% chance of receiving at least one abyssal whip. See [[Calculator:Combat/Drop Rate|Drop Rate Calculator]] for a full drop rate calculator.
+
+===Luck===
+{{Main|Luck}}
+A group of effects, called luck enhancers, will increase the drop chance of rare drops from specific bosses and Slayer monsters.
+
+===Bad luck mitigation===
+{{Main|Bad luck mitigation}}
+Certain drops and other rewards have systems that increase the chance of the drop occurring, or guarantee it after a set number of rolls. These mechanics aim to prevent the player from being affected by bad luck.
+
+==Loot interface==
+The loot tab is a way to quickly pickup a stack of items in one go. Items that are dropped by the player, or appears for the player will appear in this interface. Certain items however, such as [[pet droppings]] can also appear on the interface despite not being dropped by the player. The most valuable items based on [[Grand Exchange]] price will appear at the top of the interface followed by lesser valued items. Untradeables follow their own assigned value that can be found using the [[Wealth evaluator]].
+
+===Area loot===
+[[File:Loot tab.png|thumb|The loot tab for quick pickups.]]
+[[File:Loot options.png|thumb|Options for customised pickups]]
+This picks up all items around the player in a 15 {{x}} 15 grid (a seven-tile radius around the player). Having the [[Lorehound]] pet active with 125 reward points spent in the Pet track increases this to 17 {{x}} 17 (eight-tile radius). Since this has the chance of exceeding the space for the loot tab, players wishing to pick up drops in areas filled with junk should either customise what to pickup or disable area looting/loot tab. You can also open Area Loot from the Loot section of [[RuneMetrics]] without needing to click on items on the floor, or simply assign it to a key under your keybinds.
+
+If two or more of the same non-stackable item are within the area loot, it will pick up the most recently dropped item first.
+
+Area loot can be toggled on or off in Settings under Gameplay > Item Drops. Members can also set a loot filter to only pick up certain types of drops with the custom loot keybind.
+
+===Disabled areas===
+There are certain areas where the loot tab will not open even if enabled. The following areas have the loot interface disabled:
+
+* [[Castle Wars]] in game
+* [[Prifddinas Waterfall Fishing]] area
+* [[Sinkholes]]
+
+===Keyboard shortcuts===
+While the loot interface is active:
+
+* {{Key press|Esc}}: dismiss loot interface
+* {{Key press|Space}}: loot all
+* {{Key press|Shift}} + {{Key press|Space}}: loot custom
+
+==Loot beams and stack value pop-ups==
+{{Main|Loot beam}}
+[[File:Golden loot beam 1.png|link=Loot beam|right|x233px]]
+Since an [[Update:Your Community Features|update]] on [[19 November]] [[2013]], valuable and various other rare drops will be highlighted by a beam of light when they're dropped. These beams will only shine for a short amount of time. If multiple items drop with each other to set off a loot beam, the displayed loot beam size will correspond to the highest-valued item within the dropped item stack.
+
+Drops with a [[Grand Exchange]] value (total value of given drops, not counting 100%-chance drops) of 1,000–1,000,000 coins or more may be given a loot beam. A player may select the minimum Grand Exchange value of an item at which a loot beam is deployed, within the aforementioned threshold, by going to Loot Beam Options under Item Drops in Gameplay [[Settings]]. If the player does not select a minimum value, it will default to 10,000 until changed.
+
+The stack value pop-up messages appear when loot is dropped on the ground and are colour-coded as follows:
+{| class="wikitable"
+|+
+!Colour
+!Loot value
+|-
+|'''{{Colour|#ffffff|White|#000000}}'''
+|less than 1k
+|-
+|'''{{Colour|#1eff00|Green}}'''
+|1k - 1M
+|-
+|'''{{Colour|#0070dd|Blue}}'''
+|1M - 100M
+|-
+|'''{{Colour|#a335ee|Purple}}'''
+|100M - 1B
+|-
+|'''{{Colour|#ff8000|Orange}}'''
+|more than 1B
+|}
+{{clear|left}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=February Patch Week|date=23 February 2026}}
+** If the loot interface is open and if the player tries to open the settings interface, the options menu pop-up should now disappear correctly.
+** Resized the loot window on the Classic interface layout so the custom loot button now fits the text within it.
+
+* {{UL|type=patch|update=Update:Community Hitlist and Necromancy Embargo - This Week In RuneScape|date=22 January 2024}}
+** When a monster dies, its options are now hidden during the death animation, so you can more easily pick up the items the monster has dropped.
+** 'Loot Custom' area loot will now grab any noted or stackable items from the ground if you already have one in your backpack.
+
+* {{UL|type=patch|update=Max Cash Update & Community Hit List: First Strike|date=12 June 2023}}
+** The Area Loot radius has been adjusted on PC to match Mobile.
+
+* {{UL|type=patch|update=This Week In RuneScape: Ninja Strike 27 - Autumn Strike|date=4 October 2021}}
+** Items in the Loot window can now be examined to view their examine text plus the Grand Exchange or High Alchemy values, where applicable.
+
+* {{UL|type=patch|update=This Week In RuneScape: Ninja Strike 26 - Souped Up Statues|date=13 September 2021}}
+** Changed the default position of the Loot window on desktop.
+
+* {{UL|type=patch|update=This Week In RuneScape: Rex Matriarchs & Combat Week!|date=19 April 2021}}
+** Area loot keybinds are no longer active while the chatbox is in active focus.
+
+* {{UL|type=patch|update=This Week In RuneScape: The Spring Festival Begins!|date=29 March 2021}}
+** The Area Loot Interface now: 
+*** No longer closes while walking around.
+*** Periodically updates while walking around and when an NPC drops loot.
+*** Closes itself after moving more than 10 tiles since it last updated.
+** Auto-retaliate is no longer disabled while the Area Loot Interface is open.
+
+* {{UL|type=ninja|update=This Week In RuneScape - 26/10/20#Patch Notes|date=26 October 2020}}
+** An option has been added to the Item Drops - > Loot System menu which will allow players to collect loot via the Loot Inventory when only a single item is on the floor (This feature was previously available on mobile devices but not the PC client).
+** The naming and descriptions of the Looting options have been adjusted for clarity following the above changes.
+
+* {{UL|type=patch|update=This Week In RuneScape - 18/08/20#patch-notes|date=18 August 2020}}
+** Added a new setting which enabled the Multiple Items Drop interface to appear for single item drops on [[RuneScape Mobile|mobile]].
+** To enable, navigate to the 'Loot System' menu found within the 'Item Drops' menu and check 'Always Use Loot Inventory'.
+
+* {{UL|type=patch|update=Patch Notes (26 May 2020)|date=26 May 2020}}
+** The Drops window will no longer open when using the [[area loot]] keybind.
+
+* {{UL|type=patch|update=Patch Notes (2 March 2020)|date=2 March 2020}}
+** The loot all button is now highlighted the first time the player picks up multiple items with area loot.
+** A brief tutorial for the loot window and the [[inventory|backpack]] now appears when first picking up an item, if guidance system hints are enabled.
+
+* {{UL|type=patch|update=Patch Notes (12 August 2019)|date=12 August 2019}}
+** Untradeable items will now show their item value when inside loot interfaces.
+
+* {{UL|type=patch|update=Patch Notes (22 July 2019)|date=22 July 2019}}
+** Area loot now accounts for a [[spirit gem bag]].
+
+* {{UL|type=patch|update=Patch Notes (18 March 2019)|date=18 March 2019}}
+** The [[ransom note]] in the [[Stolen Hearts]] quest will no longer appear in the [[area loot interface]], as it cannot be picked up in this way.
+
+* {{UL|type=patch|update=Patch Notes (4 March 2019)|date=4 March 2019}}
+** Improved the interactions with loot drops from monsters
+*** The stack value pop-up when a monster drops an item will now show a list (max. 8) of objects that dropped on mobile.
+*** On PC the stack value remains and is now colour coded.
+*** The stack value pop-up is uses a more easily legible font.
+*** Improved the drop log font so it is more legible on a mobile device.
+*** The RuneMetrics Drop Log has a button to open the AoE looting interface.
+
+* {{UL|type=patch|update=Patch Notes (4 December 2017)|date=4 December 2017}}
+** Hundreds of monsters that drop main-hand weapons now have an equal chance to drop their off-hand equivalent.
+
+* {{UL|type=ninja|update=Patch Notes (16 January 2017)|date=16 January 2017}}
+** The ability to drag objects in the [[#Loot interface|Loot interface]] has been removed, as it's not possible to reorder this inventory.
+
+* {{UL|type=patch|update=Patch Notes (19 September 2016)|date=19 September 2016}}
+** [[Lil' Tuzzy]] is no longer lost when disconnecting whilst the loot interface is open.
+
+* {{UL|type=patch|update=Patch Notes (4 April 2016)|date=4 April 2016}}
+** The following keybinds have been added for the loot interface:
+*** Space to "loot all".
+*** Shift & space to "loot custom".
+*** Esc to close interface.
+
+* {{UL|type=patch|update=Patch Notes (7 March 2016)|date=7 March 2016}}
+** [[Dungeoneering keys]] can now be looted from the loot interface with a full inventory.
+
+* {{UL|type=ninja|update=Patch Notes (20 July 2015)|date=20 July 2015}}
+** The Loot inventory now displays the total Grand Exchange and High Alchemy values of objects contained within.
+
+* {{UL|type=patch|update=Patch Notes (18 May 2015)|date=18 May 2015}}
+** The "right-click to open loot window" setting now works correctly.
+** Players can no longer pick up the chocolate bar in Zanaris using the Improved Looting system.
+
+* {{UL|type=patch|update=Patch Notes (7 September 2010)|date=7 September 2010}}
+** Loot could not be picked up if dropped by trolls on a certain map tile.
+
+* {{UL|type=update|update=Improved Looting|date=11 May 2015}}
+** Area loot (improved looting) is added to the game.
+
+* {{UL|type=update|update=Latest RuneScape News (29 January 2002)|date=29 January 2002}}
+** Dropped item change reversed. 
+*** Whilst it wasn't intended that dropped items didn't become visible to other players for 1 minute, it seems a lot of people considered it more of a feature than a bug. So this 'feature' has been put back into the game. 
+
+* {{UL|type=patch|update=Lots of small improvements|date=18 August 2001}}
+** The kill stealing problem has been fixed, the treasure now goes to whoever damaged the monster most overall, rather than the person who got the last hit.
+*** Experience is split proportionally between all people who helped kill the monster.
+
+* {{UL|update=Item stealing fixed|date=1 May 2001}}
+** Dropped items now appear to other players after 1 minute, as opposed to instantly appearing to other players.
+*** Loot from other monsters or players can no longer be stolen within the timer.
+}}
+
+==Trivia==
+* It is possible to receive [[nothing]] as a drop from some monsters. It was also possible to receive nothing from the initial implementation of the [[rare drop table]].
+
+{{Combat articles}}
+[[Category:Mechanics]]

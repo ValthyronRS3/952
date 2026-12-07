@@ -1,0 +1,80 @@
+{{Variant|mk=5}}
+{{Infobox Item
+|name = Eternal magic shortbow Mk. 2
+|image = [[File:Eternal magic shortbow Mk. 2.png]]
+|release = [[9 December]] [[2024]]
+|update = 110 Woodcutting and Fletching Launching Today! - This Week In RuneScape
+|members = Yes
+|quest = No
+|restriction = surface
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|value = 1
+|destroy = Drop
+|options = Use, Drop, Examine
+|kept = reclaimable
+|examine = It has been disassembled and is in the process of being upgraded.
+|weight = 1.360
+|calcvalue = {#expr: {CVP¦Eternal magic shortbow Mk. 1} + {GEP¦Eternal magic logs}*4 }
+|id = 58067
+}}
+[[File:Eternal magic shortbow Mk. 2 detail.png|left|x100px]]
+An '''eternal magic shortbow Mk. 2''' is a non-equipable and non-tradeable [[Items|item]] that can be created with level 100 [[Fletching]] by upgrading an [[eternal magic shortbow Mk. 1]] with 4 sets of [[eternal magic logs]]. The item can be further upgraded into an [[eternal magic shortbow Mk. 3]] with 8 more sets of eternal magic logs.
+
+The upgrade must be started at a [[fletching workbench]], but the [[unfinished fletching item]] may be fletched anywhere.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 203
+|ticksnote = 3 ticks (1.8s) to create an [[unfinished fletching item]] and 200 ticks (120s) to finish it
+|facility = Fletching workbench
+|skill1 = Fletching
+|skill1lvl = 100
+|skill1boostable = yes
+|skill1exp = 3400
+|mat1 = Eternal magic shortbow Mk. 1
+|mat1cost = Calcvalue
+|mat2 = Eternal magic logs
+|mat2qty = 4
+|output1 = Eternal magic shortbow Mk. 2
+|output1cost = No
+|instructions =
+# Use a [[fletching workbench]] to create an [[unfinished fletching item]].
+# Fletch the unfinished fletching item.
+# The final item will be received after a total of 1,000 progress is completed in batches of 20, with the Fletching experience split evenly across each batch.
+}}
+
+===Upgrades===
+{{Eternal magic shortbow upgrades}}
+
+==Products==
+{{Uses material list}}
+
+==Disassembly==
+{{Disassembly research offcut and manufactured}}
+{{Disassembly
+|special=manufactured[2]
+|alwaysgivesaspecialmaterial=no
+|level = 99
+|category = eternal shortbow + 2
+|calcvalue = {#expr:{{GEP|Eternal magic shortbow}} + {{GEP|Eternal magic logs|6}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=January Patch Week - This Week In RuneScape|date=20 January 2025}}
+** Mk. 2–4 eternal ranged equipment can now be disassembled in similar ratios to primal melee upgradeable equipment.
+*** Number of materials increased from 2 to 64.
+*** Base junk chance reduced from 98.9% to 0%.
+
+* {{UL|type=patch|update=Shooting Star Refresh - This Week In RuneScape|date=16 December 2024}}
+** Upgraded eternal/primal fletched weapons can no longer be made or worked on with a portable fletcher, and require a fletching workbench as intended.
+
+* {{UL|type=update|update=110 Woodcutting and Fletching Launching Today! - This Week In RuneScape|date=9 December 2024}}
+** Added to game.
+}}
+
+{{Eternal magic equipment}}

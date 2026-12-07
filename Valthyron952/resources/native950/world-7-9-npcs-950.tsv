@@ -1,0 +1,72 @@
+# world-7-9: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 3584..4095, y 4608..5119.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 46 rows over 20 distinct ids and 5 regions; 2 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 3745..3842, y 4893..5004.
+# Wiki pages this block draws from, most pins first:
+#   [[Rabbit]] x25; [[Chick (monster)]] x5; [[Cocoa Bunny]] x2; [[Ayah]] x1; [[Chewy Bunny]] x1; [[Fizzy Bunny]] x1
+#   [[Gooey Bunny]] x1; [[Gummy Bunny]] x1; [[Loitering Hare]] x1; [[Nougat Bunny]] x1
+28963	3787	4895	0	0	Ayah	world-7-9
+30822	3745	4951	0	0	Chewy Bunny	world-7-9
+30870	3784	4896	0	5	Chick	world-7-9
+30870	3784	4903	0	5	Chick	world-7-9
+30870	3784	4907	0	5	Chick	world-7-9
+30870	3787	4907	0	5	Chick	world-7-9
+30870	3790	4902	0	5	Chick	world-7-9
+30825	3815	5004	0	0	Cocoa Bunny	world-7-9
+30844	3831	4900	0	0	Cocoa Bunny	world-7-9
+30817	3782	4903	0	0	Fizzy Bunny	world-7-9
+30821	3745	4947	0	0	Gooey Bunny	world-7-9
+30819	3780	4949	0	0	Gummy Bunny	world-7-9
+12363	3830	4926	0	0	Loitering Hare	world-7-9
+30818	3779	4953	0	0	Nougat Bunny	world-7-9
+26841	3760	4985	0	5	Rabbit	world-7-9
+26842	3765	4975	0	5	Rabbit	world-7-9
+26864	3773	4956	0	5	Rabbit	world-7-9
+26842	3775	4946	0	5	Rabbit	world-7-9
+26841	3779	4972	0	5	Rabbit	world-7-9
+26841	3780	4896	0	5	Rabbit	world-7-9
+26842	3780	4910	0	5	Rabbit	world-7-9
+26841	3780	4962	0	5	Rabbit	world-7-9
+26842	3783	4957	0	5	Rabbit	world-7-9
+26864	3792	4913	0	5	Rabbit	world-7-9
+26841	3798	4903	0	5	Rabbit	world-7-9
+26841	3799	4963	0	5	Rabbit	world-7-9
+26864	3800	4900	0	5	Rabbit	world-7-9
+26841	3801	4950	0	5	Rabbit	world-7-9
+26842	3806	4903	0	5	Rabbit	world-7-9
+26842	3812	4911	0	5	Rabbit	world-7-9
+26842	3812	4966	0	5	Rabbit	world-7-9
+26841	3813	4987	0	5	Rabbit	world-7-9
+26864	3826	4893	0	5	Rabbit	world-7-9
+26841	3826	4929	0	5	Rabbit	world-7-9
+26842	3827	4949	0	5	Rabbit	world-7-9
+26864	3831	4957	0	5	Rabbit	world-7-9
+26841	3832	4907	0	5	Rabbit	world-7-9
+26842	3836	4912	0	5	Rabbit	world-7-9
+26864	3842	4913	0	5	Rabbit	world-7-9
+31779	3805	4945	0	0	Rich Bunny	world-7-9
+30869	3789	4904	0	5	Rooster	world-7-9
+1767	3840	4910	0	0	Sneaky Spy	world-7-9
+5146	3840	4910	0	0	Stealthy Spy	world-7-9
+30820	3745	4942	0	0	Stewy Bunny	world-7-9
+11705	3783	4962	0	0	Suspicious Rabbit	world-7-9
+1763	3840	4910	0	0	Suspicious Spy	world-7-9

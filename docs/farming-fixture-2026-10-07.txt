@@ -1,0 +1,16 @@
+Paired cache 2721, read-only decode on 7 October 2026.
+Probe: Valthyron952/tools/Native950FarmingFixtureProbe.java.
+The probe reads cache data directly and does not load ui-bindings-950.json.
+
+varpGroupFileCount=13440
+varp13712Exists=true
+varp13712Sha256=08adc6c8dde25f2c66560024fd23f0665df2e7abe0fd969866d3023ac04b73df
+varbit62014=[12780, 19, 24]
+varbit62014Sha256=6cd110a1b06eb244d6359b0e4338e951ad20945df7deb6c50f4d4b473cc802b3
+varbit62017=[13712, 0, 7]
+varbit62017Sha256=984b6d05a5e64509cc7c77225de16c6585a4ccfa2aa00a8f5a20abf2ff94d0ac
+
+The varp archive is sparse: its valid-file count is not its maximum id.
+The fake-cache test retains its existing range and explicitly registers file
+2/60/13712. It adds both decoded farming varbits while preserving all prior
+independently decoded Player Inspect fixture entries.

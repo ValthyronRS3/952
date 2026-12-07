@@ -1,0 +1,17 @@
+SCRIPT 16113 SWITCHES []
+0 0895 gosub        9032
+1 0592 istore       0
+2 035e iload        0
+3 0511 push         (0, -1)
+4 0647 branch_eq    1
+5 0713 branch       6
+6 0511 push         (0, 348384)
+7 01ca getvar       456704
+8 0511 push         (0, 0)
+9 022b              0
+10 072d              0
+11 0592 istore       0
+12 035e iload        0
+13 0495 return       0
+14 0511 push         (0, -1)
+15 0495 return       0

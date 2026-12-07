@@ -1,0 +1,37 @@
+# BOSSAV av-gwd2: presentation roles (Native950BHeartVisuals). grade CACHE-PROVEN / INFERRED / UNBOUND (candidate, preview only).
+# SEQ actor = the NPC whose render skeleton the sequence must animate (verified at startup). TILE = a MAP_ANIM spot.
+role	kind	actor	id	grade	evidence
+g.spawn	SEQ	22442	28223	INFERRED	910 spawn; skeleton 4561 = render 3687 stand 28219; priority 30; 150 cycles = 5 ticks
+g.melee	SEQ	22442	28226	CACHE-PROVEN	boss-guide struct 35466 'Attack' p4835 = 28226 (Beasts struct 33315 p4831 enum 10935); 4 sounds = the double strike
+g.ranged	SEQ	22442	28228	INFERRED	910 ranged auto (GregorovicCombat SHURIKEN); priority 20 = the autos' priority; the guide shows it for 'Glaives'
+g.glaive	PROJ	0	6132	INFERRED	910 ranged auto projectile; model 110567 = the glaive, fast 32-cycle spin 28230
+g.block	SEQ	22442	28222	INFERRED	910 combatDefs defence; priority 10
+g.death	SEQ	22442	28225	INFERRED	910 combatDefs death; priority 45; 181 cycles
+g.trick	SEQ	22442	28229	INFERRED	910 trick knife; priority 30; 113 cycles ~ GIF 'Gregorovic Trick Knife Attack' 2.35 s
+g.trickKnife	PROJ	0	6135	INFERRED	910 trick knife projectile; model 111021 with the 60-cycle spin 28231
+g.glaives	SEQ	22442	28494	INFERRED	910 glaive throw (GLAIVE_THROW); priority-30 special (28228 is priority 20, an auto); 119 cycles 'toss both of his glaives into the air'; the guide 35468 shows 28228 - live check
+g.glaiveRain	TILE	0	6139	INFERRED	910 glaive-throw tile spot; model 111019; 225 cycles with 8 falling-knife sounds ~ GIF 5.04 s
+g.shadowClones	SEQ	22442	28234	CACHE-PROVEN	boss-guide struct 35469 'Shadow Clones' p4835 = 28234
+g.shadowRise	TILE	0	6131	CACHE-PROVEN	boss-guide struct 35469 p4836 = 28235, the sequence of spot 6131 (model 110554 = the Shadow NPC's body)
+g.swap	SPOT	0	6137	INFERRED	910 swap spot on Gregorovic and the shadow; model 110581, own skeleton 4569
+s.spawn	SEQ	22444	28232	INFERRED	910 Shadow spawn; render 3687 = Gregorovic's; priority 45
+s.attack	SEQ	22444	28493	INFERRED	910 combatDefs shadow attack: 28226's frames with two of its four sounds
+s.glaive	PROJ	0	6133	INFERRED	910 shadow projectile; model 111022 with the glaive's 32-cycle spin 28230
+s.block	SEQ	22444	28222	INFERRED	910 combatDefs shadow defence
+s.death	SEQ	22444	28233	INFERRED	910 combatDefs shadow death; priority 45
+spirit.rise	PROJ	0	2263	INFERRED	910 'rise' projectile from the mask (generic model 50817)
+spirit.spawn	SEQ	22450	24724	INFERRED	910 spirit spawn; skeleton 4259 = render 3284 stand 24718
+spirit.absorb	SEQ	22450	24727	INFERRED	910 spirit absorb/death; skeleton 4259
+j.consume	SEQ	22442	28500	INFERRED	910 hard-mode Join Me channel (CMGregorovic); priority 35, loops from frame 28
+j.consumeGfx	SPOT	22442	6140	INFERRED	910 Join Me spot; model 111020; seq 28498 loops 14 times
+j.release	SEQ	22442	28501	INFERRED	910 Join Me end; priority 40; 30 cycles
+wight.melee	SEQ	22447	18236	INFERRED	910 combatDefs wight hunter (melee) attack; humanoid skeleton of render 3400
+wight.ranged	SEQ	22448	18237	INFERRED	910 combatDefs wight hunter (ranged) attack
+wight.arrow	PROJ	0	1120	INFERRED	910 combatDefs wight hunter (ranged) projectile
+wight.magic	SEQ	22449	1979	INFERRED	910 combatDefs wight hunter (magic) attack
+wight.bolt	PROJ	0	390	INFERRED	910 combatDefs wight hunter (magic) projectile
+player.shadowGlaive	PROJ	0	6133	INFERRED	910 ShadowCombat: the transformed player's attack throws the shadow glaive 6133 (the player morph itself is not derived)
+cand.28221	SEQ	22442	28221	UNBOUND	Gregorovic set, archive 28794, 30 cycles priority 5; role not derived
+cand.6138	SPOT	22442	6138	UNBOUND	model 110566 with 28495 (skeleton 4590 = the glaive rain's); 102 cycles; maybe the glaives tossed overhead
+cand.6134	PROJ	0	6134	UNBOUND	glaive model 110567 with the slow 60-cycle spin 28231; role not derived
+hud	HUD	22442	33225	CACHE-PROVEN	boss bar struct 33225: 8849 'Gregorovic', 8850 200000, 8865 = 1181, 8866 = Beasts struct 33315 (both modes have 200,000 LP)

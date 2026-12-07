@@ -1,0 +1,78 @@
+{{Dialogue|scenery}}
+
+==Investigate==
+* You're not entirely sure you should be using this yet.
+
+==Direct==
+* {{tselect|CALIBRATING THE FOUNTAIN OF ENERGY
+** {{RSFont|Calibrating the energies here gives you bonus effects related to Divination. Your selection will be locked in once confirmed, but will be adjustable once per week, or whenever you charge a new engram.}}
+** {{tcond|If the selection is unlocked:}}
+*** {{RSFont|You are at prestige level [number]. You may select [one-five] passive effects:}}{{fact|'effects' plural at prestige 0?}}
+** {{tcond|If the selection is locked:}}
+*** {{RSFont|Your current selection is locked and can be changed in [number] days.}}  <!-- unchecked if still plural at 1 day left -->
+** ''(12 effects are listed. If the selection is unlocked, each has a checkbox next to it. Otherwise, active effects have hourglasses next to them and inactive effects are greyed out and have empty circles next to them.)''}}
+** {{topt|CANCEL}}
+*** {{tact|(Interface closes.)}}
+** {{topt|RESET|cond=Greyed out if the selection is locked:}}
+*** {{tact|All selected effects are deselected.}}
+** {{topt|CONFIRM|cond=Greyed out if the selection is locked:}}
+*** {{tcond|If no effects are selected:}}
+**** {{RSFont|You must select a beneficial effect before confirming.|colour=#eb2f2f}}
+**** {{tact|pop-up}}
+***** {{pop-up|You must select a beneficial<br>effect before confirming.|warning=yes}}
+*** {{tcond|If any effects are selected:}}
+**** {{tselect|Are you sure you want to lock in this selection?
+***** You will be unable to make changes for a short time.}}  <!-- this is a special interface, not a dialogue -->
+***** {{topt|CANCEL}}
+****** {{tact|Confirmation interface closes.}}
+***** {{topt|CONFIRM}}
+****** {{tact|Interface closes.}}
+
+* {{tcond|Attempting to select an effect when the maximum number is already selected:}}
+** {{RSFont|You are at the maximum number of selected effects for this prestige level.|colour=#eb2f2f}}
+** {{tact|pop-up}}
+*** {{pop-up|You are at the maximum<br>number of selected effects<br>for this prestige level.|warning=yes}}
+
+* {{tcond|Tooltips when hovering over effects:}}  <!-- in order of appearance in the interface -->
+** Harmony of Naragun: {{Interface tooltip|Guthixian butterflies will spawn instead of chronicles.}}
+** Time-worn memories: {{Interface tooltip|The experience gained from converting memories inside Daemonheim is quadrupled.}}
+** Fairy fire: {{Interface tooltip|Fire spirits from firemaking{{sic}} are upgraded to Divine fire spirits, granting Divination experience, divine energy, and divine energy products.}}
+** Argento's Kindness: {{Interface tooltip|Divine eggs may appear instead of bird's nests while woodcutting{{sic}}, granting Divination experience, divine energy, and divine energy products.}}
+** Ethereal Connection: {{Interface tooltip|The duration of Divination springs is increased.}}
+** Shared Knowledge: {{Interface tooltip|Divine locations will grant you 125% experience but yield no items.}}
+** Stored Power: {{Interface tooltip|The benefits from fully completing a Guthixian Cache will be bottled for later use.}}
+** Wisp Herder: {{Interface tooltip|Converting memories has a small chance to spawn an additional wisp.}}
+** Sempiternal Souvenirs: {{Interface tooltip|Pickpocketing now has a chance to yield Memory Shards{{sic}}. Memory shards can be transmuted into Divine{{sic}} energy products.}}
+** Decree of Mortality: {{Interface tooltip|Checking Hunting traps has a chance to yield Memory Shards{{sic}}. Memory shards can be transmuted into Divine{{sic}} energy products.}}
+** Guardian of Life: {{Interface tooltip|Planting seeds has a chance to yield Memory Shards{{sic}}. Memory shards can be transmuted into Divine{{sic}} energy products.}}
+** Abyssal Transit: {{Interface tooltip|Chronicles will contribute twice as much power when empowering a crater.}}
+
+==Prestige==
+* Prestiging will grant you a small amount of Divination experience, and severs the connection between all charged engrams and their echoes.
+* You will be able to charge the engrams again, allowing you to gain experience in Divination for each newly charged engram. All currently active bonuses will remain.
+* {{tselect|Would you like to proceed?}}
+** {{topt|Prestige.}}
+*** {{tcond|If all 12 engrams have been handed in to Orla:}}
+**** {{tcond|If this is the 250th time the player has prestiged:}}{{fact|Does this also display on prestiges past 250?}}
+***** {{RSFont|You have hit the prestige limit. Congratulations! You may continue to prestige, but your level will not increase.}}
+**** {{qact|All plinths are emptied. The selection is unlocked. A Guthixian butterfly spawns. The player receives 40,512 Divination experience.}}
+**** {{RSFont|A Guthixian butterfly blossoms into existence!|colour=#0d0}}
+*** {{tcond|If fewer than 12 engrams have been handed in to Orla:}}
+**** You still need to charge [1-12] engrams and hand them in to Orla before you can prestige.  <!-- still uses 'engrams' when only 1 more is needed -->
+** {{topt|Cancel.}}
+*** {{tact|end}}
+
+==Unlock-Selection==
+===Without 1000 memory strands===
+* {{RSFont|"You do not have enough memory strands in your currency pouch to unlock your reward selection. You need [number] more{{sic|".}}|colour=#eb2f2f}}
+* {{tact|popup}}
+** {{popup|"You do not have enough<br>memory strands in your<br>currency pouch to unlock<br>your reward selection. You<br>need [number] more{{sic|".}}|warning=yes}}
+===With 1000 memory strands===
+* {{tcond|If the selection is not currently locked:}}
+** {{RSFont|You feel you shouldn't be using this right now.}}
+* {{tcond|If the selection is currently locked:}}
+** {{tselect|Unlock currently selected rewards for 1000 Memory Strands?}}
+*** {{topt|Yes.}}
+**** {{transcript missing}}
+*** {{topt|No.}}
+**** {{tact|end}}

@@ -1,0 +1,54 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 0 of 38 rows are blocked.
+#
+# 38 source rows -> 38 placed rows over 3 distinct ids (0 duplicate id+tile, 0 refused).
+15814	3478	9451	0	0	Dung kalphite	kalphitehive
+15814	3478	9458	0	0	Dung kalphite	kalphitehive
+15814	3479	9454	0	0	Dung kalphite	kalphitehive
+15814	3481	9442	0	0	Dung kalphite	kalphitehive
+15814	3481	9448	0	0	Dung kalphite	kalphitehive
+15814	3482	9456	0	0	Dung kalphite	kalphitehive
+15814	3482	9460	0	0	Dung kalphite	kalphitehive
+15814	3483	9445	0	0	Dung kalphite	kalphitehive
+15814	3483	9451	0	0	Dung kalphite	kalphitehive
+15814	3486	9448	0	0	Dung kalphite	kalphitehive
+15814	3486	9451	0	0	Dung kalphite	kalphitehive
+15814	3486	9458	0	0	Dung kalphite	kalphitehive
+15814	3487	9454	0	0	Dung kalphite	kalphitehive
+15814	3488	9444	0	0	Dung kalphite	kalphitehive
+15814	3489	9457	0	0	Dung kalphite	kalphitehive
+15814	3489	9461	0	0	Dung kalphite	kalphitehive
+15814	3491	9443	0	0	Dung kalphite	kalphitehive
+15814	3492	9457	0	0	Dung kalphite	kalphitehive
+15814	3493	9448	0	0	Dung kalphite	kalphitehive
+15814	3494	9442	0	0	Dung kalphite	kalphitehive
+15814	3495	9453	0	0	Dung kalphite	kalphitehive
+15814	3495	9461	0	0	Dung kalphite	kalphitehive
+15814	3496	9445	0	0	Dung kalphite	kalphitehive
+15814	3496	9458	0	0	Dung kalphite	kalphitehive
+15814	3497	9450	0	0	Dung kalphite	kalphitehive
+15814	3499	9452	0	0	Dung kalphite	kalphitehive
+15814	3500	9444	0	0	Dung kalphite	kalphitehive
+15814	3501	9450	0	0	Dung kalphite	kalphitehive
+15814	3502	9455	0	0	Dung kalphite	kalphitehive
+15814	3503	9446	0	0	Dung kalphite	kalphitehive
+1155	3545	9507	0	5	Kalphite Guardian	kalphitehive
+1155	3556	9503	0	5	Kalphite Guardian	kalphitehive
+1154	3545	9495	0	5	Kalphite Soldier	kalphitehive
+1154	3546	9503	0	5	Kalphite Soldier	kalphitehive
+1154	3551	9497	0	5	Kalphite Soldier	kalphitehive
+1154	3554	9509	0	5	Kalphite Soldier	kalphitehive
+1154	3557	9494	0	5	Kalphite Soldier	kalphitehive
+1154	3557	9499	0	5	Kalphite Soldier	kalphitehive

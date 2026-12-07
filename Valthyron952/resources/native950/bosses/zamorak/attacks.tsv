@@ -1,0 +1,127 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Magic auto-attack	23762	MAGIC	-	0	1819	0.5	ROLL	LANDING	2	5	auto:1	-	-	Zamorak, Lord of Chaos	infobox	37188711	max_magic = 1819; speed = 5	APX-zamorak-1
+Ranged auto-attack	23762	RANGED	-	0	1819	0.5	ROLL	LANDING	2	5	auto:1	-	-	Zamorak, Lord of Chaos	infobox	37188711	max_ranged = 1819; speed = 5	APX-zamorak-1
+Flames of Zamorak impact	23762	MELEE	-	0	3000	0.5	ROLL	LANDING	2	0	-	-	-	The Zamorakian Undercity/Strategies	Flames of Zamorak	37163315	dealing two hits of melee damage, with the first hit dealing significantly more damage than the second	APX-zamorak-2
+Flames of Zamorak wings	23762	MELEE	-	0	1500	0.5	ROLL	LANDING	3	0	-	-	-	The Zamorakian Undercity/Strategies	Flames of Zamorak	37163315	dealing two hits of melee damage, with the first hit dealing significantly more damage than the second	APX-zamorak-2
+Flames of Zamorak eruption	23762	TYPELESS	SOFT	500	500	0	ALWAYS	LANDING	0	0	-	-	-	Flames of Zamorak (status)	effects; cache struct 524 (tactics): explode for 500 damage per stack held	36991191	once it fills, the player is dealt damage	-
+Decimate	23762	TYPELESS	SOFT	0	11000	0	ALWAYS	LANDING	0	0	-	-	-	Zamorak, Lord of Chaos	infobox max_spec (assigned to a fully charged Decimate)	37188711	max_spec = 11000	APX-zamorak-3
+Infernal Tomb wrong symbol	23762	TYPELESS	SOFT	10000	10000	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Infernal Tomb	37163315	If the wrong rune is touched, massive soft typeless damage is inflicted to all members of the group.	APX-zamorak-4
+Adrenaline Cage barrage	23762	MAGIC	-	0	1500	0.5	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Adrenaline Cage	37163315	If standing in the circle, the hits only deal magic damage.	APX-zamorak-5
+Adrenaline Cage escape	23762	TYPELESS	SOFT	1500	1500	0	ALWAYS	LANDING	0	0	-	-	adrenaline:-100	The Zamorakian Undercity/Strategies	Adrenaline Cage	37163315	they'll take soft typeless damage, have their adrenaline drained by 10%	APX-zamorak-5
+Rune of Destruction marking	23762	TYPELESS	SOFT	800	1000	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Rune of Destruction	37163315	Standing in the red areas of the rune or outside of it will cause the player to take soft typeless damage.	APX-zamorak-6
+Rune of Destruction sludge	23762	TYPELESS	SOFT	1000	1200	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Rune of Destruction	37163315	Black sludge will run clockwise or counterclockwise, applying stuns to any caught in it.	APX-zamorak-6
+Chaos trap	23762	MAGIC	-	0	1500	0.5	ALWAYS	LANDING	0	0	-	-	stun:3	The Zamorakian Undercity/Strategies	Pads (Chaos Traps)	37163315	traps across the arena that will deal magic damage and stun if a target walks over them	APX-zamorak-7
+Choking	23762	TYPELESS	SOFT	300	330	0	ALWAYS	LANDING	0	5	-	-	-	Choking	effects	36476161	Damage is taken every 5 ticks; Minimum base damage is 300; Maximum damage is 110% of minimum damage	-
+Last stand slam	23762	MELEE	-	0	3000	0.5	ROLL	LANDING	2	0	-	-	-	Zamorak, Lord of Chaos	cache struct 3708 (tactics)	37188711	1 attack Melee	APX-zamorak-8
+World-ending blast	23762	TYPELESS	HARD	0	100000	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	The first blast deals damage equal to the charge on the red bar (charge-up) and is inflicted as hard typeless damage	-
+Wrong rune discharge	23762	TYPELESS	SOFT	20000	20000	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	If the wrong rune is depleted, the rune will discharge a large amount of energy, dealing massive damage across the entire arena.	APX-zamorak-9
+const:lpBase	23762	TYPELESS	SOFT	300000	300000	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	phase_one_LP	36749778	math.min(300000+750*enrage, 1600000)	-
+const:lpPerEnrage	23762	TYPELESS	SOFT	750	750	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	phase_one_LP	36749778	math.min(300000+750*enrage, 1600000)	-
+const:lpCapPerPlayer	23762	TYPELESS	SOFT	1600000	1600000	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	phase_one_LP	36749778	math.min(300000+750*enrage, 1600000)	-
+const:phase2Percent	23762	TYPELESS	SOFT	84	84	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	phase_two_LP	36749778	phase_one_LP * 0.84	-
+const:phase3Percent	23762	TYPELESS	SOFT	68	68	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	phase_three_LP	36749778	phase_one_LP * 0.68	-
+const:phase4Percent	23762	TYPELESS	SOFT	52	52	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	phase_four_LP	36749778	phase_one_LP * 0.52	-
+const:phase5Percent	23762	TYPELESS	SOFT	36	36	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	phase_five_LP	36749778	phase_one_LP * 0.36	-
+const:phase6Percent	23762	TYPELESS	SOFT	20	20	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	phase_six_LP	36749778	phase_one_LP * 0.2	-
+const:greyBase	23762	TYPELESS	SOFT	75000	75000	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	grey_LP	36749778	teamsize*(75000+math.min(enrage,750)*100)	-
+const:greyPerEnrage	23762	TYPELESS	SOFT	100	100	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	grey_LP	36749778	teamsize*(75000+math.min(enrage,750)*100)	-
+const:greyEnrageCap	23762	TYPELESS	SOFT	750	750	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	grey_LP	36749778	teamsize*(75000+math.min(enrage,750)*100)	-
+const:witchBase	23762	TYPELESS	SOFT	33000	33000	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	witch_LP	36749778	math.floor(33000+enrage*13.2)	-
+const:witchPerEnrageTenths	23762	TYPELESS	SOFT	132	132	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	witch_LP	36749778	math.floor(33000+enrage*13.2)	-
+const:demonBase	23762	TYPELESS	SOFT	15000	15000	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	demon_LP	36749778	math.min(math.floor(15000+37.5*enrage),70000)	-
+const:demonPerEnrageTenths	23762	TYPELESS	SOFT	375	375	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	demon_LP	36749778	math.min(math.floor(15000+37.5*enrage),70000)	-
+const:demonCap	23762	TYPELESS	SOFT	70000	70000	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	demon_LP	36749778	math.min(math.floor(15000+37.5*enrage),70000)	-
+const:phase7Unit	23762	TYPELESS	SOFT	1000	1000	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	phase_seven_LP	36749778	math.floor(1000*teamsize*(100+(math.min(enrage,1000)-100)/6))	-
+const:phase7Base	23762	TYPELESS	SOFT	100	100	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	phase_seven_LP	36749778	math.floor(1000*teamsize*(100+(math.min(enrage,1000)-100)/6))	-
+const:phase7EnrageCap	23762	TYPELESS	SOFT	1000	1000	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	phase_seven_LP	36749778	math.floor(1000*teamsize*(100+(math.min(enrage,1000)-100)/6))	-
+const:phase7Divisor	23762	TYPELESS	SOFT	6	6	0	ALWAYS	LANDING	0	0	-	-	-	Module:Zamorak LP	phase_seven_LP	36749778	math.floor(1000*teamsize*(100+(math.min(enrage,1000)-100)/6))	-
+const:storyLp	23762	TYPELESS	SOFT	150000	150000	0	ALWAYS	LANDING	0	0	-	-	-	Zamorak, Lord of Chaos	infobox	37188711	lifepoints2 = 150000	-
+const:storyDamagePercent	23762	TYPELESS	SOFT	10	10	0	ALWAYS	LANDING	0	0	-	-	-	Story mode	The Zamorakian Undercity	37069238	In story mode, Zamorak and other monsters deal 90% less damage.	-
+const:channellerLp	23762	TYPELESS	SOFT	7500	7500	0	ALWAYS	LANDING	0	0	-	-	-	Chaos witch channeler	intro	37141364	In solo encounters, they have 7,500 life points. In group encounters, they gain another 7,500 life points per player in the group.	-
+const:autoRangeTiles	23762	TYPELESS	SOFT	15	15	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Auto-attack	37163315	These will hit all players in a 15-tile range from him.	-
+const:autoSpeed	23762	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Zamorak, Lord of Chaos	infobox	37188711	speed = 5	-
+const:autoSpeedShield	23762	TYPELESS	SOFT	4	4	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Secondary Health Bar	37163315	Zamorak has increased auto-attack speed whilst the red or grey secondary health bar is active.	APX-zamorak-10
+const:redFirstSpecialPhase1	23762	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Special attack timing	37163315	On phase 1, he will perform his first special attack after 5 auto-attacks.	-
+const:redBetweenSpecials	23762	TYPELESS	SOFT	10	10	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Special attack timing	37163315	he will perform 10 auto-attacks between each special attack.	-
+const:greenFirstSpecial	23762	TYPELESS	SOFT	1	1	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Special attack timing	37163315	He will perform his first special attack 1 auto-attack after his green health bar became active.	-
+const:greenBetweenSpecials	23762	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Special attack timing	37163315	he will perform 5 auto-attacks between each special attack.	-
+const:shieldDamageCap	23762	TYPELESS	SOFT	32500	32500	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Secondary Health Bar	37163315	The damage cap players can inflict to the secondary health bar is increased to 32,500	-
+const:greyHealPermille	23762	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Secondary Health Bar	37163315	will rapidly heal for small amounts of health every tick, slowly increasing over time	APX-zamorak-11
+const:greyHealGrowthTenthPermille	23762	TYPELESS	SOFT	1	1	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Secondary Health Bar	37163315	will rapidly heal for small amounts of health every tick, slowly increasing over time	APX-zamorak-11
+const:padChargeTicks	23762	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	the team must uncorrupt a rune by standing on its respective pad and charge it	APX-zamorak-12
+const:padPauseTicks	23762	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	When a pad is fully charged, Zamorak will stop attacking for a while	APX-zamorak-12
+const:twinshotPercent	23762	TYPELESS	SOFT	10	10	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	Twinshot: Zamorak's attacks deal a second hit at 10% total damage of the original hit, per stack.	-
+const:smitePercent	23762	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	Smite: If Zamorak's targets are hit below 5% of their Constitution level (times 100), per stack, they'll be executed instantly.	-
+const:disintegratePercent	23762	TYPELESS	SOFT	7	7	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	Disintegrate: Zamorak's attacks will push 7% of damage through any shielding effects, per stack.	-
+const:covenHeal	23762	TYPELESS	SOFT	1000	1000	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	The Lifeweaver will continually heal Zamorak for 1,000 health every few ticks	-
+const:covenHealTicks	23762	TYPELESS	SOFT	4	4	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	The Lifeweaver will continually heal Zamorak for 1,000 health every few ticks	APX-zamorak-13
+const:protectorPercent	23762	TYPELESS	SOFT	25	25	0	ALWAYS	LANDING	0	0	-	-	-	Protector	intro	37141370	reduces incoming damage to him by 25% for each Protector alive	-
+const:afflictionPercent	23762	TYPELESS	SOFT	10	10	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	Affliction: When Zamorak's targets heal, the amount will be reduced by 10% per stack.	-
+const:animaFlowPercent	23762	TYPELESS	SOFT	20	20	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	generate additional adrenaline equal to 20% of the original adrenaline gain	-
+const:hastePercent	23762	TYPELESS	SOFT	8	8	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	Haste: Your ability cooldowns are reduced by 8% of their original cooldown per stack.	-
+const:innerChaosPercent	23762	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Inner Chaos	effects	36201920	+5% damage dealt	-
+const:innerChaosRadius	23762	TYPELESS	SOFT	6	6	0	ALWAYS	LANDING	0	0	-	-	-	Inner Chaos	trigger	36201920	13x13 area centred on the Hexed Rune	-
+const:triumphPercent	23762	TYPELESS	SOFT	20	20	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	increasing the damage it deals by 20% extra damage, and heals you 8% of your missing life points per stack	-
+const:swordPercent	23762	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	dealing and taking 5% less damage when standing near it	-
+const:swordTicks	23762	TYPELESS	SOFT	50	50	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	Lasts 30 seconds and has a 60 second cooldown.	-
+const:swordCooldownTicks	23762	TYPELESS	SOFT	100	100	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	Lasts 30 seconds and has a 60 second cooldown.	-
+const:swordRadius	23762	TYPELESS	SOFT	6	6	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	when standing near it	APX-zamorak-14
+const:balancePercent	23762	TYPELESS	SOFT	6	6	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	While below 60% of your maximum life points, outgoing damage is increased by 6% per stack.	-
+const:balanceThreshold	23762	TYPELESS	SOFT	60	60	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	While below 60% of your maximum life points, outgoing damage is increased by 6% per stack.	-
+const:trapCount	23762	TYPELESS	SOFT	12	12	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Pads	37163315	Traps will spawn around the arena and on all runes each time a rune is activated.	APX-zamorak-7
+const:shroudedPercent	23762	TYPELESS	SOFT	1	1	0	ALWAYS	LANDING	0	0	-	-	-	Shrouded in flames	effects	36991192	-1% damage taken per stack	-
+const:flamesEruptionTicks	23762	TYPELESS	SOFT	17	17	0	ALWAYS	LANDING	0	0	-	-	-	Flames of Zamorak (status)	duration	36991191	10 seconds	-
+const:flamesPiercePercent	23762	TYPELESS	SOFT	1	1	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Flames of Zamorak	37163315	The damage from this attack will pierce through defensive and shielding effects by 1% for each stack held.	-
+const:flamesInfernusPiercePercent	23762	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Flames of Zamorak	37163315	the damage piercing effect will increase to 3% per stack	-
+const:flamesFalloffPercentPerTile	23762	TYPELESS	SOFT	10	10	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Flames of Zamorak	37163315	Both melee hits will deal more damage if players are closer to him when he performs this attack.	APX-zamorak-2
+const:tombDelayTicks	23762	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Zamorak, Lord of Chaos	cache struct 3439 (tactics)	37188711	Step into the dark... meet your death.	APX-zamorak-4
+const:decimateFullTicks	23762	TYPELESS	SOFT	30	30	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Decimate & Chaos Blast	37163315	Zamorak will curl and charge up an attack.	APX-zamorak-3
+const:decimateDamagePerPlayer	23762	TYPELESS	SOFT	10000	10000	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Decimate & Chaos Blast	37163315	After enough stuns are used, a secondary damage requirement will be required in order to force Zamorak to launch the attack early.	APX-zamorak-3
+const:decimatePiercePercent	23762	TYPELESS	SOFT	40	40	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Decimate & Chaos Blast	37163315	40% of the damage from this attack will be pushed through defensive and shielding effects	-
+const:cagePrayerTicks	23762	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Adrenaline Cage	37163315	Zamorak will drop the overhead prayers of all players for 3 seconds	-
+const:cageHits	23762	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Adrenaline Cage	37163315	suffer a halved adrenaline gain debuff for each hit taken	APX-zamorak-5
+const:cageIntervalTicks	23762	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Adrenaline Cage	37163315	the targeted player will be subjected to additional attacks	APX-zamorak-5
+const:cageBarrage1Ticks	23762	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Adrenaline Cage	37163315	the targeted player will be subjected to additional attacks	APX-zamorak-5
+const:cageBarrage2Ticks	23762	TYPELESS	SOFT	6	6	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Adrenaline Cage	37163315	the targeted player will be subjected to additional attacks	APX-zamorak-5
+const:cageBarrage3Ticks	23762	TYPELESS	SOFT	8	8	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Adrenaline Cage	37163315	the targeted player will be subjected to additional attacks	APX-zamorak-5
+const:cageRadius	23762	TYPELESS	SOFT	1	1	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Adrenaline Cage	37163315	as indicated with a yellow circle around them	APX-zamorak-5
+const:rodTicks	23762	TYPELESS	SOFT	24	24	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Rune of Destruction	37163315	Zamorak will lay a massive red rune around him	APX-zamorak-6
+const:rodInner	23762	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Rune of Destruction	37163315	with a gap between two circles	APX-zamorak-6
+const:rodOuter	23762	TYPELESS	SOFT	7	7	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Rune of Destruction	37163315	with a gap between two circles	APX-zamorak-6
+const:rodSludgeStunTicks	23762	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Rune of Destruction	37163315	applying stuns to any caught in it	APX-zamorak-6
+const:chokingIntervalTicks	23762	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Choking	effects	36476161	Damage is taken every 5 ticks	-
+const:chokingMinimum	23762	TYPELESS	SOFT	300	300	0	ALWAYS	LANDING	0	0	-	-	-	Choking	effects	36476161	Minimum base damage is 300	-
+const:chokingPerStack	23762	TYPELESS	SOFT	45	45	0	ALWAYS	LANDING	0	0	-	-	-	Choking	effects	36476161	Minimum damage increases by 45 per stack	-
+const:chokingMaxPercent	23762	TYPELESS	SOFT	110	110	0	ALWAYS	LANDING	0	0	-	-	-	Choking	effects	36476161	Maximum damage is 110% of minimum damage	-
+const:chokingMaxStacks	23762	TYPELESS	SOFT	20	20	0	ALWAYS	LANDING	0	0	-	-	-	Choking	trigger	36476161	(maximum of 20 stacks)	-
+const:chokingModifierPercent	23762	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Choking	effects	36476161	Decreased damage dealt per stack while on Infernus	APX-zamorak-15
+const:demonEscapeMultiplier	23762	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Zamorak, Lord of Chaos	cache struct 3439 (tactics)	37188711	will double their lifepoints	-
+const:demonGrowthPercent	23762	TYPELESS	SOFT	10	10	0	ALWAYS	LANDING	0	0	-	-	-	Zamorak, Lord of Chaos	cache struct 3439 (tactics)	37188711	Each consequtive hit will make the demons stronger.	APX-zamorak-16
+const:phase7ChargeCap	23762	TYPELESS	SOFT	100000	100000	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	capped at 100,000	-
+const:phase7ChargePerTick	23762	TYPELESS	SOFT	500	500	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	Zamorak will slowly charge up	APX-zamorak-17
+const:phase7InterruptTicks	23762	TYPELESS	SOFT	10	10	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Enrage	37163315	On phase 7, Zamorak's red bomb charging is interrupted for 5 ticks instead of 10 ticks	-
+const:phase7InterruptTicksHigh	23762	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Enrage	37163315	On phase 7, Zamorak's red bomb charging is interrupted for 5 ticks instead of 10 ticks	-
+const:phase7StumbleTicks	23762	TYPELESS	SOFT	33	33	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	the player has a 20 second time frame to damage him	-
+const:phase7RecoverTicks	23762	TYPELESS	SOFT	8	8	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	Five seconds after this message appears, Zamorak will recover	-
+const:phase7RuneSolo	23762	TYPELESS	SOFT	12500	12500	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	Runes will have 12,500 health in solo encounters, or 25,000 in group encounters.	-
+const:phase7RuneGroup	23762	TYPELESS	SOFT	25000	25000	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	Runes will have 12,500 health in solo encounters, or 25,000 in group encounters.	-
+const:phase7RuneReviveStep	23762	TYPELESS	SOFT	2500	2500	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	The runes' health increase each time it is disrupted.	APX-zamorak-17
+const:phase7RuneReviveCap	23762	TYPELESS	SOFT	30000	30000	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Enrage	37163315	On phase 7, the life points the runes revive with are capped at 30000.	-
+const:phase7SmallBlastMinPercent	23762	TYPELESS	SOFT	25	25	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	followed by four blasts that deal 25-50% of the first blast's damage as soft typeless	-
+const:phase7SmallBlastMaxPercent	23762	TYPELESS	SOFT	50	50	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	followed by four blasts that deal 25-50% of the first blast's damage as soft typeless	-
+const:phase7SmallBlasts	23762	TYPELESS	SOFT	4	4	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	followed by four blasts	-
+const:phase7MagicAttacks	23762	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	Zamorak will launch two magic attacks after the demon spawns	-
+const:phase7SoloRunes	23762	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Phase 7	37163315	with the exception of solo runs, where they must still disable two runes	-
+const:enrageDamagePercentPer100	23762	TYPELESS	SOFT	10	10	0	ALWAYS	LANDING	0	0	-	-	-	Zamorak, Lord of Chaos	cache tactics structs	37188711	Damage from this attack is scaled with Enrage %.	APX-zamorak-18
+const:enragePhase7	23762	TYPELESS	SOFT	100	100	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Enrage	37163315	Phase 7 will be encountered.	-
+const:enrageTombAllPads	23762	TYPELESS	SOFT	500	500	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Enrage	37163315	During the Infernal Tomb attack, all players must be on their pad at the same time to exit Infernus.	-
+const:enrageDemonWalk	23762	TYPELESS	SOFT	500	500	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Enrage	37163315	During the Infernal Tomb attack, Chaos Demons move at walk speed towards the portal.	-
+const:enrageDemonRun	23762	TYPELESS	SOFT	750	750	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Enrage	37163315	During the Infernal Tomb attack, Chaos Demons run towards the portal.	-
+const:enrageGreyHarder	23762	TYPELESS	SOFT	900	900	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Enrage	37163315	During Channelers, the grey health bar will become increasingly harder to deplete, eventually making it impossible.	-
+const:enragePhase7Retain	23762	TYPELESS	SOFT	1000	1000	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Enrage	37163315	On phase 7, Zamorak retains the charge damage from the previous cycle(s).	-
+const:enrageCageDevotion	23762	TYPELESS	SOFT	1500	1500	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Enrage	37163315	any players within the circle will have their Devotion deactivated.	-
+const:enrageInterruptShort	23762	TYPELESS	SOFT	1600	1600	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Enrage	37163315	red bomb charging is interrupted for 5 ticks instead of 10 ticks	-
+const:enrageRuneReviveCap	23762	TYPELESS	SOFT	3500	3500	0	ALWAYS	LANDING	0	0	-	-	-	The Zamorakian Undercity/Strategies	Enrage	37163315	the life points the runes revive with are capped at 30000.	-
+const:enrageSelectableMax	23762	TYPELESS	SOFT	4000	4000	0	ALWAYS	LANDING	0	0	-	-	-	Zamorak, Lord of Chaos	intro	37188711	Players may select any enrage level up to 4,000%.	-
+const:enrageCap	23762	TYPELESS	SOFT	60000	60000	0	ALWAYS	LANDING	0	0	-	-	-	Zamorak, Lord of Chaos	intro	37188711	reaches a maximum cap of 60,000%	-
+const:enrageStep	23762	TYPELESS	SOFT	100	100	0	ALWAYS	LANDING	0	0	-	-	-	Zamorak, Lord of Chaos	intro	37188711	increases the highest selectable level by 100%	-

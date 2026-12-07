@@ -1,0 +1,431 @@
+SERVER 23 0x1401426d0
+1401426d0  mov      qword ptr [rsp + 8], rbx
+1401426d5  push     rdi
+1401426d6  sub      rsp, 0x20
+1401426da  mov      rbx, qword ptr [rcx + 8]
+1401426de  mov      rdi, rcx
+1401426e1  lea      rcx, [rbx + 0x19fd8]
+1401426e8  call     0x14002e6e0
+1401426ed  lea      rcx, [rbx + 0x36080]
+1401426f4  call     0x14002e6e0
+1401426f9  lea      rcx, [rbx + 0x52128]
+140142700  mov      dword ptr [rbx + 0x535c0], 0xffffffff
+14014270a  call     0x14002e800
+14014270f  mov      rax, qword ptr [rdi + 8]
+140142713  mov      rbx, qword ptr [rsp + 0x30]
+140142718  mov      rdx, qword ptr [rax + 0x19998]
+14014271f  add      dword ptr [rdx + 0x30], 0x41
+140142723  mov      rax, qword ptr [rdi + 8]
+140142727  mov      rcx, qword ptr [rax + 0x199a0]
+14014272e  lea      rax, [rip + 0xb2eb9b]
+140142735  mov      word ptr [rcx + 0x14], 1
+14014273b  add      rsp, 0x20
+14014273f  pop      rdi
+140142740  ret      
+SERVER 72 0x14010a1d0
+14010a1d0  push     rbx
+14010a1d2  sub      rsp, 0x20
+14010a1d6  mov      rbx, rcx
+14010a1d9  mov      rcx, qword ptr [rcx + 8]
+14010a1dd  mov      rax, qword ptr [rcx + 0x18d68]
+14010a1e4  mov      rcx, qword ptr [rcx + 0x19898]
+14010a1eb  mov      rdx, qword ptr [rax + 0x240]
+14010a1f2  movzx    edx, byte ptr [rdx + 0xd8]
+14010a1f9  call     0x14011ada0
+14010a1fe  mov      rax, qword ptr [rbx + 8]
+14010a202  mov      rcx, qword ptr [rax + 0x198c8]
+14010a209  lea      rax, [rip + 0xb670c0]
+14010a210  inc      dword ptr [rcx + 0x10]
+14010a213  mov      byte ptr [rcx + 0x14], 1
+14010a217  add      rsp, 0x20
+14010a21b  pop      rbx
+14010a21c  ret      
+SERVER 76 0x14010ab80
+14010ab80  sub      rsp, 0x28
+14010ab84  mov      rax, qword ptr [rcx + 8]
+14010ab88  mov      rcx, qword ptr [rax + 0x19a30]
+14010ab8f  test     rcx, rcx
+14010ab92  je       0x14010ab9e
+14010ab94  mov      edx, 8
+14010ab99  call     0x1403e9820
+14010ab9e  lea      rax, [rip + 0xb6672b]
+14010aba5  add      rsp, 0x28
+14010aba9  ret      
+SERVER 93 0x140108320
+140108320  mov      rax, qword ptr [rcx + 8]
+140108324  mov      rdx, qword ptr [rax + 0x19970]
+14010832b  mov      dword ptr [rdx + 0x10], 1
+140108332  mov      rax, qword ptr [rcx + 8]
+140108336  mov      rdx, qword ptr [rax + 0x19998]
+14010833d  mov      rax, qword ptr [rdx + 0xe8]
+140108344  mov      ecx, dword ptr [rax + 0x10]
+140108347  lea      rax, [rip + 0xb68f82]
+14010834e  mov      dword ptr [rdx + 0xf0], ecx
+140108354  ret      
+SERVER 106 0x140109e00
+140109e00  push     rbx
+140109e02  sub      rsp, 0x20
+140109e06  mov      rbx, rcx
+140109e09  mov      rcx, qword ptr [rcx + 8]
+140109e0d  mov      rcx, qword ptr [rcx + 0x19898]
+140109e14  call     0x14011af20
+140109e19  test     al, al
+140109e1b  je       0x140109e3c
+140109e1d  mov      rax, qword ptr [rbx + 8]
+140109e21  mov      rcx, qword ptr [rax + 0x198c8]
+140109e28  lea      rax, [rip + 0xb674a1]
+140109e2f  inc      dword ptr [rcx + 0x10]
+140109e32  mov      byte ptr [rcx + 0x14], 1
+140109e36  add      rsp, 0x20
+140109e3a  pop      rbx
+140109e3b  ret      
+SERVER 108 0x140141570
+140141570  sub      rsp, 0x28
+140141574  mov      rcx, qword ptr [rcx + 8]
+140141578  mov      rcx, qword ptr [rcx + 0x19920]
+14014157f  call     0x14010e570
+140141584  lea      rax, [rip + 0xb2fd45]
+14014158b  add      rsp, 0x28
+14014158f  ret      
+SERVER 112 0x1401415c0
+1401415c0  sub      rsp, 0x28
+1401415c4  mov      rax, qword ptr [rcx + 8]
+1401415c8  mov      rdx, qword ptr [rax + 0x19920]
+1401415cf  mov      rcx, qword ptr [rdx + 0x77b0]
+1401415d6  mov      qword ptr [rdx + 0x77b0], 0
+1401415e1  test     rcx, rcx
+1401415e4  je       0x1401415f0
+1401415e6  mov      rax, qword ptr [rcx]
+1401415e9  mov      edx, 1
+1401415ee  call     qword ptr [rax]
+1401415f0  lea      rax, [rip + 0xb2fcd9]
+1401415f7  add      rsp, 0x28
+1401415fb  ret      
+SERVER 113 0x14010aea0
+14010aea0  mov      qword ptr [rsp + 8], rbx
+14010aea5  mov      qword ptr [rsp + 0x10], rbp
+14010aeaa  mov      qword ptr [rsp + 0x18], rsi
+14010aeaf  push     rdi
+14010aeb0  sub      rsp, 0xa0
+14010aeb7  mov      rax, qword ptr [rcx + 8]
+14010aebb  xor      edi, edi
+14010aebd  mov      rbp, rcx
+14010aec0  mov      esi, edi
+14010aec2  lea      rcx, [rsp + 0x20]
+14010aec7  mov      rbx, qword ptr [rax + 0x19950]
+14010aece  lea      rax, [rip + 0xa5377b]
+14010aed5  mov      qword ptr [rsp + 0x20], rax
+14010aeda  mov      qword ptr [rsp + 0x58], rcx
+14010aedf  mov      r8, qword ptr [rbx + 0x4038]
+14010aee6  mov      rax, qword ptr [rbx + 0x4040]
+14010aeed  sub      rax, r8
+14010aef0  sar      rax, 2
+14010aef4  test     rax, rax
+14010aef7  je       0x14010af52
+14010aef9  mov      edx, edi
+14010aefb  nop      dword ptr [rax + rax]
+14010af00  movsxd   rdx, dword ptr [r8 + rdx*4]
+14010af04  mov      rax, qword ptr [rbx + 0x10]
+14010af08  mov      rdx, qword ptr [rax + rdx*8]
+14010af0c  test     rdx, rdx
+14010af0f  je       0x14010af2f
+14010af11  add      rdx, 0x30
+14010af15  cmp      qword ptr [rdx + 8], rdi
+14010af19  je       0x14010af2f
+14010af1b  test     rcx, rcx
+14010af1e  je       0x14010b009
+14010af24  mov      rax, qword ptr [rcx]
+14010af27  call     qword ptr [rax + 0x10]
+14010af2a  mov      rcx, qword ptr [rsp + 0x58]
+14010af2f  mov      r8, qword ptr [rbx + 0x4038]
+14010af36  inc      esi
+14010af38  mov      rax, qword ptr [rbx + 0x4040]
+14010af3f  sub      rax, r8
+14010af42  mov      edx, esi
+14010af44  sar      rax, 2
+14010af48  cmp      rdx, rax
+14010af4b  jb       0x14010af00
+14010af4d  test     rcx, rcx
+14010af50  je       0x14010af68
+14010af52  mov      rax, qword ptr [rcx]
+14010af55  lea      rdx, [rsp + 0x20]
+14010af5a  cmp      rcx, rdx
+14010af5d  setne    dl
+14010af60  call     qword ptr [rax + 0x20]
+14010af63  mov      qword ptr [rsp + 0x58], rdi
+14010af68  mov      rax, qword ptr [rbp + 8]
+14010af6c  lea      rbx, [rsp + 0x60]
+14010af71  mov      rsi, qword ptr [rax + 0x19930]
+14010af78  lea      rax, [rip + 0xa53671]
+14010af7f  mov      qword ptr [rsp + 0x60], rax
+14010af84  mov      qword ptr [rsp + 0x98], rbx
+14010af8c  cmp      dword ptr [rsi + 0xb0a0], edi
+14010af92  jbe      0x14010afd5
+14010af94  mov      eax, edi
+14010af96  mov      rcx, rsi
+14010af99  mov      edx, dword ptr [rsi + rax*4 + 0xa0a0]
+14010afa0  call     0x1400b76d0
+14010afa5  cmp      qword ptr [rax + 8], 0
+14010afaa  je       0x14010afd0
+14010afac  test     rbx, rbx
+14010afaf  je       0x14010b00f
+14010afb1  mov      r8, qword ptr [rbx]
+14010afb4  mov      rdx, rax
+14010afb7  mov      rcx, rbx
+14010afba  call     qword ptr [r8 + 0x10]
+14010afbe  mov      rbx, qword ptr [rsp + 0x98]
+14010afc6  inc      edi
+14010afc8  cmp      edi, dword ptr [rsi + 0xb0a0]
+14010afce  jb       0x14010af94
+14010afd0  test     rbx, rbx
+14010afd3  je       0x14010afe9
+14010afd5  mov      rax, qword ptr [rbx]
+14010afd8  lea      rcx, [rsp + 0x60]
+14010afdd  cmp      rbx, rcx
+14010afe0  mov      rcx, rbx
+14010afe3  setne    dl
+14010afe6  call     qword ptr [rax + 0x20]
+14010afe9  lea      r11, [rsp + 0xa0]
+14010aff1  mov      rbx, qword ptr [r11 + 0x10]
+14010aff5  lea      rax, [rip + 0xb662d4]
+14010affc  mov      rbp, qword ptr [r11 + 0x18]
+14010b000  mov      rsi, qword ptr [r11 + 0x20]
+14010b004  mov      rsp, r11
+14010b007  pop      rdi
+14010b008  ret      
+SERVER 124 0x140105e00
+140105e00  sub      rsp, 0x28
+140105e04  mov      rax, qword ptr [rcx + 8]
+140105e08  mov      rcx, qword ptr [rax + 0x19900]
+140105e0f  mov      edx, dword ptr [rcx + 0xc0]
+140105e15  cmp      edx, -1
+140105e18  je       0x140105e22
+140105e1a  mov      r8b, 0x27
+140105e1d  call     0x1401a25b0
+140105e22  lea      rax, [rip + 0xb6b4a7]
+140105e29  add      rsp, 0x28
+140105e2d  ret      
+SERVER 131 0x140142ee0
+140142ee0  push     rbx
+140142ee2  sub      rsp, 0x20
+140142ee6  mov      rax, qword ptr [rcx + 8]
+140142eea  mov      rcx, qword ptr [rax + 0x199d0]
+140142ef1  movsxd   rax, dword ptr [rcx + 0x70]
+140142ef5  cmp      eax, -1
+140142ef8  jne      0x140142f03
+140142efa  lea      rbx, [rip + 0xd51f7f]
+140142f01  jmp      0x140142f0e
+140142f03  mov      rbx, rax
+140142f06  shl      rbx, 4
+140142f0a  add      rbx, qword ptr [rcx + 0x58]
+140142f0e  mov      rcx, qword ptr [rbx + 8]
+140142f12  test     rcx, rcx
+140142f15  je       0x140142f3a
+140142f17  add      rcx, 0xe83e8
+140142f1e  call     0x1403a9c30
+140142f23  mov      rax, qword ptr [rbx + 8]
+140142f27  cmp      byte ptr [rax + 0xe8428], 0
+140142f2e  je       0x140142f3a
+140142f30  mov      dword ptr [rax + 0xe8430], 0
+140142f3a  lea      rax, [rip + 0xb2e38f]
+140142f41  add      rsp, 0x20
+140142f45  pop      rbx
+140142f46  ret      
+SERVER 136 0x140141630
+140141630  push     rbx
+140141632  sub      rsp, 0x20
+140141636  mov      rax, qword ptr [rcx + 8]
+14014163a  mov      rbx, qword ptr [rax + 0x19920]
+140141641  lea      rcx, [rbx + 0x76c8]
+140141648  mov      rax, qword ptr [rcx]
+14014164b  mov      rdx, qword ptr [rcx + 8]
+14014164f  cmp      rax, rdx
+140141652  je       0x14014168c
+140141654  sub      rdx, rax
+140141657  movabs   rax, 0x6666666666666667
+140141661  imul     rdx
+140141664  sar      rdx, 4
+140141668  mov      rax, rdx
+14014166b  shr      rax, 0x3f
+14014166f  add      rdx, rax
+140141672  mov      eax, dword ptr [rbx + 0x76e0]
+140141678  cmp      rax, rdx
+14014167b  jb       0x14014168c
+14014167d  call     0x1401710c0
+140141682  mov      dword ptr [rbx + 0x76e0], 0
+14014168c  lea      rax, [rip + 0xb2fc3d]
+140141693  add      rsp, 0x20
+140141697  pop      rbx
+140141698  ret      
+SERVER 160 0x14010ae30
+14010ae30  push     rbx
+14010ae32  sub      rsp, 0x20
+14010ae36  mov      rbx, rcx
+14010ae39  mov      rcx, qword ptr [rip + 0xb77850]
+14010ae40  inc      dword ptr [rcx + 0xdbf0]
+14010ae46  call     0x1402fe940
+14010ae4b  mov      rax, qword ptr [rbx + 8]
+14010ae4f  mov      rcx, qword ptr [rax + 0x19918]
+14010ae56  lea      rax, [rip + 0xb66473]
+14010ae5d  mov      byte ptr [rcx + 0x154], 1
+14010ae64  add      rsp, 0x20
+14010ae68  pop      rbx
+14010ae69  ret      
+SERVER 161 0x14010a500
+14010a500  sub      rsp, 0x28
+14010a504  mov      rax, qword ptr [rcx + 8]
+14010a508  mov      rcx, qword ptr [rax + 0x19a30]
+14010a50f  test     rcx, rcx
+14010a512  je       0x14010a523
+14010a514  movss    xmm2, dword ptr [rip + 0xab5938]
+14010a51c  mov      dl, 1
+14010a51e  call     0x1403e8c90
+14010a523  lea      rax, [rip + 0xb66da6]
+14010a52a  add      rsp, 0x28
+14010a52e  ret      
+SERVER 183 0x140105b30
+140105b30  lea      rax, [rip + 0xb6b799]
+140105b37  ret      
+SERVER 202 0x1400fe2b0
+1400fe2b0  mov      qword ptr [rsp + 8], rbx
+1400fe2b5  mov      qword ptr [rsp + 0x10], rsi
+1400fe2ba  push     rdi
+1400fe2bb  sub      rsp, 0x40
+1400fe2bf  mov      rax, qword ptr [rcx]
+1400fe2c2  xor      esi, esi
+1400fe2c4  mov      rdi, rcx
+1400fe2c7  mov      rdx, qword ptr [rax + 0x18d58]
+1400fe2ce  mov      rax, qword ptr [rdx + 0x10]
+1400fe2d2  mov      rbx, qword ptr [rax + 0x230]
+1400fe2d9  test     rbx, rbx
+1400fe2dc  je       0x1400fe310
+1400fe2de  lea      rcx, [rbx + 8]
+1400fe2e2  call     0x140641f60
+1400fe2e7  mov      rax, qword ptr [rbx + 0x78]
+1400fe2eb  mov      qword ptr [rbx + 0x90], rax
+1400fe2f2  mov      qword ptr [rbx + 0x98], rax
+1400fe2f9  mov      rax, qword ptr [rbx + 0xc8]
+1400fe300  mov      qword ptr [rbx + 0xd0], rax
+1400fe307  mov      qword ptr [rbx + 0xa0], rsi
+1400fe30e  mov      dword ptr [rbx], esi
+1400fe310  mov      rax, qword ptr [rdi]
+1400fe313  mov      rbx, qword ptr [rax + 0x19910]
+1400fe31a  mov      rax, qword ptr [rbx + 0x108]
+1400fe321  mov      dword ptr [rbx + 0x10], esi
+1400fe324  mov      dword ptr [rbx + 0x16c], 0xfffffffe
+1400fe32e  mov      dword ptr [rbx + 0x1b8], 0xfffffffe
+1400fe338  mov      rcx, qword ptr [rax + 0x78]
+1400fe33c  mov      dword ptr [rax], esi
+1400fe33e  test     rcx, rcx
+1400fe341  je       0x1400fe34a
+1400fe343  mov      byte ptr [rcx + 0x238], 1
+1400fe34a  mov      rcx, qword ptr [rip + 0xb842a7]
+1400fe351  call     0x1403e9e60
+1400fe356  mov      rcx, qword ptr [rbx + 0x18]
+1400fe35a  mov      edx, 0xa
+1400fe35f  call     0x140026b00
+1400fe364  mov      rcx, qword ptr [rip + 0xb8432d]
+1400fe36b  call     0x1405f5910
+1400fe370  xor      edx, edx
+1400fe372  mov      rcx, rbx
+1400fe375  call     0x140162920
+1400fe37a  mov      rcx, qword ptr [rdi]
+1400fe37d  xor      edx, edx
+1400fe37f  call     0x140026b00
+1400fe384  mov      rcx, qword ptr [rdi]
+1400fe387  mov      rcx, qword ptr [rcx + 0x18d58]
+1400fe38e  call     0x14055de50
+1400fe393  mov      rax, qword ptr [rdi]
+1400fe396  mov      rbx, qword ptr [rax + 0x19900]
+1400fe39d  mov      rdx, qword ptr [rbx + 0x58]
+1400fe3a1  mov      rcx, qword ptr [rbx + 0x50]
+1400fe3a5  call     0x140031590
+1400fe3aa  mov      rax, qword ptr [rbx + 0x50]
+1400fe3ae  mov      qword ptr [rbx + 0x58], rax
+1400fe3b2  mov      rax, qword ptr [rdi]
+1400fe3b5  mov      rcx, qword ptr [rax + 0x19980]
+1400fe3bc  mov      rax, qword ptr [rcx + 8]
+1400fe3c0  mov      rbx, qword ptr [rax + 0x198a0]
+1400fe3c7  lea      rcx, [rbx + 0x18]
+1400fe3cb  call     0x14002af30
+1400fe3d0  mov      eax, dword ptr [rbx + 0x10]
+1400fe3d3  mov      dword ptr [rbx + 0x14], eax
+1400fe3d6  lea      rax, [rbx + 0x140c8]
+1400fe3dd  mov      qword ptr [rbx + 0x140f8], rax
+1400fe3e4  mov      qword ptr [rbx + 0x140f0], rax
+1400fe3eb  mov      rax, qword ptr [rdi]
+1400fe3ee  mov      rcx, qword ptr [rax + 0x18d68]
+1400fe3f5  mov      rax, qword ptr [rcx]
+1400fe3f8  call     qword ptr [rax + 0x18]
+1400fe3fb  mov      rax, qword ptr [rdi]
+1400fe3fe  lea      r8, [rip + 0xa56c63]
+1400fe405  lea      rdx, [rip + 0xa56c5c]
+1400fe40c  lea      rcx, [rsp + 0x20]
+1400fe411  mov      rbx, qword ptr [rax + 0x19910]
+1400fe418  mov      byte ptr [rsp + 0x20], sil
+1400fe41d  mov      byte ptr [rsp + 0x37], 0x17
+1400fe422  call     0x1400326d0
+1400fe427  xor      r9d, r9d
+1400fe42a  lea      r8, [rsp + 0x20]
+1400fe42f  xor      edx, edx
+1400fe431  mov      rcx, rbx
+1400fe434  call     0x14015a8c0
+1400fe439  movzx    eax, byte ptr [rsp + 0x37]
+1400fe43e  shr      al, 7
+1400fe441  test     al, 1
+1400fe443  je       0x1400fe49d
+1400fe445  mov      rdx, qword ptr [rsp + 0x20]
+1400fe44a  test     rdx, rdx
+1400fe44d  je       0x1400fe49d
+1400fe44f  mov      rcx, qword ptr [rip + 0xd8f4d2]
+1400fe456  mov      r9, qword ptr [rcx + 0x108]
+1400fe45d  cmp      qword ptr [rcx + 0x100], r9
+1400fe464  je       0x1400fe46c
+1400fe466  mov      r9, qword ptr [r9 - 8]
+1400fe46a  jmp      0x1400fe473
+1400fe46c  mov      r9, qword ptr [rcx + 0x198]
+1400fe473  mov      rax, qword ptr [r9]
+1400fe476  mov      r10, qword ptr [rax + 0x20]
+1400fe47a  mov      rax, qword ptr [rcx + 0x1a8]
+1400fe481  cmp      qword ptr [rcx + 0x1a0], rax
+1400fe488  je       0x1400fe490
+1400fe48a  mov      r8d, dword ptr [rax - 4]
+1400fe48e  jmp      0x1400fe497
+1400fe490  mov      r8d, dword ptr [rcx + 0x1f8]
+1400fe497  mov      rcx, r9
+1400fe49a  call     r10
+1400fe49d  mov      rax, qword ptr [rdi]
+1400fe4a0  mov      rbx, qword ptr [rsp + 0x50]
+1400fe4a5  mov      rsi, qword ptr [rsp + 0x58]
+1400fe4aa  mov      rcx, qword ptr [rax + 0x18d58]
+1400fe4b1  mov      rax, qword ptr [rcx + 0x10]
+1400fe4b5  mov      byte ptr [rax + 0x2e8], 1
+1400fe4bc  lea      rax, [rip + 0xb72e0d]
+1400fe4c3  add      rsp, 0x40
+1400fe4c7  pop      rdi
+1400fe4c8  ret      
+SERVER 214 0x1401051b0
+1401051b0  push     rbx
+1401051b2  sub      rsp, 0x20
+1401051b6  mov      rax, qword ptr [rcx + 8]
+1401051ba  mov      rbx, rcx
+1401051bd  mov      rcx, qword ptr [rax + 0x199a8]
+1401051c4  test     rcx, rcx
+1401051c7  je       0x140105209
+1401051c9  call     0x1400eac50
+1401051ce  mov      rax, qword ptr [rbx + 8]
+1401051d2  mov      rbx, qword ptr [rax + 0x199a8]
+1401051d9  call     0x1407a7ec8
+1401051de  mov      rcx, rax
+1401051e1  movabs   rax, 0x346dc5d63886594b
+1401051eb  imul     rcx
+1401051ee  sar      rdx, 0xb
+1401051f2  mov      rax, rdx
+1401051f5  shr      rax, 0x3f
+1401051f9  add      rax, 0x7530
+1401051ff  add      rax, rdx
+140105202  mov      qword ptr [rbx + 0x90], rax
+140105209  lea      rax, [rip + 0xb6c0c0]
+140105210  add      rsp, 0x20
+140105214  pop      rbx
+140105215  ret      

@@ -1,0 +1,282 @@
+# Fletching production rows for the 950 cache (fourth pass).
+# display	ticks	animation	gate	extra_tools	output	note
+# display     : item id of the 950 production record (param 2640 == 19).
+# ticks       : wiki ticks per batch; the engine delay is ticks-1.
+# animation   : sequence id, -1 for none. OpenRS2 2721 deleted sequence 24940 (knife + blank item 9138, the old
+#               oak/teak/mahogany carve); those rows use 24943, the same knife-carving frames the cache keeps for logs.
+# gate        : "-" or the record's own param 2641/2646 pair, which the reader re-checks.
+# extra_tools : tools the wiki requires that the record does not store.
+# output      : "-" for the record own reward, or the real item a display-only proxy makes.
+# xp          : optional 8th column - the wiki experience per action where it differs from the record.
+version	1
+45	4	22778	-	-	-	Opal bolt tips x12
+46	4	4470	-	-	-	Pearl bolt tips x6
+48	3	24938	-	-	-	Longbow (unstrung)
+50	3	24938	-	-	-	Shortbow (unstrung)
+52	3	24938	-	-	-	Shaft x15
+53	2	19516	-	-	-	Headless shaft x15
+54	3	24943	-	-	-	Oak shortbow (unstrung)
+56	3	24943	-	-	-	Oak longbow (unstrung)
+58	3	24943	-	-	-	Willow longbow (unstrung)
+60	3	24943	-	-	-	Willow shortbow (unstrung)
+62	3	24943	-	-	-	Maple longbow (unstrung)
+64	3	24943	-	-	-	Maple shortbow (unstrung)
+66	3	24943	-	-	-	Yew longbow (unstrung)
+68	3	24943	-	-	-	Yew shortbow (unstrung)
+70	3	24939	-	-	-	Magic longbow (unstrung)
+72	3	24939	-	-	-	Magic shortbow (unstrung)
+806	1	19516	-	-	-	Bronze dart x10
+807	1	19516	-	-	-	Iron dart x10
+808	1	19516	-	-	-	Steel dart x10
+809	1	19516	-	-	-	Mithril dart x10
+810	1	19516	-	-	-	Adamant dart x10
+811	1	19516	-	-	-	Rune dart x10
+839	2	24952	-	-	-	Longbow
+841	2	24945	-	-	-	Shortbow
+843	2	24946	-	-	-	Oak shortbow
+845	2	24953	-	-	-	Oak longbow
+847	2	24954	-	-	-	Willow longbow
+849	2	24947	-	-	-	Willow shortbow
+851	2	24955	-	-	-	Maple longbow
+853	2	24948	-	-	-	Maple shortbow
+855	2	24956	-	-	-	Yew longbow
+857	2	24949	-	-	-	Yew shortbow
+859	2	24957	-	-	-	Magic longbow
+861	2	24950	-	-	-	Magic shortbow
+877	1	19516	-	-	-	Bronze bolts x10
+879	2	19516	-	-	-	Opal bolts x10
+880	2	19516	-	-	-	Pearl bolts x10
+881	2	19516	-	-	-	Barbed bolts x10
+882	2	19516	-	-	-	Bronze arrow x15
+884	2	19516	-	-	-	Iron arrow x15
+886	2	19516	-	-	-	Steel arrow x15
+888	2	19516	-	-	-	Mithril arrow x15
+890	2	19516	-	-	-	Adamant arrow x15
+892	2	19516	-	-	-	Rune arrow x15
+2861	2	3102	62/44	-	-	Wolf bone arrowheads x4
+2864	2	24938	62/44	-	-	Ogre arrow shaft x4 (wiki 6.4 per action (1.6 per shaft x4); record stores the per-shaft value)	6.4
+2865	2	19516	62/44	-	-	Flighted ogre arrow x6
+2866	2	19516	62/44	-	-	Ogre arrow x6
+4160	2	19516	62/50	-	-	Broad arrow x15
+4773	2	19516	62/7	-	-	Bronze brutal x6
+4778	2	19516	62/7	-	-	Iron brutal x6
+4783	2	19516	62/7	-	-	Steel brutal x6
+4788	2	19516	62/7	-	-	Black brutal x6 (SKILLS15: wiki Black brutal "skill1exp = 6.4" per action of 6; record stores 6.4 per arrow)	6.4
+4793	2	19516	62/7	-	-	Mithril brutal x6 (wiki Mithril brutal 45.6; record 45)	45.6
+4798	2	19516	62/7	-	-	Adamant brutal x6
+4803	2	19516	62/7	-	-	Rune brutal x6
+4825	3	24938	62/6	-	-	Unstrung ogre composite bow
+4827	2	24945	62/6	-	-	Ogre composite bow
+9139	1	19516	61/8	-	-	Blurite bolts x10
+9140	1	19516	-	-	-	Iron bolts x10
+9141	1	19516	-	-	-	Steel bolts x10
+9142	1	19516	-	-	-	Mithril bolts x10
+9143	1	19516	-	-	-	Adamant bolts x10
+9144	1	19516	-	-	-	Rune bolts x10
+9145	1	19516	-	-	-	Silver bolts x10
+9174	2	6671	-	-	-	Bronze crossbow
+9176	2	6672	61/8	-	-	Blurite crossbow
+9177	2	6673	-	-	-	Iron crossbow
+9179	2	6674	-	-	-	Steel crossbow
+9181	2	6675	-	-	-	Mithril crossbow
+9183	2	6676	-	-	-	Adamant crossbow
+9185	2	6677	-	-	-	Rune crossbow
+9187	4	22779	-	-	-	Jade bolt tips x12
+9188	4	22780	-	-	-	Topaz bolt tips x12
+9189	4	22774	-	-	-	Sapphire bolt tips x12
+9190	4	22775	-	-	-	Emerald bolt tips x12
+9191	4	22776	-	-	-	Ruby bolt tips x12
+9192	4	22777	-	-	-	Diamond bolt tips x12
+9193	4	22781	-	-	-	Dragonstone bolt tips x12
+9194	4	22782	-	-	-	Onyx bolt tips x24
+9335	2	19516	61/8	-	-	Jade bolts x10
+9336	2	19516	-	-	-	Topaz bolts x10
+9337	2	19516	-	-	-	Sapphire bolts x10
+9338	2	19516	-	-	-	Emerald bolts x10
+9339	2	19516	-	-	-	Ruby bolts x10
+9340	2	19516	-	-	-	Diamond bolts x10
+9341	2	19516	-	-	-	Dragon bolts x10
+9342	2	19516	-	-	-	Onyx bolts x10
+9418	2	19516	-	-	-	Mithril grapple (unf)
+9440	3	24938	-	-	-	Wooden stock
+9442	3	24943	-	-	-	Oak stock
+9444	3	24943	-	-	-	Willow stock
+9446	3	24943	-	-	-	Teak stock
+9448	3	24943	-	-	-	Maple stock
+9450	3	24943	-	-	-	Mahogany stock
+9452	3	24943	-	-	-	Yew stock
+9454	2	4436	-	-	-	Bronze crossbow (unstrung)
+9456	2	4437	61/8	-	-	Blurite crossbow (unstrung)
+9457	2	38016	-	-	-	Iron crossbow (unstrung)
+9459	2	38017	-	-	-	Steel crossbow (unstrung)
+9461	2	38018	-	-	-	Mithril crossbow (unstrung)
+9463	2	38019	-	-	-	Adamant crossbow (unstrung)
+9465	2	38020	-	-	-	Rune crossbow (unstrung)
+10158	3	24944	-	1755	-	Kebbit bolts x6
+10159	3	24944	-	1755	-	Long kebbit bolts x6
+11212	2	19516	-	-	-	Dragon arrow x15
+11230	1	19516	-	-	-	Dragon dart x10
+13280	1	19516	62/50	-	-	Broad-tipped bolts x10
+21353	3	19516	-	-	-	Sagaie shaft x5
+21364	1	19516	-	-	-	Sagaie x5
+21365	3	-1	-	-	-	Bolas
+24116	2	19516	-	-	-	Bakriminel bolts x10
+24122	3	19516	-	-	-	Bakriminel bolt shafts x10
+25478	2	38022	-	-	-	Dragon crossbow (unstrung)
+25480	4	4470	-	-	46	Pearl bolt tips x24
+25483	3	24939	-	-	-	Magic stock
+25881	2	6671	-	-	-	Off-hand bronze crossbow
+25883	2	6673	-	-	-	Off-hand iron crossbow
+25885	2	6674	-	-	-	Off-hand steel crossbow
+25887	2	6675	-	-	-	Off-hand mithril crossbow
+25889	2	6676	-	-	-	Off-hand adamant crossbow
+25891	2	6677	-	-	-	Off-hand rune crossbow
+25894	2	18807	-	-	-	Off-hand dragon crossbow
+25909	1	19516	-	-	-	Off-hand bronze dart x10
+25910	1	19516	-	-	-	Off-hand iron dart x10
+25911	1	19516	-	-	-	Off-hand steel dart x10
+25913	1	19516	-	-	-	Off-hand mithril dart x10
+25914	1	19516	-	-	-	Off-hand adamant dart x10
+25915	1	19516	-	-	-	Off-hand rune dart x10
+25916	1	19516	-	-	-	Off-hand dragon dart x10
+25917	2	18807	-	-	-	Dragon crossbow
+25919	2	6671	-	-	-	Bronze 2h crossbow
+25921	2	6673	-	-	-	Iron 2h crossbow
+25923	2	6674	-	-	-	Steel 2h crossbow
+25925	2	6675	-	-	-	Mithril 2h crossbow
+25927	2	6676	-	-	-	Adamant 2h crossbow
+25929	2	6677	-	-	-	Rune 2h crossbow
+25932	2	18807	-	-	-	Dragon 2h crossbow
+28463	2	19516	-	-	-	Fragment bolts x10
+28464	2	19516	-	-	-	Fragment arrows x15
+28465	2	19516	-	-	-	Ascension bolts x10
+29611	2	24958	-	-	-	Elder longbow
+29614	2	24951	-	-	-	Elder shortbow
+29617	2	19516	-	-	-	Dark arrow x15
+29734	3	24938	-	-	-	Elder longbow (unstrung)
+29736	3	24938	-	-	-	Elder shortbow (unstrung)
+31867	4	24309	-	-	-	Hydrix bolt tips x36
+31868	2	19516	-	-	-	Ascendri bolts x10
+34672	3	24943	-	-	-	Shaft x20
+34673	3	24943	-	-	-	Shaft x25
+34674	3	24943	-	-	-	Shaft x35
+34675	3	24943	-	-	-	Shaft x50
+34676	3	24939	-	-	-	Shaft x55
+34677	3	24938	-	-	-	Shaft x60
+37744	3	19516	-	-	-	Bundle of bamboo
+37775	3	19516	-	-	-	Tortle trap
+41378	3	24943	-	-	-	Shaft x40
+41575	2	19516	-	-	-	Stalker arrow x15
+41634	2	19516	-	-	-	Opal bakriminel bolts x10
+41639	2	19516	-	-	-	Sapphire bakriminel bolts x10
+41644	2	19516	-	-	-	Jade bakriminel bolts x10
+41649	2	19516	-	-	-	Pearl bakriminel bolts x10
+41654	2	19516	-	-	-	Emerald bakriminel bolts x10
+41659	2	19516	-	-	-	Red topaz bakriminel bolts x10
+41664	2	19516	-	-	-	Ruby bakriminel bolts x10
+41669	2	19516	-	-	-	Diamond bakriminel bolts x10
+41674	2	19516	-	-	-	Dragonstone bakriminel bolts x10
+41679	2	19516	-	-	-	Onyx bakriminel bolts x10
+41684	2	19516	-	-	-	Hydrix bakriminel bolts x10
+44365	2	6672	61/8	-	-	Blurite 2h crossbow
+44366	2	6672	61/8	-	-	Off-hand blurite crossbow
+47470	2	38027	-	-	-	Eldritch crossbow
+47549	3	24938	-	-	-	Elder shaft x15 (wiki Elder shaft 20; record 22.5)	20
+47554	2	19516	-	-	-	Elder headless shaft x15
+47944	4	-1	-	-	-	Wooden spear
+52289	2	19516	-	-	-	Splintering arrows x15
+52299	2	19516	-	-	-	Deathspore arrows x15
+53033	2	19516	-	-	-	Headless dinarrow x15
+53038	2	19516	-	-	-	Dinarrow x15
+53043	7	19516	-	-	-	Jas dragonbane arrow x15
+53055	7	19516	-	-	-	Ful arrow x15
+53060	7	19516	-	-	-	Wen arrow x15
+53065	7	19516	-	-	-	Bik arrow x15
+54895	4	24938	-	-	-	Wood box
+54897	4	24943	-	-	-	Oak wood box
+54899	4	24943	-	-	-	Willow wood box
+54901	4	24943	-	-	-	Teak wood box
+54903	4	24943	-	-	-	Maple wood box
+54905	4	24943	-	-	-	Acadia wood box
+54907	4	24943	-	-	-	Mahogany wood box
+54909	4	24943	-	-	-	Yew wood box
+54911	4	24939	-	-	-	Magic wood box
+54913	4	24938	-	-	-	Elder wood box
+58036	2	36441	-	-	-	Primal arrow x15
+58041	1	19516	-	-	-	Primal bolts x10
+58046	2	36454	-	-	-	Primal crossbow
+58055	2	36454	-	-	-	Off-hand primal crossbow
+58064	2	36455	-	-	-	Eternal magic shortbow
+58090	3	36442	-	-	-	Eternal magic stock
+58092	2	36387	-	-	-	Primal crossbow (unstrung)
+58099	3	36442	-	-	-	Eternal magic shortbow (unstrung)
+58101	3	36442	-	-	-	Eternal magic shaft x30
+58106	2	19516	-	-	-	Eternal magic headless shaft x15
+58253	4	36442	-	-	-	Eternal magic wood box
+58494	3	36442	-	-	-	Eternal magic staff (inert)
+58505	3	36442	-	-	-	Eternal magic wand (inert)
+58516	3	36442	-	-	-	Eternal magic orb (inert)
+63267	3	24943	-	-	-	Shaft x30
+63268	3	24943	-	-	-	Shaft x45
+63269	2	19516	-	-	-	Orikalkum arrow x15
+63274	2	19516	-	-	-	Necronium arrow x15
+63279	2	19516	-	-	-	Bane arrow x15
+63284	2	19516	-	-	-	Elder rune arrow x15
+63289	1	19516	-	-	-	Orikalkum bolts x10
+63294	1	19516	-	-	-	Necronium bolts x10
+63299	1	19516	-	-	-	Bane bolts x10
+63304	1	19516	-	-	-	Elder rune bolts x10
+63309	2	38028	-	-	-	Orikalkum crossbow (wiki Orikalkum crossbow 43; record 43.5)	43
+63311	2	38029	-	-	-	Necronium crossbow
+63313	2	38031	-	-	-	Bane crossbow
+63315	2	38032	-	-	-	Elder crossbow
+63317	2	38028	-	-	-	Orikalkum 2h crossbow (wiki Orikalkum 2h crossbow 43; record 43.5)	43
+63319	2	38029	-	-	-	Necronium 2h crossbow
+63321	2	38031	-	-	-	Bane 2h crossbow
+63323	2	38032	-	-	-	Elder 2h crossbow
+63325	2	36454	-	-	-	Primal 2h crossbow
+63327	2	38051	-	-	-	Acadia longbow
+63329	2	38052	-	-	-	Eternal magic longbow
+63331	2	38028	-	-	-	Off-hand orikalkum crossbow (wiki Off-hand orikalkum crossbow 43; record 43.5)	43
+63333	2	38029	-	-	-	Off-hand necronium crossbow
+63335	2	38031	-	-	-	Off-hand bane crossbow
+63337	2	38032	-	-	-	Off-hand elder crossbow
+63339	2	38050	-	-	-	Acadia shortbow
+63369	3	24943	-	-	-	Acadia stock
+63371	3	24938	-	-	-	Elder stock
+63373	2	38021	-	-	-	Orikalkum crossbow (unstrung)
+63375	2	38023	-	-	-	Necronium crossbow (unstrung)
+63377	2	38025	-	-	-	Bane crossbow (unstrung)
+63379	2	38026	-	-	-	Elder crossbow (unstrung)
+63401	3	24943	-	-	-	Acadia longbow (unstrung)
+63403	3	36442	-	-	-	Eternal magic longbow (unstrung)
+63405	3	24943	-	-	-	Acadia shortbow (unstrung)
+42453	1	-1	-	-	-	Enhanced grappling hook (wiki: 54, 0 XP, 1 tick)
+52246	4	-1	-	-	-	Sana's fyrtorch (wiki: 80, 10,000 XP, 4 ticks)
+52495	3	-1	-	-	-	Pernix's quiver (wiki: 99, 1,000 XP, 3 ticks)
+53088	3	-1	-	-	-	Fungal bowstring (wiki: 82, 75.2 XP, 3 ticks)
+53338	2	-1	-	-	-	Bow of the Last Guardian (wiki: 95, 2,000 XP; ticks unpublished, 2 assumed)
+53357	2	-1	-	-	-	Enchantment of dispelling (wiki: 80, 2,000 XP; ticks unpublished, 2 assumed)
+# SKILLS15 fletching: Blisterwood (wiki Blisterwood staff/stake/polearm "Completed The Branches of Darkmeyer"; wand/orb/sickle/stock/
+# stake-thrower "Partially complete The Lord of Vampyrium"; shaft "During River of Blood"). Quests not native -> Native950FletchingGates
+# returns no refusal until they are (one predicate each). Knife carve 24942 (knife, nothing held) is INFERRED: no cache sequence holds blisterwood logs.
+21580	3	24942	62/45	-	-	Blisterwood staff (wiki 70, 100 XP, 3 ticks)
+21581	3	24942	62/45	-	-	Blisterwood stake x10 (wiki Blisterwood stake "skill1exp = 100" per 10; record 10)	100
+21582	3	24942	62/45	-	-	Blisterwood polearm (wiki 70, 100 XP, 3 ticks)
+28575	3	24942	62/45	-	-	Off-hand blisterwood stake x10 (wiki Off-hand blisterwood stake 100 XP per 10; record 10)	100
+35691	3	24942	62/135	-	-	Blisterwood wand (wiki 70, 100 XP, 3 ticks)
+35693	3	24942	62/135	-	-	Blisterwood orb (wiki 70, 100 XP, 3 ticks)
+35695	3	24942	62/135	-	-	Blisterwood sickle (wiki 70, 100 XP, 3 ticks)
+35697	3	24942	62/135	-	-	Off-hand blisterwood sickle (wiki 70, 100 XP; ticks unpublished, APPROX 3 as the main-hand sickle)
+35699	3	24942	62/135	-	-	Blisterwood stock (wiki 70, 50 XP, 3 ticks)
+35701	2	38024	62/135	-	-	Blisterwood stake-thrower crossbow (unstrung) (wiki 70, 50 XP, 2 ticks; seq 38024 holds blisterwood stock + silvthril limbs)
+35703	1	38030	62/135	-	-	Blisterwood stake-thrower crossbow (wiki 73, 50 XP, 1 tick; seq 38030 holds the unstrung stake-thrower)
+37259	3	24942	62/142	946	-	Blisterwood shaft (wiki 75, 1 XP, 3 ticks, "tool = Knife" - the record stores no tool)
+# SKILLS15 fletching: Black stone arrows (wiki: 92, 189 XP, 2 ticks, "must first be purchased for 350,000 Dungeoneering tokens from
+# the Daemonheim Rewards shop"); requirement 62/202 is the saved unlock in Native950FletchingSkills15 (feature tag 365).
+47501	2	19516	62/202	-	-	Black stone arrows x15 (wiki 92, 189 XP, 2 ticks)
+# SKILLS15 fletching: Havensilver bolts (wiki: 9, 2.5 XP, "requires finding the havensilver schematic for Liat"). Havenhythe/Liat is not
+# native: requirement 62/327 is one predicate that stays open (LIMIT). +1/+2: wiki publishes no level/XP/ticks -> cache record values, ticks APPROX 1 like feathering bolts.
+60312	1	19516	62/327	-	-	Havensilver bolt x10 (wiki Havensilver bolt "xp = 2.5" per 10; record 0.5 per bolt; ticks unpublished, APPROX 1 as other bolt feathering)	2.5
+60317	1	19516	62/327	-	-	Havensilver bolt +1 x10 (wiki silent; record level 48, 3.9 XP x10)
+60322	1	19516	62/327	-	-	Havensilver bolt +2 x10 (wiki silent; record level 65, 7.0 XP x10)

@@ -1,0 +1,16 @@
+# Per-metal Smithing milestones (revision 950 port, fourth pass). One row per core metal; bars are 950 cache item ids.
+# Sources: https://runescape.wiki/w/Heat ("Levelling benefit" table: 33%/66% faster heating, creation at full heat, +50/+100 heat cap),
+#          https://runescape.wiki/w/Smithing ("Different metals gain +1 base progress per swing at certain levels", "Smelting speed", "Double bar chance").
+# +100 heat cap: bronze has none (wiki {{NA}}) -> 0. doubleBar: 10% extra-bar chance to the metal bank (SKILLS11, Native950SmithingBoosts).
+# name	bar	level	fasterProgress	plus50Heat	plus100Heat	fullHeat	heat33	heat66	smelt4	smelt3	doubleBar
+Bronze	2349	1	8	4	0	6	3	7	2	5	9
+Iron	2351	10	13	11	15	16	12	18	14	17	19
+Steel	2353	20	25	24	29	28	22	26	21	23	27
+Mithril	2359	30	34	32	33	36	35	39	31	37	38
+Adamant	2361	40	49	43	45	41	42	44	46	48	47
+Rune	2363	50	51	52	55	59	54	58	53	56	57
+Orikalkum	44838	60	68	64	66	63	67	69	61	65	62
+Necronium	44840	70	72	71	79	76	73	78	75	77	74
+Bane	44842	80	83	84	88	87	82	85	86	89	81
+Elder rune	44844	90	99	95	97	98	93	96	91	94	92
+Primal	57435	100	105	102	109	108	104	107	101	106	103

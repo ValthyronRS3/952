@@ -1,0 +1,19 @@
+# Fourth-pass furnace rows and smelting-speed corrections (revision 950 port). Levels, XP, ingredients and
+# output quantities are read from the paired 950 cache item params (2645, 2697, 2653, 2675..2684); this file only
+# records which extra products to admit and how long each takes, which the cache does not store.
+# Sources: https://runescape.wiki/w/Smithing ("Smelting speed" milestone table -> "metal"),
+#          https://runescape.wiki/w/Silver_bar, https://runescape.wiki/w/Gold_bar, https://runescape.wiki/w/Platinum_bar (infobox ticks = 4),
+#          https://runescape.wiki/w/Iron_ingot, https://runescape.wiki/w/Steel_ingot (infobox ticks = 2),
+#          https://runescape.wiki/w/Cannonball (infobox ticks = 7; the 4-tick value needs Morytania legs 2 at Port Phasmatys).
+# ticks: a fixed tick count, or "metal" to use the per-metal 5/4/3 milestones in smithing-metals-950.tsv.
+# station: cache param 2646 the row must carry (0 = the ordinary furnace smelting family, 34 = the cannonball furnace family).
+# category: cache param 2641 the row must carry (0 = smelting, 61 = casting).
+# add: yes = admit this product as a new furnace recipe; no = only correct the tick count of a row already admitted.
+# id	ticks	station	tool	category	add
+2355	4	0	0	0	no
+2357	4	0	0	0	no
+57435	metal	0	0	0	yes
+59210	4	0	0	0	yes
+47072	2	0	0	0	yes
+47074	2	0	0	0	yes
+2	7	34	4	61	yes

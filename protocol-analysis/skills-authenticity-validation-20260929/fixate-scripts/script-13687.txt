@@ -1,0 +1,32 @@
+SCRIPT 13687 SWITCHES [{3: 5, 4: 10, 5: 15, 7: 23}]
+0 0030 getvarbit    11568384
+1 051a switch       0
+2 025a sload        0
+3 0511 push         (2, '-1')
+4 0267              2
+5 0495 return       0
+6 0713 branch       22
+7 025a sload        0
+8 0511 push         (2, '-5')
+9 0267              2
+10 0495 return       0
+11 0713 branch       17
+12 025a sload        0
+13 0511 push         (2, '-10')
+14 0267              2
+15 0495 return       0
+16 0713 branch       12
+17 025a sload        0
+18 0511 push         (2, '-')
+19 01ca getvar       28416
+20 0511 push         (0, 10)
+21 02b5              0
+22 0267              3
+23 0495 return       0
+24 0713 branch       4
+25 025a sload        0
+26 0511 push         (2, '-All')
+27 0267              2
+28 0495 return       0
+29 0511 push         (2, '')
+30 0495 return       0

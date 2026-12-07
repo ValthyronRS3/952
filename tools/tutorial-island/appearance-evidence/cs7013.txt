@@ -1,0 +1,131 @@
+0000 0511 push         (0, 0)
+0001 0895 gosub        15532
+0002 0511 push         (0, 1)
+0003 0647 branch_eq    1
+0004 0713 branch       1
+0005 0495 return       0
+0006 0511 push         (0, 0)
+0007 0592 istore       2
+0008 0511 push         (0, 0)
+0009 0592 istore       3
+0010 0511 push         (0, 1003)
+0011 0895 gosub        10405
+0012 0511 push         (0, 3503)
+0013 0540              0
+0014 0592 istore       4
+0015 035e iload        4
+0016 00d0              0
+0017 0592 istore       5
+0018 035e iload        4
+0019 0166              0
+0020 0592 istore       6
+0021 035e iload        4
+0022 087a              0
+0023 0592 istore       7
+0024 035e iload        4
+0025 054e              0
+0026 0592 istore       8
+0027 035e iload        5
+0028 0592 istore       9
+0029 035e iload        6
+0030 0592 istore       10
+0031 035e iload        7
+0032 0592 istore       11
+0033 035e iload        8
+0034 0592 istore       12
+0035 0511 push         (0, -1)
+0036 0592 istore       13
+0037 0030 getvarbit    8722944
+0038 0592 istore       14
+0039 035e iload        0
+0040 0511 push         (0, 1)
+0041 0647 branch_eq    1
+0042 0713 branch       77
+0043 0511 push         (0, 0)
+0044 00a2 setvarbit    8722944
+0045 0511 push         (0, 1003)
+0046 0895 gosub        8138
+0047 0592 istore       3
+0048 0592 istore       2
+0049 035e iload        2
+0050 0511 push         (0, -1)
+0051 0647 branch_eq    4
+0052 035e iload        3
+0053 0511 push         (0, -1)
+0054 0647 branch_eq    1
+0055 0713 branch       1
+0056 0495 return       0
+0057 0511 push         (0, 1003)
+0058 035e iload        2
+0059 035e iload        3
+0060 0895 gosub        8140
+0061 0592 istore       12
+0062 0592 istore       11
+0063 035e iload        3
+0064 0511 push         (0, 0)
+0065 0647 branch_eq    1
+0066 0713 branch       7
+0067 035e iload        6
+0068 035e iload        8
+0069 035e iload        12
+0070 0730              0
+0071 001d add          0
+0072 0592 istore       10
+0073 0713 branch       6
+0074 035e iload        5
+0075 035e iload        7
+0076 035e iload        11
+0077 0730              0
+0078 001d add          0
+0079 0592 istore       9
+0080 035e iload        9
+0081 035e iload        10
+0082 0511 push         (0, 0)
+0083 0511 push         (0, 0)
+0084 035e iload        4
+0085 07c5              0
+0086 0511 push         (0, 1003)
+0087 035e iload        11
+0088 035e iload        12
+0089 0895 gosub        8142
+0090 0511 push         (0, 1)
+0091 0647 branch_eq    1
+0092 0713 branch       7
+0093 0511 push         (0, 1003)
+0094 0895 gosub        8705
+0095 0511 push         (0, 1003)
+0096 0895 gosub        8390
+0097 0511 push         (0, 5)
+0098 0895 gosub        8838
+0099 0713 branch       15
+0100 0511 push         (2, "Your main action bar couldn't be resized since there is not enough room for it.")
+0101 0895 gosub        15930
+0102 0511 push         (0, 1)
+0103 00a2 setvarbit    8722944
+0104 035e iload        5
+0105 035e iload        6
+0106 0511 push         (0, 0)
+0107 0511 push         (0, 0)
+0108 035e iload        4
+0109 07c5              0
+0110 0511 push         (0, 1003)
+0111 035e iload        7
+0112 035e iload        8
+0113 0895 gosub        8142
+0114 07ca              0
+0115 0030 getvarbit    6955520
+0116 0511 push         (0, 2)
+0117 0647 branch_eq    1
+0118 0713 branch       1
+0119 0895 gosub        9946
+0120 035e iload        14
+0121 0511 push         (0, 1)
+0122 0647 branch_eq    1
+0123 0713 branch       5
+0124 0030 getvarbit    8722944
+0125 0511 push         (0, 0)
+0126 0647 branch_eq    1
+0127 0713 branch       1
+0128 0895 gosub        8731
+0129 0495 return       0
+SWITCHES []

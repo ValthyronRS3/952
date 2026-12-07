@@ -1,0 +1,75 @@
+// script 20191  args int=1 str=0 callers=20190,20224
+0000 push                         0
+0001 istore                       1
+0002 push                         4
+0003 istore                       2
+0004 push                         0
+0005 iload                        1
+0006 iload                        2
+0007 iload                        0
+0008 gosub                        20128
+0009 gosub                        19613
+0010 istore                       2
+0011 istore                       1
+0012 push                         1
+0013 push                         1
+0014 push                         0
+0015 op947_761                    0
+0016 push                         0
+0017 iload                        1
+0018 iload                        2
+0019 iload                        0
+0020 push                         0
+0021 push                         "New save game separate to your RuneScape profile."
+0022 gosub                        19617
+0023 istore                       2
+0024 istore                       1
+0025 push                         0
+0026 iload                        1
+0027 iload                        2
+0028 iload                        0
+0029 push                         0
+0030 push                         "Time limited game mode."
+0031 gosub                        19617
+0032 istore                       2
+0033 istore                       1
+0034 push                         0
+0035 iload                        1
+0036 iload                        2
+0037 iload                        0
+0038 push                         0
+0039 push                         "Accelerated progression."
+0040 gosub                        19617
+0041 istore                       2
+0042 istore                       1
+0043 push                         0
+0044 iload                        1
+0045 iload                        2
+0046 iload                        0
+0047 push                         0
+0048 push                         "Ironman ruleset."
+0049 gosub                        19617
+0050 istore                       2
+0051 istore                       1
+0052 push                         0
+0053 iload                        1
+0054 iload                        2
+0055 iload                        0
+0056 push                         0
+0057 push                         "Free-to-play access available; membership required for full League progression."
+0058 gosub                        19617
+0059 istore                       2
+0060 istore                       1
+0061 push                         0
+0062 iload                        1
+0063 iload                        2
+0064 iload                        0
+0065 push                         "At the end of a League, rewards can be claimed on your nominated account in the main game."
+0066 gosub                        19615
+0067 istore                       2
+0068 istore                       1
+0069 iload                        2
+0070 return                       0
+0071 push                         0
+0072 return                       0
+SWITCHES []

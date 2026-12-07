@@ -1,0 +1,76 @@
+{{Dialogue|npc}}
+{{Transcript NPC|Jim}}
+
+==Talk to==
+* {{Tcond|If the player is inside a clockwork suit:}}
+** '''Player:''' Hi Jim!
+** '''Jim:''' What do you think you're doing? You'll blow your cover. Let me get you out of that suit.
+** {{Tselect|Do you want to get out of the penguin suit?}}
+*** {{Topt|Yes}}
+**** {{Tcond|Without at least one free backpack space:}}
+***** '''Player:''' I don't have enough room to store my penguin suit in my pack. I'll have to make room first.
+**** {{Anchor|exit-suit}}{{Qact|The player exits the clockwork suit and grows back to normal size.}}
+**** {{Tact|receives=a [[clockwork suit]]}}
+**** {{RSFont|The spell wears off as you climb out of the suit, growing back to normal size.}}
+*** {{Topt|No}}
+**** '''Player:''' No, thanks.
+* {{Tselect|Select an Option}}
+** {{Topt|Tuxedo-time.}}
+*** {{Anchor|tuxedo-time}} {{Tcond|With something equipped in the main- or off-hand slots:}}
+**** '''Jim:''' You will need your hands free to operate the suit.
+*** {{Tcond|With a cape equipped:}}
+**** '''Jim:''' You can't wear a cape inside the suit, it might get caught.
+*** {{Qact|The player shrinks and walks into a clockwork suit.}}
+*** {{Tact|removes=a [[clockwork suit]] (if one was present in the backpack)}}
+*** {{RSFont|You shrink and walk in to the penguin suit.}}
+** {{Topt|Ask about hunting ground.}}
+*** {{Tcond|First time talking after completing [[Hunt for Red Raktuber]]:}}
+**** '''Jim:''' Pssst.
+**** '''Player:''' Oh, so you can talk now?
+**** '''Jim:''' I could always talk. But I didn't want to reveal myself to the enemy.
+**** '''Player:''' Well, what do you want?
+**** '''Jim:''' I have heard of Larry's capture. I am sorry for your loss. Larry is very brave.
+**** '''Player:''' Yeah. I hope he's okay. Where ever he is.
+**** '''Jim:''' That is why I wish to speak to you. I have been instructed to assist you in infiltrating the penguins and training for future assignments.
+**** '''Player:''' What? What future assignments?
+**** '''Jim:''' When you go to rescue Larry, of course. It is not a task to be approached unprepared.
+**** '''Player:''' So what exactly am I supposed to do?
+**** '''Jim:''' Should you wish to infiltrate the penguins, I have been granted access to the spell that puts you in your penguin suit.
+**** '''Jim:''' There is more than that, though. A new iceberg has floated down from the north, bringing with it reinforcements for the Penguin Outpost.
+**** '''Jim:''' To prepare you for the times ahead, we have provided some equipment for you to practise hunting and tracking penguins.
+**** '''Jim:''' In exchange for the experience you gain, we only ask that you hand over the captured KGP agents to us.
+**** '''Jim:''' Simply jump across the ice floes here.
+**** '''Player:''' Why KGP agents? What will you do with them?
+**** '''Jim:''' That is classified. You do not need to know.
+**** {{Tselect|What do you want to do?}}
+***** {{Topt|Press him further.}}
+****** '''Player:''' That's not good enough? I'm tired of just taking orders. What will you do with the captured penguins?
+****** '''Jim:''' Very well, if you insist on knowing. We will interrogate them and keep them imprisoned. They may reveal valuable information about Larry's location. That is why we only want KGP agents, the other penguins know nothing of
+****** '''Jim:''' interest.
+***** {{Topt|Ignorance is bliss.}}
+****** '''Player:''' Fine, I don't want to know.
+****** '''Jim:''' It is for the best.
+*** {{Tcond|Thereafter:}}
+**** '''Jim:''' Do you have any captured KGP agents you would like to hand over?
+**** {{Tselect|Select an Option}}
+***** {{Topt|Yes.}}
+****** '''Player:''' Yes, I do have some.
+****** '''Jim:''' Very good. Let me take a look.
+****** {{Tcond|If the player doesn't have any KGP penguins with them:}}
+******* '''Jim:''' You don't appear to have any with you.
+****** {{Tcond|If the player does have KGP penguins with them:}}
+******* '''Jim:''' The PBJ thanks you for your help.
+***** {{Topt|No.}}
+****** '''Player:''' No, I don't have any for you right now.
+
+==Tickle==
+* '''Jim:''' {{RSChat|Hee hee hee}}
+* {{RSFont|You tickle the polar bear.}}
+
+==Tuxedo-Time==
+* {{Tcond|While not inside a clockwork suit:}}
+** {{Tact|above|tuxedo-time}}
+* {{Tcond|While inside a clockwork suit:}}
+** {{Tcond|Without at least one free space in the backpack:}}
+*** {{RSFont|You do not have enough space in your inventory to get out of the suit.}}
+** {{Tact|above|exit-suit}}

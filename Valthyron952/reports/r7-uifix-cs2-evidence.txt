@@ -1,0 +1,777 @@
+# r7 uifix: 950 client scripts (index 12) decoded with the complete round-3 map (tools/r7uifix/cs2show.py), and interface components (tools/r7uifix/comp_dump.py)
+=== script 8862 (62 ins) tail='0000003e000200000000000200000000000001'
+   0 035e iload              0
+   1 0511 push               (0, 5)
+   2 0647 branch_eq          1
+   3 0713 branch             53
+   4 0511 push               (0, 6)
+   5 0511 push               (2, '')
+   6 035e iload              1
+   7 0895 gosub              8863
+   8 0511 push               (0, 7)
+   9 0511 push               (2, '')
+  10 035e iload              1
+  11 0895 gosub              8863
+  12 0511 push               (0, 5)
+  13 0511 push               (2, '')
+  14 035e iload              1
+  15 0895 gosub              8863
+  16 0511 push               (0, 33)
+  17 0511 push               (2, '')
+  18 035e iload              1
+  19 0895 gosub              8863
+  20 0511 push               (0, 34)
+  21 0511 push               (2, '')
+  22 035e iload              1
+  23 0895 gosub              8863
+  24 0511 push               (0, 35)
+  25 0511 push               (2, '')
+  26 035e iload              1
+  27 0895 gosub              8863
+  28 0511 push               (0, 36)
+  29 0511 push               (2, '')
+  30 035e iload              1
+  31 0895 gosub              8863
+  32 0511 push               (0, 42)
+  33 0511 push               (2, '')
+  34 035e iload              1
+  35 0895 gosub              8863
+  36 0511 push               (0, 43)
+  37 0511 push               (2, '')
+  38 035e iload              1
+  39 0895 gosub              8863
+  40 0511 push               (0, 44)
+  41 0511 push               (2, '')
+  42 035e iload              1
+  43 0895 gosub              8863
+  44 0511 push               (0, 8)
+  45 0511 push               (2, '')
+  46 035e iload              1
+  47 0895 gosub              8863
+  48 0511 push               (0, 39)
+  49 0511 push               (2, '')
+  50 035e iload              1
+  51 0895 gosub              8863
+  52 0511 push               (0, 40)
+  53 0511 push               (2, '')
+  54 035e iload              1
+  55 0895 gosub              8863
+  56 0713 branch             4
+  57 035e iload              0
+  58 0511 push               (2, '')
+  59 035e iload              1
+  60 0895 gosub              8863
+  61 0495 return             0
+=== script 8863 (124 ins) tail='0000007c000400010000000200010000000001'
+   0 035e iload              0
+   1 0895 gosub              10405
+   2 0592 istore             2
+   3 035e iload              2
+   4 0511 push               (0, 3513)
+   5 0540                    0
+   6 0592 istore             3
+   7 035e iload              3
+   8 0511 push               (0, -1)
+   9 0647 branch_eq          1
+  10 0713 branch             1
+  11 0495 return             0
+  12 035e iload              3
+  13 0005 cc_deleteall       0
+  14 035e iload              3
+  15 0511 push               (0, 3)
+  16 0511 push               (0, 0)
+  17 0691 cc_create          0
+  18 0511 push               (0, 0)
+  19 0511 push               (0, 0)
+  20 0511 push               (0, 0)
+  21 0511 push               (0, 0)
+  22 0828                    0
+  23 0511 push               (0, 0)
+  24 0511 push               (0, 0)
+  25 0511 push               (0, 1)
+  26 0511 push               (0, 1)
+  27 08c3                    0
+  28 0511 push               (0, 1)
+  29 008f                    0
+  30 0511 push               (0, 1)
+  31 01a5                    0
+  32 0511 push               (0, 75)
+  33 0716                    0
+  34 035e iload              1
+  35 0511 push               (0, 1)
+  36 0647 branch_eq          1
+  37 0713 branch             21
+  38 035e iload              0
+  39 0895 gosub              19633
+  40 0511 push               (0, 1)
+  41 0647 branch_eq          1
+  42 0713 branch             16
+  43 035e iload              2
+  44 0511 push               (0, 3505)
+  45 0540                    0
+  46 0511 push               (0, -1)
+  47 0647 branch_eq          7
+  48 035e iload              2
+  49 0511 push               (0, 3505)
+  50 0540                    0
+  51 06f4                    0
+  52 0511 push               (0, 1)
+  53 0647 branch_eq          1
+  54 0713 branch             4
+  55 0511 push               (0, 1)
+  56 035e iload              3
+  57 00e4 if_sethide         0
+  58 0495 return             0
+  59 0511 push               (0, 0)
+  60 035e iload              3
+  61 00e4 if_sethide         0
+  62 025a sload              0
+  63 0511 push               (2, '')
+  64 003f                    0
+  65 0511 push               (0, 0)
+  66 0647 branch_eq          1
+  67 0713 branch             14
+  68 035e iload              2
+  69 0511 push               (0, 3493)
+  70 0540                    0
+  71 0717 sstore             0
+  72 035e iload              0
+  73 0511 push               (0, 32)
+  74 0647 branch_eq          1
+  75 0713 branch             6
+  76 01ca getvar             3152384 varp 12314
+  77 0511 push               (0, 0)
+  78 00ab branch_gt          1
+  79 0713 branch             2
+  80 0895 gosub              20128
+  81 0717 sstore             0
+  82 025a sload              0
+  83 0511 push               (2, ' currently unavailable.')
+  84 0129                    0
+  85 0717 sstore             0
+  86 035e iload              3
+  87 0511 push               (0, 4)
+  88 0511 push               (0, 1)
+  89 0691 cc_create          0
+  90 0511 push               (0, 10)
+  91 0511 push               (0, 10)
+  92 0511 push               (0, 1)
+  93 0511 push               (0, 1)
+  94 08c3                    0
+  95 0511 push               (0, 5)
+  96 0511 push               (0, 5)
+  97 0511 push               (0, 0)
+  98 0511 push               (0, 0)
+  99 0828                    0
+ 100 025a sload              0
+ 101 01f1                    0
+ 102 0511 push               (0, 1)
+ 103 0511 push               (0, 0)
+ 104 0511 push               (0, 10)
+ 105 0761                    0
+ 106 0511 push               (0, 16777215) (hash 255:65535)
+ 107 008f                    0
+ 108 0511 push               (0, 27)
+ 109 0742                    0
+ 110 035e iload              3
+ 111 0511 push               (0, 5)
+ 112 0511 push               (0, 2)
+ 113 0691 cc_create          1
+ 114 0511 push               (0, 64)
+ 115 0511 push               (0, 64)
+ 116 0511 push               (0, 0)
+ 117 0511 push               (0, 0)
+ 118 08c3                    1
+ 119 0511 push               (0, 18690)
+ 120 0834 cc_setgraphic      1
+ 121 035e iload              0
+ 122 0895 gosub              8392
+ 123 0495 return             0
+=== script 8861 (40 ins) tail='00000028000400010000000200000000010002000000050000000100000020000000040013'
+   0 035e iload              0
+   1 0895 gosub              10405
+   2 0592 istore             2
+   3 035e iload              1
+   4 0895 gosub              10405
+   5 0592 istore             3
+   6 035e iload              2
+   7 0511 push               (0, -1)
+   8 0647 branch_eq          4
+   9 035e iload              3
+  10 0511 push               (0, -1)
+  11 0647 branch_eq          1
+  12 0713 branch             1
+  13 0495 return             0
+  14 035e iload              3
+  15 0511 push               (0, 3493)
+  16 0540                    0
+  17 0717 sstore             0
+  18 035e iload              1
+  19 051a switch             0
+  20 0713 branch             9
+  21 0511 push               (2, 'Ability Book')
+  22 0717 sstore             0
+  23 0713 branch             6
+  24 01ca getvar             3152384 varp 12314
+  25 0511 push               (0, 0)
+  26 00ab branch_gt          1
+  27 0713 branch             2
+  28 0895 gosub              20128
+  29 0717 sstore             0
+  30 035e iload              0
+  31 025a sload              0
+  32 035e iload              3
+  33 0895 gosub              21109
+  34 0895 gosub              7040
+  35 035e iload              0
+  36 025a sload              0
+  37 0511 push               (0, 0)
+  38 0895 gosub              8863
+  39 0495 return             0
+=== script 7808 (4 ins) tail='00000004000000010000000000010000000001'
+   0 025a sload              0
+   1 0511 push               (0, 109)
+   2 0895 gosub              7839
+   3 0495 return             0
+=== script 7839 (43 ins) tail='0000002b000100020000000100010000000001'
+   0 0895 gosub              5864
+   1 0511 push               (0, 0)
+   2 0647 branch_eq          1
+   3 0713 branch             2
+   4 0895 gosub              15222
+   5 0495 return             0
+   6 0511 push               (2, 'runescape.wiki')
+   7 0717 sstore             1
+   8 0511 push               (0, 34)
+   9 03b5                    0
+  10 0511 push               (0, 3)
+  11 0647 branch_eq          1
+  12 0713 branch             2
+  13 0511 push               (2, 'pt.runescape.wiki')
+  14 0717 sstore             1
+  15 025a sload              0
+  16 025f                    0
+  17 0511 push               (0, 0)
+  18 00ab branch_gt          1
+  19 0713 branch             14
+  20 035e iload              0
+  21 025a sload              0
+  22 0895 gosub              15223
+  23 025a sload              0
+  24 065b                    0
+  25 0717 sstore             0
+  26 0511 push               (2, 'https://')
+  27 025a sload              1
+  28 0511 push               (2, '/w/Special:Search?utm_source=rsgame&utm_medium=rs3&utm_campaign=cmd&search=')
+  29 025a sload              0
+  30 0267                    4
+  31 0511 push               (0, 0)
+  32 07b9                    0
+  33 0713 branch             8
+  34 035e iload              0
+  35 0895 gosub              15224
+  36 0511 push               (2, 'https://')
+  37 025a sload              1
+  38 0511 push               (2, '/?utm_source=rsgame&utm_medium=rs3&utm_campaign=cmd')
+  39 0267                    3
+  40 0511 push               (0, 0)
+  41 07b9                    0
+  42 0495 return             0
+=== script 8178 (7 ins) tail='00000007000000000000000000000000000001'
+   0 0511 push               (0, 96797477) (hash 1477:805)
+   1 0308                    0
+   2 0511 push               (0, 0)
+   3 0647 branch_eq          1
+   4 0713 branch             1
+   5 0895 gosub              8179
+   6 0495 return             0
+=== script 8179 (18 ins) tail='00000012000000000000000000000000000001'
+   0 0511 push               (0, 1)
+   1 0511 push               (0, 96797477) (hash 1477:805)
+   2 00e4 if_sethide         0
+   3 0895 gosub              2254
+   4 0511 push               (0, 11)
+   5 0895 gosub              6739
+   6 0511 push               (0, 1)
+   7 0511 push               (0, 0)
+   8 0895 gosub              8841
+   9 0895 gosub              6431
+  10 0511 push               (0, 1)
+  11 0647 branch_eq          1
+  12 0713 branch             4
+  13 0511 push               (0, 0)
+  14 0895 gosub              15063
+  15 0511 push               (0, 1)
+  16 0895 gosub              14987
+  17 0495 return             0
+=== script 150 (68 ins) tail='00000044000700090000000700090000000001'
+   0 035e iload              0
+   1 035e iload              1
+   2 035e iload              2
+   3 035e iload              3
+   4 035e iload              4
+   5 035e iload              5
+   6 025a sload              0
+   7 025a sload              1
+   8 025a sload              2
+   9 025a sload              3
+  10 025a sload              4
+  11 025a sload              5
+  12 025a sload              6
+  13 025a sload              7
+  14 025a sload              8
+  15 035e iload              6
+  16 0895 gosub              153
+  17 035e iload              1
+  18 0511 push               (0, 90)
+  19 0647 branch_eq          1
+  20 0713 branch             24
+  21 0511 push               (0, 151)
+  22 035e iload              0
+  23 035e iload              1
+  24 035e iload              2
+  25 035e iload              3
+  26 035e iload              4
+  27 035e iload              5
+  28 025a sload              0
+  29 025a sload              1
+  30 025a sload              2
+  31 025a sload              3
+  32 025a sload              4
+  33 025a sload              5
+  34 025a sload              6
+  35 025a sload              7
+  36 025a sload              8
+  37 035e iload              6
+  38 0511 push               (0, 90)
+  39 0511 push               (0, 626)
+  ...
+=== script 1364 (467 ins) tail='000001d3000e00000000000000000000000001'
+   0 0511 push               (0, 0)
+   1 0592 istore             0
+   2 0511 push               (0, 0)
+   3 0592 istore             1
+   4 0511 push               (0, 0)
+   5 0592 istore             2
+   6 0511 push               (0, 0)
+   7 0592 istore             3
+   8 0511 push               (0, 1)
+   9 0592 istore             4
+  10 0511 push               (0, 21300)
+  11 0511 push               (0, 3505)
+  12 0540                    0
+  13 06f4                    0
+  14 0511 push               (0, 1)
+  15 0647 branch_eq          1
+  16 0713 branch             21
+  17 0511 push               (0, 1008)
+  18 0895 gosub              8314
+  19 0511 push               (0, -1)
+  20 0647 branch_eq          1
+  21 0713 branch             15
+  22 0511 push               (0, 0)
+  23 0511 push               (0, 21300)
+  24 0511 push               (0, 3503)
+  25 0540                    0
+  26 00e4 if_sethide         0
+  27 0511 push               (0, 0)
+  28 0511 push               (0, 21300)
+  29 0511 push               (0, 3505)
+  30 0540                    0
+  31 00e4 if_sethide         0
+  32 0511 push               (0, 1)
+  33 0511 push               (0, 96797411) (hash 1477:739)
+  34 00e4 if_sethide         0
+  35 0511 push               (0, -1)
+  36 0895 gosub              10399
+  37 0713 branch             44
+  38 0511 push               (0, 96797411) (hash 1477:739)
+  39 06f4                    0
+  ...
+=== script 8420 (12 ins) tail='0000000c000600010000000600010000000001'
+   0 035e iload              0
+   1 035e iload              1
+   2 035e iload              2
+   3 035e iload              3
+   4 025a sload              0
+   5 035e iload              4
+   6 035e iload              5
+   7 0511 push               (0, 1)
+   8 0511 push               (0, -1)
+   9 0511 push               (0, -1)
+  10 0895 gosub              8421
+  11 0495 return             0
+=== script 2875 (177 ins) tail='000000b1000900000000000000000000000001'
+   0 0030 getvarbit          10978304 varbit 42884
+   1 0511 push               (0, 2)
+   2 0647 branch_eq          1
+   3 0713 branch             16
+   4 0511 push               (0, 40828994) (hash 623:66)
+   5 0511 push               (0, 40828995) (hash 623:67)
+   6 0511 push               (2, 'Apply advanced data on login')
+   7 0511 push               (2, 'The saved skybox data will be applied on login')
+   8 0511 push               (2, "Don't apply save data")
+   9 0030 getvarbit          10978560 varbit 42885
+  10 0895 gosub              10416
+  11 0511 push               (0, 1)
+  12 0511 push               (0, 40828962) (hash 623:34)
+  13 00e4 if_sethide         0
+  14 0511 push               (0, 0)
+  15 0511 push               (0, 40828959) (hash 623:31)
+  16 00e4 if_sethide         0
+  17 0895 gosub              5910
+  18 0495 return             0
+  19 0713 branch             6
+  20 0511 push               (0, 0)
+  21 0511 push               (0, 40828962) (hash 623:34)
+  22 00e4 if_sethide         0
+  23 0511 push               (0, 1)
+  24 0511 push               (0, 40828959) (hash 623:31)
+  25 00e4 if_sethide         0
+  26 0511 push               (0, 15005)
+  27 0592 istore             0
+  28 0511 push               (0, 0)
+  29 0592 istore             1
+  30 0511 push               (0, 0)
+  31 0592 istore             2
+  32 0511 push               (0, 0)
+  33 0592 istore             3
+  34 0511 push               (0, 0)
+  35 0592 istore             4
+  36 0511 push               (0, 0)
+  37 0592 istore             5
+  38 0030 getvarbit          7178496 varbit 28041
+  39 0592 istore             6
+  40 0511 push               (0, 0)
+  41 0592 istore             7
+  42 0030 getvarbit          10978304 varbit 42884
+  43 0511 push               (0, 1)
+  44 0647 branch_eq          1
+  45 0713 branch             16
+  46 0511 push               (0, 15006)
+  47 0592 istore             0
+  48 0030 getvarbit          10978048 varbit 42883
+  49 0592 istore             6
+  50 0030 getvarbit          14197760 varbit 55460
+  51 0511 push               (0, 1)
+  52 0647 branch_eq          1
+  53 0713 branch             4
+  54 0511 push               (2, '<col=FF0000>Filter changes will not be visible while High Contrast Mode is active.</col>')
+  55 0511 push               (0, 40828967) (hash 623:39)
+  56 03c8                    0
+  57 0713 branch             3
+  58 0511 push               (2, 'Filters can dramatically change the appearance of the world.')
+  59 0511 push               (0, 40828967) (hash 623:39)
+  60 03c8                    0
+  61 0713 branch             11
+  62 0030 getvarbit          14197760 varbit 55460
+  63 0511 push               (0, 1)
+  64 0647 branch_eq          1
+  65 0713 branch             4
+  66 0511 push               (2, '<col=FF0000>Skybox changes will be obscured while High Contrast Mode is active.</col>')
+  67 0511 push               (0, 40828967) (hash 623:39)
+  68 03c8                    0
+  69 0713 branch             3
+  70 0511 push               (2, 'Skyboxes change the appearance of the sky and lighting of an area.')
+  71 0511 push               (0, 40828967) (hash 623:39)
+  72 03c8                    0
+  73 0511 push               (0, 40828964) (hash 623:36)
+  74 0005 cc_deleteall       0
+  75 0511 push               (0, 40828965) (hash 623:37)
+  76 0005 cc_deleteall       0
+  77 0511 push               (0, 40828962) (hash 623:34)
+  78 05a2                    0
+  79 0511 push               (0, 1)
+  80 0647 branch_eq          1
+  81 0713 branch             6
+  82 06dc                    0
+  83 0511 push               (0, 2)
+  84 0585                    0
+  85 0511 push               (0, 10)
+  86 0730                    0
+  87 0592 istore             5
+  88 035e iload              0
+  89 08ac                    0
+  90 0592 istore             8
+  91 035e iload              1
+  92 035e iload              8
+  93 03f2 branch_lt          1
+  94 0713 branch             72
+  95 0030 getvarbit          10978304 varbit 42884
+  96 0511 push               (0, 0)
+  97 0647 branch_eq          1
+  98 0713 branch             5
+  99 035e iload              1
+ 100 0895 gosub              2873
+ 101 0895 gosub              12585
+ 102 0592 istore             7
+ 103 0713 branch             2
+ 104 0511 push               (0, 0)
+ 105 0592 istore             7
+ 106 035e iload              1
+ 107 035e iload              6
+ 108 0647 branch_eq          1
+ 109 0713 branch             20
+ 110 0511 push               (0, 40828964) (hash 623:36)
+ 111 0511 push               (0, 40828965) (hash 623:37)
+ 112 0511 push               (0, 28556)
+ 113 035e iload              3
+ 114 035e iload              4
+ 115 035e iload              5
+ 116 0511 push               (0, 10)
+ 117 0730                    0
+ 118 0511 push               (0, 22)
+ 119 035e iload              2
+ 120 035e iload              7
+ 121 0511 push               (0, 0)
+ 122 0511 push               (0, 36)
+ 123 035e iload              0
+ 124 035e iload              1
+ 125 067c enum               0
+ 126 0511 push               (0, 1)
+ 127 0895 gosub              13998
+ 128 0592 istore             2
+ 129 0713 branch             19
+ 130 0511 push               (0, 40828964) (hash 623:36)
+ 131 0511 push               (0, 40828965) (hash 623:37)
+ 132 0511 push               (0, 28556)
+ 133 035e iload              3
+ 134 035e iload              4
+ 135 035e iload              5
+ 136 0511 push               (0, 10)
+ 137 0730                    0
+ 138 0511 push               (0, 22)
+ 139 035e iload              2
+ 140 035e iload              7
+ 141 0511 push               (0, 0)
+ 142 0511 push               (0, 36)
+ 143 035e iload              0
+ 144 035e iload              1
+ 145 067c enum               0
+ 146 0511 push               (0, 0)
+ 147 0895 gosub              13998
+ 148 0592 istore             2
+ 149 035e iload              3
+ 150 0511 push               (0, 0)
+ 151 0647 branch_eq          1
+ 152 0713 branch             3
+ 153 035e iload              5
+ 154 0592 istore             3
+ 155 0713 branch             6
+ 156 0511 push               (0, 0)
+ 157 0592 istore             3
+ 158 035e iload              4
+ 159 0511 push               (0, 25)
+ 160 001d                    0
+ 161 0592 istore             4
+ 162 035e iload              1
+ 163 0511 push               (0, 1)
+ 164 001d                    0
+ 165 0592 istore             1
+ 166 0713 branch             -76
+ 167 0511 push               (0, 0)
+ 168 035e iload              4
+ 169 0511 push               (0, 25)
+ 170 001d                    0
+ 171 0511 push               (0, 40828963) (hash 623:35)
+ 172 00a0                    0
+ 173 0511 push               (0, 40828966) (hash 623:38)
+ 174 0511 push               (0, 40828963) (hash 623:35)
+ 175 0895 gosub              7791
+ 176 0495 return             0
+=== script 2876 (25 ins) tail='00000019000000000000000000000000000001'
+   0 0511 push               (0, 40828970) (hash 623:42)
+   1 0511 push               (0, 40828971) (hash 623:43)
+   2 0511 push               (0, 28595)
+   3 0511 push               (2, 'Skybox')
+   4 0511 push               (0, 0)
+   5 0030 getvarbit          10978304 varbit 42884
+   6 0895 gosub              9670
+   7 0895 gosub              13972
+   8 0511 push               (0, 40828972) (hash 623:44)
+   9 0511 push               (0, 40828973) (hash 623:45)
+  10 0511 push               (0, 28595)
+  11 0511 push               (2, 'Filter')
+  12 0511 push               (0, 1)
+  13 0030 getvarbit          10978304 varbit 42884
+  14 0895 gosub              9670
+  15 0895 gosub              13972
+  16 0511 push               (0, 40828974) (hash 623:46)
+  17 0511 push               (0, 40828975) (hash 623:47)
+  18 0511 push               (0, 28595)
+  19 0511 push               (2, 'Advanced')
+  20 0511 push               (0, 2)
+  21 0030 getvarbit          10978304 varbit 42884
+  22 0895 gosub              9670
+  23 0895 gosub              13972
+  24 0495 return             0
+=== script 5910 (113 ins) tail='00000071000100000000000000000000000001'
+   0 0030 getvarbit          7178496 varbit 28041
+   1 0511 push               (0, 0)
+   2 0647 branch_eq          1
+   3 0713 branch             7
+   4 0511 push               (2, 'You need to select a skybox first')
+   5 0511 push               (0, 40828935) (hash 623:7)
+   6 03c8                    0
+   7 0511 push               (0, 16711680) (hash 255:0)
+   8 0511 push               (0, 40828935) (hash 623:7)
+   9 0047                    0
+  10 0713 branch             12
+  11 0511 push               (2, 'Skybox base values : ')
+  12 0511 push               (0, 0)
+  13 0511 push               (0, 36)
+  14 0511 push               (0, 15005)
+  15 0030 getvarbit          7178496 varbit 28041
+  16 067c enum               0
+  17 0267                    2
+  18 0511 push               (0, 40828935) (hash 623:7)
+  19 03c8                    0
+  20 0511 push               (0, 16777215) (hash 255:65535)
+  21 0511 push               (0, 40828935) (hash 623:7)
+  22 0047                    0
+  23 0511 push               (0, 40828934) (hash 623:6)
+  24 0166                    0
+  25 0511 push               (0, 40828934) (hash 623:6)
+  26 054e                    0
+  27 001d                    0
+  28 0592 istore             0
+  29 035e iload              0
+  30 0511 push               (0, 40828941) (hash 623:13)
+  31 054e                    0
+  32 0454 branch_ge          1
+  33 0713 branch             8
+  34 0511 push               (0, 0)
+  35 035e iload              0
+  36 0511 push               (0, 40828941) (hash 623:13)
+  37 00a0                    0
+  38 0511 push               (0, 40828940) (hash 623:12)
+  39 0511 push               (0, 40828941) (hash 623:13)
+  40 0895 gosub              7791
+  41 0713 branch             10
+  42 0511 push               (0, 0)
+  43 0511 push               (0, 0)
+  44 0511 push               (0, 40828941) (hash 623:13)
+  45 00a0                    0
+  46 0511 push               (0, 0)
+  47 0511 push               (0, 0)
+  48 0511 push               (0, 40828941) (hash 623:13)
+  49 01a2                    0
+  50 0511 push               (0, 40828941) (hash 623:13)
+  51 0005 cc_deleteall       0
+  52 0030 getvarbit          10981888 varbit 42898
+  53 0511 push               (0, 10)
+  54 02b5                    0
+  55 0511 push               (0, 40828980) (hash 623:52)
+  56 03c8                    0
+  57 0030 getvarbit          10982144 varbit 42899
+  58 0511 push               (0, 10)
+  59 02b5                    0
+  60 0511 push               (0, 40828983) (hash 623:55)
+  61 03c8                    0
+  62 0030 getvarbit          10982400 varbit 42900
+  63 0511 push               (0, 10)
+  64 02b5                    0
+  65 0511 push               (0, 40828986) (hash 623:58)
+  66 03c8                    0
+  67 0030 getvarbit          10982656 varbit 42901
+  68 0511 push               (0, 10)
+  69 02b5                    0
+  70 0511 push               (0, 40829009) (hash 623:81)
+  71 03c8                    0
+  72 0030 getvarbit          10982912 varbit 42902
+  73 0511 push               (0, 10)
+  74 02b5                    0
+  75 0511 push               (0, 40829005) (hash 623:77)
+  76 03c8                    0
+  77 0030 getvarbit          10983168 varbit 42903
+  78 0511 push               (0, 10)
+  79 02b5                    0
+  80 0511 push               (0, 40829001) (hash 623:73)
+  81 03c8                    0
+  82 0030 getvarbit          10984192 varbit 42907
+  83 0511 push               (0, 10)
+  84 02b5                    0
+  85 0511 push               (0, 40828990) (hash 623:62)
+  86 03c8                    0
+  87 0030 getvarbit          10984704 varbit 42909
+  88 0511 push               (0, 10)
+  89 02b5                    0
+  90 0511 push               (0, 40829017) (hash 623:89)
+  91 03c8                    0
+  92 0030 getvarbit          10983424 varbit 42904
+  93 0511 push               (0, 10)
+  94 02b5                    0
+  95 0511 push               (0, 40829030) (hash 623:102)
+  96 03c8                    0
+  97 0030 getvarbit          10983680 varbit 42905
+  98 0511 push               (0, 10)
+  99 02b5                    0
+ 100 0511 push               (0, 40829026) (hash 623:98)
+ 101 03c8                    0
+ 102 0030 getvarbit          10983936 varbit 42906
+ 103 0511 push               (0, 10)
+ 104 02b5                    0
+ 105 0511 push               (0, 40829022) (hash 623:94)
+ 106 03c8                    0
+ 107 0030 getvarbit          10984448 varbit 42908
+ 108 0511 push               (0, 10)
+ 109 02b5                    0
+ 110 0511 push               (0, 40829038) (hash 623:110)
+ 111 03c8                    0
+ 112 0495 return             0
+=== script 10405 (40 ins) tail='00000028000200000000000100000000000001'
+   0 0511 push               (0, 0)
+   1 0511 push               (0, 73)
+   2 0511 push               (0, 7716)
+   3 035e iload              0
+   4 067c enum               0
+   5 0592 istore             1
+   6 035e iload              0
+   7 0511 push               (0, 17)
+   8 0647 branch_eq          1
+   9 0713 branch             6
+  10 01ca getvar             3063552 varp 11967
+  11 0511 push               (0, -1)
+  12 0412 branch_ne          1
+  13 0713 branch             2
+  14 01ca getvar             3063552 varp 11967
+  15 0592 istore             1
+  16 035e iload              1
+  17 0511 push               (0, -1)
+  18 0647 branch_eq          1
+  19 0713 branch             2
+  20 0511 push               (0, -1)
+  21 0495 return             0
+  22 035e iload              1
+  23 0511 push               (0, 8098)
+  24 0540                    0
+  25 0511 push               (0, -1)
+  26 0412 branch_ne          1
+  27 0713 branch             8
+  28 0895 gosub              6431
+  29 0511 push               (0, 1)
+  30 0647 branch_eq          1
+  31 0713 branch             4
+  32 035e iload              1
+  33 0511 push               (0, 8098)
+  34 0540                    0
+  35 0592 istore             1
+  36 035e iload              1
+  37 0495 return             0
+  38 0511 push               (0, -1)
+  39 0495 return             0
+
+######## components
+interface 1265 components 218 FLAT=None
+     7 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [8420, 82903048, 82903256, 82903049, 82903257, "General Store", 21218, 1007], "opBase": null, "ops": null, "optionMask": 0, "parent": -1, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+     8 {"contentType": 0, "h": 40, "hidden": false, "opBase": null, "ops": null, "optionMask": 0, "parent": 7, "pauseText": null, "targetVerb": null, "type": 0, "w": 16, "x": 0, "y": 32}
+     9 {"contentType": 0, "h": 40, "hidden": false, "opBase": null, "ops": null, "optionMask": 0, "parent": 7, "pauseText": null, "targetVerb": null, "type": 0, "w": 16, "x": 0, "y": 32}
+   216 {"contentType": 0, "h": 0, "hidden": false, "opBase": null, "ops": null, "optionMask": 0, "parent": 7, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+   217 {"contentType": 0, "h": 0, "hidden": false, "onOp": [29], "opBase": null, "ops": ["Close"], "optionMask": 2, "parent": 7, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+interface 623 components 112 FLAT=None
+    28 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [8420, 40828957, 40828968, 40828958, 40828969, "Skybox and filters", 21218, 1040], "opBase": null, "ops": null, "optionMask": 0, "parent": -1, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+    37 {"contentType": 0, "h": 0, "hidden": false, "opBase": null, "ops": null, "optionMask": 0, "parent": 35, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+    41 {"contentType": 0, "h": 0, "hidden": false, "onOp": [29], "opBase": null, "ops": ["Close"], "optionMask": 2, "parent": 28, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+    43 {"contentType": 0, "h": 0, "hidden": false, "opBase": null, "ops": ["Select"], "optionMask": 2, "parent": 27, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+    45 {"contentType": 0, "h": 0, "hidden": false, "opBase": null, "ops": ["Select"], "optionMask": 2, "parent": 26, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+    47 {"contentType": 0, "h": 0, "hidden": false, "opBase": null, "ops": ["Select"], "optionMask": 2, "parent": 25, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}

@@ -1,0 +1,30 @@
+# Weighted, level-gated output tables for GEMS: rocks. Source: Common/Uncommon/Precious/Rare/Prifddinas gem rock pages ({{DropsLineMining}}),
+# Granite rock (500g/2kg/5kg 33/33/34 %) and Sandstone rock (1/2/5/10 kg, 1/4 each). Rows whose unlock level exceeds the miner's level are
+# dropped and the remaining weights renormalised ("higher if mining level isn't high enough for all of the other gems").
+# key	itemId	weight	unlockLevel
+common_gem	21345	25	1
+common_gem	1625	30	1
+common_gem	1627	25	13
+common_gem	1629	20	16
+uncommon_gem	1623	50	20
+uncommon_gem	1621	30	27
+uncommon_gem	1619	20	34
+precious_gem	1621	50	25
+precious_gem	1619	30	30
+precious_gem	1617	20	43
+rare_gem	1621	10	23
+rare_gem	1619	45	29
+rare_gem	1617	35	38
+rare_gem	1631	10	55
+prifddinas_gem	1623	220	75
+prifddinas_gem	1621	230	75
+prifddinas_gem	1619	240	75
+prifddinas_gem	1617	190	75
+prifddinas_gem	1631	116	75
+granite	6979	33	1
+granite	6981	33	1
+granite	6983	34	1
+sandstone	6971	25	1
+sandstone	6973	25	1
+sandstone	6975	25	1
+sandstone	6977	25	1

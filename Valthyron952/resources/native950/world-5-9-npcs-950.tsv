@@ -1,0 +1,128 @@
+# world-5-9: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 2560..3071, y 4608..5119.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 102 rows over 22 distinct ids and 4 regions; 1 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 2641..3066, y 4685..5105.
+# Wiki pages this block draws from, most pins first:
+#   [[Abyssal walker]] x34; [[Abyssal leech]] x31; [[Abyssal guardian]] x18; [[Guard (Ratcatchers)]] x10
+#   [[Ghost]] x5; [[Dark mage]] x1; [[Edvard]] x1; [[Sir Percival]] x1; [[The Fisher King]] x1
+2264	3014	4826	0	5	Abyssal guardian	world-5-9
+2264	3017	4847	0	5	Abyssal guardian	world-5-9
+2264	3027	4808	0	5	Abyssal guardian	world-5-9
+2264	3040	4857	0	5	Abyssal guardian	world-5-9
+2264	3050	4855	0	5	Abyssal guardian	world-5-9
+2264	3056	4851	0	5	Abyssal guardian	world-5-9
+2264	3057	4817	0	5	Abyssal guardian	world-5-9
+2264	3057	4846	0	5	Abyssal guardian	world-5-9
+2264	3058	4848	0	5	Abyssal guardian	world-5-9
+2264	3059	4812	0	5	Abyssal guardian	world-5-9
+2264	3060	4810	0	5	Abyssal guardian	world-5-9
+2264	3060	4819	0	5	Abyssal guardian	world-5-9
+2264	3060	4824	0	5	Abyssal guardian	world-5-9
+2264	3060	4836	0	5	Abyssal guardian	world-5-9
+2264	3061	4841	0	5	Abyssal guardian	world-5-9
+2264	3063	4823	0	5	Abyssal guardian	world-5-9
+2264	3064	4830	0	5	Abyssal guardian	world-5-9
+2264	3064	4840	0	5	Abyssal guardian	world-5-9
+2263	3014	4838	0	5	Abyssal leech	world-5-9
+2263	3015	4828	0	5	Abyssal leech	world-5-9
+2263	3015	4837	0	5	Abyssal leech	world-5-9
+2263	3016	4824	0	5	Abyssal leech	world-5-9
+2263	3016	4830	0	5	Abyssal leech	world-5-9
+2263	3016	4834	0	5	Abyssal leech	world-5-9
+2263	3016	4838	0	5	Abyssal leech	world-5-9
+2263	3017	4813	0	5	Abyssal leech	world-5-9
+2263	3017	4816	0	5	Abyssal leech	world-5-9
+2263	3017	4825	0	5	Abyssal leech	world-5-9
+2263	3018	4841	0	5	Abyssal leech	world-5-9
+2263	3018	4844	0	5	Abyssal leech	world-5-9
+2263	3019	4816	0	5	Abyssal leech	world-5-9
+2263	3020	4847	0	5	Abyssal leech	world-5-9
+2263	3021	4813	0	5	Abyssal leech	world-5-9
+2263	3023	4851	0	5	Abyssal leech	world-5-9
+2263	3025	4851	0	5	Abyssal leech	world-5-9
+2263	3028	4854	0	5	Abyssal leech	world-5-9
+2263	3029	4810	0	5	Abyssal leech	world-5-9
+2263	3033	4854	0	5	Abyssal leech	world-5-9
+2263	3038	4855	0	5	Abyssal leech	world-5-9
+2263	3042	4808	0	5	Abyssal leech	world-5-9
+2263	3044	4854	0	5	Abyssal leech	world-5-9
+2263	3047	4853	0	5	Abyssal leech	world-5-9
+2263	3051	4852	0	5	Abyssal leech	world-5-9
+2263	3055	4811	0	5	Abyssal leech	world-5-9
+2263	3055	4849	0	5	Abyssal leech	world-5-9
+2263	3059	4817	0	5	Abyssal leech	world-5-9
+2263	3060	4838	0	5	Abyssal leech	world-5-9
+2263	3062	4837	0	5	Abyssal leech	world-5-9
+2263	3066	4822	0	5	Abyssal leech	world-5-9
+2265	3016	4832	0	5	Abyssal walker	world-5-9
+2265	3017	4823	0	5	Abyssal walker	world-5-9
+2265	3020	4817	0	5	Abyssal walker	world-5-9
+2265	3022	4849	0	5	Abyssal walker	world-5-9
+2265	3023	4813	0	5	Abyssal walker	world-5-9
+2265	3025	4811	0	5	Abyssal walker	world-5-9
+2265	3026	4809	0	5	Abyssal walker	world-5-9
+2265	3028	4807	0	5	Abyssal walker	world-5-9
+2265	3028	4811	0	5	Abyssal walker	world-5-9
+2265	3030	4808	0	5	Abyssal walker	world-5-9
+2265	3030	4856	0	5	Abyssal walker	world-5-9
+2265	3031	4811	0	5	Abyssal walker	world-5-9
+2265	3032	4808	0	5	Abyssal walker	world-5-9
+2265	3034	4809	0	5	Abyssal walker	world-5-9
+2265	3036	4808	0	5	Abyssal walker	world-5-9
+2265	3037	4810	0	5	Abyssal walker	world-5-9
+2265	3038	4807	0	5	Abyssal walker	world-5-9
+2265	3040	4810	0	5	Abyssal walker	world-5-9
+2265	3045	4811	0	5	Abyssal walker	world-5-9
+2265	3047	4808	0	5	Abyssal walker	world-5-9
+2265	3050	4811	0	5	Abyssal walker	world-5-9
+2265	3052	4811	0	5	Abyssal walker	world-5-9
+2265	3052	4855	0	5	Abyssal walker	world-5-9
+2265	3053	4809	0	5	Abyssal walker	world-5-9
+2265	3054	4813	0	5	Abyssal walker	world-5-9
+2265	3058	4810	0	5	Abyssal walker	world-5-9
+2265	3058	4813	0	5	Abyssal walker	world-5-9
+2265	3058	4816	0	5	Abyssal walker	world-5-9
+2265	3059	4844	0	5	Abyssal walker	world-5-9
+2265	3060	4820	0	5	Abyssal walker	world-5-9
+2265	3061	4811	0	5	Abyssal walker	world-5-9
+2265	3061	4819	0	5	Abyssal walker	world-5-9
+2265	3061	4828	0	5	Abyssal walker	world-5-9
+2265	3062	4820	0	5	Abyssal walker	world-5-9
+2262	3039	4834	0	0	Dark mage	world-5-9
+27524	3040	4831	0	0	Edvard	world-5-9
+5343	2712	4898	0	5	Ghost	world-5-9
+5345	2712	4908	0	5	Ghost	world-5-9
+103	2714	4892	0	5	Ghost	world-5-9
+5347	2730	4907	0	5	Ghost	world-5-9
+5342	2731	4893	0	5	Ghost	world-5-9
+2966	2826	5100	0	0	Guard	world-5-9
+2967	2836	5105	0	0	Guard	world-5-9
+2964	2840	5067	0	0	Guard	world-5-9
+2965	2840	5076	0	0	Guard	world-5-9
+2963	2846	5087	0	0	Guard	world-5-9
+2962	2849	5087	0	0	Guard	world-5-9
+2969	2855	5076	0	0	Guard	world-5-9
+2968	2856	5067	0	0	Guard	world-5-9
+2971	2859	5105	0	0	Guard	world-5-9
+2970	2869	5100	0	0	Guard	world-5-9
+212	2641	4685	1	0	King Percival	world-5-9
+220	2641	4685	1	0	The Fisher King	world-5-9

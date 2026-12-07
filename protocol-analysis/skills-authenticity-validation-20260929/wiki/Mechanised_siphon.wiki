@@ -1,0 +1,91 @@
+{{Infobox Item
+|name = Mechanised siphon
+|image = [[File:Mechanised siphon.png]]
+|release = [[18 September]] [[2017]]
+|update = Invention Batch 2 Launch
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|disassembly = No
+|options = Configure, Wear, Check Siphons, Add all Siphons, Destroy
+|options_equipped = Configure, Check Siphons	
+|value = 12
+|alchable = No
+|destroy = You must manufacture another one at an Invention workbench.
+|kept = always
+|examine = After putting siphons in this, it will automatically siphon my equipment however I specify!
+|weight = 0.15
+|id = 41092
+}}
+[[File:Mechanised siphon detail.png|left]]
+The '''mechanised siphon''' allows players to automatically siphon equipment if [[equipment siphon]]s are put into it. The player can select at which level (between 4–20) equipment (weapon, armour, tools and shields) will be automatically siphoned. This only applies to that specific level. Items at a higher level will not be siphoned.  One level is set and applies to all types of equipment, but there is an option to toggle on or off for each type.
+
+When created, the mechanised siphon will hold no charges; these must be added afterwards. It can hold up to 50 of [[equipment siphon]]s and [[crystal tool siphon]]s each. 
+
+It can either be kept in the player's inventory or worn in the [[Worn Equipment#Pocket slot|pocket slot]]. Siphons can be added and withdrawn using the plus and minus buttons in the mechanised siphon's configuration interface. They may also be added by using them on the mechanised siphon.
+
+If lost on death in the [[Player killing|dangerous PvP]] or destroyed, any siphons which were contained within will not be lost and can be reobtained by making another mechanised siphon.
+
+Only one mechanised siphon can be had at one time, once it is created it will no longer appear on the work bench until the previous one is lost or destroyed.
+
+{{clear|left}}
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 3
+|facility = Inventor's workbench
+|skill1 = Invention
+|skill1lvl = 77
+|skill1boostable = Yes
+|skill1exp = 4500
+|discovery = Mechanised siphon
+|mat1 = Equipment siphon
+|mat1qty = 5
+|mat2 = Magic parts
+|mat2qty = 200
+|mat2cost = mat
+|mat3 = Precious components
+|mat3qty = 50
+|mat3cost = mat
+|mat4 = Dextrous components
+|mat4qty = 50
+|mat4cost = mat
+|mat5 = Enhancing components
+|mat5qty = 50
+|mat5cost = mat
+|output1 = Mechanised siphon
+|output1cost = No
+}}
+
+==Combat stats==
+{{Infobox Bonuses
+|requirements = None
+|class = none
+|slot = pocket
+|tier = n/a
+}}
+
+==Gallery==
+<gallery mode="packed" heights="190">
+Mechanised siphon interface.png|The mechanised siphon's interface.
+</gallery>
+
+==Update history==
+{{UH|
+* {{UL|type=ninja|update=TWIR - Violet is Blue Too, Yak Track And More!|date=14 December 2020}}
+** The Mechanised siphon interface has been updated to have more space and better readability.
+*** The 'Add/Remove all' right-click/long press options are now their own buttons.
+*** Players can now select an input box to enter how many of each [[Siphon]] they'd like to store.
+*** Replaced the word 'Inventory' with 'Backpack' in various messaging.
+*** Reduced message spam when adding or removing Siphons.
+
+* {{UL|type=patch|update=Patch Notes (4 December 2017)|date=4 December 2017}}
+** Mechanised Siphon's tooltip will now display the amount of normal and crystal siphons stored inside it.
+
+* {{UL|type=update|update=Invention Batch 2 Launch|date=18 September 2017}}
+** Added to game.
+}}
+
+{{Devices}}

@@ -1,0 +1,14 @@
+SCRIPT 12129 SWITCHES [{1: 1, 2: 3}]
+0 035e iload        0
+1 0195 setvar       34864128
+2 035e iload        1
+3 0195 setvar       34864640
+4 035e iload        2
+5 0195 setvar       34864896
+6 0030 getvarbit    7744000
+7 051a switch       0
+8 0713 branch       3
+9 0895 gosub        12131
+10 0713 branch       1
+11 0895 gosub        12148
+12 0495 return       0

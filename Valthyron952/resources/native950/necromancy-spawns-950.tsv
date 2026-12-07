@@ -1,0 +1,57 @@
+# City of Um population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName
+# Tiles come from the 950 static map (tools/necromancy/NecromancyTileProbe.java): soul forge
+# 127311 at 1144,1812,1; furnace 127312 at 1149,1809,1; anvil 127313 at 1148,1803,1; bank chest
+# 127271 at 1150,1804,1; Soul Supplies stall decor 126833/126834 at 1094-1098,1798-1799,1;
+# Large cave opening 126997 at 1135,1707,1. The exact tile each creature stands on is a local
+# placement beside its landmark - retail tile data is not in the cache (see reports/necromancy.md).
+# Every tile below is a footprint the 950 collision map reports clear for the creature's size
+# (tools/necromancy/NecromancyFootprintProbe.java), so the combat loop will admit the trolls. The
+# one exception is Sostratus, whose published wiki tile is clipped by his own shop scenery; he is
+# not a combatant, so nothing depends on his footprint being clear. See the note below.
+30308	1147	1807	1	0	Kili
+30306	1095	1798	1	0	Lupe
+30314	1065	1726	1	0	Sostratus
+# Phase 2 of the modern-area NPC pass moved these three rows onto the tiles the RuneScape Wiki
+# publishes. Necromancy's own report says its Um tiles were "local placements beside their
+# landmarks; retail tile data is not in the cache" - the wiki does publish it, and the harvest
+# (temp/skills4/npcpass/um-report.md section 2) found all three in the wrong building:
+#  * Sostratus 30314 traded at the Soul Supplies stall (1093,1798,1); {{NPC map}}, the article
+#    prose and the City of Um residents table all put him at Buried Bargains, the sunken market
+#    south-west of the bank, at 1065,1726,1. That tile is clipped (mask 0x40040100 - he stands
+#    among his own Barrels 126868/126870), and it is kept unshifted like every other clipped
+#    modern-area row; 1064,1725,1 next door is clear, so he is reachable.
+#  * both Zombie bankers stood at the smithy bank chest 127271 (1149,1803/1805,1). The wiki puts
+#    them inside the Zom-Bank at 1105,1737,1 and 1108,1737,1, flanking Zanker at 1107,1737,1 -
+#    which the modern-area table places - beside the real Bank counter 126506, Deposit box
+#    126512, Strongboxes 126509 and Vault 126507. Both tiles test clear. Nothing is lost by the
+#    move: their "Bank" option is not routed in this port either way
+#    (Native950ActionRouter.whitelistedNpc admits only the 910 banker id), and the smithy keeps
+#    its own bank chest object.
+30303	1105	1737	1	0	Zombie banker
+30304	1108	1737	1	0	Zombie banker
+# Ghostly troll bruisers and throwers: the wiki places seven of each in the City of Um troll cave.
+# A whole-map scan (tools/necromancy/NecromancyCaveScan.java) found the surface opening 126997 at
+# 1135,1707,1 and the two interior openings 126998 (1155,2024,0) and 126999 (1207,2014,0) in
+# region 4639 - which IS the cave interior (wiki City of Um troll cave, {{Map|x=1185|y=2021}};
+# 961 static objects and real plane-0 collision there). The trolls stand outside the entrance only
+# because the "Enter" transition on 126997 is not wired, so spawns inside would be unreachable
+# (reports/necromancy.md, section 8.5).
+# SKILLS11 necromancy (28 Sep 2026): the cave openings are wired (Native950NecromancyCave: 126997 Enter ->
+# 1158,2025,0; 126998 Enter -> 1134,1708,1), so the fourteen trolls now stand INSIDE the cave, region 4639,
+# where the wiki puts them. Every tile below is a clear size-2 footprint on the 950 collision map
+# (tools/necromancy/NecromancyCaveTiles11.java); the exact retail tiles are not published.
+30426	1176	2006	0	2	Ghostly troll bruiser
+30426	1180	2008	0	2	Ghostly troll bruiser
+30426	1184	2004	0	2	Ghostly troll bruiser
+30426	1186	2010	0	2	Ghostly troll bruiser
+30426	1190	2016	0	2	Ghostly troll bruiser
+30426	1194	2018	0	2	Ghostly troll bruiser
+30426	1198	2016	0	2	Ghostly troll bruiser
+30425	1174	2026	0	2	Ghostly troll thrower
+30425	1180	2028	0	2	Ghostly troll thrower
+30425	1184	2026	0	2	Ghostly troll thrower
+30425	1188	2030	0	2	Ghostly troll thrower
+30425	1172	2008	0	2	Ghostly troll thrower
+30425	1186	2020	0	2	Ghostly troll thrower
+30425	1192	2028	0	2	Ghostly troll thrower

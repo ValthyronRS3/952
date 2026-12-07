@@ -1,0 +1,128 @@
+SWITCHES []
+0 035e iload        0
+1 0511 push         (0, 1)
+2 0647 branch_eq    1
+3 0713 branch       21
+4 0511 push         (0, 1)
+5 0195 setvar       34499840
+6 0511 push         (0, -1)
+7 0195 setvar       33564928
+8 0895 gosub        8869
+9 0030 getvarbit    9943552
+10 0511 push         (0, 1)
+11 0647 branch_eq    1
+12 0713 branch       3
+13 0511 push         (0, 1)
+14 0895 gosub        13893
+15 0713 branch       5
+16 0030 getvarbit    6955264
+17 0511 push         (0, 1)
+18 0647 branch_eq    1
+19 0713 branch       1
+20 0895 gosub        9944
+21 0511 push         (0, 6)
+22 0511 push         (0, 0)
+23 06fe              0
+24 0713 branch       10
+25 0511 push         (0, 0)
+26 0195 setvar       34499840
+27 0511 push         (0, 0)
+28 0195 setvar       33564928
+29 0895 gosub        2464
+30 0895 gosub        2466
+31 0511 push         (0, 6)
+32 01ca getvar       33807104
+33 0895 gosub        42
+34 06fe              0
+35 035e iload        0
+36 0511 push         (0, 96797555)
+37 00e4              0
+38 035e iload        0
+39 0511 push         (0, 96797488)
+40 00e4              0
+41 035e iload        0
+42 0511 push         (0, 96797551)
+43 00e4              0
+44 0511 push         (0, 0)
+45 0592 istore       2
+46 0511 push         (0, 0)
+47 0592 istore       3
+48 0511 push         (0, 0)
+49 0592 istore       4
+50 0511 push         (0, 96796712)
+51 05a2              0
+52 0511 push         (0, 1)
+53 0647 branch_eq    1
+54 0713 branch       2
+55 035e iload        0
+56 045f              0
+57 035e iload        0
+58 0511 push         (0, 1)
+59 0647 branch_eq    1
+60 0713 branch       56
+61 035e iload        1
+62 0511 push         (0, 1)
+63 0647 branch_eq    1
+64 0713 branch       52
+65 0511 push         (0, 0)
+66 0511 push         (0, 96796720)
+67 00e4              0
+68 01ca getvar       34735616
+69 0511 push         (0, 1)
+70 0647 branch_eq    1
+71 0713 branch       7
+72 0511 push         (0, 1)
+73 0511 push         (0, 96796721)
+74 00e4              0
+75 0511 push         (0, 1)
+76 0511 push         (0, 96796722)
+77 00e4              0
+78 0713 branch       34
+79 0895 gosub        6431
+80 0511 push         (0, 1)
+81 0647 branch_eq    1
+82 0713 branch       21
+83 0511 push         (0, 1)
+84 0511 push         (0, 96796721)
+85 00e4              0
+86 0511 push         (0, 0)
+87 0511 push         (0, 96796722)
+88 00e4              0
+89 0511 push         (2, 'Tap here to skip cutscene')
+90 0511 push         (0, 96796722)
+91 03c8              0
+92 0895 gosub        2956
+93 0592 istore       4
+94 0592 istore       3
+95 0592 istore       2
+96 0592 istore       2
+97 035e iload        3
+98 035e iload        4
+99 0511 push         (0, 2)
+100 0511 push         (0, 2)
+101 0511 push         (0, 96796720)
+102 07c5              0
+103 0713 branch       9
+104 0511 push         (0, 0)
+105 0511 push         (0, 96796721)
+106 00e4              0
+107 0511 push         (0, 0)
+108 0511 push         (0, 96796722)
+109 00e4              0
+110 0511 push         (2, 'Skip Cutscene')
+111 0511 push         (0, 96796722)
+112 03c8              0
+113 0511 push         (0, 33)
+114 0511 push         (0, 1)
+115 0895 gosub        8841
+116 0713 branch       6
+117 0511 push         (0, 1)
+118 0511 push         (0, 96796720)
+119 00e4              0
+120 0511 push         (0, 33)
+121 0511 push         (0, 0)
+122 0895 gosub        8841
+123 0511 push         (0, -1)
+124 0511 push         (0, 9)
+125 0895 gosub        8702
+126 0495 return       0

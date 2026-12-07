@@ -1,0 +1,84 @@
+SCRIPT 9565
+SWITCHES []
+0 0511 push         (0, 1)
+1 0592 istore       7
+2 0895 gosub        10076
+3 0592 istore       8
+4 0511 push         (0, 3)
+5 0592 istore       9
+6 035e iload        8
+7 05a2              1
+8 0511 push         (0, 1)
+9 0647 branch_eq    1
+10 0713 branch       33
+11 0511 push         (0, 4145)
+12 071f              1
+13 035e iload        9
+14 0647 branch_eq    1
+15 0713 branch       28
+16 035e iload        8
+17 0511 push         (0, 0)
+18 0109              0
+19 0511 push         (0, 1)
+20 0647 branch_eq    1
+21 0713 branch       22
+22 0511 push         (0, 4009)
+23 071f              0
+24 035e iload        0
+25 0647 branch_eq    1
+26 0713 branch       17
+27 0511 push         (0, 4680)
+28 071f              0
+29 035e iload        1
+30 0647 branch_eq    1
+31 0713 branch       12
+32 0511 push         (0, 6319)
+33 071f              0
+34 035e iload        2
+35 0647 branch_eq    1
+36 0713 branch       7
+37 0511 push         (0, 6402)
+38 071f              0
+39 035e iload        5
+40 0647 branch_eq    1
+41 0713 branch       2
+42 0511 push         (0, 0)
+43 0592 istore       7
+44 035e iload        7
+45 0511 push         (0, 1)
+46 0647 branch_eq    1
+47 0713 branch       21
+48 035e iload        8
+49 0005              0
+50 035e iload        8
+51 0511 push         (0, 5)
+52 0511 push         (0, 0)
+53 0691              0
+54 0511 push         (0, 4009)
+55 035e iload        0
+56 03c6              0
+57 0511 push         (0, 4680)
+58 035e iload        1
+59 03c6              0
+60 0511 push         (0, 6319)
+61 035e iload        2
+62 03c6              0
+63 0511 push         (0, 6402)
+64 035e iload        5
+65 03c6              0
+66 0511 push         (0, 4145)
+67 035e iload        9
+68 03c6              0
+69 025a sload        0
+70 0511 push         (0, -1)
+71 035e iload        9
+72 0511 push         (0, 1000)
+73 0511 push         (0, 0)
+74 035e iload        3
+75 035e iload        4
+76 0511 push         (0, -1)
+77 0511 push         (0, 14931919)
+78 035e iload        7
+79 035e iload        6
+80 0895 gosub        9566
+81 0495 return       0

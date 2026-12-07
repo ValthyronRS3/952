@@ -1,0 +1,5 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.game.*;import java.nio.file.*;
+public final class Native950AraxxorMapProbe {
+ public static void main(String[] a)throws Exception{Cache.initFlatReadOnly(Paths.get(a[0]));int[][] pts={{4504,6272},{4512,6261},{4507,6248},{4506,6273},{4513,6264},{4511,6252},{4536,6260},{4555,6263},{4554,6264},{4528,6263},{4543,6261},{4562,6261}};for(int[] p:pts){WorldTile t=new WorldTile(p[0],p[1],1);System.out.println(p[0]+","+p[1]+" floor1="+Native950BossAreas.floorFree(t,1)+" floor5="+Native950BossAreas.floorFree(t,5));for(WorldObject o:World.getRegion(t.getRegionId()).getObjects().values())if(o.getX()==p[0]&&o.getY()==p[1]&&o.getPlane()==1)System.out.println("obj="+o.getId()+" type="+o.getType()+" rot="+o.getRotation()+" size="+o.getDefinitions().sizeX+","+o.getDefinitions().sizeY); }for(int y=6281;y<6293;y++){String row="y"+y+" ";for(int x=4503;x<4518;x++)row+=Native950BossAreas.floorFree(new WorldTile(x,y,1),1)?".":"#";System.out.println(row);}System.exit(0);}
+}

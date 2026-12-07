@@ -1,0 +1,16 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Melee auto-attack	32622	MELEE	-	0	1250	0.5	ROLL	LANDING	0	5	inReach:1	-	-	Ivar, King of Bones	infobox	37203052	max_melee = 1,250; speed = 5; style = melee	-
+Magic auto-attack	32622	MAGIC	-	0	1250	0	ROLL	LANDING	2	5	outOfReach:1	-	-	Ivar, King of Bones/Strategies	Mechanics	37208650	dealing magic damage. This damage cannot be reduced by protection prayers.	-
+Bone Bludgeon	32622	MELEE	-	0	2500	0.5	ALWAYS	LANDING	4	5	special:1	-	-	Ivar, King of Bones/Strategies	Mechanics	37208650	players hit by the swing will take melee damage, be knocked backwards, and will have protection prayers briefly disabled	APX-ivar-1
+Skeletal Shrapnel	32622	RANGED	-	0	2500	0.5	ALWAYS	LANDING	4	5	special:1	-	-	Ivar, King of Bones/Strategies	Mechanics	37208650	Players hit by the bone will take ranged damage.	APX-ivar-1
+Conk Blast	32622	MAGIC	-	0	2500	0.5	ALWAYS	LANDING	4	5	special:1	-	-	Ivar, King of Bones/Strategies	Mechanics	37208650	Players hit by the blasts will take magic damage, and will be briefly stunned.	APX-ivar-1
+const:autosPerSpecial	32622	MELEE	-	4	4	0	ALWAYS	LANDING	0	0	-	-	-	Ivar, King of Bones/Strategies	Attack rotation	37208650	4 auto-attacks / Special Attack	-
+const:specialRadius	32622	MELEE	-	1	1	0	ALWAYS	LANDING	0	0	-	-	-	Ivar, King of Bones/Strategies	Mechanics	37208650	striking the 3x3 telegraphed area	-
+const:knockbackTiles	32622	MELEE	-	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Ivar, King of Bones/Strategies	Mechanics	37208650	be knocked backwards	APX-ivar-3
+const:prayerDisableTicks	32622	MELEE	-	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Ivar, King of Bones/Strategies	Mechanics	37208650	protection prayers briefly disabled	APX-ivar-4
+const:stunTicks	32622	MAGIC	-	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Ivar, King of Bones/Strategies	Mechanics	37208650	will be briefly stunned	APX-ivar-5
+const:firstRespawnTicks	32622	MELEE	-	17	17	0	ALWAYS	LANDING	0	0	-	-	-	Ivar, King of Bones/Strategies	Respawn behaviour	37208650	he will respawn after 10 seconds	-
+const:respawnStandard	32622	MELEE	-	150	150	0	ALWAYS	LANDING	0	0	-	-	-	Ivar, King of Bones/Strategies	Respawn behaviour	37208650	90 seconds for standard speed	-
+const:respawnFast	32622	MELEE	-	100	100	0	ALWAYS	LANDING	0	0	-	-	-	Ivar, King of Bones/Strategies	Respawn behaviour	37208650	60 seconds for fast speed	-
+const:respawnFastest	32622	MELEE	-	50	50	0	ALWAYS	LANDING	0	0	-	-	-	Ivar, King of Bones/Strategies	Respawn behaviour	37208650	30 seconds for fastest speed	-
+const:initialAttackDelayTicks	32622	MELEE	-	6	6	0	ALWAYS	LANDING	0	0	-	-	-	Ivar, King of Bones	Update history	37203052	Reduced the time for his initial attack delay from 6s to 3.6s	-

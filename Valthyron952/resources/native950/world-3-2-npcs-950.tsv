@@ -1,0 +1,162 @@
+# world-3-2: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 1536..2047, y 1024..1535.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 135 rows over 58 distinct ids and 8 regions; 17 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 1677..1923, y 1107..1327.
+# Wiki pages this block draws from, most pins first:
+#   [[Glacyte]] x32; [[Nodon guard]] x9; [[Nodon artificer]] x8; [[Nodon grunt]] x8; [[Nodon hunter]] x8
+#   [[Siege engine]] x8; [[Druid (Senntisten)]] x6; [[Glacor]] x5; [[Undead Crux Eqal knight]] x4
+#   [[Undead Elven Knight]] x4
+28181	1692	1327	0	0	Abandoned siege engine (broken)	world-3-2
+28181	1704	1288	0	0	Abandoned siege engine (broken)	world-3-2
+28181	1714	1319	0	0	Abandoned siege engine (broken)	world-3-2
+28267	1765	1108	0	0	Akthanakos (Pillars of Ice)	world-3-2
+28266	1765	1108	0	0	Akthanakos (Pillars of Ice)	world-3-2
+28568	1762	1325	0	0	Alfonso	world-3-2
+28257	1768	1110	0	0	Arianwyn (Flurry)	world-3-2
+28258	1768	1110	0	0	Arianwyn (Flurry)	world-3-2
+28082	1767	1248	0	0	Armadyl	world-3-2
+28251	1758	1112	0	0	Azzanadra (Hardmode)	world-3-2
+28442	1773	1225	0	0	Baxtorian	world-3-2
+28261	1759	1107	0	0	Charos (Frost Cannon)	world-3-2
+28260	1759	1107	0	0	Charos (Frost Cannon)	world-3-2
+28086	1733	1262	0	0	Commander Zilyana	world-3-2
+28091	1715	1250	0	0	Cruor	world-3-2
+28688	1717	1232	0	0	Diana	world-3-2
+28573	1745	1307	0	0	Druid	world-3-2
+28575	1748	1317	0	0	Druid	world-3-2
+28574	1752	1319	0	0	Druid	world-3-2
+28572	1755	1306	0	0	Druid	world-3-2
+28571	1769	1306	0	0	Druid	world-3-2
+28570	1769	1317	0	0	Druid	world-3-2
+28254	1762	1107	0	0	Enakhra (Exposed Core)	world-3-2
+28092	1714	1249	0	0	Fumus	world-3-2
+28093	1714	1247	0	0	Glacies	world-3-2
+14301	1754	1131	0	5	Glacor	world-3-2
+28450	1756	1161	0	0	Glacor	world-3-2
+14301	1759	1127	0	5	Glacor	world-3-2
+14301	1760	1132	0	5	Glacor	world-3-2
+14301	1764	1128	0	5	Glacor	world-3-2
+28349	1750	1142	0	5	Glacyte	world-3-2
+28348	1751	1138	0	5	Glacyte	world-3-2
+28348	1751	1143	0	5	Glacyte	world-3-2
+28348	1751	1147	0	5	Glacyte	world-3-2
+28348	1753	1140	0	5	Glacyte	world-3-2
+28349	1754	1147	0	5	Glacyte	world-3-2
+28349	1756	1141	0	5	Glacyte	world-3-2
+28348	1757	1155	0	5	Glacyte	world-3-2
+28348	1758	1142	0	5	Glacyte	world-3-2
+28348	1758	1182	0	5	Glacyte	world-3-2
+28349	1758	1191	0	5	Glacyte	world-3-2
+28348	1759	1148	0	5	Glacyte	world-3-2
+28349	1759	1158	0	5	Glacyte	world-3-2
+28348	1759	1164	0	5	Glacyte	world-3-2
+28348	1759	1196	0	5	Glacyte	world-3-2
+28348	1759	1200	0	5	Glacyte	world-3-2
+28348	1760	1176	0	5	Glacyte	world-3-2
+28349	1760	1176	0	5	Glacyte	world-3-2
+28348	1760	1180	0	5	Glacyte	world-3-2
+28348	1760	1187	0	5	Glacyte	world-3-2
+28349	1761	1146	0	5	Glacyte	world-3-2
+28348	1761	1152	0	5	Glacyte	world-3-2
+28348	1763	1140	0	5	Glacyte	world-3-2
+28348	1763	1145	0	5	Glacyte	world-3-2
+28348	1763	1148	0	5	Glacyte	world-3-2
+28348	1764	1139	0	5	Glacyte	world-3-2
+28349	1764	1142	0	5	Glacyte	world-3-2
+28348	1764	1149	0	5	Glacyte	world-3-2
+28349	1766	1147	0	5	Glacyte	world-3-2
+28348	1767	1140	0	5	Glacyte	world-3-2
+28348	1768	1144	0	5	Glacyte	world-3-2
+28349	1769	1143	0	5	Glacyte	world-3-2
+28095	1827	1250	0	0	Gorvek	world-3-2
+28394	1923	1249	0	0	Gorvek	world-3-2
+28657	1753	1244	0	0	Icthlarin	world-3-2
+28204	1710	1281	0	0	Johanhus Ulsbrecht	world-3-2
+28204	1765	1254	0	0	Johanhus Ulsbrecht	world-3-2
+28438	1721	1258	0	0	Kenton Decarte	world-3-2
+28446	1758	1222	0	0	Lord Iorwerth	world-3-2
+28099	1686	1219	0	0	Naressa	world-3-2
+28090	1718	1248	0	0	Nex	world-3-2
+28174	1691	1234	0	5	Nodon artificer	world-3-2
+28174	1692	1231	0	5	Nodon artificer	world-3-2
+28174	1697	1237	0	5	Nodon artificer	world-3-2
+28174	1698	1233	0	5	Nodon artificer	world-3-2
+28174	1700	1322	0	5	Nodon artificer	world-3-2
+28174	1700	1327	0	5	Nodon artificer	world-3-2
+28174	1705	1319	0	5	Nodon artificer	world-3-2
+28174	1708	1325	0	5	Nodon artificer	world-3-2
+28175	1707	1311	0	5	Nodon engineer	world-3-2
+28177	1678	1244	0	0	Nodon grunt	world-3-2
+28177	1684	1248	0	0	Nodon grunt	world-3-2
+28177	1684	1304	0	0	Nodon grunt	world-3-2
+28177	1684	1312	0	0	Nodon grunt	world-3-2
+28177	1691	1316	0	0	Nodon grunt	world-3-2
+28177	1695	1240	0	0	Nodon grunt	world-3-2
+28177	1700	1308	0	0	Nodon grunt	world-3-2
+28177	1707	1288	0	0	Nodon grunt	world-3-2
+28172	1693	1257	0	5	Nodon guard	world-3-2
+28172	1696	1263	0	5	Nodon guard	world-3-2
+28172	1698	1253	0	5	Nodon guard	world-3-2
+28172	1714	1327	0	5	Nodon guard	world-3-2
+28172	1715	1264	0	5	Nodon guard	world-3-2
+28172	1715	1271	0	5	Nodon guard	world-3-2
+28172	1715	1290	0	5	Nodon guard	world-3-2
+28172	1715	1299	0	5	Nodon guard	world-3-2
+28172	1716	1315	0	5	Nodon guard	world-3-2
+28173	1678	1250	0	5	Nodon hunter	world-3-2
+28173	1683	1244	0	5	Nodon hunter	world-3-2
+28173	1688	1249	0	5	Nodon hunter	world-3-2
+28173	1691	1244	0	5	Nodon hunter	world-3-2
+28173	1694	1296	0	5	Nodon hunter	world-3-2
+28173	1696	1300	0	5	Nodon hunter	world-3-2
+28173	1699	1296	0	5	Nodon hunter	world-3-2
+28173	1704	1301	0	5	Nodon hunter	world-3-2
+28443	1752	1223	0	0	Ozan	world-3-2
+28084	1751	1248	0	0	Seren	world-3-2
+28085	1751	1248	0	0	Seren	world-3-2
+28178	1677	1243	0	5	Siege engine	world-3-2
+28178	1683	1247	0	5	Siege engine	world-3-2
+28178	1685	1305	0	5	Siege engine	world-3-2
+28178	1685	1313	0	5	Siege engine	world-3-2
+28178	1692	1317	0	5	Siege engine	world-3-2
+28178	1694	1239	0	5	Siege engine	world-3-2
+28178	1701	1309	0	5	Siege engine	world-3-2
+28178	1708	1289	0	5	Siege engine	world-3-2
+28444	1760	1119	0	0	Sir Owen	world-3-2
+28445	1754	1161	0	0	The Raptor	world-3-2
+28094	1715	1246	0	0	Umbra	world-3-2
+28576	1758	1298	0	0	Undead Crux Eqal knight	world-3-2
+28577	1764	1297	0	0	Undead Crux Eqal knight	world-3-2
+28576	1767	1298	0	0	Undead Crux Eqal knight	world-3-2
+28578	1772	1302	0	0	Undead Crux Eqal knight	world-3-2
+28584	1754	1297	0	0	Undead Elven Knight	world-3-2
+28583	1755	1296	0	0	Undead Elven Knight	world-3-2
+28584	1760	1298	0	0	Undead Elven Knight	world-3-2
+28583	1763	1296	0	0	Undead Elven Knight	world-3-2
+28579	1752	1298	0	0	Undead Temple Knight	world-3-2
+28579	1753	1296	0	0	Undead Temple Knight	world-3-2
+28580	1758	1295	0	0	Undead Temple Knight	world-3-2
+28580	1768	1299	0	0	Undead Temple Knight	world-3-2
+28437	1728	1268	0	0	Valluta	world-3-2
+28486	1753	1253	0	0	Wahisietel	world-3-2
+28447	1754	1265	0	0	Zarador	world-3-2
+28563	1752	1286	0	0	Zemouregal	world-3-2

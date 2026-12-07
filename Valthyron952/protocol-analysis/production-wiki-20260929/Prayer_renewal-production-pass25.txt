@@ -1,0 +1,160 @@
+{{External|os=Prayer regeneration potion}}
+{{oupotion}}
+{{Infobox Item
+|version1 = (1)
+|version2 = (2)
+|version3 = (3)
+|version4 = (4)
+|defver = 4
+|name1 = Prayer renewal (1)
+|name2 = Prayer renewal (2)
+|name3 = Prayer renewal (3)
+|name4 = Prayer renewal (4)
+|image1 = [[File:Prayer renewal (1).png]]
+|image2 = [[File:Prayer renewal (2).png]]
+|image3 = [[File:Prayer renewal (3).png]]
+|image4 = [[File:Prayer renewal (4).png]]
+|release = [[6 September]] [[2011]]
+|update = New High-Level Prayer Potion
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|edible = Yes
+|stackable = No
+|disassembly = Yes
+|noteable = Yes
+|actions = Drink, Use, Empty, Drop, Examine
+|value1 = 110
+|value2 = 165
+|value3 = 220
+|value4 = 275
+|destroy = Drop
+|kept = reclaimable
+|exchange = gemw
+|examine1 = 1 dose of prayer renewal potion.
+|examine2 = 2 doses of prayer renewal potion.
+|examine3 = 3 doses of prayer renewal potion.
+|examine4 = 4 doses of prayer renewal potion.
+|weight1 = 0.02
+|weight2 = 0.025
+|weight3 = 0.03
+|weight4 = 0.035
+|id1 = 21636
+|id2 = 21634
+|id3 = 21632
+|id4 = 21630
+}}
+{{synced switch
+|version1 = [[File:Prayer renewal (1) detail.png|left|100px]]
+|version2 = [[File:Prayer renewal (2) detail.png|left|100px]]
+|version3 = [[File:Prayer renewal (3) detail.png|left|100px]]
+|version4 = [[File:Prayer renewal (4) detail.png|left|100px]]
+}}
+[[File:Prayer renewal effect.gif|160px|thumb|The visual effect of a player getting their prayer renewed after drinking a prayer renewal.]]
+The '''prayer renewal''' potion is created at level 94 [[Herblore]]. It slowly restores [[Prayer]] points over six minutes.
+
+It is created by mixing a [[clean fellstalk]] with a [[morchella mushroom]] in a [[vial of water]]. This awards 190 Herblore [[experience]]. If mixing the potion in [[Morytania]] (e.g. Burgh de Rott) with the [[Morytania achievements#Elite achievements|elite Morytania achievements]] completed and wearing [[Morytania legs 4]], players have a 20% chance of making a four-dose instead of a three-dose potion.  
+
+Prayer renewals may not fully substitute [[prayer potion]]s due to their delayed effect, but they restore many prayer points over time, more than any instant-restore prayer potion. The amount is about 25%-65% more than a [[super prayer]] potion (the disparity is less at higher prayer levels). Hence, they are useful in any situation requiring prayer.
+
+Prayer points are restored one at a time over 6 minutes. The rate of restore and total points restored per dose rises with Prayer level. Drinking another dose while the effect is active only refreshes the timer to 6 minutes, wasting the remaining time of the previous dose. Drinking other prayer restoration potions will not affect this potion's effects. Carrying a [[holy wrench]] in the inventory increases the total prayer points restored (30 more at level 99 Prayer), over the same duration.
+
+The effect timer depletes while logged out. While logged out, players do not gain prayer points.
+
+This potion can be made into a [[prayer renewal flask]] by using at least six doses of it with a [[potion flask]].
+
+==Prayer renewal strategy==
+Consider the [[super prayer renewal potion]]. It is more effective and may even be more economical. At 99 Prayer, price to restore each prayer point is {{Nocoins|{{#expr:{{GEP|Prayer renewal (4)}}/4/545}}|c}} for Renewals and {{Nocoins|{{#expr:{{GEP|Super prayer renewal potion (6)}}/5472}}|c}} for Super renewals.
+
+The prayer renewal potion (or flask) is useful in situations where the player will be using prayer points constantly or frequently, such as using protection or deflection prayers around aggressive foes. Prayer renewals are useful in situations where the player must restore a large amount of prayer points without banking, such as in the Fight Kiln.
+
+The prayer renewal potion is, by itself, less useful in situations where the player needs to regain many prayer points quickly, as its effects dribble in over five minutes. For example, players using multiple powerful prayers at the same time (like a protection/deflection prayer along with [[Piety]]/[[Turmoil]]) will drain prayer much faster than the potion can renew it. However, using this potion along with other prayer-gaining potions (or flasks) can be useful, such as a [[prayer potion]], [[super restore]] potion, or [[super prayer]] potion. The prayer renewal potion gives a steady stream of prayer points, while the other potion is used to top off prayer points when needed. Super restore potions are typically used as the adjunct potion, as prayer potions are more expensive and super prayer potions even more so. [[Super restore]]s are useful in situations where the player needs to periodically restore stats in addition to prayer, such as when players also use [[Saradomin brew]]s.
+
+A good use for them is with the [[amulet of zealots]], as they will compensate for the -5 Prayer bonus it has.
+
+Some players drink prayer renewals in conjunction with [[overload]]s when fighting [[boss]] monsters. Both potions work for six minutes, and the prayer renewal's thirty-second warning will also indicate that the overload is about to run out. The [[holy overload]], due to it being a combination of the two potions, has this effect.
+
+==Price per dose==
+{{Price per dose}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 2
+|ticks2 = 1
+|ticksnote = When mixing a single potion
+|skill1 = Herblore
+|skill1lvl = 94
+|skill1boostable = Yes
+|skill1exp = 190
+|mat1 = Fellstalk potion (unfinished)
+|mat2 = Morchella mushroom
+|output1 = Prayer renewal (3)
+|output1type = potion
+}}
+
+===Production costs===
+{{Potion costs|16.8|190|fellstalk|morchella mushroom}}
+
+If purchasing the fellstalk potion (unfinished) with a [[portable well]] (5% increased potions) and if also decanting the potion to (4) dose. The cost of production is {{Coins|{{#expr: ({{GEP|Prayer renewal (4)}}*63 - {{GEP|Fellstalk potion (unfinished)}}*80 - {{GEP|Morchella mushroom}}*80)/80}}round0}} per potion and the profit/xp is {{Coins|{{#expr: ({{GEP|Prayer renewal (4)}}*63 - {{GEP|Fellstalk potion (unfinished)}}*80 - {{GEP|Morchella mushroom}}*80)/15200}}round0}}.
+If brooch of the gods is worn while the above is done, the cost of production is {{Coins|{{#expr: ({{GEP|Prayer renewal (4)}}*66 - {{GEP|Fellstalk potion (unfinished)}}*80 - {{GEP|Morchella mushroom}}*80)/80}}round0}} per potion and the profit/xp is {{Coins|{{#expr: ({{GEP|Prayer renewal (4)}}*66 - {{GEP|Fellstalk potion (unfinished)}}*80 - {{GEP|Morchella mushroom}}*80)/15200}}round0}}.
+
+==Products==
+{{Uses material list|versions=4|headers=potions}}
+
+==Drop sources==
+{{Drop sources|Prayer renewal|versions=4|headers=potions}}
+
+==Prayer-restoring potion comparison==
+{{Prayer restore comparison}}
+
+===Extra amounts===
+{{Prayer restore combinations}}
+
+==Disassembly==
+{{Disassembly
+|version1=(1)|version2=(2)|version3=(3)|version4=(4)
+|name1 = Prayer renewal (1)
+|name2 = Prayer renewal (2)
+|name3 = Prayer renewal (3)
+|name4 = Prayer renewal (4)
+|level = 94
+|category = Potions
+|category1=1 dose|category2=2 dose|category3=3 dose|category4=4 dose
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=This Week In RuneScape: Heartstealer Quest and Ninja Strike 19: Fairy Rings|date=8 February 2021}}
+** Crafting a Prayer Renewal potion will no longer claim you've made a [[Summoning renewal]].
+
+* {{UL|type=patch|update=Patch Notes (29 February 2016)|date=29 February 2016}}
+** Resolved an issue where the prayer renew buff icon was vanishing from the buff bar after teleporting.
+
+* {{UL|type=patch|update=Patch Notes (28 November 2012)|date=28 November 2012}}
+** Morytania 4 legs once again gives a chance of creating a 4-dose prayer renewal potion.
+
+*{{UL|type=patch|update= Patch Notes (24 July 2012)|date=24 July 2012}}
+** Using an emote from [[Solomon's General Store]], whilst the Prayer renewal potion effect is running, will no longer cause the player to temporarily go invisible.
+
+*{{UL|type=patch|update= Patch Notes (28 February 2012)|date=28 February 2012}}
+** The Prayer Renew potion effect is now consistently removed on death.
+
+* {{UL|type=update|update=New High-Level Prayer Potion|date=6 September 2011}}
+** Added to game.
+}}
+
+==Trivia==
+* The 4-dose version of this potion was sold for over 150,000 each during the first day of its release.
+* Previously, players would receive a warning message 30 seconds before their renewal potion runs out, but only if player's game messages are set to "all" and not "filter". This has been since fixed and now displays warning text in blue, even if game messages are set to "filter".
+* Due to the timed nature of this potion, a great use for it is to remind players when to re-boost their combat stats back up with the super or extreme attack, strength, and defence potions.
+* The effect of the potion can be taken into [[Daemonheim]]: drink a one dose potion, drop the empty vial, and enter the dungeon and when players use prayer inside Daemonheim the prayer renewal will continue to restore prayer.
+* Wearing +28 prayer bonus equipment with 99 prayer and utilising the Protect Melee prayer while having the effects of a prayer renewal potion active, a player's prayer points will not decrease nor increase for 5 minutes. At level 75 Prayer players will need 42 prayer bonus equipment in order to not lose prayer points while having the effects of a prayer renewal potion active and the Protect Melee prayer on. The same holds for [[Deflect Melee]].
+* The 4-dose version has an icon very similar to the [[Hag's poison]] from [[The Feud]].
+* The potion still has the usage sound after the update on [[31 January]] [[2012]].
+* Prayer renewal potions are the only potions that do not have a shared buy limit with other doses unlike other potions.
+* The effect previously lasted only 5 minutes and 10 seconds. This made usage with overloads more inconvenient, since the buff timers would drift apart. <!--until when? dec 2019 at the latest -->
+
+{{Potions}}
+[[pt:Poção da renovação (4)]]

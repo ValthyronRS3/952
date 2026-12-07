@@ -1,0 +1,236 @@
+SCRIPT 14789 SWITCHES [{89: 1}, {1: 1, 2: 50}]
+0 0511 push         (2, '')
+1 0717 sstore       0
+2 0511 push         (2, '')
+3 0717 sstore       1
+4 035e iload        0
+5 0511 push         (0, 360688)
+6 072a              0
+7 0592 istore       1
+8 035e iload        0
+9 0511 push         (0, 360720)
+10 072a              0
+11 0592 istore       2
+12 0511 push         (0, -1)
+13 0592 istore       3
+14 0511 push         (0, -1)
+15 0592 istore       4
+16 0511 push         (0, 0)
+17 0592 istore       5
+18 0511 push         (0, 0)
+19 0592 istore       6
+20 0511 push         (0, -1)
+21 0592 istore       7
+22 035e iload        7
+23 0511 push         (0, 1)
+24 001d add          0
+25 0592 istore       7
+26 035e iload        7
+27 035e iload        1
+28 03f2              1
+29 0713 branch       29
+30 035e iload        0
+31 0511 push         (0, 360688)
+32 035e iload        7
+33 07a3              0
+34 0592 istore       5
+35 0592 istore       3
+36 035e iload        3
+37 0511 push         (0, -1)
+38 0412 branch_ne    1
+39 0713 branch       18
+40 035e iload        6
+41 0511 push         (0, 0)
+42 00ab              1
+43 0713 branch       4
+44 025a sload        0
+45 0511 push         (2, '<br>')
+46 0267              2
+47 0717 sstore       0
+48 025a sload        0
+49 0511 push         (2, '- ')
+50 035e iload        3
+51 086b              0
+52 0267              3
+53 0717 sstore       0
+54 035e iload        6
+55 0511 push         (0, 1)
+56 001d add          0
+57 0592 istore       6
+58 0713 branch       -37
+59 0511 push         (0, 0)
+60 0592 istore       6
+61 0511 push         (0, -1)
+62 0592 istore       7
+63 035e iload        7
+64 0511 push         (0, 1)
+65 001d add          0
+66 0592 istore       7
+67 035e iload        7
+68 035e iload        2
+69 03f2              1
+70 0713 branch       45
+71 035e iload        0
+72 0511 push         (0, 360720)
+73 035e iload        7
+74 07a3              0
+75 0592 istore       5
+76 0592 istore       4
+77 035e iload        4
+78 0511 push         (0, -1)
+79 0412 branch_ne    1
+80 0713 branch       34
+81 035e iload        4
+82 079a              0
+83 051a switch       0
+84 0713 branch       6
+85 035e iload        4
+86 0511 push         (0, 364640)
+87 0511 push         (0, 0)
+88 07a3              0
+89 0592 istore       3
+90 0713 branch       2
+91 0511 push         (0, -1)
+92 0592 istore       3
+93 035e iload        3
+94 0511 push         (0, -1)
+95 0412 branch_ne    1
+96 0713 branch       18
+97 035e iload        6
+98 0511 push         (0, 0)
+99 00ab              1
+100 0713 branch       4
+101 025a sload        1
+102 0511 push         (2, '<br>')
+103 0267              2
+104 0717 sstore       1
+105 025a sload        1
+106 0511 push         (2, '- ')
+107 035e iload        3
+108 086b              0
+109 0267              3
+110 0717 sstore       1
+111 035e iload        6
+112 0511 push         (0, 1)
+113 001d add          0
+114 0592 istore       6
+115 0713 branch       -53
+116 0511 push         (0, 0)
+117 0592 istore       6
+118 0511 push         (0, -1)
+119 0592 istore       7
+120 0511 push         (2, '')
+121 0717 sstore       2
+122 0511 push         (0, 352528)
+123 035e iload        0
+124 0511 push         (0, 0)
+125 01e9              0
+126 0592 istore       8
+127 0511 push         (0, -1)
+128 0592 istore       9
+129 035e iload        7
+130 0511 push         (0, 1)
+131 001d add          0
+132 0592 istore       7
+133 035e iload        7
+134 035e iload        8
+135 03f2              1
+136 0713 branch       27
+137 072d              0
+138 0592 istore       9
+139 035e iload        9
+140 0511 push         (0, -1)
+141 0412 branch_ne    1
+142 0713 branch       20
+143 035e iload        6
+144 0511 push         (0, 0)
+145 00ab              1
+146 0713 branch       4
+147 025a sload        2
+148 0511 push         (2, '<br>')
+149 0267              2
+150 0717 sstore       2
+151 025a sload        2
+152 0511 push         (2, '- ')
+153 035e iload        9
+154 0511 push         (0, 352288)
+155 0511 push         (0, 0)
+156 07a3              0
+157 0267              3
+158 0717 sstore       2
+159 035e iload        6
+160 0511 push         (0, 1)
+161 001d add          0
+162 0592 istore       6
+163 0713 branch       -35
+164 0511 push         (2, '')
+165 0717 sstore       3
+166 035e iload        0
+167 0511 push         (0, 360464)
+168 0511 push         (0, 0)
+169 07a3              0
+170 051a switch       1
+171 0713 branch       59
+172 025a sload        0
+173 025f              0
+174 0511 push         (0, 0)
+175 00ab              1
+176 0713 branch       5
+177 025a sload        3
+178 0511 push         (2, 'Materials:<br>')
+179 025a sload        0
+180 0267              3
+181 0717 sstore       3
+182 025a sload        1
+183 025f              0
+184 0511 push         (0, 0)
+185 00ab              1
+186 0713 branch       14
+187 025a sload        3
+188 025f              0
+189 0511 push         (0, 0)
+190 00ab              1
+191 0713 branch       4
+192 025a sload        3
+193 0511 push         (2, '<br><br>')
+194 0267              2
+195 0717 sstore       3
+196 025a sload        3
+197 0511 push         (2, 'Artefacts:<br>')
+198 025a sload        1
+199 0267              3
+200 0717 sstore       3
+201 025a sload        2
+202 025f              0
+203 0511 push         (0, 0)
+204 00ab              1
+205 0713 branch       14
+206 025a sload        3
+207 025f              0
+208 0511 push         (0, 0)
+209 00ab              1
+210 0713 branch       4
+211 025a sload        3
+212 0511 push         (2, '<br><br>')
+213 0267              2
+214 0717 sstore       3
+215 025a sload        3
+216 0511 push         (2, 'Locations:<br>')
+217 025a sload        2
+218 0267              3
+219 0717 sstore       3
+220 0713 branch       10
+221 025a sload        2
+222 025f              0
+223 0511 push         (0, 0)
+224 00ab              1
+225 0713 branch       5
+226 025a sload        3
+227 0511 push         (2, 'Material cache locations:<br>')
+228 025a sload        2
+229 0267              3
+230 0717 sstore       3
+231 025a sload        3
+232 0495 return       0
+233 0511 push         (2, '')
+234 0495 return       0

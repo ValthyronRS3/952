@@ -1,0 +1,121 @@
+{{Infobox Item
+|version1 = attuned
+|version2 = unattuned
+|name1 = Deathwarden nexus
+|name2 = Deathwarden nexus (unattuned)
+|image1 = [[File:Deathwarden nexus.png]]
+|image2 = [[File:Deathwarden nexus (unattuned).png]]
+|release = [[20 November]] [[2023]]
+|update = Vorkath, Battle for Forinthry - This Week In RuneScape
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable1 = Yes
+|equipable2 = No
+|stackable = No
+|disassembly = No
+|noteable = No
+|options1 = Wear, Fill, Check contents, Use, Retrieve contents, Drop, Examine
+|options2 = Attune, Use, Destroy, Examine
+|options_equipped1 = Remove, Fill, Check contents, Retrieve contents, Examine
+|options_equipped2 = N/A
+|options_bank1 = Wear, Retrieve contents
+|options_bank2 = None
+|value = 160000
+|alchable = No
+|destroy1 = Drop
+|destroy2 = Your nexus will be destroyed. You will need to craft another to reobtain it.
+|kept = reclaimable
+|examine1 = This nexus provides access to a pocket of extra dimensional space for storing objects of necromantic power.
+|examine2 = Bind this nexus to a pocket of extra dimensional space to store objects of necromantic power.
+|weight = 1
+|id1 = 56142
+|id2 = 56141
+|calcvalue = {#expr: {calcvalue¦Ensouled bar} + {GETotal¦Silver bar¦Sapphire} }
+}}
+[[File:Deathwarden nexus detail.png|left|100px]]
+A '''deathwarden nexus''' is an [[Items|item]] that can be used to store [[ectoplasm]] and [[necrotic runes]] for use in [[Necromancy]]. [[Nexuses]] function similarly to [[large rune pouch]]es in that they allow Necromancy [[incantations]] to be cast using the runes contained within them. Just like pouches, a nexus can hold up to a maximum stack (2,147,483,647) of each necrotic rune.
+
+The unattuned deathwarden nexus is crafted using the [[soul forge]] within the [[City of Um]] in the tier 60 section, requiring an [[ensouled bar]], a [[silver bar]], and a cut [[sapphire]]. Only completion of [[Kili Row]] is required. Before the deathwarden nexus can be used to store ectoplasm and necrotic runes, it must be attuned at the [[dark portal]] located in the City of Um by choosing its ''Atune'' option (no additional materials are required).
+
+If a player has a deathwarden nexus in their [[backpack]] or equipped, runes inside can directly be used to upgrade Necromancy equipment at [[Soul forge]], without a need to carry extra runes in backpack.
+
+All nexuses share the same storage, regardless of having multiple nexuses.
+
+Dying in [[dangerous PvP]] will drop an attuned nexus to the floor for the owner to retrieve; the runes and ectoplasm within are unaffected and can be accessed via another nexus (whether or not the original nexus is retrieved, or the new nexus was owned prior to the death). The killer receives nothing in place of the nexus.
+
+==Combat stats==
+{{Infobox Bonuses
+|requirements = {{sc|necromancy|60}}
+|class = necromancy
+|slot = ammo
+|tier = 60
+|damage = 0.0
+|style = none
+}}
+
+==Rune pouch setup==
+{{Rune pouch setup}}
+
+==Creation==
+{{Switch infobox
+|text1 = attuned
+|item1 = {{Infobox Recipe
+|members = Yes
+|ticks = 0
+|skill = No
+|facility = Dark portal
+|mat1 = Deathwarden nexus#unattuned
+|mat1img = Deathwarden nexus (unattuned).png
+|mat1name = Deathwarden nexus (unattuned)
+|mat1cost = calcvalue
+|output1 = Deathwarden nexus
+|output1cost = no
+}}
+|text2 = unattuned
+|item2 = {{Infobox Recipe
+|members = Yes
+|ticks = 5
+|skill1 = Crafting
+|skill1lvl = 55
+|skill1boostable = 1
+|skill1exp = 115
+|facility = Soul forge
+|mat1 = Ensouled bar
+|mat1cost = calcvalue
+|mat2 = Silver bar
+|mat3 = Sapphire
+|output1 = Deathwarden nexus#unattuned
+|output1img = Deathwarden nexus (unattuned).png
+|output1name = Deathwarden nexus (unattuned)
+|output1cost = no
+}}
+}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Back To Our Square Roots|date=27 April 2026}}
+** Death reclaim costs for all Rune Pouches, Quivers, and Nexuses no longer scale with the amount of ammo stored. These items now have a fixed reclaim fee.
+
+* {{UL|type=patch|update=Requiem For a Dragon Launch - This Week In RuneScape|date=22 April 2024}}
+** Deathwarden Nexus can be used to craft Necromancy gear only when its in the player's inventory or when worn.
+
+* {{UL|type=patch|update=Requiem For a Dragon Launch - This Week In RuneScape|date=22 April 2024}}
+** It is no longer possible to use Deathwarden Nexus to upgrade and craft Necromancy gear without having it  in the player's inventory or worn.
+
+* {{UL|type=patch|update=Kandarin Area Graphical Update - This Week In RuneScape|date=15 January 2024}}
+** The contents of a Deathwarden Nexus are now visible after death.
+
+* {{UL|type=update|update=Vorkath, Battle for Forinthry - This Week In RuneScape|date=20 November 2023}}
+** Added to game.
+}}
+
+==Trivia==
+* Although it uses a sapphire in its creation, its colouration resembles that of [[moonstone jewellery]].
+
+{{Rune pouch}}
+{{Storage items}}
+[[pt:Nexus de sentinela da morte]]

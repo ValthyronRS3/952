@@ -1,0 +1,243 @@
+# id	line	reason	condition
+113894	352	no 950 map placement carrying a navigation option	object.getId() == 113894
+111940	621	gated by a requirement/quest/controller/item check in the legacy block	object.getId() == 111940
+6150	646	single placement at 5536,9118,3 is 2025 tiles from the legacy destination 3511,3693 and no partner object stands within 6 tiles of it	object.getId() == 6150
+2273	655	single placement at 2631,10002,0 is 1951 tiles from the legacy destination 3972,5553 and no partner object stands within 6 tiles of it	object.getId() == 2273
+103520	666	gated by a requirement/quest/controller/item check in the legacy block	object.getId() == 103520
+-	690	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(steppingStoneTile);
+-	697	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(southTile);
+-	707	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(steppingStoneTile);
+-	714	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(northTile);
+101305	730	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(tile);
+101305	743	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(tile);
+-	870	no object id condition within 12 lines	
+-	936	no object id condition within 12 lines	
+-	1002	no object id condition within 12 lines	
+-	1191	no object id condition within 12 lines	
+-	1232	no object id condition within 12 lines	
+-	1286	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(tile1);
+-	1326	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(toTile);
+-	1370	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(toTile);
+-	1378	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(tile);
+75463	1402	gated by a requirement/quest/controller/item check in the legacy block	object.getId() == 75463
+-	1405	no object id condition within 12 lines	
+101766	1472	4 placements, none within 24 tiles of the legacy destination 3198,6940	id == 101766
+82049	1553	no 950 map placement carrying a navigation option	id == 82049
+17223	1594	3 placements, none within 24 tiles of the legacy destination 3005,3203	id == 17223
+109364|109350	1662	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX(), 2819, 0));
+109364|109350	1665	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX(), 2812, 0));
+69197	1696	first option 'Open' is not a movement option	id == 69197 || id == 69198
+69198	1696	first option 'Open' is not a movement option	id == 69197 || id == 69198
+69197	1702	first option 'Open' is not a movement option	id == 69197 || id == 69198
+69198	1702	first option 'Open' is not a movement option	id == 69197 || id == 69198
+2647	1711	no 950 map placement carrying a navigation option	id == 2647 && objectX == 2933 && objectY == 3289 && objectPlane == 0
+2647	1717	no 950 map placement carrying a navigation option	id == 2647 && objectX == 2933 && objectY == 3289 && objectPlane == 0
+7138	1723	no 950 map placement carrying a navigation option	id == 7138
+87998	1808	2 placements, none within 24 tiles of the legacy destination 3540,3311	id == 87998
+34548	1822	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(object.getX() + (rot1 == 3 ? 1 : rot1 == 2 ? -1 : 0), object.getY() + (rot1
+-	1875	no object id condition within 12 lines	
+-	1895	no object id condition within 12 lines	
+-	1936	no object id condition within 12 lines	
+34550	1948	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(object.getX() + (rot2 == 2 ? 2 : 0), object.getY() + (rot2 == 2 ? 1 : 0), p
+84909	2018	7 placements, none within 24 tiles of the legacy destination 2972,3431	id == 84909
+50552	2028	gated by a requirement/quest/controller/item check in the legacy block	id == 50552
+-	2109	no object id condition within 12 lines	
+-	2121	no object id condition within 12 lines	
+-	2132	no object id condition within 12 lines	
+-	2214	no object id condition within 12 lines	
+-	2219	no object id condition within 12 lines	
+100255	2283	4 placements, none within 24 tiles of the legacy destination 5160,7590	id == 100255
+100850	2294	gated by a requirement/quest/controller/item check in the legacy block	id == 100850
+100937	2299	single placement at 6168,1037,0 is 3171 tiles from the legacy destination 2997,3439 and no partner object stands within 6 tiles of it	id == 100937
+56805	2469	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX(), outSide1 ? object.getY() - 1 : object.getY() + 1, 0));
+2832	2488	relative or conditional destination (not a fixed tile)	player.useStairs(3303, new WorldTile((isTravelingWest ? -2 : 2) + player.getX(), player.getY(), 0), 4, 5, null
+2830|2831	2494	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(player.getX(), id == 2831 ? 3026 : 3029, 0), 1, 2);
+4627	2509	3 placements, none within 24 tiles of the legacy destination 2893,3567	id == 4627
+10229	2524	3 placements, none within 24 tiles of the legacy destination 1912,4367	id == 10229
+97412	2529	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(object.getX(),
+66973	2542	7 placements, none within 24 tiles of the legacy destination 2206,4934	id == 66973
+42794	2551	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(object.getX(), object.getY() + 7, 0), 0, 1);
+42795	2554	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(object.getX(), object.getY() - 6, 0), 0, 1);
+68134	2571	3 placements, none within 24 tiles of the legacy destination 4667,5059	id == 68134
+68135	2574	3 placements, none within 24 tiles of the legacy destination 2845,3170	id == 68135
+84702	2581	gated by a requirement/quest/controller/item check in the legacy block	id == 84702
+84724	2584	3 placements, none within 24 tiles of the legacy destination 2500,2887	id == 84724
+32069	2594	no 950 map placement carrying a navigation option	id == 32069
+2468	2598	3 placements, none within 24 tiles of the legacy destination 3307,3476	id == 2468
+2477	2606	single placement at 2468,4888,1 is 1659 tiles from the legacy destination 4127,5848 and no partner object stands within 6 tiles of it	id == 2477
+2477	2608	single placement at 2468,4888,1 is 1732 tiles from the legacy destination 2597,3156 and no partner object stands within 6 tiles of it	id == 2477
+19171	2630	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(outSide2 ? object.getX() + 1 : object.getX(), player.getY(), 0), 1, 2);
+2186	2657	duplicate of an earlier legacy row for the same placement	id == 2186
+68983	2671	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(2462, (player.getY() <= 3383 ? 3384 : 3383), 0));
+14922	2675	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(2344, (player.getY() <= 3652 ? 3655 : 3650), 0));
+2811|2812	2689	relative or conditional destination (not a fixed tile)	player.useStairs(id == 2812 ? 827 : -1, id == 2812 ? new WorldTile(2501, 2989, 0) : new WorldTile(2574, 3029, 
+2231	2717	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(objectX == 2792 ? 2795 : 2791, 2979, 0), 1, 2, objectX == 2792 ? "You climb
+23157	2719	single placement at 2689,10125,0 is 40 tiles from the legacy destination 2729,3734 and no partner object stands within 6 tiles of it	id == 23157
+492	2723	duplicate of an earlier legacy row for the same placement	id == 492 && objectX == 2856 && objectY == 3168
+1764	2725	duplicate of an earlier legacy row for the same placement	id == 1764 && objectX == 2856 && objectY == 9569
+2158	2727	2 placements, none within 24 tiles of the legacy destination 3104,3163	id == 2158
+2157	2729	2 placements, none within 24 tiles of the legacy destination 2908,3332	id == 2157
+2156	2731	2 placements, none within 24 tiles of the legacy destination 2702,3405	id == 2156
+73681	2757	relative or conditional destination (not a fixed tile)	player.useStairs(-1, dest, 1, 2);
+77053	2767	relative or conditional destination (not a fixed tile)	player.useStairs(-1, player.transform(0, isNorth ? -8 : 8, 0), 2, 3, "You slash your way through the marsh and
+32738	2769	9 placements, none within 24 tiles of the legacy destination 2858,3577	id == 32738
+4918	2771	relative or conditional destination (not a fixed tile)	player.useStairs(4853, new WorldTile(player.getX() == 3446 ? 3444 : 3446, object.getY(), 0), 2, 3);
+12776	2773	relative or conditional destination (not a fixed tile)	player.useStairs(4853, new WorldTile(player.getX() == 3474 ? 3473 : 3474, object.getY(), 0), 2, 3);
+17757|17760	2775	relative or conditional destination (not a fixed tile)	player.useStairs(4853, new WorldTile(object.getX(), object.getY() == player.getY() ? 3243 : 3244, 0), 2, 3);
+20979	2777	no 950 map placement carrying a navigation option	id == 20979
+4913	2779	no 950 map placement carrying a navigation option	id == 4913 && objectX == 3440 && objectY == 3232
+3522	2783	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(objectX, 3332, 0), 0, 1);
+3522	2785	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(objectX, 3329, 0), 0, 1);
+9738|9330	2788	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(outSide3 ? object.getX() - 1 : object.getX() + 1, player.getY(), 0));
+18411	2792	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile((player.getX() - 0), (player.getY()), +1));
+18411	2795	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile((player.getX() - 0), (player.getY()), -1));
+4914	2801	no 950 map placement carrying a navigation option	id == 4914 && objectX == 3430 && objectY == 3233
+4921	2807	single placement at 3404,9631,0 is 25 tiles from the legacy destination 3429,3233 and no partner object stands within 6 tiles of it	id == 4921 && objectX == 3404 && objectY == 9631
+4915	2811	no 950 map placement carrying a navigation option	id == 4915 && objectX == 3429 && objectY == 3225
+28515	2813	ambiguous: 2 placements equally near the destination	id == 28515
+89742	2824	no 950 map placement carrying a navigation option	id == 89742
+97217	2838	single placement at 4765,6078,1 is 2724 tiles from the legacy destination 2367,3354 and no partner object stands within 6 tiles of it	id == 97217
+97056	2871	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile((player.getX() <= 4530 ? 4532 : 4530), 6029, 0));
+97057	2877	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(4531, (player.getY() <= 6062 ? 6064 : 6062), 0));
+97183	2883	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(4512, (player.getY() <= 6051 ? 6053 : 6051), 0));
+97184	2890	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile((player.getX() >= 4502 ? 4500 : 4502), 6023, 0));
+97184	2892	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(4492, (player.getY() <= 6054 ? 6056 : 6054), 0));
+2022	2907	no 950 map placement carrying a navigation option	id == 2022
+32711	2919	first option 'Open' is not a movement option	id == 32711
+-	2951	no object id condition within 12 lines	
+25216	2962	no 950 map placement carrying a navigation option	id == 25216
+28515	2969	ambiguous: 2 placements equally near the destination	id == 28515
+28516	2971	ambiguous: 2 placements equally near the destination	id == 28516
+1987	2981	no 950 map placement carrying a navigation option	id == 1987
+10283|1996	2983	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX(), id == 10283 ? 3467 : 3476, 0));
+84715	3073	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(player.getX() <= 1132 ? 1135 : 1132, player.getY(), 1), 0, 1);
+84715	3078	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(player.getX(), player.getY() <= 652 ? 654 : 652, 1), 0, 1);
+-	3083	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(player.getX() <= 1150 ? 1152 : 1150, player.getY(), 1), 0, 1);
+-	3088	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(player.getX(), player.getY() <= 626 ? 628 : 626, 1), 0, 1);
+-	3093	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(player.getX() <= 1065 ? 1067 : 1065, player.getY(), 1), 0, 1);
+-	3112	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(toTile3);
+29099	3142	relative or conditional destination (not a fixed tile)	player.useStairs(1133, new WorldTile(2596, player.getY() <= 2869 ? 2871 : 2869, 0), 1, 2);
+31149	3150	relative or conditional destination (not a fixed tile)	player.useStairs(isEntering3 ? 9221 : 9220, new WorldTile(objectX + (isEntering3 ? 1 : 0), objectY, 0), 1, 2);
+2333|2334|2335	3163	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(object);
+82728	3244	first option 'Open' is not a movement option	id == 82728
+82728	3246	first option 'Open' is not a movement option	id == 82728
+82666|82669	3251	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(player.getX(), player.getY(), 1), 0, 0);
+82488	3255	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(3411, player.getY(), 3), 0, 0);
+82489	3259	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(3435, player.getY(), 3), 0, 0);
+82490	3263	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(3415, player.getY(), 2), 0, 0);
+82491	3267	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(3431, player.getY(), 2), 0, 0);
+82605	3276	gated by a requirement/quest/controller/item check in the legacy block	id == 82605
+82605	3279	gated by a requirement/quest/controller/item check in the legacy block	id == 82605
+9038|9039	3297	relative or conditional destination (not a fixed tile)	player.useStairs(-1, destination, 0, 0);
+75491	3301	no 950 map placement carrying a navigation option	id == 75491
+114205	3313	no 950 map placement carrying a navigation option	id == 114205
+114204	3317	no 950 map placement carrying a navigation option	id == 114204
+114203	3321	no 950 map placement carrying a navigation option	id == 114203
+114523	3325	no 950 map placement carrying a navigation option	id == 114523
+75882	3330	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(3332, player.getY(), 0), 0, 0);
+75882	3332	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(3335, player.getY(), 0), 0, 0);
+42219	3361	gated by a requirement/quest/controller/item check in the legacy block	id == 42219
+63094	3367	3 placements, none within 24 tiles of the legacy destination 3410,3329	id == 63094
+2406	3407	3 placements, none within 24 tiles of the legacy destination 2452,4473	id == 2406
+44339	3423	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX() - 7, player.getY(), player.getPlane()));
+44339	3425	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX() + 7, player.getY(), player.getPlane()));
+77052	3435	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX() + 5, player.getY(), player.getPlane()));
+77052	3437	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX() - 5, player.getY(), player.getPlane()));
+48189	3522	duplicate of an earlier legacy row for the same placement	object.getId() == 48189 || object.getId() == 42891
+42891	3522	no 950 map placement carrying a navigation option	object.getId() == 48189 || object.getId() == 42891
+48188	3530	duplicate of an earlier legacy row for the same placement	object.getId() == 48188
+52860	3557	gated by a requirement/quest/controller/item check in the legacy block	object.getId() == 52860
+96782	3595	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(player.getHomeTile());
+92120	3610	no 950 map placement carrying a navigation option	object.getId() == 92120
+-	3628	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(toTile1);
+-	3636	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(toTile2);
+47237	3675	gated by a requirement/quest/controller/item check in the legacy block	id == 47237
+47237	3677	gated by a requirement/quest/controller/item check in the legacy block	id == 47237
+47232	3697	2 placements, none within 24 tiles of the legacy destination 1661,5257	id == 47232
+2473	3702	3 placements, none within 24 tiles of the legacy destination 2869,3017	id == 2473
+2473	3704	3 placements, none within 24 tiles of the legacy destination 3039,4834	id == 2473
+2460	3710	3 placements, none within 24 tiles of the legacy destination 2400,4835	id == 2460
+2474	3716	9 placements, none within 24 tiles of the legacy destination 3058,3590	id == 2474
+2474	3718	9 placements, none within 24 tiles of the legacy destination 3051,3445	id == 2474
+2474	3720	9 placements, none within 24 tiles of the legacy destination 3311,3256	id == 2474
+2474	3722	9 placements, none within 24 tiles of the legacy destination 3163,3185	id == 2474
+2474	3724	9 placements, none within 24 tiles of the legacy destination 3128,3403	id == 2474
+2466	3730	3 placements, none within 24 tiles of the legacy destination 2983,3512	id == 2466
+2471	3742	12 placements, none within 24 tiles of the legacy destination 2410,4377	id == 2471
+-	3765	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(toTile4);
+-	3787	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(toTile5);
+64359	3816	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX(), player.getY(), player.getPlane() - 1));
+64361	3833	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX(), player.getY(), player.getPlane() + 1));
+64361	3835	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX(), player.getY(), player.getPlane() + 1));
+91557	3932	3 placements, none within 24 tiles of the legacy destination 4512,6289	id == 91557
+91553	3941	4 placements, none within 24 tiles of the legacy destination 3699,3420	id == 91553
+91661	3953	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(toTile);
+-	4034	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(toTile6);
+2350	4055	no 950 map placement carrying a navigation option	id == 2350 && (object.getX() == 3352 && object.getY() == 3417 && object.getPlane() == 0)
+2353	4057	950 placement absent at the legacy tile 3177,5730	id == 2353 && (object.getX() == 3177 && object.getY() == 5730 && object.getPlane() == 0)
+42425	4175	950 placement absent at the legacy tile 3220,3222	id == 42425 && object.getX() == 3220 && object.getY() == 3222
+46500	4187	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(player.getHomeTile().getX(), player.getHomeTile().getY(), player.getHomeTil
+77098	4198	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(x1, player.getY(), 0));
+9293	4205	relative or conditional destination (not a fixed tile)	player.useStairs(844, new WorldTile(x2, 9799, 0), 1, 1, "You've successfully squeeze through the pipe.");
+9294	4212	gated by a requirement/quest/controller/item check in the legacy block	id == 9294
+9294	4214	gated by a requirement/quest/controller/item check in the legacy block	id == 9294
+74864	4219	no 950 map placement carrying a navigation option	id == 74864
+18342	4257	950 placement absent at the legacy tile 3075,10057	id == 18342 && object.getX() == 3075 && object.getY() == 10057
+42220	4263	no 950 map placement carrying a navigation option	id == 42220
+31002	4269	gated by a requirement/quest/controller/item check in the legacy block	id == 31002 && player.getQuestManager().completedQuest(Quests.PERIL_OF_ICE_MONTAINS)
+31012	4271	gated by a requirement/quest/controller/item check in the legacy block	id == 31012 && player.getQuestManager().completedQuest(Quests.PERIL_OF_ICE_MONTAINS)
+114255	4275	no 950 map placement carrying a navigation option	id == 114255 && object.getX() == 3059 && object.getY() == 3376
+2113	4287	gated by a requirement/quest/controller/item check in the legacy block	id == 2113
+-	4321	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(tile);
+-	4328	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(tile);
+-	4335	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(tile);
+-	4385	no object id condition within 12 lines	
+29355	4452	950 placement absent at the legacy tile 3230,9904	id == 29355 && object.getX() == 3230 && object.getY() == 9904
+24366	4456	no 950 map placement carrying a navigation option	id == 24366
+882	4458	no 950 map placement carrying a navigation option	id == 882 && object.getX() == 3237 && object.getY() == 3458
+26934	4463	no 950 map placement carrying a navigation option	id == 26934
+29355	4471	950 placement absent at the legacy tile 3116,9852	id == 29355 && object.getX() == 3116 && object.getY() == 9852
+27254	4514	3 placements, none within 24 tiles of the legacy destination 3087,3488	id == 27254
+12230	4536	no 950 map placement carrying a navigation option	id == 12230 && object.getX() == 1752 && object.getY() == 5136
+38811	4564	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX() + 4, player.getY(), player.getPlane()));
+38811	4568	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX() == 2921 ? 2917 : 2921, player.getY(), player.getPlane()));
+38811	4571	relative or conditional destination (not a fixed tile)	player.setNextWorldTile(new WorldTile(player.getX() - 4, y1, player.getPlane()));
+82014	4582	3 placements, none within 24 tiles of the legacy destination 2974,1746	id == 82014
+37928	4589	3 placements, none within 24 tiles of the legacy destination 3214,3782	id == 37928 && object.getX() == 2883 && object.getY() == 4370
+38815	4597	gated by a requirement/quest/controller/item check in the legacy block	id == 38815 && object.getX() == 3209 && object.getY() == 3780 && object.getPlane() == 0
+20600	4602	duplicate of an earlier legacy row for the same placement	id == 20600
+2475	4613	3 placements, none within 24 tiles of the legacy destination 4127,5848	id == 2475
+2472	4621	3 placements, none within 24 tiles of the legacy destination 2858,3379	id == 2472
+4493	4625	no 950 map placement carrying a navigation option	id == 4493
+4496	4631	no 950 map placement carrying a navigation option	id == 4496
+4495	4633	no 950 map placement carrying a navigation option	id == 4495
+9319	4637	no 950 map placement carrying a navigation option	id == 9319
+9319	4640	no 950 map placement carrying a navigation option	id == 9319
+9320	4646	no 950 map placement carrying a navigation option	id == 9320
+9320	4649	no 950 map placement carrying a navigation option	id == 9320
+2459	4694	4 placements, none within 24 tiles of the legacy destination 2464,4818	id == 2459
+62676	4726	2 placements, none within 24 tiles of the legacy destination 3374,3093	id == 62676
+104453	4734	duplicate of an earlier legacy row for the same placement	id == 104453
+32048	4736	950 placement absent at the legacy tile 3043,10328	id == 32048 && object.getX() == 3043 && object.getY() == 10328
+67050	4770	3 placements, none within 24 tiles of the legacy destination 3359,6110	id == 67050
+67053	4772	3 placements, none within 24 tiles of the legacy destination 3120,3519	id == 67053
+92119	4786	no 950 map placement carrying a navigation option	id == 92119
+-	5386	no object id condition within 12 lines	
+82481	5491	outside handleOption1 (option-1 handler)	id == 82481
+82485	5495	outside handleOption1 (option-1 handler)	id == 82485
+17819	5499	outside handleOption1 (option-1 handler)	id == 17819
+91172	5544	outside handleOption1 (option-1 handler)	object.getId() == 91172
+91172	5549	outside handleOption1 (option-1 handler)	object.getId() == 91172
+82667|82483	5611	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(player.getX(), player.getY(), 2), 0, 0);
+87997	5618	outside handleOption1 (option-1 handler)	id == 87997
+6775	6484	outside handleOption1 (option-1 handler)	object.getId() == 6775
+91172	6552	outside handleOption1 (option-1 handler)	object.getId() == 91172
+91172	6557	outside handleOption1 (option-1 handler)	object.getId() == 91172
+82667|82483	6566	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(player.getX(), player.getY(), 0), 0, 0);
+110591	6647	outside handleOption1 (option-1 handler)	object.getId() == 110591
+82016	6811	outside handleOption1 (option-1 handler)	id == 82016
+-	6938	no object id condition within 12 lines	
+-	7357	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(player.getX(), player.getY(), player.getPlane() + 1), 0, 1);
+-	7362	relative or conditional destination (not a fixed tile)	player.useStairs(-1, new WorldTile(player.getX(), player.getY(), player.getPlane() - 1), 0, 1);
+39191	7388	relative or conditional destination (not a fixed tile)	player.useStairs(828, new WorldTile(player.getX(), player.getY(), player.getPlane() + 1), 1, 2);
+-	7393	relative or conditional destination (not a fixed tile)	player.useStairs(828, new WorldTile(player.getX(), player.getY(), player.getPlane() - 1), 1, 2);

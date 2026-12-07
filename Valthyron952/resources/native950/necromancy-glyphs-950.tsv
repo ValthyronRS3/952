@@ -1,0 +1,36 @@
+# Necromancy ritual-site components for revision 950.
+# name	kind	record	activeNpc	depletedNpc	level	xp	durabilityUm	effect
+# Levels, experience and ink costs live in the cache production record (params 2645, 2697,
+# 2655../2665..) and are cross-checked against this file by Native950NecromancyAssets.components().
+# Durability is wiki data (Rituals#Glyph durability; Um values - Ungael is 20% more, rounded down, applied in
+# Native950NecromancyUngael.durability: 6 (7), 12 (14), 18 (21), 3 (3), 6 (7), 9 (10)).
+# Creature pairs are the cache's own "<name>" / "<name> (depleted)" rows, dumps/npcs.txt 30434-30491.
+Elemental I	glyph	55638	30434	30435	1	10.0	6
+Elemental II	glyph	55639	30436	30437	60	44.0	12
+Elemental III	glyph	55640	30438	30439	90	60.0	18
+Reagent I	glyph	55641	30440	30441	5	10.0	6
+Reagent II	glyph	55642	30442	30443	60	44.0	12
+Reagent III	glyph	55643	30444	30445	90	60.0	18
+Commune I	glyph	55644	30446	30447	1	10.0	6
+Commune II	glyph	55645	30448	30449	60	44.0	12
+Commune III	glyph	55646	30450	30451	90	60.0	18
+Change I	glyph	55647	30452	30453	20	21.0	6
+Change II	glyph	55648	30454	30455	60	44.0	12
+Change III	glyph	55649	30456	30457	95	84.0	18
+Multiply I	glyph	55650	30458	30459	30	40.5	3	output+20,attraction+20
+Multiply II	glyph	55651	30460	30461	66	70.5	6	output+40,attraction+40
+Multiply III	glyph	55652	30462	30463	103	181.5	9	output+60,attraction+60
+Speed I	glyph	55653	30464	30465	45	52.5	3	duration-5,attraction+30
+Speed II	glyph	55654	30466	30467	81	82.5	6	duration-10,attraction+60
+Speed III	glyph	55655	30468	30469	102	174.0	9	duration-15,attraction+90
+Protection I	glyph	55656	30470	30471	36	45.0	3	disturbance+20,attraction+20
+Protection II	glyph	55657	30472	30473	69	73.5	6	disturbance+40,attraction+40
+Protection III	glyph	55658	30474	30475	101	168.0	9	disturbance+60,attraction+60
+Attraction I	glyph	55659	30476	30477	61	66.0	3	attraction+50
+Attraction II	glyph	55660	30478	30479	95	126.0	6	attraction+100
+Attraction III	glyph	55661	30480	30481	107	210.0	9	attraction+150
+Basic ritual candle	light	55662	30482	30483	1	1.0	6
+Candle	light	55663	30484	30485	1	1.0	9
+Regular ritual candle	light	55664	30486	30487	20	2.0	12
+Greater flaming skull	light	55666	30490	30491	40	3.0	36
+Greater ritual candle	light	55665	30488	30489	60	3.0	18

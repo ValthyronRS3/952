@@ -1,0 +1,58 @@
+SWITCHES [{1577: 1, 1668: 11, 1578: 36, 1669: 39, 6362: 46}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       48
+3 0895 gosub        12432
+4 0511 push         (0, 4)
+5 0454              1
+6 0713 branch       3
+7 0511 push         (0, 1)
+8 0495 return       0
+9 0713 branch       2
+10 0511 push         (0, 0)
+11 0495 return       0
+12 0713 branch       40
+13 0030 getvarbit    5900032
+14 0511 push         (0, 1)
+15 0647 branch_eq    16
+16 0030 getvarbit    5900288
+17 0511 push         (0, 1)
+18 0647 branch_eq    13
+19 0030 getvarbit    5900544
+20 0511 push         (0, 1)
+21 0647 branch_eq    10
+22 0030 getvarbit    5900800
+23 0511 push         (0, 1)
+24 0647 branch_eq    7
+25 0030 getvarbit    5901312
+26 0511 push         (0, 1)
+27 0647 branch_eq    4
+28 0030 getvarbit    5901056
+29 0511 push         (0, 1)
+30 0647 branch_eq    1
+31 0713 branch       3
+32 0511 push         (0, 0)
+33 0495 return       0
+34 0713 branch       2
+35 0511 push         (0, 1)
+36 0495 return       0
+37 0713 branch       15
+38 0511 push         (0, 1)
+39 0495 return       0
+40 0713 branch       12
+41 0030 getvarbit    4557056
+42 0511 push         (0, 1)
+43 0647 branch_eq    1
+44 0713 branch       2
+45 0511 push         (0, 1)
+46 0495 return       0
+47 0713 branch       5
+48 0511 push         (0, 1)
+49 0495 return       0
+50 0713 branch       2
+51 0511 push         (0, 0)
+52 0495 return       0
+53 0511 push         (0, 0)
+54 0495 return       0
+55 0511 push         (0, 0)
+56 0495 return       0

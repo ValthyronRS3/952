@@ -1,0 +1,28 @@
+0000 0895 gosub        12477
+0001 0511 push         (0, 7950)
+0002 03f2              4
+0003 0895 gosub        12477
+0004 0511 push         (0, 7980)
+0005 00ab              1
+0006 0713 branch       2
+0007 0511 push         (0, 0)
+0008 0495 return       0
+0009 0030 getvarbit    14063616
+0010 0511 push         (0, 1)
+0011 0647 branch_eq    1
+0012 0713 branch       10
+0013 0030 getvarbit    14063872
+0014 0511 push         (0, 1)
+0015 0647 branch_eq    1
+0016 0713 branch       6
+0017 0030 getvarbit    14064128
+0018 0511 push         (0, 1)
+0019 0647 branch_eq    1
+0020 0713 branch       2
+0021 0511 push         (0, 0)
+0022 0495 return       0
+0023 0511 push         (0, 1)
+0024 0495 return       0
+0025 0511 push         (0, -1)
+0026 0495 return       0
+SWITCHES []

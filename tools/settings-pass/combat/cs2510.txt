@@ -1,0 +1,95 @@
+0511 push         (0, 0)
+0511 push         (0, 74)
+0511 push         (0, 14569)
+035e iload        0
+067c              0
+0592 istore       2
+0511 push         (0, 0)
+0511 push         (0, 74)
+0511 push         (0, 14569)
+035e iload        1
+067c              0
+0592 istore       3
+035e iload        3
+0511 push         (0, -1)
+0647 branch_eq    1
+0713 branch       2
+0895 gosub        2511
+0495 return       0
+0895 gosub        20387
+035e iload        3
+0511 push         (0, 127024)
+072a              0
+0511 push         (0, 0)
+0647 branch_eq    1
+0713 branch       53
+035e iload        3
+0511 push         (0, 127040)
+0511 push         (0, 0)
+07a3              0
+051a switch       0
+0713 branch       41
+0030 getvarbit    9943552
+0511 push         (0, 1)
+0647 branch_eq    1
+0713 branch       2
+0895 gosub        2511
+0495 return       0
+0713 branch       34
+0030 getvarbit    9943552
+0511 push         (0, 0)
+0647 branch_eq    1
+0713 branch       2
+0895 gosub        2511
+0495 return       0
+0713 branch       27
+0106              0
+0511 push         (0, 8)
+0412 branch_ne    1
+0713 branch       2
+0895 gosub        2511
+0495 return       0
+0713 branch       20
+0312              0
+0511 push         (0, 1)
+0412 branch_ne    1
+0713 branch       2
+0895 gosub        2511
+0495 return       0
+0713 branch       13
+0895 gosub        19316
+0511 push         (0, 0)
+0647 branch_eq    1
+0713 branch       2
+0895 gosub        2511
+0495 return       0
+0713 branch       6
+01ca getvar       3152384
+0511 push         (0, 0)
+073d              1
+0713 branch       2
+0895 gosub        2511
+0495 return       0
+035e iload        2
+035e iload        3
+035e iload        0
+0895 gosub        2512
+035e iload        1
+0495 return       0
+035e iload        3
+0511 push         (0, 127024)
+0511 push         (0, 0)
+07a3              0
+0592 istore       3
+035e iload        1
+0511 push         (0, 74)
+0511 push         (0, 0)
+0511 push         (0, 14569)
+035e iload        3
+0511 push         (0, 0)
+0382              0
+0495 return       0
+0511 push         (0, 0)
+0511 push         (0, 0)
+0495 return       0
+FOOTER 0000005e00040000000000020000000001000600000001000000010000000200000008000000040000000f0000000300000016000000050000001d00000006000000240033

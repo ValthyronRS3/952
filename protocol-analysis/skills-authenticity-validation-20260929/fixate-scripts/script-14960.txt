@@ -1,0 +1,20 @@
+SCRIPT 14960 SWITCHES [{49952: 1, 49953: 1, 49954: 1, 49955: 1}, {4608: 1, 4609: 4}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       3
+3 0511 push         (0, 1)
+4 0495 return       0
+5 0713 branch       9
+6 035e iload        0
+7 046b              0
+8 051a switch       1
+9 0713 branch       5
+10 0511 push         (0, 1)
+11 0495 return       0
+12 0713 branch       2
+13 0511 push         (0, 2)
+14 0495 return       0
+15 0511 push         (0, -1)
+16 0495 return       0
+17 0511 push         (0, 0)
+18 0495 return       0

@@ -1,0 +1,28 @@
+SWITCHES []
+0 0030 getvarbit    9943552
+1 0511 push         (0, 0)
+2 0647 branch_eq    1
+3 0713 branch       22
+4 0030 getvarbit    6955264
+5 0511 push         (0, 0)
+6 0647 branch_eq    4
+7 01ca getvar       34444544
+8 0511 push         (0, 1)
+9 0647 branch_eq    1
+10 0713 branch       15
+11 0511 push         (0, 0)
+12 0195 setvar       34444544
+13 0030 getvarbit    5100800
+14 0511 push         (0, 1)
+15 0647 branch_eq    1
+16 0713 branch       7
+17 0511 push         (0, 0)
+18 0895 gosub        8871
+19 07ca              0
+20 0511 push         (0, 8)
+21 0895 gosub        435
+22 0895 gosub        8267
+23 0713 branch       2
+24 0511 push         (0, 8)
+25 0895 gosub        435
+26 0495 return       0

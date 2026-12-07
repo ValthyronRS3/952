@@ -1,0 +1,157 @@
+CANDIDATE 0x1403f2e7e
+1403f2e7e  cmp      byte ptr [rdx + 0x18], 0
+1403f2e82  je       0x1403f2e9d
+1403f2e84  mov      rcx, rdi
+1403f2e87  call     0x14002d4c0
+1403f2e8c  mov      byte ptr [rdi + 0x18], 0
+1403f2e90  mov      dword ptr [rdi], ebx
+1403f2e92  mov      rbx, qword ptr [rsp + 0x30]
+1403f2e97  add      rsp, 0x20
+1403f2e9b  pop      rdi
+1403f2e9c  ret      
+1403f2e9d  mov      dword ptr [rdx], ebx
+1403f2e9f  mov      rbx, qword ptr [rsp + 0x30]
+1403f2ea4  add      rsp, 0x20
+1403f2ea8  pop      rdi
+1403f2ea9  ret      
+1403f2eaa  int3     
+1403f2eab  int3     
+1403f2eac  int3     
+1403f2ead  int3     
+1403f2eae  int3     
+1403f2eaf  int3     
+1403f2eb0  sub      rsp, 0x28
+1403f2eb4  cmp      byte ptr [rdx + 0x18], 0
+1403f2eb8  jne      0x1403f2edf
+1403f2eba  cmp      dword ptr [rip + 0x718198], 0x3020100
+1403f2ec4  mov      edx, dword ptr [rdx]
+1403f2ec6  jne      0x1403f2eca
+1403f2ec8  bswap    edx
+1403f2eca  mov      rax, qword ptr [r8 + 0x18]
+1403f2ece  mov      rcx, qword ptr [r8 + 0x10]
+1403f2ed2  mov      dword ptr [rcx + rax], edx
+1403f2ed5  add      qword ptr [r8 + 0x18], 4
+1403f2eda  add      rsp, 0x28
+1403f2ede  ret      
+1403f2edf  call     0x1400b6b80
+1403f2ee4  int3     
+1403f2ee5  int3     
+1403f2ee6  int3     
+1403f2ee7  int3     
+1403f2ee8  int3     
+1403f2ee9  int3     
+1403f2eea  int3     
+1403f2eeb  int3     
+1403f2eec  int3     
+1403f2eed  int3     
+1403f2eee  int3     
+1403f2eef  int3     
+1403f2ef0  mov      qword ptr [rsp + 8], rbx
+1403f2ef5  push     rdi
+1403f2ef6  sub      rsp, 0x20
+1403f2efa  mov      rcx, r8
+1403f2efd  mov      rbx, rdx
+1403f2f00  call     0x1400feb20
+1403f2f05  cmp      byte ptr [rbx + 0x18], 1
+1403f2f09  mov      rdi, rax
+1403f2f0c  je       0x1403f2f1a
+1403f2f0e  mov      rcx, rbx
+1403f2f11  call     0x14002d4c0
+1403f2f16  mov      byte ptr [rbx + 0x18], 1
+1403f2f1a  mov      qword ptr [rbx], rdi
+1403f2f1d  mov      rbx, qword ptr [rsp + 0x30]
+1403f2f22  add      rsp, 0x20
+1403f2f26  pop      rdi
+1403f2f27  ret      
+1403f2f28  int3     
+1403f2f29  int3     
+1403f2f2a  int3     
+1403f2f2b  int3     
+1403f2f2c  int3     
+1403f2f2d  int3     
+1403f2f2e  int3     
+1403f2f2f  int3     
+1403f2f30  sub      rsp, 0x28
+1403f2f34  cmp      byte ptr [rdx + 0x18], 1
+1403f2f38  jne      0x1403f2f49
+1403f2f3a  mov      rdx, qword ptr [rdx]
+1403f2f3d  mov      rcx, r8
+1403f2f40  add      rsp, 0x28
+1403f2f44  jmp      0x1400af2e0
+1403f2f49  call     0x1400b6b80
+1403f2f4e  int3     
+1403f2f4f  int3     
+CANDIDATE 0x1403f2eb4
+1403f2eb4  cmp      byte ptr [rdx + 0x18], 0
+1403f2eb8  jne      0x1403f2edf
+1403f2eba  cmp      dword ptr [rip + 0x718198], 0x3020100
+1403f2ec4  mov      edx, dword ptr [rdx]
+1403f2ec6  jne      0x1403f2eca
+1403f2ec8  bswap    edx
+1403f2eca  mov      rax, qword ptr [r8 + 0x18]
+1403f2ece  mov      rcx, qword ptr [r8 + 0x10]
+1403f2ed2  mov      dword ptr [rcx + rax], edx
+1403f2ed5  add      qword ptr [r8 + 0x18], 4
+1403f2eda  add      rsp, 0x28
+1403f2ede  ret      
+1403f2edf  call     0x1400b6b80
+1403f2ee4  int3     
+1403f2ee5  int3     
+1403f2ee6  int3     
+1403f2ee7  int3     
+1403f2ee8  int3     
+1403f2ee9  int3     
+1403f2eea  int3     
+1403f2eeb  int3     
+1403f2eec  int3     
+1403f2eed  int3     
+1403f2eee  int3     
+1403f2eef  int3     
+1403f2ef0  mov      qword ptr [rsp + 8], rbx
+1403f2ef5  push     rdi
+1403f2ef6  sub      rsp, 0x20
+1403f2efa  mov      rcx, r8
+1403f2efd  mov      rbx, rdx
+1403f2f00  call     0x1400feb20
+1403f2f05  cmp      byte ptr [rbx + 0x18], 1
+1403f2f09  mov      rdi, rax
+1403f2f0c  je       0x1403f2f1a
+1403f2f0e  mov      rcx, rbx
+1403f2f11  call     0x14002d4c0
+1403f2f16  mov      byte ptr [rbx + 0x18], 1
+1403f2f1a  mov      qword ptr [rbx], rdi
+1403f2f1d  mov      rbx, qword ptr [rsp + 0x30]
+1403f2f22  add      rsp, 0x20
+1403f2f26  pop      rdi
+1403f2f27  ret      
+1403f2f28  int3     
+1403f2f29  int3     
+1403f2f2a  int3     
+1403f2f2b  int3     
+1403f2f2c  int3     
+1403f2f2d  int3     
+1403f2f2e  int3     
+1403f2f2f  int3     
+1403f2f30  sub      rsp, 0x28
+1403f2f34  cmp      byte ptr [rdx + 0x18], 1
+1403f2f38  jne      0x1403f2f49
+1403f2f3a  mov      rdx, qword ptr [rdx]
+1403f2f3d  mov      rcx, r8
+1403f2f40  add      rsp, 0x28
+1403f2f44  jmp      0x1400af2e0
+1403f2f49  call     0x1400b6b80
+1403f2f4e  int3     
+1403f2f4f  int3     
+1403f2f50  push     rbx
+1403f2f52  sub      rsp, 0x40
+1403f2f56  mov      rcx, r8
+1403f2f59  mov      byte ptr [rsp + 0x20], 0
+1403f2f5e  mov      rbx, rdx
+1403f2f61  mov      byte ptr [rsp + 0x37], 0x17
+1403f2f66  xor      r8d, r8d
+1403f2f69  lea      rdx, [rsp + 0x20]
+1403f2f6e  call     0x140100a90
+1403f2f73  lea      rdx, [rsp + 0x20]
+1403f2f78  mov      rcx, rbx
+1403f2f7b  call     0x1400af650
+1403f2f80  movzx    eax, byte ptr [rsp + 0x37]

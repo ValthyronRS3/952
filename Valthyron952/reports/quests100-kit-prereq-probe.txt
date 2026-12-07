@@ -1,0 +1,13 @@
+# tools/quests100/KitPrereqProbe.java on q/kit (after the verification fixes), q_probe kit, 23 Sep 2026
+# kit row = Native950QuestAcceptanceKit.finishedRow; each row is written, then the quest's own claim runs with an empty backpack
+OK   key 1 Cook's Assistant: kit row 2/0 -> status=2 owed=false paid=nothing | {completed 2, 0} -> status=2 owed=false paid=nothing
+OK   key 33 Druidic Ritual: kit row 8/0 -> status=2 owed=false paid=nothing | {completed 8, 0} -> status=2 owed=false paid=nothing
+OK   key 263 Sheep Shearer (miniquest): kit row 21/1 -> status=2 owed=false paid=nothing | {completed 21, 0} -> status=2 owed=true paid=1940 x 995 (claim accepted)
+OK   key 264 Witch's Potion (miniquest): kit row 3/0 -> status=2 owed=false paid=nothing | {completed 3, 0} -> status=2 owed=false paid=nothing
+OK   key 11 The Restless Ghost: kit row 5/1 -> status=2 owed=false paid=nothing | {completed 5, 0} -> status=2 owed=true paid=1 x 41379, 1 x 15410, 1 x 15410, 1 x 15410, 1 x 15410, 1 x 15410 (claim accepted)
+OK   key 6 Goblin Diplomacy: kit row 6/15 -> status=2 owed=false paid=nothing | {completed 6, 0} -> status=2 owed=true paid=1 x 2357, 1 x 41353 (claim accepted)
+OK   key 16 Vampyre Slayer: kit row 3/1 -> status=2 owed=false paid=nothing | {completed 3, 0} -> status=2 owed=true paid=1 x 41374 (claim accepted)
+OK   key 5 Ernest the Chicken: kit row 3/2 -> status=2 owed=false paid=nothing | {completed 3, 0} -> status=2 owed=true paid=3000 x 995, 300 x 314, 1 x 1944, 1 x 1944, 1 x 1944, 1 x 1944, 1 x 1944, 1 x 1944, 1 x 1944, 1 x 1944, 1 x 1944, 1 x 1944 (claim accepted)
+OK   key 52 Gertrude's Cat: kit row 6/0 -> status=2 owed=false paid=nothing | {completed 6, 0} -> status=2 owed=false paid=nothing
+OK   key 370 There's No Place Like Home...: kit row - -> no row (the kit tries the module's devComplete, else fails loudly) | {completed 100, 0} -> status=0 owed=false paid=nothing
+PASS kit prerequisite rows: every registered quest's kit row reads complete and owes nothing

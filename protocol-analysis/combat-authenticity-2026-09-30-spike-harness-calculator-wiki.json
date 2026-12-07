@@ -1,0 +1,50 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "ns": 828,
+        "title": "Module:Combat/Spike Harness",
+        "missing": true
+      },
+      {
+        "pageid": 1091908,
+        "ns": 120,
+        "title": "Transcript:Nodon spike harness",
+        "revisions": [
+          {
+            "revid": 36883906,
+            "parentid": 36883049,
+            "timestamp": "2025-11-29T07:34:15Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Dialogue|item}}\n==Obtaining==\n* {{Tact|(The following is sent to all players in the same world:)}}\n** {{RSFont|broadcast=world|News: Player has received a Nodon spike harness drop!|colour=#FF8C38}}\n\n==Tooltip==\n===Before passive is charged===\n{{Item tooltip|\n<poem>\n- {{Colour|#fff|Charging (5.4s)}} - Passive will be active after item has\nbeen equipped for {{Colour|#fff|5.4s}}\nYour armour spikes gain {{Colour|#fff|65%}} of your melee power armour\ndamage bonus as bonus damage.\n- Increase this bonus damage by {{Colour|#fff|50%}} of melee power\narmour damage bonus if your [[File:Tooltip Life Points.png|14px]] {{Colour|#ed705a|Life Points}} are below\n{{Colour|#fff|[number]}} ({{Colour|#fff|60%}} [[File:Tooltip Life Points.png|14px]] {{Colour|#ed705a|Maximum Life Points}}).\n</poem>}}\n\n===After passive is charged===\n{{Item tooltip|\n<poem>\n- {{Colour|#0f0|Charged (5.4s)}} - Passive active.\nYour armour spikes gain {{Colour|#fff|65%}} of your melee power armour\ndamage bonus as bonus damage.\n- Increase this bonus damage by {{Colour|#fff|50%}} of melee power\narmour damage bonus if your [[File:Tooltip Life Points.png|14px]] {{Colour|#ed705a|Life Points}} are below\n{{Colour|#fff|[number]}} ({{Colour|#fff|60%}} [[File:Tooltip Life Points.png|14px]] {{Colour|#ed705a|Maximum Life Points}}).\n</poem>}}\n\n==Fill==\n===While empty or with matching spikes in the inventory===\n* {{tact|removes=all matching armour spikes from the inventory or the first stack}}\n* {{RSFont|You fill your Spike Harness from your inventory.}}\n===Without matching spikes in the inventory===\n* {{RSFont|Your Spike Harness is too full to add more armour spikes from your inventory.}}\n\n==Check contents==\n===With armour spikes stored===\n* {{RSFont|Your Spike Harness contains:}}\n* {{RSFont|- [number] x [Armour spike type]}} <!-- formatted with separator -->\n===Without armour spikes stored===\n* {{RSFont|Your Spike Harness is empty.}}\n\n==Retrieve contents==\n===With armour spikes stored===\n* {{tact|receives=all stored armour spikes}}\n* {{RSFont|You retrieve the contents of your Spike Harness.}}\n===Without armour spikes stored===\n* {{RSFont|Your Spike Harness is empty.}}\n\n==Using armour spikes on the harness==\n===While empty or with matching armour spikes===\n* {{tact|removes=armour spikes}}\n* {{RSFont|You add [number] x [Armour spike type] to your Spike Harness.}} <!-- formatted with separator -->\n===With armour spikes of a different type than stored===\n* {{popup|You cannot store any more<br>armour spikes within your<br>Spike Harness.|warning=yes}} <!-- displayed near the harness, not centre-screen -->"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 1095206,
+        "ns": 116,
+        "title": "Calculator:Template/Combat/Spike Harness",
+        "revisions": [
+          {
+            "revid": 36900751,
+            "parentid": 0,
+            "timestamp": "2025-12-16T12:21:26Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "<includeonly>{{#invoke:Spike Harness calculator|main}}</includeonly>\n<noinclude>[[Category:Calculator templates|Template/Combat/Spike Harness]]{{/doc}}</noinclude>"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

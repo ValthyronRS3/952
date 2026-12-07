@@ -1,0 +1,92 @@
+SWITCHES []
+0 0511 push         (0, 1)
+1 0195 setvar       34443776
+2 0511 push         (0, 8)
+3 0895 gosub        8699
+4 0511 push         (0, 1)
+5 0412 branch_ne    1
+6 0713 branch       70
+7 0030 getvarbit    6955264
+8 0511 push         (0, 0)
+9 0647 branch_eq    1
+10 0713 branch       66
+11 0030 getvarbit    9943552
+12 0511 push         (0, 0)
+13 0647 branch_eq    1
+14 0713 branch       62
+15 035e iload        0
+16 0511 push         (0, 0)
+17 0647 branch_eq    1
+18 0713 branch       16
+19 01ca getvar       975872
+20 0511 push         (0, 0)
+21 073d              1
+22 0713 branch       12
+23 0030 getvarbit    5100288
+24 0511 push         (0, 0)
+25 073d              1
+26 0713 branch       8
+27 0511 push         (0, 192)
+28 0511 push         (0, 3812)
+29 0511 push         (0, 1)
+30 0511 push         (2, 'Y')
+31 0511 push         (0, 96796699)
+32 051c              0
+33 0495 return       0
+34 0713 branch       4
+35 0511 push         (0, -1)
+36 0511 push         (2, '')
+37 0511 push         (0, 96796699)
+38 051c              0
+39 01ca getvar       35167232
+40 0511 push         (0, 1)
+41 0647 branch_eq    1
+42 0713 branch       13
+43 0511 push         (0, 0)
+44 0895 gosub        15532
+45 0511 push         (0, 1)
+46 0647 branch_eq    1
+47 0713 branch       4
+48 0511 push         (0, 11)
+49 0511 push         (0, 8)
+50 0895 gosub        8702
+51 0713 branch       3
+52 0511 push         (0, 14)
+53 0511 push         (0, 8)
+54 0895 gosub        8702
+55 0713 branch       20
+56 01ca getvar       975872
+57 0511 push         (0, 2)
+58 0412 branch_ne    1
+59 0713 branch       4
+60 0511 push         (0, 15)
+61 0511 push         (0, 8)
+62 0895 gosub        8702
+63 0713 branch       12
+64 0511 push         (0, 0)
+65 0895 gosub        15532
+66 0511 push         (0, 1)
+67 0647 branch_eq    1
+68 0713 branch       4
+69 0511 push         (0, 11)
+70 0511 push         (0, 8)
+71 0895 gosub        8702
+72 0713 branch       3
+73 0511 push         (0, 1)
+74 0511 push         (0, 8)
+75 0895 gosub        8702
+76 0713 branch       4
+77 0511 push         (0, -1)
+78 0511 push         (2, '')
+79 0511 push         (0, 96796699)
+80 051c              0
+81 0511 push         (0, 8)
+82 0511 push         (0, 10)
+83 0895 gosub        8702
+84 0511 push         (0, 8882)
+85 0511 push         (2, '')
+86 0511 push         (0, 96796699)
+87 0377              0
+88 01ca getvar       34606080
+89 0895 gosub        8884
+90 0495 return       0

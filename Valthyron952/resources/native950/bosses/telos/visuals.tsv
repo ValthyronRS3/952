@@ -1,0 +1,76 @@
+# BOSSAV av-telos: Telos presentation roles (28 Sep 2026). Read by Native950BTelosVisuals; every wired id is also a presentation.tsv row.
+# grade: CACHE-PROVEN (a cache reference names it for Telos), INFERRED (Telos's allocation block / model / timing / 910 port;
+# the role needs the live check in the preview column), UNBOUND (id -1). Fix a role after a live check with a one-line edit here.
+role	kind	id	grade	evidence	preview
+boss.wake	SEQ	28962	INFERRED	Telos block (group 29419); 3 ticks, priority 45, voice 7920 at frame 0; plays on the grave-mistake wake	;;nxt boss telosfx boss.wake
+boss.melee	SEQ	28973	INFERRED	= profiles.tsv 22891 attackAnim; 2 ticks, swing sound 14763 @5c and impact 5445 @19c	;;nxt boss telosfx boss.melee
+boss.magic	SEQ	28959	INFERRED	Telos block (group 29441); 1.9 ticks, cast sound 14802 @13c	;;nxt boss telosfx boss.magic
+boss.magic.proj	PROJ	6261	INFERRED	model 113054 (Telos effect block 112954-113082), 1-tick loop seq 28960; 910 magic auto	;;nxt boss telosfx boss.magic.proj
+boss.p5.magic	SEQ	28950	INFERRED	= profiles.tsv 22908 attackAnim; P5 render 3761 set (group 29436), cast sound 14802	;;nxt boss telosfx boss.p5.magic
+boss.p5.magic.launch	SPOT	6250	INFERRED	model 113051 next to the orb models 113049/113050, seq 28951 (Telos block) with sound 20187; 910 P5 launch	;;nxt boss telosfx boss.p5.magic.launch
+boss.p5.magic.proj	PROJ	6248	INFERRED	model 113050, seq 28946 (Telos block); 910 P5 auto	;;nxt boss telosfx boss.p5.magic.proj
+boss.grip	SEQ	28931	INFERRED	Telos block (group 29443); 7-tick channel (loop from frame 40) with tendril sounds 14789/5442/5448	;;nxt boss telosfx boss.grip
+boss.grip.release	SEQ	28932	INFERRED	Telos block (group 29444); 1.3 ticks, priority 30, release sound 6045	;;nxt boss telosfx boss.grip.release
+grip.tendrils	LOC	103553	CACHE-PROVEN	loc 103553 is named Tendrils; its own def animation 28933 plays client-side	;;nxt boss telosfx grip.tendrils
+grip.tendrils.retract	LOCSEQ	28934	INFERRED	group 29403 next to the Tendrils animation 28933 (29402); 1.1 ticks, loop 1, sound 6046	;;nxt boss telosfx grip.tendrils.retract
+player.dragged	SEQ	14388	INFERRED	910 drag animation (player skeleton family, sound 59788); played when the tendrils pull the player in	;;nxt boss telosfx player.dragged
+boss.uppercut	SEQ	28938	INFERRED	Telos block (group 29426); 6.8 ticks, charge voice 14788 @37c, blade impacts 3425/9786 @150-157c (tick 5-6)	;;nxt boss telosfx boss.uppercut
+uppercut.tile	SPOT	6246	INFERRED	model 113059 (Telos block), seq 28968 5.7 ticks with slam sound 7514; 910 uppercut marker	;;nxt boss telosfx uppercut.tile
+boss.stun	SEQ	28935	INFERRED	Telos block (group 29425); 9 ticks, flail 14763 @69c, smash 5445 @81c, jump 14810 @194c, land 5094 @232c	;;nxt boss telosfx boss.stun
+boss.stun.spot	SPOT	6245	INFERRED	model 113058, seq 28937 4 ticks with sound 14762; 910 Hold-still start	;;nxt boss telosfx boss.stun.spot
+stun.stomp.tile	SPOT	6244	INFERRED	model 113082, seq 28936 2.6 ticks with impact 45647; 910 stomp landing	;;nxt boss telosfx stun.stomp.tile
+boss.smp	SEQ	28942	INFERRED	Telos block (group 29420); 3.1 ticks, SO MUCH POWER voice 14755 @39c	;;nxt boss telosfx boss.smp
+boss.smp.launch	SPOT	6247	INFERRED	model 113050 = the orb 6248's model, seq 28945 (group 29461) with launch sound 14762	;;nxt boss telosfx boss.smp.launch
+boss.smp.proj	PROJ	6248	INFERRED	model 113050, seq 28946 2.1 ticks; 910 strong anima bomb	;;nxt boss telosfx boss.smp.proj
+smp.impact	SPOT	6249	INFERRED	model 113049, seq 28947 with impact 26198; 910 strong bomb impact	;;nxt boss telosfx smp.impact
+onslaught.proj.1	PROJ	5700	INFERRED	910 barrage projectile (pale yellow, shots 1-5); model 104834 outside the Telos block	;;nxt boss telosfx onslaught.proj.1
+onslaught.proj.2	PROJ	5701	INFERRED	910 barrage projectile (orange, shots 6-10); model 104835	;;nxt boss telosfx onslaught.proj.2
+onslaught.proj.3	PROJ	5702	INFERRED	910 barrage projectile (red, shots 11+); model 104836	;;nxt boss telosfx onslaught.proj.3
+virus.proj.green	PROJ	6262	INFERRED	model 113054, seq 29007 (Telos block); 910 index green	;;nxt boss telosfx virus.proj.green
+virus.proj.black	PROJ	6263	INFERRED	model 113052, seq 29007; 910 index black	;;nxt boss telosfx virus.proj.black
+virus.proj.red	PROJ	6264	INFERRED	model 113053, seq 29007; 910 index red	;;nxt boss telosfx virus.proj.red
+virus.dot.green	SPOT	6279	INFERRED	model 113069, seq 29014 with 10804; 910 index green	;;nxt boss telosfx virus.dot.green
+virus.dot.black	SPOT	6281	INFERRED	model 113068, seq 29014; 910 index black	;;nxt boss telosfx virus.dot.black
+virus.dot.red	SPOT	6280	INFERRED	model 113070, seq 29014; 910 index red	;;nxt boss telosfx virus.dot.red
+virus.burst.green	SPOT	6282	INFERRED	model 113069 = virus.dot.green's model, seq 29015 adds a second hit sound 14751: the 10x expiry hit	;;nxt boss telosfx virus.burst.green
+virus.burst.black	SPOT	6284	INFERRED	model 113068 = virus.dot.black's model, seq 29015	;;nxt boss telosfx virus.burst.black
+virus.burst.red	SPOT	6283	INFERRED	model 113070 = virus.dot.red's model, seq 29015	;;nxt boss telosfx virus.burst.red
+weakbomb.proj	PROJ	6278	INFERRED	model 113067, seq 28967 (Telos block); 910 weak anima bomb	;;nxt boss telosfx weakbomb.proj
+shockwave.spot	SPOT	4869	INFERRED	910 P3 shockwave on Telos (model 96019, seq 23711)	;;nxt boss telosfx shockwave.spot
+boss.siphon	SEQ	28931	INFERRED	910 font siphon (the grip channel); alternative 28965 (3 t channel, loop 21, sound 14789) - live check	;;nxt boss telosfx boss.siphon
+boss.fontbomb	SEQ	28966	INFERRED	Telos block (group 29428); 1.9 ticks, throw sounds 14763/5451/5445	;;nxt boss telosfx boss.fontbomb
+fontbomb.proj	PROJ	6276	INFERRED	model 113056, seq 28946 (same rig as the SMP orb); 910 font bomb	;;nxt boss telosfx fontbomb.proj
+fontbomb.impact	SPOT	6277	INFERRED	model 113056, seq 28947 with impact 26198; 910 font bomb impact	;;nxt boss telosfx fontbomb.impact
+font.shield	SPOT	3810	INFERRED	910 font shield (model 83239, seq 19553)	;;nxt boss telosfx font.shield
+boss.jump	SEQ	28963	INFERRED	Telos block (group 29430); 3 ticks, leap 14796 @8c and landing 5094 @49c: smashing the platform	;;nxt boss telosfx boss.jump
+boss.land	SEQ	28930	INFERRED	Telos block (group 29445); 9 ticks, priority 45, landing 5094 @224c	;;nxt boss telosfx boss.land
+player.jump	SEQ	29009	INFERRED	player skeleton family (frame header 512 like 808), group 29489; 4 ticks, sound 6008	;;nxt boss telosfx player.jump
+player.land	SEQ	29010	INFERRED	player skeleton family, group 29490; 4 ticks, sound 6340	;;nxt boss telosfx player.land
+boss.fall	SEQ	28964	INFERRED	= profiles.tsv 22891 deathAnim; 7 ticks, loop 1 (holds), sounds 14783/45390/45388: Telos falls into the pool	;;nxt boss telosfx boss.fall
+fall.splash	SPOT	6260	INFERRED	model 113057 (Telos block), seq 28969 8 ticks with splash 9541 @171c; 910 P4->P5	;;nxt boss telosfx fall.splash
+boss.emerge	SEQ	28941	INFERRED	P5 render 3761 set (group 29437); 3.9 ticks, priority 40, sound 14815	;;nxt boss telosfx boss.emerge
+boss.death.p5	SEQ	28957	INFERRED	= profiles.tsv 22908 deathAnim; 6 ticks, loop 1 (holds), sound 14800	;;nxt boss telosfx boss.death.p5
+boss.bomb.charge	SEQ	28952	INFERRED	P5 set (group 29431); 21 ticks = the 20-tick bomb, charge sound 14797	;;nxt boss telosfx boss.bomb.charge
+bomb.charge.pure	SPOT	6257	INFERRED	model 112955, seq 28958 20 ticks with 14797 (same charge sound); 910 index pure	;;nxt boss telosfx bomb.charge.pure
+bomb.charge.corrupt	SPOT	6258	INFERRED	model 112954, seq 28958; 910 index corrupt	;;nxt boss telosfx bomb.charge.corrupt
+bomb.charge.volcanic	SPOT	6259	INFERRED	model 112957, seq 28958; 910 index volcanic	;;nxt boss telosfx bomb.charge.volcanic
+bomb.orb.pure	SPOT	6251	INFERRED	model 113066, seq 28953 21 ticks (= 28952's length) with 14799: the orb over Telos, played on his centre tile	;;nxt boss telosfx bomb.orb.pure
+bomb.orb.corrupt	SPOT	6252	INFERRED	model 113062, seq 28953	;;nxt boss telosfx bomb.orb.corrupt
+bomb.orb.volcanic	SPOT	6253	INFERRED	model 113065, seq 28953	;;nxt boss telosfx bomb.orb.volcanic
+bomb.impact.pure	SPOT	6254	INFERRED	model 113063, seq 28956 with 14798; 910 index pure	;;nxt boss telosfx bomb.impact.pure
+bomb.impact.corrupt	SPOT	6255	INFERRED	model 113061, seq 28956; 910 index corrupt	;;nxt boss telosfx bomb.impact.corrupt
+bomb.impact.volcanic	SPOT	6256	INFERRED	model 113064, seq 28956; 910 index volcanic	;;nxt boss telosfx bomb.impact.volcanic
+boss.font.stunned	SEQ	28954	INFERRED	P5 set (group 29433); 4.4 ticks, loop 13 (held), sound 14801: the intercepted bomb stuns Telos	;;nxt boss telosfx boss.font.stunned
+boss.font.recover	SEQ	28955	INFERRED	P5 set (group 29438); 1 tick, priority 35	;;nxt boss telosfx boss.font.recover
+rocks.warning	SPOT	5917	INFERRED	910 ceiling-collapse warning (model 107774, seq 27778 3 ticks)	;;nxt boss telosfx rocks.warning
+rocks.fall	SPOT	6216	INFERRED	910 falling rock (model 110189, seq 28818 with rock sounds)	;;nxt boss telosfx rocks.fall
+golem.spawn	SEQ	29000	INFERRED	Telos block (group 29457); 1 tick; 910 golem spawn	;;nxt boss telosfx golem.spawn
+golem.attack	SEQ	28998	INFERRED	= profiles.tsv attackAnim of 22905-22907/22918; 2 ticks, sound 14767	;;nxt boss telosfx golem.attack
+golem.death	SEQ	29001	INFERRED	= profiles.tsv deathAnim of 22905-22907/22918; group 29450, loop 1	;;nxt boss telosfx golem.death
+golem.collapse	SEQ	29004	INFERRED	group 29450 = the golem death's frames, loop 1 (holds): the P3 anima-golem knocked down (22918 -> 22919, stand 29003)	;;nxt boss telosfx golem.collapse
+golem.rise	SEQ	29005	INFERRED	golem group block (29455), 2 ticks, priority 40: the collapsed anima-golem rising	;;nxt boss telosfx golem.rise
+golem.charge.proj	PROJ	6265	INFERRED	model 113055, seq 29007; 910 P3 anima-golem charging Telos	;;nxt boss telosfx golem.charge.proj
+golem.font.pure	PROJ	6266	INFERRED	model 113054, seq 29008; 910 P5 golem -> pure font	;;nxt boss telosfx golem.font.pure
+golem.font.corrupt	PROJ	6268	INFERRED	model 113053, seq 29008; 910 P5 golem -> corrupt font	;;nxt boss telosfx golem.font.corrupt
+golem.font.volcanic	PROJ	6267	INFERRED	model 113052, seq 29008; 910 P5 golem -> volcanic font	;;nxt boss telosfx golem.font.volcanic
+platform.collapse	LOC	-1	UNBOUND	locs 103572-103580 (8x8, animations 28979-28987 staggered by 10 cycles, rock sounds) are the collapsing platform; their placement tiles are not in the cache or the 910 source	-

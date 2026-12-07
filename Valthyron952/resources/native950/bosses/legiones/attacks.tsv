@@ -1,0 +1,11 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Magic	17149	MAGIC	-	0	1102	0.25	ROLL	LANDING	0	10	-	-	-	Legio Primus	infobox	37156429	max_magic = 1102	-
+Lightning centre	17149	MAGIC	-	2400	2700	0.25	ALWAYS	LANDING	0	10	-	-	-	Legiones/Strategies	Strategy	37191966	if the player is in the centre of the attack then it will be deal roughly 2,400-2,700 damage	-
+Lightning middle	17149	MAGIC	-	1800	2000	0.25	ALWAYS	LANDING	0	10	-	-	-	Legiones/Strategies	Strategy	37191966	if the player is within one tile of the centre then it will deal 1,800-2,000 damage	-
+Lightning edge	17149	MAGIC	-	1500	1600	0.25	ALWAYS	LANDING	0	10	-	-	-	Legiones/Strategies	Strategy	37191966	if the player is within two tiles of the centre then it will deal 1,500-1,600 damage	-
+Line	17149	MAGIC	-	2000	2700	0.25	ALWAYS	LANDING	0	10	-	-	-	Legiones/Strategies	Quintus (V)	37191966	Stepping on a tile occupied by a line will deal around 2,000-2,700 magic damage once.	-
+const:range	17149	MAGIC	-	10	10	0.25	ALWAYS	LANDING	0	10	-	-	-	Legiones/Strategies	Strategy	37191966	capping at a 90% reduction when at or beyond 10 tiles	APX-legiones-range
+const:warningTicks	17149	MAGIC	-	3	3	0.25	ALWAYS	LANDING	0	10	-	-	-	Legiones/Strategies	Strategy	37191966	The lightning strike attack lasts for three game ticks.	APX-legiones-warning
+const:sextusBolts	17154	-	-	3	3	-	-	-	0	0	-	-	-	Legio Sextus	lead	37156438	he will spawn lightning until three bolts of lightning persist simultaneously within his dungeon	-
+const:quartusInvulnerability	17149	MAGIC	-	2	2	0.25	ALWAYS	LANDING	0	10	-	-	-	Legiones/Strategies	Quartus (IV)	37191966	The pull also grants him a second of invulnerability	APX-legiones-invulnerability
+const:healingCadence	17149	MAGIC	-	3	3	0.25	ALWAYS	LANDING	0	10	-	-	-	Capsarius	Mechanics	37166359	heals the member for 100 health every few ticks	APX-legiones-healing

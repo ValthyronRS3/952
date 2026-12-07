@@ -1,0 +1,92 @@
+SCRIPT 8303 SWITCHES [{2804: 1, 4058: 23, 2127: 60, 4222: 69}]
+0 0511 push         (0, -1)
+1 0592 istore       1
+2 035e iload        0
+3 046b              0
+4 051a switch       0
+5 0713 branch       81
+6 035e iload        0
+7 0511 push         (0, 3110)
+8 0354              0
+9 0511 push         (0, -1)
+10 0412 branch_ne    1
+11 0713 branch       5
+12 035e iload        0
+13 0511 push         (0, 3110)
+14 0354              0
+15 0495 return       0
+16 0713 branch       10
+17 035e iload        0
+18 0511 push         (0, 6819)
+19 0354              0
+20 0511 push         (0, -1)
+21 0412 branch_ne    1
+22 0713 branch       4
+23 035e iload        0
+24 0511 push         (0, 6819)
+25 0354              0
+26 0495 return       0
+27 0713 branch       59
+28 035e iload        0
+29 0511 push         (0, 6810)
+30 0354              0
+31 0511 push         (0, 1)
+32 0647 branch_eq    1
+33 0713 branch       2
+34 0511 push         (0, -1)
+35 0495 return       0
+36 035e iload        0
+37 01fd              0
+38 0511 push         (0, 0)
+39 0647 branch_eq    4
+40 034f              0
+41 0511 push         (0, 1)
+42 0647 branch_eq    1
+43 0713 branch       20
+44 035e iload        0
+45 0511 push         (0, 3384)
+46 0354              0
+47 0511 push         (0, 1)
+48 0647 branch_eq    1
+49 0713 branch       7
+50 0511 push         (0, 33)
+51 0511 push         (0, 33)
+52 0511 push         (0, 11953)
+53 035e iload        0
+54 067c              0
+55 0495 return       0
+56 0713 branch       7
+57 0511 push         (0, 33)
+58 0511 push         (0, 33)
+59 0511 push         (0, 11953)
+60 035e iload        0
+61 0511 push         (0, 0)
+62 0382              0
+63 0495 return       0
+64 0713 branch       22
+65 0511 push         (0, 33)
+66 0511 push         (0, 33)
+67 0511 push         (0, 3538)
+68 035e iload        0
+69 067c              0
+70 0592 istore       1
+71 035e iload        1
+72 0495 return       0
+73 0713 branch       13
+74 035e iload        0
+75 0511 push         (0, 24205)
+76 0647 branch_eq    1
+77 0713 branch       3
+78 0511 push         (0, 24204)
+79 0495 return       0
+80 0713 branch       6
+81 035e iload        0
+82 0511 push         (0, 24204)
+83 0647 branch_eq    1
+84 0713 branch       2
+85 0511 push         (0, 24205)
+86 0495 return       0
+87 0511 push         (0, -1)
+88 0495 return       0
+89 0511 push         (0, -1)
+90 0495 return       0

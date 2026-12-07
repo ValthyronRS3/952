@@ -1,0 +1,285 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 40 of 260 rows are blocked.
+#
+# 260 source rows -> 260 placed rows over 66 distinct ids (0 duplicate id+tile, 0 refused).
+#
+# NPCSPAWNS lumbridge-draynor (29 Sep 2026): hand-edited after generation against the current RS3 wiki
+# (the harvest source is not in the repo). Removed: H.A.M. Member 1714 (Death to the Dorgeshuun quest-only),
+# Hawk 31051 (2024 Pride event), Ilona 9630 + Wizard Ilona 16174 (post-Blood Pact states), The Sage 32250
+# (Leagues, removed from game). Added: Xenia 11476 (Blood Pact start, default world), Sigmund 2082
+# (Lumbridge Advisor, castle 1st floor), Merchants 15011/15012 (Lumbridge Market), Herald of Lumbridge 32430,
+# Li'l lamb 32642 (Fred's pen). Moved: Banker 494 to plane 2 (the castle bank is on the top floor).
+# See temp/npcspawns/status/lumbridge-draynor-report.md.
+# NPCSPAWNS3 misthalin-edges (29 Sep 2026): Abyssal Knights 24364 x2 removed (Shattered Worlds left Lumbridge Swamp,
+# 17 Nov 2025); Easter Bunny 26270 (Easter event), Nigel 21151 and Ozan 21166 (The Beach event cast) removed.
+494	3208	3222	2	0	Banker	lumbridge
+155	3233	3216	0	0	Butterfly	lumbridge
+155	3255	3226	0	0	Butterfly	lumbridge
+2310	3166	3321	0	5	Calf	lumbridge
+2310	3181	3315	0	5	Calf	lumbridge
+2310	3247	3287	0	5	Calf	lumbridge
+2310	3256	3273	0	5	Calf	lumbridge
+2310	3261	3289	0	5	Calf	lumbridge
+2310	3262	3287	0	5	Calf	lumbridge
+1017	3225	3300	0	5	Chicken	lumbridge
+1017	3228	3297	0	5	Chicken	lumbridge
+1017	3228	3299	0	5	Chicken	lumbridge
+41	3230	3298	0	5	Chicken	lumbridge
+41	3230	3299	0	5	Chicken	lumbridge
+1017	3231	3297	0	5	Chicken	lumbridge
+41	3231	3300	0	5	Chicken	lumbridge
+1017	3232	3299	0	5	Chicken	lumbridge
+41	3235	3298	0	5	Chicken	lumbridge
+1017	3204	3286	0	5	Chicken	lumbridge
+41	3205	3285	0	5	Chicken	lumbridge
+1017	3205	3286	0	5	Chicken	lumbridge
+41	3206	3285	0	5	Chicken	lumbridge
+1017	3208	3285	0	5	Chicken	lumbridge
+41	3208	3286	0	5	Chicken	lumbridge
+41	3210	3285	0	5	Chicken	lumbridge
+1017	3210	3286	0	5	Chicken	lumbridge
+41	3237	3323	0	5	Chicken	lumbridge
+11280	3212	3208	0	0	Chief Thief Robin	lumbridge
+81	3254	3255	0	5	Cow	lumbridge
+81	3254	3258	0	5	Cow	lumbridge
+81	3254	3262	0	5	Cow	lumbridge
+81	3258	3260	0	5	Cow	lumbridge
+81	3261	3259	0	5	Cow	lumbridge
+81	3243	3295	0	5	Cow	lumbridge
+81	3244	3289	0	5	Cow	lumbridge
+81	3247	3284	0	5	Cow	lumbridge
+81	3252	3288	0	5	Cow	lumbridge
+81	3255	3278	0	5	Cow	lumbridge
+81	3256	3292	0	5	Cow	lumbridge
+81	3258	3265	0	5	Cow	lumbridge
+81	3261	3270	0	5	Cow	lumbridge
+81	3261	3282	0	5	Cow	lumbridge
+81	3261	3292	0	5	Cow	lumbridge
+81	3154	3325	0	5	Cow	lumbridge
+81	3160	3318	0	5	Cow	lumbridge
+81	3173	3323	0	5	Cow	lumbridge
+81	3197	3320	0	5	Cow	lumbridge
+2252	3208	3301	0	0	Crow	lumbridge
+1754	3258	3317	0	0	Crow	lumbridge
+1755	3260	3317	0	0	Crow	lumbridge
+1756	3258	3315	0	0	Crow	lumbridge
+4570	3209	3300	0	0	Crow	lumbridge
+6114	3228	3282	0	5	Drake	lumbridge
+6114	3165	3273	0	5	Drake	lumbridge
+6114	3178	3268	0	5	Drake	lumbridge
+6113	3173	3264	0	5	Duck	lumbridge
+6113	3173	3277	0	5	Duck	lumbridge
+46	3174	3271	0	5	Duck	lumbridge
+2693	3168	3269	0	5	Duck	lumbridge
+2693	3171	3271	0	5	Duck	lumbridge
+46	3235	3259	0	5	Duck	lumbridge
+2693	3238	3238	0	5	Duck	lumbridge
+46	3238	3244	0	5	Duck	lumbridge
+2693	3238	3246	0	5	Duck	lumbridge
+2693	3239	3235	0	5	Duck	lumbridge
+46	3241	3230	0	5	Duck	lumbridge
+46	3241	3234	0	5	Duck	lumbridge
+46	3243	3228	0	5	Duck	lumbridge
+46	3247	3221	0	5	Duck	lumbridge
+46	3248	3220	0	5	Duck	lumbridge
+46	3259	3212	0	5	Duck	lumbridge
+46	3211	3322	0	5	Duck	lumbridge
+2693	3214	3313	0	5	Duck	lumbridge
+46	3214	3314	0	5	Duck	lumbridge
+46	3214	3318	0	5	Duck	lumbridge
+2693	3214	3320	0	5	Duck	lumbridge
+2693	3215	3303	0	5	Duck	lumbridge
+46	3216	3314	0	5	Duck	lumbridge
+46	3218	3287	0	5	Duck	lumbridge
+2693	3219	3285	0	5	Duck	lumbridge
+2693	3219	3288	0	5	Duck	lumbridge
+46	3223	3281	0	5	Duck	lumbridge
+6113	3226	3283	0	5	Duck	lumbridge
+6113	3229	3280	0	5	Duck	lumbridge
+46	3231	3271	0	5	Duck	lumbridge
+46	3233	3267	0	5	Duck	lumbridge
+46	3233	3270	0	5	Duck	lumbridge
+2693	3234	3267	0	5	Duck	lumbridge
+2693	3234	3268	0	5	Duck	lumbridge
+46	3235	3265	0	5	Duck	lumbridge
+6112	3238	3239	0	5	Duckling	lumbridge
+6112	3238	3247	0	5	Duckling	lumbridge
+2694	3171	3272	0	5	Duckling	lumbridge
+2694	3169	3269	0	5	Duckling	lumbridge
+6112	3167	3269	0	5	Duckling	lumbridge
+7	3193	3323	0	5	Farmer	lumbridge
+1757	3233	3308	0	5	Farmer	lumbridge
+1758	3262	3325	0	5	Farmer	lumbridge
+7	3227	3292	0	5	Farmer	lumbridge
+2342	3193	3233	0	0	Fayeth	lumbridge
+20501	3153	3189	0	5	Giant rat	lumbridge
+20500	3163	3160	0	5	Giant rat	lumbridge
+20500	3177	3191	0	5	Giant rat	lumbridge
+20501	3193	3158	0	5	Giant rat	lumbridge
+20501	3201	3174	0	5	Giant rat	lumbridge
+20500	3216	3180	0	5	Giant rat	lumbridge
+20501	3209	3162	0	5	Giant rat	lumbridge
+20501	3227	3193	0	5	Giant rat	lumbridge
+20501	3234	3187	0	5	Giant rat	lumbridge
+20500	3231	3184	0	5	Giant rat	lumbridge
+20500	3237	3180	0	5	Giant rat	lumbridge
+20500	3235	3172	0	5	Giant rat	lumbridge
+20501	3232	3170	0	5	Giant rat	lumbridge
+20500	3217	3158	0	5	Giant rat	lumbridge
+20500	3181	3209	0	5	Giant rat	lumbridge
+20500	3184	3210	0	5	Giant rat	lumbridge
+20500	3187	3207	0	5	Giant rat	lumbridge
+20500	3191	3208	0	5	Giant rat	lumbridge
+20500	3192	3204	0	5	Giant rat	lumbridge
+20499	3200	3185	0	5	Giant spider	lumbridge
+20499	3202	3192	0	5	Giant spider	lumbridge
+20499	3205	3195	0	5	Giant spider	lumbridge
+20499	3207	3191	0	5	Giant spider	lumbridge
+20499	3215	3189	0	5	Giant spider	lumbridge
+20499	3246	3236	0	5	Giant spider	lumbridge
+20499	3244	3240	0	5	Giant spider	lumbridge
+20499	3161	3248	0	5	Giant spider	lumbridge
+20499	3164	3245	0	5	Giant spider	lumbridge
+20499	3168	3253	0	5	Giant spider	lumbridge
+20499	3170	3249	0	5	Giant spider	lumbridge
+20499	3155	3225	0	5	Giant spider	lumbridge
+20499	3164	3220	0	5	Giant spider	lumbridge
+20499	3161	3213	0	5	Giant spider	lumbridge
+11232	3141	3261	0	5	Goblin	lumbridge
+11232	3182	3255	0	5	Goblin	lumbridge
+11234	3173	3237	0	5	Goblin	lumbridge
+11234	3142	3260	0	5	Goblin	lumbridge
+11236	3141	3258	0	5	Goblin	lumbridge
+11236	3157	3254	0	5	Goblin	lumbridge
+11236	3157	3237	0	5	Goblin	lumbridge
+11236	3183	3255	0	5	Goblin	lumbridge
+11238	3170	3259	0	5	Goblin	lumbridge
+11238	3145	3246	0	5	Goblin	lumbridge
+11240	3151	3252	0	5	Goblin	lumbridge
+11240	3173	3253	0	5	Goblin	lumbridge
+12353	3144	3259	0	5	Goblin	lumbridge
+12353	3146	3260	0	5	Goblin	lumbridge
+12353	3184	3255	0	5	Goblin	lumbridge
+11232	3249	3242	0	5	Goblin	lumbridge
+11232	3255	3238	0	5	Goblin	lumbridge
+11232	3258	3245	0	5	Goblin	lumbridge
+11234	3224	3261	0	5	Goblin	lumbridge
+11234	3244	3246	0	5	Goblin	lumbridge
+11234	3251	3238	0	5	Goblin	lumbridge
+11234	3257	3248	0	5	Goblin	lumbridge
+11236	3246	3245	0	5	Goblin	lumbridge
+11236	3255	3247	0	5	Goblin	lumbridge
+11236	3256	3232	0	5	Goblin	lumbridge
+11238	3258	3226	0	5	Goblin	lumbridge
+11238	3255	3252	0	5	Goblin	lumbridge
+11238	3262	3219	0	5	Goblin	lumbridge
+11240	3251	3231	0	5	Goblin	lumbridge
+11240	3252	3240	0	5	Goblin	lumbridge
+11240	3256	3224	0	5	Goblin	lumbridge
+11240	3258	3228	0	5	Goblin	lumbridge
+12353	3250	3241	0	5	Goblin	lumbridge
+12353	3260	3226	0	5	Goblin	lumbridge
+12353	3260	3225	0	5	Goblin	lumbridge
+12353	3258	3223	0	5	Goblin	lumbridge
+12353	3260	3233	0	5	Goblin	lumbridge
+12355	3248	3238	0	5	Goblin	lumbridge
+12355	3254	3240	0	5	Goblin	lumbridge
+12355	3260	3237	0	5	Goblin	lumbridge
+12357	3246	3241	0	5	Goblin	lumbridge
+12357	3254	3236	0	5	Goblin	lumbridge
+12357	3260	3240	0	5	Goblin	lumbridge
+11232	3217	3278	0	5	Goblin	lumbridge
+11234	3215	3276	0	5	Goblin	lumbridge
+708	3223	3223	0	5	Imp	lumbridge
+708	3214	3281	0	5	Imp	lumbridge
+708	3240	3307	0	5	Imp	lumbridge
+2244	3238	3219	0	0	Lumbridge Sage	lumbridge
+14936	3236	3228	0	0	Lumbridge guardsman	lumbridge
+14936	3232	3228	0	0	Lumbridge guardsman	lumbridge
+9213	3203	3256	0	5	Lumbridge guardsman	lumbridge
+9213	3205	3258	0	5	Lumbridge guardsman	lumbridge
+14936	3250	3225	0	0	Lumbridge guardsman	lumbridge
+14936	3250	3226	0	0	Lumbridge guardsman	lumbridge
+7877	3209	3215	1	5	Man	lumbridge
+1	3209	3251	0	5	Man	lumbridge
+32427	3203	3258	0	0	Master Farmer	lumbridge
+175	3181	3216	0	5	Mugger	lumbridge
+24164	3184	3166	0	0	Phlegmatic imp	lumbridge
+1193	3187	3226	0	5	Rabbit	lumbridge
+1193	3170	3217	0	5	Rabbit	lumbridge
+1193	3149	3230	0	5	Rabbit	lumbridge
+1193	3154	3240	0	5	Rabbit	lumbridge
+30877	3197	3290	0	5	Ram	lumbridge
+30877	3196	3293	0	5	Ram	lumbridge
+30877	3199	3288	0	5	Ram	lumbridge
+47	3205	3203	0	5	Rat	lumbridge
+47	3205	3204	0	5	Rat	lumbridge
+47	3205	3209	0	5	Rat	lumbridge
+47	3206	3202	0	5	Rat	lumbridge
+47	3206	3203	0	5	Rat	lumbridge
+47	3206	3204	0	5	Rat	lumbridge
+47	3206	3209	0	5	Rat	lumbridge
+47	3207	3203	0	5	Rat	lumbridge
+8876	3188	3291	0	0	Sheep	lumbridge
+8876	3194	3295	0	0	Sheep	lumbridge
+8876	3191	3294	0	0	Sheep	lumbridge
+8876	3191	3292	0	0	Sheep	lumbridge
+8876	3200	3291	0	0	Sheep	lumbridge
+8876	3201	3296	0	0	Sheep	lumbridge
+8876	3187	3292	0	0	Sheep	lumbridge
+8876	3198	3293	0	0	Sheep	lumbridge
+27734	3221	3221	0	0	Jacquelyn	lumbridge
+61	3201	3187	0	5	Spider	lumbridge
+61	3212	3193	0	5	Spider	lumbridge
+61	3211	3186	0	5	Spider	lumbridge
+61	3165	3247	0	5	Spider	lumbridge
+61	3168	3245	0	5	Spider	lumbridge
+61	3169	3247	0	5	Spider	lumbridge
+61	3168	3251	0	5	Spider	lumbridge
+61	3149	3216	0	5	Spider	lumbridge
+61	3157	3217	0	5	Spider	lumbridge
+61	3159	3222	0	5	Spider	lumbridge
+27566	3187	3238	0	5	Squiggles	lumbridge
+27733	3155	3173	0	5	Swamp frog	lumbridge
+27733	3156	3186	0	5	Swamp frog	lumbridge
+27733	3161	3191	0	5	Swamp frog	lumbridge
+27733	3175	3174	0	5	Swamp frog	lumbridge
+27733	3178	3167	0	5	Swamp frog	lumbridge
+27733	3192	3168	0	5	Swamp frog	lumbridge
+27733	3185	3184	0	5	Swamp frog	lumbridge
+27733	3192	3197	0	5	Swamp frog	lumbridge
+27733	3197	3194	0	5	Swamp frog	lumbridge
+27733	3200	3177	0	5	Swamp frog	lumbridge
+27733	3207	3176	0	5	Swamp frog	lumbridge
+27733	3215	3166	0	5	Swamp frog	lumbridge
+27733	3213	3184	0	5	Swamp frog	lumbridge
+27733	3224	3186	0	5	Swamp frog	lumbridge
+27733	3231	3174	0	5	Swamp frog	lumbridge
+89	3148	3224	0	5	Unicorn	lumbridge
+7880	3231	3203	1	5	Woman	lumbridge
+7881	3231	3207	1	5	Woman	lumbridge
+7883	3227	3240	1	5	Woman	lumbridge
+32424	3210	3252	0	0	Woman	lumbridge
+32425	3214	3252	0	0	Woman	lumbridge
+32426	3214	3253	0	0	Woman	lumbridge
+11476	3244	3198	0	0	Xenia	lumbridge
+2082	3209	3219	1	0	Sigmund	lumbridge
+15011	3206	3253	0	0	Merchant	lumbridge
+15012	3207	3265	0	0	Merchant	lumbridge
+32430	3199	3249	0	0	Herald of Lumbridge	lumbridge
+32642	3188	3293	0	0	Li'l lamb	lumbridge
+
+# Preserved castle actor from data/npcs/spawns.json; generator retains this row.
+741	3212	3220	1	0	Duke Horacio	lumbridge

@@ -1,0 +1,27 @@
+SWITCHES [{6: 1, 7: 4, 12: 7, 13: 10, 8: 13, 9: 16, 10: 16}]
+0 0511 push         (0, 0)
+1 0592 istore       2
+2 035e iload        0
+3 0895 gosub        2257
+4 0592 istore       2
+5 035e iload        1
+6 051a switch       0
+7 0713 branch       17
+8 035e iload        2
+9 00a2 setvarbit    4872960
+10 0713 branch       14
+11 035e iload        2
+12 00a2 setvarbit    5024512
+13 0713 branch       11
+14 035e iload        2
+15 00a2 setvarbit    8049152
+16 0713 branch       8
+17 035e iload        2
+18 00a2 setvarbit    8171520
+19 0713 branch       5
+20 035e iload        2
+21 00a2 setvarbit    4948736
+22 0713 branch       2
+23 035e iload        2
+24 0195 setvar       34322176
+25 0495 return       0

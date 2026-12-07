@@ -1,0 +1,23 @@
+0000 0030 getvarbit    15373312
+0001 0511 push         (0, 1)
+0002 0647 branch_eq    1
+0003 0713 branch       3
+0004 0511 push         (0, 1)
+0005 0495 return       0
+0006 0713 branch       11
+0007 0895 gosub        15757
+0008 0511 push         (0, 1)
+0009 0647 branch_eq    4
+0010 0895 gosub        702
+0011 0511 push         (0, 1)
+0012 0647 branch_eq    1
+0013 0713 branch       4
+0014 0511 push         (0, 1)
+0015 00a2 setvarbit    15373312
+0016 0511 push         (0, 1)
+0017 0495 return       0
+0018 0511 push         (0, 0)
+0019 0495 return       0
+0020 0511 push         (0, -1)
+0021 0495 return       0
+SWITCHES []

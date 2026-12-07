@@ -1,0 +1,26 @@
+// script 21016  args int=1 str=0 callers=21015
+0000 push                         500
+0001 istore                       1
+0002 getvar                       3152384 ; varp 12314
+0003 push                         -1
+0004 branch_eq                    1
+0005 branch                       6
+0006 getvarbit                    15791360 ; varbit 61685
+0007 push                         1
+0008 branch_eq                    1
+0009 branch                       2
+0010 push                         0
+0011 return                       0
+0012 getvarbit                    15741696 ; varbit 61491
+0013 push                         1
+0014 branch_eq                    1
+0015 branch                       2
+0016 push                         150
+0017 istore                       1
+0018 iload                        0
+0019 switch                       0
+0020 iload                        1
+0021 return                       0
+0022 push                         0
+0023 return                       0
+SWITCHES [{}]

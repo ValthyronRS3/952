@@ -1,0 +1,58 @@
+{{Infobox Item
+|name = Large gizmo bag
+|image = [[File:Large gizmo bag.png]]
+|release = [[18 September]] [[2017]]
+|update = Invention Batch 2 Launch
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|actions = Open, Use, Destroy, Examine
+|value = 1
+|alchable = No
+|destroy = Disassembly will destroy this with no reward and you have to create a new one at an Inventor's workbench.
+|kept = always
+|examine = Stores up to 20 gizmos.
+|weight = 0.2
+|id = 41091
+|calcvalue = {#expr:{Calcvalue¦Medium gizmo bag}+{GETotalqty¦mat1=Crafted parts¦matqty1=75¦mat2=Light components¦matqty2=10¦mat3=Precious components¦matqty3=20} }
+}}
+[[File:Large gizmo bag detail.png|left|100px]]
+A '''large gizmo bag''' is an item used in the [[Invention]] skill to hold different types of [[gizmo]]s. It can hold up 20 different gizmos. The large gizmo bag is created at an invention workbench as an upgrade to the [[medium gizmo bag]]. You may only own one gizmo bag at a time, regardless of size. It must be empty to destroy from the inventory. However, it can be destroyed even when it is not empty by banking it and dragging it out of the bank screen, though if you recraft the bag at a later point, the gizmos will still be inside.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 3
+|facility = Inventor's workbench
+|skill1 = Invention
+|skill1lvl = 118
+|skill1boostable = Yes
+|skill1exp = 3600
+|discovery = Large gizmo bag
+|misc1 = [[File:Quest icon fixed.png]] You don't already own a Large gizmo bag.
+|mat1 = Medium gizmo bag
+|mat1cost = calcvalue
+|mat2 = Crafted parts
+|mat2qty = 75
+|mat2cost = mat
+|mat3 = Light components
+|mat3qty = 10
+|mat3cost = mat
+|mat4 = Precious components
+|mat4qty = 20
+|mat4cost = mat
+|output1 = Large gizmo bag
+|output1cost = no
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Invention Batch 2 Launch|date=18 September 2017}}
+** Added to game.
+}}
+
+{{Devices}}
+{{Storage items}}

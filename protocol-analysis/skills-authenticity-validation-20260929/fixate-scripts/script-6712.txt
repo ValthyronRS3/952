@@ -1,0 +1,79 @@
+SCRIPT 6712 SWITCHES []
+0 0511 push         (0, 0)
+1 0592 istore       1
+2 0511 push         (0, 0)
+3 0592 istore       2
+4 0511 push         (0, 0)
+5 0592 istore       3
+6 0511 push         (0, -1)
+7 0592 istore       4
+8 035e iload        0
+9 0511 push         (0, 22)
+10 03f2              1
+11 0713 branch       3
+12 0511 push         (0, 16)
+13 0592 istore       2
+14 0713 branch       16
+15 035e iload        0
+16 0511 push         (0, 28)
+17 03f2              1
+18 0713 branch       3
+19 0511 push         (0, 22)
+20 0592 istore       2
+21 0713 branch       9
+22 035e iload        0
+23 0511 push         (0, 34)
+24 03f2              1
+25 0713 branch       3
+26 0511 push         (0, 28)
+27 0592 istore       2
+28 0713 branch       2
+29 0511 push         (0, 34)
+30 0592 istore       2
+31 035e iload        2
+32 0511 push         (0, 6)
+33 001d add          0
+34 0511 push         (0, 1)
+35 0730              0
+36 0592 istore       3
+37 035e iload        2
+38 035e iload        3
+39 03f2              1
+40 0713 branch       27
+41 0511 push         (0, 573)
+42 035e iload        2
+43 0064              0
+44 0592 istore       4
+45 035e iload        4
+46 0511 push         (0, -1)
+47 0412 branch_ne    1
+48 0713 branch       14
+49 035e iload        4
+50 0262              0
+51 0511 push         (0, 3)
+52 0647 branch_eq    1
+53 0713 branch       9
+54 035e iload        4
+55 0403              0
+56 0511 push         (0, 5)
+57 0412 branch_ne    1
+58 0713 branch       4
+59 035e iload        1
+60 0511 push         (0, 1)
+61 001d add          0
+62 0592 istore       1
+63 035e iload        2
+64 0511 push         (0, 1)
+65 001d add          0
+66 0592 istore       2
+67 0713 branch       -31
+68 035e iload        1
+69 0511 push         (0, 0)
+70 0647 branch_eq    1
+71 0713 branch       2
+72 0511 push         (0, 0)
+73 0495 return       0
+74 0511 push         (0, 1)
+75 0495 return       0
+76 0511 push         (0, -1)
+77 0495 return       0

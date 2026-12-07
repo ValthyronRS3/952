@@ -1,0 +1,161 @@
+{{variant|augmented}}
+{{Infobox Item
+|version1 = new
+|version2 = used
+|name = Crystal tinderbox
+|image1 = [[File:Crystal tinderbox.png]]
+|image2 = [[File:Crystal tinderbox (used).png]]
+|release = [[10 November]] [[2014]]
+|update = Prifddinas - Lost City of the Elves - Part 2
+|members = Yes
+|quest = No
+|tradeable = No
+|stacksinbank1 = Yes
+|stacksinbank2 = No
+|equipable = Yes
+|gimstorage = Yes
+|stackable = No
+|disassembly = Yes
+|actions = Wield, Check charges, Destroy
+|actions_equipped = Check charges	
+|value = 0
+|alchable = No
+|destroy = You cannot reclaim this tool. You will need to create a new one at singing bowl in the Ithell district in Prifddinas.
+|kept = always
+|examine = A Firemaking tinderbox fashioned from crystal. (x5 chance to spawn a fire spirit when adding logs to a bonfire.)
+|weight = 1
+|id1 = 32637
+|id2 = 32638
+|calcvalue = {#expr:{GEP¦Crystal tool seed}+1500}
+}}
+{{Synced switch
+|version1 = [[File:Crystal tinderbox detail.png|left|100px]]
+|version2 = [[File:Crystal tinderbox (used) detail.png|left|100px]]
+}}
+The '''crystal tinderbox''' is a degradable tinderbox made by [[Crystal Singing|singing]] a [[crystal tool seed]] with 150 [[harmonic dust]], requiring 80 [[Smithing]] and giving 300 Smithing experience. Players without those requirements can [[#Charging|pay various elves]] to sing the crystal tool seed for them.
+
+Equipping the tinderbox gives quintuple the chance of spawning a [[fire spirit]] when adding logs to a [[bonfire]]. When it spawns a fire spirit, it loses 3.57% charge (1.78% in Prifddinas), thus lasting 28 uses or 56 uses respectively. The [[Fired Up|Fired Up set]] effect from equipping both the [[Flame gloves]] and [[Ring of fire]] provides a chance of not losing a charge. After it loses all charges, it degrades back to the crystal tool seed. Like other crystal tools, the tinderbox doubles the chance of getting [[Strange rock|strange rocks]] for [[Shattered Heart]].
+
+When the tinderbox triggers, it prompts the message: {{RSFont|Crystal firemaking: A fire spirit emerges from the bonfire, attracted by your crystal tinderbox.|colour=cyan}}
+
+At level 22 [[Invention]] players can research the ability to create [[pyro-matic]]s, which also unlocks the ability to create [[augmented crystal tinderbox]]es.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = None
+|class = none
+|slot = weapon
+|tier = n/a
+|type = prevents attack
+|degrades = Yes
+|damage = 0.0
+|accuracy = 0
+|style = n/a
+|attack_range = 1
+|speed = 4
+|image = Crystal tinderbox equipped.png
+}}
+
+==Creation==
+{{Switch infobox
+|text1 = Crafting
+|item1 = {{Infobox Recipe
+|members = Yes
+|facility = Singing bowl (Ithell district)
+|skill1 = Smithing
+|skill1lvl = 80
+|skill1boostable = 
+|skill1exp = 300.0
+|quest = Completion of [[The Eyes of Glouphrie]] and [[Plague's End]]
+|mat1 = Crystal tool seed
+|mat2 = Harmonic dust
+|mat2qty = 150
+|mat2cost = no
+|output1 = Crystal tinderbox
+|output1cost = No
+}}
+|text2 = Assist NPC
+|item2 = {{Infobox Recipe
+|method = Assist NPC
+|members = Yes
+|facility = Ilfeen, Eluned, Islwyn, Rhodri Dail
+|skill = No
+|skill1lvl = 80
+|skill1exp = 300.0
+|quest = Completion of [[Roving Elves]]
+|mat1 = Crystal tool seed
+|mat2 = Coins
+|mat2qty = 1500
+|mat2pnote = Cost from fifth re-enchantment onwards. Initial enchantment is {{NoCoins|7,500|c}}, decreasing with each re-enchantment.
+|output1 = Crystal tinderbox
+|output1cost = No
+}}
+}}
+
+==Products==
+{{Uses material list|Crystal tinderbox}}
+
+==Charging==
+The tool seed can be recharged by [[Ilfeen]], [[Eluned]], [[Islwyn]] or [[Rhodri Dail]] for a cost that starts at 7,500 coins but decreases by 1,500 every enchantment, to a minimum of 1,500 coins. This method requires no harmonic dust. Players can also talk to the NPCs to turn the tinderbox back into a crystal tool seed.
+
+{| class="wikitable"
+!Enchantment
+!Cost for re-enchantment
+|-
+|First
+|7,500
+|-
+|Second
+|6,000
+|-
+|Third
+|4,500
+|-
+|Fourth
+|3,000
+|-
+|Fifth and thereafter
+|1,500
+|}
+
+==Disassembly==
+{{Disassembly
+|level = 100
+|category = Crystal tool
+|calcvalue = {#expr:{GEP¦Crystal tool seed}+1500}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=QoL Mini Strike & Advent Calendar - This Week In RuneScape|date=28 November 2022}}
+** Crystal tools' tooltips now accurately reflect their effects.
+
+* {{UL|type=ninja|update=Scattershot Ninja Strike - This Week In RuneScape|date=18 July 2022}}
+** [[Bladed Dive]] can now be used with the following items, when wielded with [[laceration boots]] or an appropriate off-hand item:
+*** Augmented tools: [[Augmented crystal hammer|crystal hammer]], [[Augmented crystal hatchet|crystal hatchet]], [[Augmented crystal pickaxe|crystal pickaxe]], [[Augmented crystal tinderbox|crystal tinderbox]], [[Augmented dragon hatchet|dragon hatchet]], [[Augmented dragon pickaxe|dragon pickaxe]], [[Augmented Imcando pickaxe|Imcando pickaxe]] and [[Augmented inferno adze|inferno adze]].
+*** Crystal tools: [[Crystal chime (Prifddinas)|chime]], [[Crystal chisel|chisel]], [[Crystal hammer|hammer]], [[Crystal hatchet|hatchet]], [[Crystal knife|knife]], [[Crystal pickaxe|pickaxe]], [[Crystal saw (Prifddinas)|saw]] and tinderbox.
+*** [[Hammer-tron]], [[Pyro-matic]] and the [[Fishing rod-o-matic#uncharged|uncharged fishing rod-o-matic]].
+*** Enhanced tools: [[Enhanced fishing rod-o-matic|fishing rod-o-matic]], [[Enhanced hammer-tron|hammer-tron]] and [[Enhanced pyro-matic|pyro-matic]].
+*** [[Sculpting chisel]]s: [[Sculpting chisel (Bandos)|Bandos]], [[Sculpting chisel (Guthix)|Guthix]], [[Sculpting chisel (Saradomin)|Saradomin]], [[Sculpting chisel (Seren)|Seren]] and [[Sculpting chisel (Zamorak)|Zamorak]].
+** Catalyst fragments ([[Combined Catalyst fragment|combined]], [[Farmer's Catalyst fragment|farmer's]], [[Hunter's Catalyst fragment|hunter's]] and [[Runecrafter's Catalyst fragment|runecrafter's]]) from Sliske's Endgame now count as an off-hand item for Bladed Dive, similar to other skilling off-hands.
+
+* {{UL|type=patch|update=Patch Notes (25 March 2019)|date=25 March 2019}}
+** The fired up ring and gloves now have a chance to stop your Crystal Tinderbox degrading when you get a fire spirit.
+
+* {{UL|type=ninja|update=Patch Notes (2 October 2017)|date=2 October 2017}}
+** The crystal tinderbox message for fire spirits can now be filtered under game messages in the chat window.
+
+* {{UL|type=ninja|update=Patch Notes (24 August 2015)|date=24 August 2015}}
+** Crystal tools no longer report an incorrect remaining charge.
+
+* {{UL|type=ninja|update=Patch Notes (5 January 2015)|date=5 January 2015}}
+** The harmonic dust cost to create crystal tools at a singing bowl and Eluned's coin fee to create or recharge crystal tools has been greatly reduced.
+
+* {{UL|type=update|update=Prifddinas - Lost City of the Elves - Part 2|date=10 November 2014}}
+** Added to game.
+}}
+
+{{Crystal equipment}}
+[[Category:Augmentable items]]
+[[Category:Prifddinas]]

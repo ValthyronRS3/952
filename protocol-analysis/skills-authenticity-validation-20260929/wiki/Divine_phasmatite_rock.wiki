@@ -1,0 +1,103 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Multi Infobox
+|text1 = Item
+|item1 = 
+{{Infobox Item
+|name = Divine phasmatite rock
+|image = [[File:Divine phasmatite rock.png]]
+|release = [[7 May]] [[2019]]
+|update = Patch Notes (7 May 2019)
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 16400
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to mine phasmatite ore. Others may use your mining rock, and have a chance to give you additional ore in noted form when they do. Mining requires a minimum Mining level of 70.
+|weight = 0.5
+|leagueRegion = No
+|id = 47827
+}}
+|text2 = Scenery
+|item2 = 
+{{Infobox Scenery
+|name = Divine phasmatite rock
+|image = [[File:Divine phasmatite rock (scenery).png|x280px]]
+|release = [[7 January]] [[2019]]
+|update = Mining and Smithing Rework
+|members = Yes
+|quest = No
+|location = Varies
+|options = Mine, Examine
+|examine = A portable rock full of phasmatite ore. Mining requires a minimum Mining level of 70.
+|map = No
+|id = 32443,32448
+}}
+}}
+[[File:Divine phasmatite rock detail.png|left|100px]]
+The '''divine phasmatite rock''' is an item that could be created at level 70 [[Divination]], using 120 [[lustrous energy]] and 25 [[phasmatite]]. It can then be mined by anyone with a [[Mining]] level of 70, producing phasmatite. Boosts cannot be used to mine from these rocks.
+
+If anyone other than the owner mines it, the owner can randomly be awarded noted phasmatite. Divine phasmatite rocks last for approximately 15 seconds after a player first interacts with it.
+
+==Mining info==
+{{Mining info
+|name = Divine phasmatite rock
+|level = 70
+|xp = 
+|tool = [[Pickaxes|Pickaxe]]
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 70
+|skill1boostable = 
+|skill1exp = 36
+|mat1 = Lustrous energy
+|mat1img = Lustrous energy 100.png
+|mat1qty = 120
+|mat2 = Phasmatite
+|mat2qty = 25
+|output1 = Divine phasmatite rock
+|output1cost = No
+|bucket = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineMining|name=Phasmatite|level=70|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Phasmatite|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Disassembly==
+{{Disassembly
+|level = 70
+|category = divination
+|calcvalue = {#expr:{{GEP|Lustrous energy|120}} + {{GEP|Phasmatite|25}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=patch|update=Patch Notes (7 May 2019)|date=7 May 2019}}
+** New divine locations have been added for Mining up to Light & Dark Animica, as a result the level requirements have been readjusted for the current divine rocks in-game.
+** The ore Divine Locations have been graphically updated.
+
+* {{UL|type=hidden|update=Mining and Smithing Rework|date=7 January 2019}}
+** The scenery added to game cache with Mining and Smithing rework.
+}}
+
+{{Divine locations}}
+{{Mining}}

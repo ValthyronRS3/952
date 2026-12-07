@@ -1,0 +1,29 @@
+0000 035e iload        0
+0001 051a switch       0
+0002 0713 branch       21
+0003 0511 push         (0, 1)
+0004 0495 return       0
+0005 0713 branch       20
+0006 0030 getvarbit    4873216
+0007 0495 return       0
+0008 0713 branch       17
+0009 0030 getvarbit    5024768
+0010 0495 return       0
+0011 0713 branch       14
+0012 0030 getvarbit    8049408
+0013 0495 return       0
+0014 0713 branch       11
+0015 0030 getvarbit    8171776
+0016 0495 return       0
+0017 0713 branch       8
+0018 0030 getvarbit    4948992
+0019 0495 return       0
+0020 0713 branch       5
+0021 01ca getvar       34322432
+0022 0495 return       0
+0023 0713 branch       2
+0024 0511 push         (0, 0)
+0025 0495 return       0
+0026 0511 push         (0, 0)
+0027 0495 return       0
+SWITCHES [{1: 1, 0: 1, 2: 1, 3: 1, 4: 1, 11: 1, 15: 1, 17: 1, 16: 1, 5: 1, 14: 1, 19: 1, 6: 4, 7: 7, 12: 10, 13: 13, 8: 16, 9: 19, 10: 19}]

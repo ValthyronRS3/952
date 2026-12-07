@@ -1,0 +1,90 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine adamantite rock
+|image = [[File:Divine adamantite rock.png]]
+|release = [[20 August]] [[2013]]
+|update = Divination Skill - Now Live
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 7680
+|convert = 20000
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to mine adamantite ore. Others may use your mining rock, and have a chance to give you additional ore in noted form when they do. Mining requires a minimum Mining level of 40.
+|weight = 0.5
+|leagueRegion = No
+|calcvalue = {GETotalqty¦name1=Sparkling energy¦qty1=40¦name2=Adamantite ore¦qty2=25}
+|id = 29298
+}}
+[[File:Divine adamantite rock detail.png|left|100px]]
+The '''divine adamantite rock''' is an item that could be created at level 40 [[Divination]], using 40 [[sparkling energy]] and 25 [[adamant ore]]. It can then be mined by anyone with a [[Mining]] level of 40 for adamant ore. If anyone other than the owner mines it, the owner can randomly be awarded noted adamant ore.
+
+Adamant ore mined from this will not count for daily challenge.
+
+Mining divine adamantite rocks yields up to {{NoCoins|{{GEP|Adamantite ore|250}}|c}} per day with a total level of at least 2500, without using [[vis wax]].
+
+==Mining info==
+{{Mining info
+|name = Divine adamantite rock
+|level = 40
+|xp = 
+|tool = [[Pickaxes|Pickaxe]]
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 40
+|skill1boostable = 
+|skill1exp = 15.3
+|mat1 = Sparkling energy
+|mat1img = Sparkling energy 10.png
+|mat1qty = 40
+|mat2 = Adamantite ore
+|mat2qty = 25
+|output1 = Divine adamantite rock
+|output1cost = No
+|bucket = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineMining|name=Adamantite ore|level=40|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Adamantite ore|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 40
+|category = divination
+|calcvalue = {#expr:{{GEP|Sparkling energy|40}} + {{GEP|Adamantite ore|25}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=patch|update=Patch Notes (7 May 2019)|date=7 May 2019}}
+** The ore divine locations have been graphically updated.
+
+* {{UL|type=update|update=Divination Skill - Now Live|date=20 August 2013}}
+** Added to game.
+}}
+
+{{Divine locations}}
+{{Mining}}

@@ -1,0 +1,128 @@
+035e iload        0
+051a switch       0
+0713 branch       19
+035e iload        1
+035e iload        0
+0895 gosub        2525
+0511 push         (0, 1)
+0647 branch_eq    1
+0713 branch       3
+035e iload        0
+0895 gosub        2526
+0495 return       0
+0713 branch       9
+035e iload        0
+035e iload        1
+0895 gosub        8036
+0511 push         (0, 1)
+0647 branch_eq    1
+0713 branch       3
+035e iload        0
+0895 gosub        2526
+0495 return       0
+0030 getvarbit    6955008
+0511 push         (0, 1)
+0647 branch_eq    1
+0713 branch       9
+035e iload        0
+0511 push         (0, 7531)
+0540              0
+0511 push         (0, 0)
+0647 branch_eq    1
+0713 branch       3
+035e iload        0
+0895 gosub        2526
+0495 return       0
+0030 getvarbit    6955264
+0511 push         (0, 1)
+0647 branch_eq    1
+0713 branch       9
+035e iload        0
+0511 push         (0, 7532)
+0540              0
+0511 push         (0, 0)
+0647 branch_eq    1
+0713 branch       3
+035e iload        0
+0895 gosub        2526
+0495 return       0
+0511 push         (0, 0)
+0592 istore       2
+035e iload        0
+0511 push         (0, 7514)
+0540              0
+0592 istore       3
+0895 gosub        13749
+0511 push         (0, 1)
+0647 branch_eq    1
+0713 branch       10
+035e iload        0
+0511 push         (0, 8051)
+0540              0
+0511 push         (0, -1)
+0412 branch_ne    1
+0713 branch       4
+035e iload        0
+0511 push         (0, 8051)
+0540              0
+0592 istore       3
+035e iload        0
+0511 push         (0, 7513)
+0540              0
+051a switch       1
+0713 branch       48
+035e iload        0
+0511 push         (0, 7519)
+0540              0
+0592 istore       2
+035e iload        1
+035e iload        2
+03f2              8
+035e iload        1
+035e iload        2
+035e iload        0
+0511 push         (0, 7520)
+0540              0
+001d add          0
+00ab              1
+0713 branch       3
+035e iload        0
+0895 gosub        2526
+0495 return       0
+0713 branch       29
+035e iload        0
+0511 push         (0, 7517)
+0540              0
+0592 istore       2
+035e iload        2
+0511 push         (0, -1)
+0647 branch_eq    1
+0713 branch       3
+035e iload        3
+08ac              0
+0592 istore       2
+035e iload        1
+035e iload        2
+00ab              1
+0713 branch       3
+035e iload        0
+0895 gosub        2526
+0495 return       0
+0713 branch       10
+035e iload        1
+0511 push         (0, 1)
+00ab              4
+035e iload        1
+0511 push         (0, 0)
+03f2              1
+0713 branch       3
+035e iload        0
+0895 gosub        2526
+0495 return       0
+035e iload        0
+035e iload        1
+0895 gosub        2975
+0495 return       0
+0511 push         (0, 0)
+0495 return       0
+FOOTER 0000007f00040000000000020000000002003c0000a219000000010000a21a000000010000a21b000000010000a21c000000010000a21d000000010000a21e000000010000a2290000000b0000a22a0000000b0000a22b0000000b0000a22c0000000b0000a22d0000000b0000a22e0000000b0000a22f0000000b0000a2300000000b0000a2310000000b0000a2320000000b0000a6e50000000b0000a6e60000000b0000a6e80000000b000098220000000b0000994f0000000b0000bb7a0000000b0000bb7b0000000b0000bb7c0000000b0000a6e90000000b0000a6ea0000000b0000a7160000000b0000a7170000000b0000a7180000000b0000a7190000000b0000a71a0000000b0000a71b0000000b0000a71c0000000b0000a71d0000000b0000a71e0000000b0000a71f0000000b0000a7200000000b000099eb0000000b000099ec0000000b0000bb7d0000000b0000bb7e0000000b0000bb7f0000000b0000a7210000000b0000a7220000000b0000a7230000000b0000a7240000000b0000a7250000000b0000a7260000000b0000a7270000000b0000a7280000000b0000a7290000000b0000a72a0000000b0000a72b0000000b0000a72c0000000b0000a72d0000000b000099ed0000000b000099ee0000000b0000bb800000000b0000bb810000000b0000bb820000000b00060000000600000001000000070000000100000008000000010000000400000014000000050000001400000003000000270215

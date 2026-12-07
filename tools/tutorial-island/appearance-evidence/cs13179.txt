@@ -1,0 +1,247 @@
+0000 0511 push         (0, -1)
+0001 0592 istore       2
+0002 0511 push         (0, -1)
+0003 0592 istore       3
+0004 0511 push         (0, -1)
+0005 0592 istore       4
+0006 035e iload        1
+0007 0895 gosub        13178
+0008 0592 istore       4
+0009 0592 istore       3
+0010 0592 istore       2
+0011 035e iload        0
+0012 0511 push         (0, -1)
+0013 0647 branch_eq    4
+0014 035e iload        2
+0015 0511 push         (0, -1)
+0016 0647 branch_eq    1
+0017 0713 branch       1
+0018 0495 return       0
+0019 035e iload        2
+0020 0511 push         (0, 6)
+0021 0895 gosub        9984
+0022 0592 istore       5
+0023 035e iload        5
+0024 0511 push         (0, -1)
+0025 0647 branch_eq    1
+0026 0713 branch       1
+0027 0495 return       0
+0028 035e iload        5
+0029 0511 push         (0, 3810)
+0030 0540              0
+0031 0592 istore       6
+0032 035e iload        5
+0033 0511 push         (0, 3811)
+0034 0540              0
+0035 0592 istore       7
+0036 0511 push         (0, 2)
+0037 0511 push         (0, 1)
+0038 001d add          0
+0039 0592 istore       8
+0040 035e iload        0
+0041 087a              0
+0042 035e iload        8
+0043 0511 push         (0, 2)
+0044 051e multiply     0
+0045 0730              0
+0046 0592 istore       9
+0047 035e iload        0
+0048 054e              0
+0049 035e iload        8
+0050 0511 push         (0, 2)
+0051 051e multiply     0
+0052 0730              0
+0053 0592 istore       10
+0054 0511 push         (0, 675)
+0055 0615              0
+0056 0592 istore       11
+0057 035e iload        0
+0058 07b2              0
+0059 0592 istore       12
+0060 035e iload        0
+0061 0511 push         (0, 4)
+0062 035e iload        12
+0063 035e iload        12
+0064 0511 push         (0, 1)
+0065 001d add          0
+0066 0592 istore       12
+0067 0691              0
+0068 035e iload        6
+0069 0742              0
+0070 0511 push         (0, 1)
+0071 0383              0
+0072 035e iload        8
+0073 035e iload        8
+0074 0511 push         (0, 0)
+0075 0511 push         (0, 0)
+0076 0828              0
+0077 0511 push         (0, 1)
+0078 0511 push         (0, 1)
+0079 0511 push         (0, 0)
+0080 0761              0
+0081 035e iload        9
+0082 035e iload        10
+0083 0511 push         (0, 0)
+0084 0511 push         (0, 0)
+0085 08c3              0
+0086 035e iload        7
+0087 008f              0
+0088 0511 push         (2, '')
+0089 0717 sstore       0
+0090 01ca getvar       35074816
+0091 0511 push         (0, 0)
+0092 0647 branch_eq    1
+0093 0713 branch       3
+0094 0511 push         (2, 'The Keepsake Box can store wearable items as cosmetic overrides.')
+0095 0717 sstore       0
+0096 0713 branch       12
+0097 0511 push         (2, 'Keepsake slots available:<br>')
+0098 035e iload        11
+0099 01ca getvar       35074816
+0100 0730              0
+0101 0511 push         (0, 10)
+0102 02b5              0
+0103 0511 push         (2, ' / ')
+0104 035e iload        11
+0105 0511 push         (0, 10)
+0106 02b5              0
+0107 0267              4
+0108 0717 sstore       0
+0109 0511 push         (0, 34)
+0110 0592 istore       13
+0111 0511 push         (0, 35)
+0112 0592 istore       14
+0113 0511 push         (0, 0)
+0114 0592 istore       15
+0115 035e iload        0
+0116 0511 push         (0, 5)
+0117 035e iload        12
+0118 035e iload        12
+0119 0511 push         (0, 1)
+0120 001d add          0
+0121 0592 istore       12
+0122 0691              1
+0123 01ca getvar       1742848
+0124 0511 push         (0, 0)
+0125 0647 branch_eq    1
+0126 0713 branch       7
+0127 025a sload        0
+0128 0511 push         (2, "<br><br>To add an item you'll need a Keepsake Key.")
+0129 0267              2
+0130 0717 sstore       0
+0131 0511 push         (0, 29331)
+0132 0834              1
+0133 0713 branch       15
+0134 0895 gosub        6431
+0135 0511 push         (0, 1)
+0136 0647 branch_eq    1
+0137 0713 branch       5
+0138 025a sload        0
+0139 0511 push         (2, '<br><br>Tap here to select an item to keepsake.')
+0140 0267              2
+0141 0717 sstore       0
+0142 0713 branch       4
+0143 025a sload        0
+0144 0511 push         (2, '<br><br>Drag your item into this box.')
+0145 0267              2
+0146 0717 sstore       0
+0147 0511 push         (0, 29325)
+0148 0834              1
+0149 025a sload        0
+0150 01f1              0
+0151 035e iload        13
+0152 035e iload        14
+0153 0511 push         (0, 0)
+0154 0511 push         (0, 0)
+0155 08c3              1
+0156 025a sload        0
+0157 035e iload        9
+0158 035e iload        6
+0159 0511 push         (0, 0)
+0160 0895 gosub        7593
+0161 0592 istore       15
+0162 035e iload        10
+0163 035e iload        14
+0164 0730              0
+0165 0511 push         (0, 4)
+0166 0730              0
+0167 0592 istore       10
+0168 035e iload        15
+0169 035e iload        10
+0170 00ab              1
+0171 0713 branch       20
+0172 025a sload        0
+0173 035e iload        9
+0174 035e iload        10
+0175 0511 push         (0, 25)
+0176 0511 push         (0, 0)
+0177 0511 push         (0, 8549)
+0178 035e iload        6
+0179 067c              0
+0180 0585 divide       0
+0181 035e iload        6
+0182 0895 gosub        3930
+0183 01f1              0
+0184 035e iload        10
+0185 045e              0
+0186 035e iload        9
+0187 035e iload        6
+0188 0511 push         (0, 0)
+0189 0895 gosub        7593
+0190 04d3 min          0
+0191 0592 istore       15
+0192 035e iload        9
+0193 035e iload        15
+0194 0511 push         (0, 0)
+0195 0511 push         (0, 0)
+0196 08c3              0
+0197 0120              0
+0198 035e iload        8
+0199 035e iload        10
+0200 035e iload        15
+0201 0730              0
+0202 0511 push         (0, 2)
+0203 0585 divide       0
+0204 001d add          0
+0205 0511 push         (0, 0)
+0206 0511 push         (0, 0)
+0207 0828              0
+0208 0511 push         (0, 0)
+0209 01e2              0
+0210 0511 push         (0, 1)
+0211 0511 push         (0, 2)
+0212 0828              1
+0213 01ca getvar       1742848
+0214 0511 push         (0, 0)
+0215 0647 branch_eq    1
+0216 0713 branch       28
+0217 035e iload        0
+0218 0511 push         (0, 5)
+0219 035e iload        12
+0220 035e iload        12
+0221 0511 push         (0, 1)
+0222 001d add          0
+0223 0592 istore       12
+0224 0691              0
+0225 0511 push         (0, 29655)
+0226 0834              0
+0227 0511 push         (0, 11)
+0228 0511 push         (0, 11)
+0229 0511 push         (0, 0)
+0230 0511 push         (0, 0)
+0231 08c3              0
+0232 0120              1
+0233 06dc              1
+0234 001d add          0
+0235 06dc              0
+0236 0730              0
+0237 01e2              1
+0238 0605              1
+0239 001d add          0
+0240 0605              0
+0241 0730              0
+0242 0511 push         (0, 0)
+0243 0511 push         (0, 0)
+0244 0828              0
+0245 0495 return       0
+SWITCHES []

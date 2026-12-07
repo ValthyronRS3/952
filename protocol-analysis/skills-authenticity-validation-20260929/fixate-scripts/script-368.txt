@@ -1,0 +1,14 @@
+SCRIPT 368 SWITCHES [{8585229: 1, 8585226: 4, 8585232: 7}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       8
+3 0511 push         (0, 0)
+4 00a2 setvarbit    10374144
+5 0713 branch       5
+6 0511 push         (0, 2)
+7 00a2 setvarbit    10374144
+8 0713 branch       2
+9 0511 push         (0, 1)
+10 00a2 setvarbit    10374144
+11 0895 gosub        369
+12 0495 return       0

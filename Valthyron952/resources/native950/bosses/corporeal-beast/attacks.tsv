@@ -1,0 +1,13 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Melee	8133	MELEE	-	0	3000	0.25	ROLL	LANDING	2	4	-	-	-	Corporeal Beast	Infobox Monster	37153250	max_melee = 3000	APX-corp-selection
+High damage	8133	MAGIC	-	0	4500	0.25	ROLL	LANDING	2	4	-	-	-	Corporeal Beast/Strategies	Strategy	37037765	up to 4,500 Magic damage	-
+Stat draining	8133	MAGIC	-	0	2000	0.25	ROLL	LANDING	2	4	-	-	-	Corporeal Beast/Strategies	Strategy	37037765	Protection prayers/curses only block 25%	APX-corp-stat-drain
+Orb	8133	MAGIC	-	0	3500	0.25	ROLL	LANDING	2	4	-	-	-	Corporeal Beast/Strategies	Strategy	37037765	Protection prayers/curses only block 25%	APX-corp-orbs
+Rebounding orb	8133	MAGIC	-	0	1500	0.25	ROLL	LANDING	2	4	-	-	-	Corporeal Beast/Strategies	Strategy	37037765	Protection prayers/curses only block 25%	APX-corp-orbs
+Core siphon	8127	TYPELESS	HARD	400	600	0	ALWAYS	LANDING	0	1	-	-	prayerDrain:20	Corporeal Beast/Strategies	Strategy	37037765	400-600 hard typeless damage	-
+const:protectionBlocksPercent	8133	-	-	25	25	-	-	-	0	0	-	-	-	Corporeal Beast/Strategies	Strategy	37037765	Protection prayers/curses only block 25% of damage dealt by the Corporeal Beast's damage (instead of the usual 50%).	-
+const:coreHitTrigger	8133	-	-	5000	5000	-	-	-	0	0	-	-	-	Corporeal Beast/Strategies	Strategy	37037765	Hits that deal over 5,000 damage will prompt the Beast to almost immediately launch a core in response.	-
+const:coreChanceDivisor	8133	-	-	40	40	-	-	-	0	0	-	-	-	Dark energy core	description	37141198	When the core appears is dependent on how many players are in the room and how fast the Beast is losing health.	APX-corp-core
+const:coreLowLifePercent	8133	-	-	100	100	-	-	-	0	0	-	-	-	950 cache boss guide	struct 30623 (Beasts 28645 p4831 enum 9791)	37153250	As the Corporeal Beast's life points drop, there is a greater chance he will spawn a dark core if one is not present.	APX-corp-core-life
+const:subOrbs	8133	-	-	5	5	-	-	-	0	0	-	-	-	Corporeal Beast/Strategies	Strategy	37037765	If it does not hit a player then it will shatter into five smaller orbs which rebound	-
+const:subOrbSpread	8133	-	-	3	3	-	-	-	0	0	-	-	-	Corporeal Beast/Strategies	Strategy	37037765	shatter into five smaller orbs which rebound and can deal a lower amount of damage if they hit a player	APX-corp-orbs

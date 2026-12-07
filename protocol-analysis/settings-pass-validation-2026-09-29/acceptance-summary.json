@@ -1,0 +1,98 @@
+[
+  {
+    "probe": "Native950GameSettingsAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950GameSettingsAcceptance.log",
+    "result": "PASS Gameplay settings: 1061 checks; native checkbox/colour/amount routes, skills, notification filters, atomic state and ownership."
+  },
+  {
+    "probe": "Native950CombatGameplayAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950CombatGameplayAcceptance.log",
+    "result": "PASS Native950CombatGameplayAcceptance: 63 checks, 31 encrypted settings/ability inputs, 172 real combat ticks; XP guards/rewards/relog, queue GCD/internal cooldown/cancel, Full Manual auto-attack and Revolution kinds"
+  },
+  {
+    "probe": "Native950InterfaceCameraSettingsAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950InterfaceCameraSettingsAcceptance.log",
+    "result": "PASS Interfaces/Camera settings: 16280 checks, 89 encrypted inputs, 5352 decoded frames; 8 camera controls, interface toggles, native slider offsets/dropdowns, stale-page rejection and full-save relogin."
+  },
+  {
+    "probe": "Native950DropSocialSettingsAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950DropSocialSettingsAcceptance.log",
+    "result": "PASS Item Drops / Chat & Social: 96 checks, 17 encrypted settings/dialogue inputs; actual custom/radius/single loot, clue choices, recipient aid, ownership, eating/drinking/decant containers, auto-urn, PIN gate, shop confirmation and persistence."
+  },
+  {
+    "probe": "Native950CompoundSettingsAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950CompoundSettingsAcceptance.log",
+    "result": "PASS Native950CompoundSettingsAcceptance: 129 checks, 27 encrypted dropdown/checkbox inputs; PvP flags, pet enum inversion, two-profile font, animation checkbox, bounds and full-profile replay"
+  },
+  {
+    "probe": "Native950MeleeExpansionAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950MeleeExpansionAcceptance.log",
+    "result": "PASS melee expansion: 4780 checks, 245 actual combat ticks, 1433 native packets; cache pins, codex UI, charge admission, all three recasts, stacked DoTs, Chaos bleed multiplier, Greater Fury next-hit critical, Meteor50 payments, Pulverise reduction/expiry. No live rendering claim."
+  },
+  {
+    "probe": "Native950AbilityBarAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950AbilityBarAcceptance.log",
+    "result": "PASS ability bar: 36198 checks, 281 encrypted inputs, 10652 decoded encrypted frames; registry, 1430 slot varps, IF_BUTTON1 slots, opcode12 drags, ;;nxt bar, feature tag 18 relogin, Punish/Backhand/Barge/Fury/Rend/Adaptive Strike/Dismember/Hurricane/Overpower/Anticipation from book and bar, Piercing Shot/Binding Shot/Ricochet from the Ranged page and bar, Impact/Combust/Dragon Breath with the spell tier and no rune cost, combat mode from 1430:256, Revolution, cooldown overlays, stun/bind/bleed/burn/area/chain/cone across real ticks, adrenaline basic/enhanced/ultimate accounting and drain; the buff and debuff bars mounted in the slots enum 7716 names with a seven-frame login footprint, Anticipation's and Berserk's entries and countdowns on the wire, Bloodlust as a published stack count with Berserk's doubled generation, Berserk's multipliers and Overpower cooldown, and Flurry/Assault channelling across real ticks with the swing held"
+  },
+  {
+    "probe": "Native950BossApproachAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950BossApproachAcceptance.log",
+    "result": "PASS Native950BossApproachAcceptance: 137 scenarios, 55581 checks, 2688 real movement/combat ticks, 15639 encrypted native packets; 1/3/5-tile melee contact remains stable, pursuit/ordinary retaliation/script movement preserved."
+  },
+  {
+    "probe": "Native950AreaLootAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950AreaLootAcceptance.log",
+    "result": "PASS: area loot - loot window 1622 (Loot all / Loot custom) bound; 7-tile radius; most valuable first; slot take; Loot all; single item keeps the ordinary Take; full backpack stops Loot all; inv 773 + 1477:9 packets"
+  },
+  {
+    "probe": "Native950PotionsAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950PotionsAcceptance.log",
+    "result": "PASS: round 2 added stamina (Agility +6 and the three-second run-energy refill), the timed non-combat boost (extreme cooking plus the four extreme skilling potions: held for six minutes, reapplied every 15 s, then reset to base), summoning renewal, harvest mega produce through the real farming harvest, charming (+1 charm per charm drop), spirit attraction (a fire spirit caught as it spawns) and perfect plus; every new timer persisted in feature tag 19 and kept through death."
+  },
+  {
+    "probe": "Native950SocialAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950SocialAcceptance.log",
+    "result": "PASS native social: 21119 checks; 35 encrypted inputs; 7006 independently decoded frames; actual sessions and disposable saved profiles"
+  },
+  {
+    "probe": "Native950ShopSafetyAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950ShopSafetyAcceptance.log",
+    "result": "PASS native shops: 2505 checks, 626 real ISAAC inputs, 18021 decoded frames; 255 merchant identities opened from their real menu slots, coin/Tokkul/trading-stick/zemomark trades at the client's prices, personalised shelves with real-tick restock, wiki sell-back rules, isolated iron stock, atomic transfers and stale callback refusals."
+  },
+  {
+    "probe": "Native950NecromancySkills11P2Acceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950NecromancySkills11P2Acceptance.log",
+    "result": "PASS necromancy skills11p2: 298 actual-cache checks."
+  },
+  {
+    "probe": "Native950MiningFourthPassAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950MiningFourthPassAcceptance.log",
+    "result": "PASS: 79 fourth-pass mining checks over 745 engine ticks; no account save, listener or authentication"
+  },
+  {
+    "probe": "Native950FishingCookingAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950FishingCookingAcceptance.log",
+    "result": "PASS: paired950 Fishing/Cooking assets, originalActionManager catches/consumption/XP, no-tool/bait/level/full-bag checks, cooking full-bag exchange and scene cancellation"
+  },
+  {
+    "probe": "Native950ProductionThirdPassAcceptance",
+    "status": "passed",
+    "log": "protocol-analysis\\settings-pass-validation-2026-09-29\\Native950ProductionThirdPassAcceptance.log",
+    "result": "PASS: third-pass production routes, 1579 ticks, 2937 decoded encrypted950 frames; no account write, listener or authentication."
+  }
+]

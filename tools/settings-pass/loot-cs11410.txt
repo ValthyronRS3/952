@@ -1,0 +1,46 @@
+035e iload        0
+0511 push         (0, -1)
+0412 branch_ne    1
+0713 branch       28
+035e iload        0
+035e iload        1
+0550              0
+0511 push         (0, 1)
+0511 push         (2, 'Take ')
+035e iload        0
+0895 gosub        4033
+035e iload        0
+086b              0
+0267              3
+083c              0
+0511 push         (0, 5495)
+035e iload        0
+0511 push         (2, 'i')
+0321              0
+0511 push         (0, 5495)
+0511 push         (0, -1)
+0511 push         (2, 'i')
+006b              0
+0511 push         (0, 2)
+0511 push         (2, 'Examine ')
+035e iload        0
+0895 gosub        4033
+035e iload        0
+086b              0
+0267              3
+083c              0
+0713 branch       12
+0511 push         (0, -1)
+0511 push         (0, 0)
+0550              0
+0511 push         (0, -1)
+0511 push         (2, '')
+006a              0
+0511 push         (0, -1)
+0511 push         (2, '')
+0321              0
+0511 push         (0, -1)
+0511 push         (2, '')
+006b              0
+0495 return       0
+FOOTER 0000002d000200000000000200000000000001

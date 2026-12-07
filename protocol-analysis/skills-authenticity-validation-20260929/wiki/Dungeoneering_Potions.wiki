@@ -1,0 +1,467 @@
+{{Otheruses|potions used in Daemonheim|the Herblore skill|Dungeoneering/Herblore|potion recipes unlocked through Dungeoneering|Unreadable page}}
+{{Redirect|Dungeoneering potions|juju potion|Perfect juju dungeoneering potion}}
+The '''[[potions]] in [[Daemonheim]]''' is only accessible to [[members]]. Those potions made in Daemonheim can only be made on high complexity floors.
+
+Players are able to bind one potion to a special potion slot after completion of the [[medium Daemonheim achievements]], and use it in upcoming dungeons similar to other bound items.
+
+All Daemonheim potions are 1-dose only, and some boost multiple skills at once.
+
+All skill-based obstacles can use a potion-boosted skill level to pass them (e.g. "You need a mining level of 103 to mine this rock...."). For [[Dungeoneering/Doors#Skill doors|skill doors]], [[Portent of passage|portents of passage]] can be used instead of potions. [[Daemonheim skill door boost]] can be used to boost by 4 levels which stacks with the potions.
+
+[[Perfect juju dungeoneering potion]] and [[perfect plus potion]] are potions that can be drunk outside Daemonheim, but activates an effect in Daemonheim for 4 hours. [[Perfect juju herblore potion]] can be drunk outside Daemonheim also but activates an effect in Daemonheim for 1 hours.
+
+Due to item restriction of Daemonheim, all potions outside Daemonheim cannot carry into Daemonheim dungeons. Players can drink the potion to carry the active effect into Daemonheim dungeons.
+
+==Quick reference==
+{{Dungeoneering potions quick reference}}
+
+==Level boosts==
+The highest level to which a player can boost to while using a potion for [[Defence]] is 116, [[Attack]], [[Strength]], [[Magic]], [[Ranged]], and [[Necromancy]] is 141, while non-combat skills cap at 99, 110, and 120 can only be boosted to level 110, 122, and 133 respectively. Neither [[Prayer]] nor [[Summoning]] can be boosted at all. Players are able to make potions which require level 99 Herblore at level 89 by first making a naturalist's potion (boost to 96), then by making a strong naturalist's potion (boost to 100), then making the level 99 potion (strong survivalist's potion).
+
+For all boosts, the percentage is applied, then the flat amount, and then this number is rounded down to the nearest integer.
+<span class="jcJSOnly">The following calculator shows the boost outcome for each potion type.</span>
+
+{|class="wikitable jcJSOnly"
+|Level in skill
+|class="jcInput"|name=level|type=int|value=1|range=1,120|sublist=calcboost
+|-
+|Skill type
+|class="jcInput"|name=type|type=radio|range=Non-combat,Defence/Attack/Strength/Magic/Ranged/Necromancy,Rejuvenation|sublist=type,calcboost
+|-
+| Potion strength
+|class="jcInput"|name=effect|type=output
+|-
+| Tier 1 (weak)
+|class="jcInput"|name=weak|type=output
+|-
+| Tier 2 (regular)
+|class="jcInput"|name=regular|type=output
+|-
+| Tier 3 (strong)
+|class="jcInput"|name=strong|type=output
+|}
+
+<div class="jcSub">init|
+letarray(effects,"Boosted level","Boosted level","Points restored") 
+letarray(base_weak,3,1,40)
+letarray(base_regular,4,2,70)
+letarray(base_strong,6,3,100)
+letarray(coeff_weak,0.02,0.08,0.8)
+letarray(coeff_regular,0.04,0.12,1.5)
+letarray(coeff_strong,0.06,0.15,2.2)
+let(effect,effects_0)
+</div>
+
+<div class="jcSub">type|
+let(effect,effects_$type)
+</div>
+
+<div class="jcSub">calcboost|
+let(weak,floor(base_weak_$type+coeff_weak_$type*level)+(type<2)*level)
+let(regular,floor(base_regular_$type+coeff_regular_$type*level)+(type<2)*level) 
+let(strong,floor(base_strong_$type+coeff_strong_$type*level)+(type<2)*level)
+</div>
+
+==List of potions==
+===Made in Daemonheim===
+{| class="wikitable sortable align-center-8 align-center-12 align-center-16"
+! rowspan="2" | Type
+! rowspan="2" class="unsortable" style="width:30ch" | Effect
+! rowspan="2" colspan="2" | Second ingredient
+! colspan="4" | Weak
+! colspan="4" | Regular
+! colspan="4" | Strong
+|-
+! {{sc|Herblore}}
+! colspan="2" | Herb
+! Potion
+! {{sc|Herblore}}
+! colspan="2" | Herb
+! Potion
+! {{sc|Herblore}}
+! colspan="2" | Herb
+! Potion
+|-
+| Magic
+| Boosts {{scl|Magic}} level
+| {{plinkt|Void dust}}
+| 3
+| {{plinkt|Clean sagewort|txt=Sagewort}}
+| {{plinkp|Weak magic potion|txt=Weak}}
+| 36
+| {{plinkt|Clean wormwood leaf|txt=Wormwood leaf}}
+| {{plinkp|Magic potion (Dungeoneering)|txt=Regular}}
+| 69
+| {{plinkt|Clean winter's grip|txt=Winter's grip}}
+| {{plinkp|Strong magic potion|txt=Strong}}
+|-
+| Ranged
+| Boosts {{scl|Ranged}} level
+| {{plinkt|Void dust}}
+| 5
+| {{plinkt|Clean valerian|txt=Valerian}}
+| {{plinkp|Weak ranged potion|txt=Weak}}
+| 38
+| {{plinkt|Clean magebane|txt=Magebane}}
+| {{plinkp|Ranged potion (Dungeoneering)|txt=Regular}}
+| 71
+| {{plinkt|Clean lycopus|txt=Lycopus}}
+| {{plinkp|Strong ranged potion|txt=Strong}}
+|-
+| Melee
+| Boosts levels:
+* {{scl|Attack}}
+* {{scl|Strength}} 
+| {{plinkt|Misshapen claw}}
+| 7
+| {{plinkt|Clean valerian|txt=Valerian}}
+| {{plinkp|Weak melee potion|txt=Weak}}
+| 40
+| {{plinkt|Clean magebane|txt=Magebane}}
+| {{plinkp|Melee potion|txt=Regular}}
+| 73
+| {{plinkt|Clean lycopus|txt=Lycopus}}
+| {{plinkp|Strong melee potion|txt=Strong}}
+|-
+| Necromancy
+| Boosts {{scl|Necromancy}} level
+| {{plinkt|Twisted root}}
+| 9
+| {{plinkt|Clean aloe|txt=Aloe}}
+| {{plinkp|Weak necromancy potion|txt=Weak}}
+| 42
+| {{plinkt|Clean featherfoil|txt=Featherfoil}}
+| {{plinkp|Necromancy potion (Dungeoneering)|txt=Regular}}
+| 75
+| {{plinkt|Clean buckthorn|txt=Buckthorn}}
+| {{plinkp|Strong necromancy potion|txt=Strong}}
+|-
+| Defence
+| Boosts {{scl|Defence}} level
+| {{plinkt|Void dust}}
+| 9
+| {{plinkt|Clean aloe|txt=Aloe}}
+| {{plinkp|Weak defence potion|txt=Weak}}
+| 42
+| {{plinkt|Clean featherfoil|txt=Featherfoil}}
+| {{plinkp|Defence potion (Dungeoneering)|txt=Regular}}
+| 75
+| {{plinkt|Clean buckthorn|txt=Buckthorn}}
+| {{plinkp|Strong defence potion|txt=Strong}}
+|-
+| Stat restore
+| Restores all stats by skill levels (excluding [[Prayer]] and [[Summoning]])
+| {{plinkt|Red moss}}
+| 12
+| {{plinkt|Clean aloe|txt=Aloe}}
+| {{plinkp|Weak stat restore potion|txt=Weak}}
+| 45
+| {{plinkt|Clean featherfoil|txt=Featherfoil}}
+| {{plinkp|Stat restore potion (Dungeoneering)|txt=Regular}}
+| 78
+| {{plinkt|Clean buckthorn|txt=Buckthorn}}
+| {{plinkp|Strong stat restore potion|txt=Strong}}
+|-
+| Cure
+| Cures [[poison]] and gives immunity against poison and [[dragonfire]] for a duration
+| {{plinkt|Firebreath whiskey}}
+| 15
+| {{plinkt|Clean aloe|txt=Aloe}}
+| {{plinkp|Weak cure potion|txt=Weak}}
+| 48
+| {{plinkt|Clean featherfoil|txt=Featherfoil}}
+| {{plinkp|Cure potion|txt=Regular}}
+| 81
+| {{plinkt|Clean buckthorn|txt=Buckthorn}}
+| {{plinkp|Strong cure potion|txt=Strong}}
+|-
+| Rejuvenation
+| Restores:
+* {{plink|Summoning points}}
+* {{plink|Prayer points}}
+| {{plinkt|Misshapen claw}}
+| 18
+| {{plinkt|Clean aloe|txt=Aloe}}
+| {{plinkp|Weak rejuvenation potion|txt=Weak}}
+| 51
+| {{plinkt|Clean featherfoil|txt=Featherfoil}}
+| {{plinkp|Rejuvenation potion|txt=Regular}}
+| 84
+| {{plinkt|Clean buckthorn|txt=Buckthorn}}
+| {{plinkp|Strong rejuvenation potion|txt=Strong}}
+|-
+| Weapon poison
+| [[Poison]]
+| {{plinkt|Firebreath whiskey}}
+| 21
+| {{plinkt|Clean sagewort|txt=Sagewort}}
+| {{plinkp|Weak weapon poison|txt=Weak}}
+| 54
+| {{plinkt|Clean wormwood leaf|txt=Wormwood leaf}}
+| {{plinkp|Weapon poison (Dungeoneering)|txt=Regular}}
+| 87
+| {{plinkt|Clean winter's grip|txt=Winter's grip}}
+| {{plinkp|Strong weapon poison|txt=Strong}}
+|-
+| Gatherer's
+| Boosts levels:
+* {{scl|Woodcutting}}
+* {{scl|Mining}}
+* {{scl|Fishing}}
+* {{scl|Divination}}
+| {{plinkt|Red moss}}
+| 24
+| {{plinkt|Clean sagewort|txt=Sagewort}}
+| {{plinkp|Weak gatherer's potion|txt=Weak}}
+| 57
+| {{plinkt|Clean wormwood leaf|txt=Wormwood leaf}}
+| {{plinkp|Gatherer's potion|txt=Regular}}
+| 90
+| {{plinkt|Clean winter's grip|txt=Winter's grip}}
+| {{plinkp|Strong gatherer's potion|txt=Strong}}
+|-
+| Artisan's
+| Boosts levels:
+* {{scl|Smithing}}
+* {{scl|Crafting}}
+* {{scl|Fletching}}
+* {{scl|Construction}}
+* {{scl|Firemaking}}
+| {{plinkt|Red moss}}
+| 27
+| {{plinkt|Clean valerian|txt=Valerian}}
+| {{plinkp|Weak artisan's potion|txt=Weak}}
+| 60
+| {{plinkt|Clean magebane|txt=Magebane}}
+| {{plinkp|Artisan's potion|txt=Regular}}
+| 93
+| {{plinkt|Clean lycopus|txt=Lycopus}}
+| {{plinkp|Strong artisan's potion|txt=Strong}}
+|-
+| Naturalist's
+| Boosts levels:
+* {{scl|Cooking}}
+* {{scl|Farming}}
+* {{scl|Herblore}}
+* {{scl|Runecrafting}}
+| {{plinkt|Misshapen claw}}
+| 30
+| {{plinkt|Clean sagewort|txt=Sagewort}}
+| {{plinkp|Weak naturalist's potion|txt=Weak}}
+| 63
+| {{plinkt|Clean wormwood leaf|txt=Wormwood leaf}}
+| {{plinkp|Naturalist's potion|txt=Regular}}
+| 96
+| {{plinkt|Clean winter's grip|txt=Winter's grip}}
+| {{plinkp|Strong naturalist's potion|txt=Strong}}
+|-
+| Survivalist's
+| Boosts levels:
+* {{scl|Agility}}
+* {{scl|Hunter}}
+* {{scl|Thieving}}
+* {{scl|Slayer}}
+| {{plinkt|Firebreath whiskey}}
+| 33
+| {{plinkt|Clean valerian|txt=Valerian}}
+| {{plinkp|Weak survivalist's potion|txt=Weak}}
+| 66
+| {{plinkt|Clean magebane|txt=Magebane}}
+| {{plinkp|Survivalist's potion|txt=Regular}}
+| 99
+| {{plinkt|Clean lycopus|txt=Lycopus}}
+| {{plinkp|Strong survivalist's potion|txt=Strong}}
+|}
+
+{| class="wikitable sortable align-center-8 align-center-12 align-center-16"
+! colspan="2" | Type
+! class="unsortable" style="width:30ch" | Effect
+! {{sc|Herblore}}
+! Ingredient
+|-
+| {{plinkt|Overload (Dungeoneering)|txt=Overload}}
+| Boosts levels:
+* {{scl|Attack}}
+* {{scl|Strength}}
+* {{scl|Magic}}
+* {{scl|Ranged}}
+* {{scl|Necromancy}}
+* {{scl|Defence}}
+| 96
+|
+* {{plink|Strong melee potion}}
+* {{plink|Strong magic potion}}
+* {{plink|Strong ranged potion}}
+* {{plink|Strong necromancy potion}}
+* {{plink|Strong defence potion}}
+|}
+
+===Shop or monster drops===
+These potions can be purchased from the [[Shop (Smuggler)|Smuggler's shop]] or obtained as a monster drop.
+{| class="wikitable sortable"
+! colspan="2" | Type
+! class="unsortable" | Effect
+! Price
+|-
+|{{plinkt|Antipoison (Dungeoneering)|txt=Antipoison}}
+| Cure poison and provides a 1 minute immunity to poison
+| {{Currencies|Rusty coins|200}}
+|}
+
+===Perfect juju potion===
+These perfect juju potion can be drunk outside Daemonheim and activates an effect in Daemonheim for 1 or 4 hours. The potions cannot carry into Daemonheim dungeons.
+{| class="wikitable sortable"
+! colspan="2" | Type
+! class="unsortable" | Effect
+! Duration
+! {{sc|Herblore}}
+|-
+|{{plinkt|Perfect juju herblore potion}}
+|
+* 10% additional chance of finding a [[Unreadable page|Meilyr recipe]] while [[Dungeoneering]]
+| 1 hour
+| 90
+|-
+|{{plinkt|Perfect juju dungeoneering potion}}
+|
+* 5% more damage in Daemonheim
+* 25% increased chance of obtaining journal pages (stacking with the Dungeoneering master cape perk)
+* 2 levels fewer for [[Dungeoneering/Doors#Skill doors|Dungeoneering skill doors]] requirements
+| 4 hour
+| 91
+|-
+|{{plinkt|Perfect plus potion}}
+|
+* All effects of [[perfect juju dungeoneering potion]]
+* All effects of [[perfect juju herblore potion]]
+* 5% increase to Fishing success chance
+* 5% chance for double progress when smithing
+* 5% chance of receiving double logs when Woodcutting
+| 4 hour
+| 99
+|}
+
+==Potions by herbs==
+The herbs are divided into 3 groups, with each group making the same types of potions but in increased strengths. This may be useful in deciding what potions to produce from the available herbs.
+
+{| class="wikitable"
+!colspan="2" |Ingredients
+!Potion
+!{{plink|Clean sagewort|txt=<br />Sagewort}}
+!{{plink|Clean wormwood leaf|txt=<br />Wormwood leaf}}
+!{{plink|Clean winter's grip|txt=<br />Winter's grip}}
+!Effect
+|-
+|{{plinkt|Void dust}}
+|Magic potion
+|3 {{Skill clickpic|Herblore}}
+|36 {{Skill clickpic|Herblore}}
+|69 {{Skill clickpic|Herblore}}
+|Boosts Magic
+|-
+|{{plinkt|Firebreath whiskey}}
+|Poison
+|21 {{Skill clickpic|Herblore}}
+|54 {{Skill clickpic|Herblore}}
+|87 {{Skill clickpic|Herblore}}
+|Poisons weapons
+|-
+|{{plinkt|Red moss}}
+|Gatherer's potion
+|{{Skill clickpic|Herblore|24}}
+|{{Skill clickpic|Herblore|57}}
+|{{Skill clickpic|Herblore|90}}
+| Boosts Woodcutting, Mining, Fishing, and Divination
+|-
+|{{plinkt|Misshapen claw}}
+|Naturalist's potion
+|{{Skill clickpic|Herblore|30}}
+|{{Skill clickpic|Herblore|63}}
+|{{Skill clickpic|Herblore|96}}
+|Boosts Cooking, Farming, Herblore, and Runecrafting
+|}
+
+{| class="wikitable"
+!colspan="2" |Ingredients
+!Potion
+!{{plink|Clean aloe|txt=<br />Aloe}}
+!{{plink|Clean featherfoil|txt=<br />Featherfoil}}
+!{{plink|Clean buckthorn|txt=<br />Buckthorn}}
+!Effect
+|-
+|{{plinkt|Void dust}}
+|Defence potion
+|{{Skill clickpic|Herblore|9}}
+|{{Skill clickpic|Herblore|42}}
+|{{Skill clickpic|Herblore|75}}
+|Boosts Defence
+|-
+|{{plinkt|Twisted root}}
+|Necromancy potion
+|{{Skill clickpic|Herblore|9}}
+|{{Skill clickpic|Herblore|42}}
+|{{Skill clickpic|Herblore|75}}
+|Boosts Necromancy
+|-
+|{{plinkt|Red moss}}
+|Stat restore potion
+|{{Skill clickpic|Herblore|12}}
+|{{Skill clickpic|Herblore|45}}
+|{{Skill clickpic|Herblore|78}}
+|Restores skill stats
+|-
+|{{plinkt|Firebreath whiskey}}
+|Cure potion
+|{{Skill clickpic|Herblore|15}}
+|{{Skill clickpic|Herblore|48}}
+|{{Skill clickpic|Herblore|81}}
+|Cures poison, immunises against poison and dragonfire
+|-
+|{{plinkt|Misshapen claw}}
+|Rejuvenation potion
+|{{Skill clickpic|Herblore|18}}
+|{{Skill clickpic|Herblore|51}}
+|{{Skill clickpic|Herblore|84}}
+|Restores prayer and summoning points
+|}
+
+{| class="wikitable"
+!colspan="2" |Ingredients
+!Potion
+!{{plink|Clean valerian|txt=<br />Valerian}}
+!{{plink|Clean magebane|txt=<br />Magebane}}
+!{{plink|Clean lycopus|txt=<br />Lycopus}}
+!Effect
+|-
+|{{plinkt|Void dust}}
+|Ranged potion
+|{{Skill clickpic|Herblore|5}}
+|{{Skill clickpic|Herblore|38}}
+|{{Skill clickpic|Herblore|71}}
+|Boosts Ranged
+|-
+|{{plinkt|Misshapen claw}}
+|Melee potion
+|{{Skill clickpic|Herblore|7}}
+|{{Skill clickpic|Herblore|40}}
+|{{Skill clickpic|Herblore|73}}
+|Boosts Attack and Strength
+|-
+|{{plinkt|Red moss}}
+|Artisan's potion
+|{{Skill clickpic|Herblore|27}}
+|{{Skill clickpic|Herblore|60}}
+|{{Skill clickpic|Herblore|93}}
+|Boosts Smithing, Crafting, Fletching, Construction, and Firemaking
+|-
+|{{plinkt|Firebreath whiskey}}
+|Survivalist's potion
+|{{Skill clickpic|Herblore|33}}
+|{{Skill clickpic|Herblore|66}}
+|{{Skill clickpic|Herblore|99}}
+|Boosts Agility, Hunter, Thieving, and Slayer
+|}
+
+{{Dungeoneering Herblore}}
+{{Potions}}
+{{Dungeoneering}}

@@ -1,0 +1,31 @@
+{{Dialogue|scenery}}
+
+==Checking the plans==
+===Before receiving the teleport tablet===
+* '''Player:''' Looks like someone was busy sorting out all these blueprints.
+* '''Player:''' What is this then?
+* You find a teleport tablet with a note attached to pay a visit to King Roald in Varrock's palace.
+* '''Player:''' Suppose I could use this and see what the King wants.
+* {{Tact|(If you don't have backpack space:)}}
+** '''Player:''' I've got no space in my backpack to take this right now.
+* {{Tact|(If you have backpack space:)}}
+** {{Qact|The player reaches towards the workbench and grabs the tablet.}}
+** {{Tact|receives=one Varrock teleport tablet}}
+
+===After receiving the teleport tablet but before talking to Bill===
+* '''Player:''' Looks like someone was busy sorting out all these blueprints.
+* {{Tact|(If the player has not yet spoken to King Roald:)}}
+** '''Player:''' I recall needing to go speak to King Roald in Varrock palace.
+
+===After talking to Bill without a construction in progress===
+* {{Tact|opens=Make-X}}
+
+===After creating a blueprint but before completion===
+* '''Bill:''' You've already got another building blueprint in progress. You sure you be wanting to start another? I'd have to scrap progress on the active one.
+* '''Scrap progress on your current building?'''
+** Yes, scrap the progress.
+*** {{Qact|The Construction hotspots are removed.}}
+*** {{Tact|opens=Make-X}}
+** No, I'll finish the building.
+*** '''Player:''' You're right! I'll go finish that.
+*** '''Bill:''' Lovely stuff. We best get to it then.

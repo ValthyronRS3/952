@@ -1,0 +1,107 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Multi Infobox
+|text1 = Item
+|item1 = 
+{{Infobox Item
+|name = Divine dark animica rock
+|image = [[File:Divine dark animica rock.png]]
+|release = [[7 May]] [[2019]]
+|update = Patch Notes (7 May 2019)
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 16400
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to mine dark animica ore. Others may use your mining rock, and have a chance to give you additional ore in noted form when they do. Mining requires a minimum Mining level of 90.
+|weight = 0.5
+|leagueRegion = No
+|id = 47830
+}}
+|text2 = Scenery
+|item2 = 
+{{Infobox Scenery
+|version1 = Placing
+|version2 = Placed
+|name = Divine dark animica rock
+|image = [[File:Divine dark animica rock (scenery).png|x280px]]
+|release = [[7 January]] [[2019]]
+|update = Mining and Smithing Rework
+|members = Yes
+|quest = No
+|location = Varies
+|options = Mine, Examine
+|examine1 = A portable rock full of dark animica ore. Mining requires a minimum Mining level of 90.
+|examine2 = A portable rock full of dark animica. Mining requires a minimum Mining level of 90.
+|map = No
+|id1 = 32451
+|id2 = 32444
+}}
+}}
+[[File:Divine dark animica rock detail.png|left|100px]]
+The '''divine dark animica rock''' is an item that could be created at level 90 [[Divination]], using 200 [[luminous energy]] and 25 [[dark animica]]. It can then be placed, after which it can be mined by anyone with a [[Mining]] level of 90, producing dark animica. Boosts cannot be used to mine from these rocks.
+
+If anyone other than the owner mines it, the owner can randomly be awarded noted dark animica. Divine dark animica rocks last for approximately 15 seconds after a player first interacts with it.
+
+==Mining info==
+{{Mining info
+|name = Divine dark animica rock
+|level = 90
+|xp = 
+|tool = [[Pickaxes|Pickaxe]]
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 90
+|skill1boostable = 
+|skill1exp = 60
+|mat1 = Luminous energy
+|mat1img = Luminous energy 100.png
+|mat1qty = 200
+|mat2 = Dark animica
+|mat2qty = 25
+|output1 = Divine dark animica rock
+|output1cost = No
+|bucket = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineMining|name=Dark animica|level=90|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Dark animica|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Disassembly==
+{{Disassembly
+|category = divination
+|level = 90
+|calcvalue = {#expr:{{GEP|Luminous energy|200}} + {{GEP|Dark animica|25}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=patch|update=Patch Notes (7 May 2019)|date=7 May 2019}}
+** New divine locations have been added for Mining up to Light & Dark Animica, as a result the level requirements have been readjusted for the current divine rocks in-game.
+** The ore Divine Locations have been graphically updated.
+
+* {{UL|type=hidden|update=Mining and Smithing Rework|date=7 January 2019}}
+** The scenery added to game cache with Mining and Smithing rework.
+}}
+
+{{Divine locations}}
+{{Mining}}

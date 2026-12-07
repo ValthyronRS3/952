@@ -1,0 +1,74 @@
+# world-5-8: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 2560..3071, y 4096..4607.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 47 rows over 16 distinct ids and 10 regions; 0 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 2677..3059, y 4278..4579.
+# Wiki pages this block draws from, most pins first:
+#   [[Deadly red spider]] x11; [[Ghostly warrior]] x9; [[Mine cart (Abandoned Mine, animated)]] x7
+#   [[Loading crane]] x4; [[Rabbit]] x4; [[Rat]] x3; [[Butterfly]] x2; [[Centaur]] x2; [[Awowogei]] x1
+#   [[Corporeal Beast]] x1
+1448	2678	4579	1	0	Awowogei	world-5-8
+4449	3025	4513	0	0	Butterfly	world-5-8
+4450	3031	4493	0	0	Butterfly	world-5-8
+4439	3024	4506	0	0	Centaur	world-5-8
+4438	3025	4503	0	0	Centaur	world-5-8
+8133	2993	4382	2	5	Corporeal Beast	world-5-8
+63	2924	4284	0	5	Deadly red spider	world-5-8
+63	2926	4278	0	5	Deadly red spider	world-5-8
+63	2927	4288	0	5	Deadly red spider	world-5-8
+63	2928	4298	0	5	Deadly red spider	world-5-8
+63	2931	4296	0	5	Deadly red spider	world-5-8
+63	2939	4300	0	5	Deadly red spider	world-5-8
+63	2952	4299	0	5	Deadly red spider	world-5-8
+63	2957	4293	0	5	Deadly red spider	world-5-8
+63	2958	4287	0	5	Deadly red spider	world-5-8
+63	2960	4298	0	5	Deadly red spider	world-5-8
+63	2961	4296	0	5	Deadly red spider	world-5-8
+7994	2782	4387	0	5	Ghostly warrior	world-5-8
+7994	2783	4389	0	5	Ghostly warrior	world-5-8
+7994	2784	4388	0	5	Ghostly warrior	world-5-8
+7994	2785	4387	0	5	Ghostly warrior	world-5-8
+7994	2786	4387	0	5	Ghostly warrior	world-5-8
+7994	2786	4389	0	5	Ghostly warrior	world-5-8
+7994	2787	4388	0	5	Ghostly warrior	world-5-8
+7994	2788	4386	0	5	Ghostly warrior	world-5-8
+7994	2789	4388	0	5	Ghostly warrior	world-5-8
+1542	2782	4458	0	0	Loading crane	world-5-8
+1542	2787	4446	0	0	Loading crane	world-5-8
+1542	2787	4451	0	0	Loading crane	world-5-8
+1542	2793	4458	0	0	Loading crane	world-5-8
+1544	2781	4462	0	0	Mine cart	world-5-8
+1544	2783	4446	0	0	Mine cart	world-5-8
+1544	2785	4447	0	0	Mine cart	world-5-8
+1544	2785	4456	0	0	Mine cart	world-5-8
+1544	2791	4447	0	0	Mine cart	world-5-8
+1544	2791	4456	0	0	Mine cart	world-5-8
+1544	2793	4446	0	0	Mine cart	world-5-8
+4448	3032	4505	0	5	Rabbit	world-5-8
+4447	3034	4505	0	5	Rabbit	world-5-8
+4448	3045	4490	0	5	Rabbit	world-5-8
+4447	3059	4503	0	5	Rabbit	world-5-8
+47	2960	4280	0	5	Rat	world-5-8
+47	2961	4278	0	5	Rat	world-5-8
+47	2963	4279	0	5	Rat	world-5-8
+8125	2847	4383	0	5	Tormented wraith	world-5-8
+1409	2677	4578	1	0	Waydar	world-5-8
+4441	3027	4520	0	0	Wood Dryad	world-5-8

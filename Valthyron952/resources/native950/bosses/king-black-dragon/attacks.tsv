@@ -1,0 +1,6 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Melee	50	MELEE	-	0	864	0.5	ROLL	LANDING	0	4	inReach:1	-	-	King Black Dragon	infobox	37180183	max_melee = 864	-
+Dragonfire	50	MAGIC	-	0	4960	TIER:KBD_FIRE	ROLL	LANDING	2	4	inReach:2,outOfReach:2	-	graphic:3443	King Black Dragon	infobox	37180183	max_spec = 4,960	APX-kbd-existing-timing
+Freezing breath	50	MAGIC	-	0	4960	TIER:KBD_SPECIAL	ROLL	LANDING	2	4	inReach:1,outOfReach:1	-	bind:11;graphic:3440	King Black Dragon	infobox	37180183	max_spec = 4,960	APX-kbd-existing-specials
+Shocking breath	50	MAGIC	-	0	4960	TIER:KBD_SPECIAL	ROLL	LANDING	2	4	inReach:1,outOfReach:1	-	drain:all-but:3,5,26,27,28:2;summoningDrain:2;graphic:3434	King Black Dragon	infobox	37180183	max_spec = 4,960	APX-kbd-existing-specials
+Poisonous breath	50	MAGIC	-	0	4960	TIER:KBD_SPECIAL	ROLL	LANDING	2	4	inReach:1,outOfReach:1	-	poison:100;graphic:3437	King Black Dragon	infobox	37180183	max_spec = 4,960	APX-kbd-existing-specials

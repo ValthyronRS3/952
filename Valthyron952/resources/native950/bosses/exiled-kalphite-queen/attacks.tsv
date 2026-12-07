@@ -1,0 +1,10 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Bite	16707	MELEE	-	0	1100	0.5	ROLL	LANDING	0	4	inReach:1	-	-	Exiled Kalphite Queen	The fight	37178530	Combat statistics and encounter mechanics	APX-kq-selection
+Lightning	16707	MAGIC	-	0	1100	0.5	ALWAYS	LANDING	1	4	inReach:1,outOfReach:1	-	graphic:281	Exiled Kalphite Queen	The fight	37178530	Combat statistics and encounter mechanics	APX-kq-selection
+Spines	16707	RANGED	-	0	1100	0.5	ALWAYS	LANDING	2	4	inReach:1,outOfReach:1	-	prayerDrain:10	Exiled Kalphite Queen	The fight	37178530	Combat statistics and encounter mechanics	APX-kq-selection
+const:range	16707	MELEE	-	7	7	0.5	ALWAYS	LANDING	0	4	-	-	-	Exiled Kalphite Queen	The fight	37178530	Combat statistics and encounter mechanics	APX-kq-range
+const:bounceRadius	16707	MELEE	-	3	3	0.5	ALWAYS	LANDING	0	4	-	-	-	Exiled Kalphite Queen	The fight	37178530	Combat statistics and encounter mechanics	APX-kq-bounce
+const:collapseTicks	16707	MELEE	-	4	4	0.5	ALWAYS	LANDING	0	4	-	-	-	Exiled Kalphite Queen	The fight	37178530	Combat statistics and encounter mechanics	APX-kq-transition
+const:moultTicks	16707	MELEE	-	5	5	0.5	ALWAYS	LANDING	0	4	-	-	-	Exiled Kalphite Queen	The fight	37178530	Combat statistics and encounter mechanics	APX-kq-transition
+const:cocoonRange	16707	MELEE	-	10	10	0.5	ALWAYS	LANDING	0	4	-	-	-	Cocoon	The fight	37142146	Combat statistics and encounter mechanics	-
+const:cocoonChanceDenominator	16707	MELEE	-	20	20	0.5	ALWAYS	LANDING	0	4	-	-	-	Cocoon	The fight	37142146	Combat statistics and encounter mechanics	-

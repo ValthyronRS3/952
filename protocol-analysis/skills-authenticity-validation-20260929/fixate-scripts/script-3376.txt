@@ -1,0 +1,218 @@
+SCRIPT 3376 SWITCHES [{13254: 1, 10322: 6, 15425: 6, 15426: 6, 16692: 11, 12628: 14}]
+0 035e iload        6
+1 0511 push         (0, -1)
+2 0647 branch_eq    7
+3 035e iload        0
+4 0511 push         (0, -1)
+5 0647 branch_eq    4
+6 035e iload        1
+7 0511 push         (0, -1)
+8 0647 branch_eq    1
+9 0713 branch       3
+10 035e iload        3
+11 035e iload        5
+12 0495 return       0
+13 035e iload        8
+14 0511 push         (0, -1)
+15 0647 branch_eq    1
+16 0713 branch       13
+17 035e iload        6
+18 08ac              0
+19 0511 push         (0, 1)
+20 0730              0
+21 0592 istore       8
+22 035e iload        6
+23 0511 push         (0, 13254)
+24 0647 branch_eq    1
+25 0713 branch       4
+26 02d1              0
+27 0511 push         (0, 1)
+28 0730              0
+29 0592 istore       8
+30 035e iload        9
+31 0511 push         (0, -1)
+32 0647 branch_eq    4
+33 035e iload        9
+34 035e iload        8
+35 00ab              1
+36 0713 branch       2
+37 0511 push         (0, 0)
+38 0592 istore       9
+39 0511 push         (2, '')
+40 0717 sstore       2
+41 025a sload        1
+42 025f              0
+43 0511 push         (0, 0)
+44 0647 branch_eq    1
+45 0713 branch       55
+46 035e iload        6
+47 051a switch       0
+48 0713 branch       16
+49 035e iload        9
+50 0895 gosub        2693
+51 0895 gosub        12292
+52 0717 sstore       2
+53 0713 branch       46
+54 035e iload        6
+55 035e iload        9
+56 0895 gosub        16005
+57 0717 sstore       2
+58 0713 branch       41
+59 0511 push         (2, 'Custom presets')
+60 0717 sstore       2
+61 0713 branch       38
+62 0511 push         (2, 'Select exterior style')
+63 0717 sstore       2
+64 0713 branch       35
+65 0511 push         (0, 26)
+66 0511 push         (0, 15492)
+67 035e iload        6
+68 0207              0
+69 0511 push         (0, 1)
+70 0647 branch_eq    1
+71 0713 branch       21
+72 0511 push         (0, 0)
+73 0511 push         (0, 73)
+74 035e iload        6
+75 035e iload        9
+76 067c              0
+77 0511 push         (0, -1)
+78 0647 branch_eq    1
+79 0713 branch       3
+80 0511 push         (2, 'Select a Path')
+81 0717 sstore       2
+82 0713 branch       9
+83 0511 push         (0, 0)
+84 0511 push         (0, 73)
+85 035e iload        6
+86 035e iload        9
+87 067c              0
+88 0511 push         (0, 8073)
+89 0540              0
+90 0895 gosub        12292
+91 0717 sstore       2
+92 0713 branch       7
+93 0511 push         (0, 0)
+94 0511 push         (0, 36)
+95 035e iload        6
+96 035e iload        9
+97 067c              0
+98 0895 gosub        12292
+99 0717 sstore       2
+100 0713 branch       2
+101 025a sload        1
+102 0717 sstore       2
+103 0511 push         (0, 0)
+104 0592 istore       13
+105 025a sload        2
+106 025f              0
+107 0511 push         (0, 0)
+108 0647 branch_eq    1
+109 0713 branch       2
+110 0511 push         (2, 'Select an element')
+111 0717 sstore       2
+112 035e iload        0
+113 07b2              0
+114 0511 push         (0, 3)
+115 001d add          0
+116 0592 istore       14
+117 035e iload        10
+118 0511 push         (0, 0)
+119 0647 branch_eq    1
+120 0713 branch       33
+121 035e iload        1
+122 0105              0
+123 035e iload        1
+124 0514              0
+125 035e iload        12
+126 0511 push         (0, 0)
+127 0647 branch_eq    1
+128 0713 branch       18
+129 0511 push         (0, 1)
+130 0511 push         (2, 'View options')
+131 035e iload        1
+132 0113              0
+133 0511 push         (0, 10434)
+134 035e iload        1
+135 0511 push         (0, -1)
+136 035e iload        0
+137 035e iload        14
+138 035e iload        6
+139 035e iload        7
+140 035e iload        8
+141 035e iload        9
+142 035e iload        10
+143 035e iload        11
+144 0511 push         (2, 'iiiiiiiiii')
+145 035e iload        1
+146 07f2              0
+147 035e iload        0
+148 0511 push         (0, -1)
+149 0511 push         (0, 28619)
+150 025a sload        2
+151 035e iload        12
+152 0895 gosub        13971
+153 0713 branch       51
+154 035e iload        10
+155 0511 push         (0, 1)
+156 0647 branch_eq    1
+157 0713 branch       47
+158 035e iload        1
+159 0511 push         (0, 4)
+160 035e iload        5
+161 0691              0
+162 035e iload        4
+163 0511 push         (0, 24)
+164 0511 push         (0, 0)
+165 0511 push         (0, 0)
+166 08c3              0
+167 035e iload        2
+168 035e iload        3
+169 0511 push         (0, 0)
+170 0511 push         (0, 0)
+171 0828              0
+172 034b              0
+173 06bf              0
+174 035e iload        12
+175 0511 push         (0, 0)
+176 0647 branch_eq    1
+177 0713 branch       16
+178 0511 push         (0, 1)
+179 0511 push         (2, 'View options')
+180 083c              0
+181 0511 push         (0, 10434)
+182 0511 push         (0, -2147483645)
+183 0511 push         (0, -2147483643)
+184 035e iload        0
+185 035e iload        14
+186 035e iload        6
+187 035e iload        7
+188 035e iload        8
+189 035e iload        9
+190 035e iload        10
+191 035e iload        11
+192 0511 push         (2, 'iiiiiiiiii')
+193 006a              0
+194 035e iload        0
+195 0511 push         (0, -1)
+196 0511 push         (0, 28619)
+197 035e iload        2
+198 035e iload        3
+199 035e iload        4
+200 0511 push         (0, -1)
+201 035e iload        12
+202 025a sload        2
+203 0895 gosub        13980
+204 07ca              0
+205 035e iload        3
+206 0511 push         (0, 24)
+207 001d add          0
+208 0511 push         (0, 4)
+209 001d add          0
+210 035e iload        5
+211 0511 push         (0, 1)
+212 001d add          0
+213 0495 return       0
+214 0511 push         (0, 0)
+215 0511 push         (0, 0)
+216 0495 return       0

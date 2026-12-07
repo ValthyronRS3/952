@@ -1,0 +1,3 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.VarBitDefinitions;import com.rs.cache.loaders.rs3.RS3ClientScriptMap;import java.nio.file.Paths;
+public class RunePouchTooltipProbe {public static void main(String[] a)throws Exception{Cache.initFlatReadOnly(Paths.get(a[0]));for(int id:new int[]{33774,33775,33776,33777,33778,33779,21604,21605}){VarBitDefinitions d=VarBitDefinitions.getClientVarpBitDefinitions(id);System.out.println(id+" domain="+d.varDomain+" base="+d.baseVar+" bits="+d.startBit+".."+d.endBit);}System.out.println("enum11885="+RS3ClientScriptMap.getMap(11885).getValues());System.exit(0);}}

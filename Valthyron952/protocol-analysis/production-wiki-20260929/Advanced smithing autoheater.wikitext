@@ -1,0 +1,82 @@
+﻿{{variant|standard=Smithing autoheater}}
+{{Infobox Item
+|name = Advanced smithing autoheater
+|image = [[File:Advanced smithing autoheater.png]]
+|release = [[10 June]] [[2019]]
+|update = Smithing Quality of Life
+|members = Yes
+|quest = No
+|restriction = surface
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|disassembly = No
+|options = Wear, Change mode, Destroy
+|options_equipped = Change mode
+|value = 1
+|alchable = No
+|destroy = You can purchase a new one from the dungeoneering shop.
+|kept = reclaimable
+|examine = Automatically consumes 5 coal (or 50 if in overheat mode) from your metal bank to keep your smithing items hot.
+|weight = 0.05
+|id = 47871
+}}
+[[File:Advanced smithing autoheater detail.png|left]]
+The '''advanced smithing autoheater''' is a [[pocket slot]] item obtained by upgrading a [[smithing autoheater]] for 40,000 [[Dungeoneering token]]s at the [[Daemonheim Rewards]] shop, requiring level 70 [[Smithing]] and [[Dungeoneering]].
+
+The advanced autoheater functions like the standard smithing autoheater but with an additional overheat mode, which may be toggled on/off by choosing the right-click option 'Change mode'. By default, overheat mode is deactivated and the advanced autoheater will act identically to the standard smithing autoheater - upon reaching 0% heat the auto-heater will consume 5 coal from the metal bank to set the heat back to 30%. With overheat mode activated, upon reaching 0% [[heat]] the auto-heater will consume 50 [[coal]] from the metal bank to set the heat back to 60%. 
+
+==Efficiency==
+With a current market price of {{NoCoins|{{GEP|Coal}}|c}} per piece of coal, each activation of the autoheater costs {{NoCoins|{{GEP|Coal|5}}|c}} in standard mode or {{NoCoins|{{GEP|Coal|50}}|c}} in overheat mode.
+
+Given that it takes 39.6s (19.8s with [[Rapid]] perk) from low (33%) to zero (0%) and 79.2s (39.6s) from medium (66%) to zero (0%) it would cost roughly {{NoCoins|{{GEP|Coal|5*60/39.6*60}} round 0|c}} (or {{NoCoins|{{GEP|Coal|5*60/19.8*60}} round 0|c}} with rapid) every hour for default mode and {{NoCoins|{{GEP|Coal|50*60/79.2*60}} round 0|c}} (or {{NoCoins|{{GEP|Coal|50*60/39.6*60}} round 0|c}} with rapid) in overheat mode. For efficiency, default mode is better than zero heat if you value your time at over {{NoCoins|{{max|0|(-{{GEP|Coal|-5*60/39.6*60}})/(1.30-1.00) round 0}}|c}} per hour, and overcharge is better than default mode if you value your time at over {{NoCoins|{{max|0|({{GEP|Coal|-5*60/39.6*60}}*1.45-{{GEP|Coal|-50*60/79.2*60}}*1.30)/(1.45-1.30) round 0}}|c}} per hour.
+
+Since forging items at low heat (between 1–33%) provides a [[Smithing#Forging items|30% speed bonus]] compared to 0% heat, and forging items at medium heat (34%–66%) provides a 60% speed bonus, on average the advanced autoheater on overheat mode allows for gaining smithing experience 45% faster than if a player were completely [[AFK]].
+
+==Combat stats==
+{{Infobox Bonuses
+|requirements = None
+|class = none
+|slot = pocket
+|tier = n/a
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|facility = Daemonheim Rewards
+|skill1 = Dungeoneering
+|skill1lvl = 70
+|skill1boostable = No
+|skill1exp = 0
+|skill2 = Smithing
+|skill2lvl = 70
+|skill2boostable = No
+|skill2exp = 0
+|mat1 = Smithing autoheater
+|mat1cost = No
+|mat2 = Dungeoneering token
+|mat2qty = 40000
+|mat2cost = No
+|output1 = Advanced smithing autoheater
+|output1cost = No
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=patch|update=Patch Notes (10 June 2019)|date=10 June 2019}}
+** You can now purchase an upgraded autoheater from Daemonheim (40,000 DG tokens), allowing you to overheat it, when you overheat it, it'll cost 50 coal to use once your item heat hits 0% (heating your item for 60%).
+
+* {{UL|type=update|update=Smithing Quality of Life|date=10 June 2019}}
+** Added to game.
+}}
+
+==Trivia==
+* The autoheater bears a resemblance to the [[engine]] from [[Royal Trouble]].
+
+{{Dungeoneering rewards}}
+[[Category:Smithing]]

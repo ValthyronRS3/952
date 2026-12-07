@@ -1,0 +1,82 @@
+0000 035e iload        0
+0001 051a switch       0
+0002 0713 branch       76
+0003 0030 getvarbit    5848576
+0004 0511 push         (0, 0)
+0005 0647 branch_eq    1
+0006 0713 branch       2
+0007 0511 push         (0, 1)
+0008 0495 return       0
+0009 0713 branch       69
+0010 0030 getvarbit    5848576
+0011 0511 push         (0, 1)
+0012 0647 branch_eq    1
+0013 0713 branch       2
+0014 0511 push         (0, 1)
+0015 0495 return       0
+0016 0713 branch       62
+0017 0030 getvarbit    5848576
+0018 0511 push         (0, 2)
+0019 0647 branch_eq    1
+0020 0713 branch       2
+0021 0511 push         (0, 1)
+0022 0495 return       0
+0023 0713 branch       55
+0024 0030 getvarbit    5848576
+0025 0511 push         (0, 3)
+0026 0647 branch_eq    1
+0027 0713 branch       2
+0028 0511 push         (0, 1)
+0029 0495 return       0
+0030 0713 branch       48
+0031 0030 getvarbit    5848576
+0032 0511 push         (0, 4)
+0033 0647 branch_eq    1
+0034 0713 branch       2
+0035 0511 push         (0, 1)
+0036 0495 return       0
+0037 0713 branch       41
+0038 0030 getvarbit    5848576
+0039 0511 push         (0, 5)
+0040 0647 branch_eq    1
+0041 0713 branch       2
+0042 0511 push         (0, 1)
+0043 0495 return       0
+0044 0713 branch       34
+0045 0030 getvarbit    5848576
+0046 0511 push         (0, 6)
+0047 0647 branch_eq    1
+0048 0713 branch       2
+0049 0511 push         (0, 1)
+0050 0495 return       0
+0051 0713 branch       27
+0052 0030 getvarbit    5848576
+0053 0511 push         (0, 7)
+0054 0647 branch_eq    1
+0055 0713 branch       2
+0056 0511 push         (0, 1)
+0057 0495 return       0
+0058 0713 branch       20
+0059 0030 getvarbit    5848576
+0060 0511 push         (0, 14)
+0061 0647 branch_eq    1
+0062 0713 branch       2
+0063 0511 push         (0, 1)
+0064 0495 return       0
+0065 0713 branch       13
+0066 0030 getvarbit    5848576
+0067 0511 push         (0, 10)
+0068 0647 branch_eq    1
+0069 0713 branch       2
+0070 0511 push         (0, 1)
+0071 0495 return       0
+0072 0713 branch       6
+0073 0030 getvarbit    5848576
+0074 0511 push         (0, 11)
+0075 0647 branch_eq    1
+0076 0713 branch       2
+0077 0511 push         (0, 1)
+0078 0495 return       0
+0079 0511 push         (0, 0)
+0080 0495 return       0
+SWITCHES [{99: 1, 0: 8, 1: 15, 2: 22, 3: 29, 4: 36, 5: 43, 6: 50, 14: 57, 15: 64, 16: 71}]

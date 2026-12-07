@@ -1,0 +1,155 @@
+SCRIPT 8323 SWITCHES [{21300: 113, 21301: 115, 21136: 118}]
+0 035e iload        0
+1 0895 gosub        10405
+2 0592 istore       2
+3 035e iload        2
+4 0511 push         (0, -1)
+5 0647 branch_eq    1
+6 0713 branch       1
+7 0495 return       0
+8 035e iload        2
+9 051a switch       0
+10 0030 getvarbit    9943552
+11 0511 push         (0, 1)
+12 0647 branch_eq    1
+13 0713 branch       29
+14 0030 getvarbit    9943808
+15 035e iload        0
+16 0511 push         (0, 1)
+17 001d add          0
+18 0647 branch_eq    1
+19 0713 branch       2
+20 0511 push         (0, 0)
+21 00a2 setvarbit    9943808
+22 0511 push         (0, 1)
+23 035e iload        0
+24 0895 gosub        10405
+25 0511 push         (0, 3503)
+26 0540              0
+27 00e4              0
+28 035e iload        0
+29 0511 push         (0, 2)
+30 0647 branch_eq    1
+31 0713 branch       8
+32 0511 push         (0, 18087954)
+33 0308              0
+34 0511 push         (0, 0)
+35 0647 branch_eq    1
+36 0713 branch       3
+37 0511 push         (0, 1)
+38 0511 push         (0, 18087954)
+39 00e4              0
+40 0895 gosub        2638
+41 0895 gosub        10228
+42 0713 branch       74
+43 0030 getvarbit    6955264
+44 0511 push         (0, 0)
+45 0647 branch_eq    1
+46 0713 branch       12
+47 035e iload        1
+48 0511 push         (0, 1)
+49 0647 branch_eq    1
+50 0713 branch       3
+51 035e iload        0
+52 0895 gosub        8357
+53 0713 branch       2
+54 035e iload        0
+55 0895 gosub        8324
+56 035e iload        0
+57 0895 gosub        8327
+58 0713 branch       58
+59 0030 getvarbit    15473920
+60 0511 push         (0, 1)
+61 0647 branch_eq    1
+62 0713 branch       40
+63 035e iload        2
+64 0511 push         (0, 9398)
+65 0540              0
+66 0511 push         (0, 1)
+67 0647 branch_eq    1
+68 0713 branch       9
+69 0030 getvarbit    15473664
+70 035e iload        0
+71 0511 push         (0, 1)
+72 001d add          0
+73 0647 branch_eq    1
+74 0713 branch       2
+75 0511 push         (0, 0)
+76 00a2 setvarbit    15473664
+77 0713 branch       8
+78 0030 getvarbit    5856512
+79 035e iload        0
+80 0511 push         (0, 1)
+81 001d add          0
+82 0647 branch_eq    1
+83 0713 branch       2
+84 0511 push         (0, 0)
+85 00a2 setvarbit    5856512
+86 0030 getvarbit    5856512
+87 0511 push         (0, 0)
+88 0412 branch_ne    1
+89 0713 branch       4
+90 0030 getvarbit    5856512
+91 0511 push         (0, 1)
+92 0730              0
+93 0895 gosub        10535
+94 0030 getvarbit    15473664
+95 0511 push         (0, 0)
+96 0412 branch_ne    1
+97 0713 branch       4
+98 0030 getvarbit    15473664
+99 0511 push         (0, 1)
+100 0730              0
+101 0895 gosub        10535
+102 0713 branch       8
+103 0030 getvarbit    5856512
+104 035e iload        0
+105 0511 push         (0, 1)
+106 001d add          0
+107 0647 branch_eq    1
+108 0713 branch       2
+109 0511 push         (0, 0)
+110 00a2 setvarbit    5856512
+111 0511 push         (0, 1)
+112 035e iload        0
+113 0895 gosub        10405
+114 0511 push         (0, 3503)
+115 0540              0
+116 00e4              0
+117 035e iload        0
+118 0895 gosub        121
+119 035e iload        0
+120 0895 gosub        8157
+121 0895 gosub        8792
+122 0713 branch       7
+123 0895 gosub        675
+124 0713 branch       5
+125 0511 push         (0, 1)
+126 0895 gosub        8290
+127 0713 branch       2
+128 0895 gosub        8746
+129 0495 return       0
+130 035e iload        0
+131 0895 gosub        8705
+132 0511 push         (0, 4)
+133 0895 gosub        6739
+134 0895 gosub        8731
+135 035e iload        0
+136 0895 gosub        10160
+137 035e iload        2
+138 0511 push         (0, 6643)
+139 0540              0
+140 0511 push         (0, 1)
+141 0647 branch_eq    1
+142 0713 branch       10
+143 035e iload        2
+144 0511 push         (0, 3514)
+145 0540              0
+146 0895 gosub        6354
+147 0511 push         (0, 1)
+148 0647 branch_eq    1
+149 0713 branch       3
+150 035e iload        0
+151 0511 push         (0, 1)
+152 0895 gosub        8268
+153 0495 return       0

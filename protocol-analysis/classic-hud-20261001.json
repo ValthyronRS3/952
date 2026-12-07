@@ -1,0 +1,57 @@
+{
+  "source": "Read-only inspection of the paired local 950 cache with tools/cache950.py and tools/verify_950_components.py",
+  "questWindow": {
+    "slot": 31,
+    "slotEnum": 7716,
+    "slotStruct": 34085,
+    "wrapperParam3503": "1477:375",
+    "contentParam3505": "1477:377",
+    "faceParam3514": "1783:0",
+    "list": "1783:18",
+    "managementPage": "Adventure menu 3, page 2;1783 and1500",
+    "defect": "Native bootstrap mounted neither the permanent quest content nor initialized its progress/filter/list state. Existing quest input was allowed only while the management page was open."
+  },
+  "familiarWindow": {
+    "slot": 12,
+    "slotEnum": 7716,
+    "slotStruct": 21316,
+    "wrapperParam3503": "1477:124",
+    "contentParam3505": "1477:126",
+    "face": 662,
+    "defect": "Native familiar ownership, NPC and storage were ported, but face662 was never mounted or populated. Its cached Pack yak and999 labels are authored examples, not player state.",
+    "publication": "Update VarsManager with setVar/setVarBit, then emit Native950Packets.varp/varbitLarge directly. Legacy sendConfig bindings reject native1787 and4824; model-only assertions do not establish client publication.",
+    "npcVarp": 1784,
+    "pouchVarp": 1831,
+    "specialPointsVarp": 1787,
+    "scrollVarp": 4824,
+    "storedScrollVarbit": [25412,4823,0,8],
+    "minutesVarbit": [6055,1786,7,15],
+    "halfMinuteVarbit": [6054,1786,6,6],
+    "healthVarbit": [19034,5194,0,15],
+    "maximumHealthVarbit": [27403,5194,16,31],
+    "healthUnits": "Native950FamiliarCombat stores lifePoints/10 in NPC hitpoints. Publish NPC health*10; client4902 divides by10 itself only for Classic combat27168.",
+    "timerScripts": [752,5555],
+    "modelScripts": [751,9818],
+    "cargoContainer": 530,
+    "cargoActor": "662:5",
+    "cargoPopulationScripts": [11689,11690,9236],
+    "buttons": {
+      "renew": [17,53],
+      "recall": [21,54],
+      "dismiss": [22,56],
+      "cast": [38,117],
+      "autofire": [19,74],
+      "storeOrTakeScrolls": 78,
+      "giveCargo": [15,105],
+      "takeCargo": [16,106]
+    }
+  },
+  "backpackInvestigationOnly": {
+    "classicInterfaceVarbit": 27169,
+    "layoutScript": 8680,
+    "bodyHeight": "1473:0 height minus footer height33",
+    "classicFirstRowY": "min(15,(bodyHeight-252)/2)",
+    "implication": "A modern resizable window shorter than252 body pixels yields a negative first-row offset when classic interface mode is set. No Backpack geometry change was made by this subtask."
+  },
+  "verification": "Native950ClassicHudAcceptance checks actual-cache mounts, native encrypted HUD selection and return, truthful familiar identity/time/health, unchanged-tick silence, renew/dismiss/cargo transactions and forged/stale packets. Rendered pixels need the live client."
+}

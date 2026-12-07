@@ -1,0 +1,172 @@
+# Fourth-pass Cooking: eating values for every ordinary cooked food, in RS wiki life points.
+# The engine stores one hit point per ten wiki life points, so the applied heal is healLp/10.
+# Columns (tab separated):
+#   item             backpack item id (its cache option 1 must be "Eat")
+#   healLp           life points restored per bite; 0 when percentMaxHeal is used instead
+#   percentMaxHeal   when > 0, heal this percentage of the player's maximum life points instead
+#   capLp            upper bound in life points for a percentMaxHeal row; 0 = no cap
+#   extraLp          fixed overheal above maximum life points, in life points
+#   extraPctMax      overheal above maximum expressed as a percentage of maximum life points
+#   newId            leftover/next portion item id; 0 = nothing is left
+#   delayMs          eating delay in milliseconds (1800 normal, 600 per pie bite)
+#   note             wiki page the value comes from
+#
+# item	healLp	percentMaxHeal	capLp	extraLp	extraPctMax	newId	delayMs	note
+30075	150	0	0	0	0	0	1800	Minnow
+51304	200	0	0	0	0	0	1800	Davio
+315	200	0	0	0	0	0	1800	Shrimps
+13433	200	0	0	0	0	0	1800	Crayfish
+319	200	0	0	0	0	0	1800	Anchovies
+325	200	0	0	0	0	0	1800	Sardine
+347	200	0	0	0	0	0	1800	Herring
+3151	200	0	0	0	0	0	1800	Karambwanji
+355	250	0	0	0	0	0	1800	Mackerel
+333	375	0	0	0	0	0	1800	Trout
+339	450	0	0	0	0	0	1800	Cod
+351	500	0	0	0	0	0	1800	Pike
+329	625	0	0	0	0	0	1800	Salmon
+3381	700	0	0	0	0	0	1800	Cooked slimy eel
+361	750	0	0	0	0	0	1800	Tuna
+3144	750	0	0	0	0	0	1800	Cooked karambwan
+10136	875	0	0	0	0	0	1800	Rainbow fish
+5003	950	0	0	0	0	0	1800	Cave eel
+2149	1325	0	0	0	0	0	1800	Lava eel (item page 1,325; the Cooking page table says 1,060)
+379	1200	0	0	0	0	0	1800	Lobster
+365	1300	0	0	0	0	0	1800	Bass
+373	1400	0	0	0	0	0	1800	Swordfish
+40293	1450	0	0	0	0	0	1800	Desert sole
+40295	1500	0	0	0	0	0	1800	Catfish
+7946	1600	0	0	0	0	0	1800	Monkfish
+40297	1650	0	0	0	0	0	1800	Beltfish
+55300	1650	0	0	0	0	0	1800	Ghostly sole
+42258	500	0	0	0	0	42260	1800	Green blubber jellyfish, first bite of three
+42260	500	0	0	0	0	42262	1800	Green blubber jellyfish, second bite
+42262	500	0	0	0	0	0	1800	Green blubber jellyfish, last bite
+385	2000	0	0	0	0	0	1800	Shark
+397	2050	0	0	0	0	0	1800	Sea turtle
+34729	2100	0	0	0	0	0	1800	Great white shark
+60682	2150	0	0	0	0	0	1800	Giant crayfish
+15266	2200	0	0	0	0	0	1800	Cavefish
+391	2275	0	0	0	0	0	1800	Manta ray
+15272	2300	0	0	0	10	0	1800	Rocktail, overheals by 10% of maximum
+21521	2375	0	0	1000	0	0	1800	Tiger shark, overheals by up to 1000
+42267	750	0	0	0	0	42269	1800	Blue blubber jellyfish, first bite of three
+42269	750	0	0	0	0	42271	1800	Blue blubber jellyfish, second bite
+42271	750	0	0	0	0	0	1800	Blue blubber jellyfish, last bite
+42251	2400	0	0	0	10	0	1800	Sailfish, overheals by 10% of maximum
+2142	200	0	0	0	0	0	1800	Cooked meat
+2140	200	0	0	0	0	0	1800	Cooked chicken
+3228	200	0	0	0	0	0	1800	Cooked rabbit
+1861	200	0	0	0	0	0	1800	Ugthanki meat
+9980	200	0	0	0	0	0	1800	Roast bird meat
+23060	200	0	0	0	0	0	1800	Poorly-cooked bird meat
+7223	400	0	0	0	0	0	1800	Roast rabbit (item page 400; the Cooking page table says 320)
+3369	300	0	0	0	0	0	1800	Thin snail meat
+3371	425	0	0	0	0	0	1800	Lean snail meat
+3373	550	0	0	0	0	0	1800	Fat snail meat
+7521	420	0	0	0	0	0	1800	Cooked crab meat (Cooking page table 420; the item page describes 5 bites of 105, portions not modelled)
+9988	420	0	0	0	0	0	1800	Roast beast meat
+2878	750	0	0	0	0	0	1800	Cooked chompy
+7568	1025	0	0	0	0	0	1800	Cooked jubbly (item page; the Cooking page table says 820)
+2343	1125	0	0	0	0	0	1800	Cooked oomlie wrap
+2309	200	0	0	0	0	0	1800	Bread
+7530	875	0	0	0	0	0	1800	Cooked fishcake (item page 875; the Cooking page table says 700)
+2325	125	0	0	0	0	2333	600	Redberry pie, first bite
+2333	125	0	0	0	0	2313	600	Half a redberry pie
+2327	250	0	0	0	0	2331	600	Meat pie, first bite
+2331	250	0	0	0	0	2313	600	Half a meat pie
+2323	375	0	0	0	0	2335	600	Apple pie, first bite
+2335	375	0	0	0	0	2313	600	Half an apple pie
+7178	425	0	0	0	0	7180	600	Garden pie, first bite
+7180	425	0	0	0	0	2313	600	Half a garden pie
+7188	587	0	0	0	0	7190	600	Fish pie, first bite
+7190	587	0	0	0	0	2313	600	Half a fish pie
+7198	875	0	0	0	0	7200	600	Admiral pie, first bite
+7200	875	0	0	0	0	2313	600	Half an admiral pie
+7208	1062	0	0	0	0	7210	600	Wild pie, first bite
+7210	1062	0	0	0	0	2313	600	Half a wild pie
+7218	1187	0	0	0	0	7220	600	Summer pie, first bite
+7220	1187	0	0	0	0	2313	600	Half a summer pie
+39889	1100	0	0	0	0	39891	600	Wilder pie, first bite
+39891	1100	0	0	0	0	2313	600	Half a wilder pie
+2003	625	0	0	0	0	1923	1800	Stew (item page; the Cooking page table says 500)
+2011	1500	0	0	0	0	1923	1800	Curry
+2289	437	0	0	0	0	2291	1800	Plain pizza, first half
+2291	437	0	0	0	0	0	1800	1/2 plain pizza
+2293	562	0	0	0	0	2295	1800	Meat pizza, first half
+2295	562	0	0	0	0	0	1800	1/2 meat pizza
+2297	687	0	0	0	0	2299	1800	Anchovy pizza, first half
+2299	687	0	0	0	0	0	1800	1/2 anchovy pizza
+2301	812	0	0	0	0	2303	1800	Pineapple pizza, first half
+2303	812	0	0	0	0	0	1800	1/2 pineapple pizza
+1891	333	0	0	0	0	1893	1800	Cake, one slice
+1893	333	0	0	0	0	1895	1800	2/3 cake
+1895	333	0	0	0	0	0	1800	Slice of cake
+1897	416	0	0	0	0	1899	1800	Chocolate cake, one slice
+1899	416	0	0	0	0	1901	1800	2/3 chocolate cake
+1901	416	0	0	0	0	0	1800	Chocolate slice
+7072	200	0	0	0	0	1923	1800	Spicy sauce
+7062	275	0	0	0	0	1923	1800	Chilli con carne
+7078	325	0	0	0	0	1923	1800	Scrambled egg
+7064	460	0	0	0	0	1923	1800	Egg and tomato
+7084	1050	0	0	0	0	1923	1800	Fried onions
+7082	1150	0	0	0	0	1923	1800	Fried mushrooms
+7066	1425	0	0	0	0	1923	1800	Mushroom and onion
+7068	1675	0	0	0	0	1923	1800	Tuna and corn (item page; the Cooked sweetcorn page says 1340)
+6701	200	0	0	0	0	0	1800	Baked potato
+6703	975	0	0	0	0	0	1800	Potato with butter
+7054	1250	0	0	0	0	0	1800	Chilli potato
+6705	1175	0	0	0	0	0	1800	Potato with cheese
+7056	1375	0	0	0	0	0	1800	Egg potato
+7058	2000	0	0	0	0	0	1800	Mushroom potato
+7060	2125	0	0	0	0	0	1800	Tuna potato
+5988	200	0	0	0	10	0	1800	Cooked sweetcorn, overheals by 10% of maximum
+1985	200	0	0	0	0	0	1800	Cheese
+1973	200	0	0	0	0	0	1800	Chocolate bar
+2130	200	0	0	0	0	1925	1800	Pot of cream (item page; the Cooking page table says 10)
+1885	0	25	1750	0	0	0	1800	Ugthanki kebab heals 25% of maximum, capped at 1750
+28640	300	0	0	0	0	0	1800	Bacon ("heals 300 life points") - RS wiki pass 26 Sep 2026
+28642	500	0	0	0	0	0	1800	Bacon stack ("heals 500 life points")
+28644	700	0	0	0	0	0	1800	Bacon pile ("heals 700 life points")
+28646	900	0	0	0	0	0	1800	Bacon heap ("heals 900 life points")
+28648	1100	0	0	0	0	0	1800	Bacon mound ("heals 1100 life points")
+28656	1350	0	0	0	0	0	1800	Pork pie ("heals up to 1350 life points"; one item, no half pie in the cache)
+47950	1400	0	0	0	0	0	1800	Arcane apoterrasaur meat (1,400 life points)
+47954	1400	0	0	0	0	0	1800	Scimitops meat (1,400)
+47958	1400	0	0	0	0	0	1800	Bagrada rex meat (1,400)
+47962	1800	0	0	0	0	0	1800	Spicati apoterrasaur meat (1,800)
+47966	1800	0	0	0	0	0	1800	Asciatops meat (1,800)
+47970	1800	0	0	0	0	0	1800	Corbicula rex meat (1,800)
+47974	2200	0	0	0	0	0	1800	Oculi apoterrasaur meat (2,200)
+47978	2200	0	0	0	0	0	1800	Malletops meat (2,200)
+47982	2200	0	0	0	0	0	1800	Pavosaurus rex meat (2,200)
+60766	2700	0	0	0	15	0	1800	Giant chinchompa meat (2,700, overheal up to 15% of maximum)
+60771	2800	0	0	0	15	0	1800	Giant kebbit meat (2,800 out of combat, overheal up to 15%; the in-combat reduction is not modelled)
+4291	200	0	0	0	0	0	1800	Cooked undead chicken (200)
+4293	200	0	0	0	0	0	1800	Cooked undead meat (200)
+14540	200	0	0	0	0	0	1800	Cooked turkey (200)
+7070	225	0	0	0	0	1923	1800	Minced meat ("heals up to 225 life points")
+# BIG8P2 ports: the port workshop soups (RS3 wiki "Rocktail soup": heals 2,500 and up to 15% above maximum; "Sailfish soup": 2,600, 15%)
+26313	2500	0	0	0	15	0	1800	Rocktail soup (port workshop; 2,500, overheal up to 15%)
+42254	2600	0	0	0	15	0	1800	Sailfish soup (port workshop; 2,600, overheal up to 15%)
+# SKILLS15 cooking: item-page heal values ("Consumption heals N life points" / "can be eaten to restore N life points")
+2217	500	0	0	0	0	0	1800	Toad crunchies (RS3 wiki item page)
+2213	375	0	0	0	0	0	1800	Spicy crunchies (RS3 wiki item page)
+2205	500	0	0	0	0	0	1800	Worm crunchies (RS3 wiki item page)
+2209	375	0	0	0	0	0	1800	Chocchip crunchies (RS3 wiki item page)
+2277	700	0	0	0	0	0	1800	Fruit batta (RS3 wiki item page)
+2255	700	0	0	0	0	0	1800	Toad batta (RS3 wiki item page)
+2253	900	0	0	0	0	0	1800	Worm batta (RS3 wiki item page)
+2281	700	0	0	0	0	0	1800	Vegetable batta (RS3 wiki item page)
+2259	700	0	0	0	0	0	1800	Cheese+tom batta (RS3 wiki item page)
+2191	800	0	0	0	0	0	1800	Worm hole (RS3 wiki item page)
+2195	1000	0	0	0	0	0	1800	Veg ball (RS3 wiki item page)
+2187	1500	0	0	0	0	0	1800	Tangled toads' legs (APPROX: the page's slower heal is not modelled) (RS3 wiki item page)
+2185	1500	0	0	0	0	0	1800	Chocolate bomb (RS3 wiki item page)
+38581	200	0	0	0	0	0	1800	Cooked pekin (RS3 wiki item page)
+38584	200	0	0	0	0	0	1800	Cooked undead pekin (RS3 wiki item page)
+47425	200	0	0	0	0	0	1800	Cream cheese (RS3 wiki item page)
+42241	100	0	0	0	0	0	1800	Magnetic minnow (stackable, eaten one from the stack; RS3 wiki item page: "can be eaten without cooking to heal 100 life points each") - SKILLS15 fishing request
+47385	200	0	0	0	0	0	1800	Biscuits (stackable, eaten one from the stack; RS3 wiki item page: "eaten to restore 200 life points")
+1965	200	0	0	0	0	0	1800	Cabbage (RS3 wiki item page: heals 200 life points)
+1967	200	0	0	0	0	0	1800	Cabbage from Draynor Manor (RS3 wiki item page: heals 200 life points)

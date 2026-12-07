@@ -1,0 +1,94 @@
+# SKILLS15 agility (4 Oct 2026): per-obstacle data from the current RS3 wiki, read by Native950AgilitySkills15.
+# Columns are tab separated; the last column is always the evidence (wiki page + section, or APPROX with the reason).
+#
+# CHART	course	objectId	low	high	evidence
+#   Published success chart of an obstacle page ("Success chance", {{DropLogProject|success=yes|jagex=yes}}), evaluated with
+#   Module:Skilling success chart: (floor(low*(99-L)/98)+floor(high*(L-1)/98))/255, clamped 0..1. Replaces the linear ramp.
+# AMULET	course	objectId	low	high	bonusLow	bonusHigh	evidence
+#   Agility Pyramid obstacles with a desert amulet 2+ worn: p = r(low,high) + r(bonusLow,bonusHigh) - product (Module bonus_interp).
+# MSG	course	objectId	phase(start|success|fail|level)	text	evidence
+# LAND	course	objectId	x	y	plane	evidence     (failure relocation; APPROX tile where the wiki only names the place)
+# PET	course	ticks	evidence     (Dojo Mojo lap roll: "the chance is generated upon completing a course lap, and T ... refers to
+#                                     the estimated completion time of each lap" - Skilling pets #Time-based)
+# course ids: 0 Gnome basic, 1 Barbarian, 2 Wilderness, 3 Burthorpe, 4 Gnome advanced, 5 Barbarian advanced, 6 Hefin, 7 Anachronia,
+# 8 Het's Oasis, 9 shortcut, 10 Ape Atoll, 11 Werewolf, 12 Agility Pyramid, 13 Brimhaven, 17 Dorgesh-Kaan, 22 Penguin, 23 Werewolf Skullball (lap-counter slots 22/23 were spare)
+CHART	1	43526	200	280	Ropeswing (Barbarian Outpost Agility Course) #Success chance: low1=200|high1=280|req1=35
+CHART	1	43595	180	260	Log balance (Barbarian Outpost Agility Course) #Success chance: low1=180|high1=260|req1=35
+CHART	1	2302	200	280	Balancing ledge (Barbarian Outpost Agility Course) #Success chance: low1=200|high1=280|req1=35
+CHART	2	65365	60	250	Gate (Wilderness Agility Course) #Success chance "Crossing the ridge": low1=60|high1=250|req1=52 ("when opening either gate")
+CHART	2	65367	60	250	Gate (Wilderness Agility Course) #Success chance (either gate)
+CHART	2	64696	200	255	Ropeswing (Wilderness Agility Course) #Success chance: low1=200|high1=255|req1=1
+CHART	2	64698	200	255	Log balance (Wilderness Agility Course) #Success chance: low1=200|high1=255|req1=1
+CHART	2	64699	180	255	Stepping stone (Wilderness Agility Course) #Success chance: low1=180|high1=255|req1=1
+CHART	3	66894	153	1263	Log beam (Burthorpe Agility Course) #Success chance: low1=153|high1=1263|req1=1
+CHART	3	66902	153	1263	Obstacle low wall (Burthorpe Agility Course) #Success chance: low1=153|high1=1263|req1=1
+CHART	4	69514	-1780	496	Signpost (Gnome Stronghold Agility Course) #Success chance: low1=-1780|high1=496|req1=85
+CHART	5	43527	-1635	400	Balance beam (Barbarian Outpost Agility Course) #Success chance: low1=-1635|high1=400|req1=90
+CHART	10	12568	100	325	Stepping stone (Ape Atoll Agility Course) #Success chance: low1=100|high1=325|req1=48
+CHART	10	12570	120	325	Tropical tree (Ape Atoll Agility Course) #Success chance (climb-up and climb-down "use the same success chance"): 120/325
+CHART	10	12618	120	325	Tropical tree (Ape Atoll Agility Course) #Success chance (climb-down): 120/325
+CHART	10	12573	120	325	Monkeybars (Ape Atoll Agility Course) #Success chance: low1=120|high1=325|req1=48
+CHART	10	95626	120	325	Skull slope (Ape Atoll Agility Course) #Success chance: low1=120|high1=325|req1=48
+CHART	10	12578	120	325	Rope (Ape Atoll Agility Course) #Success chance: low1=120|high1=325|req1=48
+CHART	12	10865	245	255	Low wall (Agility Pyramid) #Success chance "Normal": low1=245|high1=255|req1=30
+CHART	12	10860	181	320	Ledge (Agility Pyramid) #Success chance "Normal": low1=181|high1=320|req1=30
+CHART	12	10886	181	320	Ledge (Agility Pyramid) (id 10886)
+CHART	12	10887	181	320	Ledge (Agility Pyramid) (id 10887)
+CHART	12	10888	181	320	Ledge (Agility Pyramid) (level 3 ledge, 10888)
+CHART	12	10889	181	320	Ledge (Agility Pyramid) (level 3 ledge, 10889)
+CHART	12	10868	166	340	Plank (Agility Pyramid) #Success chance "Normal": low1=166|high1=340|req1=30
+CHART	12	10882	180	308	Gap (Agility Pyramid) "Crossing the gap" Normal: low1=180|high1=308|req1=30
+CHART	12	10884	180	308	Gap (Agility Pyramid) Cross (level 2, 10884)
+CHART	12	10885	180	308	Gap (Agility Pyramid) Cross (level 2, 10885)
+CHART	12	10861	180	308	Gap (Agility Pyramid) Cross (level 2, 10861)
+CHART	12	10862	180	308	Gap (Agility Pyramid) Cross (level 2, 10862)
+CHART	12	10859	185	329	Gap (Agility Pyramid) "Jumping the gap" Normal: low1=185|high1=329|req1=30
+CHART	12	-10	168	320	Stone block (Agility Pyramid) #Success chance "Crossing the tilting block": 168/320 ("not affected by wearing desert amulet 2")
+AMULET	12	10865	255	255	245	255	Low wall (Agility Pyramid) "Wearing desert amulet 2": low2=255|high2=255|bonuslow2=245|bonushigh2=255
+AMULET	12	10860	203	319	181	320	Ledge (Agility Pyramid) "Wearing desert amulet 2": low2=203|high2=319|bonuslow2=181|bonushigh2=320
+AMULET	12	10886	203	319	181	320	Ledge (Agility Pyramid) amulet (10886)
+AMULET	12	10887	203	319	181	320	Ledge (Agility Pyramid) amulet (10887)
+AMULET	12	10888	203	319	181	320	Ledge (Agility Pyramid) amulet (10888)
+AMULET	12	10889	203	319	181	320	Ledge (Agility Pyramid) amulet (10889)
+AMULET	12	10868	173	368	166	340	Plank (Agility Pyramid) "Wearing desert amulet 2": low2=173|high2=368|bonuslow2=166|bonushigh2=340
+AMULET	12	10882	173	366	180	308	Gap (Agility Pyramid) crossing "Wearing desert amulet 2": low2=173|high2=366|bonuslow2=180|bonushigh2=308
+AMULET	12	10884	173	366	180	308	Gap (Agility Pyramid) crossing amulet (10884)
+AMULET	12	10885	173	366	180	308	Gap (Agility Pyramid) crossing amulet (10885)
+AMULET	12	10861	173	366	180	308	Gap (Agility Pyramid) crossing amulet (10861)
+AMULET	12	10862	173	366	180	308	Gap (Agility Pyramid) crossing amulet (10862)
+AMULET	12	10859	162	329	185	329	Gap (Agility Pyramid) jumping "Wearing desert amulet 2": low2=162|high2=329|bonuslow2=185|bonushigh2=329
+MSG	2	65365	start	You go through the gate and try to edge over the ridge...	Transcript:Gate (Wilderness Agility Course) #Going through the gate
+MSG	2	65365	success	You skilfully balance across the ridge.	Transcript:Gate (Wilderness Agility Course) "If the player pass the ridge"
+MSG	2	65365	fail	You lose your footing and fall into the wolf pit.	Transcript:Gate (Wilderness Agility Course) "If the player fails to cross the ridge"
+MSG	2	65365	level	You need level 52 Agility to balance on the ridge.	Transcript:Gate (Wilderness Agility Course) #Below level 52 Agility
+MSG	2	65367	start	You go through the gate and try to edge over the ridge...	Transcript:Gate (Wilderness Agility Course) (either gate)
+MSG	2	65367	success	You skilfully balance across the ridge.	Transcript:Gate (Wilderness Agility Course)
+MSG	2	65367	fail	You lose your footing and fall into the wolf pit.	Transcript:Gate (Wilderness Agility Course)
+MSG	2	64698	start	You walk carefully across the slippery log...	Transcript:Log balance (Wilderness Agility Course) #Walk-across
+MSG	2	64698	success	You skilfully edge across the gap.	Transcript:Log balance (Wilderness Agility Course) "If the player successfully cross them"
+MSG	2	64698	fail	You slip and fall onto the spikes below.	Transcript:Log balance (Wilderness Agility Course) "If the player fails to cross them"
+MSG	2	64696	success	You skilfully swing across.	Transcript:Ropeswing (Wilderness Agility Course) #Swing-on
+MSG	2	64696	fail	You slip and fall to the pit below.	Transcript:Ropeswing (Wilderness Agility Course) "If the player fails to swing across"
+MSG	2	64699	start	You carefully start crossing the stepping stones...	Transcript:Stepping stone (Wilderness Agility Course) #Cross
+MSG	2	64699	success	... and reach the other side safely.	Transcript:Stepping stone (Wilderness Agility Course)
+MSG	2	64699	fail	... but you lose your footing and fall into the lava.	Transcript:Stepping stone (Wilderness Agility Course)
+MSG	9	78599	success	You leap across with a mighty leap!	Transcript:Stepping stone (Lumbridge Swamp Caves) "If successful"
+MSG	9	78597	success	You leap across with a mighty leap!	Transcript:Stepping stone (Lumbridge Swamp Caves) "If successful"
+LAND	1	43526	2549	9951	0	Barbarian Outpost Agility Course "fall into the pit of spikes below the ropeswing ... climb the ladder in the pit"; map: spikes 2304/2305 @2550-2553,9950-9953 block their tiles, ladder 32015 @2547,9951 -> APPROX free tile beside the spikes
+LAND	1	2302	2534	3548	0	Barbarian Outpost Agility Course "fall to the ground taking damage; it is necessary to redo the obstacle net" -> APPROX nearest free plane-0 tile under the ledge
+LAND	2	64696	3004	10354	0	Wilderness Agility Course Pit: "Players who fail the ropeswing or log balance ... enter the middle or end of the dungeon by falling on spikes" (spikes 2305 @3004-3005,10355-10356) -> APPROX tile beside the spikes
+LAND	2	64698	2999	10345	0	Wilderness Agility Course Pit (log balance: under the log 2994-3002,3945) -> APPROX free tile
+PET	0	56	Gnome Stronghold Agility Course "lap time of 33.6 seconds" (APPROX estimate of T)
+PET	1	50	Barbarian Outpost Agility Course "lap time of 30 seconds" (APPROX)
+PET	2	70	Wilderness Agility Course "lap time of 42 seconds" (APPROX)
+PET	3	60	Burthorpe Agility Course "lap time of 36 seconds" (APPROX)
+PET	4	61	Game tick/Ticks per action "Quickest possible lap of Advanced Gnome Stronghold Agility Course: 61-64" (APPROX)
+PET	5	61	Game tick/Ticks per action "Quickest possible lap of Advanced Barbarian Outpost Agility Course: 61 ticks" (APPROX)
+PET	6	70	Hefin Agility Course "A perfect lap ... approximately 42 seconds, or 70 game ticks" (APPROX)
+PET	8	171	Het's Oasis Agility Course "lap time of 102.6 seconds" (APPROX; Dojo Mojo pet: "doing any Agility course")
+PET	10	65	Game tick/Ticks per action "Quickest possible lap of Ape Atoll Agility Course: 65 ticks" (APPROX)
+PET	11	72	Werewolf Agility Course "lap time of 43 seconds" (APPROX)
+PET	12	233	Agility Pyramid "lap time of 140 seconds" (Dojo Mojo pet: "climbing the Agility Pyramid") (APPROX)
+PET	13	100	Brimhaven Agility Arena "The marked pillar changes every minute" - one ticket per minute (Dojo Mojo pet: "collecting an Agility ticket") (APPROX)
+PET	17	253	Dorgesh-Kaan Agility Course "lap time of 152 seconds" (APPROX)
+PET	22	117	Penguin Agility Course "lap time of 70 seconds" (APPROX)

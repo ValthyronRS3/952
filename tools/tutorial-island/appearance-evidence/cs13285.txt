@@ -1,0 +1,191 @@
+0000 035e iload        0
+0001 0511 push         (0, -1)
+0002 0647 branch_eq    1
+0003 0713 branch       2
+0004 0511 push         (2, '')
+0005 0495 return       0
+0006 035e iload        0
+0007 0511 push         (0, 6411)
+0008 0540              0
+0009 0717 sstore       0
+0010 0895 gosub        6431
+0011 0511 push         (0, 1)
+0012 0647 branch_eq    1
+0013 0713 branch       27
+0014 035e iload        0
+0015 0511 push         (0, 8069)
+0016 0540              0
+0017 025f              0
+0018 0511 push         (0, 0)
+0019 00ab              1
+0020 0713 branch       20
+0021 035e iload        0
+0022 0511 push         (0, 8069)
+0023 0540              0
+0024 0717 sstore       0
+0025 035e iload        0
+0026 0511 push         (0, 8068)
+0027 0540              0
+0028 025f              0
+0029 0511 push         (0, 0)
+0030 00ab              1
+0031 0713 branch       8
+0032 0030 getvarbit    3009024
+0033 0511 push         (0, 0)
+0034 00ab              1
+0035 0713 branch       4
+0036 035e iload        0
+0037 0511 push         (0, 8068)
+0038 0540              0
+0039 0717 sstore       0
+0040 0713 branch       15
+0041 035e iload        0
+0042 0511 push         (0, 8067)
+0043 0540              0
+0044 025f              0
+0045 0511 push         (0, 0)
+0046 00ab              1
+0047 0713 branch       8
+0048 0030 getvarbit    3009024
+0049 0511 push         (0, 0)
+0050 00ab              1
+0051 0713 branch       4
+0052 035e iload        0
+0053 0511 push         (0, 8067)
+0054 0540              0
+0055 0717 sstore       0
+0056 035e iload        0
+0057 0511 push         (0, 4586)
+0058 0540              0
+0059 025f              0
+0060 0511 push         (0, 0)
+0061 00ab              1
+0062 0713 branch       8
+0063 0895 gosub        4148
+0064 0511 push         (0, 1)
+0065 0647 branch_eq    1
+0066 0713 branch       4
+0067 035e iload        0
+0068 0511 push         (0, 4586)
+0069 0540              0
+0070 0717 sstore       0
+0071 035e iload        0
+0072 0511 push         (0, 8072)
+0073 0540              0
+0074 0511 push         (0, -1)
+0075 0412 branch_ne    1
+0076 0713 branch       4
+0077 035e iload        0
+0078 0511 push         (0, 6969)
+0079 0540              0
+0080 0717 sstore       0
+0081 035e iload        0
+0082 051a switch       0
+0083 0713 branch       19
+0084 0030 getvarbit    3009024
+0085 0511 push         (0, 0)
+0086 0647 branch_eq    1
+0087 0713 branch       3
+0088 0511 push         (2, 'Complete a task from each Slayer Master consecutively, starting with Turael and ending with Laniakea.')
+0089 0717 sstore       0
+0090 0713 branch       2
+0091 0511 push         (2, 'Complete a task from each Slayer Master consecutively, starting with Spria and ending with Laniakea.')
+0092 0717 sstore       0
+0093 0713 branch       9
+0094 0030 getvarbit    9251840
+0095 0511 push         (0, 100)
+0096 0454              1
+0097 0713 branch       3
+0098 0511 push         (2, ' Complete the Easy Tasks and then speak to Hassan in Menaphos to claim your reward.')
+0099 0717 sstore       0
+0100 0713 branch       2
+0101 0511 push         (2, ' Complete the Easy Tasks and then speak to Hassan in Al Kharid Palace to claim your reward.')
+0102 0717 sstore       0
+0103 0511 push         (2, '')
+0104 0717 sstore       1
+0105 0511 push         (0, 0)
+0106 0592 istore       2
+0107 035e iload        0
+0108 0511 push         (0, 1346)
+0109 0540              0
+0110 0511 push         (0, 0)
+0111 00ab              1
+0112 0713 branch       3
+0113 0511 push         (2, 'Defeat this boss at least once.')
+0114 0495 return       0
+0115 0713 branch       72
+0116 035e iload        0
+0117 0511 push         (0, 4586)
+0118 0540              0
+0119 025f              0
+0120 0511 push         (0, 0)
+0121 00ab              1
+0122 0713 branch       7
+0123 0895 gosub        4148
+0124 0511 push         (0, 1)
+0125 0647 branch_eq    1
+0126 0713 branch       3
+0127 025a sload        0
+0128 0495 return       0
+0129 0713 branch       58
+0130 035e iload        1
+0131 0511 push         (0, 1)
+0132 0647 branch_eq    1
+0133 0713 branch       52
+0134 035e iload        0
+0135 0511 push         (0, 6423)
+0136 0540              0
+0137 0511 push         (0, -1337)
+0138 0647 branch_eq    1
+0139 0713 branch       5
+0140 035e iload        0
+0141 0511 push         (0, 6426)
+0142 0540              0
+0143 0511 push         (0, -1)
+0144 0647 branch_eq    6
+0145 035e iload        0
+0146 0511 push         (0, 6419)
+0147 0540              0
+0148 0511 push         (0, 1)
+0149 0647 branch_eq    1
+0150 0713 branch       35
+0151 035e iload        0
+0152 0895 gosub        13569
+0153 0592 istore       2
+0154 0511 push         (0, 0)
+0155 035e iload        0
+0156 0895 gosub        13281
+0157 01f9 max          0
+0158 0511 push         (0, 1)
+0159 06a4              0
+0160 0511 push         (2, '/')
+0161 035e iload        2
+0162 0511 push         (0, 1)
+0163 06a4              0
+0164 0267              3
+0165 0717 sstore       1
+0166 035e iload        0
+0167 0511 push         (0, 6413)
+0168 0540              0
+0169 0511 push         (0, 1701)
+0170 0647 branch_eq    1
+0171 0713 branch       7
+0172 025a sload        0
+0173 0511 push         (2, ' (')
+0174 025a sload        1
+0175 0511 push         (2, ' Quest Points)')
+0176 0267              4
+0177 0495 return       0
+0178 0713 branch       6
+0179 025a sload        0
+0180 0511 push         (2, ' (')
+0181 025a sload        1
+0182 0511 push         (2, ')')
+0183 0267              4
+0184 0495 return       0
+0185 0713 branch       2
+0186 025a sload        0
+0187 0495 return       0
+0188 0511 push         (2, '')
+0189 0495 return       0
+SWITCHES [{38124: 1, 36728: 11}]

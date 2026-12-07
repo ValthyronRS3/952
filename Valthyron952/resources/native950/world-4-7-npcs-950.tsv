@@ -1,0 +1,289 @@
+# world-4-7: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 2048..2559, y 3584..4095.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 252 rows over 77 distinct ids and 19 regions; 22 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 2074..2554, y 3584..4068.
+# Wiki pages this block draws from, most pins first:
+#   [[Acheron mammoth]] x18; [[Prickly kebbit]] x18; [[Ruby harvest]] x16; [[Copper longtail]] x15
+#   [[Ice troll runt]] x15; [[Ice troll female]] x14; [[Ice troll male]] x13; [[Chinchompa (Hunter)]] x11
+#   [[Skeleton Mage (Piscatoris Fishing Colony)]] x11; [[Airut]] x10
+# NPCSPAWNS2 rellekka-miscellania: +8 Miscellania rows - castle first floor Advisor Ghrim 3119 (wrapper 1375 -> 3119),
+# King Vargas 5185 (wrapper 7403 at default varbit; the yeti wrapper 1373 is hidden at 0), Prince Brand 757 (1371 -> 757),
+# Princess Astrid 3154 (1372 -> 3154); courtyard Alrik 1381, Rannveig 1386, Ragnvald 1392 (page pins); Greengrocer 1394.
+# NPCSPAWNS3 kingdom: Advisor Ghrim is now 3120 (Talk to/Collect/Manage), the wrapper 1375's value past Throne of Miscellania
+# (varp 2236 >= 100) and the wiki infobox's "Managing Miscellania" version; the quest is not native, so it counts complete.
+4556	2226	3791	3	0	'Lecherous' Lee	world-4-7
+4545	2223	3799	1	0	'Picarron' Pete	world-4-7
+4557	2226	3808	3	0	'Sticky' Sanders	world-4-7
+22007	2447	4054	1	5	Acheron mammoth	world-4-7
+22007	2450	4036	1	5	Acheron mammoth	world-4-7
+22007	2460	4048	1	5	Acheron mammoth	world-4-7
+22007	2465	4013	1	5	Acheron mammoth	world-4-7
+22007	2471	4027	1	5	Acheron mammoth	world-4-7
+22007	2481	4048	1	5	Acheron mammoth	world-4-7
+22007	2484	4009	1	5	Acheron mammoth	world-4-7
+22007	2485	4021	1	5	Acheron mammoth	world-4-7
+22007	2492	4039	1	5	Acheron mammoth	world-4-7
+22007	2500	4023	1	5	Acheron mammoth	world-4-7
+22007	2507	4002	1	5	Acheron mammoth	world-4-7
+22007	2509	4048	1	5	Acheron mammoth	world-4-7
+22007	2518	4020	1	5	Acheron mammoth	world-4-7
+22007	2521	4038	1	5	Acheron mammoth	world-4-7
+22007	2528	4052	1	5	Acheron mammoth	world-4-7
+22007	2534	4068	1	5	Acheron mammoth	world-4-7
+22007	2538	4015	1	5	Acheron mammoth	world-4-7
+22007	2539	4026	1	5	Acheron mammoth	world-4-7
+3120	2499	3857	1	0	Advisor Ghrim	world-4-7
+18622	2262	3611	0	5	Airut	world-4-7
+18622	2269	3605	0	5	Airut	world-4-7
+18621	2270	3611	0	5	Airut	world-4-7
+18622	2272	3623	0	5	Airut	world-4-7
+18622	2278	3616	0	5	Airut	world-4-7
+18621	2280	3631	0	5	Airut	world-4-7
+18621	2281	3609	0	5	Airut	world-4-7
+18622	2282	3637	0	5	Airut	world-4-7
+18621	2293	3595	0	5	Airut	world-4-7
+18622	2293	3602	0	5	Airut	world-4-7
+1381	2514	3855	0	5	Alrik	world-4-7
+3824	2330	3691	0	0	Arnold Lydspor	world-4-7
+2439	2539	3739	0	0	Askeladden	world-4-7
+8556	2292	3626	0	0	Brian Twitcher	world-4-7
+1390	2512	3871	0	5	Broddi	world-4-7
+1401	2512	3862	0	5	Chicken	world-4-7
+1401	2512	3867	0	5	Chicken	world-4-7
+1402	2514	3859	0	5	Chicken	world-4-7
+1402	2516	3865	0	5	Chicken	world-4-7
+1401	2537	3892	0	5	Chicken	world-4-7
+1401	2539	3893	0	5	Chicken	world-4-7
+1401	2545	3893	0	5	Chicken	world-4-7
+1401	2547	3893	0	5	Chicken	world-4-7
+5079	2314	3596	0	5	Chinchompa	world-4-7
+5079	2316	3606	0	5	Chinchompa	world-4-7
+5079	2320	3599	0	5	Chinchompa	world-4-7
+5079	2321	3611	0	5	Chinchompa	world-4-7
+5079	2330	3622	0	5	Chinchompa	world-4-7
+5079	2332	3626	0	5	Chinchompa	world-4-7
+5079	2334	3591	0	5	Chinchompa	world-4-7
+5079	2339	3593	0	5	Chinchompa	world-4-7
+5079	2339	3615	0	5	Chinchompa	world-4-7
+5079	2341	3618	0	5	Chinchompa	world-4-7
+5079	2342	3590	0	5	Chinchompa	world-4-7
+5076	2305	3593	0	0	Copper longtail	world-4-7
+5076	2307	3596	0	0	Copper longtail	world-4-7
+5076	2309	3593	0	0	Copper longtail	world-4-7
+5076	2310	3587	0	0	Copper longtail	world-4-7
+5076	2313	3584	0	0	Copper longtail	world-4-7
+5076	2315	3587	0	0	Copper longtail	world-4-7
+5076	2341	3599	0	0	Copper longtail	world-4-7
+5076	2341	3604	0	0	Copper longtail	world-4-7
+5076	2345	3601	0	0	Copper longtail	world-4-7
+5076	2352	3584	0	0	Copper longtail	world-4-7
+5076	2354	3587	0	0	Copper longtail	world-4-7
+5076	2357	3584	0	0	Copper longtail	world-4-7
+5076	2360	3591	0	0	Copper longtail	world-4-7
+5076	2362	3588	0	0	Copper longtail	world-4-7
+5076	2364	3591	0	0	Copper longtail	world-4-7
+5099	2375	3591	0	0	Dark kebbit	world-4-7
+5099	2379	3588	0	0	Dark kebbit	world-4-7
+5099	2380	3600	0	0	Dark kebbit	world-4-7
+5099	2383	3595	0	0	Dark kebbit	world-4-7
+5099	2388	3590	0	0	Dark kebbit	world-4-7
+5099	2389	3598	0	0	Dark kebbit	world-4-7
+5100	2375	3589	0	0	Dashing kebbit	world-4-7
+5100	2385	3596	0	0	Dashing kebbit	world-4-7
+5100	2387	3589	0	0	Dashing kebbit	world-4-7
+1376	2551	3897	0	0	Derrik	world-4-7
+3825	2313	3686	0	0	Devin Mendelberg	world-4-7
+1380	2501	3868	0	5	Einar	world-4-7
+1377	2538	3852	0	0	Farmer	world-4-7
+4543	2225	3788	2	0	First mate 'Davey-boy'	world-4-7
+1393	2518	3866	0	0	Fishmonger	world-4-7
+1378	2514	3866	0	0	Flower Girl	world-4-7
+3823	2344	3667	0	0	Franklin Caranos	world-4-7
+25992	2225	3658	0	0	Gail	world-4-7
+1398	2527	3855	0	0	Gardener Gunnhild	world-4-7
+3826	2323	3684	0	0	George Laxmeister	world-4-7
+1394	2516	3864	0	0	Greengrocer	world-4-7
+5490	2364	3800	2	0	Guard	world-4-7
+5492	2407	3851	0	0	Guard	world-4-7
+5491	2408	3852	0	0	Guard	world-4-7
+5492	2409	3853	0	0	Guard	world-4-7
+5491	2410	3854	0	0	Guard	world-4-7
+5492	2411	3855	0	0	Guard	world-4-7
+1374	2505	3856	1	0	Guard	world-4-7
+1374	2505	3864	1	0	Guard	world-4-7
+1383	2541	3896	0	5	Halla	world-4-7
+3822	2354	3683	0	0	Herman Caranos	world-4-7
+13100	2503	3730	0	5	Hobgoblin	world-4-7
+13100	2526	3739	0	5	Hobgoblin	world-4-7
+5527	2318	3891	0	5	Ice troll female	world-4-7
+5527	2321	3894	0	5	Ice troll female	world-4-7
+5527	2327	3858	0	5	Ice troll female	world-4-7
+5523	2336	3834	0	5	Ice troll female	world-4-7
+5527	2342	3894	0	5	Ice troll female	world-4-7
+5527	2343	3890	0	5	Ice troll female	world-4-7
+5527	2346	3863	0	5	Ice troll female	world-4-7
+5527	2355	3865	0	5	Ice troll female	world-4-7
+5527	2361	3894	0	5	Ice troll female	world-4-7
+5527	2362	3890	0	5	Ice troll female	world-4-7
+5527	2374	3895	0	5	Ice troll female	world-4-7
+5527	2377	3890	0	5	Ice troll female	world-4-7
+5527	2403	3856	0	5	Ice troll female	world-4-7
+5523	2408	3859	0	5	Ice troll female	world-4-7
+5528	2323	3892	0	5	Ice troll grunt	world-4-7
+5528	2341	3890	0	5	Ice troll grunt	world-4-7
+5528	2364	3891	0	5	Ice troll grunt	world-4-7
+5528	2379	3893	0	5	Ice troll grunt	world-4-7
+5526	2320	3889	0	5	Ice troll male	world-4-7
+5526	2324	3860	0	5	Ice troll male	world-4-7
+5526	2343	3861	0	5	Ice troll male	world-4-7
+5526	2344	3893	0	5	Ice troll male	world-4-7
+5526	2351	3865	0	5	Ice troll male	world-4-7
+5522	2355	3830	0	5	Ice troll male	world-4-7
+5526	2359	3892	0	5	Ice troll male	world-4-7
+5526	2376	3892	0	5	Ice troll male	world-4-7
+5526	2394	3866	0	5	Ice troll male	world-4-7
+5526	2398	3853	0	5	Ice troll male	world-4-7
+5522	2400	3856	0	5	Ice troll male	world-4-7
+5526	2408	3863	0	5	Ice troll male	world-4-7
+5522	2418	3866	0	5	Ice troll male	world-4-7
+5525	2321	3891	0	5	Ice troll runt	world-4-7
+5525	2325	3862	0	5	Ice troll runt	world-4-7
+5521	2329	3828	0	5	Ice troll runt	world-4-7
+5521	2329	3832	0	5	Ice troll runt	world-4-7
+5525	2340	3892	0	5	Ice troll runt	world-4-7
+5525	2341	3862	0	5	Ice troll runt	world-4-7
+5525	2354	3863	0	5	Ice troll runt	world-4-7
+5521	2358	3835	0	5	Ice troll runt	world-4-7
+5525	2362	3892	0	5	Ice troll runt	world-4-7
+5525	2374	3888	0	5	Ice troll runt	world-4-7
+5525	2377	3894	0	5	Ice troll runt	world-4-7
+5521	2387	3869	0	5	Ice troll runt	world-4-7
+5525	2394	3862	0	5	Ice troll runt	world-4-7
+5521	2396	3856	0	5	Ice troll runt	world-4-7
+5525	2406	3865	0	5	Ice troll runt	world-4-7
+4551	2222	3809	2	0	Jack Sails	world-4-7
+4546	2205	3807	0	5	Jake	world-4-7
+2438	2544	3761	0	0	Jarvald	world-4-7
+4555	2227	3797	2	0	Jenny Blade	world-4-7
+1334	2509	3639	1	0	Jossik	world-4-7
+3831	2357	3640	0	0	Kathy Corkat	world-4-7
+5185	2501	3859	1	0	King Vargas	world-4-7
+1336	2508	3635	0	0	Larrissa	world-4-7
+4537	2214	3794	0	0	Lokar Searunner	world-4-7
+1395	2550	3869	0	0	Lumberjack Leif	world-4-7
+5092	2376	3606	0	0	Matthias	world-4-7
+1396	2526	3893	0	0	Miner Magnus	world-4-7
+4706	2195	3808	0	5	Moss giant	world-4-7
+4706	2196	3822	0	5	Moss giant	world-4-7
+4706	2197	3805	0	5	Moss giant	world-4-7
+4706	2197	3813	0	5	Moss giant	world-4-7
+4706	2201	3812	0	5	Moss giant	world-4-7
+4706	2202	3824	0	5	Moss giant	world-4-7
+4706	2203	3804	0	5	Moss giant	world-4-7
+4706	2207	3813	0	5	Moss giant	world-4-7
+4706	2211	3818	0	5	Moss giant	world-4-7
+4706	2214	3819	0	5	Moss giant	world-4-7
+4550	2227	3802	2	0	Murky Pat	world-4-7
+8716	2536	3861	0	0	Musician	world-4-7
+4552	2211	3815	0	5	Palmer	world-4-7
+131	2499	3893	0	5	Penguin	world-4-7
+131	2499	3896	0	5	Penguin	world-4-7
+131	2500	3895	0	5	Penguin	world-4-7
+131	2501	3896	0	5	Penguin	world-4-7
+131	2501	3897	0	5	Penguin	world-4-7
+131	2503	3898	0	5	Penguin	world-4-7
+131	2505	3897	0	5	Penguin	world-4-7
+131	2505	3899	0	5	Penguin	world-4-7
+5086	2307	3605	0	0	Prickly kebbit	world-4-7
+5086	2307	3606	0	0	Prickly kebbit	world-4-7
+5086	2307	3620	0	0	Prickly kebbit	world-4-7
+5086	2307	3621	0	0	Prickly kebbit	world-4-7
+5086	2308	3642	0	0	Prickly kebbit	world-4-7
+5086	2310	3642	0	0	Prickly kebbit	world-4-7
+5086	2319	3595	0	0	Prickly kebbit	world-4-7
+5086	2320	3595	0	0	Prickly kebbit	world-4-7
+5086	2321	3643	0	0	Prickly kebbit	world-4-7
+5086	2321	3644	0	0	Prickly kebbit	world-4-7
+5086	2323	3628	0	0	Prickly kebbit	world-4-7
+5086	2324	3628	0	0	Prickly kebbit	world-4-7
+5086	2327	3635	0	0	Prickly kebbit	world-4-7
+5086	2328	3635	0	0	Prickly kebbit	world-4-7
+5086	2336	3631	0	0	Prickly kebbit	world-4-7
+5086	2336	3632	0	0	Prickly kebbit	world-4-7
+5086	2342	3641	0	0	Prickly kebbit	world-4-7
+5086	2343	3641	0	0	Prickly kebbit	world-4-7
+757	2502	3852	1	0	Prince Brand	world-4-7
+3154	2502	3868	1	0	Princess Astrid	world-4-7
+5829	2545	3869	0	5	Rabbit	world-4-7
+1404	2549	3869	0	5	Rabbit	world-4-7
+1404	2552	3866	0	5	Rabbit	world-4-7
+5829	2554	3871	0	5	Rabbit	world-4-7
+1392	2518	3867	0	5	Ragnvald	world-4-7
+3827	2344	3678	0	0	Ramara du Croissant	world-4-7
+1386	2513	3865	0	5	Rannveig	world-4-7
+47	2223	3793	0	5	Rat	world-4-7
+47	2226	3800	0	5	Rat	world-4-7
+1403	2518	3865	0	5	Rooster	world-4-7
+5085	2308	3598	0	0	Ruby harvest	world-4-7
+5085	2311	3611	0	0	Ruby harvest	world-4-7
+5085	2315	3613	0	0	Ruby harvest	world-4-7
+5085	2316	3603	0	0	Ruby harvest	world-4-7
+5085	2319	3597	0	0	Ruby harvest	world-4-7
+5085	2321	3586	0	0	Ruby harvest	world-4-7
+5085	2321	3605	0	0	Ruby harvest	world-4-7
+5085	2324	3594	0	0	Ruby harvest	world-4-7
+5085	2324	3612	0	0	Ruby harvest	world-4-7
+5085	2326	3600	0	0	Ruby harvest	world-4-7
+5085	2328	3598	0	0	Ruby harvest	world-4-7
+5085	2333	3600	0	0	Ruby harvest	world-4-7
+5085	2334	3586	0	0	Ruby harvest	world-4-7
+5085	2338	3591	0	0	Ruby harvest	world-4-7
+5085	2338	3599	0	0	Ruby harvest	world-4-7
+5085	2342	3615	0	0	Ruby harvest	world-4-7
+3851	2316	3685	0	5	Skeleton Mage	world-4-7
+3851	2316	3687	0	5	Skeleton Mage	world-4-7
+3851	2317	3689	0	5	Skeleton Mage	world-4-7
+3851	2320	3689	0	5	Skeleton Mage	world-4-7
+3851	2321	3679	0	5	Skeleton Mage	world-4-7
+3851	2321	3685	0	5	Skeleton Mage	world-4-7
+3851	2321	3687	0	5	Skeleton Mage	world-4-7
+3851	2325	3671	0	5	Skeleton Mage	world-4-7
+3851	2331	3666	0	5	Skeleton Mage	world-4-7
+3851	2331	3671	0	5	Skeleton Mage	world-4-7
+3851	2333	3671	0	5	Skeleton Mage	world-4-7
+1389	2513	3866	0	5	Skraeling	world-4-7
+1391	2515	3863	0	5	Skraeling	world-4-7
+5098	2370	3591	0	0	Spotted kebbit	world-4-7
+5098	2372	3584	0	0	Spotted kebbit	world-4-7
+5098	2379	3585	0	0	Spotted kebbit	world-4-7
+5098	2382	3584	0	0	Spotted kebbit	world-4-7
+5098	2384	3586	0	0	Spotted kebbit	world-4-7
+5098	2391	3592	0	0	Spotted kebbit	world-4-7
+1387	2511	3871	0	5	Thora	world-4-7
+1382	2502	3852	0	5	Thorhild	world-4-7
+4549	2223	3794	1	0	Tommy 2-times	world-4-7
+1388	2511	3854	0	5	Valgerd	world-4-7
+4548	2199	3808	0	5	Wilson	world-4-7
+32312	2281	3692	0	0	Wizard Rosalina	world-4-7
+# NPCSPAWNS3 apeatoll-pirates: the two level-26 Pirates of Pirates' Cove (Pirate page LocLine; the infobox omits ids 182/183).
+182	2194	3806	0	5	Pirate	world-4-7
+183	2205	3814	0	5	Pirate	world-4-7

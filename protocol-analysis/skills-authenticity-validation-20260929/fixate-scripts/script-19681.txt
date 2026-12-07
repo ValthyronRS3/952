@@ -1,0 +1,44 @@
+SCRIPT 19681 SWITCHES []
+0 035e iload        0
+1 0511 push         (0, 5418)
+2 0540              0
+3 0592 istore       1
+4 0511 push         (0, -1)
+5 0592 istore       2
+6 0511 push         (0, 0)
+7 0592 istore       3
+8 0511 push         (0, 0)
+9 0592 istore       4
+10 035e iload        1
+11 0511 push         (0, -1)
+12 0412 branch_ne    1
+13 0713 branch       25
+14 035e iload        1
+15 0511 push         (0, 1048576)
+16 072a              0
+17 0592 istore       3
+18 035e iload        4
+19 035e iload        3
+20 03f2              1
+21 0713 branch       17
+22 035e iload        1
+23 0511 push         (0, 1048579)
+24 035e iload        4
+25 07a3              0
+26 0592 istore       2
+27 035e iload        2
+28 0895 gosub        6488
+29 0511 push         (0, 1)
+30 0647 branch_eq    1
+31 0713 branch       2
+32 035e iload        2
+33 0495 return       0
+34 035e iload        4
+35 0511 push         (0, 1)
+36 001d add          0
+37 0592 istore       4
+38 0713 branch       -21
+39 0511 push         (0, -1)
+40 0495 return       0
+41 0511 push         (0, -1)
+42 0495 return       0

@@ -1,0 +1,193 @@
+0000 035e iload        0
+0001 0592 istore       12
+0002 035e iload        2
+0003 0592 istore       13
+0004 035e iload        1
+0005 0592 istore       14
+0006 035e iload        3
+0007 0592 istore       15
+0008 0511 push         (0, 0)
+0009 0592 istore       16
+0010 0511 push         (0, 0)
+0011 0592 istore       17
+0012 035e iload        4
+0013 0511 push         (0, 1)
+0014 0647 branch_eq    1
+0015 0713 branch       60
+0016 035e iload        5
+0017 0511 push         (0, 0)
+0018 0647 branch_eq    1
+0019 0713 branch       7
+0020 035e iload        2
+0021 0511 push         (0, 16)
+0022 0511 push         (0, 2)
+0023 051e multiply     0
+0024 0730              0
+0025 0592 istore       13
+0026 0713 branch       48
+0027 035e iload        8
+0028 0511 push         (0, -1)
+0029 0412 branch_ne    1
+0030 0713 branch       44
+0031 035e iload        2
+0032 0511 push         (0, 16)
+0033 0511 push         (0, 2)
+0034 051e multiply     0
+0035 0730              0
+0036 0592 istore       13
+0037 035e iload        10
+0038 035e iload        0
+0039 035e iload        13
+0040 0511 push         (0, 2)
+0041 0585 divide       0
+0042 001d add          0
+0043 0730              0
+0044 0592 istore       16
+0045 035e iload        10
+0046 035e iload        0
+0047 035e iload        2
+0048 001d add          0
+0049 035e iload        8
+0050 0730              0
+0051 035e iload        2
+0052 0511 push         (0, 2)
+0053 0585 divide       0
+0054 001d add          0
+0055 0730              0
+0056 0592 istore       17
+0057 035e iload        16
+0058 0511 push         (0, 0)
+0059 035e iload        16
+0060 0730              0
+0061 01f9 max          0
+0062 035e iload        17
+0063 0511 push         (0, 0)
+0064 035e iload        17
+0065 0730              0
+0066 01f9 max          0
+0067 00ab              1
+0068 0713 branch       6
+0069 035e iload        0
+0070 035e iload        2
+0071 001d add          0
+0072 035e iload        8
+0073 0730              0
+0074 0592 istore       12
+0075 0713 branch       21
+0076 035e iload        2
+0077 0511 push         (0, 16)
+0078 0511 push         (0, 2)
+0079 051e multiply     0
+0080 0730              0
+0081 0592 istore       13
+0082 035e iload        5
+0083 0511 push         (0, 1)
+0084 0647 branch_eq    1
+0085 0713 branch       7
+0086 035e iload        0
+0087 0511 push         (0, 16)
+0088 0511 push         (0, 2)
+0089 051e multiply     0
+0090 001d add          0
+0091 0592 istore       12
+0092 0713 branch       4
+0093 035e iload        0
+0094 0511 push         (0, 16)
+0095 001d add          0
+0096 0592 istore       12
+0097 035e iload        6
+0098 0511 push         (0, 1)
+0099 0647 branch_eq    1
+0100 0713 branch       60
+0101 035e iload        7
+0102 0511 push         (0, 0)
+0103 0647 branch_eq    1
+0104 0713 branch       7
+0105 035e iload        3
+0106 0511 push         (0, 16)
+0107 0511 push         (0, 2)
+0108 051e multiply     0
+0109 0730              0
+0110 0592 istore       15
+0111 0713 branch       48
+0112 035e iload        9
+0113 0511 push         (0, -1)
+0114 0412 branch_ne    1
+0115 0713 branch       44
+0116 035e iload        3
+0117 0511 push         (0, 16)
+0118 0511 push         (0, 2)
+0119 051e multiply     0
+0120 0730              0
+0121 0592 istore       15
+0122 035e iload        11
+0123 035e iload        1
+0124 035e iload        15
+0125 0511 push         (0, 2)
+0126 0585 divide       0
+0127 001d add          0
+0128 0730              0
+0129 0592 istore       16
+0130 035e iload        11
+0131 035e iload        1
+0132 035e iload        3
+0133 001d add          0
+0134 035e iload        9
+0135 0730              0
+0136 035e iload        3
+0137 0511 push         (0, 2)
+0138 0585 divide       0
+0139 001d add          0
+0140 0730              0
+0141 0592 istore       17
+0142 035e iload        16
+0143 0511 push         (0, 0)
+0144 035e iload        16
+0145 0730              0
+0146 01f9 max          0
+0147 035e iload        17
+0148 0511 push         (0, 0)
+0149 035e iload        17
+0150 0730              0
+0151 01f9 max          0
+0152 00ab              1
+0153 0713 branch       6
+0154 035e iload        1
+0155 035e iload        3
+0156 001d add          0
+0157 035e iload        9
+0158 0730              0
+0159 0592 istore       14
+0160 0713 branch       21
+0161 035e iload        3
+0162 0511 push         (0, 16)
+0163 0511 push         (0, 2)
+0164 051e multiply     0
+0165 0730              0
+0166 0592 istore       15
+0167 035e iload        7
+0168 0511 push         (0, 1)
+0169 0647 branch_eq    1
+0170 0713 branch       7
+0171 035e iload        1
+0172 0511 push         (0, 16)
+0173 0511 push         (0, 2)
+0174 051e multiply     0
+0175 001d add          0
+0176 0592 istore       14
+0177 0713 branch       4
+0178 035e iload        1
+0179 0511 push         (0, 16)
+0180 001d add          0
+0181 0592 istore       14
+0182 035e iload        12
+0183 035e iload        14
+0184 035e iload        13
+0185 035e iload        15
+0186 0495 return       0
+0187 0511 push         (0, 0)
+0188 0511 push         (0, 0)
+0189 0511 push         (0, 0)
+0190 0511 push         (0, 0)
+0191 0495 return       0
+SWITCHES []

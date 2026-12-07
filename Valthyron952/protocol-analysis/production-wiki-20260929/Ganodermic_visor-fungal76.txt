@@ -1,0 +1,122 @@
+{{Infobox Item
+|version1 = new
+|version2 = used
+|version3 = broken
+|name1 = Ganodermic visor
+|name2 = Ganodermic visor (degraded)
+|name3 = Ganodermic visor (degraded)
+|image1 = [[File:Ganodermic visor.png]]
+|image2 = [[File:Ganodermic visor (degraded).png]]
+|image3 = [[File:Ganodermic visor (degraded) (broken).png]]
+|release = [[28 November]] [[2011]]
+|update = Polypore Dungeon
+|members = Yes
+|quest = No
+|tradeable = No
+|tradeable1 = Yes
+|stacksinbank = No
+|stacksinbank1 = 
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|disassembly = Yes
+|options = Wear, Check, Clean
+|options_equipped = Check	
+|value1 = 200000
+|value2 = 100000
+|value3 = 100
+|destroy = Drop
+|kept = reclaimable
+|ikod = {{GEP|Ganodermic visor}}
+|exchange1 = gemw
+|examine = A visor encrusted with ganodermic flakes.
+|weight = 0.4
+|id1 = 22482
+|id2 = 22484
+|id3 = 22485
+}}
+{{Synced switch
+|version1 = [[File:Ganodermic visor detail.png|left|100px]]
+|version2 = [[File:Ganodermic visor (degraded) detail.png|left|100px]]
+|version3 = [[File:Ganodermic visor (degraded) (broken) detail.png|left|100px]]
+}}
+{{Synced switch
+|version1 = 
+[[File:Ganodermic visor (male) chathead.png|left|100px]]
+[[File:Ganodermic visor (female) chathead.png|left|100px]]
+|version2 = 
+[[File:Ganodermic visor (male, degraded) chathead.png|left|100px]]
+[[File:Ganodermic visor (female, degraded) chathead.png|left|100px]]
+}}
+A '''ganodermic visor''' is degrading high-level magic head armour that requires level 75 [[Defence]] to wear. It is part of the [[ganodermic armour]] set. It can be made at level 75 [[Crafting]] by sewing 500 [[ganodermic flake]]s onto a [[mycelium visor web]], granting 100 Crafting experience. Creation (and repair) can be [[Assist System|assisted]].
+
+The ganodermic visor degrades over [[Equipment degradation|30,000 charges of combat]], and will revert into a mycelium visor web when fully degraded. A partially degraded visor can be repaired using ganodermic flakes - 5 per 1% - which also requires 75 Crafting and some thread, granting a scaled amount of Crafting experience. If it fully degrades, it will need to be re-created from the visor web.
+
+The visor can be cleaned at any point to return the mycelium visor web, and half of the remaining charges in ganodermic flakes, rounded up - e.g. an 80% charged visor will return {{#expr:ceil(500*0.8*0.5)}} flakes. Additionally, [[alchemy]] performed on the visor returns a scaling amount of coins based on the remaining charges.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = {{sc|defence|75}}
+|class = magic
+|slot = head
+|tier = 75
+|type = tank
+|degrades = 30000
+|armour = 338.8
+|life = 750
+|image = Ganodermic armour equipped (male).png
+|altimage = Ganodermic armour equipped (female).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = yes
+|ticks = 5
+|skill1 = Crafting
+|skill1lvl = 75
+|skill1boostable = 
+|skill1exp = 100
+|mat1 = Mycelium visor web
+|mat2 = Ganodermic flake
+|mat2qty = 500
+|mat3 = Thread
+|output1 = Ganodermic visor
+}}
+
+==Usage cost==
+{{Usage Cost Combat Charge
+|charges = 30000
+|method1desc = [[Needle]] and [[thread]]
+|method1item1 = Ganodermic flake
+|method1qty1 = 500
+}}
+
+==Disassembly==
+{{Disassembly
+|level = 75
+|category = magic helm
+|special = fungal[4]
+|alwaysgivesaspecialmaterial = yes
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=110 Crafting Launches Today! - This Week In RuneScape|date=16 June 2025}}
+** Crafting level of fungal/grifolic/ganodermic visor/leggings/poncho now match their Defence level.
+*** This item's Crafting requirement was lowered from 86 to 75.
+
+* {{UL|type=patch|update=November PostJam Patch Week - This Week In RuneScape|date=25 November 2024}}
+** Given a 750 [[life points]] bonus.
+
+* {{UL|type=ninja|update=Patch Notes (17 December 2013)|date=17 December 2013}}
+** Armours no longer degrades from players taking damage from the desert heat or bugs in dark areas.
+
+* {{UL|type=update|update=Polypore Dungeon|date=28 November 2011}}
+** Added to game.
+}}
+
+{{Mage hats}}
+{{Polypore equipment}}
+[[Category:Polypore Dungeon]]
+[[pt:Visor ganodérmico]]

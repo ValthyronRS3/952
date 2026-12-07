@@ -1,0 +1,111 @@
+{{Infobox Item
+|version1 = new
+|version2 = used
+|version3 = broken
+|name1 = Fungal leggings
+|name2 = Fungal leggings (degraded)
+|name3 = Fungal leggings (degraded)
+|image1 = [[File:Fungal leggings.png]]
+|image2 = [[File:Fungal leggings (degraded).png]]
+|image3 = [[File:Fungal leggings (degraded) (broken).png]]
+|release = [[28 November]] [[2011]]
+|update = Polypore Dungeon
+|members = Yes
+|quest = No
+|tradeable = No
+|tradeable1 = Yes
+|stacksinbank = No
+|stacksinbank1 = 
+|equipable = Yes
+|disassembly = Yes
+|stackable = No
+|noteable1 = Yes
+|options = Wear, Check, Clean
+|options_equipped = Check	
+|value1 = 2500
+|value2 = 1500
+|value3 = 100
+|destroy = Drop
+|kept = reclaimable
+|ikod = {{GEP|Fungal leggings}}
+|exchange1 = gemw
+|examine = Leggings encrusted with fungal flakes.
+|weight = 1.8
+|id1 = 22462
+|id2 = 22464
+|id3 = 22465
+}}
+{{Synced switch
+|version1 = [[File:Fungal leggings detail.png|left|100px]]
+|version2 = [[File:Fungal leggings (degraded) detail.png|left|100px]]
+|version3 = [[File:Fungal leggings (degraded) (broken) detail.png|left|100px]]
+}}
+'''Fungal leggings''' are degrading low-level magic leg armour that require 25 [[Defence]] to wear. They are part of the [[fungal armour]] set. They can be made at level 25 [[Crafting]] by sewing 1,000 [[fungal flake]]s onto a [[mycelium leggings web]], granting 50 Crafting experience. Creation (and repair) can be [[Assist System|assisted]].
+
+The fungal leggings degrade over [[Equipment degradation|30,000 charges of combat]], and will revert into a mycelium leggings web when fully degraded. Partially degraded leggings can be repaired using fungal flakes - 10 per 1% - which also requires 25 Crafting and some thread, granting a scaled amount of Crafting experience. If they fully degrade, they will need to be re-created from the leggings web.
+
+The leggings can be cleaned at any point to return the mycelium leggings web, and half of the remaining charges in fungal flakes, rounded up - e.g. 80% charged leggings will return {{#expr:ceil(1000*0.8*0.5)}} flakes. Additionally, [[alchemy]] performed on the leggings returns a scaling amount of coins based on the remaining charges.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = {{sc|defence|25}}
+|class = magic
+|slot = legs
+|tier = 25
+|type = tank
+|degrades = 30000
+|armour = 83.8
+|life = 375
+|image = Fungal armour equipped (male).png
+|altimage = Fungal armour equipped (female).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = yes
+|skill1 = Crafting
+|skill1lvl = 25
+|skill1boostable = 
+|skill1exp = 50
+|mat1 = Mycelium leggings web
+|mat2 = Fungal flake
+|mat2qty = 1000
+|mat3 = Thread
+|output1 = Fungal leggings
+}}
+
+==Usage cost==
+{{Usage Cost Combat Charge
+|charges = 30000
+|method1desc = [[Needle]] and [[thread]]
+|method1item1 = Fungal flake
+|method1qty1 = 1000
+}}
+
+==Disassembly==
+{{Disassembly
+|level = 25
+|category = magic legs
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=110 Crafting Launches Today! - This Week In RuneScape|date=16 June 2025}}
+** Crafting level of fungal/grifolic/ganodermic visor/leggings/poncho now match their Defence level.
+*** This item's Crafting requirement was raised from 12 to 25.
+
+* {{UL|type=patch|update=November PostJam Patch Week - This Week In RuneScape|date=25 November 2024}}
+** Given a 375 [[life points]] bonus.
+
+* {{UL|type=ninja|update=Patch Notes (17 December 2013)|date=17 December 2013}}
+** Armours no longer degrades from players taking damage from the desert heat or bugs in dark areas.
+
+* {{UL|type=update|update=Polypore Dungeon|date=28 November 2011}}
+** Added to game.
+}}
+
+{{Polypore equipment}}
+
+{{Magic legs}}
+[[Category:Polypore Dungeon]]

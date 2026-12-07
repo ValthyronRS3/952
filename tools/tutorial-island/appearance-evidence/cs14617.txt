@@ -1,0 +1,19 @@
+0000 035e iload        0
+0001 0895 gosub        14618
+0002 0511 push         (0, 0)
+0003 0647 branch_eq    1
+0004 0713 branch       2
+0005 0511 push         (0, 0)
+0006 0495 return       0
+0007 0511 push         (0, 2898)
+0008 0895 gosub        14608
+0009 0511 push         (0, 0)
+0010 0647 branch_eq    1
+0011 0713 branch       2
+0012 0511 push         (0, 0)
+0013 0495 return       0
+0014 0511 push         (0, 1)
+0015 0495 return       0
+0016 0511 push         (0, -1)
+0017 0495 return       0
+SWITCHES []

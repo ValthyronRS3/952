@@ -1,0 +1,106 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Multi Infobox
+|text1 = Item
+|item1 = 
+{{Infobox Item
+|name = Divine banite rock
+|image = [[File:Divine banite rock.png]]
+|release = [[7 May]] [[2019]]
+|update = Patch Notes (7 May 2019)
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 16400
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to mine banite ore. Others may use your mining rock, and have a chance to give you additional ore in noted form when they do. Mining requires a minimum Mining level of 80.
+|weight = 0.5
+|leagueRegion = No
+|id = 47828
+}}
+|text2 = Scenery
+|item2 = 
+{{Infobox Scenery
+|name = Divine banite rock
+|image = [[File:Divine banite rock (scenery).png|x280px]]
+|release = [[7 January]] [[2019]]
+|update = Mining and Smithing Rework
+|members = Yes
+|quest = No
+|location = Varies
+|options = Mine, Examine
+|examine = A portable rock full of banite ore. Mining requires a minimum Mining level of 80.
+|map = No
+|id = 32449,112744
+}}
+}}
+[[File:Divine banite rock detail.png|left|100px]]
+The '''divine banite rock''' is an item that could be created at level 80 [[Divination]], using 160 [[brilliant energy]] and 25 [[banite ore]]. It can be placed, after which it can be mined by anyone with a [[Mining]] level of 80, producing banite ore. Boosts cannot be used to mine from these rocks. [[Tune Banite Ore]] cannot be used on it.
+
+If anyone other than the owner mines it, the owner can randomly be awarded noted banite ore. Divine banite rocks last for approximately 15 seconds after a player first interacts with it.
+
+==Mining info==
+{{Mining info
+|name = Divine banite rock
+|level = 80
+|xp = 
+|tool = [[Pickaxes|Pickaxe]]
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 80
+|skill1boostable = 
+|skill1exp = 45
+|mat1 = Brilliant energy
+|mat1img = Brilliant energy 100.png
+|mat1qty = 160
+|mat2 = Banite ore
+|mat2qty = 25
+|output1 = Divine banite rock
+|output1cost = No
+|bucket = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineMining|name=Banite ore|level=80|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Banite ore|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|category = divination
+|level = 80
+|calcvalue = {#expr:{{GEP|Brilliant energy|160}} + {{GEP|Banite ore|25}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=patch|update=Patch Notes (7 May 2019)|date=7 May 2019}}
+** New divine locations have been added for Mining up to Light & Dark Animica, as a result the level requirements have been readjusted for the current divine rocks in-game.
+** The ore Divine Locations have been graphically updated.
+
+* {{UL|type=hidden|update=Mining and Smithing Rework|date=7 January 2019}}
+** The scenery added to game cache with Mining and Smithing rework.
+}}
+
+{{Divine locations}}
+{{Mining}}

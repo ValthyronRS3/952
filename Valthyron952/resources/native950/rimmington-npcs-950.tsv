@@ -1,0 +1,59 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 7 of 36 rows are blocked.
+#
+# 36 source rows -> 36 placed rows over 27 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS falador-portsarim (29 Sep 2026): hand-edited against the current RS3 wiki; see
+# temp/npcspawns/status/falador-portsarim-report.md. - Waylan's soul (Song from the Depths quest
+# NPC; Waylan himself stays); + Seasinger Jemi 22945 (pre-Impressing the Locals); + 3 Melzar's Maze
+# skeletons (pins say 6092, infobox names 6093 for the unshielded version).
+14862	2953	3229	0	0	Alfred Stonemason	rimmington
+2684	2965	3216	1	5	Anja	rimmington
+367	2934	3210	0	0	Chemist	rimmington
+1860	2958	3192	0	0	Brian	rimmington
+338	2929	3220	0	0	Chancy	rimmington
+7830	2966	3194	0	0	Customs Sergeant	rimmington
+336	2929	3220	0	0	Da Vinci	rimmington
+2336	2940	3223	0	0	Taria	rimmington
+2683	2967	3215	1	5	Hengel	rimmington
+307	2968	3206	0	0	Hetty	rimmington
+180	2961	3248	0	5	Highwayman	rimmington
+340	2930	3218	0	0	Hops	rimmington
+708	2941	3236	0	5	Imp	rimmington
+26004	2956	3219	0	0	King slime	rimmington
+15469	2946	3207	0	0	Lucille	rimmington
+26799	2956	3207	0	0	Peter	rimmington
+18560	2954	3231	0	0	Plank maker	rimmington
+26806	2960	3199	0	0	Queen Slime	rimmington
+47	2923	3251	0	5	Rat	rimmington
+47	2939	3242	0	5	Rat	rimmington
+47	2932	3242	0	5	Rat	rimmington
+47	2934	3240	0	5	Rat	rimmington
+47	2923	3245	0	5	Rat	rimmington
+47	2924	3240	0	5	Rat	rimmington
+2682	2955	3193	0	5	Rat	rimmington
+2682	2956	3191	0	5	Rat	rimmington
+2682	2959	3191	0	5	Rat	rimmington
+2682	2960	3193	0	5	Rat	rimmington
+585	2945	3196	0	0	Rommik	rimmington
+531	2948	3219	0	0	Shop assistant	rimmington
+530	2947	3219	0	0	Shopkeeper	rimmington
+2796	2983	3196	0	0	Skippy	rimmington
+2336	2941	3257	0	0	Taria	rimmington
+7559	2939	3219	0	0	Tool leprechaun	rimmington
+15471	2946	3207	0	0	Waylan	rimmington
+22945	2956	3208	0	0	Seasinger Jemi	rimmington
+6093	2926	3255	2	5	Skeleton	rimmington
+6093	2929	3251	2	5	Skeleton	rimmington
+6093	2930	3254	2	5	Skeleton	rimmington

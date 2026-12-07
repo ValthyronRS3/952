@@ -1,0 +1,108 @@
+{{Otheruses|the spell|the Archaeology artefact|'Incite Fear' spell scroll}}
+{{Infobox Spell
+|image = [[File:Incite Fear icon.png]]
+|release = [[21 June]] [[2021]]
+|update = This Week In RuneScape: The City of Senntisten
+|name = Incite Fear
+|members = Yes
+|level = 98
+|rune1 = Water rune
+|rune1qty = 10
+|rune2 = Blood rune
+|rune2qty = 2
+|rune3 = Soul rune
+|spellbook = Ancient
+|type = Combat
+|autocast = Yes
+|element = Water
+|damage = 940.8
+|damage_scale = 100
+|exp = 0
+|cooldown = 4
+|description = An extremely powerful water spell. On ability cast, gain a stack of Glacial Embrace (max 5) for 20s. <br>- Each stack of Glacial Embrace reduces the adrenaline cost of Tsunami by 12% <br>- At 5 stacks, your ability casts trigger Frost Surge (12s cooldown). <br>- Frost Surge deals (10-50%) ability damage to the primary target and up to 8 adjacent enemies in a 5x5 area around your target. <br>Damage scales up to level 100.
+|unlock = Unlocked by completing the quest 'City of Senntisten'.
+|sort = 940
+|anim = Incite Fear.gif
+|animresize = 230
+|sfx = Incite Fear.ogg
+|id = 44950
+}}
+'''Incite Fear''' is a [[Combat spells|combat spell]] in the [[Ancient Magicks]] that requires a [[Magic]] level of 98 to cast. The base damage of this spell is 940 and scales up to 960 at level 100.
+
+When used with a [[Abilities#Magic|Magic ability]], it adds a stack of [[Glacial Embrace]]. Every stack of Glacial Embrace decreases the [[adrenaline]] cost of [[Tsunami]] by 12%. In addition, when the player reaches five stacks, the player will perform a Frost Surge, dealing 10–50% ability damage to the primary target and up to eight nearby enemies in a 5x5 area-of-effect around the primary target. There is a 12-second [[Frost Surge cooldown|cooldown]] between every usage of Frost Surge. After the cooldown, the player's next Magic ability that strikes a target will activate Frost Surge even if it splashes.
+
+If no ability is used with Incite Fear within 20 seconds, all stacks of Glacial Embrace will be lost.
+
+The quest [[City of Senntisten]] must be completed to unlock this spell.
+
+==Effect details==
+===Gaining stacks===
+* Runes for Incite Fear are consumed at the [[Magic#Runes|normal rate]] regardless of stack count or Frost Surge
+* Stacks will expire after {{ticks|34}} without using an ability with the Incite Fear spell
+** Using an ability with Incite Fear will refresh the timer, even at 5 stacks
+** Switching spells or combat styles will not clear stacks
+* Channelled abilities ([[Asphyxiate]], [[Smoke Tendrils]], [[Concentrated Blast]]) can apply multiple stacks
+* Multi-hit abilities (e.g. [[Wild Magic]]), will only apply one stack
+* Damage over time abilities (e.g. [[Combust]], [[Corruption Blast]]) will only apply one stack
+* Multi-target abilities (e.g. [[Chain]], [[Dragon Breath]], [[Tsunami]]) will only apply one stack even if they hit multiple targets
+* Secondary targets hit by an ability following [[Greater Chain]] will not provide any additional stacks
+* Lightning surges from the [[Fractured Staff of Armadyl]]'s special attack, Instability, do not generate stacks
+
+===Tsunami===
+* Both the adrenaline cost and requirement of Tsunami are reduced by 12% per Glacial Embrace stack (down to 40% at 5 stacks)
+* Adrenaline-saving effects like the [[ring of vigour]] and [[Conservation of Energy]] relic power will reduce the cost further (but not the requirement)
+* Incite Fear does not need to be the active spell to benefit from the adrenaline cost and requirement reduction
+* Tsunami's cooldown is unaffected
+* Using Tsunami does not consume Glacial Embrace stacks
+
+===Frost Surge interactions===
+[[File:Frost Surge.gif|thumb|Frost Surge activating]]
+* Incite Fear needs to be the selected spell to activate its Frost Surge passive, and only activates when using Magic.
+* Enemies in a 5x5 area of the primary target hit by Frost Surge become aggressive towards the player, except for when the enemies are already in combat with another player.
+* [[Critical hit]]s from the Frost Surge passive stack with Tsunami's critical hit buff.
+* If the player activates a magic ability followed by switching targets in the same game tick, Frost surge activates on the new target and not the target that was hit.
+* Frost Surge benefits from damage bonuses like [[Sunshine]]
+* Frost Surge activating will not consume Glacial Embrace stacks.
+* Frost Surge accounts for [[hit chance]], so being under 100% hit chance will lower Frost Surge's damage, like a normal ability
+
+==Cost==
+{{Spell cost table
+|Rune1 = Water
+|Rune1num = 10
+|Rune2 = Blood
+|Rune2num = 2
+|Rune3 = Soul
+|Rune3num = 1
+}}
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Back To Our Square Roots|date=27 April 2026}}
+** The size of the Incite Fear VFX has been reduced to be less obtrusive and the SFX has been updated to match.
+
+* {{UL|type=hidden|update=Weapon Improvements & Necromancy Soundtrack - This Week In RuneScape|date=27 May 2025}}
+** Exsanguinate now correctly scales from T98 to T100 damage (was T99).
+
+* {{UL|type=patch|update=January Patch Week - This Week In RuneScape|date=20 January 2025}}
+** Fixed an issue where the [[greater runic staff]] could not be charged with the Exsanguinate spell and would instead be charged with the Incite Fear spell.
+
+* {{UL|type=ninja|update=This Week In RuneScape: Ninja Strike 23|date=28 June 2021}}
+** Incite Fear and Exsanguinate stacks are no longer lost when transitioning between some boss phases.
+** Removed some unintended combat messaging from the spell Incite Fear.
+
+* {{UL|type=update|update=This Week In RuneScape: The City of Senntisten|date=21 June 2021}}
+** Added to game.
+}}
+
+==Trivia==
+* The [[ring of vigour]]'s 10% adrenaline saving effect after using an ultimate ability is applied prior to Incite Fear's adrenaline reduction on Tsunami. This means at five stacks of Glacial Embrace, Tsunami will require 40% adrenaline, and consume 30% adrenaline. This effect stacks with the [[Conservation of Energy]] relic power, causing the minimum amount of adrenaline consumed from Tsunami being 20% adrenaline.
+
+{{Ancient Magicks}}
+{{Combat spells}}
+{{City of Senntisten}}
+[[Category:Senntisten spells]]
+
+[[pt:Incitar Medo]]

@@ -1,0 +1,104 @@
+{{Dialogue|scenery}}
+
+==Convert memories==
+===Without memories===
+* {{RSFont|To use a crater, you will need some memories. These can be gathered from nearby wisps.}}
+* {{tact|popup}}
+** {{popup|To use a crater, you will<br>need some memories.<br>These can be gathered from<br>nearby wisps.}}
+
+===With memories===
+* {{Tact|The player deposits memories into the rift.}}
+* {{Tact|(The following is shown at 75, 150, and 225 memories converted for Guthixian Cache:)}}
+** {{RSFont|A sound comes from the Energy Rift. Progress to rift opening: [number]/800}}
+** {{Tact|continue}}
+* {{Tact|(The following is shown at 800 memories converted for Guthixian Cache:)}}
+** {{Qact|The energy rift chances to allow entering a cache.}}
+** {{RSFont|The nearby Energy Rift suddenly opens.|colour=#00FF00}}
+** {{Tact|pop-up}}
+*** {{Pop-up|The nearby Energy Rift suddenly opens.|colour=#00FF00}}
+*** {{Tact|continue}}
+* {{Tcond|If the player has configured the rift to convert memories into energy:}}
+** {{RSFont|You convert the memory into energy.}}
+** {{tact|removes=[[memory|memories]] and possibly [[divine energy]]}} {{tact|receives=divination experience and [[divine energy]]}}
+* {{Tcond|If the player has configured the rift to convert memories into experience:}}
+** {{RSFont|You convert the memory into experience.}}
+** {{tact|removes=[[memory|memories]]}} {{tact|receives=divination experience}}
+* {{Tcond|If the player has configured the rift to convert memories and energy into enhanced experience:}}
+** {{RSFont|You convert the memory and energy into an enhanced amount of experience.}}
+** {{tact|removes=[[memory|memories]] and [[divine energy]]}} {{tact|receives=divination experience}}
+
+====If Guthix cache boosts are active and apply to the remainder of the inventory====
+* {{Tact|(For all options except enhanced experience, the player receives two chat messages containing the number of enhanced memories and the number of normal memories)}}
+* {{tact|The player lifts their arms and deposits all of their remaining memories into the rift.}}
+* {{Tcond|If the player has configured the rift to convert memories into energy:}}
+** {{RSFont|You convert [number of enriched memories] memories into energy.}}
+** {{RSFont|You convert [number of normal memories] memories into energy.}}
+** {{tact|removes=[[memory|memories]] and possibly [[divine energy]]}} {{tact|receives=divination experience and [[divine energy]]}}
+* {{Tcond|If the player has configured the rift to convert memories into experience:}}
+** {{RSFont|You convert [number of enriched memories] memories into experience.}}
+** {{RSFont|You convert [number of normal memories] memories into experience.}}
+** {{tact|removes=[[memory|memories]]}} {{tact|receives=divination experience}}
+* {{Tcond|If the player has configured the rift to convert memories and energy into enhanced experience:}}
+** {{RSFont|You convert [number of both memory types] memories and some energy into an enhanced amount of experience.}}
+** {{tact|removes=all [[memory|memories]] and a large chunk of [[divine energy]]}} {{tact|receives=divination experience}}
+
+==Configure==
+* {{tact|(An interface titled 'MEMORY CONVERSION' opens with three nameless buttons:)}}
+** {{topt|Button 1}}
+*** {{RSFont|You will now convert memories into energy.|colour=#0f0}} <!-- filtered -->
+*** {{tact|popup}}
+**** {{popup|You will now convert<br>memories into energy.|colour=#0f0}}
+** {{topt|Button 2}}
+*** {{RSFont|You will now convert memories into XP, and keep energy.|colour=#0f0}} <!-- filtered -->
+*** {{tact|popup}}
+**** {{popup|You will now convert<br>memories into XP, and keep<br>energy.|colour=#0f0}}
+** {{topt|Button 3}}
+*** {{RSFont|You will now convert memories and energy into XP.|colour=#0f0}} <!-- filtered -->
+*** {{tact|popup}}
+**** {{popup|You will now convert<br>memories and energy into<br>XP.|colour=#0f0}}
+
+==Empower==
+===Without chronicle fragments===
+* {{RSFont|To empower a crater, you will need some chronicles. These can be captured while gathering from nearby wisps.}}
+* {{tact|popup}}
+** {{popup|To empower a crater, you<br>will need some chronicles.<br>These can be captured<br>while gathering from nearby<br>wisps.}}
+===With chronicle fragments===
+* {{tcond|Before turning off this confirmation:}}
+** {{tselect|Empower the crater with chronicles?}}
+*** {{topt|Yes.}}
+**** {{tact|continue}}
+*** {{topt|No.}}
+**** {{tact|end}}
+*** {{topt|Yes, and don't ask again.}}
+**** {{tact|continue}}
+* {{tact|removes=all [[chronicle fragment]]s}} {{tact|receives=divination experience}} <!-- also possibly elder chronicles for the rift in freneskae; might be a message trying to use elder ones on other rifts -->
+
+==Check power==
+* {{tbox|Progress to Memory Power: [number]%}}
+
+==Progress==
+* {{tcond|Pale wisp colony:}}
+** {{RSFont|Nothing interesting happens.}}
+
+* {{tcond|Before level 35 Divination:}}
+** '''Player:''' I wonder what would happen if I jumped in there? I should get more experience with Divination before I do that!
+** {{tbox|You unlock access to the Guthixian Cache at level 35 Divination.}}
+
+* {{tcond|With at least level 35 Divination:}}
+** {{RSFont|You need to deposit more memories before you're able to enter the rift.<br>Progress: [number] / 800.}}
+** {{Tact|pop-up}}
+*** {{Pop-up|You need to deposit more memories before you're able to enter the rift.<br>Progress: [number] / 800.}}
+
+==Enter cache (only if cache is active)==
+===While eligible for boost===
+* {{Qact|The player jumps into the cache.}}
+===While ineligible for boost===
+* You will receive XP for this activity. However, this cache will NOT award any boosts on completion. The next cache to award boosts will start in [1 hour [number] minutes/[number] minutes].
+* {{Tselect|Do you want to continue?}}
+** {{Topt|Yes.}}
+*** {{Tcond|If the cache was previously entered:}}
+**** You have already entered this cache once today. You will need to wait until a new cache opens in 1 hour.
+*** {{Tcond|If the cache hasn't been previously entered:}}
+**** {{Qact|The player jumps into the cache.}}
+** {{Topt|No.}}
+*** {{Tact|end}}

@@ -1,0 +1,30 @@
+SCRIPT 12165 SWITCHES [{2: 1, 1: 4, 3: 7}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       24
+3 0511 push         (2, 'Bag of Materials<br>A bag of materials gained from disassembly.')
+4 0495 return       0
+5 0713 branch       21
+6 0511 push         (2, "Inventor's Tools<br>A set of tools used to disassemble objects.")
+7 0495 return       0
+8 0713 branch       18
+9 0511 push         (2, 'Charge Pack<br>A pack containing stored divine energy.<br>Current charge: ')
+10 01ca getvar       1531904
+11 0511 push         (0, 0)
+12 0895 gosub        12069
+13 0511 push         (2, '<br>Max charge: ')
+14 0895 gosub        12067
+15 0511 push         (0, 0)
+16 0895 gosub        12069
+17 0511 push         (2, '<br>Combat drain rate: ')
+18 01ca getvar       1533696
+19 0511 push         (0, 6)
+20 0511 push         (0, 10)
+21 059d scale        0
+22 0511 push         (0, 2)
+23 0895 gosub        12069
+24 0511 push         (2, '/s')
+25 0267              7
+26 0495 return       0
+27 0511 push         (2, '')
+28 0495 return       0

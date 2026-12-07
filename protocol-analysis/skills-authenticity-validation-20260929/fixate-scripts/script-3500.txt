@@ -1,0 +1,153 @@
+SCRIPT 3500 SWITCHES []
+0 035e iload        2
+1 035e iload        0
+2 0730              0
+3 0592 istore       4
+4 035e iload        3
+5 035e iload        1
+6 0730              0
+7 0592 istore       5
+8 035e iload        5
+9 0511 push         (0, 0)
+10 00ab              1
+11 0713 branch       56
+12 035e iload        4
+13 0511 push         (0, 0)
+14 00ab              1
+15 0713 branch       19
+16 035e iload        5
+17 035e iload        4
+18 00ab              1
+19 0713 branch       7
+20 0511 push         (0, 8192)
+21 035e iload        4
+22 051e multiply     0
+23 035e iload        5
+24 0585 divide       0
+25 0495 return       0
+26 0713 branch       8
+27 0511 push         (0, 16384)
+28 0511 push         (0, 8192)
+29 035e iload        5
+30 051e multiply     0
+31 035e iload        4
+32 0585 divide       0
+33 0730              0
+34 0495 return       0
+35 035e iload        4
+36 0511 push         (0, 0)
+37 03f2              1
+38 0713 branch       27
+39 0511 push         (0, 0)
+40 035e iload        4
+41 0730              0
+42 035e iload        5
+43 00ab              1
+44 0713 branch       11
+45 0511 push         (0, 16384)
+46 0511 push         (0, 3)
+47 051e multiply     0
+48 0511 push         (0, 8192)
+49 035e iload        5
+50 051e multiply     0
+51 035e iload        4
+52 0585 divide       0
+53 0730              0
+54 0495 return       0
+55 0713 branch       10
+56 0511 push         (0, 16384)
+57 0511 push         (0, 4)
+58 051e multiply     0
+59 0511 push         (0, 8192)
+60 035e iload        4
+61 051e multiply     0
+62 035e iload        5
+63 0585 divide       0
+64 001d add          0
+65 0495 return       0
+66 0511 push         (0, 0)
+67 0495 return       0
+68 035e iload        5
+69 0511 push         (0, 0)
+70 03f2              1
+71 0713 branch       62
+72 035e iload        4
+73 0511 push         (0, 0)
+74 00ab              1
+75 0713 branch       25
+76 035e iload        4
+77 0511 push         (0, 0)
+78 035e iload        5
+79 0730              0
+80 00ab              1
+81 0713 branch       9
+82 0511 push         (0, 16384)
+83 0511 push         (0, 8192)
+84 035e iload        5
+85 051e multiply     0
+86 035e iload        4
+87 0585 divide       0
+88 0730              0
+89 0495 return       0
+90 0713 branch       10
+91 0511 push         (0, 16384)
+92 0511 push         (0, 2)
+93 051e multiply     0
+94 0511 push         (0, 8192)
+95 035e iload        4
+96 051e multiply     0
+97 035e iload        5
+98 0585 divide       0
+99 001d add          0
+100 0495 return       0
+101 035e iload        4
+102 0511 push         (0, 0)
+103 03f2              1
+104 0713 branch       25
+105 035e iload        5
+106 035e iload        4
+107 03f2              1
+108 0713 branch       11
+109 0511 push         (0, 16384)
+110 0511 push         (0, 2)
+111 051e multiply     0
+112 0511 push         (0, 8192)
+113 035e iload        4
+114 051e multiply     0
+115 035e iload        5
+116 0585 divide       0
+117 001d add          0
+118 0495 return       0
+119 0713 branch       10
+120 0511 push         (0, 16384)
+121 0511 push         (0, 3)
+122 051e multiply     0
+123 0511 push         (0, 8192)
+124 035e iload        5
+125 051e multiply     0
+126 035e iload        4
+127 0585 divide       0
+128 0730              0
+129 0495 return       0
+130 0511 push         (0, 16384)
+131 0511 push         (0, 2)
+132 051e multiply     0
+133 0495 return       0
+134 035e iload        4
+135 0511 push         (0, 0)
+136 00ab              1
+137 0713 branch       2
+138 0511 push         (0, 16384)
+139 0495 return       0
+140 035e iload        4
+141 0511 push         (0, 0)
+142 03f2              1
+143 0713 branch       4
+144 0511 push         (0, 16384)
+145 0511 push         (0, 3)
+146 051e multiply     0
+147 0495 return       0
+148 0511 push         (0, -1)
+149 0495 return       0
+150 0511 push         (0, 0)
+151 0495 return       0

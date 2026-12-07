@@ -1,0 +1,26 @@
+{{Dialogue|item}}
+
+==Tooltip==
+===New===
+{{Item Tooltip|
+<poem>
+{{Colour|#EBE0BC|Chance of creating a higher dose of potion when brewing potions.}}
+{{Colour|#EBE0BC|Charges remaining: 5/5}}
+</poem>
+}}
+
+===Used===
+{{Item Tooltip|
+<poem>
+{{Colour|#EBE0BC|Chance of creating a higher dose of potion when brewing potions.}}
+{{Colour|#EBE0BC|Charges remaining: [number]/5}}
+</poem>
+}}
+
+==Effect triggering==
+===With at least 2 charges remaining===
+* {{RSFont|Your Botanist's amulet has [1-4] charge[s] remaining.}}  <!-- filtered -->
+===With 1 charge remaining===
+* {{RSFont|Your Botanist's amulet crumbles to dust.|colour=#f00}}
+* {{tact|popup}}
+** {{popup|Your Botanist's amulet<br>crumbles to dust.|warning=yes|colour=#f00}}

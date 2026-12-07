@@ -1,0 +1,209 @@
+# Fourth-pass Fishing spawn table for revision 950. Owned by the Fishing skill; do not edit from another skill.
+# Extra natural fishing-spot spawns for the sites the 910 data/npcs/spawns.json roster has no row for, so that every
+# level band from 1 to 99 has a reachable retail site. Nothing here removes or edits a spawns.json row.
+#
+# Each tile is a wiki location-table coordinate from the {{FishingSpotLocLine}} rows of the named page
+# (https://runescape.wiki/w/Fishing_spot); the NPC id for that site is the one the same page's Infobox NPC npcid
+# list attributes to it. Native950World only turns a row into an NPC after the usual gates: the id must be SHA-256
+# pinned here (fishing-fourthpass-950.properties), the live 950 definition must still carry the table's menu option,
+# and the region must actually be loaded by a player.
+#
+# npc	x	y	plane	site	wiki
+#
+# Crayfish: the retail level 1-20 method. Lumbridge already has rows in spawns.json; these are the
+# other two wiki sites. The wiki does not say which of 6267/7862/7863/14907 sits at which site.
+6267	2901	3469	0	Taverley	Fishing spot (crayfish)
+6267	2900	3467	0	Taverley	Fishing spot (crayfish)
+6267	2912	3463	0	Taverley	Fishing spot (crayfish)
+6267	2912	3461	0	Taverley	Fishing spot (crayfish)
+6267	2678	3595	0	West of Sinclair Mansion	Fishing spot (crayfish)
+6267	2687	3598	0	West of Sinclair Mansion	Fishing spot (crayfish)
+6267	2690	3598	0	West of Sinclair Mansion	Fishing spot (crayfish)
+6267	2692	3598	0	West of Sinclair Mansion	Fishing spot (crayfish)
+#
+# Catherby: the wiki attributes 320 net/bait, 321 cage/harpoon and 322 net/harpoon to these tiles.
+320	2836	3431	0	Catherby	Fishing spot (small fishing net, bait)
+320	2838	3431	0	Catherby	Fishing spot (small fishing net, bait)
+321	2844	3429	0	Catherby	Fishing spot (cage, harpoon)
+321	2853	3423	0	Catherby	Fishing spot (cage, harpoon)
+322	2846	3429	0	Catherby	Fishing spot (big fishing net, harpoon)
+322	2855	3423	0	Catherby	Fishing spot (big fishing net, harpoon)
+322	2859	3426	0	Catherby	Fishing spot (big fishing net, harpoon)
+#
+# Fishing Guild (retail requires Fishing 68; the guild door itself is not ported).
+312	2604	3426	0	Fishing Guild	Fishing spot (cage, harpoon)
+312	2605	3421	0	Fishing Guild	Fishing spot (cage, harpoon)
+312	2603	3419	0	Fishing Guild	Fishing spot (cage, harpoon)
+312	2602	3415	0	Fishing Guild	Fishing spot (cage, harpoon)
+312	2606	3416	0	Fishing Guild	Fishing spot (cage, harpoon)
+312	2612	3414	0	Fishing Guild	Fishing spot (cage, harpoon)
+312	2612	3411	0	Fishing Guild	Fishing spot (cage, harpoon)
+312	2607	3410	0	Fishing Guild	Fishing spot (cage, harpoon)
+313	2602	3426	0	Fishing Guild	Fishing spot (big fishing net, harpoon)
+313	2605	3425	0	Fishing Guild	Fishing spot (big fishing net, harpoon)
+313	2601	3422	0	Fishing Guild	Fishing spot (big fishing net, harpoon)
+313	2605	3420	0	Fishing Guild	Fishing spot (big fishing net, harpoon)
+313	2599	3419	0	Fishing Guild	Fishing spot (big fishing net, harpoon)
+313	2603	3417	0	Fishing Guild	Fishing spot (big fishing net, harpoon)
+313	2602	3412	0	Fishing Guild	Fishing spot (big fishing net, harpoon)
+313	2612	3412	0	Fishing Guild	Fishing spot (big fishing net, harpoon)
+#
+# Rellekka, Lumbridge Swamp, Barbarian Outpost, Fishing Platform, Al Kharid and Bandit Camp net/bait sites.
+1331	2633	3693	0	Rellekka	Fishing spot (small fishing net, bait)
+1331	2633	3690	0	Rellekka	Fishing spot (small fishing net, bait)
+1331	2633	3687	0	Rellekka	Fishing spot (small fishing net, bait)
+1332	2639	3699	0	Rellekka	Fishing spot (cage, harpoon)
+1332	2642	3699	0	Rellekka	Fishing spot (cage, harpoon)
+1332	2639	3695	0	Rellekka	Fishing spot (cage, harpoon)
+1332	2642	3695	0	Rellekka	Fishing spot (cage, harpoon)
+1333	2648	3711	0	Rellekka	Fishing spot (big fishing net, harpoon)
+1333	2642	3708	0	Rellekka	Fishing spot (big fishing net, harpoon)
+1333	2645	3708	0	Rellekka	Fishing spot (big fishing net, harpoon)
+1333	2648	3708	0	Rellekka	Fishing spot (big fishing net, harpoon)
+4908	3244	3150	0	Lumbridge Swamp	Fishing spot (small fishing net, bait)
+2724	2516	3575	0	Barbarian Outpost	Fishing spot (small fishing net, bait)
+2724	2511	3562	0	Barbarian Outpost	Fishing spot (small fishing net, bait)
+2724	2498	3547	0	Barbarian Outpost	Fishing spot (small fishing net, bait)
+316	2794	3283	0	Fishing Platform	Fishing spot (small fishing net, bait)
+316	2795	3279	0	Fishing Platform	Fishing spot (small fishing net, bait)
+316	2790	3273	0	Fishing Platform	Fishing spot (small fishing net, bait)
+#
+# Lure/bait sites with no roster row: north of Seers' Village, west of the Fishing Guild,
+# north of the Chaos Druid Tower, east of the Observatory, Shilo Village and the Elf Camp.
+315	2714	3533	0	North of Seers Village	Fishing spot (lure, bait)
+315	2714	3532	0	North of Seers Village	Fishing spot (lure, bait)
+315	2716	3530	0	North of Seers Village	Fishing spot (lure, bait)
+315	2718	3529	0	North of Seers Village	Fishing spot (lure, bait)
+310	2508	3421	0	West of the Fishing Guild	Fishing spot (lure, bait)
+310	2527	3412	0	West of the Fishing Guild	Fishing spot (lure, bait)
+310	2530	3412	0	West of the Fishing Guild	Fishing spot (lure, bait)
+310	2532	3411	0	West of the Fishing Guild	Fishing spot (lure, bait)
+310	2537	3406	0	West of the Fishing Guild	Fishing spot (lure, bait)
+310	2534	3403	0	West of the Fishing Guild	Fishing spot (lure, bait)
+311	2561	3374	0	North of the Chaos Druid Tower	Fishing spot (lure, bait)
+311	2566	3370	0	North of the Chaos Druid Tower	Fishing spot (lure, bait)
+927	2474	3153	0	East of the Observatory	Fishing spot (lure, bait)
+927	2468	3157	0	East of the Observatory	Fishing spot (lure, bait)
+927	2465	3156	0	East of the Observatory	Fishing spot (lure, bait)
+927	2461	3150	0	East of the Observatory	Fishing spot (lure, bait)
+927	2462	3145	0	East of the Observatory	Fishing spot (lure, bait)
+317	2855	2977	0	Shilo Village	Fishing spot (lure, bait)
+317	2855	2974	0	Shilo Village	Fishing spot (lure, bait)
+317	2856	2974	0	Shilo Village	Fishing spot (lure, bait)
+1189	2213	3232	0	Elf Camp	Fishing spot (lure, bait)
+1189	2210	3237	0	Elf Camp	Fishing spot (lure, bait)
+1189	2215	3248	0	Elf Camp	Fishing spot (lure, bait)
+1189	2225	3243	0	Elf Camp	Fishing spot (lure, bait)
+1190	2264	3258	0	East of the Elf Camp	Fishing spot (lure, bait)
+1190	2267	3253	0	East of the Elf Camp	Fishing spot (lure, bait)
+1190	2274	3248	0	East of the Elf Camp	Fishing spot (lure, bait)
+1190	2275	3240	0	East of the Elf Camp	Fishing spot (lure, bait)
+1190	2282	3248	0	East of the Elf Camp	Fishing spot (lure, bait)
+318	2842	3359	0	Entrana	Fishing spot (lure, bait)
+318	2849	3361	0	Entrana	Fishing spot (lure, bait)
+318	2840	3356	0	Entrana	Fishing spot (lure, bait)
+318	2845	3356	0	Entrana	Fishing spot (lure, bait)
+#
+# Remaining cage/harpoon and net/harpoon sites: Miscellania, Jatizso, Burgh de Rott, Ape Atoll, Elf Camp.
+1399	2571	3860	0	Miscellania	Fishing spot (cage, harpoon)
+1399	2577	3854	0	Miscellania	Fishing spot (cage, harpoon)
+1399	2576	3850	0	Miscellania	Fishing spot (cage, harpoon)
+1399	2582	3851	0	Miscellania	Fishing spot (cage, harpoon)
+5470	2419	3789	0	Jatizso	Fishing spot (cage, harpoon)
+5470	2401	3781	0	Jatizso	Fishing spot (cage, harpoon)
+5470	2414	3783	0	Jatizso	Fishing spot (cage, harpoon)
+5470	2414	3780	0	Jatizso	Fishing spot (cage, harpoon)
+5470	2424	3782	0	Jatizso	Fishing spot (cage, harpoon)
+5471	2403	3778	0	Jatizso	Fishing spot (big fishing net, harpoon)
+5471	2409	3780	0	Jatizso	Fishing spot (big fishing net, harpoon)
+5471	2409	3783	0	Jatizso	Fishing spot (big fishing net, harpoon)
+5471	2419	3783	0	Jatizso	Fishing spot (big fishing net, harpoon)
+5471	2422	3789	0	Jatizso	Fishing spot (big fishing net, harpoon)
+3574	3471	3199	0	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+3574	3474	3193	0	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+3574	3479	3189	0	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+3574	3484	3185	0	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+3574	3490	3183	0	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+3574	3494	3178	0	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+3575	3527	3169	0	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+3575	3531	3169	0	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+3575	3536	3177	0	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+3575	3540	3178	0	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+3575	3543	3180	0	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+1405	2780	2741	0	Ape Atoll	Fishing spot (big fishing net, harpoon)
+1405	2694	2706	0	Ape Atoll	Fishing spot (big fishing net, harpoon)
+20104	2186	3255	0	Elf Camp	Fishing spot (big fishing net, harpoon)
+#
+# Piscatoris (monkfish 62+, swordfish/tuna), Otto's Grotto (Barbarian Fishing) and Otto Godblessed himself.
+3848	2314	3703	0	Piscatoris Fishing Colony	Fishing spot (Piscatoris Fishing Colony)
+3848	2326	3700	0	Piscatoris Fishing Colony	Fishing spot (Piscatoris Fishing Colony)
+3848	2343	3702	0	Piscatoris Fishing Colony	Fishing spot (Piscatoris Fishing Colony)
+3848	2349	3702	0	Piscatoris Fishing Colony	Fishing spot (Piscatoris Fishing Colony)
+2722	2520	3518	0	Otto's Grotto	Fishing spot (Otto's Grotto)
+2722	2500	3512	0	Otto's Grotto	Fishing spot (Otto's Grotto)
+2722	2500	3506	0	Otto's Grotto	Fishing spot (Otto's Grotto)
+2722	2504	3497	0	Otto's Grotto	Fishing spot (Otto's Grotto)
+2722	2506	3493	0	Otto's Grotto	Fishing spot (Otto's Grotto)
+2725	2501	3487	0	Otto's Grotto	Otto Godblessed
+#
+# Menaphos bait spots (desert sole 52, catfish 60, beltfish 72). The wiki lists 24571-24574 for the three
+# districts without saying which id is where; one id per district, east/west port and the VIP skilling area.
+24571	3212	2625	0	East Menaphos Port district	Fishing spot (Menaphos)
+24571	3214	2625	0	East Menaphos Port district	Fishing spot (Menaphos)
+24572	3130	2661	0	West Menaphos Port district	Fishing spot (Menaphos)
+24572	3130	2658	0	West Menaphos Port district	Fishing spot (Menaphos)
+24573	3184	2752	0	Menaphos VIP skilling area	Fishing spot (Menaphos)
+24573	3184	2750	0	Menaphos VIP skilling area	Fishing spot (Menaphos)
+24573	3184	2748	0	Menaphos VIP skilling area	Fishing spot (Menaphos)
+#
+# Eels, frog spawn and lava eels.
+2067	3154	9544	0	Lumbridge Swamp Caves	Fishing spot (frog spawn, eels)
+2068	3243	9570	0	Lumbridge Swamp Caves	Fishing spot (frog spawn, eels)
+5748	2746	5230	0	Dorgesh-Kaan South Dungeon	Fishing spot (frog spawn, eels)
+5749	2694	5226	0	Dorgesh-Kaan South Dungeon	Fishing spot (frog spawn, eels)
+1236	3483	3449	0	East Mort Myre Swamp	Fishing spot (slimy eels)
+1236	3490	3444	0	East Mort Myre Swamp	Fishing spot (slimy eels)
+1236	3481	3437	0	East Mort Myre Swamp	Fishing spot (slimy eels)
+1236	3479	3434	0	East Mort Myre Swamp	Fishing spot (slimy eels)
+1236	3482	3430	0	East Mort Myre Swamp	Fishing spot (slimy eels)
+1237	3434	3417	0	West Mort Myre Swamp	Fishing spot (slimy eels)
+1237	3431	3415	0	West Mort Myre Swamp	Fishing spot (slimy eels)
+1237	3440	3410	0	West Mort Myre Swamp	Fishing spot (slimy eels)
+1237	3425	3410	0	West Mort Myre Swamp	Fishing spot (slimy eels)
+1237	3424	3409	0	West Mort Myre Swamp	Fishing spot (slimy eels)
+1237	3425	3407	0	West Mort Myre Swamp	Fishing spot (slimy eels)
+1238	3440	3280	0	West of Mort'ton	Fishing spot (slimy eels)
+1238	3439	3276	0	West of Mort'ton	Fishing spot (slimy eels)
+1238	3437	3272	0	West of Mort'ton	Fishing spot (slimy eels)
+1238	3440	3271	0	West of Mort'ton	Fishing spot (slimy eels)
+1238	3443	3272	0	West of Mort'ton	Fishing spot (slimy eels)
+1238	3445	3274	0	West of Mort'ton	Fishing spot (slimy eels)
+800	2889	9766	0	Taverley Dungeon	Fishing spot (lava eels)
+800	2890	9766	0	Taverley Dungeon	Fishing spot (lava eels)
+800	2891	9766	0	Taverley Dungeon	Fishing spot (lava eels)
+15020	3070	3839	0	Wilderness Lava Maze	Fishing spot (lava eels)
+#
+# Ashdale minnow (the level 1 rod method) and the Meiyerditch Dungeon cave/slimy eel spots.
+19298	2439	2697	0	Ashdale	Minnow (fishing spot)
+7636	3620	9732	0	Meiyerditch Dungeon	Fishing spot (Meiyerditch Dungeon)
+7636	3618	9736	0	Meiyerditch Dungeon	Fishing spot (Meiyerditch Dungeon)
+7636	3624	9736	0	Meiyerditch Dungeon	Fishing spot (Meiyerditch Dungeon)
+7636	3625	9738	0	Meiyerditch Dungeon	Fishing spot (Meiyerditch Dungeon)
+#
+# Karambwan spots (the wiki tiles; the roster already carries 1176 and 1177 on nearby squares).
+1176	2899	3119	0	North-east Karamja	Fishing spot (Karambwan)
+1177	2912	3119	0	North-east Karamja	Fishing spot (Karambwan)
+#
+# NPCSPAWNS3 anachronia (29 Sep 2026): the Anachronia sites the RS3 wiki lists and fishing-spots-950.tsv already
+# defines and pins (26458-26462), but that nothing spawned. Tiles are the wiki's Anachronia-frame coordinates moved
+# into this cache's frame (real = wiki + (1536,-1920)). The wiki gives two spirit-grove ids per spot type without
+# saying which stands where; the eastern pair takes the lower id, the western spot the higher.
+26458	5553	2329	0	Spirit grove	Fishing spot (cage, harpoon)
+26458	5552	2328	0	Spirit grove	Fishing spot (cage, harpoon)
+26459	5529	2345	0	Spirit grove	Fishing spot (cage, harpoon)
+26460	5638	2212	0	SE Anachronia	Fishing spot (cage, harpoon)
+26460	5658	2217	0	SE Anachronia	Fishing spot (cage, harpoon)
+26461	5556	2332	0	Spirit grove	Fishing spot (lure, bait)
+26462	5526	2342	0	Spirit grove	Fishing spot (lure, bait)
+# SKILLS15 fishing: Ghostly sole spot location table, x:1134,y:1726, plane 1 (City of Um).
+30285	1134	1726	1	City of Um	Ghostly sole spot

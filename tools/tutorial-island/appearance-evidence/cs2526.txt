@@ -1,0 +1,1636 @@
+0000 035e iload        0
+0001 051a switch       0
+0002 0713 branch       1574
+0003 0511 push         (2, 'Received a null struct')
+0004 0895 gosub        12478
+0005 0511 push         (0, 0)
+0006 0495 return       0
+0007 0713 branch       1569
+0008 0030 getvarbit    7459328
+0009 0495 return       0
+0010 0713 branch       1566
+0011 0030 getvarbit    7459584
+0012 0495 return       0
+0013 0713 branch       1563
+0014 0030 getvarbit    7459840
+0015 0495 return       0
+0016 0713 branch       1560
+0017 0030 getvarbit    7460096
+0018 0495 return       0
+0019 0713 branch       1557
+0020 0030 getvarbit    14109184
+0021 0495 return       0
+0022 0713 branch       1554
+0023 0030 getvarbit    5551104
+0024 0495 return       0
+0025 0713 branch       1551
+0026 0030 getvarbit    5847808
+0027 0495 return       0
+0028 0713 branch       1548
+0029 0030 getvarbit    928256
+0030 0495 return       0
+0031 0713 branch       1545
+0032 0030 getvarbit    5665536
+0033 0495 return       0
+0034 0713 branch       1542
+0035 0030 getvarbit    14611456
+0036 0030 getvarbit    14493952
+0037 01f9 max          0
+0038 0495 return       0
+0039 0713 branch       1537
+0040 0030 getvarbit    14494208
+0041 0495 return       0
+0042 0713 branch       1534
+0043 0030 getvarbit    8821248
+0044 0495 return       0
+0045 0713 branch       1531
+0046 0030 getvarbit    9891584
+0047 0495 return       0
+0048 0713 branch       1528
+0049 0030 getvarbit    9898496
+0050 0495 return       0
+0051 0713 branch       1525
+0052 0030 getvarbit    9909248
+0053 0495 return       0
+0054 0713 branch       1522
+0055 0030 getvarbit    13396224
+0056 0495 return       0
+0057 0713 branch       1519
+0058 0030 getvarbit    9909504
+0059 0495 return       0
+0060 0713 branch       1516
+0061 0030 getvarbit    9940736
+0062 0495 return       0
+0063 0713 branch       1513
+0064 0030 getvarbit    9940480
+0065 0495 return       0
+0066 0713 branch       1510
+0067 0030 getvarbit    10045952
+0068 0495 return       0
+0069 0713 branch       1507
+0070 0030 getvarbit    10046208
+0071 0495 return       0
+0072 0713 branch       1504
+0073 0030 getvarbit    10046464
+0074 0495 return       0
+0075 0713 branch       1501
+0076 0030 getvarbit    10046720
+0077 0495 return       0
+0078 0713 branch       1498
+0079 0030 getvarbit    10046976
+0080 0495 return       0
+0081 0713 branch       1495
+0082 0030 getvarbit    10047232
+0083 0495 return       0
+0084 0713 branch       1492
+0085 0030 getvarbit    10047488
+0086 0495 return       0
+0087 0713 branch       1489
+0088 0030 getvarbit    10047744
+0089 0495 return       0
+0090 0713 branch       1486
+0091 0030 getvarbit    10048000
+0092 0495 return       0
+0093 0713 branch       1483
+0094 0030 getvarbit    10048256
+0095 0495 return       0
+0096 0713 branch       1480
+0097 0030 getvarbit    10048512
+0098 0495 return       0
+0099 0713 branch       1477
+0100 0030 getvarbit    10048768
+0101 0495 return       0
+0102 0713 branch       1474
+0103 0030 getvarbit    11448832
+0104 0495 return       0
+0105 0713 branch       1471
+0106 0030 getvarbit    11449088
+0107 0495 return       0
+0108 0713 branch       1468
+0109 0030 getvarbit    11449344
+0110 0495 return       0
+0111 0713 branch       1465
+0112 0030 getvarbit    12790016
+0113 0495 return       0
+0114 0713 branch       1462
+0115 0030 getvarbit    12790272
+0116 0495 return       0
+0117 0713 branch       1459
+0118 0030 getvarbit    13621760
+0119 0495 return       0
+0120 0713 branch       1456
+0121 0030 getvarbit    13622016
+0122 0495 return       0
+0123 0713 branch       1453
+0124 0030 getvarbit    13622528
+0125 0495 return       0
+0126 0713 branch       1450
+0127 0030 getvarbit    11449600
+0128 0495 return       0
+0129 0713 branch       1447
+0130 0030 getvarbit    11449856
+0131 0495 return       0
+0132 0713 branch       1444
+0133 0030 getvarbit    11450112
+0134 0495 return       0
+0135 0713 branch       1441
+0136 0030 getvarbit    11450368
+0137 0495 return       0
+0138 0713 branch       1438
+0139 0030 getvarbit    11450624
+0140 0495 return       0
+0141 0713 branch       1435
+0142 0030 getvarbit    11450880
+0143 0495 return       0
+0144 0713 branch       1432
+0145 0030 getvarbit    11451136
+0146 0495 return       0
+0147 0713 branch       1429
+0148 0030 getvarbit    11451392
+0149 0495 return       0
+0150 0713 branch       1426
+0151 0030 getvarbit    11451648
+0152 0495 return       0
+0153 0713 branch       1423
+0154 0030 getvarbit    11451904
+0155 0495 return       0
+0156 0713 branch       1420
+0157 0030 getvarbit    11452160
+0158 0495 return       0
+0159 0713 branch       1417
+0160 0030 getvarbit    11452416
+0161 0495 return       0
+0162 0713 branch       1414
+0163 0030 getvarbit    11452672
+0164 0495 return       0
+0165 0713 branch       1411
+0166 0030 getvarbit    12790528
+0167 0495 return       0
+0168 0713 branch       1408
+0169 0030 getvarbit    12790784
+0170 0495 return       0
+0171 0713 branch       1405
+0172 0030 getvarbit    13622272
+0173 0495 return       0
+0174 0713 branch       1402
+0175 0030 getvarbit    13622784
+0176 0495 return       0
+0177 0713 branch       1399
+0178 0030 getvarbit    13623040
+0179 0495 return       0
+0180 0713 branch       1396
+0181 0030 getvarbit    11452928
+0182 0495 return       0
+0183 0713 branch       1393
+0184 0030 getvarbit    11453184
+0185 0495 return       0
+0186 0713 branch       1390
+0187 0030 getvarbit    11453440
+0188 0495 return       0
+0189 0713 branch       1387
+0190 0030 getvarbit    11453696
+0191 0495 return       0
+0192 0713 branch       1384
+0193 0030 getvarbit    11453952
+0194 0495 return       0
+0195 0713 branch       1381
+0196 0030 getvarbit    11454208
+0197 0495 return       0
+0198 0713 branch       1378
+0199 0030 getvarbit    11454464
+0200 0495 return       0
+0201 0713 branch       1375
+0202 0030 getvarbit    11454720
+0203 0495 return       0
+0204 0713 branch       1372
+0205 0030 getvarbit    11454976
+0206 0495 return       0
+0207 0713 branch       1369
+0208 0030 getvarbit    11455232
+0209 0495 return       0
+0210 0713 branch       1366
+0211 0030 getvarbit    11455488
+0212 0495 return       0
+0213 0713 branch       1363
+0214 0030 getvarbit    11455744
+0215 0495 return       0
+0216 0713 branch       1360
+0217 0030 getvarbit    11456000
+0218 0495 return       0
+0219 0713 branch       1357
+0220 0030 getvarbit    12789760
+0221 0495 return       0
+0222 0713 branch       1354
+0223 0030 getvarbit    12791040
+0224 0495 return       0
+0225 0713 branch       1351
+0226 0030 getvarbit    13623296
+0227 0495 return       0
+0228 0713 branch       1348
+0229 0030 getvarbit    13623808
+0230 0495 return       0
+0231 0713 branch       1345
+0232 0030 getvarbit    13624064
+0233 0495 return       0
+0234 0713 branch       1342
+0235 0511 push         (0, 1)
+0236 0895 gosub        2590
+0237 0495 return       0
+0238 0713 branch       1338
+0239 0511 push         (0, 2)
+0240 0895 gosub        2590
+0241 0495 return       0
+0242 0713 branch       1334
+0243 0511 push         (0, 3)
+0244 0895 gosub        2590
+0245 0495 return       0
+0246 0713 branch       1330
+0247 0511 push         (0, 4)
+0248 0895 gosub        2590
+0249 0495 return       0
+0250 0713 branch       1326
+0251 0511 push         (0, 5)
+0252 0895 gosub        2590
+0253 0495 return       0
+0254 0713 branch       1322
+0255 0511 push         (0, 6)
+0256 0895 gosub        2590
+0257 0495 return       0
+0258 0713 branch       1318
+0259 0511 push         (0, 7)
+0260 0895 gosub        2590
+0261 0495 return       0
+0262 0713 branch       1314
+0263 0511 push         (0, 8)
+0264 0895 gosub        2590
+0265 0495 return       0
+0266 0713 branch       1310
+0267 0511 push         (0, 9)
+0268 0895 gosub        2590
+0269 0495 return       0
+0270 0713 branch       1306
+0271 0511 push         (0, 10)
+0272 0895 gosub        2590
+0273 0495 return       0
+0274 0713 branch       1302
+0275 0511 push         (0, 11)
+0276 0895 gosub        2590
+0277 0495 return       0
+0278 0713 branch       1298
+0279 0511 push         (0, 13)
+0280 0895 gosub        2590
+0281 0495 return       0
+0282 0713 branch       1294
+0283 0511 push         (0, 14)
+0284 0895 gosub        2590
+0285 0495 return       0
+0286 0713 branch       1290
+0287 0511 push         (0, 15)
+0288 0895 gosub        2590
+0289 0495 return       0
+0290 0713 branch       1286
+0291 0511 push         (0, 16)
+0292 0895 gosub        2590
+0293 0495 return       0
+0294 0713 branch       1282
+0295 0511 push         (0, 17)
+0296 0895 gosub        2590
+0297 0495 return       0
+0298 0713 branch       1278
+0299 0511 push         (0, 18)
+0300 0895 gosub        2590
+0301 0495 return       0
+0302 0713 branch       1274
+0303 0511 push         (0, 19)
+0304 0895 gosub        2590
+0305 0495 return       0
+0306 0713 branch       1270
+0307 0511 push         (0, 20)
+0308 0895 gosub        2590
+0309 0495 return       0
+0310 0713 branch       1266
+0311 0030 getvarbit    7075584
+0312 0495 return       0
+0313 0713 branch       1263
+0314 0030 getvarbit    7200512
+0315 0495 return       0
+0316 0713 branch       1260
+0317 0030 getvarbit    7080704
+0318 0495 return       0
+0319 0713 branch       1257
+0320 0030 getvarbit    7153152
+0321 0495 return       0
+0322 0713 branch       1254
+0323 0030 getvarbit    7153408
+0324 0495 return       0
+0325 0713 branch       1251
+0326 0030 getvarbit    12349440
+0327 0495 return       0
+0328 0713 branch       1248
+0329 0030 getvarbit    7153920
+0330 0495 return       0
+0331 0713 branch       1245
+0332 0030 getvarbit    7154176
+0333 0495 return       0
+0334 0713 branch       1242
+0335 0030 getvarbit    7154432
+0336 0495 return       0
+0337 0713 branch       1239
+0338 0030 getvarbit    7154688
+0339 0495 return       0
+0340 0713 branch       1236
+0341 0030 getvarbit    7154944
+0342 0495 return       0
+0343 0713 branch       1233
+0344 0030 getvarbit    7155200
+0345 0495 return       0
+0346 0713 branch       1230
+0347 0030 getvarbit    7155456
+0348 0495 return       0
+0349 0713 branch       1227
+0350 0030 getvarbit    7155712
+0351 0495 return       0
+0352 0713 branch       1224
+0353 0030 getvarbit    7155968
+0354 0495 return       0
+0355 0713 branch       1221
+0356 0030 getvarbit    7156224
+0357 0495 return       0
+0358 0713 branch       1218
+0359 0030 getvarbit    7156480
+0360 0495 return       0
+0361 0713 branch       1215
+0362 0030 getvarbit    7156736
+0363 0495 return       0
+0364 0713 branch       1212
+0365 0030 getvarbit    441344
+0366 0495 return       0
+0367 0713 branch       1209
+0368 0030 getvarbit    441088
+0369 0495 return       0
+0370 0713 branch       1206
+0371 0030 getvarbit    441600
+0372 0495 return       0
+0373 0713 branch       1203
+0374 0030 getvarbit    6854144
+0375 0495 return       0
+0376 0713 branch       1200
+0377 0030 getvarbit    441856
+0378 0495 return       0
+0379 0713 branch       1197
+0380 0030 getvarbit    442368
+0381 0495 return       0
+0382 0713 branch       1194
+0383 0030 getvarbit    442112
+0384 0495 return       0
+0385 0713 branch       1191
+0386 0030 getvarbit    7632896
+0387 0495 return       0
+0388 0713 branch       1188
+0389 0030 getvarbit    7632640
+0390 0495 return       0
+0391 0713 branch       1185
+0392 0030 getvarbit    1498624
+0393 0495 return       0
+0394 0713 branch       1182
+0395 0030 getvarbit    7720960
+0396 0495 return       0
+0397 0713 branch       1179
+0398 0030 getvarbit    7721216
+0399 0495 return       0
+0400 0713 branch       1176
+0401 0030 getvarbit    7852032
+0402 0495 return       0
+0403 0713 branch       1173
+0404 0030 getvarbit    12176896
+0405 0495 return       0
+0406 0713 branch       1170
+0407 0030 getvarbit    9037056
+0408 0495 return       0
+0409 0713 branch       1167
+0410 0030 getvarbit    9035776
+0411 0495 return       0
+0412 0713 branch       1164
+0413 0030 getvarbit    9036032
+0414 0495 return       0
+0415 0713 branch       1161
+0416 0030 getvarbit    9036288
+0417 0495 return       0
+0418 0713 branch       1158
+0419 0030 getvarbit    9036544
+0420 0495 return       0
+0421 0713 branch       1155
+0422 0030 getvarbit    9036800
+0423 0495 return       0
+0424 0713 branch       1152
+0425 0030 getvarbit    9037312
+0426 0495 return       0
+0427 0713 branch       1149
+0428 0030 getvarbit    9037824
+0429 0495 return       0
+0430 0713 branch       1146
+0431 0030 getvarbit    9038080
+0432 0495 return       0
+0433 0713 branch       1143
+0434 0030 getvarbit    9038336
+0435 0495 return       0
+0436 0713 branch       1140
+0437 0030 getvarbit    12148224
+0438 0495 return       0
+0439 0713 branch       1137
+0440 0030 getvarbit    14168320
+0441 0495 return       0
+0442 0713 branch       1134
+0443 0030 getvarbit    14168576
+0444 0495 return       0
+0445 0713 branch       1131
+0446 0030 getvarbit    12576512
+0447 0495 return       0
+0448 0713 branch       1128
+0449 0030 getvarbit    5437952
+0450 0495 return       0
+0451 0713 branch       1125
+0452 0030 getvarbit    7027712
+0453 0495 return       0
+0454 0713 branch       1122
+0455 01ca getvar       116736
+0456 0495 return       0
+0457 0713 branch       1119
+0458 0030 getvarbit    7724032
+0459 0495 return       0
+0460 0713 branch       1116
+0461 0511 push         (0, 0)
+0462 0495 return       0
+0463 0713 branch       1113
+0464 0030 getvarbit    7722240
+0465 0495 return       0
+0466 0713 branch       1110
+0467 0030 getvarbit    304640
+0468 0495 return       0
+0469 0713 branch       1107
+0470 01ca getvar       116992
+0471 0495 return       0
+0472 0713 branch       1104
+0473 0030 getvarbit    304128
+0474 0495 return       0
+0475 0713 branch       1101
+0476 0030 getvarbit    304896
+0477 0495 return       0
+0478 0713 branch       1098
+0479 0030 getvarbit    6287360
+0480 0495 return       0
+0481 0713 branch       1095
+0482 0030 getvarbit    6287616
+0483 0495 return       0
+0484 0713 branch       1092
+0485 0030 getvarbit    14399744
+0486 0495 return       0
+0487 0713 branch       1089
+0488 0030 getvarbit    10813696
+0489 0495 return       0
+0490 0713 branch       1086
+0491 0030 getvarbit    10813952
+0492 0495 return       0
+0493 0713 branch       1083
+0494 0030 getvarbit    10814208
+0495 0495 return       0
+0496 0713 branch       1080
+0497 0030 getvarbit    5101312
+0498 0495 return       0
+0499 0713 branch       1077
+0500 0030 getvarbit    5101824
+0501 0495 return       0
+0502 0713 branch       1074
+0503 0030 getvarbit    5551360
+0504 0495 return       0
+0505 0713 branch       1071
+0506 0030 getvarbit    5551360
+0507 0495 return       0
+0508 0713 branch       1068
+0509 0030 getvarbit    6955008
+0510 0495 return       0
+0511 0713 branch       1065
+0512 0030 getvarbit    9007360
+0513 0495 return       0
+0514 0713 branch       1062
+0515 0030 getvarbit    9007616
+0516 0495 return       0
+0517 0713 branch       1059
+0518 0030 getvarbit    13059840
+0519 0495 return       0
+0520 0713 branch       1056
+0521 0030 getvarbit    8467456
+0522 0495 return       0
+0523 0713 branch       1053
+0524 0030 getvarbit    8467712
+0525 0495 return       0
+0526 0713 branch       1050
+0527 0030 getvarbit    8467968
+0528 0495 return       0
+0529 0713 branch       1047
+0530 0030 getvarbit    8468224
+0531 0495 return       0
+0532 0713 branch       1044
+0533 0030 getvarbit    8468480
+0534 0495 return       0
+0535 0713 branch       1041
+0536 0030 getvarbit    8468736
+0537 0495 return       0
+0538 0713 branch       1038
+0539 0030 getvarbit    8468992
+0540 0495 return       0
+0541 0713 branch       1035
+0542 0030 getvarbit    13624576
+0543 0495 return       0
+0544 0713 branch       1032
+0545 0030 getvarbit    13624832
+0546 0495 return       0
+0547 0713 branch       1029
+0548 0030 getvarbit    7027200
+0549 0495 return       0
+0550 0713 branch       1026
+0551 0030 getvarbit    8729856
+0552 0495 return       0
+0553 0713 branch       1023
+0554 0030 getvarbit    295936
+0555 0495 return       0
+0556 0713 branch       1020
+0557 0030 getvarbit    292864
+0558 0495 return       0
+0559 0713 branch       1017
+0560 0030 getvarbit    7266304
+0561 0495 return       0
+0562 0713 branch       1014
+0563 0030 getvarbit    8732160
+0564 0495 return       0
+0565 0713 branch       1011
+0566 0030 getvarbit    9444608
+0567 0495 return       0
+0568 0713 branch       1008
+0569 0030 getvarbit    9445376
+0570 0495 return       0
+0571 0713 branch       1005
+0572 0030 getvarbit    9444864
+0573 0495 return       0
+0574 0713 branch       1002
+0575 0030 getvarbit    9445632
+0576 0495 return       0
+0577 0713 branch       999
+0578 0030 getvarbit    9444352
+0579 0495 return       0
+0580 0713 branch       996
+0581 0030 getvarbit    9445120
+0582 0495 return       0
+0583 0713 branch       993
+0584 0030 getvarbit    13632512
+0585 0495 return       0
+0586 0713 branch       990
+0587 0030 getvarbit    13632768
+0588 0495 return       0
+0589 0713 branch       987
+0590 0030 getvarbit    13084160
+0591 0495 return       0
+0592 0713 branch       984
+0593 0030 getvarbit    13084416
+0594 0495 return       0
+0595 0713 branch       981
+0596 01ca getvar       116480
+0597 0495 return       0
+0598 0713 branch       978
+0599 0030 getvarbit    4752384
+0600 0495 return       0
+0601 0713 branch       975
+0602 0030 getvarbit    8295424
+0603 0495 return       0
+0604 0713 branch       972
+0605 0030 getvarbit    14195712
+0606 0495 return       0
+0607 0713 branch       969
+0608 0030 getvarbit    5168128
+0609 0495 return       0
+0610 0713 branch       966
+0611 0030 getvarbit    5100544
+0612 0495 return       0
+0613 0713 branch       963
+0614 0030 getvarbit    5100800
+0615 0495 return       0
+0616 0713 branch       960
+0617 0030 getvarbit    5101568
+0618 0495 return       0
+0619 0713 branch       957
+0620 0030 getvarbit    9442560
+0621 0495 return       0
+0622 0713 branch       954
+0623 01ca getvar       1951744
+0624 0495 return       0
+0625 0713 branch       951
+0626 0030 getvarbit    15474176
+0627 0495 return       0
+0628 0713 branch       948
+0629 0030 getvarbit    15472896
+0630 0495 return       0
+0631 0713 branch       945
+0632 0030 getvarbit    11183360
+0633 0495 return       0
+0634 0713 branch       942
+0635 0030 getvarbit    6953984
+0636 0495 return       0
+0637 0713 branch       939
+0638 0030 getvarbit    14062848
+0639 0495 return       0
+0640 0713 branch       936
+0641 0030 getvarbit    10776064
+0642 0495 return       0
+0643 0713 branch       933
+0644 0030 getvarbit    15465728
+0645 0495 return       0
+0646 0713 branch       930
+0647 0030 getvarbit    12148480
+0648 0495 return       0
+0649 0713 branch       927
+0650 0030 getvarbit    7949312
+0651 0495 return       0
+0652 0713 branch       924
+0653 0511 push         (0, 0)
+0654 0495 return       0
+0655 0713 branch       921
+0656 0030 getvarbit    6955264
+0657 0495 return       0
+0658 0713 branch       918
+0659 0030 getvarbit    5856000
+0660 0511 push         (0, 1)
+0661 0647 branch_eq    1
+0662 0713 branch       2
+0663 0511 push         (0, 1)
+0664 0495 return       0
+0665 0511 push         (0, 0)
+0666 0495 return       0
+0667 0713 branch       909
+0668 0030 getvarbit    5855744
+0669 0495 return       0
+0670 0713 branch       906
+0671 01ca getvar       1329920
+0672 0511 push         (0, 8)
+0673 0222              0
+0674 0495 return       0
+0675 0713 branch       901
+0676 01ca getvar       1329920
+0677 0511 push         (0, 28)
+0678 0222              0
+0679 0495 return       0
+0680 0713 branch       896
+0681 01ca getvar       1329920
+0682 0511 push         (0, 1)
+0683 0222              0
+0684 0495 return       0
+0685 0713 branch       891
+0686 01ca getvar       1329920
+0687 0511 push         (0, 6)
+0688 0222              0
+0689 0495 return       0
+0690 0713 branch       886
+0691 01ca getvar       1329920
+0692 0511 push         (0, 22)
+0693 0222              0
+0694 0495 return       0
+0695 0713 branch       881
+0696 01ca getvar       1329920
+0697 0511 push         (0, 16)
+0698 0222              0
+0699 0495 return       0
+0700 0713 branch       876
+0701 01ca getvar       1329920
+0702 0511 push         (0, 11)
+0703 0222              0
+0704 0495 return       0
+0705 0713 branch       871
+0706 01ca getvar       1329920
+0707 0511 push         (0, 5)
+0708 0222              0
+0709 0495 return       0
+0710 0713 branch       866
+0711 01ca getvar       1329920
+0712 0511 push         (0, 26)
+0713 0222              0
+0714 0495 return       0
+0715 0713 branch       861
+0716 01ca getvar       1329920
+0717 0511 push         (0, 25)
+0718 0222              0
+0719 0495 return       0
+0720 0713 branch       856
+0721 01ca getvar       1329920
+0722 0511 push         (0, 21)
+0723 0222              0
+0724 0495 return       0
+0725 0713 branch       851
+0726 01ca getvar       1329920
+0727 0511 push         (0, 17)
+0728 0222              0
+0729 0495 return       0
+0730 0713 branch       846
+0731 01ca getvar       1329920
+0732 0511 push         (0, 15)
+0733 0222              0
+0734 0495 return       0
+0735 0713 branch       841
+0736 01ca getvar       1329920
+0737 0511 push         (0, 19)
+0738 0222              0
+0739 0495 return       0
+0740 0713 branch       836
+0741 01ca getvar       1329920
+0742 0511 push         (0, 9)
+0743 0222              0
+0744 0495 return       0
+0745 0713 branch       831
+0746 01ca getvar       1329920
+0747 0511 push         (0, 23)
+0748 0222              0
+0749 0495 return       0
+0750 0713 branch       826
+0751 01ca getvar       1329920
+0752 0511 push         (0, 27)
+0753 0222              0
+0754 0495 return       0
+0755 0713 branch       821
+0756 01ca getvar       1329920
+0757 0511 push         (0, 4)
+0758 0222              0
+0759 0495 return       0
+0760 0713 branch       816
+0761 01ca getvar       1329920
+0762 0511 push         (0, 13)
+0763 0222              0
+0764 0495 return       0
+0765 0713 branch       811
+0766 01ca getvar       1329920
+0767 0511 push         (0, 29)
+0768 0222              0
+0769 0495 return       0
+0770 0713 branch       806
+0771 01ca getvar       1329920
+0772 0511 push         (0, 7)
+0773 0222              0
+0774 0495 return       0
+0775 0713 branch       801
+0776 01ca getvar       1329920
+0777 0511 push         (0, 3)
+0778 0222              0
+0779 0495 return       0
+0780 0713 branch       796
+0781 01ca getvar       1329920
+0782 0511 push         (0, 12)
+0783 0222              0
+0784 0495 return       0
+0785 0713 branch       791
+0786 01ca getvar       1329920
+0787 0511 push         (0, 20)
+0788 0222              0
+0789 0495 return       0
+0790 0713 branch       786
+0791 01ca getvar       1329920
+0792 0511 push         (0, 14)
+0793 0222              0
+0794 0495 return       0
+0795 0713 branch       781
+0796 01ca getvar       1329920
+0797 0511 push         (0, 2)
+0798 0222              0
+0799 0495 return       0
+0800 0713 branch       776
+0801 01ca getvar       1329920
+0802 0511 push         (0, 24)
+0803 0222              0
+0804 0495 return       0
+0805 0713 branch       771
+0806 01ca getvar       1329920
+0807 0511 push         (0, 10)
+0808 0222              0
+0809 0495 return       0
+0810 0713 branch       766
+0811 01ca getvar       1329920
+0812 0511 push         (0, 18)
+0813 0222              0
+0814 0495 return       0
+0815 0713 branch       761
+0816 01ca getvar       1329920
+0817 0511 push         (0, 31)
+0818 0222              0
+0819 0495 return       0
+0820 0713 branch       756
+0821 0030 getvarbit    5436928
+0822 0495 return       0
+0823 0713 branch       753
+0824 0511 push         (0, 0)
+0825 0495 return       0
+0826 0713 branch       750
+0827 0511 push         (0, 1)
+0828 0895 gosub        2407
+0829 0495 return       0
+0830 0713 branch       746
+0831 0511 push         (0, 3)
+0832 0895 gosub        2407
+0833 0495 return       0
+0834 0713 branch       742
+0835 0511 push         (0, 5)
+0836 0895 gosub        2407
+0837 0495 return       0
+0838 0713 branch       738
+0839 0511 push         (0, 7)
+0840 0895 gosub        2407
+0841 0495 return       0
+0842 0713 branch       734
+0843 0511 push         (0, 2)
+0844 0895 gosub        2407
+0845 0495 return       0
+0846 0713 branch       730
+0847 0511 push         (0, 4)
+0848 0895 gosub        2407
+0849 0495 return       0
+0850 0713 branch       726
+0851 0511 push         (0, 6)
+0852 0895 gosub        2407
+0853 0495 return       0
+0854 0713 branch       722
+0855 0511 push         (0, 8)
+0856 0895 gosub        2407
+0857 0495 return       0
+0858 0713 branch       718
+0859 0511 push         (0, 9)
+0860 0895 gosub        2407
+0861 0495 return       0
+0862 0713 branch       714
+0863 0511 push         (0, 10)
+0864 0895 gosub        2407
+0865 0495 return       0
+0866 0713 branch       710
+0867 0511 push         (0, 11)
+0868 0895 gosub        2407
+0869 0495 return       0
+0870 0713 branch       706
+0871 0511 push         (0, 12)
+0872 0895 gosub        2407
+0873 0495 return       0
+0874 0713 branch       702
+0875 0511 push         (0, 15)
+0876 0895 gosub        2407
+0877 0495 return       0
+0878 0713 branch       698
+0879 0511 push         (0, 13)
+0880 0895 gosub        2407
+0881 0495 return       0
+0882 0713 branch       694
+0883 0511 push         (0, 14)
+0884 0895 gosub        2407
+0885 0495 return       0
+0886 0713 branch       690
+0887 0030 getvarbit    8912896
+0888 0495 return       0
+0889 0713 branch       687
+0890 0030 getvarbit    7653120
+0891 0495 return       0
+0892 0713 branch       684
+0893 0030 getvarbit    7653632
+0894 0495 return       0
+0895 0713 branch       681
+0896 0030 getvarbit    7653376
+0897 0495 return       0
+0898 0713 branch       678
+0899 0030 getvarbit    7653888
+0900 0495 return       0
+0901 0713 branch       675
+0902 0030 getvarbit    7654144
+0903 0495 return       0
+0904 0713 branch       672
+0905 0030 getvarbit    7654400
+0906 0495 return       0
+0907 0713 branch       669
+0908 0030 getvarbit    7652864
+0909 0495 return       0
+0910 0713 branch       666
+0911 0030 getvarbit    6384640
+0912 0495 return       0
+0913 0713 branch       663
+0914 0030 getvarbit    11773952
+0915 0495 return       0
+0916 0713 branch       660
+0917 0030 getvarbit    13083904
+0918 0495 return       0
+0919 0713 branch       657
+0920 0030 getvarbit    776704
+0921 0495 return       0
+0922 0713 branch       654
+0923 0030 getvarbit    58368
+0924 0495 return       0
+0925 0713 branch       651
+0926 0030 getvarbit    6817792
+0927 0495 return       0
+0928 0713 branch       648
+0929 0030 getvarbit    11282944
+0930 0495 return       0
+0931 0713 branch       645
+0932 0030 getvarbit    4573184
+0933 0495 return       0
+0934 0713 branch       642
+0935 0030 getvarbit    6605312
+0936 0495 return       0
+0937 0713 branch       639
+0938 0030 getvarbit    2504704
+0939 0495 return       0
+0940 0713 branch       636
+0941 0030 getvarbit    4677376
+0942 0495 return       0
+0943 0713 branch       633
+0944 0030 getvarbit    13344512
+0945 0495 return       0
+0946 0713 branch       630
+0947 0030 getvarbit    9970688
+0948 0495 return       0
+0949 0713 branch       627
+0950 0030 getvarbit    12494592
+0951 0495 return       0
+0952 0713 branch       624
+0953 0030 getvarbit    9971200
+0954 0495 return       0
+0955 0713 branch       621
+0956 0030 getvarbit    9944320
+0957 0495 return       0
+0958 0713 branch       618
+0959 0030 getvarbit    9970944
+0960 0495 return       0
+0961 0713 branch       615
+0962 0030 getvarbit    12494848
+0963 0495 return       0
+0964 0713 branch       612
+0965 0030 getvarbit    13126912
+0966 0495 return       0
+0967 0713 branch       609
+0968 0030 getvarbit    10573824
+0969 0495 return       0
+0970 0713 branch       606
+0971 0030 getvarbit    10573568
+0972 0495 return       0
+0973 0713 branch       603
+0974 0030 getvarbit    6952960
+0975 0495 return       0
+0976 0713 branch       600
+0977 0030 getvarbit    10888704
+0978 0495 return       0
+0979 0713 branch       597
+0980 0030 getvarbit    6834176
+0981 0495 return       0
+0982 0713 branch       594
+0983 0030 getvarbit    6834176
+0984 0511 push         (0, 1)
+0985 04d3 min          0
+0986 0495 return       0
+0987 0713 branch       589
+0988 0030 getvarbit    13985280
+0989 0495 return       0
+0990 0713 branch       586
+0991 0030 getvarbit    6955776
+0992 0495 return       0
+0993 0713 branch       583
+0994 0030 getvarbit    5167872
+0995 0495 return       0
+0996 0713 branch       580
+0997 0030 getvarbit    7266560
+0998 0495 return       0
+0999 0713 branch       577
+1000 0030 getvarbit    7266560
+1001 0495 return       0
+1002 0713 branch       574
+1003 0030 getvarbit    7805952
+1004 0495 return       0
+1005 0713 branch       571
+1006 0030 getvarbit    5356544
+1007 0511 push         (0, 1)
+1008 0647 branch_eq    1
+1009 0713 branch       3
+1010 0511 push         (0, 0)
+1011 0495 return       0
+1012 0713 branch       2
+1013 0511 push         (0, 1)
+1014 0495 return       0
+1015 0713 branch       561
+1016 0030 getvarbit    11006464
+1017 0495 return       0
+1018 0713 branch       558
+1019 0030 getvarbit    6960384
+1020 0495 return       0
+1021 0713 branch       555
+1022 0030 getvarbit    11104000
+1023 0495 return       0
+1024 0713 branch       552
+1025 0030 getvarbit    11104256
+1026 0495 return       0
+1027 0713 branch       549
+1028 0030 getvarbit    11104512
+1029 0495 return       0
+1030 0713 branch       546
+1031 0030 getvarbit    397312
+1032 0495 return       0
+1033 0713 branch       543
+1034 0030 getvarbit    397568
+1035 0495 return       0
+1036 0713 branch       540
+1037 0030 getvarbit    15640320
+1038 0495 return       0
+1039 0713 branch       537
+1040 0030 getvarbit    15640576
+1041 0495 return       0
+1042 0713 branch       534
+1043 0030 getvarbit    15640832
+1044 0495 return       0
+1045 0713 branch       531
+1046 0030 getvarbit    15666432
+1047 0495 return       0
+1048 0713 branch       528
+1049 0030 getvarbit    5863424
+1050 0495 return       0
+1051 0713 branch       525
+1052 0030 getvarbit    5518592
+1053 0495 return       0
+1054 0713 branch       522
+1055 0030 getvarbit    6357248
+1056 0495 return       0
+1057 0713 branch       519
+1058 0030 getvarbit    7852288
+1059 0495 return       0
+1060 0713 branch       516
+1061 01ca getvar       1249024
+1062 0495 return       0
+1063 0713 branch       513
+1064 01ca getvar       1248768
+1065 0495 return       0
+1066 0713 branch       510
+1067 0030 getvarbit    7651584
+1068 0495 return       0
+1069 0713 branch       507
+1070 0030 getvarbit    4865792
+1071 0495 return       0
+1072 0713 branch       504
+1073 0030 getvarbit    4866304
+1074 0495 return       0
+1075 0713 branch       501
+1076 0030 getvarbit    4866560
+1077 0495 return       0
+1078 0713 branch       498
+1079 0030 getvarbit    4866816
+1080 0495 return       0
+1081 0713 branch       495
+1082 0030 getvarbit    10106368
+1083 0495 return       0
+1084 0713 branch       492
+1085 0030 getvarbit    10106624
+1086 0495 return       0
+1087 0713 branch       489
+1088 0030 getvarbit    10106880
+1089 0495 return       0
+1090 0713 branch       486
+1091 0030 getvarbit    10107136
+1092 0495 return       0
+1093 0713 branch       483
+1094 0030 getvarbit    10107392
+1095 0495 return       0
+1096 0713 branch       480
+1097 0030 getvarbit    10107648
+1098 0495 return       0
+1099 0713 branch       477
+1100 0030 getvarbit    10107904
+1101 0495 return       0
+1102 0713 branch       474
+1103 0030 getvarbit    10108160
+1104 0495 return       0
+1105 0713 branch       471
+1106 0030 getvarbit    10108416
+1107 0495 return       0
+1108 0713 branch       468
+1109 0030 getvarbit    10108672
+1110 0495 return       0
+1111 0713 branch       465
+1112 0030 getvarbit    5106944
+1113 0495 return       0
+1114 0713 branch       462
+1115 0030 getvarbit    5101056
+1116 0495 return       0
+1117 0713 branch       459
+1118 0030 getvarbit    8723968
+1119 0495 return       0
+1120 0713 branch       456
+1121 0030 getvarbit    10562304
+1122 0495 return       0
+1123 0713 branch       453
+1124 0030 getvarbit    11426560
+1125 0495 return       0
+1126 0713 branch       450
+1127 0030 getvarbit    12249088
+1128 0495 return       0
+1129 0713 branch       447
+1130 0030 getvarbit    11283200
+1131 0495 return       0
+1132 0713 branch       444
+1133 0030 getvarbit    10562560
+1134 0511 push         (0, 1)
+1135 0647 branch_eq    1
+1136 0713 branch       10
+1137 0030 getvarbit    10562816
+1138 0511 push         (0, 1)
+1139 0647 branch_eq    1
+1140 0713 branch       3
+1141 0511 push         (0, 0)
+1142 0495 return       0
+1143 0713 branch       2
+1144 0511 push         (0, 1)
+1145 0495 return       0
+1146 0713 branch       2
+1147 0511 push         (0, 2)
+1148 0495 return       0
+1149 0713 branch       427
+1150 0030 getvarbit    440832
+1151 0495 return       0
+1152 0713 branch       424
+1153 0030 getvarbit    1652480
+1154 0495 return       0
+1155 0713 branch       421
+1156 0030 getvarbit    11243776
+1157 0495 return       0
+1158 0713 branch       418
+1159 0511 push         (0, 7)
+1160 0895 gosub        8227
+1161 0511 push         (0, -1)
+1162 0412 branch_ne    1
+1163 0713 branch       3
+1164 0511 push         (0, 1)
+1165 0495 return       0
+1166 0713 branch       2
+1167 0511 push         (0, 0)
+1168 0495 return       0
+1169 0713 branch       407
+1170 0511 push         (0, 8)
+1171 0895 gosub        8227
+1172 0511 push         (0, -1)
+1173 0412 branch_ne    1
+1174 0713 branch       3
+1175 0511 push         (0, 1)
+1176 0495 return       0
+1177 0713 branch       2
+1178 0511 push         (0, 0)
+1179 0495 return       0
+1180 0713 branch       396
+1181 0030 getvarbit    12140800
+1182 0495 return       0
+1183 0713 branch       393
+1184 0030 getvarbit    12141056
+1185 0495 return       0
+1186 0713 branch       390
+1187 0030 getvarbit    12141312
+1188 0495 return       0
+1189 0713 branch       387
+1190 0030 getvarbit    12141568
+1191 0495 return       0
+1192 0713 branch       384
+1193 0030 getvarbit    12145664
+1194 0495 return       0
+1195 0713 branch       381
+1196 0030 getvarbit    2535168
+1197 0495 return       0
+1198 0713 branch       378
+1199 0030 getvarbit    15511040
+1200 0495 return       0
+1201 0713 branch       375
+1202 0030 getvarbit    12177152
+1203 0495 return       0
+1204 0713 branch       372
+1205 0030 getvarbit    15319552
+1206 0495 return       0
+1207 0713 branch       369
+1208 0030 getvarbit    15320064
+1209 0495 return       0
+1210 0713 branch       366
+1211 0030 getvarbit    15320320
+1212 0495 return       0
+1213 0713 branch       363
+1214 0030 getvarbit    15320576
+1215 0495 return       0
+1216 0713 branch       360
+1217 0030 getvarbit    15320832
+1218 0495 return       0
+1219 0713 branch       357
+1220 0030 getvarbit    15321088
+1221 0495 return       0
+1222 0713 branch       354
+1223 0030 getvarbit    12215040
+1224 0495 return       0
+1225 0713 branch       351
+1226 0030 getvarbit    12215296
+1227 0495 return       0
+1228 0713 branch       348
+1229 0030 getvarbit    12215552
+1230 0495 return       0
+1231 0713 branch       345
+1232 0030 getvarbit    12215808
+1233 0495 return       0
+1234 0713 branch       342
+1235 0030 getvarbit    12216064
+1236 0495 return       0
+1237 0713 branch       339
+1238 0030 getvarbit    12216320
+1239 0495 return       0
+1240 0713 branch       336
+1241 0030 getvarbit    12216576
+1242 0495 return       0
+1243 0713 branch       333
+1244 0030 getvarbit    12216832
+1245 0495 return       0
+1246 0713 branch       330
+1247 0030 getvarbit    12217088
+1248 0495 return       0
+1249 0713 branch       327
+1250 0030 getvarbit    12217344
+1251 0495 return       0
+1252 0713 branch       324
+1253 0030 getvarbit    12217600
+1254 0495 return       0
+1255 0713 branch       321
+1256 0030 getvarbit    12217856
+1257 0495 return       0
+1258 0713 branch       318
+1259 0030 getvarbit    12218112
+1260 0495 return       0
+1261 0713 branch       315
+1262 0030 getvarbit    12218368
+1263 0495 return       0
+1264 0713 branch       312
+1265 0030 getvarbit    12233216
+1266 0495 return       0
+1267 0713 branch       309
+1268 0030 getvarbit    12233472
+1269 0495 return       0
+1270 0713 branch       306
+1271 0030 getvarbit    12233728
+1272 0495 return       0
+1273 0713 branch       303
+1274 0030 getvarbit    12233984
+1275 0495 return       0
+1276 0713 branch       300
+1277 0030 getvarbit    12234240
+1278 0495 return       0
+1279 0713 branch       297
+1280 0030 getvarbit    12234496
+1281 0495 return       0
+1282 0713 branch       294
+1283 0030 getvarbit    12234752
+1284 0495 return       0
+1285 0713 branch       291
+1286 0030 getvarbit    12235008
+1287 0495 return       0
+1288 0713 branch       288
+1289 0030 getvarbit    12235264
+1290 0495 return       0
+1291 0713 branch       285
+1292 0895 gosub        3873
+1293 0495 return       0
+1294 0713 branch       282
+1295 0030 getvarbit    9486336
+1296 0495 return       0
+1297 0713 branch       279
+1298 0030 getvarbit    12502016
+1299 0495 return       0
+1300 0713 branch       276
+1301 0030 getvarbit    5570048
+1302 0495 return       0
+1303 0713 branch       273
+1304 0030 getvarbit    12207360
+1305 0495 return       0
+1306 0713 branch       270
+1307 0030 getvarbit    5938176
+1308 0495 return       0
+1309 0713 branch       267
+1310 0030 getvarbit    6606592
+1311 0495 return       0
+1312 0713 branch       264
+1313 0030 getvarbit    7521280
+1314 0495 return       0
+1315 0713 branch       261
+1316 0030 getvarbit    407040
+1317 0495 return       0
+1318 0713 branch       258
+1319 0511 push         (0, 0)
+1320 0511 push         (0, 8461)
+1321 0030 getvarbit    7414784
+1322 0207              0
+1323 0511 push         (0, 0)
+1324 0647 branch_eq    1
+1325 0713 branch       6
+1326 0511 push         (0, 0)
+1327 0511 push         (0, 0)
+1328 0511 push         (0, 8461)
+1329 0511 push         (0, 0)
+1330 067c              0
+1331 00a2 setvarbit    7414784
+1332 0511 push         (0, 0)
+1333 0511 push         (0, 0)
+1334 0511 push         (0, 8461)
+1335 0030 getvarbit    7414784
+1336 0511 push         (0, 0)
+1337 0382              0
+1338 0495 return       0
+1339 0713 branch       237
+1340 0511 push         (0, 0)
+1341 0511 push         (0, 8462)
+1342 0030 getvarbit    7415040
+1343 0207              0
+1344 0511 push         (0, 0)
+1345 0647 branch_eq    1
+1346 0713 branch       6
+1347 0511 push         (0, 0)
+1348 0511 push         (0, 0)
+1349 0511 push         (0, 8462)
+1350 0511 push         (0, 0)
+1351 067c              0
+1352 00a2 setvarbit    7415040
+1353 0511 push         (0, 0)
+1354 0511 push         (0, 0)
+1355 0511 push         (0, 8462)
+1356 0030 getvarbit    7415040
+1357 0511 push         (0, 0)
+1358 0382              0
+1359 0495 return       0
+1360 0713 branch       216
+1361 0030 getvarbit    12709376
+1362 0495 return       0
+1363 0713 branch       213
+1364 0030 getvarbit    12709120
+1365 0495 return       0
+1366 0713 branch       210
+1367 0030 getvarbit    12725760
+1368 0495 return       0
+1369 0713 branch       207
+1370 0030 getvarbit    13142016
+1371 0495 return       0
+1372 0713 branch       204
+1373 0030 getvarbit    12862208
+1374 0495 return       0
+1375 0713 branch       201
+1376 0030 getvarbit    12715264
+1377 0495 return       0
+1378 0713 branch       198
+1379 0511 push         (0, 1)
+1380 0895 gosub        17470
+1381 0495 return       0
+1382 0713 branch       194
+1383 0511 push         (0, 2)
+1384 0895 gosub        17470
+1385 0495 return       0
+1386 0713 branch       190
+1387 0511 push         (0, 3)
+1388 0895 gosub        17470
+1389 0495 return       0
+1390 0713 branch       186
+1391 0511 push         (0, 4)
+1392 0895 gosub        17470
+1393 0495 return       0
+1394 0713 branch       182
+1395 0511 push         (0, 5)
+1396 0895 gosub        17470
+1397 0495 return       0
+1398 0713 branch       178
+1399 0511 push         (0, 6)
+1400 0895 gosub        17470
+1401 0495 return       0
+1402 0713 branch       174
+1403 0511 push         (0, 7)
+1404 0895 gosub        17470
+1405 0495 return       0
+1406 0713 branch       170
+1407 0511 push         (0, 8)
+1408 0895 gosub        17470
+1409 0495 return       0
+1410 0713 branch       166
+1411 0511 push         (0, 9)
+1412 0895 gosub        17470
+1413 0495 return       0
+1414 0713 branch       162
+1415 0511 push         (0, 10)
+1416 0895 gosub        17470
+1417 0495 return       0
+1418 0713 branch       158
+1419 0511 push         (0, 11)
+1420 0895 gosub        17470
+1421 0495 return       0
+1422 0713 branch       154
+1423 0511 push         (0, 12)
+1424 0895 gosub        17470
+1425 0495 return       0
+1426 0713 branch       150
+1427 0511 push         (0, 13)
+1428 0895 gosub        17470
+1429 0495 return       0
+1430 0713 branch       146
+1431 0511 push         (0, 14)
+1432 0895 gosub        17470
+1433 0495 return       0
+1434 0713 branch       142
+1435 0511 push         (0, 15)
+1436 0895 gosub        17470
+1437 0495 return       0
+1438 0713 branch       138
+1439 0511 push         (0, 16)
+1440 0895 gosub        17470
+1441 0495 return       0
+1442 0713 branch       134
+1443 0511 push         (0, 17)
+1444 0895 gosub        17470
+1445 0495 return       0
+1446 0713 branch       130
+1447 0511 push         (0, 18)
+1448 0895 gosub        17470
+1449 0495 return       0
+1450 0713 branch       126
+1451 0030 getvarbit    13124608
+1452 0495 return       0
+1453 0713 branch       123
+1454 0030 getvarbit    13477376
+1455 0495 return       0
+1456 0713 branch       120
+1457 0030 getvarbit    14109440
+1458 0495 return       0
+1459 0713 branch       117
+1460 0030 getvarbit    13782272
+1461 0495 return       0
+1462 0713 branch       114
+1463 0030 getvarbit    13782528
+1464 0495 return       0
+1465 0713 branch       111
+1466 0030 getvarbit    13782784
+1467 0495 return       0
+1468 0713 branch       108
+1469 0030 getvarbit    13783040
+1470 0495 return       0
+1471 0713 branch       105
+1472 0030 getvarbit    13783296
+1473 0495 return       0
+1474 0713 branch       102
+1475 0030 getvarbit    13783552
+1476 0495 return       0
+1477 0713 branch       99
+1478 0030 getvarbit    13783808
+1479 0495 return       0
+1480 0713 branch       96
+1481 0030 getvarbit    13784064
+1482 0495 return       0
+1483 0713 branch       93
+1484 0030 getvarbit    13784320
+1485 0495 return       0
+1486 0713 branch       90
+1487 0030 getvarbit    13784576
+1488 0495 return       0
+1489 0713 branch       87
+1490 0030 getvarbit    13784832
+1491 0495 return       0
+1492 0713 branch       84
+1493 0030 getvarbit    13833728
+1494 0495 return       0
+1495 0713 branch       81
+1496 0030 getvarbit    13937152
+1497 0495 return       0
+1498 0713 branch       78
+1499 0030 getvarbit    13942528
+1500 0495 return       0
+1501 0713 branch       75
+1502 0511 push         (0, 0)
+1503 0511 push         (0, 0)
+1504 0511 push         (0, 17455)
+1505 0895 gosub        2832
+1506 067c              0
+1507 0495 return       0
+1508 0713 branch       68
+1509 0895 gosub        182
+1510 0495 return       0
+1511 0713 branch       65
+1512 0511 push         (0, 0)
+1513 0895 gosub        18307
+1514 0495 return       0
+1515 0713 branch       61
+1516 0511 push         (0, 2)
+1517 0895 gosub        18307
+1518 0495 return       0
+1519 0713 branch       57
+1520 0511 push         (0, 3)
+1521 0895 gosub        18307
+1522 0495 return       0
+1523 0713 branch       53
+1524 0511 push         (0, 4)
+1525 0895 gosub        18307
+1526 0495 return       0
+1527 0713 branch       49
+1528 0511 push         (0, 5)
+1529 0895 gosub        18307
+1530 0495 return       0
+1531 0713 branch       45
+1532 0511 push         (0, 6)
+1533 0895 gosub        18307
+1534 0495 return       0
+1535 0713 branch       41
+1536 0030 getvarbit    14197760
+1537 0495 return       0
+1538 0713 branch       38
+1539 0511 push         (0, 0)
+1540 0495 return       0
+1541 0713 branch       35
+1542 0895 gosub        11987
+1543 0495 return       0
+1544 0713 branch       32
+1545 0030 getvarbit    14576896
+1546 0495 return       0
+1547 0713 branch       29
+1548 0030 getvarbit    14576640
+1549 0495 return       0
+1550 0713 branch       26
+1551 0030 getvarbit    14604032
+1552 0495 return       0
+1553 0713 branch       23
+1554 0030 getvarbit    12883712
+1555 0495 return       0
+1556 0713 branch       20
+1557 0030 getvarbit    12886272
+1558 0495 return       0
+1559 0713 branch       17
+1560 0030 getvarbit    13083392
+1561 0495 return       0
+1562 0713 branch       14
+1563 0030 getvarbit    15373568
+1564 0495 return       0
+1565 0713 branch       11
+1566 0030 getvarbit    15373824
+1567 0495 return       0
+1568 0713 branch       8
+1569 0030 getvarbit    15374080
+1570 0495 return       0
+1571 0713 branch       5
+1572 0030 getvarbit    15472384
+1573 0511 push         (0, 0)
+1574 0511 push         (0, 1)
+1575 0895 gosub        12377
+1576 0495 return       0
+1577 035e iload        0
+1578 0511 push         (0, 7538)
+1579 0540              0
+1580 0592 istore       1
+1581 035e iload        1
+1582 0511 push         (0, 0)
+1583 0454              1
+1584 0713 branch       9
+1585 035e iload        1
+1586 0895 gosub        12835
+1587 0511 push         (0, 6)
+1588 073d              1
+1589 0713 branch       2
+1590 0511 push         (0, 1)
+1591 0495 return       0
+1592 0511 push         (0, 0)
+1593 0495 return       0
+1594 035e iload        0
+1595 0511 push         (0, 7536)
+1596 0540              0
+1597 0511 push         (0, 0)
+1598 0647 branch_eq    1
+1599 0713 branch       31
+1600 035e iload        0
+1601 0511 push         (0, 7513)
+1602 0540              0
+1603 051a switch       1
+1604 0713 branch       3
+1605 0511 push         (0, 0)
+1606 0495 return       0
+1607 0713 branch       23
+1608 035e iload        0
+1609 0511 push         (0, -1)
+1610 0412 branch_ne    1
+1611 0713 branch       12
+1612 035e iload        0
+1613 0511 push         (0, 8966)
+1614 0540              0
+1615 0511 push         (0, -1)
+1616 0412 branch_ne    1
+1617 0713 branch       6
+1618 035e iload        0
+1619 0511 push         (0, 8966)
+1620 0540              0
+1621 0891              0
+1622 0495 return       0
+1623 0713 branch       7
+1624 0511 push         (2, "GET: The struct for '")
+1625 035e iload        0
+1626 0511 push         (0, 7527)
+1627 0540              0
+1628 0511 push         (2, "' does not have an entry, and doesn't use settings_var_reference")
+1629 0267              3
+1630 0895 gosub        12478
+1631 0511 push         (0, 0)
+1632 0495 return       0
+1633 0511 push         (0, 0)
+1634 0495 return       0
+SWITCHES [{-1: 1, 41497: 6, 41498: 9, 41499: 12, 41500: 15, 49437: 18, 41504: 21, 41509: 24, 4107: 27, 41510: 30, 51059: 33, 51060: 38, 38945: 41, 41505: 44, 41506: 47, 41507: 50, 15425: 53, 41508: 56, 41502: 59, 41501: 62, 41511: 65, 41512: 68, 41513: 71, 41514: 74, 41515: 77, 41516: 80, 41517: 83, 41518: 86, 41519: 89, 41520: 92, 41521: 95, 41522: 98, 42725: 101, 42726: 104, 42728: 107, 38946: 110, 39247: 113, 47994: 116, 47995: 119, 47996: 122, 42729: 125, 42730: 128, 42774: 131, 42775: 134, 42776: 137, 42777: 140, 42778: 143, 42779: 146, 42780: 149, 42781: 152, 42782: 155, 42783: 158, 42784: 161, 39403: 164, 39404: 167, 47997: 170, 47998: 173, 47999: 176, 42785: 179, 42786: 182, 42787: 185, 42788: 188, 42789: 191, 42790: 194, 42791: 197, 42792: 200, 42793: 203, 42794: 206, 42795: 209, 42796: 212, 42797: 215, 39405: 218, 39406: 221, 48000: 224, 48001: 227, 48002: 230, 41523: 233, 41525: 237, 41527: 241, 41529: 245, 41531: 249, 41533: 253, 41535: 257, 41537: 261, 41539: 265, 41541: 269, 41524: 273, 41526: 277, 41528: 281, 41530: 285, 41532: 289, 41534: 293, 41536: 297, 41538: 301, 41540: 305, 41542: 309, 41543: 312, 41544: 315, 41545: 318, 41546: 321, 44944: 324, 41548: 327, 41549: 330, 41550: 333, 41551: 336, 41552: 339, 41553: 342, 41554: 345, 41555: 348, 41556: 351, 41557: 354, 41558: 357, 41559: 360, 41560: 363, 41561: 366, 41562: 369, 41563: 372, 41564: 375, 41565: 378, 41566: 381, 41567: 384, 41568: 387, 39206: 390, 41569: 393, 41570: 396, 41571: 399, 4946: 402, 41573: 405, 41574: 408, 41575: 411, 41576: 414, 41577: 417, 41578: 420, 41579: 423, 41581: 426, 41582: 429, 41583: 432, 11805: 435, 49720: 438, 49721: 441, 630: 444, 41584: 447, 41585: 450, 41586: 453, 41587: 456, 41588: 459, 41589: 462, 41590: 465, 41591: 468, 41592: 471, 41593: 474, 41594: 477, 41595: 480, 50639: 483, 40950: 486, 40951: 489, 40952: 492, 41596: 495, 41597: 498, 41598: 501, 41599: 504, 6371: 507, 41601: 510, 41603: 510, 41602: 513, 41604: 513, 32485: 516, 41605: 519, 41606: 522, 41607: 525, 41608: 528, 41609: 531, 41610: 534, 41611: 537, 48003: 540, 48004: 543, 41612: 546, 41613: 549, 41617: 552, 41618: 555, 41614: 558, 41615: 561, 41647: 564, 41648: 567, 41649: 570, 41650: 573, 41651: 576, 41652: 579, 48005: 582, 48006: 585, 6191: 588, 6192: 591, 41653: 594, 41654: 594, 41655: 597, 41656: 600, 21160: 603, 41657: 606, 41658: 606, 41659: 609, 41660: 612, 41661: 615, 41662: 618, 41663: 621, 52676: 624, 52677: 627, 6849: 630, 49185: 633, 49298: 636, 41665: 639, 52679: 642, 11806: 645, 41666: 648, 41740: 651, 4291: 651, 41667: 654, 52678: 654, 41668: 657, 661: 666, 41669: 669, 11977: 674, 41670: 679, 41671: 684, 41672: 689, 41673: 694, 41674: 699, 41675: 704, 41676: 709, 41677: 714, 41678: 719, 41679: 724, 41680: 729, 41681: 734, 41682: 739, 41683: 744, 41684: 749, 41685: 754, 41686: 759, 48007: 764, 41687: 769, 41688: 774, 41689: 779, 41690: 784, 41691: 789, 41692: 794, 41693: 799, 41694: 804, 41695: 809, 37376: 814, 41696: 819, 41697: 822, 41698: 825, 41699: 829, 41700: 833, 41701: 837, 41702: 841, 41703: 845, 41704: 849, 6805: 853, 49585: 857, 19434: 861, 41547: 865, 52278: 869, 382: 873, 52564: 877, 52565: 881, 41705: 885, 41706: 888, 41707: 891, 41708: 894, 41709: 897, 41710: 900, 41711: 903, 41712: 906, 41713: 909, 11978: 912, 6193: 915, 41716: 918, 41717: 921, 41718: 924, 6817: 927, 41719: 930, 41721: 933, 41722: 936, 41723: 939, 46323: 942, 41726: 945, 44894: 948, 41727: 951, 41728: 954, 41730: 957, 44895: 960, 46105: 963, 28859: 966, 31278: 969, 41731: 972, 40607: 975, 41732: 978, 48907: 981, 48908: 986, 41729: 989, 41733: 992, 41734: 995, 41735: 998, 41737: 1001, 41739: 1004, 42836: 1014, 4124: 1017, 1908: 1020, 2540: 1023, 2813: 1026, 41743: 1029, 41744: 1032, 53236: 1035, 53237: 1038, 53238: 1041, 53239: 1044, 41746: 1047, 34086: 1050, 41747: 1053, 41748: 1056, 41749: 1059, 41750: 1062, 41751: 1065, 41752: 1068, 41753: 1071, 41754: 1074, 41755: 1077, 41756: 1080, 41757: 1083, 41758: 1086, 41759: 1089, 41760: 1092, 41761: 1095, 41762: 1098, 41763: 1101, 41764: 1104, 41765: 1107, 41773: 1110, 41772: 1113, 1449: 1116, 41778: 1119, 52416: 1122, 44514: 1125, 6818: 1128, 41779: 1131, 6880: 1148, 1450: 1151, 4290: 1154, 44163: 1157, 44164: 1168, 11766: 1179, 11767: 1182, 11768: 1185, 11769: 1188, 41471: 1191, 44696: 1194, 52850: 1197, 11594: 1200, 52272: 1203, 52273: 1206, 52274: 1209, 52275: 1212, 52276: 1215, 52277: 1218, 44673: 1221, 44674: 1224, 44675: 1227, 44676: 1230, 44677: 1233, 44678: 1236, 44679: 1239, 44680: 1242, 44681: 1245, 44682: 1248, 44683: 1251, 44684: 1254, 44685: 1257, 44686: 1260, 44687: 1263, 44688: 1266, 44689: 1269, 44690: 1272, 44691: 1275, 44692: 1278, 44693: 1281, 44694: 1284, 44695: 1287, 40648: 1290, 5583: 1293, 7096: 1296, 29225: 1299, 29226: 1302, 19409: 1305, 19410: 1308, 25699: 1311, 25700: 1314, 25701: 1317, 25702: 1338, 45332: 1359, 45333: 1362, 45334: 1365, 4947: 1368, 627: 1371, 45336: 1374, 44067: 1377, 44069: 1381, 44086: 1385, 44247: 1389, 44987: 1393, 44988: 1397, 44989: 1401, 44990: 1405, 44991: 1409, 44992: 1413, 44993: 1417, 45066: 1421, 45089: 1425, 45090: 1429, 45091: 1433, 48008: 1437, 48009: 1441, 48010: 1445, 28400: 1449, 47392: 1452, 49438: 1455, 48012: 1458, 48013: 1461, 48014: 1464, 48015: 1467, 48016: 1470, 48017: 1473, 48018: 1476, 48019: 1479, 48020: 1482, 48021: 1485, 48022: 1488, 47643: 1491, 26438: 1494, 47194: 1497, 49801: 1500, 49802: 1507, 49803: 1510, 49804: 1514, 49805: 1518, 49806: 1522, 49807: 1526, 49808: 1530, 49800: 1534, 49810: 1537, 49809: 1540, 24250: 1543, 24331: 1546, 46312: 1549, 49539: 1552, 51675: 1555, 51676: 1558, 52417: 1561, 844: 1564, 52415: 1567, 52681: 1570}, {11: 1, 10: 1, 2: 1}]

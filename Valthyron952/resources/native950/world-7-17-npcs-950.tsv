@@ -1,0 +1,123 @@
+# world-7-17: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 3584..4095, y 8704..9215.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 97 rows over 46 distinct ids and 6 regions; 12 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 3686..3782, y 9013..9137.
+# Wiki pages this block draws from, most pins first:
+#   [[New Varrock guard]] x28; [[New Varrock guard captain]] x8; [[Zombie cow (New Varrock)]] x8; [[Zombie (New Varrock)]] x7
+#   [[Rat]] x3; [[Undead chicken]] x3; [[Skeleton clerk]] x2; [[Apothecary]] x1; [[Aris]] x1; [[Aubury]] x1
+20827	3707	9036	0	0	Apothecary	world-7-17
+26827	3714	9056	0	0	Aris	world-7-17
+20777	3765	9033	0	0	Aubury	world-7-17
+20828	3738	9031	0	0	Bartender	world-7-17
+20772	3731	9064	0	0	Benny	world-7-17
+20847	3740	9106	0	0	Captain Rovin	world-7-17
+20796	3720	9023	0	0	Charlie the Tramp	world-7-17
+20829	3767	9078	0	0	Curator Haig Halen	world-7-17
+20856	3775	9032	1	0	Ernie	world-7-17
+20830	3774	9039	0	0	Evil Dave	world-7-17
+20857	3766	9116	0	0	Father Lawrence	world-7-17
+20781	3698	9046	0	0	Gertrude	world-7-17
+20786	3740	9039	0	0	Hazelmere	world-7-17
+20776	3741	9070	0	0	Horvik	world-7-17
+20790	3765	9109	0	0	Jeremy Clerksin	world-7-17
+20806	3745	9055	0	0	Lowe	world-7-17
+20791	3768	9113	0	0	Martina Scorsby	world-7-17
+20788	3742	9039	0	0	Meg	world-7-17
+20812	3697	9025	0	0	Moira	world-7-17
+20811	3755	9013	0	0	Molly	world-7-17
+20910	3686	9032	0	5	New Varrock guard	world-7-17
+20910	3686	9048	0	5	New Varrock guard	world-7-17
+20910	3687	9031	0	5	New Varrock guard	world-7-17
+20910	3687	9033	0	5	New Varrock guard	world-7-17
+20910	3687	9047	0	5	New Varrock guard	world-7-17
+20910	3687	9049	0	5	New Varrock guard	world-7-17
+20910	3688	9032	0	5	New Varrock guard	world-7-17
+20910	3688	9048	0	5	New Varrock guard	world-7-17
+20910	3691	9037	0	5	New Varrock guard	world-7-17
+20910	3691	9038	0	5	New Varrock guard	world-7-17
+20910	3692	9037	0	5	New Varrock guard	world-7-17
+20910	3694	9060	0	5	New Varrock guard	world-7-17
+20910	3694	9061	0	5	New Varrock guard	world-7-17
+20910	3694	9062	0	5	New Varrock guard	world-7-17
+20910	3718	9094	0	5	New Varrock guard	world-7-17
+20910	3722	9091	0	5	New Varrock guard	world-7-17
+20910	3723	9017	0	5	New Varrock guard	world-7-17
+20910	3724	9016	0	5	New Varrock guard	world-7-17
+20910	3724	9091	0	5	New Varrock guard	world-7-17
+20910	3725	9017	0	5	New Varrock guard	world-7-17
+20910	3729	9093	0	5	New Varrock guard	world-7-17
+20910	3732	9091	0	5	New Varrock guard	world-7-17
+20910	3759	9122	0	5	New Varrock guard	world-7-17
+20910	3759	9123	0	5	New Varrock guard	world-7-17
+20910	3760	9122	0	5	New Varrock guard	world-7-17
+20910	3781	9061	0	5	New Varrock guard	world-7-17
+20910	3782	9060	0	5	New Varrock guard	world-7-17
+20910	3782	9061	0	5	New Varrock guard	world-7-17
+20911	3687	9032	0	5	New Varrock guard captain	world-7-17
+20911	3687	9048	0	5	New Varrock guard captain	world-7-17
+20911	3692	9038	0	5	New Varrock guard captain	world-7-17
+20911	3695	9061	0	5	New Varrock guard captain	world-7-17
+20911	3724	9017	0	5	New Varrock guard captain	world-7-17
+20911	3726	9091	0	5	New Varrock guard captain	world-7-17
+20911	3759	9121	0	5	New Varrock guard captain	world-7-17
+20911	3781	9060	0	5	New Varrock guard captain	world-7-17
+20787	3738	9039	0	0	Pauline Polaris	world-7-17
+20784	3735	9026	0	0	Ping	world-7-17
+20785	3733	9026	0	0	Pong	world-7-17
+2682	3736	9113	0	5	Rat	world-7-17
+2682	3739	9113	0	5	Rat	world-7-17
+2682	3740	9114	0	5	Rat	world-7-17
+20835	3713	9121	0	0	Reldo	world-7-17
+20782	3699	9055	0	0	Sani	world-7-17
+20887	3723	9137	0	0	Sharathteerk	world-7-17
+20774	3715	9029	0	0	Shopkeeper	world-7-17
+20773	3730	9047	0	0	Shopkeeper	world-7-17
+20816	3753	9116	0	0	Sir Prysin	world-7-17
+20813	3702	9071	0	0	Skeleton clerk	world-7-17
+20814	3762	9053	1	0	Skeleton clerk	world-7-17
+20800	3759	9016	0	0	Straven	world-7-17
+20778	3700	9039	0	0	Tanner	world-7-17
+20780	3716	9049	0	0	Thessalia	world-7-17
+20859	3727	9053	0	0	Tiny Zemouregal	world-7-17
+20789	3740	9044	0	0	Tramp	world-7-17
+20848	3764	9058	0	0	Trial announcer	world-7-17
+20929	3738	9016	0	5	Undead chicken	world-7-17
+20929	3738	9019	0	5	Undead chicken	world-7-17
+20929	3740	9015	0	5	Undead chicken	world-7-17
+20779	3734	9056	0	0	Urist Loric	world-7-17
+20858	3720	9065	0	0	Xuan	world-7-17
+20775	3715	9065	0	0	Zaff	world-7-17
+20916	3706	9096	0	5	Zombie	world-7-17
+20916	3714	9076	0	5	Zombie	world-7-17
+20916	3716	9040	0	5	Zombie	world-7-17
+20916	3743	9077	0	5	Zombie	world-7-17
+20916	3746	9030	0	5	Zombie	world-7-17
+20916	3749	9038	0	5	Zombie	world-7-17
+20916	3757	9027	0	5	Zombie	world-7-17
+20928	3780	9043	0	5	Zombie cow	world-7-17
+20928	3780	9051	0	5	Zombie cow	world-7-17
+20928	3780	9053	0	5	Zombie cow	world-7-17
+20928	3782	9043	0	5	Zombie cow	world-7-17
+20928	3782	9045	0	5	Zombie cow	world-7-17
+20928	3782	9049	0	5	Zombie cow	world-7-17
+20928	3782	9051	0	5	Zombie cow	world-7-17
+20928	3782	9053	0	5	Zombie cow	world-7-17

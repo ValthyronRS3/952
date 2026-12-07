@@ -1,0 +1,103 @@
+# world-5-18: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 2560..3071, y 9216..9727.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 76 rows over 31 distinct ids and 4 regions; 11 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 2588..2993, y 9292..9703.
+# Wiki pages this block draws from, most pins first:
+#   [[Crab]] x10; [[Death wing]] x8; [[Mudskipper]] x8; [[Fish (angel fish)]] x6; [[Fish (neon tetra)]] x6
+#   [[Fish (paradise)]] x6; [[Fish (pearl danio)]] x6; [[Fish (black moor fantail)]] x5; [[Fish (discus)]] x5
+#   [[Mogre Guard]] x4
+3421	2972	9516	1	5	Crab	world-5-18
+3424	2972	9519	1	5	Crab	world-5-18
+3424	2975	9518	1	5	Crab	world-5-18
+3424	2976	9516	1	5	Crab	world-5-18
+3424	2977	9520	1	5	Crab	world-5-18
+3424	2977	9522	1	5	Crab	world-5-18
+3421	2978	9518	1	5	Crab	world-5-18
+3424	2981	9517	1	5	Crab	world-5-18
+3424	2983	9519	1	5	Crab	world-5-18
+3424	2984	9516	1	5	Crab	world-5-18
+79	2796	9304	0	5	Death wing	world-5-18
+79	2799	9308	0	5	Death wing	world-5-18
+79	2800	9301	0	5	Death wing	world-5-18
+79	2803	9296	0	5	Death wing	world-5-18
+79	2806	9292	0	5	Death wing	world-5-18
+79	2808	9308	0	5	Death wing	world-5-18
+79	2811	9296	0	5	Death wing	world-5-18
+79	2811	9301	0	5	Death wing	world-5-18
+118	2930	9699	0	5	Dwarf	world-5-18
+118	2931	9703	0	5	Dwarf	world-5-18
+3448	2957	9503	1	0	Fish	world-5-18
+3445	2958	9490	1	0	Fish	world-5-18
+3438	2958	9500	1	0	Fish	world-5-18
+3432	2959	9485	1	0	Fish	world-5-18
+3433	2959	9495	1	0	Fish	world-5-18
+3439	2960	9500	1	0	Fish	world-5-18
+3444	2962	9480	1	0	Fish	world-5-18
+3438	2962	9503	1	0	Fish	world-5-18
+3440	2963	9488	1	0	Fish	world-5-18
+3428	2963	9492	1	0	Fish	world-5-18
+3435	2963	9498	1	0	Fish	world-5-18
+3430	2964	9485	1	0	Fish	world-5-18
+3441	2964	9496	1	0	Fish	world-5-18
+3441	2964	9502	1	0	Fish	world-5-18
+3446	2967	9498	1	0	Fish	world-5-18
+3437	2969	9494	1	0	Fish	world-5-18
+3443	2971	9486	1	0	Fish	world-5-18
+3439	2972	9494	1	0	Fish	world-5-18
+3446	2972	9500	1	0	Fish	world-5-18
+3447	2973	9490	1	0	Fish	world-5-18
+3435	2974	9492	1	0	Fish	world-5-18
+3440	2975	9495	1	0	Fish	world-5-18
+3431	2976	9485	1	0	Fish	world-5-18
+3429	2976	9490	1	0	Fish	world-5-18
+3432	2978	9481	1	0	Fish	world-5-18
+3442	2978	9498	1	0	Fish	world-5-18
+3429	2980	9485	1	0	Fish	world-5-18
+3445	2981	9482	1	0	Fish	world-5-18
+3433	2981	9493	1	0	Fish	world-5-18
+3431	2983	9487	1	0	Fish	world-5-18
+3443	2983	9490	1	0	Fish	world-5-18
+3448	2984	9496	1	0	Fish	world-5-18
+3434	2986	9494	1	0	Fish	world-5-18
+3444	2988	9492	1	0	Fish	world-5-18
+3430	2988	9497	1	0	Fish	world-5-18
+3442	2992	9485	1	0	Fish	world-5-18
+3447	2993	9498	1	0	Fish	world-5-18
+3420	2968	9523	0	0	Mogre Guard	world-5-18
+3420	2969	9512	0	0	Mogre Guard	world-5-18
+3420	2980	9511	0	0	Mogre Guard	world-5-18
+3420	2990	9519	0	0	Mogre Guard	world-5-18
+3422	2948	9522	0	5	Mudskipper	world-5-18
+3422	2949	9525	0	5	Mudskipper	world-5-18
+3423	2949	9528	0	5	Mudskipper	world-5-18
+3422	2951	9522	0	5	Mudskipper	world-5-18
+3423	2952	9525	0	5	Mudskipper	world-5-18
+3422	2952	9528	0	5	Mudskipper	world-5-18
+3422	2953	9523	0	5	Mudskipper	world-5-18
+3422	2954	9530	0	5	Mudskipper	world-5-18
+3465	2975	9512	1	0	Nung	world-5-18
+47	2930	9701	0	5	Rat	world-5-18
+47	2932	9687	0	5	Rat	world-5-18
+47	2932	9692	0	5	Rat	world-5-18
+47	2932	9697	0	5	Rat	world-5-18
+929	2792	9327	0	5	Ungadulu	world-5-18
+460	2588	9489	0	0	Wizard Frumscone	world-5-18

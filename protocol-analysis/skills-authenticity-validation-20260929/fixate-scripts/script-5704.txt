@@ -1,0 +1,20 @@
+SCRIPT 5704 SWITCHES []
+0 0030 getvarbit    7940864
+1 0030 getvarbit    7941120
+2 001d add          0
+3 0030 getvarbit    7941376
+4 001d add          0
+5 0030 getvarbit    7941632
+6 001d add          0
+7 0030 getvarbit    7941888
+8 001d add          0
+9 0030 getvarbit    7942656
+10 001d add          0
+11 0030 getvarbit    7942400
+12 001d add          0
+13 0511 push         (0, 7)
+14 0511 push         (0, 100)
+15 059d scale        0
+16 0495 return       0
+17 0511 push         (0, 0)
+18 0495 return       0

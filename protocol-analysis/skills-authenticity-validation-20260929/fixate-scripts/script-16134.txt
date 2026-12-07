@@ -1,0 +1,14 @@
+SCRIPT 16134 SWITCHES [{1: 1, 2: 4, 0: 7}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       8
+3 0511 push         (2, 'Leaving in:')
+4 0495 return       0
+5 0713 branch       5
+6 0511 push         (2, 'Arriving in:')
+7 0495 return       0
+8 0713 branch       2
+9 0511 push         (2, 'Buy limit refresh:')
+10 0495 return       0
+11 0511 push         (2, '')
+12 0495 return       0

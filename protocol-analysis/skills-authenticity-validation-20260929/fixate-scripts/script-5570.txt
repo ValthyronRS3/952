@@ -1,0 +1,18 @@
+SCRIPT 5570 SWITCHES []
+0 0511 push         (0, 7602286)
+1 0592 istore       0
+2 0895 gosub        6431
+3 0511 push         (0, 1)
+4 0647 branch_eq    1
+5 0713 branch       10
+6 035e iload        0
+7 00d0              0
+8 0511 push         (0, 30)
+9 0730              0
+10 035e iload        0
+11 0166              0
+12 0511 push         (0, 0)
+13 0511 push         (0, 0)
+14 035e iload        0
+15 07c5              0
+16 0495 return       0

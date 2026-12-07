@@ -1,0 +1,15 @@
+# Native950 Grand Exchange Favourites
+
+23 September2026. Struct36724 mounts interface707. Its eighteen-entry invtype890 is encoded by cache2/5/890=`02001200`. Current server accounts are members; native scripts additionally implement the six-entry free-account presentation. Persistent values live in the new exchange ledger account, through Native950GrandExchange.favourites/setFavourites; this helper never edits inventory, money or orders.
+
+`15011(890)` calls15012 to rebuild the native three-column grid, renders cache item icons/names, and closes its built-in search pane. Each occupied record consumes exactly three dynamic actor children under707:12:3n buy,3n+1 remove,3n+2 edit. The next actor3*count is Add ifcapacity remains. Proof:10410->10899 appends one actor; each11624->11606/11627 icon appends one actor. All graphics live under707:11 separately, so drawing-child counts are not mistaken for actor indices.
+
+The offer editor's actual star is105:144 child0, created by15021->15023. Inv890 controls the filled/empty star and native Add/Remove captions. That operation must reach Favourites.handle before the main GE UI consumes105 events. Both star and row mutations verify the current genuine-clerk interaction; the star obtains its item identity from the server-side selected offer, never from a client-supplied item field.
+
+Native15018 opens707:15 search. Script20905 invokes native market-only search with argument1. Search-result script11703 sends a GrandExchangeItemAction, shared with the main offer editor. The root routes this to Favourites.selection first; it is accepted only while this helper has an Add/Edit pending inpage5:4 with a snapshot of the current favourites list. Search completion revalidates that snapshot, current actor context, canonical market eligibility, uniqueness and capacity. Walking, closing, unrelated input and timeout cancel the pending request.
+
+Price script15013 has eight integer arguments and six long arguments according to its actual footer(12intlocals,0stringlocals,7longlocals,8intargs,0stringargs,6longargs). It receives890,0,six IDs,six long prices. Three six-item batches cover a full list. Each price widget carries native param7221 identifying the item, preventing a price batch from writing another item's value. Missing padded IDs are-1. Discontinued-rare prices are not truncated to signed-int.
+
+The shared RUNCLIENTSCRIPT writer now accepts native descriptor`l`: parser1400f760d tests0x6c and calls1400feb20;1400feb2e advances8 and1400feb3a loads the qword;1400feb43 onward reverses byte order, producing BE64. Payload values remain in reverse descriptor order, as integer/string arguments already were. `tools/verify_950_ge_favourites.py` asserts these witnesses, the argument footer, current actors/search/star, and69 cache hashes.
+
+Root hooks: constructor(Player,Channel,Navigation);bootstrap after exchange persistence binding;opened/closed page notifications;handle before mainGE.handle;selection before mainGE.selectItem;cancel/close/tick/inputActive for shared lifecycle. Live UI inspection remains a separate validation step; cache-derived actors do not imply a completed live test.

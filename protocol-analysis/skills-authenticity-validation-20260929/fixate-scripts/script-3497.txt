@@ -1,0 +1,43 @@
+SCRIPT 3497 SWITCHES [{21: 1, 27: 4, 33: 7, 39: 10}]
+0 0511 push         (0, -1)
+1 0592 istore       2
+2 0511 push         (2, 'This slot is only available when a loadout includes a one-handed weapon.')
+3 0717 sstore       0
+4 035e iload        0
+5 051a switch       0
+6 0713 branch       11
+7 0511 push         (0, 7602315)
+8 0592 istore       2
+9 0713 branch       8
+10 0511 push         (0, 7602264)
+11 0592 istore       2
+12 0713 branch       5
+13 0511 push         (0, 7602281)
+14 0592 istore       2
+15 0713 branch       2
+16 0511 push         (0, 7602310)
+17 0592 istore       2
+18 035e iload        2
+19 0511 push         (0, -1)
+20 0412 branch_ne    1
+21 0713 branch       19
+22 035e iload        1
+23 035e iload        2
+24 00e4              0
+25 035e iload        1
+26 0511 push         (0, 0)
+27 0647 branch_eq    1
+28 0713 branch       8
+29 0511 push         (0, 8799)
+30 025a sload        0
+31 035e iload        2
+32 0511 push         (0, -1)
+33 0511 push         (2, 'sii')
+34 035e iload        2
+35 054b              0
+36 0713 branch       4
+37 0511 push         (0, -1)
+38 0511 push         (2, '')
+39 035e iload        2
+40 054b              0
+41 0495 return       0

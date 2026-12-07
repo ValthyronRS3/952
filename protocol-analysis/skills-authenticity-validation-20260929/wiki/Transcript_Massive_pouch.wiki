@@ -1,0 +1,33 @@
+{{Dialogue|item}}
+
+==Tooltip==
+===With the Pouch Protector relic power not activated===
+{{Item Tooltip|
+<poem>
+Capacity: 18
+Charges remaining: [number]/756
+</poem>
+}}
+===With the Pouch Protector relic power activated===
+{{Item Tooltip|
+<poem>
+Capacity: 18
+Charges remaining: {{Colour|#00F000|Infinite - Relic active}}
+</poem>
+}}
+
+==Fill==
+===Only on the very first time===
+* {{Tact|removes=Massive pouch (new)}} {{Tact|receives=Massive pouch (degraded)}}
+===Without essence in backpack===
+* {{RSFont|You have no essence in your inventory.|colour=#EB2F2F}}
+* {{Tact|pop-up}}
+** {{Pop-up|You have no essence in your inventory.|warning=yes}}
+===With the pouch full===
+* {{RSFont|Your pouch is full.|colour=#EB2F2F}}
+* {{Tact|pop-up}}
+** {{Pop-up|Your pouch is full.|warning=yes}}
+===With a used massive pouch already in backpack or bank===
+* {{RSFont|You can only have one massive pouch at a time.|colour=#EB2F2F}}
+* {{Tact|pop-up}}
+** {{Pop-up|You can only have one massive pouch at a time.|warning=yes}}

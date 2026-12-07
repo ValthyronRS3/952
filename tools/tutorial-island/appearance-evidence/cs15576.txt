@@ -1,0 +1,12 @@
+0000 0511 push         (2, 'Randomise')
+0001 0717 sstore       0
+0002 01ca getvar       34445824
+0003 051a switch       0
+0004 0713 branch       2
+0005 0511 push         (2, 'Randomise All')
+0006 0717 sstore       0
+0007 025a sload        0
+0008 0511 push         (0, 93061253)
+0009 03c8              0
+0010 0495 return       0
+SWITCHES [{0: 1}]

@@ -1,0 +1,2 @@
+from pathlib import Path
+s=Path('tools/authenticity-20261001/fetch_nexus.py').read_text();a=s.index('titles=');b=s.index('\nq=',a);s=s[:a]+"titles=['Meilyr Clan Store','Harmony pillar farmer','Lady Meilyr','Harmony moss seed','Bomb vial','Powerburst vial']"+s[b:];s=s.replace("'nexus-wiki.json'","'meilyr-wiki.json'").replace("p['title'].replace(' ','_')","p['title'].replace(':','_').replace('/','_').replace(' ','_')");Path('tools/authenticity-20261001/fetch_meilyr.py').write_text(s)

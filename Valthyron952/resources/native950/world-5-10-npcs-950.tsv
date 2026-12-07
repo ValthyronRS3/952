@@ -1,0 +1,134 @@
+# world-5-10: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 2560..3071, y 5120..5631.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 107 rows over 42 distinct ids and 5 regions; 3 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 2655..2935, y 5188..5614.
+# Wiki pages this block draws from, most pins first:
+#   [[Cave bug larva]] x18; [[Cave bug]] x15; [[Big frog]] x13; [[Molanisk]] x10; [[Cave slime]] x9
+#   [[Spring Elemental]] x8; [[Summer Elemental]] x6; [[Winter Elemental]] x6; [[Autumn Elemental]] x5
+#   [[Cave crawler]] x5
+5533	2898	5460	0	0	Autumn Elemental	world-5-10
+5535	2899	5449	0	0	Autumn Elemental	world-5-10
+5536	2903	5451	0	0	Autumn Elemental	world-5-10
+5537	2904	5457	0	0	Autumn Elemental	world-5-10
+5538	2917	5455	0	0	Autumn Elemental	world-5-10
+1829	2696	5227	0	5	Big frog	world-5-10
+1829	2697	5223	0	5	Big frog	world-5-10
+1829	2698	5219	0	5	Big frog	world-5-10
+1829	2701	5217	0	5	Big frog	world-5-10
+1829	2727	5200	0	5	Big frog	world-5-10
+1829	2729	5189	0	5	Big frog	world-5-10
+1829	2729	5196	0	5	Big frog	world-5-10
+1829	2729	5202	0	5	Big frog	world-5-10
+1829	2741	5194	0	5	Big frog	world-5-10
+1829	2741	5205	0	5	Big frog	world-5-10
+1829	2743	5199	0	5	Big frog	world-5-10
+1829	2744	5203	0	5	Big frog	world-5-10
+1829	2745	5198	0	5	Big frog	world-5-10
+5750	2697	5221	0	5	Cave bug	world-5-10
+5750	2711	5231	0	5	Cave bug	world-5-10
+1832	2712	5233	0	5	Cave bug	world-5-10
+1832	2713	5237	0	5	Cave bug	world-5-10
+5750	2715	5224	0	5	Cave bug	world-5-10
+1832	2715	5240	0	5	Cave bug	world-5-10
+1832	2715	5241	0	5	Cave bug	world-5-10
+1832	2716	5227	0	5	Cave bug	world-5-10
+1832	2716	5235	0	5	Cave bug	world-5-10
+1832	2721	5224	0	5	Cave bug	world-5-10
+5750	2738	5193	0	5	Cave bug	world-5-10
+5750	2738	5206	0	5	Cave bug	world-5-10
+5750	2744	5221	0	5	Cave bug	world-5-10
+1832	2745	5220	0	5	Cave bug	world-5-10
+1832	2747	5217	0	5	Cave bug	world-5-10
+1833	2698	5229	0	0	Cave bug larva	world-5-10
+1833	2702	5216	0	0	Cave bug larva	world-5-10
+1833	2711	5230	0	0	Cave bug larva	world-5-10
+1833	2712	5208	0	0	Cave bug larva	world-5-10
+1833	2713	5194	0	0	Cave bug larva	world-5-10
+1833	2713	5239	0	0	Cave bug larva	world-5-10
+1833	2714	5233	0	0	Cave bug larva	world-5-10
+1833	2716	5201	0	0	Cave bug larva	world-5-10
+1833	2720	5235	0	0	Cave bug larva	world-5-10
+1833	2724	5188	0	0	Cave bug larva	world-5-10
+1833	2727	5198	0	0	Cave bug larva	world-5-10
+1833	2729	5234	0	0	Cave bug larva	world-5-10
+1833	2735	5234	0	0	Cave bug larva	world-5-10
+1833	2737	5206	0	0	Cave bug larva	world-5-10
+1833	2741	5231	0	0	Cave bug larva	world-5-10
+1833	2745	5215	0	0	Cave bug larva	world-5-10
+1833	2745	5218	0	0	Cave bug larva	world-5-10
+1833	2745	5223	0	0	Cave bug larva	world-5-10
+1603	2708	5214	0	5	Cave crawler	world-5-10
+1601	2710	5211	0	5	Cave crawler	world-5-10
+1602	2711	5203	0	5	Cave crawler	world-5-10
+1600	2712	5215	0	5	Cave crawler	world-5-10
+1601	2712	5224	0	5	Cave crawler	world-5-10
+1831	2696	5232	0	5	Cave slime	world-5-10
+1831	2697	5234	0	5	Cave slime	world-5-10
+1831	2698	5236	0	5	Cave slime	world-5-10
+1831	2699	5233	0	5	Cave slime	world-5-10
+1831	2700	5235	0	5	Cave slime	world-5-10
+1831	2700	5238	0	5	Cave slime	world-5-10
+1831	2726	5235	0	5	Cave slime	world-5-10
+1831	2728	5236	0	5	Cave slime	world-5-10
+1831	2731	5235	0	5	Cave slime	world-5-10
+1828	2731	5192	0	5	Giant frog	world-5-10
+1828	2731	5205	0	5	Giant frog	world-5-10
+1828	2745	5206	0	5	Giant frog	world-5-10
+5824	2713	5262	0	0	Goblin fish	world-5-10
+5824	2714	5287	0	0	Goblin fish	world-5-10
+5751	2703	5227	0	5	Molanisk	world-5-10
+5751	2704	5215	0	5	Molanisk	world-5-10
+5751	2712	5193	0	5	Molanisk	world-5-10
+5751	2713	5213	0	5	Molanisk	world-5-10
+5751	2727	5234	0	5	Molanisk	world-5-10
+5751	2730	5205	0	5	Molanisk	world-5-10
+5751	2732	5221	0	5	Molanisk	world-5-10
+5751	2740	5209	0	5	Molanisk	world-5-10
+5751	2742	5231	0	5	Molanisk	world-5-10
+5751	2747	5206	0	5	Molanisk	world-5-10
+6731	2655	5614	0	0	Queen of Snow	world-5-10
+5780	2722	5313	0	0	Reldak	world-5-10
+1631	2727	5223	0	5	Rock slug	world-5-10
+1631	2729	5221	0	5	Rock slug	world-5-10
+1632	2729	5223	0	5	Rock slug	world-5-10
+1631	2731	5222	0	5	Rock slug	world-5-10
+5539	2922	5471	0	0	Spring Elemental	world-5-10
+5540	2924	5463	0	0	Spring Elemental	world-5-10
+5545	2925	5475	0	0	Spring Elemental	world-5-10
+5541	2926	5461	0	0	Spring Elemental	world-5-10
+5544	2928	5469	0	0	Spring Elemental	world-5-10
+5546	2931	5477	0	0	Spring Elemental	world-5-10
+5542	2934	5460	0	0	Spring Elemental	world-5-10
+5543	2935	5468	0	0	Spring Elemental	world-5-10
+5547	2907	5488	0	0	Summer Elemental	world-5-10
+5548	2907	5495	0	0	Summer Elemental	world-5-10
+5549	2910	5493	0	0	Summer Elemental	world-5-10
+5550	2912	5485	0	0	Summer Elemental	world-5-10
+5552	2921	5495	0	0	Summer Elemental	world-5-10
+5551	2923	5490	0	0	Summer Elemental	world-5-10
+14365	2736	5244	3	0	Talent scout	world-5-10
+5554	2891	5470	0	0	Winter Elemental	world-5-10
+5557	2891	5483	0	0	Winter Elemental	world-5-10
+5555	2897	5478	0	0	Winter Elemental	world-5-10
+5553	2899	5466	0	0	Winter Elemental	world-5-10
+5556	2900	5480	0	0	Winter Elemental	world-5-10
+5558	2900	5485	0	0	Winter Elemental	world-5-10

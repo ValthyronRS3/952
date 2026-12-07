@@ -1,0 +1,23 @@
+SCRIPT 10446 SWITCHES []
+0 0511 push         (0, 0)
+1 0195 setvar       35212544
+2 035e iload        6
+3 035e iload        7
+4 035e iload        9
+5 035e iload        8
+6 0730              0
+7 059d scale        0
+8 0592 istore       12
+9 035e iload        0
+10 035e iload        1
+11 035e iload        2
+12 035e iload        3
+13 035e iload        4
+14 035e iload        5
+15 035e iload        8
+16 035e iload        9
+17 035e iload        12
+18 035e iload        10
+19 035e iload        11
+20 0895 gosub        10450
+21 0495 return       0

@@ -1,0 +1,25 @@
+0000 035e iload        0
+0001 0005              0
+0002 035e iload        1
+0003 0005              0
+0004 035e iload        0
+0005 035e iload        1
+0006 0511 push         (0, 0)
+0007 0511 push         (0, 0)
+0008 035e iload        0
+0009 087a              0
+0010 0511 push         (0, -1)
+0011 035e iload        2
+0012 0511 push         (0, -1)
+0013 035e iload        3
+0014 025a sload        0
+0015 035e iload        4
+0016 0511 push         (0, 0)
+0017 035e iload        5
+0018 025a sload        1
+0019 035e iload        6
+0020 0895 gosub        3376
+0021 07ca              0
+0022 07ca              0
+0023 0495 return       0
+SWITCHES []

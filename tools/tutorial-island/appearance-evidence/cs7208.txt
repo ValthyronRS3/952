@@ -1,0 +1,47 @@
+0000 025a sload        0
+0001 025f              0
+0002 0511 push         (0, 0)
+0003 00ab              1
+0004 0713 branch       31
+0005 025a sload        0
+0006 0511 push         (2, ' ')
+0007 0511 push         (2, '')
+0008 0895 gosub        2332
+0009 025f              0
+0010 0511 push         (0, 0)
+0011 00ab              1
+0012 0713 branch       23
+0013 01ca getvar       34126848
+0014 0511 push         (0, 7)
+0015 0647 branch_eq    1
+0016 0713 branch       4
+0017 025a sload        0
+0018 0895 gosub        7209
+0019 080c              0
+0020 0713 branch       14
+0021 01ca getvar       34126848
+0022 0511 push         (0, 11)
+0023 0647 branch_eq    1
+0024 0713 branch       4
+0025 025a sload        0
+0026 0895 gosub        17392
+0027 05ec              0
+0028 0713 branch       6
+0029 01ca getvar       34126848
+0030 0511 push         (0, 9)
+0031 0647 branch_eq    1
+0032 0713 branch       2
+0033 025a sload        0
+0034 077b              0
+0035 0713 branch       5
+0036 01ca getvar       34126592
+0037 051a switch       0
+0038 028f              0
+0039 035e iload        0
+0040 0895 gosub        10522
+0041 0895 gosub        378
+0042 0511 push         (0, 11)
+0043 0511 push         (0, 0)
+0044 0895 gosub        8841
+0045 0495 return       0
+SWITCHES [{}]

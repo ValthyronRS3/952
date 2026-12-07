@@ -1,0 +1,51 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Magic auto-attack	28069	MAGIC	-	0	1368	0.5	ROLL	LANDING	2	4	-	-	-	Kerapac, the bound	Infobox Monster	37182367	max_magic = 1368; speed = 4; Kerapac's auto-attack is a simple magic attack that can be mitigated using any protection prayer	APX-kerapac-auto-flight
+Shatter	28069	MAGIC	-	0	1368	0.5	ROLL	LANDING	3	4	-	-	-	Kerapac, the bound/Strategies	Attacks - Shatter	37174287	This deals one instance of magic damage, before Kerapac starts to siphon from the rift	APX-kerapac-shatter
+Rift energy	28069	MAGIC	-	0	1368	0.5	ALWAYS	LANDING	2	2	-	-	-	Kerapac, the bound/Strategies	Attacks - Shatter	37174287	drawing dangerous energy that inflicts about 5 hits of damage, all of which have 100% accuracy	APX-kerapac-rift
+Jumping Slam	28069	MELEE	-	0	1339	0.5	ALWAYS	LANDING	4	4	-	-	stun:5;bind:5	Kerapac, the bound/Strategies	Attacks - Jumping Slam	37174287	dealing melee damage to anyone within 2 spaces of him (covering a 7x7 AoE) that also applies a stun and bind for 3 seconds	APX-kerapac-slam
+Rooted strike	28069	MELEE	-	1500	1500	0.5	ALWAYS	LANDING	0	2	-	-	-	Kerapac, the bound/Strategies	Attacks - Jumping Slam	37174287	The first two slams will root Kerapac in place, where he can deal rapid hits of 1,500 melee damage in a small radius around him	APX-kerapac-root
+Lightning Strike	28069	TYPELESS	SOFT	2000	4000	0	ALWAYS	LANDING	4	1	-	-	-	Kerapac, the bound/Strategies	Attacks - Lightning Strike	37174287	This lightning hits anywhere from 2000-4000 soft typeless damage every tick the player is in its area-of-effect	APX-kerapac-lightning
+Time thread tear energy	28072	TYPELESS	SOFT	0	500	0	ALWAYS	LANDING	0	5	-	-	-	Kerapac, the bound/Strategies	Hard Mode - Phases	37174287	As long as one tear is present in the arena, all players will take up to 500 soft typeless damage every few ticks	APX-kerapac-tear-cadence
+Echo magic attack	28076	MAGIC	-	0	2123	0.5	ROLL	LANDING	2	4	-	-	-	Echo of Kerapac	Infobox Monster	37142857	max_magic = 2123; speed = 4; These echoes attack with magic	APX-kerapac-auto-flight
+const:phaseEndLp	28069	TYPELESS	SOFT	50000	50000	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Normal Mode	37174287	He phases when he falls below 50,000 health	-
+const:phaseStartLp	28069	TYPELESS	SOFT	200000	200000	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Normal Mode	37174287	Kerapac possesses a maximum of 200,000 health	-
+const:phaseStartLpHard	28069	TYPELESS	SOFT	450000	450000	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Hard Mode	37174287	Kerapac possesses a maximum of 450,000 health	-
+const:phase4Lp	28069	TYPELESS	SOFT	75000	75000	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Normal Mode	37174287	Kerapac will become enraged and heal 25,000 life points, starting the phase at 75,000 life points	-
+const:phase4LpHard	28069	TYPELESS	SOFT	200000	200000	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Hard Mode - Phase 4	37174287	Kerapac will heal himself 150,000 health (to 200,000 health)	-
+const:transitionTicks	28069	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Normal Mode	37174287	at which point he becomes invincible to all damage for a few seconds	APX-kerapac-transition
+const:autosBeforeShatter	28069	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Normal Mode	37174287	3 auto-attacks | Shatter	-
+const:autosBeforeSlam	28069	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Normal Mode	37174287	3 auto-attacks | Jumping Slam	-
+const:autosBeforeLightning	28069	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Normal Mode	37174287	3 auto-attacks | Lightning Strike	-
+const:autosAfterLightning	28069	TYPELESS	SOFT	4	4	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Normal Mode	37174287	4 auto-attacks | Repeat	-
+const:furyStart	28069	TYPELESS	SOFT	25	25	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Normal Mode	37174287	starting with a stack of 25	-
+const:furyPerAuto	28069	TYPELESS	SOFT	10	10	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Normal Mode	37174287	Kerapac gains ten of these stacks for every auto-attack he performs	-
+const:furyMax	28069	TYPELESS	SOFT	200	200	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Normal Mode	37174287	Kerapac will accumulate up to 200 stacks	-
+const:furyDamagePercentPerStack	28069	TYPELESS	SOFT	1	1	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac's Fury	Infobox Buff	36255476	Each stack increases damage output by 1%	-
+const:furyPrayerHundredthsPerStack	28069	TYPELESS	SOFT	25	25	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac's Fury	Infobox Buff	36255476	breaks through protection prayers by 0.25%	-
+const:furyCloneKilled	28069	TYPELESS	SOFT	25	25	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac's Fury	Status effect info	36255476	25 stacks when a player clone dies	-
+const:furyEchoRestrained	28069	TYPELESS	SOFT	50	50	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac's Fury	Status effect info	36255476	gain 50 stacks when an echo of Kerapac dies	-
+const:furyAllRestrained	28069	TYPELESS	SOFT	25	25	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac's Fury	Status effect info	36255476	When all echoes of Kerapac die, Kerapac himself gains an additional 25 stacks	-
+const:shatterStunTicks	28069	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Shatter	37174287	applies a single instance of a 1.8 second stun and bind to the player	-
+const:riftPulses	28069	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Shatter	37174287	inflicts about 5 hits of damage	-
+const:riftPulseTicks	28069	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Shatter	37174287	drawing dangerous energy that inflicts about 5 hits of damage	APX-kerapac-rift
+const:tearDistance	28069	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Shatter	37174287	sending a rift in time behind the player	APX-kerapac-shatter
+const:slamRadius	28069	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Jumping Slam	37174287	anyone within 2 spaces of him (covering a 7x7 AoE)	-
+const:slamCount	28069	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Jumping Slam	37174287	Kerapac jumps 3 times	-
+const:rootedSlams	28069	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Jumping Slam	37174287	The first two slams will root Kerapac in place	-
+const:rootMaxTicks	28069	TYPELESS	SOFT	75	75	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Jumping Slam	37174287	Kerapac will remain rooted for 45 seconds if the player chooses to tank the entire mechanic	-
+const:rootRadius	28069	TYPELESS	SOFT	1	1	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Jumping Slam	37174287	rapid hits of 1,500 melee damage in a small radius around him	APX-kerapac-root
+const:rootIntensifyPercent	28069	TYPELESS	SOFT	10	10	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Jumping Slam	37174287	rapid hard melee hits that intensify in strength the longer he remains in this state	APX-kerapac-root
+const:rootDamageTakenPercent	28069	TYPELESS	SOFT	50	50	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Jumping Slam	37174287	While rooted, he takes 50% less damage	-
+const:lightningWidth	28069	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Lightning Strike	37174287	The lightning has a deceptively large area of effect	APX-kerapac-lightning
+const:lightningStepTicks	28069	TYPELESS	SOFT	1	1	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Lightning Strike	37174287	A wall of lightning will then appear in a random direction	APX-kerapac-lightning
+const:warpTicks	28069	TYPELESS	SOFT	17	17	0	ALWAYS	LANDING	0	0	-	-	-	Extra action button	Warp Time	37059244	After ten seconds, the values of life points, prayer points, adrenaline, and the cooldowns of abilities will be reset	-
+const:warpCooldownTicks	28069	TYPELESS	SOFT	50	50	0	ALWAYS	LANDING	0	0	-	-	-	Extra action button	Warp Time	37059244	30 seconds	-
+const:warpAntiSpamTicks	28069	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound	Update history	37182367	Added a 1.2s cooldown timer on the Warp Time ability	-
+const:unsyncedPercent	28069	TYPELESS	SOFT	10	10	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Hard Mode - Phase 4	37174287	Until the player jumps into any player clone of their choice, the echoes will take massively reduced damage	APX-kerapac-unsynced
+const:echoCloneMin	28069	TYPELESS	SOFT	800	800	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Hard Mode - Phase 4	37174287	dealing around 800-1,200 damage as critical hits against the player clones with no fury stacks	-
+const:echoCloneMax	28069	TYPELESS	SOFT	1200	1200	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Hard Mode - Phase 4	37174287	dealing around 800-1,200 damage as critical hits against the player clones with no fury stacks	-
+const:cloneShotMax	28069	TYPELESS	SOFT	200	200	0	ALWAYS	LANDING	0	0	-	-	-	Player clone	Description	37143925	The clones have very poor damage and health compared to the Kerapac echo	APX-kerapac-clone-shot
+const:drainRadius	28069	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Entrance	37174287	The player needs to run to the drain, and Kerapac will leap down	APX-kerapac-drain
+const:entranceTicks	28069	TYPELESS	SOFT	12	12	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Attacks - Entrance	37174287	Use a vulnerability bomb on Kerapac after the animation ends	APX-kerapac-entrance
+const:rearmTicks	28069	TYPELESS	SOFT	20	20	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound	Instance information	37182367	No non-instanced version available	APX-kerapac-rearm
+const:tearCadenceTicks	28069	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Kerapac, the bound/Strategies	Hard Mode - Phases	37174287	all players will take up to 500 soft typeless damage every few ticks	APX-kerapac-tear-cadence

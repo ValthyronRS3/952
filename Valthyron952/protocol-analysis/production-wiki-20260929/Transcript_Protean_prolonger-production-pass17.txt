@@ -1,0 +1,26 @@
+{{Dialogue|item}}
+
+==Activate 1==
+* {{Tact|removes=protean prolonger}}
+* {{Qact|The player receives the Protean Prolonger buff.}}
+* {{RSFont|You now have 10 minutes of Protean Prolonger time remaining.|color=#00FF00}}
+* {{Tact|popup}}
+** {{Pop-up|You now have 10 minutes of Protean Prolonger time remaining.|color=#00FF00|shadow=no}}
+
+==Activate X==
+* {{tinput|How many would you like to use?}} 
+** {{Tact|(After entering a positive amount:)}}
+*** {{Tact|removes=the specified number of protean prolongers in backpack}}
+*** {{Qact|The player receives the Protean Prolonger buff.}}
+*** {{RSFont|You now have [number] minutes of Protean Prolonger time remaining.|color=#00FF00}}
+*** {{Tact|popup}}
+**** {{Pop-up|You now have [number] minutes of Protean Prolonger time remaining.|color=#00FF00|shadow=no}}
+** {{Tcond|If zero is entered:}}
+*** {{Tact|end}}
+
+==Activate all==
+* {{Tact|removes=all protean prolongers in backpack}}
+* {{Qact|The player receives the Protean Prolonger buff.}}
+* {{RSFont|You now have [number] minutes of Protean Prolonger time remaining.|color=#00FF00}}
+* {{Tact|popup}}
+** {{Pop-up|You now have [number] minutes of Protean Prolonger time remaining.|color=#00FF00|shadow=no}}

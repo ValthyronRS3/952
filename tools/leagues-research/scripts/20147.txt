@@ -1,0 +1,97 @@
+// script 20147  args int=0 str=0 callers=20145,20146,20244
+0000 getvar                       3152384 ; varp 12314
+0001 gosub                        20117
+0002 istore                       0
+0003 iload                        0
+0004 push                         -1
+0005 branch_eq                    1
+0006 branch                       7
+0007 push                         "Attempted lookup without an active league: "
+0008 getvar                       3152384 ; varp 12314
+0009 push                         10
+0010 op947_2b5                    0
+0011 op947_267                    2
+0012 gosub                        12478
+0013 return                       0
+0014 iload                        0
+0015 push                         1335744
+0016 push                         0
+0017 db_getfield                  0
+0018 istore                       1
+0019 iload                        1
+0020 op947_891                    0
+0021 istore                       2
+0022 iload                        0
+0023 push                         1335488
+0024 push                         0
+0025 db_getfield                  0
+0026 iload                        2
+0027 gosub                        1854
+0028 iload                        0
+0029 push                         1335440
+0030 push                         0
+0031 db_getfield                  0
+0032 istore                       3
+0033 push                         -1
+0034 istore                       4
+0035 push                         0
+0036 istore                       5
+0037 iload                        3
+0038 push                         1339392
+0039 op947_72a                    0
+0040 istore                       6
+0041 push                         0
+0042 istore                       7
+0043 push                         0
+0044 istore                       8
+0045 iload                        5
+0046 iload                        6
+0047 op947_3f2                    1
+0048 branch                       37
+0049 iload                        3
+0050 push                         1339392
+0051 iload                        5
+0052 db_getfield                  0
+0053 istore                       4
+0054 iload                        4
+0055 push                         1343520
+0056 push                         0
+0057 db_getfield                  0
+0058 istore                       8
+0059 iload                        2
+0060 iload                        8
+0061 op947_3f2                    1
+0062 branch                       16
+0063 iload                        5
+0064 push                         0
+0065 branch_eq                    1
+0066 branch                       3
+0067 push                         63
+0068 setvarbit                    14951424 ; varbit 58404
+0069 branch                       4
+0070 iload                        5
+0071 push                         1
+0072 op947_730                    0
+0073 setvarbit                    14951424 ; varbit 58404
+0074 iload                        7
+0075 setvarbit                    14951680 ; varbit 58405
+0076 iload                        8
+0077 setvarbit                    14951936 ; varbit 58406
+0078 return                       0
+0079 iload                        8
+0080 istore                       7
+0081 iload                        5
+0082 push                         1
+0083 add                          0
+0084 istore                       5
+0085 branch                       -41
+0086 iload                        5
+0087 push                         1
+0088 op947_730                    0
+0089 setvarbit                    14951424 ; varbit 58404
+0090 push                         1048575
+0091 setvarbit                    14951680 ; varbit 58405
+0092 push                         1048575
+0093 setvarbit                    14951936 ; varbit 58406
+0094 return                       0
+SWITCHES []

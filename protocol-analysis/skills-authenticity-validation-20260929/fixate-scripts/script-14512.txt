@@ -1,0 +1,22 @@
+SCRIPT 14512 SWITCHES [{2631: 1, 2632: 4, 2633: 7, 2634: 10, 2635: 13}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       14
+3 0030 getvarbit    11783168
+4 0495 return       0
+5 0713 branch       11
+6 0030 getvarbit    11783424
+7 0495 return       0
+8 0713 branch       8
+9 0030 getvarbit    11783680
+10 0495 return       0
+11 0713 branch       5
+12 0030 getvarbit    11783936
+13 0495 return       0
+14 0713 branch       2
+15 0030 getvarbit    11784192
+16 0495 return       0
+17 0511 push         (0, 0)
+18 0495 return       0
+19 0511 push         (0, 0)
+20 0495 return       0

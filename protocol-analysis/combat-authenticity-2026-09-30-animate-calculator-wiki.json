@@ -1,0 +1,50 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "-1": {
+        "ns": 828,
+        "title": "Module:Animate Dead",
+        "missing": ""
+      },
+      "1047491": {
+        "pageid": 1047491,
+        "ns": 0,
+        "title": "Aspect of Evasion",
+        "revisions": [
+          {
+            "revid": 36669285,
+            "parentid": 0,
+            "timestamp": "2025-03-04T02:20:01Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "#REDIRECT [[Aspects]]"
+              }
+            }
+          }
+        ]
+      },
+      "831956": {
+        "pageid": 831956,
+        "ns": 116,
+        "title": "Calculator:Combat/Animate Dead",
+        "revisions": [
+          {
+            "revid": 37138267,
+            "parentid": 36828414,
+            "timestamp": "2026-08-04T07:05:22Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "*": "<noinclude>{{Affiliated Discord/PVME}}{{JSCalculator}}{{Calc use|Calculator:Template/Combat/Animate Dead}}</noinclude>\n<!-- Parameters to pass to the calculator.  This part is hidden on the page.  -->\n<!-- param=Parameter Name|Displayed Name|Default Value|Input Type -->\n{{#vardefine:size|32}}\n<div class=\"jcConfig\">\n template  = Calculator:Template/Combat/Animate Dead\n form      = animateDeadCalcForm\n result    = animateDeadCalcResult\n \n param     = statgroup|Player [[Defence]] Level||group|defenceLevel\n param     = defenceLevel|[[File:Defence.png|link=Defence|{{#var:size}}px]] Current Defence level|99|int|1-255||Player's current level after boosts. Valid values are 1-255.\n \n param     = geargroup|Player Equipped [[Magic]] [[Armour#Tank|Tank Armour]]||group|headSlot,headSlotTier,bodySlot,bodySlotTier,legsSlot,legsSlotTier,glovesSlot,glovesSlotTier,bootsSlot,bootsSlotTier,shieldSlot,shieldSlotType,shieldSlotTier,capeSlot,capeSlotTier\n param     = headSlot|{{plinkp|Worn Equipment#Head slot|pic=Head slot|size=x{{#var:size}}}} Head slot|No|check|Yes,No|true=headSlotTier\n param     = headSlotTier|Tier|90|int|1-99\n param     = bodySlot|{{plinkp|Worn Equipment#Torso slot|pic=Torso slot|size=x{{#var:size}}}} Body slot|No|check|Yes,No|true=bodySlotTier\n param     = bodySlotTier|Tier|90|int|1-99\n param     = legsSlot|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot|size=x{{#var:size}}}} Legs slot|No|check|Yes,No|true=legsSlotTier\n param     = legsSlotTier|Tier|90|int|1-99\n param     = glovesSlot|{{plinkp|Worn Equipment#Hands slot|pic=Gloves slot|size=x{{#var:size}}}} Gloves slot|No|check|Yes,No|true=glovesSlotTier\n param     = glovesSlotTier|Tier|90|int|1-99\n param     = bootsSlot|{{plinkp|Worn Equipment#Feet slot|pic=Feet slot|size=x{{#var:size}}}} Boots slot|No|check|Yes,No|true=bootsSlotTier\n param     = bootsSlotTier|Tier|90|int|1-99\n param     = shieldSlot|{{plinkp|Worn Equipment#Off-hand slot|pic=Off-hand slot|size=x{{#var:size}}}} Shield slot|No|check|Yes,No|true=shieldSlotType,shieldSlotTier\n param     = shieldSlotType|Type|Shield|buttonselect|Shield,Rebounder\n param     = shieldSlotTier|Tier|90|int|1-99||Choice of shield or rebounder affects the calculation. Use the actual tier of the shield/rebounder. For example, if using a [[Merciless kiteshield]] or a [[Kalphite rebounder]], then a value of 90 should be used.\n param     = capeSlot|{{plinkp|Worn Equipment#Back slot|pic=Back slot|size=x{{#var:size}}}} Cape slot|No|check|Yes,No|true=capeSlotTier|There are currently only two capes in the game that qualify. These two capes are the tier 40 [[ancient cloak]] and the tier 65 [[third age druidic cloak]].\n param     = capeSlotTier|Tier|65|int|1-99\n \n param     = damagegroup|Damage Taken||group|pvmorpvp,damagetoggle,damage,damageLow,damageHigh\n param     = pvmorpvp|{{plinkp|War's Retreat|pic=Marks of War}} {{plinkp|Player killing|pic=Skull (status)}} PvM or PvP?|PvM|buttonselect|PvM,PvP||Animate Dead has a maximum damage reduction of 60% in PvM and 40% in PvP.\n param     = damagetoggle|Select output||buttonselect|Single,Range|Single=damage;Range=damageLow,damageHigh\n param     = damage|Base damage taken|500|int|1-32767||Specifically, the value used here should be right before the Animate Dead buff is applied to the player.\n param     = damageLow|Base damage taken (lower bound)|400|int|1-32767||Specifically, the value used here should be right before the Animate Dead buff is applied to the player.\n param     = damageHigh|Base damage taken (upper bound)|600|int|1-32767||Specifically, the value used here should be right before the Animate Dead buff is applied to the player.\n \n param     = plotgroup|Plot Options||group|outputType,scale\n param     = outputType|Select output|Percent damage reduction|buttonselect|Percent damage reduction,Life points subtracted\n param     = scale|Select scale|Linear|buttonselect|Linear,Logarithmic\n</div>\n\n<!-- Here is the visible part of the calculator: the form and result -->\n<div id=\"animateDeadCalcForm\">This text will disappear if the form is loaded properly.</div>\n<div id=\"animateDeadCalcResult\">This text will disappear if the form is submitted.</div>\n<noinclude>{{/doc}}[[Category:Calculators]]</noinclude>"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

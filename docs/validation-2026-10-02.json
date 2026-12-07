@@ -1,0 +1,266 @@
+{
+  "date": "2026-10-02",
+  "pairedCache": 2721,
+  "cacheIncluded": false,
+  "unitTests": {
+    "tests": 3674,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "suites": 417
+  },
+  "focusedAcceptance": [
+    {
+      "program": "Native950AchievementNecromancyCombatAcceptance",
+      "exit": 0,
+      "seconds": 5.44,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS: Necromancy combat achievements, 23 actual casts, deaths, mode and save checks"
+      ]
+    },
+    {
+      "program": "Native950AchievementRunecraftingAcceptance",
+      "exit": 0,
+      "seconds": 7.12,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS: Eternal weapon achievement, 89 actual creation, imbuing, refusal, retry and save checks"
+      ]
+    },
+    {
+      "program": "Native950AchievementsAcceptance",
+      "exit": 0,
+      "seconds": 10.47,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS native achievement evaluation and history: 28174 checks."
+      ]
+    },
+    {
+      "program": "Native950BankPresetsAcceptance",
+      "exit": 0,
+      "seconds": 16.0,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS bank presets: 239 assertions across18 exact native slots, real bank deposits/loads, current preview containers, toggles, save restore, actor guards and closed-bank replay."
+      ]
+    },
+    {
+      "program": "Native950BankQualityAcceptance",
+      "exit": 0,
+      "seconds": 14.81,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS: bank quality - tab selection/icon/orientation avoid full containers; reopen restores saved visible tab and first-deposit automatic switching; drags retire X requests; rejected drags repair state without counting transfers; same-tick modified-item drag replay rejected"
+      ]
+    },
+    {
+      "program": "Native950ClassicHudAcceptance",
+      "exit": 0,
+      "seconds": 8.09,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS classic HUD: 66 actual-cache checks, permanent quests, management return, truthful familiar state, controls, cargo and stale-input guards; pixels require live client verification."
+      ]
+    },
+    {
+      "program": "Native950CrystalTreeAcceptance",
+      "exit": 0,
+      "seconds": 5.3,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS Native950CrystalTreeAcceptance: 1086 mapped rotations, chopping, regrowth, loot and portal checks"
+      ]
+    },
+    {
+      "program": "Native950CurrencyPouchAcceptance",
+      "exit": 0,
+      "seconds": 15.0,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS Native950CurrencyPouchAcceptance 68 checks"
+      ]
+    },
+    {
+      "program": "Native950GraceAcceptance",
+      "exit": 0,
+      "seconds": 5.48,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS Native950GraceAcceptance: 60 necklace custody, porter, enchantment, prayer and save checks"
+      ]
+    },
+    {
+      "program": "Native950InventionTutorialAcceptance",
+      "exit": 1,
+      "seconds": 4.34,
+      "knownDevFailure": false,
+      "summary": [],
+      "failureTail": [
+        "\tat java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440)",
+        "\tat java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)",
+        "\tat com.rs.game.player.client.Native950InventionTutorialAcceptance.main(Native950InventionTutorialAcceptance.java:63)",
+        "Caused by: java.lang.AssertionError: Actual encrypted Doc Talk opens NPC speech [Congratulations! You have completed: 'Crafting 5' - Reach level 5 in the Crafting skill., Congratulations! You have completed: 'Crafting 10' - Reach level 10 in the Crafting skill., Congratulations! You have completed: 'Crafting 20' - Reach level 20 in the Crafting skill., Congratulations! You have completed: 'Crafting 30' - Reach level 30 in the Crafting skill., Congratulations! You have completed: 'Crafting 40' - Reach level 40 in the Crafting skill., Congratulations! You have completed: 'Crafting 50' - Reach level 50 in the Crafting skill., Congratulations! You have completed: 'Crafting 60' - Reach level 60 in the Crafting skill., Congratulations! You have completed: 'Crafting 70' - Reach level 70 in the Crafting skill., Congratulations! You have completed: 'Crafting 80' - Reach level 80 in the Crafting skill., Congratulations! You have completed: 'Divination 5' - Reach level 5 in the Divination skill., Congratulations! You have completed: 'Divination 10' - Reach level 10 in the Divination skill., Congratulations! You have completed: 'Divination 20' - Reach level 20 in the Divination skill., Congratulations! You have completed: 'Divination 30' - Reach level 30 in the Divination skill., Congratulations! You have completed: 'Divination 40' - Reach level 40 in the Divination skill., Congratulations! You have completed: 'Divination 50' - Reach level 50 in the Divination skill., Congratulations! You have completed: 'Divination 60' - Reach level 60 in the Divination skill., Congratulations! You have completed: 'Divination 70' - Reach level 70 in the Divination skill., Congratulations! You have completed: 'Divination 80' - Reach level 80 in the Divination skill., Congratulations! You have completed: 'Smithing 5' - Reach level 5 in the Smithing skill., Congratulations! You have completed: 'Smithing 10' - Reach level 10 in the Smithing skill., Congratulations! You have completed: 'Smithing 20' - Reach level 20 in the Smithing skill., Congratulations! You have completed: 'Smithing 30' - Reach level 30 in the Smithing skill., Congratulations! You have completed: 'Smithing 40' - Reach level 40 in the Smithing skill., Congratulations! You have completed: 'Smithing 50' - Reach level 50 in the Smithing skill., Congratulations! You have completed: 'Smithing 60' - Reach level 60 in the Smithing skill., Congratulations! You have completed: 'Smithing 70' - Reach level 70 in the Smithing skill., Congratulations! You have completed: 'Smithing 80' - Reach level 80 in the Smithing skill., You cannot move to that interaction right now.]",
+        "\tat com.rs.game.player.client.Native950InventionTutorialAcceptance.check(Native950InventionTutorialAcceptance.java:16)",
+        "\tat com.rs.game.player.client.Native950InventionTutorialAcceptance.talk(Native950InventionTutorialAcceptance.java:25)",
+        "\tat com.rs.game.player.client.Native950InventionTutorialAcceptance.talk(Native950InventionTutorialAcceptance.java:19)",
+        "\tat com.rs.game.player.client.Native950InventionTutorialAcceptance.run(Native950InventionTutorialAcceptance.java:42)",
+        "\tat com.rs.game.player.client.Native950InventionTutorialAcceptance.lambda$main$0(Native950InventionTutorialAcceptance.java:63)",
+        "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:419)",
+        "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1316)",
+        "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+      ]
+    },
+    {
+      "program": "Native950NecromancyFeaturesAcceptance",
+      "exit": 0,
+      "seconds": 25.95,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS Native950NecromancyFeaturesAcceptance 136 checks"
+      ]
+    },
+    {
+      "program": "Native950NexusAcceptance",
+      "exit": 0,
+      "seconds": 6.38,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS Native950NexusAcceptance: 60 native nexus custody, crafting, combat and save checks"
+      ]
+    },
+    {
+      "program": "Native950RunePouchesAcceptance",
+      "exit": 0,
+      "seconds": 5.52,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS Native950RunePouchesAcceptance: 178 pouch route, rune payment, tooltip and persistence checks"
+      ]
+    },
+    {
+      "program": "Native950TutorialAdmissionAcceptance",
+      "exit": 0,
+      "seconds": 51.22,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS Tutorial admission: 159 checks, 14 encrypted inputs; new/resumed/existing profiles, HUD restoration and real rat kill through mainland teleport"
+      ]
+    },
+    {
+      "program": "Native950TutorialAppearanceAcceptance",
+      "exit": 0,
+      "seconds": 4.8,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS Tutorial appearance: 4287 checks; 1243 encrypted inputs; 174 styles; 132 palette rows; 307 saved completions"
+      ]
+    },
+    {
+      "program": "Native950TutorialIslandDepartureAcceptance",
+      "exit": 0,
+      "seconds": 4.61,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS: Tutorial departure 35 checks"
+      ]
+    },
+    {
+      "program": "Native950TutorialIslandFlowAcceptance",
+      "exit": 1,
+      "seconds": 8.38,
+      "knownDevFailure": false,
+      "summary": [],
+      "failureTail": [
+        "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: native lodestone map",
+        "\tat java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345)",
+        "\tat java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440)",
+        "\tat java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)",
+        "\tat com.rs.game.player.client.Native950TutorialIslandFlowAcceptance.main(Native950TutorialIslandFlowAcceptance.java:51)",
+        "Caused by: java.lang.AssertionError: native lodestone map",
+        "\tat com.rs.game.player.client.Native950TutorialIslandFlowAcceptance.check(Native950TutorialIslandFlowAcceptance.java:6)",
+        "\tat com.rs.game.player.client.Native950TutorialIslandFlowAcceptance.run(Native950TutorialIslandFlowAcceptance.java:41)",
+        "\tat com.rs.game.player.client.Native950TutorialIslandFlowAcceptance.lambda$main$0(Native950TutorialIslandFlowAcceptance.java:51)",
+        "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:419)",
+        "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1316)",
+        "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+      ]
+    },
+    {
+      "program": "Native950TutorialIslandLessonsAcceptance",
+      "exit": 0,
+      "seconds": 7.92,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS: Tutorial Island lessons 94 checks."
+      ]
+    },
+    {
+      "program": "Native950WeeklyShopAcceptance",
+      "exit": 0,
+      "seconds": 4.45,
+      "knownDevFailure": false,
+      "summary": [
+        "PASS Native950WeeklyShopAcceptance: 1264 weekly stock, midnight, offline and Meilyr checks"
+      ]
+    }
+  ],
+  "developmentFailureComparison": [
+    {
+      "program": "Native950TutorialIslandFlowAcceptance",
+      "exit": 1,
+      "assertion": [
+        "Caused by: java.lang.AssertionError: native lodestone map"
+      ]
+    },
+    {
+      "program": "Native950InventionTutorialAcceptance",
+      "exit": 1,
+      "assertion": [
+        "Caused by: java.lang.AssertionError: Actual encrypted Doc Talk opens NPC speech [Congratulations! You have completed: 'Crafting 5' - Reach level 5 in the Crafting skill., Congratulations! You have completed: 'Crafting 10' - Reach level 10 in the Crafting skill., Congratulations! You have completed: 'Crafting 20' - Reach level 20 in the Crafting skill., Congratulations! You have completed: 'Crafting 30' - Reach level 30 in the Crafting skill., Congratulations! You have completed: 'Crafting 40' - Reach level 40 in the Crafting skill., Congratulations! You have completed: 'Crafting 50' - Reach level 50 in the Crafting skill., Congratulations! You have completed: 'Crafting 60' - Reach level 60 in the Crafting skill., Congratulations! You have completed: 'Crafting 70' - Reach level 70 in the Crafting skill., Congratulations! You have completed: 'Crafting 80' - Reach level 80 in the Crafting skill., Congratulations! You have completed: 'Divination 5' - Reach level 5 in the Divination skill., Congratulations! You have completed: 'Divination 10' - Reach level 10 in the Divination skill., Congratulations! You have completed: 'Divination 20' - Reach level 20 in the Divination skill., Congratulations! You have completed: 'Divination 30' - Reach level 30 in the Divination skill., Congratulations! You have completed: 'Divination 40' - Reach level 40 in the Divination skill., Congratulations! You have completed: 'Divination 50' - Reach level 50 in the Divination skill., Congratulations! You have completed: 'Divination 60' - Reach level 60 in the Divination skill., Congratulations! You have completed: 'Divination 70' - Reach level 70 in the Divination skill., Congratulations! You have completed: 'Divination 80' - Reach level 80 in the Divination skill., Congratulations! You have completed: 'Smithing 5' - Reach level 5 in the Smithing skill., Congratulations! You have completed: 'Smithing 10' - Reach level 10 in the Smithing skill., Congratulations! You have completed: 'Smithing 20' - Reach level 20 in the Smithing skill., Congratulations! You have completed: 'Smithing 30' - Reach level 30 in the Smithing skill., Congratulations! You have completed: 'Smithing 40' - Reach level 40 in the Smithing skill., Congratulations! You have completed: 'Smithing 50' - Reach level 50 in the Smithing skill., Congratulations! You have completed: 'Smithing 60' - Reach level 60 in the Smithing skill., Congratulations! You have completed: 'Smithing 70' - Reach level 70 in the Smithing skill., Congratulations! You have completed: 'Smithing 80' - Reach level 80 in the Smithing skill., You cannot move to that interaction right now.]"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "program": "Verify950Kt",
+      "summary": [
+        "PASS IF_OPENTOP (19 bytes)",
+        "PASS IF_OPENSUB (23 bytes)",
+        "PASS IF_SETHIDE (5 bytes)",
+        "PASS RUNCLIENTSCRIPT mixed arguments (16 bytes)",
+        "PASS RUNCLIENTSCRIPT lobby init (5 bytes)",
+        "PASS REBUILD_NORMAL 950 header (18 bytes)",
+        "PASS REBUILD_NORMAL raw header matches the codec",
+        "PASS PLAYER_INFO 950 appearance mask, length and body bias",
+        "PASS wearpos slot LEB128 vectors",
+        "PASS PLAYER_INFO walk step vectors",
+        "PASS walk request decode vectors",
+        "PASS IF_SETEVENTS backpack (12 bytes)",
+        "PASS IF_SETEVENTS run orb 1465:15 (12 bytes)",
+        "PASS IF_SETEVENTS 950 wire vectors",
+        "PASS actual950 backpack bootstrap Use source and target masks",
+        "PASS actual950 bank single modal-anchor mount and matching close",
+        "PASS interface button decode against live captures",
+        "PASS varbit and varc payload vectors",
+        "PASS collision group key and fail-closed behaviour",
+        "PASS actual950 twelve-icon ribbon, unsigned selections, terminator and eight management actors",
+        "PASS expanded ribbon pins against paired950 cache"
+      ],
+      "exit": 0
+    },
+    {
+      "program": "com.rs.tools.modern.Native950CachePreflight",
+      "summary": [
+        "PASS 950 cache preflight: 950 identity table, UI table, toolbelt, native Make-X and Smithing/Smelting, settings (including pending controls), dialogue, quantity input, world map, lodestone network and teleport effects, ordinary HP bars, melee hitmarks, animations, starter equipment, melee weapon/armour tables, training creatures, ranged weapon/ammunition tables, Runecrafting, Divination, Thieving, Hunter, Crafting, Summoning Smithing, Slayer masters, three Agility courses, and the fourth-pass Prayer, Fletching, Mining, Herblore, Cooking, Firemaking, Ranged and Necromancy bindings, and the level-up fireworks and jingles, the destroy prompt, the money pouch and its backpack counter, and Cook's Assistant, and the modern-area NPC population, and the eleven wiki city/town NPC overlay tables"
+      ],
+      "exit": 0
+    }
+  ],
+  "js5PayloadChecks": 5145,
+  "engineSha256": "5a563ca02c78f36f5160103b2b45df2225b7c701b77d7618341208d870fc06d0",
+  "frontendRebuilt": true,
+  "liveClientTested": false,
+  "synchronizedFiles": 10974
+}

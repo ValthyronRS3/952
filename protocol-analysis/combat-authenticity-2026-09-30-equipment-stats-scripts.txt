@@ -1,0 +1,3919 @@
+SCRIPT 8453 sha256=1fbf8e23b3f61ed61d2b9a9e36a5bb97ad04c0109c42037b0119a160f9028406 instructions=3
+   0 035e iload        0
+   1 0895 gosub        8454
+   2 0495 return       0
+SWITCHES []
+SCRIPT 8454 sha256=c6cf2d55422cc042953ef59e1af9b69235d9654b2cee05ef0141a765a3b1a1b9 instructions=786
+   0 0511 push         (0, 0)
+   1 0592 istore       1
+   2 035e iload        0
+   3 0511 push         (0, 102170649)
+   4 0647 branch_eq    1
+   5 0713 branch       2
+   6 0511 push         (0, 1)
+   7 0592 istore       1
+   8 01ca getvar       34260992 domain=2 id=2760
+   9 0511 push         (0, 0)
+  10 03f2              1
+  11 0713 branch       4
+  12 00d9              0
+  13 0511 push         (0, 2)
+  14 0730              0
+  15 0195 setvar       34260992 domain=2 id=2760
+  16 035e iload        1
+  17 0511 push         (0, 1)
+  18 0647 branch_eq    1
+  19 0713 branch       20
+  20 0511 push         (0, 102170634)
+  21 087a              0
+  22 0511 push         (0, 102170637)
+  23 054e              0
+  24 0511 push         (0, 0)
+  25 0511 push         (0, 0)
+  26 0511 push         (0, 102170637)
+  27 0055              0
+  28 0511 push         (0, 102170631)
+  29 087a              0
+  30 0511 push         (0, 102170635)
+  31 054e              0
+  32 0511 push         (0, 0)
+  33 0511 push         (0, 0)
+  34 0511 push         (0, 102170635)
+  35 0055              0
+  36 035e iload        0
+  37 01ca getvar       34748416 domain=2 id=4664
+  38 0895 gosub        8467
+  39 0713 branch       10
+  40 01ca getvar       34261248 domain=2 id=2761
+  41 0511 push         (0, 0)
+  42 03f2              1
+  43 0713 branch       3
+  44 035e iload        0
+  45 0511 push         (0, 0)
+  46 0895 gosub        8459
+  47 035e iload        0
+  48 01ca getvar       34261504 domain=2 id=2762
+  49 0895 gosub        8467
+  50 035e iload        1
+  51 0511 push         (0, 1)
+  52 0647 branch_eq    1
+  53 0713 branch       18
+  54 0511 push         (2, '')
+  55 0511 push         (0, 102170642)
+  56 03c8              0
+  57 0511 push         (0, 0)
+  58 0511 push         (0, 0)
+  59 0511 push         (0, 1)
+  60 0511 push         (0, 2)
+  61 0511 push         (0, 102170643)
+  62 07c5              0
+  63 0511 push         (2, '')
+  64 0511 push         (0, 102170632)
+  65 03c8              0
+  66 0511 push         (0, 0)
+  67 0511 push         (0, 0)
+  68 0511 push         (0, 1)
+  69 0511 push         (0, 2)
+  70 0511 push         (0, 102170644)
+  71 07c5              0
+  72 035e iload        0
+  73 0895 gosub        8461
+  74 07ca              0
+  75 07ca              0
+  76 035e iload        0
+  77 0895 gosub        8463
+  78 035e iload        0
+  79 0895 gosub        8465
+  80 0511 push         (2, '')
+  81 0717 sstore       0
+  82 0511 push         (0, -1)
+  83 0592 istore       2
+  84 0511 push         (0, 102170714)
+  85 054e              0
+  86 0511 push         (0, 102170713)
+  87 054e              0
+  88 0454              1
+  89 0713 branch       58
+  90 035e iload        1
+  91 0511 push         (0, 1)
+  92 0647 branch_eq    1
+  93 0713 branch       54
+  94 0511 push         (2, 'MH')
+  95 0511 push         (0, 102170714)
+  96 03c8              0
+  97 0511 push         (2, 'Main Hand')
+  98 0717 sstore       0
+  99 0511 push         (0, 102170713)
+ 100 0592 istore       2
+ 101 0511 push         (0, 3876)
+ 102 025a sload        0
+ 103 0511 push         (0, -2147483645)
+ 104 0511 push         (0, -2147483643)
+ 105 0511 push         (2, 'sii')
+ 106 035e iload        2
+ 107 054b              0
+ 108 0511 push         (0, 8805)
+ 109 0511 push         (2, '')
+ 110 035e iload        2
+ 111 039a              0
+ 112 0511 push         (2, 'OH')
+ 113 0511 push         (0, 102170722)
+ 114 03c8              0
+ 115 0511 push         (2, 'Off Hand')
+ 116 0717 sstore       0
+ 117 0511 push         (0, 102170721)
+ 118 0592 istore       2
+ 119 0511 push         (0, 3876)
+ 120 025a sload        0
+ 121 0511 push         (0, -2147483645)
+ 122 0511 push         (0, -2147483643)
+ 123 0511 push         (2, 'sii')
+ 124 035e iload        2
+ 125 054b              0
+ 126 0511 push         (0, 8805)
+ 127 0511 push         (2, '')
+ 128 035e iload        2
+ 129 039a              0
+ 130 0511 push         (2, 'A')
+ 131 0511 push         (0, 102170755)
+ 132 03c8              0
+ 133 0511 push         (2, 'Abilities')
+ 134 0717 sstore       0
+ 135 0511 push         (0, 102170754)
+ 136 0592 istore       2
+ 137 0511 push         (0, 3876)
+ 138 025a sload        0
+ 139 0511 push         (0, -2147483645)
+ 140 0511 push         (0, -2147483643)
+ 141 0511 push         (2, 'sii')
+ 142 035e iload        2
+ 143 054b              0
+ 144 0511 push         (0, 8805)
+ 145 0511 push         (2, '')
+ 146 035e iload        2
+ 147 039a              0
+ 148 0511 push         (2, "<col=F3B13F>Attack type</col> determines the style of weapon or spell you're using. Some enemies are weak to specific attack styles. Exploit your enemies' weaknesses to hit more often.")
+ 149 0717 sstore       0
+ 150 035e iload        1
+ 151 0511 push         (0, 1)
+ 152 0647 branch_eq    1
+ 153 0713 branch       3
+ 154 0511 push         (0, 102170671)
+ 155 0592 istore       2
+ 156 0713 branch       2
+ 157 0511 push         (0, 95879220)
+ 158 0592 istore       2
+ 159 0511 push         (0, 3876)
+ 160 025a sload        0
+ 161 0511 push         (0, -2147483645)
+ 162 0511 push         (0, -2147483643)
+ 163 0511 push         (2, 'sii')
+ 164 035e iload        2
+ 165 054b              0
+ 166 0511 push         (0, 8805)
+ 167 0511 push         (2, '')
+ 168 035e iload        2
+ 169 039a              0
+ 170 035e iload        1
+ 171 0511 push         (0, 1)
+ 172 0647 branch_eq    1
+ 173 0713 branch       3
+ 174 0511 push         (0, 102170693)
+ 175 0592 istore       2
+ 176 0713 branch       2
+ 177 0511 push         (0, 95879242)
+ 178 0592 istore       2
+ 179 0511 push         (0, 3876)
+ 180 025a sload        0
+ 181 0511 push         (0, -2147483645)
+ 182 0511 push         (0, -2147483643)
+ 183 0511 push         (2, 'sii')
+ 184 035e iload        2
+ 185 054b              0
+ 186 0511 push         (0, 8805)
+ 187 0511 push         (2, '')
+ 188 035e iload        2
+ 189 039a              0
+ 190 035e iload        1
+ 191 0511 push         (0, 1)
+ 192 0647 branch_eq    1
+ 193 0713 branch       3
+ 194 0511 push         (0, 102170769)
+ 195 0592 istore       2
+ 196 0713 branch       2
+ 197 0511 push         (0, 95879388)
+ 198 0592 istore       2
+ 199 0511 push         (0, 3876)
+ 200 025a sload        0
+ 201 0511 push         (0, -2147483645)
+ 202 0511 push         (0, -2147483643)
+ 203 0511 push         (2, 'sii')
+ 204 035e iload        2
+ 205 054b              0
+ 206 0511 push         (0, 8805)
+ 207 0511 push         (2, '')
+ 208 035e iload        2
+ 209 039a              0
+ 210 0511 push         (2, '<col=F3B13F>Attack speed</col> determines how quickly you strike with your main-hand/off-hand weapon or spell.')
+ 211 0717 sstore       0
+ 212 035e iload        1
+ 213 0511 push         (0, 1)
+ 214 0647 branch_eq    1
+ 215 0713 branch       3
+ 216 0511 push         (0, 102170676)
+ 217 0592 istore       2
+ 218 0713 branch       2
+ 219 0511 push         (0, 95879225)
+ 220 0592 istore       2
+ 221 0511 push         (0, 3876)
+ 222 025a sload        0
+ 223 0511 push         (0, -2147483645)
+ 224 0511 push         (0, -2147483643)
+ 225 0511 push         (2, 'sii')
+ 226 035e iload        2
+ 227 054b              0
+ 228 0511 push         (0, 8805)
+ 229 0511 push         (2, '')
+ 230 035e iload        2
+ 231 039a              0
+ 232 035e iload        1
+ 233 0511 push         (0, 1)
+ 234 0647 branch_eq    1
+ 235 0713 branch       3
+ 236 0511 push         (0, 102170698)
+ 237 0592 istore       2
+ 238 0713 branch       2
+ 239 0511 push         (0, 95879247)
+ 240 0592 istore       2
+ 241 0511 push         (0, 3876)
+ 242 025a sload        0
+ 243 0511 push         (0, -2147483645)
+ 244 0511 push         (0, -2147483643)
+ 245 0511 push         (2, 'sii')
+ 246 035e iload        2
+ 247 054b              0
+ 248 0511 push         (0, 8805)
+ 249 0511 push         (2, '')
+ 250 035e iload        2
+ 251 039a              0
+ 252 0511 push         (2, '<col=F3B13F>Damage</col> determines the maximum amount of life points you can remove from an enemy in a single strike with your main-hand/off-hand weapon or spell. Using abilities can modify your damage.')
+ 253 0717 sstore       0
+ 254 035e iload        1
+ 255 0511 push         (0, 1)
+ 256 0647 branch_eq    1
+ 257 0713 branch       3
+ 258 0511 push         (0, 102170661)
+ 259 0592 istore       2
+ 260 0713 branch       2
+ 261 0511 push         (0, 95879210)
+ 262 0592 istore       2
+ 263 0511 push         (0, 3876)
+ 264 025a sload        0
+ 265 0511 push         (0, -2147483645)
+ 266 0511 push         (0, -2147483643)
+ 267 0511 push         (2, 'sii')
+ 268 035e iload        2
+ 269 054b              0
+ 270 0511 push         (0, 8805)
+ 271 0511 push         (2, '')
+ 272 035e iload        2
+ 273 039a              0
+ 274 035e iload        1
+ 275 0511 push         (0, 1)
+ 276 0647 branch_eq    1
+ 277 0713 branch       3
+ 278 0511 push         (0, 102170683)
+ 279 0592 istore       2
+ 280 0713 branch       2
+ 281 0511 push         (0, 95879232)
+ 282 0592 istore       2
+ 283 0511 push         (0, 3876)
+ 284 025a sload        0
+ 285 0511 push         (0, -2147483645)
+ 286 0511 push         (0, -2147483643)
+ 287 0511 push         (2, 'sii')
+ 288 035e iload        2
+ 289 054b              0
+ 290 0511 push         (0, 8805)
+ 291 0511 push         (2, '')
+ 292 035e iload        2
+ 293 039a              0
+ 294 0511 push         (2, '<col=F3B13F>Damage</col> determines the maximum amount of life points you can remove from an enemy with a single ability. This is a modification of your normal damage.')
+ 295 0717 sstore       0
+ 296 035e iload        1
+ 297 0511 push         (0, 1)
+ 298 0647 branch_eq    1
+ 299 0713 branch       3
+ 300 0511 push         (0, 102170759)
+ 301 0592 istore       2
+ 302 0713 branch       2
+ 303 0511 push         (0, 95879378)
+ 304 0592 istore       2
+ 305 0511 push         (0, 3876)
+ 306 025a sload        0
+ 307 0511 push         (0, -2147483645)
+ 308 0511 push         (0, -2147483643)
+ 309 0511 push         (2, 'sii')
+ 310 035e iload        2
+ 311 054b              0
+ 312 0511 push         (0, 8805)
+ 313 0511 push         (2, '')
+ 314 035e iload        2
+ 315 039a              0
+ 316 0511 push         (2, '<col=F3B13F>Accuracy</col> affects how likely you are to damage your opponent with your main-hand/off-hand weapon or spell. The higher the accuracy, the more likely you are to damage an enemy.')
+ 317 0717 sstore       0
+ 318 035e iload        1
+ 319 0511 push         (0, 1)
+ 320 0647 branch_eq    1
+ 321 0713 branch       3
+ 322 0511 push         (0, 102170666)
+ 323 0592 istore       2
+ 324 0713 branch       2
+ 325 0511 push         (0, 95879215)
+ 326 0592 istore       2
+ 327 0511 push         (0, 3876)
+ 328 025a sload        0
+ 329 0511 push         (0, -2147483645)
+ 330 0511 push         (0, -2147483643)
+ 331 0511 push         (2, 'sii')
+ 332 035e iload        2
+ 333 054b              0
+ 334 0511 push         (0, 8805)
+ 335 0511 push         (2, '')
+ 336 035e iload        2
+ 337 039a              0
+ 338 035e iload        1
+ 339 0511 push         (0, 1)
+ 340 0647 branch_eq    1
+ 341 0713 branch       3
+ 342 0511 push         (0, 102170688)
+ 343 0592 istore       2
+ 344 0713 branch       2
+ 345 0511 push         (0, 95879237)
+ 346 0592 istore       2
+ 347 0511 push         (0, 3876)
+ 348 025a sload        0
+ 349 0511 push         (0, -2147483645)
+ 350 0511 push         (0, -2147483643)
+ 351 0511 push         (2, 'sii')
+ 352 035e iload        2
+ 353 054b              0
+ 354 0511 push         (0, 8805)
+ 355 0511 push         (2, '')
+ 356 035e iload        2
+ 357 039a              0
+ 358 0511 push         (2, '<col=F3B13F>Accuracy</col> affects how likely you are to damage your opponent with your abilities. The higher the accuracy, the more likely you are to damage an enemy.')
+ 359 0717 sstore       0
+ 360 035e iload        1
+ 361 0511 push         (0, 1)
+ 362 0647 branch_eq    1
+ 363 0713 branch       3
+ 364 0511 push         (0, 102170764)
+ 365 0592 istore       2
+ 366 0713 branch       2
+ 367 0511 push         (0, 95879383)
+ 368 0592 istore       2
+ 369 0511 push         (0, 3876)
+ 370 025a sload        0
+ 371 0511 push         (0, -2147483645)
+ 372 0511 push         (0, -2147483643)
+ 373 0511 push         (2, 'sii')
+ 374 035e iload        2
+ 375 054b              0
+ 376 0511 push         (0, 8805)
+ 377 0511 push         (2, '')
+ 378 035e iload        2
+ 379 039a              0
+ 380 0511 push         (2, '<col=F3B13F>Lifepoints</col> determine how many points of damage you can take before you die.')
+ 381 0717 sstore       0
+ 382 035e iload        1
+ 383 0511 push         (0, 1)
+ 384 0647 branch_eq    1
+ 385 0713 branch       3
+ 386 0511 push         (0, 102170646)
+ 387 0592 istore       2
+ 388 0713 branch       2
+ 389 0511 push         (0, 95879191)
+ 390 0592 istore       2
+ 391 0511 push         (0, 3876)
+ 392 025a sload        0
+ 393 0511 push         (0, -2147483645)
+ 394 0511 push         (0, -2147483643)
+ 395 0511 push         (2, 'sii')
+ 396 035e iload        2
+ 397 054b              0
+ 398 0511 push         (0, 8805)
+ 399 0511 push         (2, '')
+ 400 035e iload        2
+ 401 039a              0
+ 402 0511 push         (2, '<col=F3B13F>Prayer Points</col> determine how long prayers can run for.')
+ 403 0717 sstore       0
+ 404 035e iload        1
+ 405 0511 push         (0, 1)
+ 406 0647 branch_eq    1
+ 407 0713 branch       3
+ 408 0511 push         (0, 102170648)
+ 409 0592 istore       2
+ 410 0713 branch       2
+ 411 0511 push         (0, 95879195)
+ 412 0592 istore       2
+ 413 0511 push         (0, 3876)
+ 414 025a sload        0
+ 415 0511 push         (0, -2147483645)
+ 416 0511 push         (0, -2147483643)
+ 417 0511 push         (2, 'sii')
+ 418 035e iload        2
+ 419 054b              0
+ 420 0511 push         (0, 8805)
+ 421 0511 push         (2, '')
+ 422 035e iload        2
+ 423 039a              0
+ 424 0511 push         (2, '<col=F3B13F>Prayer Bonus</col> affects how quickly your prayers drain your prayer points. Having a higher prayer modifier means your prayer points will drain slower.')
+ 425 0717 sstore       0
+ 426 035e iload        1
+ 427 0511 push         (0, 1)
+ 428 0647 branch_eq    1
+ 429 0713 branch       3
+ 430 0511 push         (0, 102170654)
+ 431 0592 istore       2
+ 432 0713 branch       2
+ 433 0511 push         (0, 95879203)
+ 434 0592 istore       2
+ 435 0511 push         (0, 3876)
+ 436 025a sload        0
+ 437 0511 push         (0, -2147483645)
+ 438 0511 push         (0, -2147483643)
+ 439 0511 push         (2, 'sii')
+ 440 035e iload        2
+ 441 054b              0
+ 442 0511 push         (0, 8805)
+ 443 0511 push         (2, '')
+ 444 035e iload        2
+ 445 039a              0
+ 446 0511 push         (2, '<col=F3B13F>Armour</col> affects how likely an enemy is to hit you. The higher your armour rating, the more likely you are to block an enemy hit. The class of your armour also affects how likely you are to block.')
+ 447 0717 sstore       0
+ 448 035e iload        1
+ 449 0511 push         (0, 1)
+ 450 0647 branch_eq    1
+ 451 0713 branch       3
+ 452 0511 push         (0, 102170727)
+ 453 0592 istore       2
+ 454 0713 branch       2
+ 455 0511 push         (0, 95879351)
+ 456 0592 istore       2
+ 457 0511 push         (0, 3876)
+ 458 025a sload        0
+ 459 0511 push         (0, -2147483645)
+ 460 0511 push         (0, -2147483643)
+ 461 0511 push         (2, 'sii')
+ 462 035e iload        2
+ 463 054b              0
+ 464 0511 push         (0, 8805)
+ 465 0511 push         (2, '')
+ 466 035e iload        2
+ 467 039a              0
+ 468 0511 push         (2, '<col=F3B13F>Style Bonus</col> is your ability to damage certain enemy types. This is affected by your equipped armour and weapons. The higher the number, the more damage you do.')
+ 469 0717 sstore       0
+ 470 035e iload        1
+ 471 0511 push         (0, 1)
+ 472 0647 branch_eq    1
+ 473 0713 branch       3
+ 474 0511 push         (0, 102170731)
+ 475 0592 istore       2
+ 476 0713 branch       2
+ 477 0511 push         (0, 95879355)
+ 478 0592 istore       2
+ 479 0511 push         (0, 3876)
+ 480 025a sload        0
+ 481 0511 push         (0, -2147483645)
+ 482 0511 push         (0, -2147483643)
+ 483 0511 push         (2, 'sii')
+ 484 035e iload        2
+ 485 054b              0
+ 486 0511 push         (0, 8805)
+ 487 0511 push         (2, '')
+ 488 035e iload        2
+ 489 039a              0
+ 490 0511 push         (2, '<col=F3B13F>Damage Reduction (PvE)</col> is the amount by which incoming damage from enemy NPC attacks is reduced.')
+ 491 0717 sstore       0
+ 492 035e iload        1
+ 493 0511 push         (0, 1)
+ 494 0647 branch_eq    1
+ 495 0713 branch       3
+ 496 0511 push         (0, 102170737)
+ 497 0592 istore       2
+ 498 0713 branch       2
+ 499 0511 push         (0, 95879362)
+ 500 0592 istore       2
+ 501 0511 push         (0, 3876)
+ 502 025a sload        0
+ 503 0511 push         (0, -2147483645)
+ 504 0511 push         (0, -2147483643)
+ 505 0511 push         (2, 'sii')
+ 506 035e iload        2
+ 507 054b              0
+ 508 0511 push         (0, 8805)
+ 509 0511 push         (2, '')
+ 510 035e iload        2
+ 511 039a              0
+ 512 0511 push         (2, '<col=F3B13F>Damage Reduction (PvP)</col> is the amount by which incoming damage from enemy player attacks is reduced.')
+ 513 0717 sstore       0
+ 514 035e iload        1
+ 515 0511 push         (0, 1)
+ 516 0647 branch_eq    1
+ 517 0713 branch       3
+ 518 0511 push         (0, 102170739)
+ 519 0592 istore       2
+ 520 0713 branch       2
+ 521 0511 push         (0, 95879364)
+ 522 0592 istore       2
+ 523 0511 push         (0, 3876)
+ 524 025a sload        0
+ 525 0511 push         (0, -2147483645)
+ 526 0511 push         (0, -2147483643)
+ 527 0511 push         (2, 'sii')
+ 528 035e iload        2
+ 529 054b              0
+ 530 0511 push         (0, 8805)
+ 531 0511 push         (2, '')
+ 532 035e iload        2
+ 533 039a              0
+ 534 035e iload        1
+ 535 0511 push         (0, 0)
+ 536 0647 branch_eq    1
+ 537 0713 branch       50
+ 538 0511 push         (2, '<col=F3B13F>Critical Strike Chance</col> is the likelihood of an attack critically striking.')
+ 539 0717 sstore       0
+ 540 0511 push         (0, 95879406)
+ 541 0592 istore       2
+ 542 0511 push         (0, 3876)
+ 543 025a sload        0
+ 544 0511 push         (0, -2147483645)
+ 545 0511 push         (0, -2147483643)
+ 546 0511 push         (2, 'sii')
+ 547 035e iload        2
+ 548 054b              0
+ 549 0511 push         (0, 8805)
+ 550 0511 push         (2, '')
+ 551 035e iload        2
+ 552 039a              0
+ 553 0511 push         (2, '<col=F3B13F>Critical Strike Damage</col> is the amount by which damage will be increased when an attack critically strikes.')
+ 554 0717 sstore       0
+ 555 0511 push         (0, 95879411)
+ 556 0592 istore       2
+ 557 0511 push         (0, 3876)
+ 558 025a sload        0
+ 559 0511 push         (0, -2147483645)
+ 560 0511 push         (0, -2147483643)
+ 561 0511 push         (2, 'sii')
+ 562 035e iload        2
+ 563 054b              0
+ 564 0511 push         (0, 8805)
+ 565 0511 push         (2, '')
+ 566 035e iload        2
+ 567 039a              0
+ 568 0511 push         (2, 'The hit and block chances shown are as a guide. Values will not be accurate for all opponents.')
+ 569 0717 sstore       0
+ 570 0511 push         (0, 95879252)
+ 571 0592 istore       2
+ 572 0511 push         (0, 3876)
+ 573 025a sload        0
+ 574 0511 push         (0, -2147483645)
+ 575 0511 push         (0, -2147483643)
+ 576 0511 push         (2, 'sii')
+ 577 035e iload        2
+ 578 054b              0
+ 579 0511 push         (0, 8805)
+ 580 0511 push         (2, '')
+ 581 035e iload        2
+ 582 039a              0
+ 583 01ca getvar       34260992 domain=2 id=2760
+ 584 0511 push         (0, 10)
+ 585 02b5              0
+ 586 0511 push         (0, 95879259)
+ 587 03c8              0
+ 588 0511 push         (2, '')
+ 589 0717 sstore       1
+ 590 0511 push         (0, 0)
+ 591 0592 istore       3
+ 592 035e iload        1
+ 593 0511 push         (0, 1)
+ 594 0647 branch_eq    1
+ 595 0713 branch       83
+ 596 0030 getvarbit    6955008 varbit=27168
+ 597 0511 push         (0, 0)
+ 598 0647 branch_eq    1
+ 599 0713 branch       10
+ 600 0030 getvarbit    6688768 varbit=26128
+ 601 0511 push         (0, 10)
+ 602 02b5              0
+ 603 0511 push         (2, '/')
+ 604 0895 gosub        10825
+ 605 0511 push         (0, 10)
+ 606 02b5              0
+ 607 0267              3
+ 608 0717 sstore       1
+ 609 0713 branch       13
+ 610 0030 getvarbit    6688768 varbit=26128
+ 611 0511 push         (0, 10)
+ 612 0585 divide       0
+ 613 0511 push         (0, 10)
+ 614 02b5              0
+ 615 0511 push         (2, '/')
+ 616 0895 gosub        10825
+ 617 0511 push         (0, 10)
+ 618 0585 divide       0
+ 619 0511 push         (0, 10)
+ 620 02b5              0
+ 621 0267              3
+ 622 0717 sstore       1
+ 623 025a sload        1
+ 624 0511 push         (0, 102170643)
+ 625 03c8              0
+ 626 0511 push         (0, 102170636)
+ 627 05a2              0
+ 628 0511 push         (0, 1)
+ 629 0647 branch_eq    1
+ 630 0713 branch       15
+ 631 04ed              0
+ 632 05a2              1
+ 633 0511 push         (0, 1)
+ 634 0647 branch_eq    1
+ 635 0713 branch       10
+ 636 0030 getvarbit    6688768 varbit=26128
+ 637 0895 gosub        10825
+ 638 06dc              1
+ 639 0895 gosub        669
+ 640 0592 istore       3
+ 641 035e iload        3
+ 642 0605              0
+ 643 0511 push         (0, 0)
+ 644 0511 push         (0, 0)
+ 645 08c3              0
+ 646 0895 gosub        10827
+ 647 0511 push         (0, 10)
+ 648 02b5              0
+ 649 0511 push         (2, '/')
+ 650 0895 gosub        10826
+ 651 0511 push         (0, 10)
+ 652 02b5              0
+ 653 0267              3
+ 654 0717 sstore       1
+ 655 025a sload        1
+ 656 0511 push         (0, 102170644)
+ 657 03c8              0
+ 658 0511 push         (0, 102170702)
+ 659 05a2              0
+ 660 0511 push         (0, 1)
+ 661 0647 branch_eq    1
+ 662 0713 branch       15
+ 663 04ed              0
+ 664 05a2              1
+ 665 0511 push         (0, 1)
+ 666 0647 branch_eq    1
+ 667 0713 branch       10
+ 668 0895 gosub        10827
+ 669 0895 gosub        10826
+ 670 06dc              1
+ 671 0895 gosub        669
+ 672 0592 istore       3
+ 673 035e iload        3
+ 674 0605              0
+ 675 0511 push         (0, 0)
+ 676 0511 push         (0, 0)
+ 677 08c3              0
+ 678 0713 branch       106
+ 679 0030 getvarbit    6955008 varbit=27168
+ 680 0511 push         (0, 0)
+ 681 0647 branch_eq    1
+ 682 0713 branch       10
+ 683 01ca getvar       3465472 domain=0 id=13537
+ 684 0511 push         (0, 10)
+ 685 02b5              0
+ 686 0511 push         (2, '/')
+ 687 0895 gosub        2915
+ 688 0511 push         (0, 10)
+ 689 02b5              0
+ 690 0267              3
+ 691 0717 sstore       1
+ 692 0713 branch       13
+ 693 01ca getvar       3465472 domain=0 id=13537
+ 694 0511 push         (0, 10)
+ 695 0585 divide       0
+ 696 0511 push         (0, 10)
+ 697 02b5              0
+ 698 0511 push         (2, '/')
+ 699 0895 gosub        2915
+ 700 0511 push         (0, 10)
+ 701 0585 divide       0
+ 702 0511 push         (0, 10)
+ 703 02b5              0
+ 704 0267              3
+ 705 0717 sstore       1
+ 706 025a sload        1
+ 707 0511 push         (0, 95879192)
+ 708 03c8              0
+ 709 025a sload        1
+ 710 025f              0
+ 711 0511 push         (0, 8)
+ 712 0454              1
+ 713 0713 branch       4
+ 714 0511 push         (2, 'LP')
+ 715 0511 push         (0, 95879193)
+ 716 03c8              0
+ 717 0713 branch       3
+ 718 0511 push         (2, 'Life Points')
+ 719 0511 push         (0, 95879193)
+ 720 03c8              0
+ 721 0511 push         (0, 95879184)
+ 722 05a2              0
+ 723 0511 push         (0, 1)
+ 724 0647 branch_eq    1
+ 725 0713 branch       15
+ 726 04ed              0
+ 727 05a2              1
+ 728 0511 push         (0, 1)
+ 729 0647 branch_eq    1
+ 730 0713 branch       10
+ 731 01ca getvar       3465472 domain=0 id=13537
+ 732 0895 gosub        2915
+ 733 06dc              1
+ 734 0895 gosub        669
+ 735 0592 istore       3
+ 736 035e iload        3
+ 737 0605              0
+ 738 0511 push         (0, 0)
+ 739 0511 push         (0, 0)
+ 740 08c3              0
+ 741 0895 gosub        5256
+ 742 0511 push         (0, 10)
+ 743 02b5              0
+ 744 0511 push         (2, '/')
+ 745 0895 gosub        7081
+ 746 0511 push         (0, 10)
+ 747 02b5              0
+ 748 0267              3
+ 749 0717 sstore       1
+ 750 025a sload        1
+ 751 0511 push         (0, 95879196)
+ 752 03c8              0
+ 753 025a sload        1
+ 754 025f              0
+ 755 0511 push         (0, 8)
+ 756 0454              1
+ 757 0713 branch       4
+ 758 0511 push         (2, 'PP')
+ 759 0511 push         (0, 95879197)
+ 760 03c8              0
+ 761 0713 branch       3
+ 762 0511 push         (2, 'Prayer Points')
+ 763 0511 push         (0, 95879197)
+ 764 03c8              0
+ 765 0511 push         (0, 95879326)
+ 766 05a2              0
+ 767 0511 push         (0, 1)
+ 768 0647 branch_eq    1
+ 769 0713 branch       15
+ 770 04ed              0
+ 771 05a2              1
+ 772 0511 push         (0, 1)
+ 773 0647 branch_eq    1
+ 774 0713 branch       10
+ 775 0895 gosub        5256
+ 776 0895 gosub        7081
+ 777 06dc              1
+ 778 0895 gosub        669
+ 779 0592 istore       3
+ 780 035e iload        3
+ 781 0605              0
+ 782 0511 push         (0, 0)
+ 783 0511 push         (0, 0)
+ 784 08c3              0
+ 785 0495 return       0
+SWITCHES []
+SCRIPT 8461 sha256=c519d8fc6afd3f81b7fa413323acb3428473add0552b39eaf3603ffcd0baeeb6 instructions=1461
+   0 0511 push         (0, 0)
+   1 0592 istore       1
+   2 0511 push         (0, 94)
+   3 0592 istore       2
+   4 01ca getvar       183040 domain=0 id=715
+   5 0592 istore       3
+   6 01ca getvar       903936 domain=0 id=3531
+   7 0592 istore       4
+   8 01ca getvar       265984 domain=0 id=1039
+   9 0592 istore       5
+  10 01ca getvar       265472 domain=0 id=1037
+  11 0592 istore       6
+  12 01ca getvar       265728 domain=0 id=1038
+  13 0592 istore       7
+  14 01ca getvar       2894848 domain=0 id=11308
+  15 0592 istore       8
+  16 01ca getvar       911616 domain=0 id=3561
+  17 0592 istore       9
+  18 01ca getvar       183552 domain=0 id=717
+  19 0592 istore       10
+  20 0030 getvarbit    11008 varbit=43
+  21 0592 istore       11
+  22 01ca getvar       904192 domain=0 id=3532
+  23 0592 istore       12
+  24 01ca getvar       34260992 domain=2 id=2760
+  25 0592 istore       13
+  26 035e iload        0
+  27 0511 push         (0, 102170649)
+  28 0647 branch_eq    1
+  29 0713 branch       24
+  30 0511 push         (0, 1)
+  31 0592 istore       1
+  32 0511 push         (0, 742)
+  33 0592 istore       2
+  34 01ca getvar       1270784 domain=0 id=4964
+  35 0592 istore       3
+  36 01ca getvar       1271040 domain=0 id=4965
+  37 0592 istore       4
+  38 01ca getvar       1271808 domain=0 id=4968
+  39 0592 istore       5
+  40 01ca getvar       1271296 domain=0 id=4966
+  41 0592 istore       6
+  42 01ca getvar       1271552 domain=0 id=4967
+  43 0592 istore       7
+  44 01ca getvar       2869248 domain=0 id=11208
+  45 0592 istore       8
+  46 01ca getvar       1272064 domain=0 id=4969
+  47 0592 istore       9
+  48 01ca getvar       1272320 domain=0 id=4970
+  49 0592 istore       10
+  50 0030 getvarbit    6687744 varbit=26124
+  51 0592 istore       11
+  52 01ca getvar       1272576 domain=0 id=4971
+  53 0592 istore       12
+  54 035e iload        2
+  55 0511 push         (0, 3)
+  56 0064              0
+  57 0592 istore       14
+  58 035e iload        2
+  59 0511 push         (0, 5)
+  60 0064              0
+  61 0592 istore       15
+  62 035e iload        2
+  63 0511 push         (0, 2)
+  64 0064              0
+  65 0592 istore       16
+  66 035e iload        2
+  67 0511 push         (0, 9)
+  68 0064              0
+  69 0592 istore       17
+  70 035e iload        2
+  71 0511 push         (0, 13)
+  72 0064              0
+  73 0592 istore       18
+  74 035e iload        3
+  75 0592 istore       19
+  76 035e iload        4
+  77 0592 istore       20
+  78 0511 push         (0, 0)
+  79 0592 istore       21
+  80 035e iload        14
+  81 0511 push         (0, 2827)
+  82 0354              0
+  83 0511 push         (0, 1)
+  84 0647 branch_eq    1
+  85 0713 branch       3
+  86 035e iload        5
+  87 0592 istore       21
+  88 0713 branch       26
+  89 035e iload        14
+  90 0511 push         (0, 2825)
+  91 0354              0
+  92 0511 push         (0, 1)
+  93 0647 branch_eq    1
+  94 0713 branch       3
+  95 035e iload        6
+  96 0592 istore       21
+  97 0713 branch       17
+  98 035e iload        14
+  99 0511 push         (0, 2826)
+ 100 0354              0
+ 101 0511 push         (0, 1)
+ 102 0647 branch_eq    1
+ 103 0713 branch       3
+ 104 035e iload        7
+ 105 0592 istore       21
+ 106 0713 branch       8
+ 107 035e iload        14
+ 108 0511 push         (0, 8898)
+ 109 0354              0
+ 110 0511 push         (0, 1)
+ 111 0647 branch_eq    1
+ 112 0713 branch       2
+ 113 035e iload        8
+ 114 0592 istore       21
+ 115 035e iload        14
+ 116 0895 gosub        7244
+ 117 035e iload        9
+ 118 001d add          0
+ 119 035e iload        21
+ 120 0730              0
+ 121 0592 istore       22
+ 122 0511 push         (0, 0)
+ 123 0592 istore       23
+ 124 035e iload        14
+ 125 0895 gosub        7436
+ 126 0592 istore       24
+ 127 0511 push         (0, 0)
+ 128 0511 push         (0, 36)
+ 129 0511 push         (0, 6744)
+ 130 035e iload        10
+ 131 067c              0
+ 132 0717 sstore       0
+ 133 0511 push         (2, 'Weapon')
+ 134 0717 sstore       1
+ 135 0511 push         (0, 0)
+ 136 0511 push         (0, 36)
+ 137 0511 push         (0, 6741)
+ 138 035e iload        24
+ 139 067c              0
+ 140 0717 sstore       2
+ 141 0511 push         (0, 0)
+ 142 0511 push         (0, 73)
+ 143 0511 push         (0, 6740)
+ 144 035e iload        11
+ 145 067c              0
+ 146 0592 istore       25
+ 147 01ca getvar       183552 domain=0 id=717
+ 148 035e iload        14
+ 149 0895 gosub        18545
+ 150 0511 push         (0, 1)
+ 151 0511 push         (0, 1)
+ 152 0511 push         (0, 0)
+ 153 0511 push         (0, 1)
+ 154 0895 gosub        7653
+ 155 0511 push         (2, '%')
+ 156 0267              2
+ 157 0717 sstore       3
+ 158 01ca getvar       183552 domain=0 id=717
+ 159 035e iload        14
+ 160 0895 gosub        17469
+ 161 0511 push         (0, 1)
+ 162 0511 push         (0, 1)
+ 163 0511 push         (0, 0)
+ 164 0511 push         (0, 1)
+ 165 0895 gosub        7653
+ 166 0511 push         (2, '%')
+ 167 0267              2
+ 168 0717 sstore       4
+ 169 035e iload        13
+ 170 0511 push         (0, 100)
+ 171 0511 push         (0, 50)
+ 172 059d scale        0
+ 173 0592 istore       26
+ 174 0511 push         (0, 0)
+ 175 0511 push         (0, 0)
+ 176 0511 push         (0, 7339)
+ 177 035e iload        26
+ 178 067c              0
+ 179 0511 push         (0, 100)
+ 180 0511 push         (0, 100)
+ 181 0511 push         (0, 40)
+ 182 0511 push         (0, 2)
+ 183 0585 divide       0
+ 184 001d add          0
+ 185 059d scale        0
+ 186 0592 istore       27
+ 187 0511 push         (0, 0)
+ 188 0592 istore       28
+ 189 0511 push         (0, 0)
+ 190 0592 istore       29
+ 191 0511 push         (0, 0)
+ 192 0592 istore       30
+ 193 0511 push         (0, 0)
+ 194 0592 istore       31
+ 195 0511 push         (0, 0)
+ 196 0592 istore       32
+ 197 0511 push         (0, 0)
+ 198 0592 istore       33
+ 199 0511 push         (0, 0)
+ 200 0592 istore       34
+ 201 0511 push         (0, 0)
+ 202 0592 istore       35
+ 203 0511 push         (0, 0)
+ 204 0592 istore       36
+ 205 0511 push         (0, -1)
+ 206 0592 istore       37
+ 207 035e iload        14
+ 208 0895 gosub        7241
+ 209 051a switch       0
+ 210 0713 branch       723
+ 211 0511 push         (0, 0)
+ 212 0511 push         (0, 10000)
+ 213 035e iload        22
+ 214 035e iload        27
+ 215 0511 push         (0, 100)
+ 216 059d scale        0
+ 217 0511 push         (0, 60)
+ 218 051e multiply     0
+ 219 0511 push         (0, 100)
+ 220 035e iload        6
+ 221 059d scale        0
+ 222 04d3 min          0
+ 223 01f9 max          0
+ 224 0592 istore       28
+ 225 0511 push         (0, 0)
+ 226 0511 push         (0, 10000)
+ 227 035e iload        22
+ 228 035e iload        27
+ 229 0511 push         (0, 100)
+ 230 059d scale        0
+ 231 0511 push         (0, 70)
+ 232 051e multiply     0
+ 233 0511 push         (0, 100)
+ 234 035e iload        6
+ 235 059d scale        0
+ 236 04d3 min          0
+ 237 01f9 max          0
+ 238 0592 istore       29
+ 239 0511 push         (0, 0)
+ 240 0511 push         (0, 10000)
+ 241 035e iload        22
+ 242 035e iload        27
+ 243 0511 push         (0, 100)
+ 244 059d scale        0
+ 245 0511 push         (0, 50)
+ 246 051e multiply     0
+ 247 0511 push         (0, 100)
+ 248 035e iload        6
+ 249 059d scale        0
+ 250 04d3 min          0
+ 251 01f9 max          0
+ 252 0592 istore       30
+ 253 0511 push         (0, 100)
+ 254 035e iload        24
+ 255 0511 push         (0, 4)
+ 256 0730              0
+ 257 0511 push         (0, 25)
+ 258 051e multiply     0
+ 259 001d add          0
+ 260 0511 push         (0, 100)
+ 261 0511 push         (0, 2)
+ 262 04d8 current_stat 0
+ 263 0511 push         (0, 100)
+ 264 0511 push         (0, 250)
+ 265 059d scale        0
+ 266 059d scale        0
+ 267 0592 istore       32
+ 268 0511 push         (0, 0)
+ 269 0511 push         (0, 0)
+ 270 0511 push         (0, 7338)
+ 271 035e iload        14
+ 272 0511 push         (0, 3267)
+ 273 0354              0
+ 274 067c              0
+ 275 0592 istore       34
+ 276 035e iload        14
+ 277 0262              0
+ 278 0511 push         (0, 0)
+ 279 00ab              1
+ 280 0713 branch       30
+ 281 035e iload        14
+ 282 0403              0
+ 283 0511 push         (0, 0)
+ 284 00ab              1
+ 285 0713 branch       25
+ 286 035e iload        14
+ 287 0511 push         (0, 641)
+ 288 0354              0
+ 289 0511 push         (0, 100)
+ 290 0511 push         (0, 100)
+ 291 0511 push         (0, 25)
+ 292 0730              0
+ 293 0511 push         (0, 2)
+ 294 04d8 current_stat 0
+ 295 035e iload        34
+ 296 04d3 min          0
+ 297 035e iload        34
+ 298 0511 push         (0, 25)
+ 299 059d scale        0
+ 300 001d add          0
+ 301 059d scale        0
+ 302 0511 push         (0, 10)
+ 303 0585 divide       0
+ 304 0592 istore       31
+ 305 035e iload        32
+ 306 0511 push         (0, 100)
+ 307 0511 push         (0, 150)
+ 308 059d scale        0
+ 309 0592 istore       32
+ 310 0713 branch       19
+ 311 035e iload        14
+ 312 0511 push         (0, 641)
+ 313 0354              0
+ 314 0511 push         (0, 100)
+ 315 0511 push         (0, 100)
+ 316 0511 push         (0, 25)
+ 317 0730              0
+ 318 0511 push         (0, 2)
+ 319 04d8 current_stat 0
+ 320 035e iload        34
+ 321 04d3 min          0
+ 322 035e iload        34
+ 323 0511 push         (0, 25)
+ 324 059d scale        0
+ 325 001d add          0
+ 326 059d scale        0
+ 327 0511 push         (0, 10)
+ 328 0585 divide       0
+ 329 0592 istore       31
+ 330 035e iload        3
+ 331 035e iload        31
+ 332 0730              0
+ 333 035e iload        32
+ 334 0730              0
+ 335 0592 istore       33
+ 336 0511 push         (0, 94)
+ 337 0511 push         (0, 3)
+ 338 0064              0
+ 339 0511 push         (0, 2825)
+ 340 0354              0
+ 341 0511 push         (0, 1)
+ 342 0647 branch_eq    1
+ 343 0713 branch       16
+ 344 0511 push         (0, 94)
+ 345 0511 push         (0, 5)
+ 346 0064              0
+ 347 0511 push         (0, 2825)
+ 348 0354              0
+ 349 0511 push         (0, 1)
+ 350 0647 branch_eq    1
+ 351 0713 branch       8
+ 352 035e iload        4
+ 353 035e iload        12
+ 354 0511 push         (0, 100)
+ 355 0511 push         (0, 50)
+ 356 059d scale        0
+ 357 001d add          0
+ 358 0592 istore       20
+ 359 0713 branch       2
+ 360 035e iload        4
+ 361 0592 istore       20
+ 362 035e iload        23
+ 363 035e iload        16
+ 364 0511 push         (0, 3267)
+ 365 0354              0
+ 366 001d add          0
+ 367 0592 istore       23
+ 368 0713 branch       671
+ 369 0511 push         (0, 0)
+ 370 0511 push         (0, 10000)
+ 371 035e iload        22
+ 372 035e iload        27
+ 373 0511 push         (0, 100)
+ 374 059d scale        0
+ 375 0511 push         (0, 50)
+ 376 051e multiply     0
+ 377 0511 push         (0, 100)
+ 378 035e iload        7
+ 379 059d scale        0
+ 380 04d3 min          0
+ 381 01f9 max          0
+ 382 0592 istore       28
+ 383 0511 push         (0, 0)
+ 384 0511 push         (0, 10000)
+ 385 035e iload        22
+ 386 035e iload        27
+ 387 0511 push         (0, 100)
+ 388 059d scale        0
+ 389 0511 push         (0, 60)
+ 390 051e multiply     0
+ 391 0511 push         (0, 100)
+ 392 035e iload        7
+ 393 059d scale        0
+ 394 04d3 min          0
+ 395 01f9 max          0
+ 396 0592 istore       29
+ 397 0511 push         (0, 0)
+ 398 0511 push         (0, 10000)
+ 399 035e iload        22
+ 400 035e iload        27
+ 401 0511 push         (0, 100)
+ 402 059d scale        0
+ 403 0511 push         (0, 70)
+ 404 051e multiply     0
+ 405 0511 push         (0, 100)
+ 406 035e iload        7
+ 407 059d scale        0
+ 408 04d3 min          0
+ 409 01f9 max          0
+ 410 0592 istore       30
+ 411 0511 push         (0, 100)
+ 412 035e iload        24
+ 413 0511 push         (0, 6)
+ 414 04d3 min          0
+ 415 0511 push         (0, 4)
+ 416 0730              0
+ 417 0511 push         (0, 25)
+ 418 051e multiply     0
+ 419 001d add          0
+ 420 0511 push         (0, 100)
+ 421 0511 push         (0, 4)
+ 422 04d8 current_stat 0
+ 423 0511 push         (0, 100)
+ 424 0511 push         (0, 250)
+ 425 059d scale        0
+ 426 059d scale        0
+ 427 0592 istore       32
+ 428 035e iload        14
+ 429 0262              0
+ 430 0511 push         (0, 0)
+ 431 00ab              1
+ 432 0713 branch       16
+ 433 035e iload        14
+ 434 0403              0
+ 435 0511 push         (0, 0)
+ 436 00ab              1
+ 437 0713 branch       11
+ 438 035e iload        14
+ 439 0511 push         (0, 2832)
+ 440 0354              0
+ 441 0511 push         (0, 1)
+ 442 0412 branch_ne    1
+ 443 0713 branch       5
+ 444 035e iload        32
+ 445 0511 push         (0, 100)
+ 446 0511 push         (0, 150)
+ 447 059d scale        0
+ 448 0592 istore       32
+ 449 0511 push         (0, 0)
+ 450 0511 push         (0, 0)
+ 451 0511 push         (0, 7338)
+ 452 035e iload        14
+ 453 0511 push         (0, 4)
+ 454 0354              0
+ 455 067c              0
+ 456 0592 istore       34
+ 457 035e iload        18
+ 458 0511 push         (0, 643)
+ 459 0354              0
+ 460 0592 istore       35
+ 461 035e iload        14
+ 462 0511 push         (0, 1047)
+ 463 0354              0
+ 464 0511 push         (0, 1)
+ 465 0412 branch_ne    1
+ 466 0713 branch       11
+ 467 0511 push         (0, 0)
+ 468 0511 push         (0, 0)
+ 469 0511 push         (0, 7443)
+ 470 035e iload        14
+ 471 0511 push         (0, 23)
+ 472 0354              0
+ 473 067c              0
+ 474 035e iload        35
+ 475 04d3 min          0
+ 476 0592 istore       35
+ 477 0713 branch       10
+ 478 0511 push         (0, 0)
+ 479 0511 push         (0, 0)
+ 480 0511 push         (0, 7443)
+ 481 035e iload        14
+ 482 0511 push         (0, 750)
+ 483 0354              0
+ 484 067c              0
+ 485 035e iload        35
+ 486 04d3 min          0
+ 487 0592 istore       35
+ 488 035e iload        10
+ 489 0511 push         (0, 10)
+ 490 0647 branch_eq    7
+ 491 035e iload        14
+ 492 0511 push         (0, 21)
+ 493 0354              0
+ 494 035e iload        18
+ 495 046b              0
+ 496 0412 branch_ne    1
+ 497 0713 branch       2
+ 498 0511 push         (0, 0)
+ 499 0592 istore       35
+ 500 035e iload        14
+ 501 0511 push         (0, 686)
+ 502 0354              0
+ 503 0511 push         (0, 14940)
+ 504 0647 branch_eq    1
+ 505 0713 branch       31
+ 506 035e iload        18
+ 507 0511 push         (0, -1)
+ 508 0412 branch_ne    1
+ 509 0713 branch       27
+ 510 035e iload        18
+ 511 0511 push         (0, 23)
+ 512 0354              0
+ 513 035e iload        14
+ 514 0511 push         (0, 23)
+ 515 0354              0
+ 516 073d              1
+ 517 0713 branch       19
+ 518 0511 push         (0, 0)
+ 519 0511 push         (0, 26)
+ 520 0511 push         (0, 12907)
+ 521 035e iload        24
+ 522 067c              0
+ 523 0592 istore       37
+ 524 0511 push         (0, 0)
+ 525 0511 push         (0, 0)
+ 526 035e iload        37
+ 527 035e iload        14
+ 528 0511 push         (0, 23)
+ 529 0354              0
+ 530 067c              0
+ 531 035e iload        35
+ 532 001d add          0
+ 533 0511 push         (0, 10)
+ 534 0585 divide       0
+ 535 0592 istore       31
+ 536 0713 branch       8
+ 537 035e iload        14
+ 538 0511 push         (0, 643)
+ 539 0354              0
+ 540 035e iload        35
+ 541 001d add          0
+ 542 0511 push         (0, 10)
+ 543 0585 divide       0
+ 544 0592 istore       31
+ 545 035e iload        3
+ 546 035e iload        31
+ 547 0730              0
+ 548 035e iload        32
+ 549 0730              0
+ 550 0592 istore       33
+ 551 0511 push         (0, 94)
+ 552 0511 push         (0, 3)
+ 553 0064              0
+ 554 0511 push         (0, 2826)
+ 555 0354              0
+ 556 0511 push         (0, 1)
+ 557 0647 branch_eq    1
+ 558 0713 branch       16
+ 559 0511 push         (0, 94)
+ 560 0511 push         (0, 5)
+ 561 0064              0
+ 562 0511 push         (0, 2826)
+ 563 0354              0
+ 564 0511 push         (0, 1)
+ 565 0647 branch_eq    1
+ 566 0713 branch       8
+ 567 035e iload        4
+ 568 035e iload        12
+ 569 0511 push         (0, 100)
+ 570 0511 push         (0, 50)
+ 571 059d scale        0
+ 572 001d add          0
+ 573 0592 istore       20
+ 574 0713 branch       2
+ 575 035e iload        4
+ 576 0592 istore       20
+ 577 035e iload        23
+ 578 035e iload        16
+ 579 0511 push         (0, 4)
+ 580 0354              0
+ 581 001d add          0
+ 582 0592 istore       23
+ 583 0713 branch       456
+ 584 0511 push         (2, 'Spell')
+ 585 0717 sstore       1
+ 586 035e iload        25
+ 587 0511 push         (0, -1)
+ 588 0412 branch_ne    1
+ 589 0713 branch       9
+ 590 0511 push         (0, 0)
+ 591 0511 push         (0, 36)
+ 592 0511 push         (0, 6744)
+ 593 035e iload        25
+ 594 0511 push         (0, 2873)
+ 595 0540              0
+ 596 067c              0
+ 597 0717 sstore       0
+ 598 0713 branch       4
+ 599 0511 push         (2, '-')
+ 600 0717 sstore       0
+ 601 0511 push         (0, 0)
+ 602 0592 istore       22
+ 603 0511 push         (0, 0)
+ 604 0511 push         (0, 10000)
+ 605 035e iload        22
+ 606 035e iload        27
+ 607 0511 push         (0, 100)
+ 608 059d scale        0
+ 609 0511 push         (0, 70)
+ 610 051e multiply     0
+ 611 0511 push         (0, 100)
+ 612 035e iload        5
+ 613 059d scale        0
+ 614 04d3 min          0
+ 615 01f9 max          0
+ 616 0592 istore       28
+ 617 0511 push         (0, 0)
+ 618 0511 push         (0, 10000)
+ 619 035e iload        22
+ 620 035e iload        27
+ 621 0511 push         (0, 100)
+ 622 059d scale        0
+ 623 0511 push         (0, 50)
+ 624 051e multiply     0
+ 625 0511 push         (0, 100)
+ 626 035e iload        5
+ 627 059d scale        0
+ 628 04d3 min          0
+ 629 01f9 max          0
+ 630 0592 istore       29
+ 631 0511 push         (0, 0)
+ 632 0511 push         (0, 10000)
+ 633 035e iload        22
+ 634 035e iload        27
+ 635 0511 push         (0, 100)
+ 636 059d scale        0
+ 637 0511 push         (0, 60)
+ 638 051e multiply     0
+ 639 0511 push         (0, 100)
+ 640 035e iload        5
+ 641 059d scale        0
+ 642 04d3 min          0
+ 643 01f9 max          0
+ 644 0592 istore       30
+ 645 0511 push         (0, 6)
+ 646 04d8 current_stat 0
+ 647 0511 push         (0, 100)
+ 648 0511 push         (0, 250)
+ 649 059d scale        0
+ 650 0592 istore       32
+ 651 0511 push         (0, 0)
+ 652 0511 push         (0, 0)
+ 653 0511 push         (0, 7338)
+ 654 035e iload        14
+ 655 0511 push         (0, 3)
+ 656 0354              0
+ 657 067c              0
+ 658 0592 istore       34
+ 659 035e iload        25
+ 660 0511 push         (0, -1)
+ 661 0412 branch_ne    1
+ 662 0713 branch       87
+ 663 0511 push         (0, 100)
+ 664 035e iload        24
+ 665 0511 push         (0, 4)
+ 666 0730              0
+ 667 0511 push         (0, 25)
+ 668 051e multiply     0
+ 669 001d add          0
+ 670 0511 push         (0, 100)
+ 671 0511 push         (0, 6)
+ 672 04d8 current_stat 0
+ 673 0511 push         (0, 100)
+ 674 0511 push         (0, 250)
+ 675 059d scale        0
+ 676 059d scale        0
+ 677 0592 istore       32
+ 678 0511 push         (0, 0)
+ 679 035e iload        34
+ 680 035e iload        25
+ 681 0511 push         (0, 2879)
+ 682 0540              0
+ 683 04d3 min          0
+ 684 035e iload        25
+ 685 0511 push         (0, 2807)
+ 686 0540              0
+ 687 0730              0
+ 688 035e iload        25
+ 689 0511 push         (0, 2878)
+ 690 0540              0
+ 691 051e multiply     0
+ 692 01f9 max          0
+ 693 0592 istore       36
+ 694 035e iload        14
+ 695 0262              0
+ 696 0511 push         (0, 0)
+ 697 00ab              1
+ 698 0713 branch       37
+ 699 035e iload        14
+ 700 0403              0
+ 701 0511 push         (0, 0)
+ 702 00ab              1
+ 703 0713 branch       32
+ 704 0511 push         (0, 0)
+ 705 0511 push         (0, 0)
+ 706 0511 push         (0, 7443)
+ 707 035e iload        34
+ 708 067c              0
+ 709 035e iload        25
+ 710 0511 push         (0, 2877)
+ 711 0540              0
+ 712 04d3 min          0
+ 713 0511 push         (0, 100)
+ 714 0511 push         (0, 150)
+ 715 059d scale        0
+ 716 0511 push         (0, 2)
+ 717 0511 push         (0, 3975)
+ 718 035e iload        34
+ 719 051e multiply     0
+ 720 051e multiply     0
+ 721 0511 push         (0, 100)
+ 722 0511 push         (0, 1)
+ 723 059d scale        0
+ 724 001d add          0
+ 725 035e iload        36
+ 726 001d add          0
+ 727 0511 push         (0, 10)
+ 728 0585 divide       0
+ 729 0592 istore       31
+ 730 035e iload        32
+ 731 0511 push         (0, 100)
+ 732 0511 push         (0, 150)
+ 733 059d scale        0
+ 734 0592 istore       32
+ 735 0713 branch       14
+ 736 0511 push         (0, 0)
+ 737 0511 push         (0, 0)
+ 738 0511 push         (0, 7443)
+ 739 035e iload        34
+ 740 067c              0
+ 741 035e iload        25
+ 742 0511 push         (0, 2877)
+ 743 0540              0
+ 744 04d3 min          0
+ 745 035e iload        36
+ 746 001d add          0
+ 747 0511 push         (0, 10)
+ 748 0585 divide       0
+ 749 0592 istore       31
+ 750 035e iload        3
+ 751 035e iload        31
+ 752 0730              0
+ 753 035e iload        32
+ 754 0730              0
+ 755 0592 istore       33
+ 756 0511 push         (0, 94)
+ 757 0511 push         (0, 3)
+ 758 0064              0
+ 759 0511 push         (0, 2827)
+ 760 0354              0
+ 761 0511 push         (0, 1)
+ 762 0647 branch_eq    1
+ 763 0713 branch       16
+ 764 0511 push         (0, 94)
+ 765 0511 push         (0, 5)
+ 766 0064              0
+ 767 0511 push         (0, 2827)
+ 768 0354              0
+ 769 0511 push         (0, 1)
+ 770 0647 branch_eq    1
+ 771 0713 branch       8
+ 772 035e iload        4
+ 773 035e iload        12
+ 774 0511 push         (0, 100)
+ 775 0511 push         (0, 50)
+ 776 059d scale        0
+ 777 001d add          0
+ 778 0592 istore       20
+ 779 0713 branch       2
+ 780 035e iload        4
+ 781 0592 istore       20
+ 782 035e iload        23
+ 783 035e iload        16
+ 784 0511 push         (0, 3)
+ 785 0354              0
+ 786 001d add          0
+ 787 0592 istore       23
+ 788 0713 branch       251
+ 789 0511 push         (0, 0)
+ 790 0511 push         (0, 10000)
+ 791 035e iload        22
+ 792 035e iload        27
+ 793 0511 push         (0, 100)
+ 794 059d scale        0
+ 795 0511 push         (0, 60)
+ 796 051e multiply     0
+ 797 0511 push         (0, 100)
+ 798 035e iload        8
+ 799 059d scale        0
+ 800 04d3 min          0
+ 801 01f9 max          0
+ 802 0592 istore       28
+ 803 0511 push         (0, 0)
+ 804 0511 push         (0, 10000)
+ 805 035e iload        22
+ 806 035e iload        27
+ 807 0511 push         (0, 100)
+ 808 059d scale        0
+ 809 0511 push         (0, 60)
+ 810 051e multiply     0
+ 811 0511 push         (0, 100)
+ 812 035e iload        8
+ 813 059d scale        0
+ 814 04d3 min          0
+ 815 01f9 max          0
+ 816 0592 istore       29
+ 817 0511 push         (0, 0)
+ 818 0511 push         (0, 10000)
+ 819 035e iload        22
+ 820 035e iload        27
+ 821 0511 push         (0, 100)
+ 822 059d scale        0
+ 823 0511 push         (0, 60)
+ 824 051e multiply     0
+ 825 0511 push         (0, 100)
+ 826 035e iload        8
+ 827 059d scale        0
+ 828 04d3 min          0
+ 829 01f9 max          0
+ 830 0592 istore       30
+ 831 0511 push         (0, 28)
+ 832 04d8 current_stat 0
+ 833 0511 push         (0, 100)
+ 834 0511 push         (0, 250)
+ 835 059d scale        0
+ 836 0511 push         (0, 100)
+ 837 0511 push         (0, 100)
+ 838 035e iload        24
+ 839 0511 push         (0, 4)
+ 840 0730              0
+ 841 0511 push         (0, 25)
+ 842 051e multiply     0
+ 843 001d add          0
+ 844 059d scale        0
+ 845 0592 istore       32
+ 846 0511 push         (0, 0)
+ 847 0511 push         (0, 0)
+ 848 0511 push         (0, 7338)
+ 849 035e iload        14
+ 850 0511 push         (0, 8879)
+ 851 0354              0
+ 852 067c              0
+ 853 0592 istore       34
+ 854 035e iload        14
+ 855 0262              0
+ 856 0511 push         (0, 0)
+ 857 00ab              1
+ 858 0713 branch       10
+ 859 035e iload        14
+ 860 0403              0
+ 861 0511 push         (0, 0)
+ 862 00ab              1
+ 863 0713 branch       5
+ 864 035e iload        32
+ 865 0511 push         (0, 100)
+ 866 0511 push         (0, 150)
+ 867 059d scale        0
+ 868 0592 istore       32
+ 869 035e iload        14
+ 870 0511 push         (0, 8881)
+ 871 0354              0
+ 872 0511 push         (0, 10)
+ 873 0585 divide       0
+ 874 0592 istore       31
+ 875 035e iload        3
+ 876 035e iload        31
+ 877 0730              0
+ 878 035e iload        32
+ 879 0730              0
+ 880 0592 istore       33
+ 881 0511 push         (0, 94)
+ 882 0511 push         (0, 3)
+ 883 0064              0
+ 884 0511 push         (0, 8898)
+ 885 0354              0
+ 886 0511 push         (0, 1)
+ 887 0647 branch_eq    1
+ 888 0713 branch       16
+ 889 0511 push         (0, 94)
+ 890 0511 push         (0, 5)
+ 891 0064              0
+ 892 0511 push         (0, 8898)
+ 893 0354              0
+ 894 0511 push         (0, 1)
+ 895 0647 branch_eq    1
+ 896 0713 branch       8
+ 897 035e iload        4
+ 898 035e iload        12
+ 899 0511 push         (0, 100)
+ 900 0511 push         (0, 50)
+ 901 059d scale        0
+ 902 001d add          0
+ 903 0592 istore       20
+ 904 0713 branch       2
+ 905 035e iload        4
+ 906 0592 istore       20
+ 907 0511 push         (0, 100)
+ 908 0511 push         (0, 1)
+ 909 0511 push         (0, 1)
+ 910 0511 push         (0, 0)
+ 911 0511 push         (0, 1)
+ 912 0895 gosub        7653
+ 913 0511 push         (2, '%')
+ 914 0267              2
+ 915 0717 sstore       3
+ 916 0511 push         (0, 37)
+ 917 035e iload        14
+ 918 0895 gosub        17469
+ 919 0511 push         (0, 1)
+ 920 0511 push         (0, 1)
+ 921 0511 push         (0, 0)
+ 922 0511 push         (0, 1)
+ 923 0895 gosub        7653
+ 924 0511 push         (2, '%')
+ 925 0267              2
+ 926 0717 sstore       4
+ 927 035e iload        23
+ 928 035e iload        16
+ 929 0511 push         (0, 8879)
+ 930 0354              0
+ 931 001d add          0
+ 932 0592 istore       23
+ 933 0713 branch       106
+ 934 0511 push         (0, 0)
+ 935 0511 push         (0, 10000)
+ 936 035e iload        22
+ 937 035e iload        27
+ 938 0511 push         (0, 100)
+ 939 059d scale        0
+ 940 0511 push         (0, 60)
+ 941 051e multiply     0
+ 942 0511 push         (0, 100)
+ 943 035e iload        6
+ 944 059d scale        0
+ 945 04d3 min          0
+ 946 01f9 max          0
+ 947 0592 istore       28
+ 948 0511 push         (0, 0)
+ 949 0511 push         (0, 10000)
+ 950 035e iload        22
+ 951 035e iload        27
+ 952 0511 push         (0, 100)
+ 953 059d scale        0
+ 954 0511 push         (0, 70)
+ 955 051e multiply     0
+ 956 0511 push         (0, 100)
+ 957 035e iload        6
+ 958 059d scale        0
+ 959 04d3 min          0
+ 960 01f9 max          0
+ 961 0592 istore       29
+ 962 0511 push         (0, 0)
+ 963 0511 push         (0, 10000)
+ 964 035e iload        22
+ 965 035e iload        27
+ 966 0511 push         (0, 100)
+ 967 059d scale        0
+ 968 0511 push         (0, 50)
+ 969 051e multiply     0
+ 970 0511 push         (0, 100)
+ 971 035e iload        6
+ 972 059d scale        0
+ 973 04d3 min          0
+ 974 01f9 max          0
+ 975 0592 istore       30
+ 976 035e iload        14
+ 977 0511 push         (0, -1)
+ 978 0647 branch_eq    1
+ 979 0713 branch       39
+ 980 035e iload        15
+ 981 0511 push         (0, -1)
+ 982 0647 branch_eq    1
+ 983 0713 branch       35
+ 984 035e iload        17
+ 985 046b              0
+ 986 0511 push         (0, 2769)
+ 987 0647 branch_eq    1
+ 988 0713 branch       7
+ 989 035e iload        23
+ 990 035e iload        17
+ 991 0511 push         (0, 3267)
+ 992 0354              0
+ 993 001d add          0
+ 994 0592 istore       23
+ 995 0713 branch       23
+ 996 035e iload        17
+ 997 046b              0
+ 998 0511 push         (0, 2770)
+ 999 0647 branch_eq    1
+1000 0713 branch       7
+1001 035e iload        23
+1002 035e iload        17
+1003 0511 push         (0, 4)
+1004 0354              0
+1005 001d add          0
+1006 0592 istore       23
+1007 0713 branch       11
+1008 035e iload        17
+1009 046b              0
+1010 0511 push         (0, 2771)
+1011 0647 branch_eq    1
+1012 0713 branch       6
+1013 035e iload        23
+1014 035e iload        17
+1015 0511 push         (0, 3)
+1016 0354              0
+1017 001d add          0
+1018 0592 istore       23
+1019 0511 push         (0, 100)
+1020 035e iload        24
+1021 0511 push         (0, 4)
+1022 0730              0
+1023 0511 push         (0, 25)
+1024 051e multiply     0
+1025 001d add          0
+1026 0511 push         (0, 100)
+1027 0511 push         (0, 2)
+1028 04d8 current_stat 0
+1029 0511 push         (0, 100)
+1030 0511 push         (0, 250)
+1031 059d scale        0
+1032 059d scale        0
+1033 0592 istore       32
+1034 035e iload        3
+1035 035e iload        31
+1036 0730              0
+1037 035e iload        32
+1038 0730              0
+1039 0592 istore       33
+1040 0030 getvarbit    6955008 varbit=27168
+1041 0511 push         (0, 1)
+1042 0647 branch_eq    1
+1043 0713 branch       20
+1044 035e iload        19
+1045 0511 push         (0, 10)
+1046 0585 divide       0
+1047 0592 istore       19
+1048 035e iload        31
+1049 0511 push         (0, 10)
+1050 0585 divide       0
+1051 0592 istore       31
+1052 035e iload        32
+1053 0511 push         (0, 10)
+1054 0585 divide       0
+1055 0592 istore       32
+1056 035e iload        33
+1057 0511 push         (0, 10)
+1058 0585 divide       0
+1059 0592 istore       33
+1060 035e iload        20
+1061 0511 push         (0, 10)
+1062 0585 divide       0
+1063 0592 istore       20
+1064 0511 push         (2, '')
+1065 0717 sstore       5
+1066 035e iload        1
+1067 0511 push         (0, 1)
+1068 0647 branch_eq    1
+1069 0713 branch       150
+1070 035e iload        19
+1071 0511 push         (0, 10)
+1072 02b5              0
+1073 0511 push         (0, 102170665)
+1074 03c8              0
+1075 035e iload        22
+1076 035e iload        23
+1077 001d add          0
+1078 0511 push         (0, 10)
+1079 02b5              0
+1080 0511 push         (0, 102170670)
+1081 03c8              0
+1082 025a sload        0
+1083 0511 push         (0, 102170675)
+1084 03c8              0
+1085 025a sload        2
+1086 0511 push         (0, 102170679)
+1087 03c8              0
+1088 035e iload        20
+1089 0511 push         (0, 10)
+1090 02b5              0
+1091 0511 push         (0, 102170762)
+1092 03c8              0
+1093 035e iload        22
+1094 035e iload        23
+1095 001d add          0
+1096 0511 push         (0, 10)
+1097 02b5              0
+1098 0511 push         (0, 102170767)
+1099 03c8              0
+1100 025a sload        0
+1101 0511 push         (0, 102170772)
+1102 03c8              0
+1103 0511 push         (2, 'N/A')
+1104 0511 push         (0, 102170777)
+1105 03c8              0
+1106 0511 push         (2, 'Weapon : <col=00FF00>')
+1107 035e iload        14
+1108 0895 gosub        7244
+1109 0511 push         (0, 10)
+1110 02b5              0
+1111 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+1112 035e iload        9
+1113 0511 push         (0, 10)
+1114 02b5              0
+1115 0511 push         (2, '</col>')
+1116 0267              5
+1117 0717 sstore       5
+1118 035e iload        21
+1119 0511 push         (0, 0)
+1120 00ab              1
+1121 0713 branch       16
+1122 0511 push         (2, 'Weapon : <col=00FF00>')
+1123 035e iload        14
+1124 0895 gosub        7244
+1125 0511 push         (0, 10)
+1126 02b5              0
+1127 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+1128 035e iload        9
+1129 0511 push         (0, 10)
+1130 02b5              0
+1131 0511 push         (2, '</col><br>Hybrid Nerf : <col=00FF00>-')
+1132 035e iload        21
+1133 0511 push         (0, 10)
+1134 02b5              0
+1135 0511 push         (2, '</col>')
+1136 0267              7
+1137 0717 sstore       5
+1138 0511 push         (0, 3876)
+1139 025a sload        5
+1140 0511 push         (0, -2147483645)
+1141 0511 push         (0, -2147483643)
+1142 0511 push         (2, 'sii')
+1143 0511 push         (0, 102170668)
+1144 054b              0
+1145 0511 push         (0, 8805)
+1146 0511 push         (2, '')
+1147 0511 push         (0, 102170668)
+1148 039a              0
+1149 0511 push         (2, 'Weapon : <col=00FF00>')
+1150 035e iload        14
+1151 0895 gosub        7244
+1152 0511 push         (0, 10)
+1153 02b5              0
+1154 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+1155 035e iload        9
+1156 0511 push         (0, 10)
+1157 02b5              0
+1158 0511 push         (2, '</col>')
+1159 0267              5
+1160 0717 sstore       5
+1161 035e iload        21
+1162 0511 push         (0, 0)
+1163 00ab              1
+1164 0713 branch       16
+1165 0511 push         (2, 'Weapon : <col=00FF00>')
+1166 035e iload        14
+1167 0895 gosub        7244
+1168 0511 push         (0, 10)
+1169 02b5              0
+1170 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+1171 035e iload        9
+1172 0511 push         (0, 10)
+1173 02b5              0
+1174 0511 push         (2, '</col><br>Hybrid Nerf : <col=00FF00>-')
+1175 035e iload        21
+1176 0511 push         (0, 10)
+1177 02b5              0
+1178 0511 push         (2, '</col>')
+1179 0267              7
+1180 0717 sstore       5
+1181 0511 push         (0, 3876)
+1182 025a sload        5
+1183 0511 push         (0, -2147483645)
+1184 0511 push         (0, -2147483643)
+1185 0511 push         (2, 'sii')
+1186 0511 push         (0, 102170766)
+1187 054b              0
+1188 0511 push         (0, 8805)
+1189 0511 push         (2, '')
+1190 0511 push         (0, 102170766)
+1191 039a              0
+1192 025a sload        1
+1193 0511 push         (2, ' : <col=00FF00>')
+1194 035e iload        31
+1195 0511 push         (0, 10)
+1196 02b5              0
+1197 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+1198 035e iload        32
+1199 0511 push         (0, 10)
+1200 02b5              0
+1201 0511 push         (2, '</col><br>Damage Bonus : <col=00FF00>')
+1202 035e iload        33
+1203 0511 push         (0, 10)
+1204 02b5              0
+1205 0511 push         (2, '</col>')
+1206 0267              8
+1207 0717 sstore       5
+1208 0511 push         (0, 3876)
+1209 025a sload        5
+1210 0511 push         (0, -2147483645)
+1211 0511 push         (0, -2147483643)
+1212 0511 push         (2, 'sii')
+1213 0511 push         (0, 102170663)
+1214 054b              0
+1215 0511 push         (0, 8805)
+1216 0511 push         (2, '')
+1217 0511 push         (0, 102170663)
+1218 039a              0
+1219 0713 branch       235
+1220 035e iload        19
+1221 0511 push         (0, 10)
+1222 02b5              0
+1223 0511 push         (0, 95879214)
+1224 03c8              0
+1225 035e iload        22
+1226 035e iload        23
+1227 001d add          0
+1228 0511 push         (0, 10)
+1229 02b5              0
+1230 0511 push         (0, 95879219)
+1231 03c8              0
+1232 025a sload        0
+1233 0511 push         (0, 95879224)
+1234 03c8              0
+1235 025a sload        2
+1236 0511 push         (0, 95879228)
+1237 03c8              0
+1238 035e iload        20
+1239 0511 push         (0, 10)
+1240 02b5              0
+1241 0511 push         (0, 95879382)
+1242 03c8              0
+1243 035e iload        22
+1244 035e iload        23
+1245 001d add          0
+1246 0511 push         (0, 10)
+1247 02b5              0
+1248 0511 push         (0, 95879387)
+1249 03c8              0
+1250 025a sload        0
+1251 0511 push         (0, 95879392)
+1252 03c8              0
+1253 0511 push         (2, 'N/A')
+1254 0511 push         (0, 95879396)
+1255 03c8              0
+1256 025a sload        3
+1257 0511 push         (0, 95879407)
+1258 03c8              0
+1259 025a sload        4
+1260 0511 push         (0, 95879413)
+1261 03c8              0
+1262 0511 push         (2, 'Skill Bonus : <col=00FF00>')
+1263 01ca getvar       183552 domain=0 id=717
+1264 035e iload        14
+1265 0895 gosub        18545
+1266 0511 push         (0, 1)
+1267 0511 push         (0, 1)
+1268 0511 push         (0, 0)
+1269 0511 push         (0, 1)
+1270 0895 gosub        7653
+1271 0511 push         (2, '%</col>')
+1272 0267              3
+1273 0717 sstore       5
+1274 0511 push         (0, 3876)
+1275 025a sload        5
+1276 0511 push         (0, -2147483645)
+1277 0511 push         (0, -2147483643)
+1278 0511 push         (2, 'sii')
+1279 0511 push         (0, 95879405)
+1280 054b              0
+1281 0511 push         (0, 8805)
+1282 0511 push         (2, '')
+1283 0511 push         (0, 95879405)
+1284 039a              0
+1285 0511 push         (2, 'Skill Bonus : <col=00FF00>')
+1286 01ca getvar       183552 domain=0 id=717
+1287 035e iload        14
+1288 0895 gosub        17469
+1289 0511 push         (0, 1)
+1290 0511 push         (0, 1)
+1291 0511 push         (0, 0)
+1292 0511 push         (0, 1)
+1293 0895 gosub        7653
+1294 0511 push         (2, '%</col>')
+1295 0267              3
+1296 0717 sstore       5
+1297 0511 push         (0, 3876)
+1298 025a sload        5
+1299 0511 push         (0, -2147483645)
+1300 0511 push         (0, -2147483643)
+1301 0511 push         (2, 'sii')
+1302 0511 push         (0, 95879412)
+1303 054b              0
+1304 0511 push         (0, 8805)
+1305 0511 push         (2, '')
+1306 0511 push         (0, 95879412)
+1307 039a              0
+1308 035e iload        28
+1309 0511 push         (0, 1000)
+1310 0511 push         (0, 10)
+1311 059d scale        0
+1312 0511 push         (0, 10)
+1313 02b5              0
+1314 0511 push         (2, '%')
+1315 0267              2
+1316 0511 push         (0, 95879271)
+1317 03c8              0
+1318 035e iload        29
+1319 0511 push         (0, 1000)
+1320 0511 push         (0, 10)
+1321 059d scale        0
+1322 0511 push         (0, 10)
+1323 02b5              0
+1324 0511 push         (2, '%')
+1325 0267              2
+1326 0511 push         (0, 95879275)
+1327 03c8              0
+1328 035e iload        30
+1329 0511 push         (0, 1000)
+1330 0511 push         (0, 10)
+1331 059d scale        0
+1332 0511 push         (0, 10)
+1333 02b5              0
+1334 0511 push         (2, '%')
+1335 0267              2
+1336 0511 push         (0, 95879279)
+1337 03c8              0
+1338 0511 push         (2, 'Weapon : <col=00FF00>')
+1339 035e iload        14
+1340 0895 gosub        7244
+1341 035e iload        23
+1342 001d add          0
+1343 0511 push         (0, 10)
+1344 02b5              0
+1345 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+1346 035e iload        9
+1347 0511 push         (0, 10)
+1348 02b5              0
+1349 0511 push         (2, '</col>')
+1350 0267              5
+1351 0717 sstore       5
+1352 035e iload        21
+1353 0511 push         (0, 0)
+1354 00ab              1
+1355 0713 branch       18
+1356 0511 push         (2, 'Weapon : <col=00FF00>')
+1357 035e iload        14
+1358 0895 gosub        7244
+1359 035e iload        23
+1360 001d add          0
+1361 0511 push         (0, 10)
+1362 02b5              0
+1363 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+1364 035e iload        9
+1365 0511 push         (0, 10)
+1366 02b5              0
+1367 0511 push         (2, '</col><br>Hybrid Nerf : <col=00FF00>-')
+1368 035e iload        21
+1369 0511 push         (0, 10)
+1370 02b5              0
+1371 0511 push         (2, '</col>')
+1372 0267              7
+1373 0717 sstore       5
+1374 0511 push         (0, 3876)
+1375 025a sload        5
+1376 0511 push         (0, -2147483645)
+1377 0511 push         (0, -2147483643)
+1378 0511 push         (2, 'sii')
+1379 0511 push         (0, 95879217)
+1380 054b              0
+1381 0511 push         (0, 8805)
+1382 0511 push         (2, '')
+1383 0511 push         (0, 95879217)
+1384 039a              0
+1385 0511 push         (2, 'Weapon : <col=00FF00>')
+1386 035e iload        14
+1387 0895 gosub        7244
+1388 0511 push         (0, 10)
+1389 02b5              0
+1390 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+1391 035e iload        9
+1392 0511 push         (0, 10)
+1393 02b5              0
+1394 0511 push         (2, '</col>')
+1395 0267              5
+1396 0717 sstore       5
+1397 035e iload        21
+1398 0511 push         (0, 0)
+1399 00ab              1
+1400 0713 branch       16
+1401 0511 push         (2, 'Weapon : <col=00FF00>')
+1402 035e iload        14
+1403 0895 gosub        7244
+1404 0511 push         (0, 10)
+1405 02b5              0
+1406 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+1407 035e iload        9
+1408 0511 push         (0, 10)
+1409 02b5              0
+1410 0511 push         (2, '</col><br>Hybrid Nerf : <col=00FF00>-')
+1411 035e iload        21
+1412 0511 push         (0, 10)
+1413 02b5              0
+1414 0511 push         (2, '</col>')
+1415 0267              7
+1416 0717 sstore       5
+1417 0511 push         (0, 3876)
+1418 025a sload        5
+1419 0511 push         (0, -2147483645)
+1420 0511 push         (0, -2147483643)
+1421 0511 push         (2, 'sii')
+1422 0511 push         (0, 95879385)
+1423 054b              0
+1424 0511 push         (0, 8805)
+1425 0511 push         (2, '')
+1426 0511 push         (0, 95879385)
+1427 039a              0
+1428 025a sload        1
+1429 0511 push         (2, ' : <col=00FF00>')
+1430 035e iload        31
+1431 0511 push         (0, 10)
+1432 02b5              0
+1433 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+1434 035e iload        32
+1435 0511 push         (0, 10)
+1436 02b5              0
+1437 0511 push         (2, '</col><br>Damage Bonus : <col=00FF00>')
+1438 035e iload        33
+1439 0511 push         (0, 10)
+1440 02b5              0
+1441 0511 push         (2, '</col>')
+1442 0267              8
+1443 0717 sstore       5
+1444 0511 push         (0, 3876)
+1445 025a sload        5
+1446 0511 push         (0, -2147483645)
+1447 0511 push         (0, -2147483643)
+1448 0511 push         (2, 'sii')
+1449 0511 push         (0, 95879212)
+1450 054b              0
+1451 0511 push         (0, 8805)
+1452 0511 push         (2, '')
+1453 0511 push         (0, 95879212)
+1454 039a              0
+1455 035e iload        20
+1456 035e iload        31
+1457 0495 return       0
+1458 0511 push         (0, 0)
+1459 0511 push         (0, 0)
+1460 0495 return       0
+SWITCHES [{1: 1, 2: 159, 3: 374, 11: 579}]
+SCRIPT 8463 sha256=7f6566b04073c33dc0332e71669b628d8dbbd3a78fa5dae145d0afdcc0bc08c2 instructions=968
+   0 0511 push         (0, 0)
+   1 0592 istore       1
+   2 0511 push         (0, 94)
+   3 0592 istore       2
+   4 01ca getvar       183296 domain=0 id=716
+   5 0592 istore       3
+   6 01ca getvar       265984 domain=0 id=1039
+   7 0592 istore       4
+   8 01ca getvar       265472 domain=0 id=1037
+   9 0592 istore       5
+  10 01ca getvar       265728 domain=0 id=1038
+  11 0592 istore       6
+  12 01ca getvar       2894848 domain=0 id=11308
+  13 0592 istore       7
+  14 01ca getvar       911872 domain=0 id=3562
+  15 0592 istore       8
+  16 01ca getvar       183808 domain=0 id=718
+  17 0592 istore       9
+  18 0030 getvarbit    11008 varbit=43
+  19 0592 istore       10
+  20 01ca getvar       34260992 domain=2 id=2760
+  21 0592 istore       11
+  22 035e iload        0
+  23 0511 push         (0, 102170649)
+  24 0647 branch_eq    1
+  25 0713 branch       20
+  26 0511 push         (0, 1)
+  27 0592 istore       1
+  28 0511 push         (0, 742)
+  29 0592 istore       2
+  30 01ca getvar       1272832 domain=0 id=4972
+  31 0592 istore       3
+  32 01ca getvar       1271808 domain=0 id=4968
+  33 0592 istore       4
+  34 01ca getvar       1271296 domain=0 id=4966
+  35 0592 istore       5
+  36 01ca getvar       1271552 domain=0 id=4967
+  37 0592 istore       6
+  38 01ca getvar       2869248 domain=0 id=11208
+  39 0592 istore       7
+  40 01ca getvar       1273088 domain=0 id=4973
+  41 0592 istore       8
+  42 01ca getvar       1273344 domain=0 id=4974
+  43 0592 istore       9
+  44 0030 getvarbit    6687744 varbit=26124
+  45 0592 istore       10
+  46 035e iload        2
+  47 0511 push         (0, 5)
+  48 0064              0
+  49 0592 istore       12
+  50 035e iload        2
+  51 0511 push         (0, 13)
+  52 0064              0
+  53 0592 istore       13
+  54 035e iload        3
+  55 0511 push         (0, 100)
+  56 0511 push         (0, 50)
+  57 059d scale        0
+  58 0592 istore       14
+  59 0511 push         (0, 0)
+  60 0592 istore       15
+  61 035e iload        12
+  62 0511 push         (0, 2827)
+  63 0354              0
+  64 0511 push         (0, 1)
+  65 0647 branch_eq    1
+  66 0713 branch       3
+  67 035e iload        4
+  68 0592 istore       15
+  69 0713 branch       26
+  70 035e iload        12
+  71 0511 push         (0, 2825)
+  72 0354              0
+  73 0511 push         (0, 1)
+  74 0647 branch_eq    1
+  75 0713 branch       3
+  76 035e iload        5
+  77 0592 istore       15
+  78 0713 branch       17
+  79 035e iload        12
+  80 0511 push         (0, 2826)
+  81 0354              0
+  82 0511 push         (0, 1)
+  83 0647 branch_eq    1
+  84 0713 branch       3
+  85 035e iload        6
+  86 0592 istore       15
+  87 0713 branch       8
+  88 035e iload        12
+  89 0511 push         (0, 8898)
+  90 0354              0
+  91 0511 push         (0, 1)
+  92 0647 branch_eq    1
+  93 0713 branch       2
+  94 035e iload        7
+  95 0592 istore       15
+  96 035e iload        12
+  97 0895 gosub        7244
+  98 035e iload        8
+  99 001d add          0
+ 100 035e iload        15
+ 101 0730              0
+ 102 0592 istore       16
+ 103 035e iload        12
+ 104 0895 gosub        7436
+ 105 0592 istore       17
+ 106 0511 push         (0, 0)
+ 107 0511 push         (0, 36)
+ 108 0511 push         (0, 6744)
+ 109 035e iload        9
+ 110 067c              0
+ 111 0717 sstore       0
+ 112 0511 push         (2, 'Weapon')
+ 113 0717 sstore       1
+ 114 0511 push         (0, 0)
+ 115 0511 push         (0, 36)
+ 116 0511 push         (0, 6741)
+ 117 035e iload        17
+ 118 067c              0
+ 119 0717 sstore       2
+ 120 0511 push         (0, 0)
+ 121 0511 push         (0, 73)
+ 122 0511 push         (0, 6740)
+ 123 035e iload        10
+ 124 067c              0
+ 125 0592 istore       18
+ 126 035e iload        11
+ 127 0511 push         (0, 100)
+ 128 0511 push         (0, 50)
+ 129 059d scale        0
+ 130 0592 istore       19
+ 131 0511 push         (0, 0)
+ 132 0511 push         (0, 0)
+ 133 0511 push         (0, 7339)
+ 134 035e iload        19
+ 135 067c              0
+ 136 0511 push         (0, 100)
+ 137 0511 push         (0, 100)
+ 138 0511 push         (0, 40)
+ 139 0511 push         (0, 2)
+ 140 0585 divide       0
+ 141 001d add          0
+ 142 059d scale        0
+ 143 0592 istore       20
+ 144 0511 push         (0, 0)
+ 145 0592 istore       21
+ 146 0511 push         (0, 0)
+ 147 0592 istore       22
+ 148 0511 push         (0, 0)
+ 149 0592 istore       23
+ 150 0511 push         (0, 0)
+ 151 0592 istore       24
+ 152 0511 push         (0, 0)
+ 153 0592 istore       25
+ 154 0511 push         (0, 0)
+ 155 0592 istore       26
+ 156 0511 push         (0, 0)
+ 157 0592 istore       27
+ 158 0511 push         (0, 0)
+ 159 0592 istore       28
+ 160 0511 push         (0, 0)
+ 161 0592 istore       29
+ 162 035e iload        12
+ 163 0511 push         (0, -1)
+ 164 0647 branch_eq    6
+ 165 035e iload        12
+ 166 0511 push         (0, 2832)
+ 167 0354              0
+ 168 0511 push         (0, 1)
+ 169 0647 branch_eq    1
+ 170 0713 branch       43
+ 171 035e iload        1
+ 172 0511 push         (0, 1)
+ 173 0647 branch_eq    1
+ 174 0713 branch       11
+ 175 0511 push         (0, 0)
+ 176 0511 push         (0, 102170720)
+ 177 00e4              0
+ 178 01ca getvar       34748416 domain=2 id=4664
+ 179 0511 push         (0, 1)
+ 180 0647 branch_eq    1
+ 181 0713 branch       3
+ 182 035e iload        0
+ 183 0511 push         (0, 0)
+ 184 0895 gosub        8467
+ 185 0713 branch       26
+ 186 0511 push         (0, 0)
+ 187 0511 push         (0, 95879344)
+ 188 00e4              0
+ 189 0511 push         (0, 0)
+ 190 0511 push         (0, 95879288)
+ 191 00e4              0
+ 192 0511 push         (0, 1)
+ 193 0511 push         (0, 95879285)
+ 194 00e4              0
+ 195 0511 push         (0, 1)
+ 196 0511 push         (0, 95879282)
+ 197 00e4              0
+ 198 01ca getvar       34261248 domain=2 id=2761
+ 199 0511 push         (0, 1)
+ 200 0647 branch_eq    1
+ 201 0713 branch       3
+ 202 035e iload        0
+ 203 0511 push         (0, 0)
+ 204 0895 gosub        8459
+ 205 01ca getvar       34261504 domain=2 id=2762
+ 206 0511 push         (0, 1)
+ 207 0647 branch_eq    1
+ 208 0713 branch       3
+ 209 035e iload        0
+ 210 0511 push         (0, 0)
+ 211 0895 gosub        8467
+ 212 0495 return       0
+ 213 0713 branch       524
+ 214 035e iload        1
+ 215 0511 push         (0, 1)
+ 216 0647 branch_eq    1
+ 217 0713 branch       4
+ 218 0511 push         (0, 1)
+ 219 0511 push         (0, 102170720)
+ 220 00e4              0
+ 221 0713 branch       23
+ 222 0511 push         (0, 1)
+ 223 0511 push         (0, 95879344)
+ 224 00e4              0
+ 225 0511 push         (0, 1)
+ 226 0511 push         (0, 95879288)
+ 227 00e4              0
+ 228 01ca getvar       34261248 domain=2 id=2761
+ 229 0511 push         (0, 1)
+ 230 0647 branch_eq    1
+ 231 0713 branch       7
+ 232 0511 push         (0, 1)
+ 233 0511 push         (0, 95879285)
+ 234 00e4              0
+ 235 0511 push         (0, 0)
+ 236 0511 push         (0, 95879282)
+ 237 00e4              0
+ 238 0713 branch       6
+ 239 0511 push         (0, 0)
+ 240 0511 push         (0, 95879285)
+ 241 00e4              0
+ 242 0511 push         (0, 1)
+ 243 0511 push         (0, 95879282)
+ 244 00e4              0
+ 245 035e iload        12
+ 246 0895 gosub        7241
+ 247 051a switch       0
+ 248 0713 branch       427
+ 249 0511 push         (0, 0)
+ 250 0511 push         (0, 10000)
+ 251 035e iload        16
+ 252 035e iload        20
+ 253 0511 push         (0, 100)
+ 254 059d scale        0
+ 255 0511 push         (0, 60)
+ 256 051e multiply     0
+ 257 0511 push         (0, 100)
+ 258 035e iload        5
+ 259 059d scale        0
+ 260 04d3 min          0
+ 261 01f9 max          0
+ 262 0592 istore       21
+ 263 0511 push         (0, 0)
+ 264 0511 push         (0, 10000)
+ 265 035e iload        16
+ 266 035e iload        20
+ 267 0511 push         (0, 100)
+ 268 059d scale        0
+ 269 0511 push         (0, 70)
+ 270 051e multiply     0
+ 271 0511 push         (0, 100)
+ 272 035e iload        5
+ 273 059d scale        0
+ 274 04d3 min          0
+ 275 01f9 max          0
+ 276 0592 istore       22
+ 277 0511 push         (0, 0)
+ 278 0511 push         (0, 10000)
+ 279 035e iload        16
+ 280 035e iload        20
+ 281 0511 push         (0, 100)
+ 282 059d scale        0
+ 283 0511 push         (0, 50)
+ 284 051e multiply     0
+ 285 0511 push         (0, 100)
+ 286 035e iload        5
+ 287 059d scale        0
+ 288 04d3 min          0
+ 289 01f9 max          0
+ 290 0592 istore       23
+ 291 0511 push         (0, 100)
+ 292 035e iload        17
+ 293 0511 push         (0, 4)
+ 294 0730              0
+ 295 0511 push         (0, 25)
+ 296 051e multiply     0
+ 297 001d add          0
+ 298 0511 push         (0, 100)
+ 299 0511 push         (0, 2)
+ 300 0895 gosub        6680
+ 301 059d scale        0
+ 302 0511 push         (0, 2)
+ 303 0585 divide       0
+ 304 0592 istore       25
+ 305 0511 push         (0, 0)
+ 306 0511 push         (0, 0)
+ 307 0511 push         (0, 7338)
+ 308 035e iload        12
+ 309 0511 push         (0, 3267)
+ 310 0354              0
+ 311 067c              0
+ 312 0592 istore       27
+ 313 035e iload        12
+ 314 0511 push         (0, 641)
+ 315 0354              0
+ 316 0511 push         (0, 100)
+ 317 0511 push         (0, 100)
+ 318 0511 push         (0, 25)
+ 319 0730              0
+ 320 0511 push         (0, 2)
+ 321 04d8 current_stat 0
+ 322 035e iload        27
+ 323 04d3 min          0
+ 324 035e iload        27
+ 325 0511 push         (0, 25)
+ 326 059d scale        0
+ 327 001d add          0
+ 328 059d scale        0
+ 329 0511 push         (0, 10)
+ 330 0585 divide       0
+ 331 0511 push         (0, 100)
+ 332 0511 push         (0, 50)
+ 333 059d scale        0
+ 334 0592 istore       24
+ 335 035e iload        14
+ 336 035e iload        24
+ 337 0730              0
+ 338 035e iload        25
+ 339 0730              0
+ 340 0592 istore       26
+ 341 0713 branch       396
+ 342 0511 push         (0, 0)
+ 343 0511 push         (0, 10000)
+ 344 035e iload        16
+ 345 035e iload        20
+ 346 0511 push         (0, 100)
+ 347 059d scale        0
+ 348 0511 push         (0, 50)
+ 349 051e multiply     0
+ 350 0511 push         (0, 100)
+ 351 035e iload        6
+ 352 059d scale        0
+ 353 04d3 min          0
+ 354 01f9 max          0
+ 355 0592 istore       21
+ 356 0511 push         (0, 0)
+ 357 0511 push         (0, 10000)
+ 358 035e iload        16
+ 359 035e iload        20
+ 360 0511 push         (0, 100)
+ 361 059d scale        0
+ 362 0511 push         (0, 60)
+ 363 051e multiply     0
+ 364 0511 push         (0, 100)
+ 365 035e iload        6
+ 366 059d scale        0
+ 367 04d3 min          0
+ 368 01f9 max          0
+ 369 0592 istore       22
+ 370 0511 push         (0, 0)
+ 371 0511 push         (0, 10000)
+ 372 035e iload        16
+ 373 035e iload        20
+ 374 0511 push         (0, 100)
+ 375 059d scale        0
+ 376 0511 push         (0, 70)
+ 377 051e multiply     0
+ 378 0511 push         (0, 100)
+ 379 035e iload        6
+ 380 059d scale        0
+ 381 04d3 min          0
+ 382 01f9 max          0
+ 383 0592 istore       23
+ 384 0511 push         (0, 100)
+ 385 035e iload        17
+ 386 0511 push         (0, 6)
+ 387 04d3 min          0
+ 388 0511 push         (0, 4)
+ 389 0730              0
+ 390 0511 push         (0, 25)
+ 391 051e multiply     0
+ 392 001d add          0
+ 393 0511 push         (0, 100)
+ 394 0511 push         (0, 4)
+ 395 0895 gosub        6680
+ 396 059d scale        0
+ 397 0511 push         (0, 2)
+ 398 0585 divide       0
+ 399 0592 istore       25
+ 400 0511 push         (0, 0)
+ 401 0511 push         (0, 0)
+ 402 0511 push         (0, 7338)
+ 403 035e iload        12
+ 404 0511 push         (0, 4)
+ 405 0354              0
+ 406 067c              0
+ 407 0592 istore       27
+ 408 035e iload        13
+ 409 0511 push         (0, 643)
+ 410 0354              0
+ 411 0592 istore       28
+ 412 035e iload        12
+ 413 0511 push         (0, 1047)
+ 414 0354              0
+ 415 0511 push         (0, 1)
+ 416 0412 branch_ne    1
+ 417 0713 branch       11
+ 418 0511 push         (0, 0)
+ 419 0511 push         (0, 0)
+ 420 0511 push         (0, 7443)
+ 421 035e iload        12
+ 422 0511 push         (0, 23)
+ 423 0354              0
+ 424 067c              0
+ 425 035e iload        28
+ 426 04d3 min          0
+ 427 0592 istore       28
+ 428 0713 branch       10
+ 429 0511 push         (0, 0)
+ 430 0511 push         (0, 0)
+ 431 0511 push         (0, 7443)
+ 432 035e iload        12
+ 433 0511 push         (0, 750)
+ 434 0354              0
+ 435 067c              0
+ 436 035e iload        28
+ 437 04d3 min          0
+ 438 0592 istore       28
+ 439 035e iload        9
+ 440 0511 push         (0, 10)
+ 441 0647 branch_eq    7
+ 442 035e iload        12
+ 443 0511 push         (0, 21)
+ 444 0354              0
+ 445 035e iload        13
+ 446 046b              0
+ 447 0412 branch_ne    1
+ 448 0713 branch       2
+ 449 0511 push         (0, 0)
+ 450 0592 istore       28
+ 451 035e iload        12
+ 452 0511 push         (0, 643)
+ 453 0354              0
+ 454 035e iload        28
+ 455 001d add          0
+ 456 0511 push         (0, 10)
+ 457 0585 divide       0
+ 458 0511 push         (0, 100)
+ 459 0511 push         (0, 50)
+ 460 059d scale        0
+ 461 0592 istore       24
+ 462 035e iload        14
+ 463 035e iload        24
+ 464 0730              0
+ 465 035e iload        25
+ 466 0730              0
+ 467 0592 istore       26
+ 468 0713 branch       269
+ 469 0511 push         (2, 'Spell')
+ 470 0717 sstore       1
+ 471 035e iload        18
+ 472 0511 push         (0, -1)
+ 473 0412 branch_ne    1
+ 474 0713 branch       9
+ 475 0511 push         (0, 0)
+ 476 0511 push         (0, 36)
+ 477 0511 push         (0, 6744)
+ 478 035e iload        18
+ 479 0511 push         (0, 2873)
+ 480 0540              0
+ 481 067c              0
+ 482 0717 sstore       0
+ 483 0713 branch       2
+ 484 0511 push         (2, '-')
+ 485 0717 sstore       0
+ 486 0511 push         (0, 0)
+ 487 0511 push         (0, 10000)
+ 488 035e iload        16
+ 489 035e iload        20
+ 490 0511 push         (0, 100)
+ 491 059d scale        0
+ 492 0511 push         (0, 70)
+ 493 051e multiply     0
+ 494 0511 push         (0, 100)
+ 495 035e iload        4
+ 496 059d scale        0
+ 497 04d3 min          0
+ 498 01f9 max          0
+ 499 0592 istore       21
+ 500 0511 push         (0, 0)
+ 501 0511 push         (0, 10000)
+ 502 035e iload        16
+ 503 035e iload        20
+ 504 0511 push         (0, 100)
+ 505 059d scale        0
+ 506 0511 push         (0, 50)
+ 507 051e multiply     0
+ 508 0511 push         (0, 100)
+ 509 035e iload        4
+ 510 059d scale        0
+ 511 04d3 min          0
+ 512 01f9 max          0
+ 513 0592 istore       22
+ 514 0511 push         (0, 0)
+ 515 0511 push         (0, 10000)
+ 516 035e iload        16
+ 517 035e iload        20
+ 518 0511 push         (0, 100)
+ 519 059d scale        0
+ 520 0511 push         (0, 60)
+ 521 051e multiply     0
+ 522 0511 push         (0, 100)
+ 523 035e iload        4
+ 524 059d scale        0
+ 525 04d3 min          0
+ 526 01f9 max          0
+ 527 0592 istore       23
+ 528 035e iload        18
+ 529 0511 push         (0, -1)
+ 530 0412 branch_ne    1
+ 531 0713 branch       56
+ 532 0511 push         (0, 100)
+ 533 035e iload        17
+ 534 0511 push         (0, 4)
+ 535 0730              0
+ 536 0511 push         (0, 25)
+ 537 051e multiply     0
+ 538 001d add          0
+ 539 0511 push         (0, 100)
+ 540 0511 push         (0, 6)
+ 541 0895 gosub        6680
+ 542 059d scale        0
+ 543 0511 push         (0, 2)
+ 544 0585 divide       0
+ 545 0592 istore       25
+ 546 0511 push         (0, 0)
+ 547 0511 push         (0, 0)
+ 548 0511 push         (0, 7338)
+ 549 035e iload        12
+ 550 0511 push         (0, 3)
+ 551 0354              0
+ 552 067c              0
+ 553 0592 istore       27
+ 554 0511 push         (0, 0)
+ 555 035e iload        27
+ 556 035e iload        18
+ 557 0511 push         (0, 2879)
+ 558 0540              0
+ 559 04d3 min          0
+ 560 035e iload        18
+ 561 0511 push         (0, 2807)
+ 562 0540              0
+ 563 0730              0
+ 564 035e iload        18
+ 565 0511 push         (0, 2878)
+ 566 0540              0
+ 567 051e multiply     0
+ 568 01f9 max          0
+ 569 0592 istore       29
+ 570 0511 push         (0, 0)
+ 571 0511 push         (0, 0)
+ 572 0511 push         (0, 7443)
+ 573 035e iload        27
+ 574 067c              0
+ 575 035e iload        18
+ 576 0511 push         (0, 2877)
+ 577 0540              0
+ 578 04d3 min          0
+ 579 035e iload        29
+ 580 001d add          0
+ 581 0511 push         (0, 10)
+ 582 0585 divide       0
+ 583 0511 push         (0, 100)
+ 584 0511 push         (0, 50)
+ 585 059d scale        0
+ 586 0592 istore       24
+ 587 0713 branch       2
+ 588 0511 push         (0, 0)
+ 589 0592 istore       14
+ 590 035e iload        14
+ 591 035e iload        24
+ 592 0730              0
+ 593 035e iload        25
+ 594 0730              0
+ 595 0592 istore       26
+ 596 0713 branch       141
+ 597 0511 push         (0, 0)
+ 598 0511 push         (0, 10000)
+ 599 035e iload        16
+ 600 035e iload        20
+ 601 0511 push         (0, 100)
+ 602 059d scale        0
+ 603 0511 push         (0, 60)
+ 604 051e multiply     0
+ 605 0511 push         (0, 100)
+ 606 035e iload        7
+ 607 059d scale        0
+ 608 04d3 min          0
+ 609 01f9 max          0
+ 610 0592 istore       21
+ 611 0511 push         (0, 0)
+ 612 0511 push         (0, 10000)
+ 613 035e iload        16
+ 614 035e iload        20
+ 615 0511 push         (0, 100)
+ 616 059d scale        0
+ 617 0511 push         (0, 60)
+ 618 051e multiply     0
+ 619 0511 push         (0, 100)
+ 620 035e iload        7
+ 621 059d scale        0
+ 622 04d3 min          0
+ 623 01f9 max          0
+ 624 0592 istore       22
+ 625 0511 push         (0, 0)
+ 626 0511 push         (0, 10000)
+ 627 035e iload        16
+ 628 035e iload        20
+ 629 0511 push         (0, 100)
+ 630 059d scale        0
+ 631 0511 push         (0, 60)
+ 632 051e multiply     0
+ 633 0511 push         (0, 100)
+ 634 035e iload        7
+ 635 059d scale        0
+ 636 04d3 min          0
+ 637 01f9 max          0
+ 638 0592 istore       23
+ 639 0511 push         (0, 28)
+ 640 0895 gosub        6680
+ 641 0511 push         (0, 100)
+ 642 0511 push         (0, 100)
+ 643 035e iload        17
+ 644 0511 push         (0, 4)
+ 645 0730              0
+ 646 0511 push         (0, 25)
+ 647 051e multiply     0
+ 648 001d add          0
+ 649 059d scale        0
+ 650 0511 push         (0, 2)
+ 651 0585 divide       0
+ 652 0592 istore       25
+ 653 0511 push         (0, 0)
+ 654 0511 push         (0, 0)
+ 655 0511 push         (0, 7338)
+ 656 035e iload        12
+ 657 0511 push         (0, 8879)
+ 658 0354              0
+ 659 067c              0
+ 660 0592 istore       27
+ 661 035e iload        12
+ 662 0511 push         (0, 8881)
+ 663 0354              0
+ 664 0511 push         (0, 10)
+ 665 0585 divide       0
+ 666 0592 istore       24
+ 667 035e iload        14
+ 668 035e iload        24
+ 669 0730              0
+ 670 035e iload        25
+ 671 0730              0
+ 672 0592 istore       26
+ 673 0511 push         (2, 'N/A')
+ 674 0717 sstore       2
+ 675 0713 branch       62
+ 676 0511 push         (0, 0)
+ 677 0511 push         (0, 10000)
+ 678 035e iload        16
+ 679 035e iload        20
+ 680 0511 push         (0, 100)
+ 681 059d scale        0
+ 682 0511 push         (0, 60)
+ 683 051e multiply     0
+ 684 0511 push         (0, 100)
+ 685 035e iload        5
+ 686 059d scale        0
+ 687 04d3 min          0
+ 688 01f9 max          0
+ 689 0592 istore       21
+ 690 0511 push         (0, 0)
+ 691 0511 push         (0, 10000)
+ 692 035e iload        16
+ 693 035e iload        20
+ 694 0511 push         (0, 100)
+ 695 059d scale        0
+ 696 0511 push         (0, 70)
+ 697 051e multiply     0
+ 698 0511 push         (0, 100)
+ 699 035e iload        5
+ 700 059d scale        0
+ 701 04d3 min          0
+ 702 01f9 max          0
+ 703 0592 istore       22
+ 704 0511 push         (0, 0)
+ 705 0511 push         (0, 10000)
+ 706 035e iload        16
+ 707 035e iload        20
+ 708 0511 push         (0, 100)
+ 709 059d scale        0
+ 710 0511 push         (0, 50)
+ 711 051e multiply     0
+ 712 0511 push         (0, 100)
+ 713 035e iload        5
+ 714 059d scale        0
+ 715 04d3 min          0
+ 716 01f9 max          0
+ 717 0592 istore       23
+ 718 0511 push         (0, 100)
+ 719 035e iload        17
+ 720 0511 push         (0, 4)
+ 721 0730              0
+ 722 0511 push         (0, 25)
+ 723 051e multiply     0
+ 724 001d add          0
+ 725 0511 push         (0, 100)
+ 726 0511 push         (0, 2)
+ 727 0895 gosub        6680
+ 728 059d scale        0
+ 729 0511 push         (0, 2)
+ 730 0585 divide       0
+ 731 0592 istore       25
+ 732 035e iload        14
+ 733 035e iload        24
+ 734 0730              0
+ 735 035e iload        25
+ 736 0730              0
+ 737 0592 istore       26
+ 738 0030 getvarbit    6955008 varbit=27168
+ 739 0511 push         (0, 1)
+ 740 0647 branch_eq    1
+ 741 0713 branch       16
+ 742 035e iload        14
+ 743 0511 push         (0, 10)
+ 744 0585 divide       0
+ 745 0592 istore       14
+ 746 035e iload        24
+ 747 0511 push         (0, 10)
+ 748 0585 divide       0
+ 749 0592 istore       24
+ 750 035e iload        25
+ 751 0511 push         (0, 10)
+ 752 0585 divide       0
+ 753 0592 istore       25
+ 754 035e iload        26
+ 755 0511 push         (0, 10)
+ 756 0585 divide       0
+ 757 0592 istore       26
+ 758 0511 push         (2, '')
+ 759 0717 sstore       3
+ 760 035e iload        1
+ 761 0511 push         (0, 1)
+ 762 0647 branch_eq    1
+ 763 0713 branch       87
+ 764 035e iload        14
+ 765 0511 push         (0, 10)
+ 766 02b5              0
+ 767 0511 push         (0, 102170687)
+ 768 03c8              0
+ 769 035e iload        16
+ 770 0511 push         (0, 10)
+ 771 02b5              0
+ 772 0511 push         (0, 102170692)
+ 773 03c8              0
+ 774 025a sload        0
+ 775 0511 push         (0, 102170697)
+ 776 03c8              0
+ 777 025a sload        2
+ 778 0511 push         (0, 102170701)
+ 779 03c8              0
+ 780 0511 push         (2, 'Weapon : <col=00FF00>')
+ 781 035e iload        12
+ 782 0895 gosub        7244
+ 783 0511 push         (0, 10)
+ 784 02b5              0
+ 785 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+ 786 035e iload        8
+ 787 0511 push         (0, 10)
+ 788 02b5              0
+ 789 0511 push         (2, '</col>')
+ 790 0267              5
+ 791 0717 sstore       3
+ 792 035e iload        15
+ 793 0511 push         (0, 0)
+ 794 00ab              1
+ 795 0713 branch       16
+ 796 0511 push         (2, 'Weapon : <col=00FF00>')
+ 797 035e iload        12
+ 798 0895 gosub        7244
+ 799 0511 push         (0, 10)
+ 800 02b5              0
+ 801 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+ 802 035e iload        8
+ 803 0511 push         (0, 10)
+ 804 02b5              0
+ 805 0511 push         (2, '</col><br>Hybrid Nerf : <col=00FF00>-')
+ 806 035e iload        15
+ 807 0511 push         (0, 10)
+ 808 02b5              0
+ 809 0511 push         (2, '</col>')
+ 810 0267              7
+ 811 0717 sstore       3
+ 812 0511 push         (0, 3876)
+ 813 025a sload        3
+ 814 0511 push         (0, -2147483645)
+ 815 0511 push         (0, -2147483643)
+ 816 0511 push         (2, 'sii')
+ 817 0511 push         (0, 102170690)
+ 818 054b              0
+ 819 0511 push         (0, 8805)
+ 820 0511 push         (2, '')
+ 821 0511 push         (0, 102170690)
+ 822 039a              0
+ 823 025a sload        1
+ 824 0511 push         (2, ' : <col=00FF00>')
+ 825 035e iload        24
+ 826 0511 push         (0, 10)
+ 827 02b5              0
+ 828 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+ 829 035e iload        25
+ 830 0511 push         (0, 10)
+ 831 02b5              0
+ 832 0511 push         (2, '</col><br>Damage Bonus : <col=00FF00>')
+ 833 035e iload        26
+ 834 0511 push         (0, 10)
+ 835 02b5              0
+ 836 0511 push         (2, '</col>')
+ 837 0267              8
+ 838 0717 sstore       3
+ 839 0511 push         (0, 3876)
+ 840 025a sload        3
+ 841 0511 push         (0, -2147483645)
+ 842 0511 push         (0, -2147483643)
+ 843 0511 push         (2, 'sii')
+ 844 0511 push         (0, 102170685)
+ 845 054b              0
+ 846 0511 push         (0, 8805)
+ 847 0511 push         (2, '')
+ 848 0511 push         (0, 102170685)
+ 849 039a              0
+ 850 0713 branch       116
+ 851 035e iload        14
+ 852 0511 push         (0, 10)
+ 853 02b5              0
+ 854 0511 push         (0, 95879236)
+ 855 03c8              0
+ 856 035e iload        16
+ 857 0511 push         (0, 10)
+ 858 02b5              0
+ 859 0511 push         (0, 95879241)
+ 860 03c8              0
+ 861 025a sload        0
+ 862 0511 push         (0, 95879246)
+ 863 03c8              0
+ 864 025a sload        2
+ 865 0511 push         (0, 95879250)
+ 866 03c8              0
+ 867 035e iload        21
+ 868 0511 push         (0, 1000)
+ 869 0511 push         (0, 10)
+ 870 059d scale        0
+ 871 0511 push         (0, 10)
+ 872 02b5              0
+ 873 0511 push         (2, '%')
+ 874 0267              2
+ 875 0511 push         (0, 95879295)
+ 876 03c8              0
+ 877 035e iload        22
+ 878 0511 push         (0, 1000)
+ 879 0511 push         (0, 10)
+ 880 059d scale        0
+ 881 0511 push         (0, 10)
+ 882 02b5              0
+ 883 0511 push         (2, '%')
+ 884 0267              2
+ 885 0511 push         (0, 95879299)
+ 886 03c8              0
+ 887 035e iload        23
+ 888 0511 push         (0, 1000)
+ 889 0511 push         (0, 10)
+ 890 059d scale        0
+ 891 0511 push         (0, 10)
+ 892 02b5              0
+ 893 0511 push         (2, '%')
+ 894 0267              2
+ 895 0511 push         (0, 95879303)
+ 896 03c8              0
+ 897 0511 push         (2, 'Weapon : <col=00FF00>')
+ 898 035e iload        12
+ 899 0895 gosub        7244
+ 900 0511 push         (0, 10)
+ 901 02b5              0
+ 902 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+ 903 035e iload        8
+ 904 0511 push         (0, 10)
+ 905 02b5              0
+ 906 0511 push         (2, '</col>')
+ 907 0267              5
+ 908 0717 sstore       3
+ 909 035e iload        15
+ 910 0511 push         (0, 0)
+ 911 00ab              1
+ 912 0713 branch       16
+ 913 0511 push         (2, 'Weapon : <col=00FF00>')
+ 914 035e iload        12
+ 915 0895 gosub        7244
+ 916 0511 push         (0, 10)
+ 917 02b5              0
+ 918 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+ 919 035e iload        8
+ 920 0511 push         (0, 10)
+ 921 02b5              0
+ 922 0511 push         (2, '</col><br>Hybrid Nerf : <col=00FF00>-')
+ 923 035e iload        15
+ 924 0511 push         (0, 10)
+ 925 02b5              0
+ 926 0511 push         (2, '</col>')
+ 927 0267              7
+ 928 0717 sstore       3
+ 929 0511 push         (0, 3876)
+ 930 025a sload        3
+ 931 0511 push         (0, -2147483645)
+ 932 0511 push         (0, -2147483643)
+ 933 0511 push         (2, 'sii')
+ 934 0511 push         (0, 95879239)
+ 935 054b              0
+ 936 0511 push         (0, 8805)
+ 937 0511 push         (2, '')
+ 938 0511 push         (0, 95879239)
+ 939 039a              0
+ 940 025a sload        1
+ 941 0511 push         (2, ' : <col=00FF00>')
+ 942 035e iload        24
+ 943 0511 push         (0, 10)
+ 944 02b5              0
+ 945 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+ 946 035e iload        25
+ 947 0511 push         (0, 10)
+ 948 02b5              0
+ 949 0511 push         (2, '</col><br>Damage Bonus : <col=00FF00>')
+ 950 035e iload        26
+ 951 0511 push         (0, 10)
+ 952 02b5              0
+ 953 0511 push         (2, '</col>')
+ 954 0267              8
+ 955 0717 sstore       3
+ 956 0511 push         (0, 3876)
+ 957 025a sload        3
+ 958 0511 push         (0, -2147483645)
+ 959 0511 push         (0, -2147483643)
+ 960 0511 push         (2, 'sii')
+ 961 0511 push         (0, 95879234)
+ 962 054b              0
+ 963 0511 push         (0, 8805)
+ 964 0511 push         (2, '')
+ 965 0511 push         (0, 95879234)
+ 966 039a              0
+ 967 0495 return       0
+SWITCHES [{1: 1, 2: 94, 3: 221, 11: 349}]
+SCRIPT 8465 sha256=379e8dbcad72ebe7c6ca06ebd2693fc66c69d4cea0adaf991355e5ca861db4c5 instructions=691
+   0 0511 push         (0, 0)
+   1 0592 istore       1
+   2 0511 push         (0, 94)
+   3 0592 istore       2
+   4 01ca getvar       182016 domain=0 id=711
+   5 0592 istore       3
+   6 01ca getvar       912128 domain=0 id=3563
+   7 0592 istore       4
+   8 01ca getvar       182272 domain=0 id=712
+   9 0592 istore       5
+  10 01ca getvar       182528 domain=0 id=713
+  11 0592 istore       6
+  12 01ca getvar       182784 domain=0 id=714
+  13 0592 istore       7
+  14 01ca getvar       2871552 domain=0 id=11217
+  15 0592 istore       8
+  16 01ca getvar       920576 domain=0 id=3596
+  17 0592 istore       9
+  18 0030 getvarbit    5847296 varbit=22841
+  19 0592 istore       10
+  20 0030 getvarbit    5847552 varbit=22842
+  21 0592 istore       11
+  22 01ca getvar       1152000 domain=0 id=4500
+  23 0592 istore       12
+  24 01ca getvar       34260992 domain=2 id=2760
+  25 0592 istore       13
+  26 035e iload        0
+  27 0511 push         (0, 102170649)
+  28 0647 branch_eq    1
+  29 0713 branch       24
+  30 0511 push         (0, 1)
+  31 0592 istore       1
+  32 0511 push         (0, 742)
+  33 0592 istore       2
+  34 01ca getvar       1273600 domain=0 id=4975
+  35 0592 istore       3
+  36 01ca getvar       1273856 domain=0 id=4976
+  37 0592 istore       4
+  38 01ca getvar       1274112 domain=0 id=4977
+  39 0592 istore       5
+  40 01ca getvar       1274368 domain=0 id=4978
+  41 0592 istore       6
+  42 01ca getvar       1274624 domain=0 id=4979
+  43 0592 istore       7
+  44 01ca getvar       2869504 domain=0 id=11209
+  45 0592 istore       8
+  46 01ca getvar       1274880 domain=0 id=4980
+  47 0592 istore       9
+  48 0030 getvarbit    6688256 varbit=26126
+  49 0592 istore       10
+  50 0030 getvarbit    6688512 varbit=26127
+  51 0592 istore       11
+  52 01ca getvar       1275136 domain=0 id=4981
+  53 0592 istore       12
+  54 035e iload        13
+  55 0511 push         (0, 100)
+  56 0511 push         (0, 50)
+  57 059d scale        0
+  58 0592 istore       14
+  59 0511 push         (0, 0)
+  60 0511 push         (0, 0)
+  61 0511 push         (0, 7339)
+  62 035e iload        14
+  63 067c              0
+  64 0511 push         (0, 100)
+  65 0511 push         (0, 100)
+  66 0511 push         (0, 40)
+  67 0511 push         (0, 2)
+  68 0585 divide       0
+  69 001d add          0
+  70 059d scale        0
+  71 0592 istore       15
+  72 035e iload        3
+  73 035e iload        4
+  74 001d add          0
+  75 0592 istore       16
+  76 0511 push         (0, 0)
+  77 0592 istore       17
+  78 0511 push         (0, 0)
+  79 0592 istore       18
+  80 0511 push         (0, 0)
+  81 0592 istore       19
+  82 035e iload        16
+  83 0511 push         (0, 0)
+  84 00ab              1
+  85 0713 branch       39
+  86 0511 push         (0, 0)
+  87 0511 push         (0, 10000)
+  88 0511 push         (0, 10000)
+  89 035e iload        15
+  90 035e iload        16
+  91 0511 push         (0, 100)
+  92 059d scale        0
+  93 035e iload        5
+  94 051e multiply     0
+  95 0730              0
+  96 04d3 min          0
+  97 01f9 max          0
+  98 0592 istore       17
+  99 0511 push         (0, 0)
+ 100 0511 push         (0, 10000)
+ 101 0511 push         (0, 10000)
+ 102 035e iload        15
+ 103 035e iload        16
+ 104 0511 push         (0, 100)
+ 105 059d scale        0
+ 106 035e iload        6
+ 107 051e multiply     0
+ 108 0730              0
+ 109 04d3 min          0
+ 110 01f9 max          0
+ 111 0592 istore       18
+ 112 0511 push         (0, 0)
+ 113 0511 push         (0, 10000)
+ 114 0511 push         (0, 10000)
+ 115 035e iload        15
+ 116 035e iload        16
+ 117 0511 push         (0, 100)
+ 118 059d scale        0
+ 119 035e iload        7
+ 120 051e multiply     0
+ 121 0730              0
+ 122 04d3 min          0
+ 123 01f9 max          0
+ 124 0592 istore       19
+ 125 0895 gosub        21026
+ 126 0592 istore       20
+ 127 0511 push         (0, 3)
+ 128 04d8 current_stat 0
+ 129 0511 push         (0, 100)
+ 130 051e multiply     0
+ 131 0592 istore       21
+ 132 0030 getvarbit    6955008 varbit=27168
+ 133 0511 push         (0, 1)
+ 134 0647 branch_eq    1
+ 135 0713 branch       4
+ 136 035e iload        21
+ 137 0511 push         (0, 10)
+ 138 0585 divide       0
+ 139 0592 istore       21
+ 140 035e iload        9
+ 141 0592 istore       22
+ 142 0511 push         (0, -1)
+ 143 0592 istore       23
+ 144 0511 push         (2, '')
+ 145 0717 sstore       0
+ 146 0511 push         (2, '')
+ 147 0717 sstore       1
+ 148 035e iload        1
+ 149 0511 push         (0, 1)
+ 150 0647 branch_eq    1
+ 151 0713 branch       261
+ 152 035e iload        16
+ 153 0511 push         (0, 10)
+ 154 02b5              0
+ 155 0511 push         (0, 102170743)
+ 156 03c8              0
+ 157 035e iload        16
+ 158 0511 push         (0, 100)
+ 159 0511 push         (0, 100)
+ 160 035e iload        5
+ 161 0730              0
+ 162 059d scale        0
+ 163 035e iload        16
+ 164 0511 push         (0, 100)
+ 165 0511 push         (0, 45)
+ 166 059d scale        0
+ 167 0730              0
+ 168 0592 istore       23
+ 169 035e iload        23
+ 170 0511 push         (0, 10)
+ 171 02b5              0
+ 172 0717 sstore       0
+ 173 035e iload        23
+ 174 0511 push         (0, 0)
+ 175 00ab              1
+ 176 0713 branch       4
+ 177 0511 push         (2, '+')
+ 178 025a sload        0
+ 179 0267              2
+ 180 0717 sstore       0
+ 181 025a sload        0
+ 182 0511 push         (0, 102170741)
+ 183 03c8              0
+ 184 035e iload        16
+ 185 0511 push         (0, 100)
+ 186 0511 push         (0, 100)
+ 187 035e iload        6
+ 188 0730              0
+ 189 059d scale        0
+ 190 035e iload        16
+ 191 0511 push         (0, 100)
+ 192 0511 push         (0, 45)
+ 193 059d scale        0
+ 194 0730              0
+ 195 0592 istore       23
+ 196 035e iload        23
+ 197 0511 push         (0, 10)
+ 198 02b5              0
+ 199 0717 sstore       0
+ 200 035e iload        23
+ 201 0511 push         (0, 0)
+ 202 00ab              1
+ 203 0713 branch       4
+ 204 0511 push         (2, '+')
+ 205 025a sload        0
+ 206 0267              2
+ 207 0717 sstore       0
+ 208 025a sload        0
+ 209 0511 push         (0, 102170745)
+ 210 03c8              0
+ 211 035e iload        16
+ 212 0511 push         (0, 100)
+ 213 0511 push         (0, 100)
+ 214 035e iload        7
+ 215 0730              0
+ 216 059d scale        0
+ 217 035e iload        16
+ 218 0511 push         (0, 100)
+ 219 0511 push         (0, 45)
+ 220 059d scale        0
+ 221 0730              0
+ 222 0592 istore       23
+ 223 035e iload        23
+ 224 0511 push         (0, 10)
+ 225 02b5              0
+ 226 0717 sstore       0
+ 227 035e iload        23
+ 228 0511 push         (0, 0)
+ 229 00ab              1
+ 230 0713 branch       4
+ 231 0511 push         (2, '+')
+ 232 025a sload        0
+ 233 0267              2
+ 234 0717 sstore       0
+ 235 025a sload        0
+ 236 0511 push         (0, 102170747)
+ 237 03c8              0
+ 238 035e iload        16
+ 239 0511 push         (0, 100)
+ 240 0511 push         (0, 100)
+ 241 035e iload        8
+ 242 0730              0
+ 243 059d scale        0
+ 244 035e iload        16
+ 245 0511 push         (0, 100)
+ 246 0511 push         (0, 45)
+ 247 059d scale        0
+ 248 0730              0
+ 249 0592 istore       23
+ 250 035e iload        23
+ 251 0511 push         (0, 10)
+ 252 02b5              0
+ 253 0717 sstore       0
+ 254 035e iload        23
+ 255 0511 push         (0, 0)
+ 256 00ab              1
+ 257 0713 branch       4
+ 258 0511 push         (2, '+')
+ 259 025a sload        0
+ 260 0267              2
+ 261 0717 sstore       0
+ 262 025a sload        0
+ 263 0511 push         (0, 102170780)
+ 264 03c8              0
+ 265 0511 push         (0, 10)
+ 266 035e iload        10
+ 267 035e iload        11
+ 268 001d add          0
+ 269 0511 push         (0, 99)
+ 270 0511 push         (0, 1)
+ 271 0895 gosub        10781
+ 272 04d3 min          0
+ 273 001d add          0
+ 274 051e multiply     0
+ 275 0895 gosub        10006
+ 276 0511 push         (2, '%')
+ 277 0267              2
+ 278 0511 push         (0, 102170704)
+ 279 03c8              0
+ 280 0511 push         (2, 'Defence level : <col=00FF00>')
+ 281 0511 push         (0, 990)
+ 282 0511 push         (0, 10)
+ 283 0511 push         (0, 1)
+ 284 0895 gosub        10781
+ 285 051e multiply     0
+ 286 04d3 min          0
+ 287 0895 gosub        10006
+ 288 0511 push         (2, '%</col><br>Tank armour : <col=00FF00>')
+ 289 0511 push         (0, 10)
+ 290 035e iload        10
+ 291 051e multiply     0
+ 292 0895 gosub        10006
+ 293 0511 push         (2, '%</col><br>Shield : <col=00FF00>')
+ 294 0511 push         (0, 10)
+ 295 035e iload        11
+ 296 051e multiply     0
+ 297 0895 gosub        10006
+ 298 0511 push         (2, '%</col>')
+ 299 0267              7
+ 300 0717 sstore       1
+ 301 0511 push         (0, 3876)
+ 302 025a sload        1
+ 303 0511 push         (0, -2147483645)
+ 304 0511 push         (0, -2147483643)
+ 305 0511 push         (2, 'sii')
+ 306 0511 push         (0, 102170704)
+ 307 054b              0
+ 308 0511 push         (0, 8805)
+ 309 0511 push         (2, '')
+ 310 0511 push         (0, 102170704)
+ 311 039a              0
+ 312 035e iload        12
+ 313 0511 push         (0, 990)
+ 314 0511 push         (0, 10)
+ 315 0511 push         (0, 1)
+ 316 0895 gosub        10781
+ 317 051e multiply     0
+ 318 04d3 min          0
+ 319 001d add          0
+ 320 0895 gosub        10006
+ 321 0511 push         (2, '%')
+ 322 0267              2
+ 323 0511 push         (0, 102170706)
+ 324 03c8              0
+ 325 0511 push         (2, 'Defence level : <col=00FF00>')
+ 326 0511 push         (0, 990)
+ 327 0511 push         (0, 10)
+ 328 0511 push         (0, 1)
+ 329 0895 gosub        10781
+ 330 051e multiply     0
+ 331 04d3 min          0
+ 332 0895 gosub        10006
+ 333 0511 push         (2, '%</col><br>PvP armour : <col=00FF00>')
+ 334 035e iload        12
+ 335 0895 gosub        10006
+ 336 0511 push         (2, '%</col>')
+ 337 0267              5
+ 338 0717 sstore       1
+ 339 0511 push         (0, 3876)
+ 340 025a sload        1
+ 341 0511 push         (0, -2147483645)
+ 342 0511 push         (0, -2147483643)
+ 343 0511 push         (2, 'sii')
+ 344 0511 push         (0, 102170706)
+ 345 054b              0
+ 346 0511 push         (0, 8805)
+ 347 0511 push         (2, '')
+ 348 0511 push         (0, 102170706)
+ 349 039a              0
+ 350 035e iload        20
+ 351 0511 push         (0, 10)
+ 352 02b5              0
+ 353 0511 push         (0, 102170725)
+ 354 03c8              0
+ 355 0511 push         (2, 'Armour : <col=00FF00>')
+ 356 035e iload        3
+ 357 0511 push         (0, 10)
+ 358 02b5              0
+ 359 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+ 360 035e iload        4
+ 361 0511 push         (0, 10)
+ 362 02b5              0
+ 363 0511 push         (2, '</col>')
+ 364 0267              5
+ 365 0717 sstore       1
+ 366 0511 push         (0, 3876)
+ 367 025a sload        1
+ 368 0511 push         (0, -2147483645)
+ 369 0511 push         (0, -2147483643)
+ 370 0511 push         (2, 'sii')
+ 371 0511 push         (0, 102170743)
+ 372 054b              0
+ 373 0511 push         (0, 8805)
+ 374 0511 push         (2, '')
+ 375 0511 push         (0, 102170743)
+ 376 039a              0
+ 377 0511 push         (2, '<col=F3B13F>Life Points</col><br>Base : <col=00FF00>')
+ 378 035e iload        21
+ 379 0511 push         (0, 10)
+ 380 02b5              0
+ 381 0511 push         (2, '</col><br>Armour Bonus : <col=00FF00>')
+ 382 035e iload        22
+ 383 0511 push         (0, 10)
+ 384 02b5              0
+ 385 0511 push         (2, '</col>')
+ 386 0267              5
+ 387 0717 sstore       1
+ 388 0511 push         (0, 3876)
+ 389 025a sload        1
+ 390 0511 push         (0, -2147483645)
+ 391 0511 push         (0, -2147483643)
+ 392 0511 push         (2, 'sii')
+ 393 0511 push         (0, 102170643)
+ 394 054b              0
+ 395 0511 push         (0, 8805)
+ 396 0511 push         (2, '')
+ 397 0511 push         (0, 102170643)
+ 398 039a              0
+ 399 0511 push         (2, '<col=F3B13F>Prayer Points</col>')
+ 400 0717 sstore       1
+ 401 0511 push         (0, 3876)
+ 402 025a sload        1
+ 403 0511 push         (0, -2147483645)
+ 404 0511 push         (0, -2147483643)
+ 405 0511 push         (2, 'sii')
+ 406 0511 push         (0, 102170644)
+ 407 054b              0
+ 408 0511 push         (0, 8805)
+ 409 0511 push         (2, '')
+ 410 0511 push         (0, 102170644)
+ 411 039a              0
+ 412 0713 branch       277
+ 413 035e iload        16
+ 414 0511 push         (0, 10)
+ 415 02b5              0
+ 416 0511 push         (0, 95879365)
+ 417 03c8              0
+ 418 035e iload        16
+ 419 0511 push         (0, 100)
+ 420 0511 push         (0, 100)
+ 421 035e iload        5
+ 422 0730              0
+ 423 059d scale        0
+ 424 035e iload        16
+ 425 0511 push         (0, 100)
+ 426 0511 push         (0, 45)
+ 427 059d scale        0
+ 428 0730              0
+ 429 0592 istore       23
+ 430 035e iload        23
+ 431 0511 push         (0, 10)
+ 432 02b5              0
+ 433 0717 sstore       0
+ 434 035e iload        23
+ 435 0511 push         (0, 0)
+ 436 00ab              1
+ 437 0713 branch       4
+ 438 0511 push         (2, '+')
+ 439 025a sload        0
+ 440 0267              2
+ 441 0717 sstore       0
+ 442 025a sload        0
+ 443 0511 push         (0, 95879176)
+ 444 03c8              0
+ 445 035e iload        16
+ 446 0511 push         (0, 100)
+ 447 0511 push         (0, 100)
+ 448 035e iload        6
+ 449 0730              0
+ 450 059d scale        0
+ 451 035e iload        16
+ 452 0511 push         (0, 100)
+ 453 0511 push         (0, 45)
+ 454 059d scale        0
+ 455 0730              0
+ 456 0592 istore       23
+ 457 035e iload        23
+ 458 0511 push         (0, 10)
+ 459 02b5              0
+ 460 0717 sstore       0
+ 461 035e iload        23
+ 462 0511 push         (0, 0)
+ 463 00ab              1
+ 464 0713 branch       4
+ 465 0511 push         (2, '+')
+ 466 025a sload        0
+ 467 0267              2
+ 468 0717 sstore       0
+ 469 025a sload        0
+ 470 0511 push         (0, 95879174)
+ 471 03c8              0
+ 472 035e iload        16
+ 473 0511 push         (0, 100)
+ 474 0511 push         (0, 100)
+ 475 035e iload        7
+ 476 0730              0
+ 477 059d scale        0
+ 478 035e iload        16
+ 479 0511 push         (0, 100)
+ 480 0511 push         (0, 45)
+ 481 059d scale        0
+ 482 0730              0
+ 483 0592 istore       23
+ 484 035e iload        23
+ 485 0511 push         (0, 10)
+ 486 02b5              0
+ 487 0717 sstore       0
+ 488 035e iload        23
+ 489 0511 push         (0, 0)
+ 490 00ab              1
+ 491 0713 branch       4
+ 492 0511 push         (2, '+')
+ 493 025a sload        0
+ 494 0267              2
+ 495 0717 sstore       0
+ 496 025a sload        0
+ 497 0511 push         (0, 95879171)
+ 498 03c8              0
+ 499 035e iload        16
+ 500 0511 push         (0, 100)
+ 501 0511 push         (0, 100)
+ 502 035e iload        8
+ 503 0730              0
+ 504 059d scale        0
+ 505 035e iload        16
+ 506 0511 push         (0, 100)
+ 507 0511 push         (0, 45)
+ 508 059d scale        0
+ 509 0730              0
+ 510 0592 istore       23
+ 511 035e iload        23
+ 512 0511 push         (0, 10)
+ 513 02b5              0
+ 514 0717 sstore       0
+ 515 035e iload        23
+ 516 0511 push         (0, 0)
+ 517 00ab              1
+ 518 0713 branch       4
+ 519 0511 push         (2, '+')
+ 520 025a sload        0
+ 521 0267              2
+ 522 0717 sstore       0
+ 523 025a sload        0
+ 524 0511 push         (0, 95879399)
+ 525 03c8              0
+ 526 035e iload        17
+ 527 0511 push         (0, 1000)
+ 528 0511 push         (0, 10)
+ 529 059d scale        0
+ 530 0511 push         (0, 10)
+ 531 02b5              0
+ 532 0511 push         (2, '%')
+ 533 0267              2
+ 534 0511 push         (0, 95879316)
+ 535 03c8              0
+ 536 035e iload        18
+ 537 0511 push         (0, 1000)
+ 538 0511 push         (0, 10)
+ 539 059d scale        0
+ 540 0511 push         (0, 10)
+ 541 02b5              0
+ 542 0511 push         (2, '%')
+ 543 0267              2
+ 544 0511 push         (0, 95879320)
+ 545 03c8              0
+ 546 035e iload        19
+ 547 0511 push         (0, 1000)
+ 548 0511 push         (0, 10)
+ 549 059d scale        0
+ 550 0511 push         (0, 10)
+ 551 02b5              0
+ 552 0511 push         (2, '%')
+ 553 0267              2
+ 554 0511 push         (0, 95879324)
+ 555 03c8              0
+ 556 0511 push         (0, 10)
+ 557 035e iload        10
+ 558 035e iload        11
+ 559 001d add          0
+ 560 0511 push         (0, 99)
+ 561 0511 push         (0, 1)
+ 562 04d8 current_stat 0
+ 563 04d3 min          0
+ 564 001d add          0
+ 565 051e multiply     0
+ 566 0895 gosub        10006
+ 567 0511 push         (2, '%')
+ 568 0267              2
+ 569 0511 push         (0, 95879328)
+ 570 03c8              0
+ 571 0511 push         (2, 'Defence level : <col=00FF00>')
+ 572 0511 push         (0, 990)
+ 573 0511 push         (0, 10)
+ 574 0511 push         (0, 1)
+ 575 04d8 current_stat 0
+ 576 051e multiply     0
+ 577 04d3 min          0
+ 578 0895 gosub        10006
+ 579 0511 push         (2, '%</col><br>Tank armour : <col=00FF00>')
+ 580 0511 push         (0, 10)
+ 581 035e iload        10
+ 582 051e multiply     0
+ 583 0895 gosub        10006
+ 584 0511 push         (2, '%</col><br>Shield : <col=00FF00>')
+ 585 0511 push         (0, 10)
+ 586 035e iload        11
+ 587 051e multiply     0
+ 588 0895 gosub        10006
+ 589 0511 push         (2, '%</col>')
+ 590 0267              7
+ 591 0717 sstore       1
+ 592 0511 push         (0, 3876)
+ 593 025a sload        1
+ 594 0511 push         (0, -2147483645)
+ 595 0511 push         (0, -2147483643)
+ 596 0511 push         (2, 'sii')
+ 597 0511 push         (0, 95879328)
+ 598 054b              0
+ 599 0511 push         (0, 8805)
+ 600 0511 push         (2, '')
+ 601 0511 push         (0, 95879328)
+ 602 039a              0
+ 603 035e iload        12
+ 604 0511 push         (0, 990)
+ 605 0511 push         (0, 10)
+ 606 0511 push         (0, 1)
+ 607 04d8 current_stat 0
+ 608 051e multiply     0
+ 609 04d3 min          0
+ 610 001d add          0
+ 611 0895 gosub        10006
+ 612 0511 push         (2, '%')
+ 613 0267              2
+ 614 0511 push         (0, 95879330)
+ 615 03c8              0
+ 616 0511 push         (2, 'Defence level : <col=00FF00>')
+ 617 0511 push         (0, 990)
+ 618 0511 push         (0, 10)
+ 619 0511 push         (0, 1)
+ 620 04d8 current_stat 0
+ 621 051e multiply     0
+ 622 04d3 min          0
+ 623 0895 gosub        10006
+ 624 0511 push         (2, '%</col><br>PvP armour : <col=00FF00>')
+ 625 035e iload        12
+ 626 0895 gosub        10006
+ 627 0511 push         (2, '%</col>')
+ 628 0267              5
+ 629 0717 sstore       1
+ 630 0511 push         (0, 3876)
+ 631 025a sload        1
+ 632 0511 push         (0, -2147483645)
+ 633 0511 push         (0, -2147483643)
+ 634 0511 push         (2, 'sii')
+ 635 0511 push         (0, 95879330)
+ 636 054b              0
+ 637 0511 push         (0, 8805)
+ 638 0511 push         (2, '')
+ 639 0511 push         (0, 95879330)
+ 640 039a              0
+ 641 035e iload        20
+ 642 0511 push         (0, 10)
+ 643 02b5              0
+ 644 0511 push         (0, 95879349)
+ 645 03c8              0
+ 646 0511 push         (2, 'Armour : <col=00FF00>')
+ 647 035e iload        3
+ 648 0511 push         (0, 10)
+ 649 02b5              0
+ 650 0511 push         (2, '</col><br>Skill Bonus : <col=00FF00>')
+ 651 035e iload        4
+ 652 0511 push         (0, 10)
+ 653 02b5              0
+ 654 0511 push         (2, '</col>')
+ 655 0267              5
+ 656 0717 sstore       1
+ 657 0511 push         (0, 3876)
+ 658 025a sload        1
+ 659 0511 push         (0, -2147483645)
+ 660 0511 push         (0, -2147483643)
+ 661 0511 push         (2, 'sii')
+ 662 0511 push         (0, 95879365)
+ 663 054b              0
+ 664 0511 push         (0, 8805)
+ 665 0511 push         (2, '')
+ 666 0511 push         (0, 95879365)
+ 667 039a              0
+ 668 0511 push         (2, 'Base : <col=00FF00>')
+ 669 035e iload        21
+ 670 0511 push         (0, 10)
+ 671 02b5              0
+ 672 0511 push         (2, '</col><br>Armour Bonus : <col=00FF00>')
+ 673 035e iload        22
+ 674 0511 push         (0, 10)
+ 675 02b5              0
+ 676 0511 push         (2, '</col>')
+ 677 0267              5
+ 678 0717 sstore       1
+ 679 0511 push         (0, 3876)
+ 680 025a sload        1
+ 681 0511 push         (0, -2147483645)
+ 682 0511 push         (0, -2147483643)
+ 683 0511 push         (2, 'sii')
+ 684 0511 push         (0, 95879192)
+ 685 054b              0
+ 686 0511 push         (0, 8805)
+ 687 0511 push         (2, '')
+ 688 0511 push         (0, 95879192)
+ 689 039a              0
+ 690 0495 return       0
+SWITCHES []

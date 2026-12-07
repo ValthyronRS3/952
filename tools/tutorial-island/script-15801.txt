@@ -1,0 +1,121 @@
+SCRIPT 15801 SWITCHES []
+0 0030 getvarbit    12555776
+1 0592 istore       5
+2 0511 push         (0, 0)
+3 0592 istore       6
+4 035e iload        5
+5 0511 push         (0, -1)
+6 073d              1
+7 0713 branch       3
+8 0511 push         (0, 1)
+9 0592 istore       6
+10 0713 branch       13
+11 0030 getvarbit    12555264
+12 0511 push         (0, 60)
+13 03f2              1
+14 0713 branch       3
+15 0511 push         (0, 0)
+16 0592 istore       5
+17 0713 branch       6
+18 0030 getvarbit    12555264
+19 0511 push         (0, 60)
+20 00ab              1
+21 0713 branch       2
+22 0511 push         (0, 100)
+23 0592 istore       5
+24 035e iload        0
+25 035e iload        3
+26 0109              0
+27 0511 push         (0, 1)
+28 0647 branch_eq    1
+29 0713 branch       3
+30 0895 gosub        15799
+31 01f1              0
+32 0895 gosub        3403
+33 035e iload        4
+34 0511 push         (0, 3)
+35 001d add          0
+36 0592 istore       7
+37 035e iload        4
+38 0592 istore       8
+39 0511 push         (0, 0)
+40 0592 istore       9
+41 035e iload        8
+42 035e iload        7
+43 03f2              1
+44 0713 branch       25
+45 035e iload        0
+46 035e iload        8
+47 0109              0
+48 0511 push         (0, 1)
+49 0647 branch_eq    1
+50 0713 branch       14
+51 035e iload        8
+52 035e iload        4
+53 0511 push         (0, 2)
+54 001d add          0
+55 0647 branch_eq    1
+56 0713 branch       6
+57 0120              0
+58 06dc              0
+59 001d add          0
+60 0511 push         (0, 10)
+61 0730              0
+62 0592 istore       9
+63 035e iload        6
+64 04a9              0
+65 035e iload        8
+66 0511 push         (0, 1)
+67 001d add          0
+68 0592 istore       8
+69 0713 branch       -29
+70 035e iload        6
+71 0511 push         (0, 0)
+72 0647 branch_eq    1
+73 0713 branch       28
+74 035e iload        5
+75 0511 push         (0, 0)
+76 0511 push         (0, 100)
+77 0895 gosub        12377
+78 0592 istore       5
+79 035e iload        5
+80 035e iload        9
+81 051e multiply     0
+82 0511 push         (0, 100)
+83 0585 divide       0
+84 0592 istore       5
+85 035e iload        0
+86 035e iload        4
+87 0511 push         (0, 3)
+88 001d add          0
+89 0109              0
+90 0511 push         (0, 1)
+91 0647 branch_eq    1
+92 0713 branch       9
+93 035e iload        5
+94 0511 push         (0, 4)
+95 0730              0
+96 0511 push         (0, 24)
+97 0511 push         (0, 4)
+98 0730              0
+99 0511 push         (0, 0)
+100 0511 push         (0, 0)
+101 08c3              0
+102 035e iload        1
+103 035e iload        2
+104 0109              0
+105 0511 push         (0, 1)
+106 0647 branch_eq    1
+107 0713 branch       11
+108 0030 getvarbit    12555776
+109 0511 push         (0, 100)
+110 0454              1
+111 0713 branch       5
+112 035e iload        1
+113 035e iload        2
+114 0511 push         (0, 50)
+115 0895 gosub        3400
+116 0713 branch       2
+117 0895 gosub        15798
+118 01f1              0
+119 0495 return       0

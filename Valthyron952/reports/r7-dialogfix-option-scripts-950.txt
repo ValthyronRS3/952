@@ -1,0 +1,501 @@
+# Round 7 dialogfix: the 950 client's option-page scripts, decoded with Valthyron952/tools/death2/cs2_decode_950.py
+# and cs2_switch_950.py (the complete round-3 map, 21,098/21,098 scripts) against the pinned 950 cache.
+# Component hashes: 77856768 = 1188<<16, so 77856776 = 1188:8, 77856781 = 1188:13, ... 77856774 = 1188:6, 77856801 = 1188:33.
+# Opcode names the map does not carry are read from use: 0x00e4 = if_sethide(hidden, component), 0x03c8 = if_settext(text, component),
+# 0x07c5 = if_setposition(x, y, xmode, ymode, component), 0x0540 = struct_param(struct, param), 0x06c3 = resume_pausebutton(component).
+
+=== script 5589 (27 instructions)
+      1 035e iload         0
+      7 025a sload         1
+     13 025a sload         2
+     19 025a sload         3
+     25 025a sload         4
+     31 025a sload         5
+     37 0511 push          (0, 77856776)
+     44 0511 push          (0, 77856781)
+     51 0511 push          (0, 77856786)
+     58 0511 push          (0, 77856791)
+     65 0511 push          (0, 77856796)
+     72 0511 push          (0, 77856774)
+     79 0511 push          (0, 77856801)
+     86 0511 push          (0, 77856803)
+     93 0511 push          (0, 77856805)
+    100 0511 push          (0, 77856807)
+    107 0511 push          (0, 21303)
+    114 0511 push          (0, 3505)
+    121 0540               0
+    124 0895 gosub         3882
+    130 0511 push          (0, 77856769)
+    137 0511 push          (0, 77856771)
+    144 0511 push          (0, 77856770)
+    151 025a sload         0
+    157 0511 push          (0, 23001)
+    164 0895 gosub         9554
+    170 0495 return        0
+
+=== script 3882: 349 instructions, footer counts [16, 5, 0, 12, 5, 0], 1 switch table(s)
+  switch 0 (instruction 63, 3 case(s)):
+      case 2      -> +1    (instruction 65)
+      case 3      -> +48   (instruction 112)
+      case 4      -> +111  (instruction 175)
+     0     1 0511 push          (0, 0)
+     1     8 0592 istore        12
+     2    14 0511 push          (0, 0)
+     3    21 0592 istore        13
+     4    27 0511 push          (0, 0)
+     5    34 0592 istore        14
+     6    40 0511 push          (0, 0)
+     7    47 0592 istore        15
+     8    53 035e iload         11
+     9    59 0511 push          (0, -1)
+    10    66 0412 branch_ne     1
+    11    72 0713 branch        35
+    12    78 035e iload         11
+    13    84 054e               0
+    14    87 0511 push          (0, 16)
+    15    94 0730               0
+    16    97 0511 push          (0, 32)
+    17   104 0730               0
+    18   107 0592 istore        12
+    19   113 0511 push          (0, 10)
+    20   120 035e iload         12
+    21   126 0511 push          (0, 18)
+    22   133 035e iload         0
+    23   139 051e multiply      0
+    24   142 0730               0
+    25   145 035e iload         0
+    26   151 0511 push          (0, 1)
+    27   158 001d add           0
+    28   161 0585 divide        0
+    29   164 04d3 min           0
+    30   167 0592 istore        13
+    31   173 035e iload         13
+    32   179 0511 push          (0, 18)
+    33   186 001d add           0
+    34   189 0592 istore        14
+    35   195 035e iload         13
+    36   201 035e iload         12
+    37   207 035e iload         14
+    38   213 035e iload         0
+    39   219 051e multiply      0
+    40   222 035e iload         13
+    41   228 001d add           0
+    42   231 0730               0
+    43   234 0511 push          (0, 2)
+    44   241 0585 divide        0
+    45   244 001d add           0
+    46   247 0592 istore        15
+    47   253 0511 push          (0, 0)
+    48   260 035e iload         1
+    49   266 00e4               0
+    50   269 0511 push          (0, 0)
+    51   276 035e iload         2
+    52   282 00e4               0
+    53   285 0511 push          (0, 0)
+    54   292 035e iload         3
+    55   298 00e4               0
+    56   301 0511 push          (0, 0)
+    57   308 035e iload         4
+    58   314 00e4               0
+    59   317 0511 push          (0, 0)
+    60   324 035e iload         5
+    61   330 00e4               0
+    62   333 035e iload         0
+    63   339 051a switch        0
+    64   345 0713 branch        189
+    65   351 025a sload         0
+    66   357 035e iload         6
+    67   363 03c8               0
+    68   366 025a sload         1
+    69   372 035e iload         7
+    70   378 03c8               0
+    71   381 0511 push          (0, 1)
+    72   388 035e iload         3
+    73   394 00e4               0
+    74   397 0511 push          (0, 1)
+    75   404 035e iload         4
+    76   410 00e4               0
+    77   413 0511 push          (0, 1)
+    78   420 035e iload         5
+    79   426 00e4               0
+    80   429 035e iload         11
+    81   435 0511 push          (0, -1)
+    82   442 0412 branch_ne     1
+    83   448 0713 branch        15
+    84   454 0511 push          (0, 0)
+    85   461 035e iload         15
+    86   467 0511 push          (0, 1)
+    87   474 0511 push          (0, 0)
+    88   481 035e iload         1
+    89   487 07c5               0
+    90   490 0511 push          (0, 0)
+    91   497 035e iload         15
+    92   503 035e iload         14
+    93   509 001d add           0
+    94   512 0511 push          (0, 1)
+    95   519 0511 push          (0, 0)
+    96   526 035e iload         2
+    97   532 07c5               0
+    98   535 0713 branch        12
+    99   541 0511 push          (0, 0)
+   100   548 0511 push          (0, 25)
+   101   555 0511 push          (0, 1)
+   102   562 0511 push          (0, 0)
+   103   569 035e iload         1
+   104   575 07c5               0
+   105   578 0511 push          (0, 0)
+   106   585 0511 push          (0, 50)
+   107   592 0511 push          (0, 1)
+   108   599 0511 push          (0, 0)
+   109   606 035e iload         2
+   110   612 07c5               0
+   111   615 0713 branch        236
+   112   621 025a sload         0
+   113   627 035e iload         6
+   114   633 03c8               0
+   115   636 025a sload         1
+   116   642 035e iload         7
+   117   648 03c8               0
+   118   651 025a sload         2
+   119   657 035e iload         8
+   120   663 03c8               0
+   121   666 0511 push          (0, 1)
+   122   673 035e iload         4
+   123   679 00e4               0
+   124   682 0511 push          (0, 1)
+   125   689 035e iload         5
+   126   695 00e4               0
+   127   698 035e iload         11
+   128   704 0511 push          (0, -1)
+   129   711 0412 branch_ne     1
+   130   717 0713 branch        25
+   131   723 0511 push          (0, 0)
+   132   730 035e iload         15
+   133   736 0511 push          (0, 1)
+   134   743 0511 push          (0, 0)
+   135   750 035e iload         1
+   136   756 07c5               0
+   137   759 0511 push          (0, 0)
+   138   766 035e iload         15
+   139   772 035e iload         14
+   140   778 001d add           0
+   141   781 0511 push          (0, 1)
+   142   788 0511 push          (0, 0)
+   143   795 035e iload         2
+   144   801 07c5               0
+   145   804 0511 push          (0, 0)
+   146   811 035e iload         15
+   147   817 035e iload         14
+   148   823 0511 push          (0, 2)
+   149   830 051e multiply      0
+   150   833 001d add           0
+   151   836 0511 push          (0, 1)
+   152   843 0511 push          (0, 0)
+   153   850 035e iload         3
+   154   856 07c5               0
+   155   859 0713 branch        18
+   156   865 0511 push          (0, 0)
+   157   872 0511 push          (0, 15)
+   158   879 0511 push          (0, 1)
+   159   886 0511 push          (0, 0)
+   160   893 035e iload         1
+   161   899 07c5               0
+   162   902 0511 push          (0, 0)
+   163   909 0511 push          (0, 40)
+   164   916 0511 push          (0, 1)
+   165   923 0511 push          (0, 0)
+   166   930 035e iload         2
+   167   936 07c5               0
+   168   939 0511 push          (0, 0)
+   169   946 0511 push          (0, 65)
+   170   953 0511 push          (0, 1)
+   171   960 0511 push          (0, 0)
+   172   967 035e iload         3
+   173   973 07c5               0
+   174   976 0713 branch        173
+   175   982 025a sload         0
+   176   988 035e iload         6
+   177   994 03c8               0
+   178   997 025a sload         1
+   179  1003 035e iload         7
+   180  1009 03c8               0
+   181  1012 025a sload         2
+   182  1018 035e iload         8
+   183  1024 03c8               0
+   184  1027 025a sload         3
+   185  1033 035e iload         9
+   186  1039 03c8               0
+   187  1042 0511 push          (0, 1)
+   188  1049 035e iload         5
+   189  1055 00e4               0
+   190  1058 035e iload         11
+   191  1064 0511 push          (0, -1)
+   192  1071 0412 branch_ne     1
+   193  1077 0713 branch        35
+   194  1083 0511 push          (0, 0)
+   195  1090 035e iload         15
+   196  1096 0511 push          (0, 1)
+   197  1103 0511 push          (0, 0)
+   198  1110 035e iload         1
+   199  1116 07c5               0
+   200  1119 0511 push          (0, 0)
+   201  1126 035e iload         15
+   202  1132 035e iload         14
+   203  1138 001d add           0
+   204  1141 0511 push          (0, 1)
+   205  1148 0511 push          (0, 0)
+   206  1155 035e iload         2
+   207  1161 07c5               0
+   208  1164 0511 push          (0, 0)
+   209  1171 035e iload         15
+   210  1177 035e iload         14
+   211  1183 0511 push          (0, 2)
+   212  1190 051e multiply      0
+   213  1193 001d add           0
+   214  1196 0511 push          (0, 1)
+   215  1203 0511 push          (0, 0)
+   216  1210 035e iload         3
+   217  1216 07c5               0
+   218  1219 0511 push          (0, 0)
+   219  1226 035e iload         15
+   220  1232 035e iload         14
+   221  1238 0511 push          (0, 3)
+   222  1245 051e multiply      0
+   223  1248 001d add           0
+   224  1251 0511 push          (0, 1)
+   225  1258 0511 push          (0, 0)
+   226  1265 035e iload         4
+   227  1271 07c5               0
+   228  1274 0713 branch        24
+   229  1280 0511 push          (0, 0)
+   230  1287 0511 push          (0, 10)
+   231  1294 0511 push          (0, 1)
+   232  1301 0511 push          (0, 0)
+   233  1308 035e iload         1
+   234  1314 07c5               0
+   235  1317 0511 push          (0, 0)
+   236  1324 0511 push          (0, 30)
+   237  1331 0511 push          (0, 1)
+   238  1338 0511 push          (0, 0)
+   239  1345 035e iload         2
+   240  1351 07c5               0
+   241  1354 0511 push          (0, 0)
+   242  1361 0511 push          (0, 50)
+   243  1368 0511 push          (0, 1)
+   244  1375 0511 push          (0, 0)
+   245  1382 035e iload         3
+   246  1388 07c5               0
+   247  1391 0511 push          (0, 0)
+   248  1398 0511 push          (0, 70)
+   249  1405 0511 push          (0, 1)
+   250  1412 0511 push          (0, 0)
+   251  1419 035e iload         4
+   252  1425 07c5               0
+   253  1428 0713 branch        94
+   254  1434 025a sload         0
+   255  1440 035e iload         6
+   256  1446 03c8               0
+   257  1449 025a sload         1
+   258  1455 035e iload         7
+   259  1461 03c8               0
+   260  1464 025a sload         2
+   261  1470 035e iload         8
+   262  1476 03c8               0
+   263  1479 025a sload         3
+   264  1485 035e iload         9
+   265  1491 03c8               0
+   266  1494 025a sload         4
+   267  1500 035e iload         10
+   268  1506 03c8               0
+   269  1509 035e iload         11
+   270  1515 0511 push          (0, -1)
+   271  1522 0412 branch_ne     1
+   272  1528 0713 branch        45
+   273  1534 0511 push          (0, 0)
+   274  1541 035e iload         15
+   275  1547 0511 push          (0, 1)
+   276  1554 0511 push          (0, 0)
+   277  1561 035e iload         1
+   278  1567 07c5               0
+   279  1570 0511 push          (0, 0)
+   280  1577 035e iload         15
+   281  1583 035e iload         14
+   282  1589 001d add           0
+   283  1592 0511 push          (0, 1)
+   284  1599 0511 push          (0, 0)
+   285  1606 035e iload         2
+   286  1612 07c5               0
+   287  1615 0511 push          (0, 0)
+   288  1622 035e iload         15
+   289  1628 035e iload         14
+   290  1634 0511 push          (0, 2)
+   291  1641 051e multiply      0
+   292  1644 001d add           0
+   293  1647 0511 push          (0, 1)
+   294  1654 0511 push          (0, 0)
+   295  1661 035e iload         3
+   296  1667 07c5               0
+   297  1670 0511 push          (0, 0)
+   298  1677 035e iload         15
+   299  1683 035e iload         14
+   300  1689 0511 push          (0, 3)
+   301  1696 051e multiply      0
+   302  1699 001d add           0
+   303  1702 0511 push          (0, 1)
+   304  1709 0511 push          (0, 0)
+   305  1716 035e iload         4
+   306  1722 07c5               0
+   307  1725 0511 push          (0, 0)
+   308  1732 035e iload         15
+   309  1738 035e iload         14
+   310  1744 0511 push          (0, 4)
+   311  1751 051e multiply      0
+   312  1754 001d add           0
+   313  1757 0511 push          (0, 1)
+   314  1764 0511 push          (0, 0)
+   315  1771 035e iload         5
+   316  1777 07c5               0
+   317  1780 0713 branch        30
+   318  1786 0511 push          (0, 0)
+   319  1793 0511 push          (0, 2)
+   320  1800 0511 push          (0, 1)
+   321  1807 0511 push          (0, 0)
+   322  1814 035e iload         1
+   323  1820 07c5               0
+   324  1823 0511 push          (0, 0)
+   325  1830 0511 push          (0, 21)
+   326  1837 0511 push          (0, 1)
+   327  1844 0511 push          (0, 0)
+   328  1851 035e iload         2
+   329  1857 07c5               0
+   330  1860 0511 push          (0, 0)
+   331  1867 0511 push          (0, 40)
+   332  1874 0511 push          (0, 1)
+   333  1881 0511 push          (0, 0)
+   334  1888 035e iload         3
+   335  1894 07c5               0
+   336  1897 0511 push          (0, 0)
+   337  1904 0511 push          (0, 59)
+   338  1911 0511 push          (0, 1)
+   339  1918 0511 push          (0, 0)
+   340  1925 035e iload         4
+   341  1931 07c5               0
+   342  1934 0511 push          (0, 0)
+   343  1941 0511 push          (0, 78)
+   344  1948 0511 push          (0, 1)
+   345  1955 0511 push          (0, 0)
+   346  1962 035e iload         5
+   347  1968 07c5               0
+   348  1971 0495 return        0
+
+=== script 5593 (86 instructions)
+      1 035e iload         0
+      7 0511 push          (0, 16)
+     14 0647 branch_eq     4
+     20 035e iload         1
+     26 0511 push          (0, 49)
+     33 0647 branch_eq     1
+     39 0713 branch        5
+     45 0511 push          (0, 77856779)
+     52 0895 gosub         11648
+     58 0511 push          (0, 77856776)
+     65 06c3               0
+     68 0713 branch        73
+     74 035e iload         0
+     80 0511 push          (0, 17)
+     87 0647 branch_eq     4
+     93 035e iload         1
+     99 0511 push          (0, 50)
+    106 0647 branch_eq     1
+    112 0713 branch        10
+    118 0511 push          (0, 77856781)
+    125 0308               0
+    128 0511 push          (0, 0)
+    135 0647 branch_eq     1
+    141 0713 branch        5
+    147 0511 push          (0, 77856784)
+    154 0895 gosub         11648
+    160 0511 push          (0, 77856781)
+    167 06c3               0
+    170 0713 branch        56
+    176 035e iload         0
+    182 0511 push          (0, 18)
+    189 0647 branch_eq     4
+    195 035e iload         1
+    201 0511 push          (0, 51)
+    208 0647 branch_eq     1
+    214 0713 branch        10
+    220 0511 push          (0, 77856786)
+    227 0308               0
+    230 0511 push          (0, 0)
+    237 0647 branch_eq     1
+    243 0713 branch        5
+    249 0511 push          (0, 77856789)
+    256 0895 gosub         11648
+    262 0511 push          (0, 77856786)
+    269 06c3               0
+    272 0713 branch        39
+    278 035e iload         0
+    284 0511 push          (0, 19)
+    291 0647 branch_eq     4
+    297 035e iload         1
+    303 0511 push          (0, 52)
+    310 0647 branch_eq     1
+    316 0713 branch        10
+    322 0511 push          (0, 77856791)
+    329 0308               0
+    332 0511 push          (0, 0)
+    339 0647 branch_eq     1
+    345 0713 branch        5
+    351 0511 push          (0, 77856794)
+    358 0895 gosub         11648
+    364 0511 push          (0, 77856791)
+    371 06c3               0
+    374 0713 branch        22
+    380 035e iload         0
+    386 0511 push          (0, 20)
+    393 0647 branch_eq     4
+    399 035e iload         1
+    405 0511 push          (0, 53)
+    412 0647 branch_eq     1
+    418 0713 branch        10
+    424 0511 push          (0, 77856796)
+    431 0308               0
+    434 0511 push          (0, 0)
+    441 0647 branch_eq     1
+    447 0713 branch        5
+    453 0511 push          (0, 77856799)
+    460 0895 gosub         11648
+    466 0511 push          (0, 77856796)
+    473 06c3               0
+    476 0713 branch        5
+    482 035e iload         0
+    488 0511 push          (0, 13)
+    495 0647 branch_eq     1
+    501 0713 branch        1
+    507 0895 gosub         675
+    513 0495 return        0
+
+# interface 1188 components (Valthyron952/tools/death2/component_dump_950.py 1188)
+interface 1188 components 41
+     0 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [5592], "opBase": null, "ops": null, "optionMask": 0, "parent": 2, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+     6 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [11644, -2147483645, 31767], "opBase": null, "ops": null, "optionMask": 0, "parent": 12, "pauseText": null, "targetVerb": null, "text": "", "type": 4, "w": 0, "x": 0, "y": 0}
+     7 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [11644, -2147483645, 31767], "opBase": null, "ops": null, "optionMask": 0, "parent": 12, "pauseText": null, "targetVerb": null, "text": "1.", "type": 4, "w": 25, "x": 10, "y": 0}
+     8 {"contentType": 0, "h": 18, "hidden": false, "opBase": null, "ops": null, "optionMask": 1, "parent": 0, "pauseText": null, "targetVerb": null, "type": 0, "w": 100, "x": 0, "y": 2}
+    12 {"contentType": 0, "h": 0, "hidden": false, "opBase": null, "ops": null, "optionMask": 0, "parent": 8, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+    13 {"contentType": 0, "h": 18, "hidden": false, "opBase": null, "ops": null, "optionMask": 1, "parent": 0, "pauseText": null, "targetVerb": null, "type": 0, "w": 100, "x": 0, "y": 21}
+    17 {"contentType": 0, "h": 0, "hidden": false, "opBase": null, "ops": null, "optionMask": 0, "parent": 13, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+    18 {"contentType": 0, "h": 18, "hidden": false, "opBase": null, "ops": null, "optionMask": 1, "parent": 0, "pauseText": null, "targetVerb": null, "type": 0, "w": 100, "x": 0, "y": 40}
+    22 {"contentType": 0, "h": 0, "hidden": false, "opBase": null, "ops": null, "optionMask": 0, "parent": 18, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+    23 {"contentType": 0, "h": 18, "hidden": false, "opBase": null, "ops": null, "optionMask": 1, "parent": 0, "pauseText": null, "targetVerb": null, "type": 0, "w": 100, "x": 0, "y": 59}
+    27 {"contentType": 0, "h": 0, "hidden": false, "opBase": null, "ops": null, "optionMask": 0, "parent": 23, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+    28 {"contentType": 0, "h": 18, "hidden": false, "opBase": null, "ops": null, "optionMask": 1, "parent": 0, "pauseText": null, "targetVerb": null, "type": 0, "w": 100, "x": 0, "y": 78}
+    32 {"contentType": 0, "h": 0, "hidden": false, "opBase": null, "ops": null, "optionMask": 0, "parent": 28, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+    33 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [11644, -2147483645, 31767], "opBase": null, "ops": null, "optionMask": 0, "parent": 17, "pauseText": null, "targetVerb": null, "text": "", "type": 4, "w": 0, "x": 0, "y": 0}
+    34 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [11644, -2147483645, 31767], "opBase": null, "ops": null, "optionMask": 0, "parent": 17, "pauseText": null, "targetVerb": null, "text": "2.", "type": 4, "w": 25, "x": 10, "y": 0}
+    35 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [11644, -2147483645, 31767], "opBase": null, "ops": null, "optionMask": 0, "parent": 22, "pauseText": null, "targetVerb": null, "text": "", "type": 4, "w": 0, "x": 0, "y": 0}
+    36 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [11644, -2147483645, 31767], "opBase": null, "ops": null, "optionMask": 0, "parent": 22, "pauseText": null, "targetVerb": null, "text": "3.", "type": 4, "w": 25, "x": 10, "y": 0}
+    37 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [11644, -2147483645, 31767], "opBase": null, "ops": null, "optionMask": 0, "parent": 27, "pauseText": null, "targetVerb": null, "text": "", "type": 4, "w": 0, "x": 0, "y": 0}
+    38 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [11644, -2147483645, 31767], "opBase": null, "ops": null, "optionMask": 0, "parent": 27, "pauseText": null, "targetVerb": null, "text": "4.", "type": 4, "w": 25, "x": 10, "y": 0}
+    39 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [11644, -2147483645, 31767], "opBase": null, "ops": null, "optionMask": 0, "parent": 32, "pauseText": null, "targetVerb": null, "text": "", "type": 4, "w": 0, "x": 0, "y": 0}
+    40 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [11644, -2147483645, 31767], "opBase": null, "ops": null, "optionMask": 0, "parent": 32, "pauseText": null, "targetVerb": null, "text": "5.", "type": 4, "w": 25, "x": 10, "y": 0}

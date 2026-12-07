@@ -1,0 +1,99 @@
+0000 0511 push         (0, 10)
+0001 0592 istore       4
+0002 035e iload        1
+0003 051a switch       0
+0004 035e iload        0
+0005 051a switch       1
+0006 0713 branch       17
+0007 0511 push         (0, 0)
+0008 0495 return       0
+0009 0713 branch       65
+0010 035e iload        3
+0011 0511 push         (0, 2)
+0012 0585 divide       0
+0013 035e iload        2
+0014 0511 push         (0, 2)
+0015 0585 divide       0
+0016 0730              0
+0017 0495 return       0
+0018 0713 branch       56
+0019 035e iload        3
+0020 035e iload        2
+0021 0730              0
+0022 0495 return       0
+0023 0713 branch       51
+0024 035e iload        0
+0025 035e iload        4
+0026 051e multiply     0
+0027 0592 istore       0
+0028 035e iload        2
+0029 035e iload        4
+0030 051e multiply     0
+0031 0592 istore       2
+0032 035e iload        3
+0033 035e iload        4
+0034 051e multiply     0
+0035 0592 istore       3
+0036 0511 push         (0, 0)
+0037 035e iload        3
+0038 0730              0
+0039 0511 push         (0, 2)
+0040 0585 divide       0
+0041 035e iload        3
+0042 0511 push         (0, 2)
+0043 0585 divide       0
+0044 0511 push         (0, 0)
+0045 035e iload        4
+0046 051e multiply     0
+0047 0511 push         (0, 4095)
+0048 035e iload        4
+0049 051e multiply     0
+0050 035e iload        0
+0051 043a              0
+0052 0592 istore       0
+0053 035e iload        0
+0054 035e iload        2
+0055 0511 push         (0, 2)
+0056 0585 divide       0
+0057 0730              0
+0058 035e iload        3
+0059 0511 push         (0, 2)
+0060 0585 divide       0
+0061 001d add          0
+0062 0592 istore       0
+0063 0511 push         (0, 0)
+0064 035e iload        0
+0065 035e iload        3
+0066 035e iload        2
+0067 0730              0
+0068 04d3 min          0
+0069 01f9 max          0
+0070 0592 istore       0
+0071 035e iload        0
+0072 035e iload        4
+0073 0585 divide       0
+0074 0495 return       0
+0075 0713 branch       20
+0076 035e iload        0
+0077 0495 return       0
+0078 0713 branch       17
+0079 035e iload        3
+0080 0511 push         (0, 2)
+0081 0585 divide       0
+0082 035e iload        2
+0083 0511 push         (0, 2)
+0084 0585 divide       0
+0085 0730              0
+0086 035e iload        0
+0087 001d add          0
+0088 0495 return       0
+0089 0713 branch       6
+0090 035e iload        3
+0091 035e iload        2
+0092 0730              0
+0093 035e iload        0
+0094 0730              0
+0095 0495 return       0
+0096 0511 push         (0, 0)
+0097 0495 return       0
+SWITCHES [{0: 72, 1: 75, 2: 86}, {0: 1, 2048: 4, 4095: 13}]

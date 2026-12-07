@@ -1,0 +1,148 @@
+0000 035e iload        0
+0001 0511 push         (0, -1)
+0002 0647 branch_eq    1
+0003 0713 branch       4
+0004 0511 push         (2, 'Quest .quest missing. Cannot determine quest_id.')
+0005 0895 gosub        12478
+0006 0511 push         (0, 0)
+0007 0495 return       0
+0008 035e iload        0
+0009 051a switch       0
+0010 0713 branch       117
+0011 01ca getvar       669440
+0012 0511 push         (0, 6)
+0013 00ab              1
+0014 0713 branch       2
+0015 0511 push         (0, 2)
+0016 0495 return       0
+0017 01ca getvar       669440
+0018 0511 push         (0, 0)
+0019 0647 branch_eq    1
+0020 0713 branch       6
+0021 0030 getvarbit    3300864
+0022 0511 push         (0, 0)
+0023 0647 branch_eq    1
+0024 0713 branch       2
+0025 0511 push         (0, 0)
+0026 0495 return       0
+0027 0511 push         (0, 1)
+0028 0495 return       0
+0029 0713 branch       113
+0030 01ca getvar       598784
+0031 0511 push         (0, 80)
+0032 0454              1
+0033 0713 branch       3
+0034 0511 push         (0, 2)
+0035 0495 return       0
+0036 0713 branch       4
+0037 0030 getvarbit    2777088
+0038 0511 push         (0, 65)
+0039 0895 gosub        2157
+0040 0495 return       0
+0041 0713 branch       101
+0042 01ca getvar       689920
+0043 0511 push         (0, 4)
+0044 0454              1
+0045 0713 branch       3
+0046 0511 push         (0, 2)
+0047 0495 return       0
+0048 0713 branch       4
+0049 0030 getvarbit    3421696
+0050 0511 push         (0, 8)
+0051 0895 gosub        2157
+0052 0495 return       0
+0053 0713 branch       89
+0054 01ca getvar       684800
+0055 0511 push         (0, 20)
+0056 0222              0
+0057 0511 push         (0, 1)
+0058 0647 branch_eq    1
+0059 0713 branch       3
+0060 0511 push         (0, 2)
+0061 0495 return       0
+0062 0713 branch       11
+0063 01ca getvar       684800
+0064 0511 push         (0, 1)
+0065 0222              0
+0066 0511 push         (0, 0)
+0067 0647 branch_eq    1
+0068 0713 branch       3
+0069 0511 push         (0, 0)
+0070 0495 return       0
+0071 0713 branch       2
+0072 0511 push         (0, 1)
+0073 0495 return       0
+0074 0713 branch       68
+0075 01ca getvar       331520
+0076 0511 push         (0, 1000)
+0077 0895 gosub        2157
+0078 0495 return       0
+0079 0713 branch       63
+0080 01ca getvar       715008
+0081 0511 push         (0, 0)
+0082 0647 branch_eq    1
+0083 0713 branch       8
+0084 0511 push         (0, 625)
+0085 0895 gosub        259
+0086 0511 push         (0, 0)
+0087 00ab              1
+0088 0713 branch       3
+0089 0511 push         (0, 1)
+0090 0495 return       0
+0091 0713 branch       4
+0092 01ca getvar       715008
+0093 0511 push         (0, 15)
+0094 0895 gosub        2157
+0095 0495 return       0
+0096 0713 branch       46
+0097 01ca getvar       621056
+0098 0511 push         (0, 10)
+0099 0647 branch_eq    1
+0100 0713 branch       3
+0101 0511 push         (0, 2)
+0102 0495 return       0
+0103 0713 branch       11
+0104 01ca getvar       621312
+0105 0511 push         (0, 11)
+0106 0222              0
+0107 0511 push         (0, 0)
+0108 0647 branch_eq    1
+0109 0713 branch       3
+0110 0511 push         (0, 0)
+0111 0495 return       0
+0112 0713 branch       2
+0113 0511 push         (0, 1)
+0114 0495 return       0
+0115 0713 branch       27
+0116 0030 getvarbit    3161344
+0117 0511 push         (0, 110)
+0118 0454              1
+0119 0713 branch       3
+0120 0511 push         (0, 2)
+0121 0495 return       0
+0122 0713 branch       4
+0123 0030 getvarbit    3157504
+0124 0511 push         (0, 35)
+0125 0895 gosub        2157
+0126 0495 return       0
+0127 0713 branch       15
+0128 035e iload        0
+0129 0748              0
+0130 0511 push         (0, 1)
+0131 0647 branch_eq    1
+0132 0713 branch       3
+0133 0511 push         (0, 2)
+0134 0495 return       0
+0135 0713 branch       7
+0136 035e iload        0
+0137 01ac              0
+0138 0511 push         (0, 1)
+0139 0647 branch_eq    1
+0140 0713 branch       2
+0141 0511 push         (0, 1)
+0142 0495 return       0
+0143 0511 push         (0, 0)
+0144 0495 return       0
+0145 0511 push         (0, 0)
+0146 0495 return       0
+SWITCHES [{92: 1, 140: 20, 111: 32, 275: 44, 131: 65, 70: 70, 270: 87, 324: 106}]

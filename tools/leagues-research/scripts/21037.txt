@@ -1,0 +1,47 @@
+// script 21037 args int=2 str=0
+0000 iload                        0
+0001 gosub                        15039
+0002 istore                       2
+0003 iload                        2
+0004 push                         -1
+0005 branch_eq                    1
+0006 branch                       7
+0007 push                         "Missing locality UI data for locality ID : "
+0008 iload                        0
+0009 push                         10
+0010 op947_2b5                    0
+0011 op947_267                    2
+0012 op947_164                    0
+0013 return                       0
+0014 iload                        2
+0015 push                         1568770
+0016 push                         0
+0017 db_getfield                  0
+0018 istore                       3
+0019 iload                        2
+0020 push                         1568771
+0021 push                         0
+0022 db_getfield                  0
+0023 istore                       4
+0024 iload                        0
+0025 iload                        2
+0026 gosub                        21038
+0027 push                         21040
+0028 iload                        4
+0029 iload                        2
+0030 iload                        1
+0031 push                         "iii"
+0032 iload                        1
+0033 op947_1e3                    0
+0034 push                         21044
+0035 iload                        0
+0036 iload                        3
+0037 iload                        2
+0038 iload                        1
+0039 push                         "iiii"
+0040 iload                        1
+0041 op947_39a                    0
+0042 iload                        1
+0043 gosub                        21039
+0044 return                       0
+SWITCHES []

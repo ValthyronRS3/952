@@ -1,0 +1,43 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 0 of 27 rows are blocked.
+#
+# 27 source rows -> 27 placed rows over 25 distinct ids (0 duplicate id+tile, 0 refused).
+19522	2341	3171	0	0	Adyna	lletya
+2860	2347	3164	0	0	Amaethwr	lletya
+8913	2352	3172	0	0	Arianwyn	lletya
+2365	2335	3177	0	0	Arvel	lletya
+19627	2344	3172	1	0	Bronwyn	lletya
+2356	2324	3164	0	0	Dalldav	lletya
+2360	2328	3172	0	5	Elf warrior	lletya
+2359	2329	3171	0	5	Elf warrior	lletya
+2361	2345	3175	0	5	Elf warrior	lletya
+2362	2344	3170	1	5	Elf warrior	lletya
+2368	2337	3175	0	0	Eoin	lletya
+2352	2334	3182	0	0	Eudav	lletya
+2357	2335	3158	1	0	Gethin	lletya
+2363	2337	3159	0	0	Goreu	lletya
+8894	2352	3179	0	0	Gwir	lletya
+6557	2346	3173	0	0	Ilfeen	lletya
+2369	2335	3169	0	0	Iona	lletya
+2366	2331	3165	0	0	Mawrth	lletya
+2353	2324	3179	0	0	Oronwen	lletya
+30877	2322	3189	0	5	Ram	lletya
+1529	2319	3191	0	0	Sheep	lletya
+1529	2322	3192	0	0	Sheep	lletya
+1529	2325	3190	0	0	Sheep	lletya
+2861	2344	3163	0	0	Teclyn	lletya
+2364	2343	3169	1	0	Ysgawyn	lletya
+2354	2351	3161	0	0	Banker	lletya
+2355	2353	3161	0	0	Banker	lletya

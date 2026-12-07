@@ -1,0 +1,57 @@
+# SKILLS15 woodcutting: tier 3 Grove bird's nests (RS3 wiki, fetched 4 Oct 2026).
+# grove3 = nest type split once the Grove cabin is tier 3 ("Bird's nests obtained from woodcutting after completing
+# this upgrade have improved rewards", Template:Grove tiers), weights = the nest counts of Module:Data/Bird's nest+
+# (7,379 nests: seeds+ 2818, ring+ 1866, wood spirits 2286, red 71, blue 74, green 62, raven 67, Imcando
+# handle/base/top/head 24/42/37/32). The four Imcando rows are one weight (135): Template:Woodcutting nests loot table
+# says they are "Dropped in sequence", so the roll gives the NEXT fragment nest of the player's sequence.
+# seeds+ / ring+ = Module:Data/Bird's nest+ (seeds) (1,739 searches) and Module:Data/Bird's nest+ (ring) (7,058).
+# spirits = Module:Data/Bird's nest (wood spirits): spirit counts divided by the schema quantity give nest counts
+# (wood 4410/5, oak 3380/5, willow 3145/5, teak 2380/5, maple 2024/4, acadia 1932/4, mahogany 1620/4, yew 1119/3,
+# magic 762/3, elder 172/2, eternal 178/2 = 4,859 nests).
+# kind	itemId	weight	amountOrReward	name
+grove3	54872	2818	-1	Bird's nest+ (seeds)
+grove3	54874	1866	-1	Bird's nest+ (ring)
+grove3	54876	2286	-1	Bird's nest (wood spirits)
+grove3	5070	71	5076	Bird's nest (red egg)
+grove3	5072	74	5078	Bird's nest (blue egg)
+grove3	5071	62	5077	Bird's nest (green egg)
+grove3	11966	67	11964	Bird's nest (raven egg)
+grove3	-1	135	-1	Imcando fragment nest (next in sequence)
+imcando	54878	1	54886	Bird's nest (Imcando hatchet handle)
+imcando	54880	1	54887	Bird's nest (Imcando hatchet base)
+imcando	54882	1	54888	Bird's nest (Imcando hatchet top)
+imcando	54884	1	54889	Bird's nest (Imcando hatchet head)
+seeds+	5312	112	1	Acorn
+seeds+	5313	118	1	Willow seed
+seeds+	5314	191	1	Maple seed
+seeds+	5315	137	1	Yew seed
+seeds+	5316	71	1	Magic seed
+seeds+	31437	17	1	Elder seed
+seeds+	5317	31	1	Spirit seed
+seeds+	5283	100	1	Apple tree seed
+seeds+	5284	112	1	Banana tree seed
+seeds+	5285	162	1	Orange tree seed
+seeds+	5286	146	1	Curry tree seed
+seeds+	5287	190	1	Pineapple seed
+seeds+	5288	165	1	Papaya tree seed
+seeds+	5289	84	1	Palm tree seed
+seeds+	5290	100	1	Calquat tree seed
+seeds+	48770	3	1	Money tree seed
+ring+	1635	1061	1	Gold ring
+ring+	1637	1423	1	Sapphire ring
+ring+	1639	1707	1	Emerald ring
+ring+	1641	1439	1	Ruby ring
+ring+	1643	1055	1	Diamond ring
+ring+	1645	357	1	Dragonstone ring
+ring+	6575	16	1	Onyx ring
+spirits	54915	882	5	Wood spirit
+spirits	54916	676	5	Oak wood spirit
+spirits	54917	629	5	Willow wood spirit
+spirits	54918	476	5	Teak wood spirit
+spirits	54919	506	4	Maple wood spirit
+spirits	54920	483	4	Acadia wood spirit
+spirits	54921	405	4	Mahogany wood spirit
+spirits	54922	373	3	Yew wood spirit
+spirits	54923	254	3	Magic wood spirit
+spirits	54924	86	2	Elder wood spirit
+spirits	58255	89	2	Eternal magic wood spirit

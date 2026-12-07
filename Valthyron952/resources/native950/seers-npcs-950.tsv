@@ -1,0 +1,51 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 1 of 27 rows are blocked.
+#
+# 27 source rows -> 27 placed rows over 20 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS seers-catherby (29 Sep 2026), hand-edited against the RS3 wiki: Seers' bank bankers added
+# ({{NPC map}} on [[Banker]]: 494/495 x6 at y=3495); courthouse guard re-id'd 9 -> 6183 ([[Guard (Courthouse)]]).
+11457	2739	3467	0	0	Arresting officer	seers
+737	2690	3493	0	0	Bartender	seers
+12239	2734	3466	0	0	Sawmill operator	seers
+11461	2732	3469	0	0	Clerk	seers
+6183	2736	3470	0	0	Guard	seers
+8336	2692	3493	1	0	Idria	seers
+1	2694	3497	0	5	Man	seers
+1	2713	3480	0	5	Man	seers
+2	2693	3489	0	5	Man	seers
+3	2698	3491	0	5	Man	seers
+2793	2683	3484	0	0	Tramp	seers
+1798	2705	3474	0	0	Phantuwti Fanstuwi Farsight	seers
+16874	2679	3487	0	0	Pillory guard	seers
+820	2695	3495	0	0	Poison Salesman	seers
+6185	2736	3470	0	0	Prosecutor	seers
+388	2702	3475	0	0	Seer	seers
+388	2705	3473	0	0	Seer	seers
+388	2714	3471	0	0	Seer	seers
+388	2716	3485	0	0	Seer	seers
+5571	2702	3473	1	0	Sin Seer	seers
+6139	2739	3481	0	0	Town crier	seers
+12238	2738	3466	0	0	Will	seers
+4	2691	3496	0	5	Woman	seers
+4	2696	3497	0	5	Woman	seers
+4	2697	3497	0	5	Woman	seers
+5	2690	3489	0	5	Woman	seers
+5	2699	3494	0	5	Woman	seers
+494	2721	3495	0	0	Banker	seers
+495	2722	3495	0	0	Banker	seers
+494	2724	3495	0	0	Banker	seers
+495	2727	3495	0	0	Banker	seers
+495	2728	3495	0	0	Banker	seers
+494	2729	3495	0	0	Banker	seers

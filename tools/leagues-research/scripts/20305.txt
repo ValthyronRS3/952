@@ -1,0 +1,29 @@
+// 20305 ins 27
+0000 getvar                       3152384 ; varp 12314
+0001 gosub                        20119
+0002 istore                       1
+0003 iload                        1
+0004 push                         -1
+0005 branch_eq                    1
+0006 branch                       2
+0007 push                         ""
+0008 return                       0
+0009 iload                        1
+0010 push                         1372163
+0011 push                         0
+0012 db_getfield                  0
+0013 istore                       2
+0014 push                         0
+0015 push                         0
+0016 iload                        2
+0017 iload                        0
+0018 push                         1368176
+0019 push                         0
+0020 db_getfield                  0
+0021 op947_67c                    0
+0022 push                         10
+0023 op947_2b5                    0
+0024 return                       0
+0025 push                         ""
+0026 return                       0
+SWITCHES []

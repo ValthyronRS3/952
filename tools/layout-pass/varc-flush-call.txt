@@ -1,0 +1,21 @@
+140148990  xor      byte ptr [rax - 0x75], cl
+140148994  sub      byte ptr [rcx - 0x74b777cc], cl
+14014899b  or       byte ptr [r8 - 0x7f], r9b
+14014899f  sar      dword ptr [rax - 0x17fffe61], 0xc7
+1401489a6  and      byte ptr [rdx], bl
+1401489a8  add      byte ptr [rbx - 0x77c10], cl
+1401489ae  jne      0x140148900
+1401489b4  mov      rcx, qword ptr [rdi + 8]
+1401489b8  mov      rcx, qword ptr [rcx + 0x198c8]
+1401489bf  call     0x1400cc740
+1401489c4  mov      rdx, qword ptr [rdi + 8]
+1401489c8  cmp      dword ptr [rdx + 0x19fa0], 0x1e
+1401489cf  jne      0x1401489dd
+1401489d1  lea      rcx, [rdi + 0x7620]
+1401489d8  call     0x140154780
+1401489dd  mov      rax, qword ptr [rdi + 8]
+1401489e1  mov      rdx, qword ptr [rax + 0x19998]
+1401489e8  mov      rax, qword ptr [rdx + 8]
+1401489ec  mov      ecx, dword ptr [rax + 0x528]
+1401489f2  mov      dword ptr [rdx + 0x10], ecx
+1401489f5  mov      rax, qword ptr [rdi + 8]

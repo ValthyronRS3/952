@@ -1,0 +1,91 @@
+# Quest-location screen over every geometric-mirror row in the shipped table.
+# Sources: runescape.wiki api.php?action=query&list=categorymembers&cmtitle=Category:Quest locations&cmlimit=500
+#          -> 137 pages, then prop=revisions&rvprop=content in batches of 40; 94 of them carry a {{Map}} x/y.
+# A row is listed when either of its ends is within 40 tiles of one of those coordinates.
+# location	distance	id	name	x	y	plane	destX	destY	wikiX	wikiY
+Black Arm Gang Hideout	14	3618	Ladder	2805	9590	3	2809	3193	2816	3179
+Black Arm Gang Hideout	15	3617	Ladder	2809	3194	0	2805	9589	2816	3179
+Black Knight Workshop	1	53693	Hatchway	3013	3517	0	3017	9923	3014	3518
+Black Knight Workshop	1	41383	Ladder	3017	9922	1	3015	3518	3014	3518
+Clock Tower Dungeon	21	1754	Ladder	2572	3227	0	2572	9626	2593	3244
+Clock Tower Dungeon	21	32015	Ladder	2572	9627	0	2572	3226	2593	3244
+Clock Tower Dungeon	23	32015	Ladder	2569	9627	0	2570	3227	2593	3244
+Clock Tower Dungeon	24	1754	Ladder	2569	3227	0	2569	9626	2593	3244
+Clock Tower Dungeon	24	1756	Ladder	2569	3231	0	2568	9631	2593	3244
+Clock Tower Dungeon	24	1755	Ladder	2569	9631	0	2569	3232	2593	3244
+Clock Tower Dungeon	24	36703	Ladder	2569	3267	0	2569	9668	2593	3244
+Clock Tower Dungeon	24	34829	Ladder	2569	9667	0	2569	3268	2593	3244
+Clock Tower Dungeon	27	1754	Ladder	2566	3242	0	2566	9641	2593	3244
+Clock Tower Dungeon	27	32015	Ladder	2621	9661	0	2620	3261	2593	3244
+Clock Tower Dungeon	27	1754	Ladder	2566	3231	0	2566	9630	2593	3244
+Clock Tower Dungeon	27	1754	Ladder	2566	3227	0	2566	9626	2593	3244
+Clock Tower Dungeon	28	32015	Ladder	2566	9642	0	2565	3242	2593	3244
+Clock Tower Dungeon	28	1754	Ladder	2621	3261	0	2620	9661	2593	3244
+Clock Tower Dungeon	28	32015	Ladder	2566	9631	0	2565	3231	2593	3244
+Clock Tower Dungeon	28	32015	Ladder	2566	9627	0	2565	3227	2593	3244
+Eadgar's cave	20	34395	Cave entrance	2885	3673	0	2892	10074	2912	10081
+Eadgar's cave	20	32738	Cave Exit	2892	10072	0	2888	3677	2912	10081
+Elemental Workshop	0	3415	Staircase	2710	3497	0	2713	9887	2710	3497
+Elemental Workshop	1	3416	Staircase	2714	9887	0	2709	3498	2710	3497
+Gnome Maze	10	5251	Ladder	2533	9555	0	2533	3156	2527	3166
+Gnome Maze	11	5250	Ladder	2533	3155	0	2533	9556	2527	3166
+Handelmort Mansion	26	881	Manhole	2632	3294	0	2632	3294	2635	3320
+Handelmort Mansion	26	882	Manhole	2632	3294	0	2631	9694	2635	3320
+Handelmort Mansion	26	882	Manhole	2632	3294	0	2632	3294	2635	3320
+Handelmort Mansion	26	32015	Ladder	2632	9694	0	2633	3294	2635	3320
+Harmony Island	29	22173	Ladder	3789	2826	0	3788	9226	3808	2855
+Harmony Island	29	22172	Ladder	3789	9226	0	3788	2826	3808	2855
+Jiggig	14	6841	Stairs	2485	3042	0	2477	9437	2471	3047
+Jiggig	14	6842	Stairs	2478	9437	2	2485	3045	2471	3047
+Miscellania and Etceteria dungeon	0	15116	Ladder	2509	3846	0	2509	10245	2509	3846
+Miscellania and Etceteria dungeon	1	15115	Ladder	2509	10246	0	2509	3847	2509	3846
+Mos Le'Harmless	21	15767	Cave entrance	3748	2973	0	3748	9374	3748	2994
+Mos Le'Harmless	21	15812	Cave	3749	9374	0	3749	2973	3748	2994
+Mourner tunnels	28	32015	Ladder	2562	9756	0	2562	3355	2543	3327
+Mourner tunnels	29	1759	Ladder	2562	3356	0	2562	9755	2543	3327
+Movario's base	34	2522	Spooky stairs	2536	3268	0	2536	9671	2502	3254
+Movario's base	34	2523	Spooky stairs	2536	9672	0	2536	3271	2502	3254
+Phoenix Gang Hideout	0	24363	Ladder	3244	3383	0	3243	9783	3244	3383
+Phoenix Gang Hideout	1	2405	Ladder	3244	9783	0	3244	3382	3244	3383
+Phoenix Gang Hideout	18	24363	Ladder	3231	3401	0	3230	9801	3244	3383
+Phoenix Gang Hideout	19	24364	Ladder	3231	9801	0	3231	3402	3244	3383
+Sanguinesti region	34	18050	Staircase	3637	9696	0	3643	3306	3625	3340
+Sanguinesti region	36	18049	Staircase	3643	3304	0	3637	9695	3625	3340
+Silvarea quarry	32	30571	Mausoleum	3405	3505	0	3405	9906	3373	3500
+Silvarea quarry	32	30575	Ladder	3405	9907	0	3405	3504	3373	3500
+Temple of Ikov (dungeon)	1	116271	Ladder	2677	3406	0	2677	9806	2677	3405
+Temple of Ikov (dungeon)	1	32015	Ladder	2677	9805	0	2676	3406	2677	3405
+The Skullery	7	6434	Trapdoor	3084	3272	0	3084	3272	3091	3277
+The Skullery	7	6435	Trapdoor	3084	3272	0	3085	9672	3091	3277
+The Skullery	8	32015	Ladder	3084	9672	0	3083	3272	3091	3277
+The Skullery	33	6434	Trapdoor	3118	3244	0	3118	3244	3091	3277
+The Skullery	33	6435	Trapdoor	3118	3244	0	3117	9643	3091	3277
+The Skullery	33	26518	Ladder	3118	9643	0	3117	3244	3091	3277
+Troll Stronghold (area)	0	3774	Exit	2838	10089	2	2848	3687	2848	3687
+Troll Stronghold (area)	1	34395	Cave entrance	2847	3688	0	2837	10089	2848	3687
+# rows screened: 127  rows with a hit: 60  distinct locations: 19
+#
+# ADJUDICATION - one line per distinct location the screen hit, with the sentence it was judged on.
+# A row is gated only where the wiki states a requirement on THAT passage; an upstream gate (a boat,
+# a city-gate NPC, the terrain that leads to the area) is not this table's business and is named as
+# such. Quotes are from the page named in the first column, fetched 21 September 2026.
+#
+# Black Arm Gang Hideout      NOT GATED  "The first two rooms are accessible by any player, however the back room and upstairs are locked" - a door inside, not the 3617/3618 ladder.
+# Black Knight Workshop       GATED      "can only be entered during the quest [[A Void Dance]] via the [[hatchway]]" -> 53693 carries quest:173:1.
+# Clock Tower Dungeon         DOCUMENTED "Players must start the quest before they can access zones 1 and 2 of the dungeon." The page gives no per-entrance coordinate and the map's zone polygons are not per-placement, so the table cannot tell which of the four wired surface ladders is in zone 1, 2 or 3. Left ungated and listed as a residual.
+# Eadgar's cave               NOT GATED  "It is accessed by entering the [[Cave entrance (Death Plateau)|cave entrance]] in Trollheim" - no stated requirement on the cave entrance itself; reaching Trollheim is upstream.
+# Elemental Workshop          DOCUMENTED "The workshop can be first accessed during the [[Elemental Workshop I]] quest." States when it is first found, not that the staircase refuses a player afterwards; no requirement is stated on the passage, so 3415/3416 stay ungated and are listed as a residual.
+# Gnome Maze                  NOT GATED  quest content, no stated entry requirement.
+# Handelmort Mansion          NOT GATED  26 tiles away; the hit is the Ardougne manhole, not the mansion.
+# Harmony Island              NOT GATED  "Partial completion of [[The Great Brain Robbery]] is required to access Harmony Island" - the gate is the boat that reaches the island, not the ladder on it.
+# Jiggig                      GATED      "The [[Jiggig Dungeon|dungeon]] inside can only be entered during and after the [[Zogre Flesh Eaters]] quest" -> 6841 carries quest:25:1.
+# Miscellania and Etceteria dungeon GATED "It can be accessed during and after the [[Royal Trouble]] quest" -> 15116 carries quest:91:1.
+# Mos Le'Harmless             NOT GATED  "Completion of [[Cabin Fever]] is required to access Mos Le'Harmless" - again the boat, not the cave mouth on the island.
+# Mourner tunnels             NOT GATED  the tunnels' own entrance is {{Map|x=2543|y=3327}} (Mourner HQ); the hit is an East Ardougne sewer ladder 28 tiles away.
+# Movario's base              NOT GATED  base entrance {{Map|x=2502|y=3254}}; the hit is the Spooky stairs 34 tiles away.
+# Phoenix Gang Hideout        NOT GATED  no requirement stated for the hideout ladder; the gang membership gates NPC dialogue during Shield of Arrav.
+# Sanguinesti region          NOT GATED  a region pin, not a passage.
+# Silvarea quarry             NOT GATED  a region pin, not a passage.
+# Temple of Ikov (dungeon)    NOT GATED  "Players do not need to have started the [[Temple of Ikov]] quest to enter it" - explicit.
+# The Skullery                NOT GATED  a Draynor cellar bar; no entry requirement stated.
+# Troll Stronghold (area)     NOT GATED  only the "[[Secret Entrance (Troll Stronghold)|secret entrance]] ([[climbing boots]] and partial completion of the [[Troll Stronghold]] quest required)" is gated, and that is a different object; the main entrance bullet states no quest.

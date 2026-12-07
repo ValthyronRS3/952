@@ -1,0 +1,88 @@
+0000 0511 push         (0, 0)
+0001 0592 istore       8
+0002 0511 push         (0, 0)
+0003 0592 istore       9
+0004 0511 push         (0, 0)
+0005 0592 istore       10
+0006 0511 push         (0, 0)
+0007 0592 istore       11
+0008 035e iload        0
+0009 035e iload        4
+0010 01f9 max          0
+0011 0592 istore       8
+0012 035e iload        1
+0013 035e iload        5
+0014 01f9 max          0
+0015 0592 istore       10
+0016 035e iload        2
+0017 035e iload        6
+0018 04d3 min          0
+0019 0592 istore       9
+0020 035e iload        3
+0021 035e iload        7
+0022 04d3 min          0
+0023 0592 istore       11
+0024 035e iload        8
+0025 035e iload        9
+0026 0454              4
+0027 035e iload        10
+0028 035e iload        11
+0029 0454              1
+0030 0713 branch       6
+0031 0511 push         (0, 0)
+0032 0511 push         (0, 0)
+0033 0511 push         (0, 0)
+0034 0511 push         (0, 0)
+0035 0495 return       0
+0036 0713 branch       45
+0037 035e iload        2
+0038 035e iload        4
+0039 0730              0
+0040 0592 istore       8
+0041 035e iload        8
+0042 0511 push         (0, 0)
+0043 035e iload        8
+0044 0730              0
+0045 01f9 max          0
+0046 0592 istore       8
+0047 035e iload        0
+0048 035e iload        6
+0049 0730              0
+0050 0592 istore       9
+0051 035e iload        9
+0052 0511 push         (0, 0)
+0053 035e iload        9
+0054 0730              0
+0055 01f9 max          0
+0056 0592 istore       9
+0057 035e iload        3
+0058 035e iload        5
+0059 0730              0
+0060 0592 istore       10
+0061 035e iload        10
+0062 0511 push         (0, 0)
+0063 035e iload        10
+0064 0730              0
+0065 01f9 max          0
+0066 0592 istore       10
+0067 035e iload        1
+0068 035e iload        7
+0069 0730              0
+0070 0592 istore       11
+0071 035e iload        11
+0072 0511 push         (0, 0)
+0073 035e iload        11
+0074 0730              0
+0075 01f9 max          0
+0076 0592 istore       11
+0077 035e iload        8
+0078 035e iload        9
+0079 035e iload        10
+0080 035e iload        11
+0081 0495 return       0
+0082 0511 push         (0, 0)
+0083 0511 push         (0, 0)
+0084 0511 push         (0, 0)
+0085 0511 push         (0, 0)
+0086 0495 return       0
+SWITCHES []

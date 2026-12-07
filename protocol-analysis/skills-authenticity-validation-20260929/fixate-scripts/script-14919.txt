@@ -1,0 +1,80 @@
+SCRIPT 14919 SWITCHES []
+0 0511 push         (0, 1)
+1 0592 istore       7
+2 035e iload        3
+3 0511 push         (0, 1)
+4 0647 branch_eq    1
+5 0713 branch       2
+6 0511 push         (0, 5)
+7 0592 istore       7
+8 035e iload        0
+9 035e iload        1
+10 0511 push         (0, 14998)
+11 035e iload        4
+12 035e iload        5
+13 035e iload        6
+14 035e iload        7
+15 0895 gosub        11624
+16 07ca              0
+17 035e iload        2
+18 0511 push         (0, -1)
+19 0412 branch_ne    1
+20 0713 branch       13
+21 035e iload        0
+22 035e iload        0
+23 07b2              0
+24 0511 push         (0, 24)
+25 0511 push         (0, 24)
+26 035e iload        4
+27 035e iload        5
+28 035e iload        2
+29 0511 push         (0, 0)
+30 0511 push         (0, 0)
+31 0511 push         (0, 0)
+32 0511 push         (0, 0)
+33 0895 gosub        7924
+34 025a sload        0
+35 025f              0
+36 0511 push         (0, 0)
+37 00ab              1
+38 0713 branch       15
+39 035e iload        0
+40 0511 push         (0, 24)
+41 0511 push         (0, 16)
+42 035e iload        4
+43 035e iload        5
+44 0511 push         (0, 24)
+45 001d add          0
+46 0511 push         (0, 26)
+47 025a sload        0
+48 0511 push         (0, 0)
+49 0895 gosub        2681
+50 0511 push         (0, 1)
+51 0511 push         (0, 1)
+52 0511 push         (0, 0)
+53 0761              0
+54 025a sload        1
+55 025f              0
+56 0511 push         (0, 0)
+57 00ab              1
+58 0713 branch       19
+59 035e iload        0
+60 0511 push         (0, 4)
+61 035e iload        0
+62 07b2              0
+63 0691              0
+64 0511 push         (0, 24)
+65 0511 push         (0, 24)
+66 0511 push         (0, 16)
+67 001d add          0
+68 0511 push         (0, 0)
+69 0511 push         (0, 0)
+70 08c3              0
+71 035e iload        4
+72 035e iload        5
+73 0511 push         (0, 0)
+74 0511 push         (0, 0)
+75 0828              0
+76 025a sload        1
+77 0895 gosub        3537
+78 0495 return       0

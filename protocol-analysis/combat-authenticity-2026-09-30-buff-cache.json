@@ -1,0 +1,1030 @@
+[
+  {
+    "struct": 14725,
+    "name": "Runic Charge",
+    "params": {
+      "2793": 1,
+      "2794": "Runic Charge",
+      "2806": 4,
+      "2807": 26,
+      "2795": "Charge yourself with Anima",
+      "2802": 23725,
+      "8120": 35566,
+      "2809": 0,
+      "2796": 50,
+      "2799": 7,
+      "2798": 0,
+      "2871": 3,
+      "2880": 5,
+      "2915": 6706,
+      "9410": 6706,
+      "2933": 3536,
+      "2872": 1,
+      "5542": 7,
+      "8170": 3,
+      "3394": 0,
+      "3740": 25,
+      "6527": 1,
+      "5550": 1,
+      "4499": 1,
+      "8018": 1,
+      "8019": 1,
+      "6528": 1
+    },
+    "sha256": "a8491ce3843d105e7e3a9e092cc78cdc4e57d545c46cbe86e51fc011e68ae787",
+    "scripts": {
+      "6570": {
+        "start": 2027,
+        "body": [
+          "035e iload        3",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       2",
+          "0389              0",
+          "0195 setvar       34115328",
+          "035e iload        4",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       8",
+          "035e iload        2",
+          "035e iload        1",
+          "0730              0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "0389              0",
+          "001d add          0",
+          "0195 setvar       34115584",
+          "0713 branch       1127"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 14735,
+    "name": "Tsunami",
+    "params": {
+      "2793": 10,
+      "2794": "Tsunami",
+      "2806": 4,
+      "2807": 90,
+      "2795": "Summon forth a destructive wall of water.",
+      "2802": 14240,
+      "8120": 3231,
+      "2809": 0,
+      "2796": 100,
+      "2799": 4,
+      "2798": 1000,
+      "2871": 3,
+      "2880": 5,
+      "2842": 1,
+      "2915": 7124,
+      "9410": 10111,
+      "2933": 3562,
+      "2872": 1,
+      "3740": 50,
+      "5542": 7,
+      "8170": 4
+    },
+    "sha256": "0a939b05bb8fcc602f127c438ea928b5a9bf5195493a6537ed242227e5152c16",
+    "scripts": {
+      "6570": {
+        "start": 2273,
+        "body": [
+          "035e iload        3",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       2",
+          "0389              0",
+          "0195 setvar       34120448",
+          "035e iload        4",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       8",
+          "035e iload        2",
+          "035e iload        1",
+          "0730              0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "0389              0",
+          "001d add          0",
+          "0195 setvar       34120704",
+          "0713 branch       881"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 19251,
+    "name": "Death's Swiftness",
+    "params": {
+      "2793": 10,
+      "2794": "Death's Swiftness",
+      "2806": 3,
+      "2807": 76,
+      "2795": "Create a shroud of death.",
+      "2802": 20185,
+      "8120": 20480,
+      "4030": 11784,
+      "2809": 1,
+      "2796": 100,
+      "2799": 4,
+      "2798": 1000,
+      "2819": 1,
+      "3740": 50,
+      "3394": 0,
+      "5542": 6,
+      "8109": 0,
+      "8114": 1,
+      "8115": 60,
+      "8112": 1,
+      "8170": 3,
+      "4650": "Unlocked by completing the quest 'The World Wakes'.",
+      "6527": 1,
+      "3001": 1
+    },
+    "sha256": "1d622238135d888b287ce1ec483a9ddb703fc8cfb668d2cdaa598386d6b96c30",
+    "scripts": {
+      "6570": {
+        "start": 1879,
+        "body": [
+          "035e iload        3",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       2",
+          "0389              0",
+          "0195 setvar       34250496",
+          "035e iload        4",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       42",
+          "035e iload        2",
+          "035e iload        1",
+          "0730              0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "0389              0",
+          "001d add          0",
+          "0195 setvar       34250752",
+          "0030 getvarbit    7931648",
+          "0511 push         (0, 0)",
+          "00ab              1",
+          "0713 branch       20",
+          "035e iload        0",
+          "0511 push         (0, 19251)",
+          "0647 branch_eq    1",
+          "0713 branch       16",
+          "0389              0",
+          "035e iload        0",
+          "0511 push         (0, 3740)",
+          "0540              0",
+          "0511 push         (0, 1)",
+          "0730              0",
+          "0511 push         (0, 100)",
+          "0511 push         (0, 100)",
+          "0511 push         (0, 26)",
+          "001d add          0",
+          "059d scale        0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "001d add          0",
+          "0195 setvar       34513152",
+          "0713 branch       10",
+          "0389              0",
+          "035e iload        0",
+          "0511 push         (0, 3740)"
+        ]
+      },
+      "11073": {
+        "start": 506,
+        "body": [
+          "01ca getvar       34513152",
+          "0495 return       0",
+          "0713 branch       860"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 19254,
+    "name": "Sunshine",
+    "params": {
+      "2793": 164,
+      "2794": "Sunshine",
+      "2806": 4,
+      "2807": 76,
+      "2795": "Summon a sunbeam to shine over your location.",
+      "2802": 20183,
+      "8120": 20454,
+      "4030": 11970,
+      "2809": 1,
+      "2796": 100,
+      "2799": 4,
+      "2798": 1000,
+      "2871": 3,
+      "2880": 5,
+      "2915": 6712,
+      "2819": 1,
+      "2872": 1,
+      "3740": 50,
+      "3394": 0,
+      "5542": 7,
+      "8109": 0,
+      "8114": 1,
+      "8115": 60,
+      "8112": 1,
+      "8170": 4,
+      "4650": "Unlocked by completing the quest 'The World Wakes'.",
+      "6527": 1,
+      "3001": 1
+    },
+    "sha256": "112b86c90bc208d2e43d39bb92e97a600e8b255be3d7ea870c7786267e486d2f",
+    "scripts": {
+      "6570": {
+        "start": 2370,
+        "body": [
+          "035e iload        3",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       2",
+          "0389              0",
+          "0195 setvar       34251008",
+          "035e iload        4",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       42",
+          "035e iload        2",
+          "035e iload        1",
+          "0730              0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "0389              0",
+          "001d add          0",
+          "0195 setvar       34251264",
+          "0030 getvarbit    7931648",
+          "0511 push         (0, 0)",
+          "00ab              1",
+          "0713 branch       20",
+          "035e iload        0",
+          "0511 push         (0, 19254)",
+          "0647 branch_eq    1",
+          "0713 branch       16",
+          "0389              0",
+          "035e iload        0",
+          "0511 push         (0, 3740)",
+          "0540              0",
+          "0511 push         (0, 1)",
+          "0730              0",
+          "0511 push         (0, 100)",
+          "0511 push         (0, 100)",
+          "0511 push         (0, 26)",
+          "001d add          0",
+          "059d scale        0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "001d add          0",
+          "0195 setvar       34512896",
+          "0713 branch       10",
+          "0389              0",
+          "035e iload        0",
+          "0511 push         (0, 3740)"
+        ]
+      },
+      "11073": {
+        "start": 509,
+        "body": [
+          "01ca getvar       34512896",
+          "0495 return       0",
+          "0713 branch       857"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 19343,
+    "name": "Concentrated Blast",
+    "params": {
+      "2793": 166,
+      "2794": "Concentrated Blast",
+      "2806": 4,
+      "2807": 66,
+      "2795": "Blast the target with beams of concentrated energy.",
+      "2802": 13309,
+      "8120": 15183,
+      "2809": 0,
+      "2796": 9,
+      "2871": 3,
+      "2880": 5,
+      "2799": 1,
+      "2800": 90,
+      "2872": 1,
+      "2801": 1,
+      "8884": 1,
+      "8885": 2,
+      "3740": 6,
+      "2915": 10104,
+      "9410": 10093,
+      "5542": 7,
+      "6527": 1,
+      "8109": 0,
+      "8114": 1,
+      "8115": 50,
+      "8112": 1,
+      "8170": 1
+    },
+    "sha256": "36537c2d65e0fd1d5f7da42c01d289f757962760230db602a9a4a52676317f50",
+    "scripts": {
+      "6570": {
+        "start": 2330,
+        "body": [
+          "035e iload        3",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       2",
+          "0389              0",
+          "0195 setvar       34253056",
+          "035e iload        4",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       29",
+          "035e iload        2",
+          "035e iload        1",
+          "0730              0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "0389              0",
+          "001d add          0",
+          "0195 setvar       34253312",
+          "035e iload        0",
+          "0511 push         (0, 45450)",
+          "0647 branch_eq    1",
+          "0713 branch       9",
+          "0389              0",
+          "0511 push         (0, 1)",
+          "0511 push         (0, 2)",
+          "051e multiply     0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "001d add          0",
+          "0195 setvar       34513408",
+          "0713 branch       8",
+          "0389              0",
+          "0511 push         (0, 1)",
+          "0511 push         (0, 2)",
+          "051e multiply     0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "001d add          0",
+          "0195 setvar       34513408",
+          "0713 branch       803"
+        ]
+      },
+      "11073": {
+        "start": 39,
+        "body": [
+          "01ca getvar       34513408",
+          "0495 return       0",
+          "0713 branch       1327"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 31920,
+    "name": "Toxic - a deadly venom flows through your veins dealing rapid damage.",
+    "params": {
+      "2794": "Toxic - a deadly venom flows through your veins dealing rapid damage.",
+      "2802": 30722,
+      "8109": 1,
+      "8115": 50,
+      "8114": 6
+    },
+    "sha256": "377363a32d701517583ee90b636aede3f3f452a776b25f25c689322cb745ada9",
+    "scripts": {}
+  },
+  {
+    "struct": 32590,
+    "name": "Memory Overflow - +10% crit chance when siphoning springs; +5% XP and +1 energy when depositing memories.",
+    "params": {
+      "2794": "Memory Overflow - +10% crit chance when siphoning springs; +5% XP and +1 energy when depositing memories.",
+      "4677": 29293,
+      "8109": 0,
+      "8114": 7,
+      "8115": 50,
+      "8112": 1
+    },
+    "sha256": "db8b2dbdea27612a475f1f70c2d9a51d86b5eb85cd3c37fa0546881e945475aa",
+    "scripts": {
+      "4252": {
+        "start": 789,
+        "body": [
+          "035e iload        2",
+          "0195 setvar       35321344",
+          "0713 branch       481"
+        ]
+      },
+      "11073": {
+        "start": 890,
+        "body": [
+          "01ca getvar       35321344",
+          "0495 return       0",
+          "0713 branch       476"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 45450,
+    "name": "Greater Concentrated Blast",
+    "params": {
+      "2793": 166,
+      "2794": "Greater Concentrated Blast",
+      "2806": 4,
+      "2807": 66,
+      "2795": "Blast the target with beams of concentrated energy.",
+      "2802": 13310,
+      "8120": 15182,
+      "2809": 0,
+      "2796": 9,
+      "2871": 3,
+      "2880": 5,
+      "2799": 1,
+      "2800": 90,
+      "2872": 1,
+      "2801": 1,
+      "8884": 1,
+      "8885": 2,
+      "3740": 6,
+      "2915": 10104,
+      "9410": 10105,
+      "2940": 8972,
+      "2933": 8973,
+      "5542": 7,
+      "6527": 1,
+      "8109": 0,
+      "8114": 1,
+      "8115": 50,
+      "8112": 1,
+      "8170": 1,
+      "4650": "Unlocked by reading the Greater Concentrated Blast ability codex."
+    },
+    "sha256": "a09ab48fbeaff56007055d0bc5dc4e7c0cadc3bc91ef12f93f41ba99032c5c7f",
+    "scripts": {
+      "6570": {
+        "start": 2330,
+        "body": [
+          "035e iload        3",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       2",
+          "0389              0",
+          "0195 setvar       34253056",
+          "035e iload        4",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       29",
+          "035e iload        2",
+          "035e iload        1",
+          "0730              0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "0389              0",
+          "001d add          0",
+          "0195 setvar       34253312",
+          "035e iload        0",
+          "0511 push         (0, 45450)",
+          "0647 branch_eq    1",
+          "0713 branch       9",
+          "0389              0",
+          "0511 push         (0, 1)",
+          "0511 push         (0, 2)",
+          "051e multiply     0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "001d add          0",
+          "0195 setvar       34513408",
+          "0713 branch       8",
+          "0389              0",
+          "0511 push         (0, 1)",
+          "0511 push         (0, 2)",
+          "051e multiply     0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "001d add          0",
+          "0195 setvar       34513408",
+          "0713 branch       803"
+        ]
+      },
+      "11073": {
+        "start": 39,
+        "body": [
+          "01ca getvar       34513408",
+          "0495 return       0",
+          "0713 branch       1327"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 45557,
+    "name": "Igneous energy - The energy flows through your body.",
+    "params": {
+      "2794": "Igneous energy - The energy flows through your body.",
+      "2802": 16462,
+      "8109": 0,
+      "8114": 6,
+      "8115": 60,
+      "8110": 1
+    },
+    "sha256": "49d55fd1c14e7cd45f4aab2f1eb64ec9bec612e2ed3a18f84e8f719bf5e43516",
+    "scripts": {
+      "11077": {
+        "start": 444,
+        "body": [
+          "01ca getvar       2625024",
+          "0495 return       0",
+          "0713 branch       230"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 45563,
+    "name": "Channelled Might",
+    "params": {
+      "2794": "Channelled Might",
+      "2802": 17606,
+      "8109": 0,
+      "8114": 1,
+      "8115": 60,
+      "8112": 1,
+      "8119": 1
+    },
+    "sha256": "8d3efe3ddb578c46883d99ace15c2a09682deaba28e3af33943857e7fbf0970b",
+    "scripts": {
+      "4252": {
+        "start": 1175,
+        "body": [
+          "035e iload        2",
+          "0195 setvar       35706368",
+          "0713 branch       95"
+        ]
+      },
+      "11073": {
+        "start": 1277,
+        "body": [
+          "01ca getvar       35706368",
+          "0495 return       0",
+          "0713 branch       89"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 46275,
+    "name": "Greater Sunshine",
+    "params": {
+      "2793": 164,
+      "2794": "Greater Sunshine",
+      "2806": 4,
+      "2807": 76,
+      "2795": "Summon a sunbeam to shine over your location.",
+      "2802": 20184,
+      "8120": 20457,
+      "4030": 20219,
+      "2809": 1,
+      "2796": 100,
+      "2799": 4,
+      "2798": 1000,
+      "2871": 3,
+      "2880": 5,
+      "2915": 6712,
+      "2819": 1,
+      "2872": 1,
+      "3740": 63,
+      "3394": 0,
+      "5542": 7,
+      "8109": 0,
+      "8114": 1,
+      "8115": 60,
+      "8112": 1,
+      "8170": 4,
+      "3001": 1
+    },
+    "sha256": "521d93ed6ab96741448cb0afec9a46af2067ba29cce58c2cc2890c285a1338a2",
+    "scripts": {
+      "6570": {
+        "start": 2370,
+        "body": [
+          "035e iload        3",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       2",
+          "0389              0",
+          "0195 setvar       34251008",
+          "035e iload        4",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       42",
+          "035e iload        2",
+          "035e iload        1",
+          "0730              0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "0389              0",
+          "001d add          0",
+          "0195 setvar       34251264",
+          "0030 getvarbit    7931648",
+          "0511 push         (0, 0)",
+          "00ab              1",
+          "0713 branch       20",
+          "035e iload        0",
+          "0511 push         (0, 19254)",
+          "0647 branch_eq    1",
+          "0713 branch       16",
+          "0389              0",
+          "035e iload        0",
+          "0511 push         (0, 3740)",
+          "0540              0",
+          "0511 push         (0, 1)",
+          "0730              0",
+          "0511 push         (0, 100)",
+          "0511 push         (0, 100)",
+          "0511 push         (0, 26)",
+          "001d add          0",
+          "059d scale        0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "001d add          0",
+          "0195 setvar       34512896",
+          "0713 branch       10",
+          "0389              0",
+          "035e iload        0",
+          "0511 push         (0, 3740)"
+        ]
+      },
+      "11073": {
+        "start": 509,
+        "body": [
+          "01ca getvar       34512896",
+          "0495 return       0",
+          "0713 branch       857"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 46276,
+    "name": "Greater Death's Swiftness",
+    "params": {
+      "2793": 10,
+      "2794": "Greater Death's Swiftness",
+      "2806": 3,
+      "2807": 76,
+      "2795": "Create a shroud of death.",
+      "2802": 20186,
+      "8120": 20481,
+      "4030": 20217,
+      "2809": 1,
+      "2796": 100,
+      "2799": 4,
+      "2798": 1000,
+      "2819": 1,
+      "3740": 63,
+      "3394": 0,
+      "5542": 6,
+      "8109": 0,
+      "8114": 1,
+      "8115": 60,
+      "8112": 1,
+      "8170": 3,
+      "3001": 1
+    },
+    "sha256": "d70d43933dce3e30ff27e803e6d319ee4cd2cefa9e1c993a2891a5d9d2964497",
+    "scripts": {
+      "6570": {
+        "start": 1879,
+        "body": [
+          "035e iload        3",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       2",
+          "0389              0",
+          "0195 setvar       34250496",
+          "035e iload        4",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       42",
+          "035e iload        2",
+          "035e iload        1",
+          "0730              0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "0389              0",
+          "001d add          0",
+          "0195 setvar       34250752",
+          "0030 getvarbit    7931648",
+          "0511 push         (0, 0)",
+          "00ab              1",
+          "0713 branch       20",
+          "035e iload        0",
+          "0511 push         (0, 19251)",
+          "0647 branch_eq    1",
+          "0713 branch       16",
+          "0389              0",
+          "035e iload        0",
+          "0511 push         (0, 3740)",
+          "0540              0",
+          "0511 push         (0, 1)",
+          "0730              0",
+          "0511 push         (0, 100)",
+          "0511 push         (0, 100)",
+          "0511 push         (0, 26)",
+          "001d add          0",
+          "059d scale        0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "001d add          0",
+          "0195 setvar       34513152",
+          "0713 branch       10",
+          "0389              0",
+          "035e iload        0",
+          "0511 push         (0, 3740)"
+        ]
+      },
+      "11073": {
+        "start": 506,
+        "body": [
+          "01ca getvar       34513152",
+          "0495 return       0",
+          "0713 branch       860"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 46308,
+    "name": "Flow",
+    "params": {
+      "2794": "Flow",
+      "2802": 27430,
+      "8120": 27431,
+      "8109": 0,
+      "8114": 1,
+      "8115": 60,
+      "8112": 1,
+      "8110": 1,
+      "8119": 1
+    },
+    "sha256": "c9f025b7697db1300b098325aa6132aa525f6222e33b86aab2ae74276f4b05b6",
+    "scripts": {
+      "4252": {
+        "start": 816,
+        "body": [
+          "035e iload        2",
+          "0195 setvar       35377664",
+          "0713 branch       454"
+        ]
+      },
+      "11073": {
+        "start": 908,
+        "body": [
+          "01ca getvar       35377664",
+          "0495 return       0",
+          "0713 branch       458"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 46309,
+    "name": "Greater Flow",
+    "params": {
+      "2794": "Greater Flow",
+      "2802": 27432,
+      "8120": 27433,
+      "8109": 0,
+      "8114": 1,
+      "8115": 60,
+      "8112": 1,
+      "8110": 1,
+      "8119": 1
+    },
+    "sha256": "ab779769a2f798473d493b75b6d5071da0098e123e0a44d0bb84398fd540fdc1",
+    "scripts": {
+      "4252": {
+        "start": 813,
+        "body": [
+          "035e iload        2",
+          "0195 setvar       35377664",
+          "0713 branch       457"
+        ]
+      },
+      "11073": {
+        "start": 905,
+        "body": [
+          "01ca getvar       35377664",
+          "0495 return       0",
+          "0713 branch       461"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 49070,
+    "name": "Dracolich infusion",
+    "params": {
+      "2794": "Dracolich infusion",
+      "2795": "Ranged critical strike chance increased.",
+      "2802": 31271,
+      "8109": 0,
+      "8114": 1,
+      "8115": 60,
+      "8112": 1
+    },
+    "sha256": "dbb661c73b364fb6932daf8207372a2388f71f742ec40bf747723b7530088c1f",
+    "scripts": {
+      "4252": {
+        "start": 1044,
+        "body": [
+          "035e iload        2",
+          "0195 setvar       35436032",
+          "0713 branch       226"
+        ]
+      },
+      "11073": {
+        "start": 1154,
+        "body": [
+          "01ca getvar       35436032",
+          "0495 return       0",
+          "0713 branch       212"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 49085,
+    "name": "Dracolich Remnant",
+    "params": {
+      "2794": "Dracolich Remnant",
+      "5818": 1,
+      "2795": "Per piece worn, channelling Rapid Fire generates 0.2 adrenaline every 0.6 seconds.",
+      "5819": 3,
+      "5814": "Whilst wielding a bow, channelling Rapid Fire for its full duration grants Dracolich infusion for 3 seconds, increasing your chance to Critically Strike with ranged attacks by 20%.",
+      "5820": 4,
+      "5815": "Increase the duration of Dracolich infusion by 1.8 seconds.",
+      "5821": 5,
+      "5816": "Increase the duration of Dracolich infusion by 1.8 seconds.",
+      "3205": 56104,
+      "3210": 56090,
+      "3215": 56108,
+      "3220": 56100,
+      "3225": 56096,
+      "9474": 5,
+      "7382": 15,
+      "9002": 16831941,
+      "9003": 16831945,
+      "9473": 1
+    },
+    "sha256": "def862f7966a825adbbfd632445b568b09a2a1ae03fb2d6e1c83755b873be8fb",
+    "scripts": {}
+  },
+  {
+    "struct": 49086,
+    "name": "Elite Dracolich Remnant",
+    "params": {
+      "2794": "Elite Dracolich Remnant",
+      "5818": 1,
+      "2795": "Per piece worn, channelling Rapid Fire generates 0.5 adrenaline every 0.6 seconds.",
+      "5819": 3,
+      "5814": "Whilst wielding a bow, channelling Rapid Fire for its full duration grants Dracolich infusion for 3 seconds, increasing your chance to Critically Strike with ranged attacks by 40%.",
+      "5820": 4,
+      "5815": "Increase the duration of Dracolich infusion by 1.8 seconds.",
+      "5821": 5,
+      "5816": "Increase the duration of Dracolich infusion by 1.8 seconds.",
+      "3205": 56128,
+      "3210": 56114,
+      "3215": 56132,
+      "3220": 56124,
+      "3225": 56120,
+      "9474": 5,
+      "7382": 15,
+      "9002": 16831942,
+      "9003": 16831946,
+      "9473": 1
+    },
+    "sha256": "7bb57ecde51d120f07fde54a1506c503c7973fb4e72274abc9d3187472107700",
+    "scripts": {}
+  },
+  {
+    "struct": 52799,
+    "name": "Galeshot",
+    "params": {
+      "2793": 11,
+      "2794": "Galeshot",
+      "2806": 3,
+      "2807": 58,
+      "2795": "Fire an infused shot at the target, empowering yourself with searing winds.",
+      "2802": 23731,
+      "8120": 35568,
+      "2809": 0,
+      "2796": 34,
+      "2799": 1,
+      "2800": 90,
+      "2915": 10143,
+      "5542": 6,
+      "3740": 10,
+      "8170": 1
+    },
+    "sha256": "e7ade94c0078f70645fcfc89a2f9b4ec9f936f0d8010376e0de970757188d29a",
+    "scripts": {
+      "6570": {
+        "start": 1860,
+        "body": [
+          "035e iload        3",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       2",
+          "0389              0",
+          "0195 setvar       35702272",
+          "035e iload        4",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       8",
+          "035e iload        2",
+          "035e iload        1",
+          "0730              0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "0389              0",
+          "001d add          0",
+          "0195 setvar       35702528",
+          "0713 branch       1294"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 52801,
+    "name": "Searing Winds",
+    "params": {
+      "2794": "Searing Winds",
+      "2802": 23877,
+      "8109": 0,
+      "8114": 1,
+      "8115": 60,
+      "8112": 1,
+      "8119": 1
+    },
+    "sha256": "35d2ca781bc51dd68d51a064db9b12a54152099fb66a7ec2b394778249e17ca1",
+    "scripts": {
+      "4252": {
+        "start": 1002,
+        "body": [
+          "035e iload        2",
+          "0195 setvar       35702016",
+          "0713 branch       268"
+        ]
+      },
+      "11073": {
+        "start": 1109,
+        "body": [
+          "01ca getvar       35702016",
+          "0495 return       0",
+          "0713 branch       257"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 52802,
+    "name": "Shadow Imbued",
+    "params": {
+      "2794": "Shadow Imbued",
+      "2802": 31925,
+      "8109": 0,
+      "8114": 1,
+      "8115": 60,
+      "8112": 1,
+      "8119": 1
+    },
+    "sha256": "b8f95c3440b8d243bf9563f392b6fb5350530946bcb8cf2bcc5963a849d83043",
+    "scripts": {
+      "4252": {
+        "start": 999,
+        "body": [
+          "035e iload        2",
+          "0195 setvar       35701760",
+          "0713 branch       271"
+        ]
+      },
+      "11073": {
+        "start": 1106,
+        "body": [
+          "01ca getvar       35701760",
+          "0495 return       0",
+          "0713 branch       260"
+        ]
+      }
+    }
+  }
+]

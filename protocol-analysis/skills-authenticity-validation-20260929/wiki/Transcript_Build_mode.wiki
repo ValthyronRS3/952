@@ -1,0 +1,78 @@
+{{Dialogue}}
+
+==Toggling build mode on==
+* {{RSFont|Build mode is now on.}}
+* {{Tact|pop-up}}
+** {{Pop-up|Build mode is now on.}}
+
+==Selecting a room shape with confirmation not toggled off==
+* {{Tact|(The following is shown in an interface titled "CONFIRM":)}}
+** {{RSFont|You will not be refunded any coins you spend to build this room. Do you wish to continue?|colour=#E3D7CF|bg=#322E28}}
+** {{Tact|(An unchecked checkbox with label "Don't ask me again for ten minutes." is provided.)}}
+*** {{Topt|NO}}
+**** {{Tact|(The interface closes.)}}
+*** {{Topt|YES}}
+**** {{Tact|(The interface closes and the room placement begins.)}}
+
+==Placing a floor successfully==
+* {{Tcond|With placed furniture in the space:}}
+** {{Tact|(The following is shown in an interface titled "CONFIRM":)}}
+*** {{RSFont|To make space for this room, some of your furniture needs to be moved to your furniture storage. Do you wish to continue?|colour=#E3D7CF|bg=#322E28}}
+**** {{Topt|NO}}
+***** {{Tact|(The interface closes.)}}
+**** {{Topt|YES}}
+***** {{Tact|(The interface closes, the room is placed, and the dialogue continues below.)}}
+* {{Tcond|If furniture was moved to furniture storage:}}
+** {{RSFont|Some of your furniture was moved to your furniture storage to make space for this room.}}
+** {{Tact|pop-up}}
+*** {{Pop-up|Some of your furniture was moved to your furniture storage to make space for this room.}}
+*** {{Tact|continue}}
+* {{Tact|removes=price of the room in [[coins]]}}
+* {{Tcond|If stairs were added:}}
+** {{Tact|removes=price of the room in [[coins]]}}
+** {{RSFont|An additional room connected to your stairs has been built on the floor above.|colour=#00FF00}}
+** {{Tact|pop-up}}
+*** {{Pop-up|An additional room connected to your stairs has been built on the floor above.|colour=#00FF00}}
+
+==Attempting to place a new room unsuccessfully==
+* {{Tcond|If at room limit:}}
+** {{RSFont|You've reached the maximum room limit for your Construction level.|colour=#EB2F2F}}
+** {{Tact|pop-up}}
+*** {{Pop-up|You've reached the maximum room limit for your Construction level.|warning=yes}}
+* {{Tcond|On the house portal:}}
+** {{RSFont|You cannot remove this piece of furniture.|colour=#EB2F2F}}
+** {{Tact|pop-up}}
+*** {{Pop-up|You cannot remove this piece of furniture.|warning=yes}}
+* {{Tcond|In an invalid location in relation to other rooms:}}
+** {{RSFont|Rooms need to connect to other rooms or be at least two tiles apart.|colour=#EB2F2F}}
+** {{Tact|pop-up}}
+*** {{Pop-up|Rooms need to connect to other rooms or be at least two tiles apart.|warning=yes}}
+
+==Attempting to remove a room with another room above it==
+* {{RSFont|You can't remove this room because there is another room above it.|colour=#EB2F2F}}
+* {{Tact|pop-up}}
+** {{Pop-up|You can't remove this room because there is another room above it.|warning=yes}}
+
+==Removing a room==
+* {{Qact|The camera focuses on the room to be removed.}}
+* {{Tact|(The following is shown in an interface titled "CONFIRM":)}}
+** {{RSFont|To remove this room, any furniture inside it will be moved to your furniture storage. You will not be refunded any coins you spent to build the room. Do you wish to continue?|colour=#E3D7CF|bg=#322E28}}
+*** {{Topt|NO}}
+**** {{Tact|(The interface closes and the camera returns to normal.)}}
+*** {{Topt|YES}}
+**** {{Tact|(The interface closes, the room is removed, and the camera returns to normal.)}}
+
+==Attempting to place a piece of furniture unsuccessfully==
+* {{Tcond|On yourself:}}
+** {{RSFont|You can't place furniture on yourself.|colour=#EB2F2F}}
+** {{Tact|pop-up}}
+*** {{Pop-up|You can't place furniture on yourself.|warning=yes}}
+* {{Tcond|Elsewhere without space for it:}}
+** {{RSFont|You can't place this here.|colour=#EB2F2F}}
+** {{Tact|pop-up}}
+*** {{Pop-up|You can't place furniture on yourself.|warning=yes}}
+
+==Toggling build mode off==
+* {{RSFont|Build mode is now off.}}
+* {{Tact|pop-up}}
+** {{Pop-up|Build mode is now off.}}

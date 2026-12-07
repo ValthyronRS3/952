@@ -1,0 +1,52 @@
+[
+  {
+    "acceptance": "Native950CooksAssistantAcceptance",
+    "result": "PASS",
+    "summary": "PASS: Cook's Assistant end to end - 259 assertions over cache pins, the quest definition's own reward table, the wiki dialogue, atomic hand-overs, the completion gate, the Cook-o-matic 25 unlock, the journal, the Adventures summary and the save round trip."
+  },
+  {
+    "acceptance": "Native950DialogueFixAcceptance",
+    "result": "PASS",
+    "summary": "PASS: dialogue fix (sections 0-4) - 2340 checks over 71 encrypted inputs and 595 decoded frames; 0: script 3882 has cases 2/3/4 only and 5589 passes rows 8/13/18/23/28 with labels 6/33/35/37/39; 1: Talk-to on Hans at the live clue anchor opens 'Hello. What are you doing here?' with no one-row menu, the five-option menu follows and every option (the castle question's two-option menu included) answers, a hidden row and a replay are refused; 2: counts 2-5 accept exactly the row a click reports and map it to that option, hidden rows are refused, one option is the player's line whose Continue is option 1, and no RUNCLIENTSCRIPT 5589 count below 2 was ever sent (32 option pages); 3: every dialogue input logs exactly one line with its outcome; 4: Donie's one option is said as the player's line and answered."
+  },
+  {
+    "acceptance": "Native950DialogueServicesAcceptance",
+    "result": "PASS",
+    "summary": "PASS dialogue services: 138 checks / 142 encrypted inputs; Aggie confirmation, Wyson haggling/bulk, count bounds/replay/cancellation/controller ownership, Otto toggle. No accounts written."
+  },
+  {
+    "acceptance": "Native950DruidicRitualAcceptance",
+    "result": "PASS",
+    "summary": "PASS Druidic Ritual: 562 checks, 167 encrypted inputs, 11862 decoded frames, 16 complete in-memory save/relog rounds; actual map, varbits, items, dialogue and exactly-once reward"
+  },
+  {
+    "acceptance": "Native950GoblinDiplomacyAcceptance",
+    "result": "PASS",
+    "summary": "PASS Goblin Diplomacy: 760 checks, 225 encrypted inputs, 15465 decoded frames, 22 complete in-memory save/relog rounds; actual map crates, Aggie/Wyson dyes, three handovers on varbit 9363, private Grubfoot, saved pending gold bar + 200 Crafting lamp exactly once, strict saved states"
+  },
+  {
+    "acceptance": "Native950RestlessGhostAcceptance",
+    "result": "PASS",
+    "summary": "PASS Restless Ghost: 207 checks, 103 encrypted inputs, 9366 decoded frames, 13 complete save/relogin rounds; ordinary quest, personal ghost, hostile warlock, pending rewards, exact125lamp+5x200basePrayerXP(existing7xrate)/1QP."
+  },
+  {
+    "acceptance": "Native950SheepShearerAcceptance",
+    "result": "PASS",
+    "summary": "PASS Sheep Shearer: 344 checks, 160 encrypted inputs, 17960 decoded frames, 26 full in-memory save/relog rounds; current white-wool gathering/spinning, partial deliveries, 300XP/60+1940coins exactly once, zeroQP."
+  },
+  {
+    "acceptance": "Native950TranscriptsAcceptance",
+    "result": "PASS",
+    "summary": "PASS: NPC transcript fallback - 3688 checks over 84 encrypted inputs and 1095 decoded frames; legacy-tail route (ordinals 1 and 2), unported-id route, identity-keyed route (Bartender 732), exact lines in order, branching, option labels decoded out of RUNCLIENTSCRIPT 5589, conditional variants (coins from the real backpack, coins from the real MONEY POUCH against a price the harvest read off the page, quest state from Native950QuestRegistry) and a guarded option appearing and disappearing, every guarded item id pinned and still named by the 950 cache, a silent resolution opening nothing, a third speaker's own head, clean ending, forged/cross-modal/stale Continue refusals, walking away, NPC replacement, logout, controller veto, walking approach, one start per click, Cook dialogue and Bob's shop untouched, a registry-named NPC (Doric) still talks, a non-returning legacy claimant (Hazelmere's shop) keeps its click."
+  },
+  {
+    "acceptance": "Native950VampyreSlayerAcceptance",
+    "result": "PASS",
+    "summary": "PASS Vampyre Slayer: 604 checks, 209 encrypted inputs, 14033 decoded frames, 19 complete in-memory save/relog rounds; Morgan/Harlow/bartender, garlic drawers, private Count Draynor staked through the native death chain on varbit 9655, saved pending 4,825 combat lamp with level-10 skill choice, strict saved states"
+  },
+  {
+    "acceptance": "Native950WitchsPotionAcceptance",
+    "result": "PASS",
+    "summary": "PASS Witch's Potion: 244 checks, 127 encrypted inputs, 6528 decoded frames, 8 complete in-memory save/relogin rounds; ordinary four-ingredient gathering, atomic handover, personal cauldron, exact325MagicXP/zeroQP."
+  }
+]

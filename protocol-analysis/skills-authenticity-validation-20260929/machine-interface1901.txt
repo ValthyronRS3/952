@@ -1,0 +1,87 @@
+interface 1901: 86 components, ids 0..85
+0 {"format": 4, "wMode": 1, "hMode": 1, "parent": 2, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+1 {"format": 4, "wMode": 1, "hMode": 1, "parent": 2, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+2 {"format": 4, "y": 5, "w": 18, "h": 5, "wMode": 1, "hMode": 1, "parent": 30, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+3 {"format": 4, "type": 4, "x": 5, "w": 5, "h": 15, "wMode": 1, "parent": 1, "font": 26, "fontMono": 1, "text": "Machines available for this hotspot:", "shadowed": 1, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 110, "_len": 110}
+4 {"format": 4, "type": 4, "x": 5, "w": 202, "h": 53, "parent": 36, "font": 27, "fontMono": 1, "text": "This is where the machine's description will go. The description is no longer than 3 lines. Just kidding! We now have a fourth", "vAlign": 1, "shadowed": 1, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 200, "_len": 200}
+5 {"format": 4, "x": 5, "y": 61, "w": 202, "h": 20, "parent": 36, "mouseOverCursor": 65535, "onMouseRepeat": [3876, "The amount of XP you will gain from building this machine", -2147483645, -1], "_consumed": 138, "_len": 138}
+6 {"format": 4, "x": 5, "y": 83, "w": 202, "h": 20, "parent": 36, "mouseOverCursor": 65535, "onMouseRepeat": [3876, "The maximum amount of items this machine can store", -2147483645, -1], "_consumed": 131, "_len": 131}
+7 {"format": 4, "x": 5, "y": 105, "w": 202, "h": 20, "parent": 36, "mouseOverCursor": 65535, "onMouseRepeat": [3876, "The amount of items this machine can process per hour", -2147483645, -1], "_consumed": 134, "_len": 134}
+8 {"format": 4, "type": 4, "x": 5, "y": 127, "w": 202, "h": 15, "parent": 36, "font": 28, "fontMono": 1, "text": "Requirements", "shadowed": 1, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 86, "_len": 86}
+9 {"format": 4, "x": 5, "y": 143, "w": 202, "h": 20, "parent": 36, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+10 {"format": 4, "x": 5, "y": 165, "w": 202, "h": 20, "parent": 36, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+11 {"format": 4, "x": 5, "y": 187, "w": 202, "h": 20, "parent": 36, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+12 {"format": 4, "x": 5, "y": 209, "w": 202, "h": 20, "parent": 36, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+13 {"format": 4, "type": 4, "x": 5, "y": 231, "w": 202, "h": 15, "parent": 36, "font": 28, "fontMono": 1, "text": "Materials", "shadowed": 1, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 83, "_len": 83}
+14 {"format": 4, "y": 248, "w": 212, "h": 300, "parent": 36, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+15 {"format": 4, "type": 4, "h": 20, "wMode": 1, "parent": 33, "font": 56, "fontMono": 1, "text": "Machine Name", "hAlign": 1, "vAlign": 1, "shadowed": 1, "colour": 16763653, "mouseOverCursor": 65535, "onLoad": [10496, -2147483645, -2147483643, 0], "_consumed": 106, "_len": 106}
+16 {"format": 4, "type": 5, "w": 4, "hMode": 1, "parent": 6, "graphic": 13122, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+17 {"format": 4, "type": 5, "x": 4, "w": 8, "wMode": 1, "hMode": 1, "parent": 6, "graphic": 13123, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+18 {"format": 4, "type": 5, "w": 4, "hMode": 1, "xMode": 2, "parent": 6, "graphic": 13124, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+19 {"format": 4, "type": 5, "x": 5, "w": 15, "h": 15, "yMode": 1, "parent": 6, "graphic": 20968, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+20 {"format": 4, "type": 4, "x": 25, "wMode": 1, "hMode": 1, "parent": 6, "font": 26, "fontMono": 1, "text": "Capacity", "vAlign": 1, "shadowed": 1, "colour": 11505726, "mouseOverCursor": 65535, "_consumed": 82, "_len": 82}
+21 {"format": 4, "type": 4, "x": 25, "w": 20, "wMode": 1, "hMode": 1, "xMode": 2, "parent": 6, "font": 26, "fontMono": 1, "text": "Capacity", "hAlign": 2, "vAlign": 1, "shadowed": 1, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 82, "_len": 82}
+22 {"format": 4, "x": 5, "y": 5, "w": 252, "h": 10, "wMode": 1, "hMode": 1, "parent": 26, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+23 {"format": 4, "x": 5, "y": 5, "w": 238, "h": 10, "hMode": 1, "xMode": 2, "parent": 26, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+24 {"format": 4, "h": 334, "wMode": 1, "xMode": 1, "yMode": 1, "mouseOverCursor": 65535, "onLoad": [8420, 124583961, 124583963, 124583962, 124583964, "Machine Hotspot", 21218, -1], "_consumed": 116, "_len": 116}
+25 {"format": 4, "y": 32, "w": 16, "h": 40, "wMode": 1, "hMode": 1, "xMode": 1, "parent": 24, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+26 {"format": 4, "y": 32, "w": 16, "h": 40, "wMode": 1, "hMode": 1, "xMode": 1, "parent": 24, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+27 {"format": 4, "wMode": 1, "hMode": 1, "parent": 24, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+28 {"format": 4, "wMode": 1, "hMode": 1, "xMode": 2, "parent": 24, "optionMask": 2, "ops": ["Close"], "mouseOverCursor": 65535, "onOp": [29], "_consumed": 75, "_len": 75}
+29 {"format": 4, "wMode": 1, "hMode": 1, "parent": 22, "mouseOverCursor": 65535, "onLoad": [10896, -2147483645, -1, 2830], "_consumed": 84, "_len": 84}
+30 {"format": 4, "x": 4, "y": 4, "w": 8, "h": 8, "wMode": 1, "hMode": 1, "parent": 22, "mouseOverCursor": 65535, "onVarpTransmit": [13677, 124583936, 124583937], "varpTransmit": [7267], "_consumed": 83, "_len": 83}
+31 {"format": 4, "y": 5, "w": 18, "h": 5, "hMode": 1, "xMode": 2, "parent": 30, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+32 {"format": 4, "wMode": 1, "hMode": 1, "parent": 23, "mouseOverCursor": 65535, "onLoad": [10896, -2147483645, -1, 2830], "_consumed": 84, "_len": 84}
+33 {"format": 4, "x": 4, "y": 4, "w": 8, "h": 8, "wMode": 1, "hMode": 1, "parent": 23, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+34 {"format": 4, "y": 35, "h": 2, "wMode": 1, "yMode": 2, "parent": 33, "mouseOverCursor": 65535, "onLoad": [349, -2147483645], "_consumed": 74, "_len": 74}
+35 {"format": 4, "y": 23, "h": 2, "wMode": 1, "parent": 33, "mouseOverCursor": 65535, "onLoad": [349, -2147483645], "_consumed": 74, "_len": 74}
+36 {"format": 4, "y": 30, "w": 18, "h": 72, "wMode": 1, "hMode": 1, "parent": 33, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+37 {"format": 4, "y": 30, "w": 18, "h": 72, "hMode": 1, "xMode": 2, "parent": 33, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+38 {"format": 4, "type": 5, "w": 4, "hMode": 1, "parent": 11, "graphic": 13122, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+39 {"format": 4, "type": 5, "x": 4, "w": 8, "wMode": 1, "hMode": 1, "parent": 11, "graphic": 13123, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+40 {"format": 4, "type": 5, "w": 4, "hMode": 1, "xMode": 2, "parent": 11, "graphic": 13124, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+41 {"format": 4, "type": 5, "x": 5, "w": 15, "h": 15, "yMode": 1, "parent": 11, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+42 {"format": 4, "type": 5, "w": 4, "hMode": 1, "parent": 9, "graphic": 13122, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+43 {"format": 4, "type": 5, "x": 4, "w": 8, "wMode": 1, "hMode": 1, "parent": 9, "graphic": 13123, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+44 {"format": 4, "type": 5, "w": 4, "hMode": 1, "xMode": 2, "parent": 9, "graphic": 13124, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+45 {"format": 4, "type": 5, "x": 5, "w": 15, "h": 15, "yMode": 1, "parent": 9, "graphic": 26536, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+46 {"format": 4, "y": 5, "w": 150, "h": 27, "xMode": 1, "yMode": 2, "parent": 33, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+47 {"format": 4, "wMode": 1, "hMode": 1, "xMode": 1, "yMode": 1, "parent": 46, "mouseOverCursor": 65535, "onLoad": [7041, -2147483645], "_consumed": 74, "_len": 74}
+48 {"format": 4, "wMode": 1, "hMode": 1, "xMode": 1, "yMode": 1, "parent": 46, "mouseOverCursor": 65535, "onLoad": [7042, -2147483645], "_consumed": 74, "_len": 74}
+49 {"format": 4, "wMode": 1, "hMode": 1, "xMode": 1, "yMode": 1, "parent": 46, "mouseOverCursor": 65535, "onLoad": [7044, -2147483645], "_consumed": 74, "_len": 74}
+50 {"format": 4, "wMode": 1, "hMode": 1, "xMode": 1, "yMode": 1, "parent": 46, "hidden": true, "mouseOverCursor": 65535, "onLoad": [7047, -2147483645], "_consumed": 74, "_len": 74}
+51 {"format": 4, "wMode": 1, "hMode": 1, "parent": 46, "optionMask": 2, "ops": ["Select"], "opCursor1": [0, 46], "mouseOverCursor": 65535, "onLoad": [4213, -2147483645], "_consumed": 84, "_len": 84}
+52 {"format": 4, "wMode": 1, "hMode": 1, "xMode": 1, "yMode": 1, "parent": 46, "hidden": true, "mouseOverCursor": 65535, "onLoad": [7060, -2147483645], "_consumed": 74, "_len": 74}
+53 {"format": 4, "wMode": 1, "hMode": 1, "xMode": 1, "yMode": 1, "parent": 46, "mouseOverCursor": 65535, "_consumed": 64, "_len": 64}
+54 {"format": 4, "type": 4, "w": 21, "wMode": 1, "hMode": 1, "xMode": 1, "yMode": 1, "parent": 53, "font": 56, "fontMono": 1, "text": "Build", "hAlign": 1, "vAlign": 1, "mouseOverCursor": 65535, "onLoad": [7061, -2147483645], "_consumed": 89, "_len": 89}
+55 {"format": 4, "type": 4, "x": 25, "wMode": 1, "hMode": 1, "yMode": 1, "parent": 11, "font": 26, "fontMono": 1, "text": "Power required", "vAlign": 1, "shadowed": 1, "colour": 11505726, "mouseOverCursor": 65535, "_consumed": 88, "_len": 88}
+56 {"format": 4, "type": 4, "x": 25, "w": 20, "wMode": 1, "hMode": 1, "xMode": 2, "yMode": 1, "parent": 11, "font": 26, "fontMono": 1, "text": "99", "hAlign": 2, "vAlign": 1, "shadowed": 1, "colour": 16711680, "mouseOverCursor": 65535, "_consumed": 76, "_len": 76}
+57 {"format": 4, "type": 5, "x": 5, "w": 15, "h": 15, "xMode": 2, "yMode": 1, "parent": 11, "graphic": 13166, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+58 {"format": 4, "type": 4, "x": 25, "wMode": 1, "hMode": 1, "parent": 9, "font": 26, "fontMono": 1, "text": "Invention level", "vAlign": 1, "shadowed": 1, "colour": 11505726, "mouseOverCursor": 65535, "_consumed": 89, "_len": 89}
+59 {"format": 4, "type": 4, "x": 25, "w": 20, "wMode": 1, "hMode": 1, "xMode": 2, "parent": 9, "font": 26, "fontMono": 1, "text": "120", "hAlign": 2, "vAlign": 1, "shadowed": 1, "colour": 16711680, "mouseOverCursor": 65535, "_consumed": 77, "_len": 77}
+60 {"format": 4, "type": 5, "x": 5, "w": 15, "h": 15, "xMode": 2, "yMode": 1, "parent": 9, "graphic": 13166, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+61 {"format": 4, "type": 5, "w": 4, "hMode": 1, "parent": 5, "graphic": 13122, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+62 {"format": 4, "type": 5, "x": 4, "w": 8, "wMode": 1, "hMode": 1, "parent": 5, "graphic": 13123, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+63 {"format": 4, "type": 5, "w": 4, "hMode": 1, "xMode": 2, "parent": 5, "graphic": 13124, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+64 {"format": 4, "type": 5, "x": 5, "w": 18, "h": 18, "yMode": 1, "parent": 5, "graphic": 5391, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+65 {"format": 4, "type": 4, "x": 25, "wMode": 1, "hMode": 1, "parent": 5, "font": 26, "fontMono": 1, "text": "XP", "vAlign": 1, "shadowed": 1, "colour": 11505726, "mouseOverCursor": 65535, "_consumed": 76, "_len": 76}
+66 {"format": 4, "type": 4, "x": 25, "w": 20, "wMode": 1, "hMode": 1, "xMode": 2, "parent": 5, "font": 26, "fontMono": 1, "text": "XP to give", "hAlign": 2, "vAlign": 1, "shadowed": 1, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 84, "_len": 84}
+67 {"format": 4, "type": 5, "w": 4, "hMode": 1, "parent": 10, "graphic": 13122, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+68 {"format": 4, "type": 5, "x": 4, "w": 8, "wMode": 1, "hMode": 1, "parent": 10, "graphic": 13123, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+69 {"format": 4, "type": 5, "w": 4, "hMode": 1, "xMode": 2, "parent": 10, "graphic": 13124, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+70 {"format": 4, "type": 5, "x": 5, "w": 16, "h": 16, "yMode": 1, "parent": 10, "graphic": 24234, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+71 {"format": 4, "type": 4, "x": 25, "wMode": 1, "hMode": 1, "yMode": 1, "parent": 10, "font": 26, "fontMono": 1, "text": "Blueprint", "vAlign": 1, "shadowed": 1, "colour": 11505726, "mouseOverCursor": 65535, "_consumed": 83, "_len": 83}
+72 {"format": 4, "type": 5, "x": 5, "w": 15, "h": 15, "xMode": 2, "yMode": 1, "parent": 10, "graphic": 13166, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+73 {"format": 4, "type": 5, "w": 4, "hMode": 1, "parent": 12, "graphic": 13122, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+74 {"format": 4, "type": 5, "x": 4, "w": 8, "wMode": 1, "hMode": 1, "parent": 12, "graphic": 13123, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+75 {"format": 4, "type": 5, "w": 4, "hMode": 1, "xMode": 2, "parent": 12, "graphic": 13124, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+76 {"format": 4, "type": 5, "x": 5, "w": 16, "h": 16, "yMode": 1, "parent": 12, "graphic": 25062, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+77 {"format": 4, "type": 4, "x": 25, "wMode": 1, "hMode": 1, "yMode": 1, "parent": 12, "font": 26, "fontMono": 1, "text": "Machine required", "vAlign": 1, "shadowed": 1, "colour": 11505726, "mouseOverCursor": 65535, "_consumed": 90, "_len": 90}
+78 {"format": 4, "type": 4, "x": 25, "w": 20, "wMode": 1, "hMode": 1, "xMode": 2, "parent": 12, "font": 26, "fontMono": 1, "text": "N/A", "hAlign": 2, "vAlign": 1, "shadowed": 1, "colour": 16711680, "mouseOverCursor": 65535, "_consumed": 77, "_len": 77}
+79 {"format": 4, "type": 5, "x": 5, "w": 15, "h": 15, "xMode": 2, "yMode": 1, "parent": 12, "graphic": 13166, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+80 {"format": 4, "type": 5, "w": 4, "hMode": 1, "parent": 7, "graphic": 13122, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+81 {"format": 4, "type": 5, "x": 4, "w": 8, "wMode": 1, "hMode": 1, "parent": 7, "graphic": 13123, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+82 {"format": 4, "type": 5, "w": 4, "hMode": 1, "xMode": 2, "parent": 7, "graphic": 13124, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+83 {"format": 4, "type": 5, "x": 5, "w": 15, "h": 15, "yMode": 1, "parent": 7, "graphic": 25080, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 80, "_len": 80}
+84 {"format": 4, "type": 4, "x": 25, "wMode": 1, "hMode": 1, "parent": 7, "font": 26, "fontMono": 1, "text": "Items per hour", "vAlign": 1, "shadowed": 1, "colour": 11505726, "mouseOverCursor": 65535, "_consumed": 88, "_len": 88}
+85 {"format": 4, "type": 4, "x": 25, "w": 20, "wMode": 1, "hMode": 1, "xMode": 2, "parent": 7, "font": 26, "fontMono": 1, "text": "Items", "hAlign": 2, "vAlign": 1, "shadowed": 1, "colour": 16777215, "mouseOverCursor": 65535, "_consumed": 79, "_len": 79}

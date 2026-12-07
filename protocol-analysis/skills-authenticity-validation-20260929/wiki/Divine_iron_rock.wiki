@@ -1,0 +1,85 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine iron rock
+|image = [[File:Divine iron rock.png]]
+|release = [[20 August]] [[2013]]
+|update = Divination Skill - Now Live
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 290
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to mine iron ore. Others may use your mining rock, and have a chance to give you additional ore in noted form when they do. Mining requires a minimum Mining level of 10.
+|weight = 0.5
+|leagueRegion = No
+|id = 29295
+|calcvalue = {GETotalqty¦name1=Flickering energy¦qty1=20¦name2=Iron ore¦qty2=20}
+}}
+[[File:Divine iron rock detail.png|left|100px]]
+The '''divine iron rock''' is an item that could be created at level 10 [[Divination]], using 20 [[flickering energy]] and 20 [[iron ore]]. It can then be mined by anyone with a [[Mining]] level of 10 for iron ore. If anyone other than the owner mines it, the owner can randomly be awarded noted iron ore.
+
+==Mining info==
+{{Mining info
+|name = Divine iron rock
+|level = 10
+|xp = 
+|tool = [[Pickaxes|Pickaxe]]
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 10
+|skill1boostable = 
+|skill1exp = 4
+|mat1 = Flickering energy
+|mat1img = Flickering energy 10.png
+|mat1qty = 20
+|mat2 = Iron ore
+|mat2qty = 20
+|output1 = Divine iron rock
+|output1cost = No
+|bucket=no
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineMining|name=Iron ore|level=10|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Iron ore|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 10
+|category = divination
+|calcvalue = {#expr:{{GEP|Flickering energy|20}} + {{GEP|Iron ore|20}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=patch|update=Patch Notes (7 May 2019)|date=7 May 2019}}
+** The ore divine locations have been graphically updated.
+
+* {{UL|type=update|update=Divination Skill - Now Live|date=20 August 2013}}
+** Added to game.
+}}
+
+{{Divine locations}}
+{{Mining}}

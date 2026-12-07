@@ -1,0 +1,54 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 1 of 35 rows are blocked.
+#
+# 35 source rows -> 35 placed rows over 27 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS2 lunar-fremennikisles: the dwarf pairs are varbit-20561 wrappers 5501 (2408,3815: 0 Brendt / 1 Grendt) and
+#  5502 (2406,3816: 0 Grundt / 1 Brundt). Wiki: Brendt and Grundt eat in Vanligga's house until Birthright of the Dwarves,
+#  then Grendt/Brundt replace them - so the default pair Brendt 18252 + Grundt 18254 stays (Grundt on the 5502 tile) and
+#  Grendt 18253 / Brundt 18255 are removed. Vanligga Gastfrihet wanders 3 (wiki map r=7, she serves the feast).
+# 35 rows -> 33 rows over 25 distinct ids.
+18252	2408	3815	0	0	Brendt	jatizso
+5499	2403	3809	0	0	Eric	jatizso
+5484	2418	3813	0	0	Flosi Dalksson	jatizso
+5485	2396	3798	0	0	Raum Urda-Stein	jatizso
+5486	2394	3805	0	0	Skuli Myrka	jatizso
+5483	2398	3798	0	0	Hring Hring	jatizso
+5487	2417	3817	0	0	Keepa Kettilon	jatizso
+5493	2390	3801	0	0	Freygerd	jatizso
+18254	2406	3816	0	0	Grundt	jatizso
+5500	2398	3814	0	0	Gruva Patrull	jatizso
+5489	2372	3801	2	0	Guard	jatizso
+5492	2387	3797	0	0	Guard	jatizso
+5492	2387	3800	0	0	Guard	jatizso
+5492	2411	3795	0	0	Guard	jatizso
+5492	2414	3795	0	0	Guard	jatizso
+5492	2414	3824	0	0	Guard	jatizso
+5492	2417	3824	0	0	Guard	jatizso
+5491	2408	3806	0	0	Guard	jatizso
+5491	2406	3850	0	0	Guard	jatizso
+5479	2408	3802	0	0	HRH Hrafn	jatizso
+5527	2372	3833	0	5	Ice troll female	jatizso
+5521	2362	3834	0	5	Ice troll runt	jatizso
+5525	2370	3833	0	5	Ice troll runt	jatizso
+5478	2407	3802	0	0	King Gjuki Sorvott IV	jatizso
+5494	2412	3808	0	0	Lensa	jatizso
+5488	2416	3799	0	0	Magnus Gram	jatizso
+5498	2392	3800	0	0	Miner	jatizso
+5498	2409	3820	0	0	Miner	jatizso
+5498	2412	3801	0	0	Miner	jatizso
+20161	2407	3813	0	3	Vanligga Gastfrihet	jatizso
+5482	2421	3781	0	0	Mord Gunnars	jatizso
+5496	2402	3802	0	0	Sassilik	jatizso
+5480	2409	3804	0	0	Thorkel Silkbeard	jatizso

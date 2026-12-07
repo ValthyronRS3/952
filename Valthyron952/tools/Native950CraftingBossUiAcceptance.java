@@ -1,0 +1,25 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.rs3.RS3ClientScriptMap;import com.rs.game.item.Item;import com.rs.game.player.Skills;import java.nio.file.Paths;import java.util.*;import java.util.concurrent.TimeUnit;
+/** Encrypted native Make-X for Matriarch rings, Glacor equipment and igneous capes. */
+public final class Native950CraftingBossUiAcceptance{
+ private static int checks;
+ public static void main(String[]a)throws Exception{System.setProperty(Native950World.SPAWNS_PROPERTY,"false");System.setProperty(Native950World.LEGACY_SPAWNS_PROPERTY,"false");Cache.initFlatReadOnly(Paths.get(a[0]));Native950World.getInstance().execute(()->{try(Native950ProductionUiAcceptance.Fixture f=new Native950ProductionUiAcceptance.Fixture()){run(f);}return null;}).get(180,TimeUnit.SECONDS);System.out.println("PASS: native boss-reward Crafting "+checks+" checks");}
+ private static void run(Native950ProductionUiAcceptance.Fixture f)throws Exception{
+  Native950ProductionUiCatalog.verify();f.level(Skills.CRAFTING,120);f.level(Skills.SMITHING,120);
+  int[][] rows={{16288,51467,51458},{16288,51468,51455},{16288,51469,51461},{16288,51470,51464},{16491,52041,52018},{16491,52045,52018},{16491,52053,52018},{16491,52057,52018},{16491,52032,52018},{16607,52501,52500},{16607,52502,52500},{16607,52503,52500},{16607,55189,52500}};
+  for(int[] row:rows){
+   Native950Production.Recipe r=recipe(row[1]);f.clear();give(f,r,2);f.run(2);double craft=f.xp(Skills.CRAFTING),smith=f.xp(Skills.SMITHING);f.button(row[2],1);
+   check(f.menu().isNativeOpen()&&f.menu().currentCategoryId()==row[0],"Actual Craft option selects authored boss reward category "+row[1]);select(f,row[1]);check(f.menu().maximumQuantity()==2,"Exact two-craft materials bound");f.nativeButton(1371,20,0,-1);f.response(1370,30);f.run(9);
+   check(f.amount(row[1])==1,"Requested native output produced "+row[1]+" refusal="+r.refusal(f.player));for(Item in:r.consumed())check(f.amount(in.getId())==in.getAmount(),"Exactly one recipe consumed "+in.getId());
+   check(Math.abs(f.xp(Skills.CRAFTING)-craft-r.xp)<.01,"Crafting XP correct");boolean weapon=row[1]==52041||row[1]==52045||row[1]==52053||row[1]==52057;check(Math.abs(f.xp(Skills.SMITHING)-smith-(weapon?5000:0))<.01,"Smithing award only for the four actual weapons");f.response(1370,30);f.run(6);check(f.amount(row[1])==1,"Stale Make cannot repeat expensive craft");
+  }
+  Native950Production.Recipe ice=recipe(52041);f.clear();give(f,ice,1);f.level(Skills.SMITHING,84);f.run(2);f.button(52018,1);select(f,52041);double xp=f.xp(Skills.CRAFTING);f.response(1370,30);f.run(6);check(f.amount(52041)==0&&f.amount(52018)==2500&&f.xp(Skills.CRAFTING)==xp,"Dark ice native request requires85 Smithing without material debit");f.level(Skills.SMITHING,85);double smith=f.xp(Skills.SMITHING);f.response(1370,30);f.run(8);check(f.amount(52041)==1&&Math.abs(f.xp(Skills.SMITHING)-smith-5000)<.01,"Restored Smithing level makes requested weapon with5000 Smithing XP");
+  Native950Production.Recipe ring=recipe(51469);f.clear();give(f,ring,1);f.level(Skills.CRAFTING,69);f.run(2);f.button(51461,1);select(f,51469);f.response(1370,30);f.run(6);check(f.amount(51469)==0&&f.amount(6735)==10,"Ring requires70 Crafting and retains ten physical rings");f.level(Skills.CRAFTING,70);f.input.walking();f.response(1370,30);f.run(6);check(f.amount(51469)==0,"Walking cancels ring craft request");
+  f.clear();give(f,ring,1);f.run(2);f.use(51461,6735);check(f.menu().isNativeOpen()&&f.menu().currentCategoryId()==16288,"Actual heart-on-ring pair also opens authored native family");select(f,51469);f.player.getInventory().items.set(f.slot(51461),null);f.response(1370,30);f.run(6);check(f.amount(51469)==0&&f.amount(6735)==10,"Removed heart invalidates pending native request");
+  f.clear();f.level(Skills.CRAFTING,90);Native950Production.Recipe cape=recipe(55189);give(f,cape,1);f.run(2);f.button(52500,1);select(f,55189);f.level(Skills.CRAFTING,89);f.response(1370,30);f.run(6);check(f.amount(55189)==0&&f.amount(52500)==1,"Pending cape rechecks drained90 Crafting requirement");
+ }
+ private static void give(Native950ProductionUiAcceptance.Fixture f,Native950Production.Recipe r,int n){for(Item in:r.consumed())f.give(in.getId(),in.getAmount()*n);for(int tool:r.tools())if(f.amount(tool)==0)f.give(tool,1);}
+ private static void select(Native950ProductionUiAcceptance.Fixture f,int product){Native950ProductionUiCatalog.Category cat=Native950ProductionUiCatalog.byId(f.menu().currentCategoryId());int ordinal=-1;for(int i=0;i<cat.displayIds.length;i++)if(cat.displayIds[i]==product)ordinal=i;check(ordinal>=0,"Actual card exists");f.nativeButton(1371,22,1+4*ordinal,product);check(f.menu().selectedDisplayId()==product,"Exact native product selected");}
+ private static Native950Production.Recipe recipe(int product){for(Native950Production.Recipe r:Native950Crafting.recipes())if(r.produced().length>0&&r.produced()[0].getId()==product)return r;throw new AssertionError("Missing recipe "+product);}
+ private static void check(boolean v,String why){checks++;if(!v)throw new AssertionError(why);}
+}

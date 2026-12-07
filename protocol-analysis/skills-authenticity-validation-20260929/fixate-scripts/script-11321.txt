@@ -1,0 +1,26 @@
+SCRIPT 11321 SWITCHES []
+0 0511 push         (0, 18541)
+1 0592 istore       1
+2 0511 push         (0, 18543)
+3 0592 istore       2
+4 0030 getvarbit    5856000
+5 0511 push         (0, 1)
+6 0647 branch_eq    1
+7 0713 branch       4
+8 0511 push         (0, 32058)
+9 0592 istore       1
+10 0511 push         (0, 32061)
+11 0592 istore       2
+12 035e iload        0
+13 04c1              0
+14 035e iload        1
+15 0647 branch_eq    1
+16 0713 branch       4
+17 035e iload        2
+18 035e iload        0
+19 033b              0
+20 0713 branch       3
+21 035e iload        1
+22 035e iload        0
+23 033b              0
+24 0495 return       0

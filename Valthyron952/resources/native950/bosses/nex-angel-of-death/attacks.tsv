@@ -1,0 +1,6 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+const:meleePrayerDrain	24004	TYPELESS	SOFT	20	20	0	ALWAYS	LANDING	0	0	-	-	-	Nex, Angel of Death/Strategies	Overview	37188148	it drains prayer points and adds one enrage stack against her current target whenever it hits	APX-aod-melee-prayer-drain
+const:enrageClearTicks	24004	TYPELESS	SOFT	50	50	0	ALWAYS	LANDING	0	0	-	-	-	Nex, Angel of Death/Strategies	Overview	37188148	Nex's enrage stacks are only removed when she has not attacked her target with melee for 30 seconds after the last successful melee attack	-
+const:crystalPoisonStart	24004	TYPELESS	SOFT	1600	1600	0	ALWAYS	LANDING	0	0	-	-	-	Nex, Angel of Death/Strategies	Phase 4 (Virus)	37188148	which deals around 1600 damage per poison hit at maximum	-
+const:poisonInterval	24004	TYPELESS	SOFT	17	17	0	ALWAYS	LANDING	0	0	-	-	-	Poison	lead	37186363	it strikes every 10 seconds or whenever an attack re-applies it	-
+const:icicleMobilityTicks	24004	TYPELESS	SOFT	25	25	0	ALWAYS	LANDING	0	0	-	-	-	Nex, Angel of Death/Strategies	Phase 3 (Icicle Slam)	37188148	are placed on a 15 second cooldown	-

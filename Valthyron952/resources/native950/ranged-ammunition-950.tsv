@@ -1,0 +1,253 @@
+# Base slot-13 ammunition rows of the 950 cache (cert/lent/bound/shard copies excluded).
+# kind: arrow|bolt|other (cache name, overridden per id by ranged-ammunition-rules-950.tsv).
+# tier = param 23 else the Ranged requirement; damage = param 643 (tenths of a life point);
+# projectile = param 2940; flag31 = param 31 (1 = untradeable/bound row, 2 = special).
+# Legacy poisoned (p)/(p+)/(p++) variants are excluded entirely: weapon poison is a buff
+# rather than an item property since the Evolution of Combat (Weapon poison).
+id	name	kind	tier	damage643	projectile2940	flag31	requirements
+78	Ice arrows	arrow	40	3840	16	0	4:40
+598	Bronze fire arrows	arrow	1	480	10	0	-
+877	Bronze bolts	bolt	1	480	27	0	4:1
+879	Opal bolts	bolt	10	960	27	0	4:10
+880	Pearl bolts	bolt	20	1920	27	0	4:20
+881	Barbed bolts	bolt	1	480	27	0	-
+882	Bronze arrow	arrow	1	480	10	0	4:1
+884	Iron arrow	arrow	10	960	9	0	4:10
+886	Steel arrow	arrow	20	1920	11	0	4:20
+888	Mithril arrow	arrow	30	2880	12	0	4:30
+890	Adamant arrow	arrow	40	3840	13	0	4:40
+892	Rune arrow	arrow	50	4800	15	0	4:50
+942	Bronze fire arrows	arrow	1	480	17	0	-
+2532	Iron fire arrows	arrow	10	960	9	0	4:10
+2533	Iron fire arrows	arrow	10	960	17	0	4:10
+2534	Steel fire arrows	arrow	20	1855	11	0	4:20
+2535	Steel fire arrows	arrow	20	1855	17	0	4:20
+2536	Mithril fire arrows	arrow	30	2880	12	0	4:30
+2537	Mithril fire arrows	arrow	30	2880	17	0	4:30
+2538	Adamant fire arrows	arrow	40	3840	13	0	4:40
+2539	Adamant fire arrows	arrow	40	3840	17	0	4:40
+2540	Rune fire arrows	arrow	50	4800	15	0	4:50
+2541	Rune fire arrows	arrow	50	4800	17	0	4:50
+2866	Ogre arrow	arrow	30	2880	242	0	4:30
+4160	Broad arrow	arrow	50	5280	326	0	4:50,18:55
+4740	Bolt rack	bolt	70	6720	27	0	4:70
+4773	Bronze brutal	other	5	480	404	0	4:5
+4778	Iron brutal	other	10	960	404	0	4:10
+4783	Steel brutal	other	15	1440	404	0	4:15
+4788	Black brutal	other	20	1920	404	0	4:20
+4793	Mithril brutal	other	23	2208	404	0	4:23
+4798	Adamant brutal	other	33	3168	404	0	4:33
+4803	Rune brutal	other	43	4128	404	0	4:43
+8882	Bone bolts	bolt	28	2688	696	0	4:28
+9139	Blurite bolts	bolt	16	1536	27	0	4:16
+9140	Iron bolts	bolt	10	960	27	0	4:10
+9141	Steel bolts	bolt	20	1920	27	0	4:20
+9142	Mithril bolts	bolt	30	2880	27	0	4:30
+9143	Adamant bolts	bolt	40	3840	27	0	4:40
+9144	Rune bolts	bolt	50	4800	27	0	4:50
+9145	Silver bolts	bolt	25	2400	27	0	4:25
+9236	Opal bolts (e)	bolt	20	1920	27	0	4:20
+9237	Jade bolts (e)	bolt	35	3360	27	0	4:35
+9238	Pearl bolts (e)	bolt	30	2880	27	0	4:30
+9239	Topaz bolts (e)	bolt	40	3840	27	0	4:40
+9240	Sapphire bolts (e)	bolt	50	4800	27	0	4:50
+9241	Emerald bolts (e)	bolt	60	5760	27	0	4:60
+9242	Ruby bolts (e)	bolt	60	5760	27	0	4:60
+9243	Diamond bolts (e)	bolt	70	6720	27	0	4:70
+9244	Dragon bolts (e)	bolt	70	6720	27	0	4:70
+9245	Onyx bolts (e)	bolt	80	7680	27	0	4:80
+9335	Jade bolts	bolt	25	2400	27	0	4:25
+9336	Topaz bolts	bolt	30	2880	27	0	4:30
+9337	Sapphire bolts	bolt	40	3840	27	0	4:40
+9338	Emerald bolts	bolt	50	4800	27	0	4:50
+9339	Ruby bolts	bolt	50	4800	27	0	4:50
+9340	Diamond bolts	bolt	60	5760	27	0	4:60
+9341	Dragon bolts	bolt	60	5760	27	0	4:60
+9342	Onyx bolts	bolt	70	6720	27	0	4:70
+9706	Training arrows	arrow	1	480	805	0	-
+10142	Guam tar	other	30	2880	2730	0	4:30
+10143	Marrentill tar	other	50	4800	2730	0	4:50
+10144	Tarromin tar	other	60	5760	2730	0	4:60
+10145	Harralander tar	other	70	6720	2730	0	4:70
+10158	Kebbit bolts	bolt	20	4800	27	0	4:50
+10159	Long kebbit bolts	bolt	20	4800	27	0	4:50
+11212	Dragon arrow	arrow	60	5760	1120	0	4:60
+11217	Dragon fire arrows	arrow	60	5760	1120	0	4:60
+11222	Dragon fire arrows	arrow	60	5760	1115	0	4:60
+13083	Black bolts	bolt	25	2400	27	0	4:25
+13280	Broad-tipped bolts	bolt	50	4800	27	0	4:50,18:55
+13722	Performance arrow	arrow	1	480	1802	1	-
+14202	Arrows (class 1)	arrow	1	480	1877	0	-
+14203	Arrows (class 2)	arrow	20	1920	1878	0	-
+14204	Arrows (class 3)	arrow	40	3840	1879	0	-
+14205	Arrows (class 4)	arrow	60	5760	1880	0	-
+14206	Arrows (class 5)	arrow	80	7680	1881	0	-
+15243	Hand cannon shot	other	75	7200	2143	0	4:75
+15947	Novite arrows (b)	arrow	1	480	2467	1	4:1
+15948	Bathus arrows (b)	arrow	10	960	2469	1	4:10
+15949	Marmaros arrows (b)	arrow	20	1920	2471	1	4:20
+15950	Kratonite arrows (b)	arrow	30	2880	2473	1	4:30
+15951	Fractite arrows (b)	arrow	40	3840	2475	1	4:40
+15952	Zephyrium arrows (b)	arrow	50	4800	2477	1	4:50
+15953	Argonite arrows (b)	arrow	60	5760	2479	1	4:60
+15954	Katagon arrows (b)	arrow	70	6720	2481	1	4:70
+15955	Gorgonite arrows (b)	arrow	80	7680	2483	1	4:80
+15956	Promethium arrows (b)	arrow	90	8640	2485	1	4:90
+15957	Sagittarian arrows (b)	arrow	99	9504	2487	1	4:99
+15958	Novite arrows (b)	arrow	1	480	2467	1	4:1
+15959	Bathus arrows (b)	arrow	10	960	2469	1	4:10
+15960	Marmaros arrows (b)	arrow	20	1920	2471	1	4:20
+15961	Kratonite arrows (b)	arrow	30	2880	2473	1	4:30
+15962	Fractite arrows (b)	arrow	40	3840	2475	1	4:40
+15963	Zephyrium arrows (b)	arrow	50	4800	2477	1	4:50
+15964	Argonite arrows (b)	arrow	60	5565	2479	1	4:60
+15965	Katagon arrows (b)	arrow	70	6720	2481	1	4:70
+15966	Gorgonite arrows (b)	arrow	80	7680	2483	1	4:80
+15967	Promethium arrows (b)	arrow	90	8640	2485	1	4:90
+15968	Sagittarian arrows (b)	arrow	99	9504	2487	1	4:99
+15969	Novite arrows (b)	arrow	1	480	2467	1	4:1
+15970	Bathus arrows (b)	arrow	10	960	2469	1	4:10
+15971	Marmaros arrows (b)	arrow	20	1920	2471	1	4:20
+15972	Kratonite arrows (b)	arrow	30	2880	2473	1	4:30
+15973	Fractite arrows (b)	arrow	40	3840	2475	1	4:40
+15974	Zephyrium arrows (b)	arrow	50	4800	2477	1	4:50
+15975	Argonite arrows (b)	arrow	60	5565	2479	1	4:60
+15976	Katagon arrows (b)	arrow	70	6720	2481	1	4:70
+15977	Gorgonite arrows (b)	arrow	80	7680	2483	1	4:80
+15978	Promethium arrows (b)	arrow	90	8640	2485	1	4:90
+15979	Sagittarian arrows (b)	arrow	99	9504	2487	1	4:99
+15980	Novite arrows (b)	arrow	1	480	2467	1	4:1
+15981	Bathus arrows (b)	arrow	10	960	2469	1	4:10
+15982	Marmaros arrows (b)	arrow	20	1920	2471	1	4:20
+15983	Kratonite arrows (b)	arrow	30	2880	2473	1	4:30
+15984	Fractite arrows (b)	arrow	40	3840	2475	1	4:40
+15985	Zephyrium arrows (b)	arrow	50	4800	2477	1	4:50
+15986	Argonite arrows (b)	arrow	60	5565	2479	1	4:60
+15987	Katagon arrows (b)	arrow	70	6720	2481	1	4:70
+15988	Gorgonite arrows (b)	arrow	80	7680	2483	1	4:80
+15989	Promethium arrows (b)	arrow	90	8640	2485	1	4:90
+15990	Sagittarian arrows (b)	arrow	99	9504	2487	1	4:99
+16427	Novite arrows	arrow	1	480	2467	0	4:1
+16432	Bathus arrows	arrow	10	960	2469	0	4:10
+16437	Marmaros arrows	arrow	20	1920	2471	0	4:20
+16442	Kratonite arrows	arrow	30	2880	2473	0	4:30
+16447	Fractite arrows	arrow	40	3840	2475	0	4:40
+16452	Zephyrium arrows	arrow	50	4800	2477	0	4:50
+16457	Argonite arrows	arrow	60	5760	2479	0	4:60
+16462	Katagon arrows	arrow	70	6720	2481	0	4:70
+16467	Gorgonite arrows	arrow	80	7680	2483	0	4:80
+16472	Promethium arrows	arrow	90	8640	2485	0	4:90
+16477	Sagittarian arrows	arrow	99	9504	2487	0	4:99
+16482	Novite arrows	arrow	1	480	2467	0	4:1
+16487	Bathus arrows	arrow	10	960	2469	0	4:10
+16492	Marmaros arrows	arrow	20	1920	2471	0	4:20
+16497	Kratonite arrows	arrow	30	2880	2473	0	4:30
+16502	Fractite arrows	arrow	40	3840	2475	0	4:40
+16507	Zephyrium arrows	arrow	50	4800	2477	0	4:50
+16512	Argonite arrows	arrow	60	5760	2479	0	4:60
+16517	Katagon arrows	arrow	70	6720	2481	0	4:70
+16522	Gorgonite arrows	arrow	80	7680	2483	0	4:80
+16527	Promethium arrows	arrow	90	8640	2485	0	4:90
+16532	Sagittarian arrows	arrow	99	9504	2487	0	4:99
+16537	Novite arrows	arrow	1	480	2467	0	4:1
+16542	Bathus arrows	arrow	10	960	2469	0	4:10
+16547	Marmaros arrows	arrow	20	1920	2471	0	4:20
+16552	Kratonite arrows	arrow	30	2880	2473	0	4:30
+16557	Fractite arrows	arrow	40	3840	2475	0	4:40
+16562	Zephyrium arrows	arrow	50	4800	2477	0	4:50
+16567	Argonite arrows	arrow	60	5760	2479	0	4:60
+16572	Katagon arrows	arrow	70	6720	2481	0	4:70
+16577	Gorgonite arrows	arrow	80	7680	2483	0	4:80
+16582	Promethium arrows	arrow	90	8640	2485	0	4:90
+16587	Sagittarian arrows	arrow	99	9504	2487	0	4:99
+16592	Novite arrows	arrow	1	480	2467	0	4:1
+16597	Bathus arrows	arrow	10	960	2469	0	4:10
+16602	Marmaros arrows	arrow	20	1920	2471	0	4:20
+16607	Kratonite arrows	arrow	30	2880	2473	0	4:30
+16612	Fractite arrows	arrow	40	3840	2475	0	4:40
+16617	Zephyrium arrows	arrow	50	4800	2477	0	4:50
+16622	Argonite arrows	arrow	60	5760	2479	0	4:60
+16627	Katagon arrows	arrow	70	6720	2481	0	4:70
+16632	Gorgonite arrows	arrow	80	7680	2483	0	4:80
+16637	Promethium arrows	arrow	90	8640	2485	0	4:90
+16642	Sagittarian arrows	arrow	99	9504	2487	0	4:99
+19152	Saradomin arrows	arrow	55	5280	99	0	4:50
+19157	Guthix arrows	arrow	55	5280	98	0	4:50
+19162	Zamorak arrows	arrow	55	5280	100	0	4:50
+20858	Kratonite arrows	arrow	30	2880	2473	0	-
+21640	Dragonbane arrow	arrow	80	7680	9238	0	4:80
+21645	Wallasalkibane arrow	arrow	80	7680	9240	0	4:80
+21650	Basiliskbane arrow	arrow	80	7680	9242	0	4:80
+21655	Abyssalbane arrow	arrow	80	7680	9244	0	4:80
+21660	Dragonbane bolts	bolt	80	7680	27	0	4:80
+21665	Wallasalkibane bolts	bolt	80	7680	27	0	4:80
+21670	Basiliskbane bolts	bolt	80	7680	27	0	4:80
+21675	Abyssalbane bolts	bolt	80	7680	27	0	4:80
+22336	Clan bronze arrow	arrow	1	480	10	1	-
+22337	Clan rune arrow	arrow	40	4800	15	1	-
+24116	Bakriminel bolts	bolt	80	7200	3023	0	4:80
+24304	Coral bolts	bolt	1	480	3172	0	4:1
+24336	Royal bolts	bolt	80	7680	3173	0	4:80
+25602	Long kebbit bolts	bolt	20	2140	27	0	-
+25968	Academy arrow	arrow	1	480	10	1	-
+25970	Academy bolts	bolt	1	480	27	1	-
+28463	Fragment bolts	bolt	50	480	27	2	4:50
+28464	Fragment arrows	arrow	50	480	10	2	4:50
+28465	Ascension bolts	bolt	90	8640	27	0	4:90
+29617	Dark arrow	arrow	70	6720	4355	0	4:70
+29622	Lit dark fire arrows	arrow	70	6720	4356	0	4:70
+29627	Unlit dark fire arrows	arrow	70	6720	4355	0	4:70
+31737	Araxyte arrow	arrow	90	8640	1120	0	4:90
+31868	Ascendri bolts	bolt	90	9024	27	0	4:90
+31881	Ascendri bolts (e)	bolt	90	9024	27	0	4:90
+34235	Wild arrow	arrow	85	8160	5436	0	4:85
+35705	Blisterwood stakes (ammo)	other	70	6720	5855	0	4:70
+35989	Wyvern spines	other	85	8160	696	0	4:85
+41575	Stalker arrow	arrow	80	7680	4355	0	4:80
+41623	Opal bakriminel bolts (e)	bolt	99	9120	3023	0	4:99
+41624	Sapphire bakriminel bolts (e)	bolt	99	9120	3023	0	4:99
+41625	Jade bakriminel bolts (e)	bolt	99	9120	3023	0	4:99
+41626	Pearl bakriminel bolts (e)	bolt	99	9120	3023	0	4:99
+41627	Emerald bakriminel bolts (e)	bolt	99	9120	3023	0	4:99
+41628	Red topaz bakriminel bolts (e)	bolt	99	9120	3023	0	4:99
+41629	Ruby bakriminel bolts (e)	bolt	99	9120	3023	0	4:99
+41630	Diamond bakriminel bolts (e)	bolt	99	9120	3023	0	4:99
+41631	Dragonstone bakriminel bolts (e)	bolt	99	9120	3023	0	4:99
+41632	Onyx bakriminel bolts (e)	bolt	99	9120	3023	0	4:99
+41633	Hydrix bakriminel bolts (e)	bolt	99	9120	3023	0	4:99
+41634	Opal bakriminel bolts	bolt	90	8160	3023	0	4:90
+41639	Sapphire bakriminel bolts	bolt	90	8160	3023	0	4:90
+41644	Jade bakriminel bolts	bolt	90	8160	3023	0	4:90
+41649	Pearl bakriminel bolts	bolt	90	8160	3023	0	4:90
+41654	Emerald bakriminel bolts	bolt	90	8160	3023	0	4:90
+41659	Red topaz bakriminel bolts	bolt	90	8160	3023	0	4:90
+41664	Ruby bakriminel bolts	bolt	90	8160	3023	0	4:90
+41669	Diamond bakriminel bolts	bolt	90	8160	3023	0	4:90
+41674	Dragonstone bakriminel bolts	bolt	90	8160	3023	0	4:90
+41679	Onyx bakriminel bolts	bolt	90	8160	3023	0	4:90
+41684	Hydrix bakriminel bolts	bolt	90	8160	3023	0	4:90
+42748	Blight bolts	bolt	92	8832	6896	0	4:92
+47501	Black stone arrows	arrow	92	8832	7200	0	4:92
+52289	Splintering arrows	arrow	95	9120	7200	0	4:95
+52299	Deathspore arrows	arrow	95	9120	2487	0	4:95
+53038	Dinarrow	arrow	95	9120	7641	0	4:95
+53043	Jas dragonbane arrow	arrow	95	9600	7642	0	4:95
+53050	Jas demonbane arrow	arrow	95	9600	7643	0	4:95
+53055	Ful arrow	arrow	95	9600	7644	0	4:95
+53060	Wen arrow	arrow	95	9600	7645	0	4:95
+53065	Bik arrow	arrow	95	9600	7646	0	4:95
+55746	Arrow dummy	arrow	1	480	10	1	-
+55753	Bolt dummy	bolt	1	480	27	1	-
+58036	Primal arrow	arrow	99	9600	8444	0	4:99
+58041	Primal bolts	bolt	99	9600	27	0	4:99
+60312	Havensilver bolt	bolt	1	480	27	0	4:1
+60317	Havensilver bolt +1	bolt	30	2880	27	0	4:30
+60322	Havensilver bolt +2	bolt	1	5760	27	0	4:60
+63269	Orikalkum arrow	arrow	60	5760	9232	0	4:60
+63274	Necronium arrow	arrow	70	6720	9234	0	4:70
+63279	Bane arrow	arrow	80	7680	9236	0	4:80
+63284	Elder rune arrow	arrow	90	8640	9246	0	4:90
+63289	Orikalkum bolts	bolt	60	5760	27	0	4:60
+63294	Necronium bolts	bolt	70	6720	27	0	4:70
+63299	Bane bolts	bolt	80	7680	27	0	4:80
+63304	Elder rune bolts	bolt	90	8640	27	0	4:90

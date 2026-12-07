@@ -1,0 +1,34 @@
+SCRIPT 14975 SWITCHES []
+0 0895 gosub        20967
+1 0511 push         (0, 1)
+2 0647 branch_eq    1
+3 0713 branch       5
+4 025a sload        0
+5 0511 push         (2, '<br><br>Energy available: <col=ffffff>Unlimited</col>')
+6 0267              2
+7 0717 sstore       0
+8 0713 branch       8
+9 025a sload        0
+10 0511 push         (2, '<br><br>Energy available: <col=ffffff>')
+11 0895 gosub        14971
+12 0511 push         (0, 1)
+13 06a4              0
+14 0511 push         (2, '</col>')
+15 0267              4
+16 0717 sstore       0
+17 0030 getvarbit    12147200
+18 0511 push         (0, 0)
+19 00ab              1
+20 0713 branch       8
+21 025a sload        0
+22 0511 push         (2, '<br>Current fixation: <col=ffffff>')
+23 0030 getvarbit    12147200
+24 0895 gosub        14685
+25 0895 gosub        14973
+26 0511 push         (2, '</col>')
+27 0267              4
+28 0717 sstore       0
+29 025a sload        0
+30 0495 return       0
+31 0511 push         (2, '')
+32 0495 return       0

@@ -1,0 +1,50 @@
+SCRIPT 12086 SWITCHES []
+0 035e iload        5
+1 0511 push         (0, 4538)
+2 0540              0
+3 0592 istore       6
+4 035e iload        0
+5 0511 push         (0, 4)
+6 035e iload        1
+7 0691              0
+8 035e iload        5
+9 0511 push         (0, 4536)
+10 0540              0
+11 0742              0
+12 035e iload        0
+13 035e iload        1
+14 035e iload        5
+15 0511 push         (0, 4537)
+16 0540              0
+17 0895 gosub        10674
+18 025a sload        0
+19 035e iload        4
+20 0046              0
+21 0326              0
+22 035e iload        6
+23 051e multiply     0
+24 0592 istore       7
+25 025a sload        0
+26 01f1              0
+27 035e iload        4
+28 035e iload        7
+29 0511 push         (0, 0)
+30 0511 push         (0, 0)
+31 08c3              0
+32 035e iload        2
+33 035e iload        3
+34 0511 push         (0, 0)
+35 0511 push         (0, 0)
+36 0828              0
+37 035e iload        1
+38 0511 push         (0, 1)
+39 001d add          0
+40 0592 istore       1
+41 035e iload        1
+42 035e iload        3
+43 035e iload        7
+44 001d add          0
+45 0495 return       0
+46 0511 push         (0, 0)
+47 0511 push         (0, 0)
+48 0495 return       0

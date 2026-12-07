@@ -1,0 +1,111 @@
+{{Infobox Item
+|version1 = new
+|version2 = used
+|version3 = broken
+|name1 = Grifolic leggings
+|name2 = Grifolic leggings (degraded)
+|name3 = Grifolic leggings (degraded)
+|image1 = [[File:Grifolic leggings.png]]
+|image2 = [[File:Grifolic leggings (degraded).png]]
+|image3 = [[File:Grifolic leggings (degraded) (broken).png]]
+|release = [[28 November]] [[2011]]
+|update = Polypore Dungeon
+|members = Yes
+|quest = No
+|tradeable = No
+|tradeable1 = Yes
+|stacksinbank = No
+|stacksinbank1 = 
+|equipable = Yes
+|disassembly = Yes
+|stackable = No
+|noteable1 = Yes
+|options = Wear, Check, Clean
+|options_equipped = Check	
+|value1 = 40000
+|value2 = 25000
+|value3 = 100
+|destroy = Drop
+|kept = reclaimable
+|ikod = {{GEP|Grifolic leggings}}
+|exchange1 = gemw
+|examine = Leggings encrusted with grifolic flakes.
+|weight = 1.8
+|id1 = 22474
+|id2 = 22476
+|id3 = 22477
+}}
+{{Synced switch
+|version1 = [[File:Grifolic leggings detail.png|left|100px]]
+|version2 = [[File:Grifolic leggings (degraded) detail.png|left|100px]]
+|version3 = [[File:Grifolic leggings (degraded) (broken) detail.png|left|100px]]
+}}
+'''Grifolic leggings''' are degrading mid-level magic leg armour that require 60 [[Defence]] to wear. They are part of the [[grifolic armour]] set. They can be made at level 60 [[Crafting]] by sewing 1,200 [[grifolic flake]]s onto a [[mycelium leggings web]], granting 120 Crafting experience. Creation (and repair) can be [[Assist System|assisted]].
+
+The grifolic leggings degrade over [[Equipment degradation|30,000 charges of combat]], and will revert into a mycelium leggings web when fully degraded. Partially degraded leggings can be repaired using grifolic flakes - 12 per 1% - which also requires 60 Crafting and some thread, granting a scaled amount of Crafting experience. If they fully degrade, they will need to be re-created from the leggings web.
+
+The leggings can be cleaned at any point to return the mycelium leggings web, and half of the remaining charges in grifolic flakes, rounded up - e.g. 80% charged leggings will return {{#expr:ceil(1200*0.8*0.5)}} flakes. Additionally, [[alchemy]] performed on the leggings returns a scaling amount of coins based on the remaining charges.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = {{sc|defence|60}}
+|class = magic
+|slot = legs
+|tier = 60
+|type = tank
+|degrades = 30000
+|armour = 249.0
+|life = 900
+|image = Grifolic armour equipped (male).png
+|altimage = Grifolic armour equipped (female).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = yes
+|ticks = 5
+|skill1 = Crafting
+|skill1lvl = 60
+|skill1boostable = 
+|skill1exp = 120
+|mat1 = Mycelium leggings web
+|mat2 = Grifolic flake
+|mat2qty = 1200
+|mat3 = Thread
+|output1 = Grifolic leggings
+}}
+
+==Usage cost==
+{{Usage Cost Combat Charge
+|charges = 30000
+|method1desc = [[Needle]] and [[thread]]
+|method1item1 = Grifolic flake
+|method1qty1 = 1200
+}}
+
+==Disassembly==
+{{Disassembly
+|level = 60
+|category = magic legs
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=110 Crafting Launches Today! - This Week In RuneScape|date=16 June 2025}}
+** Crafting level of fungal/grifolic/ganodermic visor/leggings/poncho now match their Defence level.
+*** This item's Crafting requirement was lowered from 72 to 60.
+
+* {{UL|type=patch|update=November PostJam Patch Week - This Week In RuneScape|date=25 November 2024}}
+** Given a 900 [[life points]] bonus.
+
+* {{UL|type=ninja|update=Patch Notes (17 December 2013)|date=17 December 2013}}
+** Armours no longer degrades from players taking damage from the desert heat or bugs in dark areas.
+
+* {{UL|type=update|update=Polypore Dungeon|date=28 November 2011}}
+** Added to game.
+}}
+
+{{Magic legs}}
+{{polypore equipment}}
+[[Category:Polypore Dungeon]]

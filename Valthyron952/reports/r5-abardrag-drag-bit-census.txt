@@ -1,0 +1,229 @@
+[22 Sep 2026, 5:53:25 AM] [INFO] Modern read-only cache initiated from <project>\cache
+components=104285 dragSources(depth!=0 || bit23)=211 dragSource+dropTarget=108 dropTargetOnly(bit21)=588
+drag parent depth -> components:
+  depth 1 = 132
+  depth 2 = 31
+  depth 3 = 46
+  depth 4 = 1
+  depth 6 = 1
+bit23 (drag, no parent walk) components: 0
+distinct high patterns (mask & ~0x3ffff):
+  0x40000 x35   depth=1
+  0x80000 x20   depth=2
+  0xc0000 x46   depth=3
+  0x100000 x1   depth=4
+  0x180000 x1   depth=6
+  0x200000 x560   depth=0 bit21
+  0x240000 x96   depth=1 bit21
+  0x280000 x11   depth=2 bit21
+  0x400000 x9   depth=0 bit22
+  0x600000 x28   depth=0 bit21 bit22
+  0x640000 x1   depth=1 bit21 bit22
+  0x1000000 x10   depth=0 bit24
+first drag-source components with a non-zero depth:
+  66:0 mask=0x240000 depth=1 bit21 type=0 ops=- onDrag=[2744, -2147483647, -2147483646, 4325377, -2147483645]
+  69:22 mask=0x240000 depth=1 bit21 type=0 ops=- onDrag=[2749, -2147483647, -2147483646, 4522007, -2147483645]
+  116:47 mask=0xc0402 depth=3 type=5 ops=[ , , , , , , , , , Examine]
+  116:48 mask=0xc0402 depth=3 type=5 ops=[ , , , , , , , , , Examine]
+  116:49 mask=0xc0402 depth=3 type=5 ops=[ , , , , , , , , , Examine]
+  116:50 mask=0xc0402 depth=3 type=5 ops=[ , , , , , , , , , Examine]
+  116:51 mask=0xc0402 depth=3 type=5 ops=[ , , , , , , , , , Examine]
+  116:52 mask=0xc0402 depth=3 type=5 ops=[ , , , , , , , , , Examine]
+  116:53 mask=0xc0402 depth=3 type=5 ops=[ , , , , , , , , , Examine]
+  116:54 mask=0xc0402 depth=3 type=5 ops=[ , , , , , , , , , Examine]
+  116:55 mask=0xc0402 depth=3 type=5 ops=[ , , , , , , , , , Examine]
+  116:56 mask=0xc0402 depth=3 type=5 ops=[ , , , , , , , , , Examine]
+  116:57 mask=0xc0400 depth=3 type=5 ops=[, , , , , , , , , Examine]
+  116:58 mask=0xc0400 depth=3 type=5 ops=[, , , , , , , , , Examine]
+  116:59 mask=0xc0400 depth=3 type=5 ops=[, , , , , , , , , Examine]
+  116:111 mask=0xc0400 depth=3 type=5 ops=[, , , , , , , , , Examine]
+  116:112 mask=0xc0400 depth=3 type=5 ops=[, , , , , , , , , Examine]
+  116:113 mask=0xc0400 depth=3 type=5 ops=[, , , , , , , , , Examine]
+  116:150 mask=0xc0400 depth=3 type=5 ops=[, , , , , , , , , Examine]
+  116:151 mask=0xc0400 depth=3 type=5 ops=[, , , , , , , , , Examine]
+  164:12 mask=0x40000 depth=1 type=0 ops=- onDragComplete=[7583, -2147483645, -2147483642] deadZone=5 deadTime=5 renderBehaviour=0
+  164:13 mask=0x40000 depth=1 type=0 ops=- onDragComplete=[7583, -2147483645, -2147483642] deadZone=5 deadTime=5 renderBehaviour=0
+  164:14 mask=0x40000 depth=1 type=0 ops=- onDragComplete=[7583, -2147483645, -2147483642] deadZone=5 deadTime=5 renderBehaviour=0
+  164:15 mask=0x40000 depth=1 type=0 ops=- onDragComplete=[7583, -2147483645, -2147483642] deadZone=5 deadTime=5 renderBehaviour=0
+  186:8 mask=0xc0000 depth=3 type=0 ops=-
+  334:24 mask=0x40000 depth=1 type=0 ops=-
+  334:36 mask=0x40000 depth=1 type=0 ops=-
+  422:19 mask=0xc0000 depth=3 type=5 ops=- onDrag=[15308] deadZone=0 deadTime=0 renderBehaviour=2
+  422:51 mask=0xc0000 depth=3 type=5 ops=- onDrag=[15308] deadZone=0 deadTime=0 renderBehaviour=2
+  422:53 mask=0xc0000 depth=3 type=5 ops=- onDrag=[15308] deadZone=0 deadTime=0 renderBehaviour=2
+  422:55 mask=0xc0000 depth=3 type=5 ops=- onDrag=[15308] deadZone=0 deadTime=0 renderBehaviour=2
+  422:57 mask=0xc0000 depth=3 type=5 ops=- onDrag=[15308] deadZone=0 deadTime=0 renderBehaviour=2
+  422:62 mask=0xc0000 depth=3 type=5 ops=- onDrag=[15308] deadZone=0 deadTime=0 renderBehaviour=2
+  422:66 mask=0xc0000 depth=3 type=5 ops=- onDrag=[15308] deadZone=0 deadTime=0 renderBehaviour=2
+  422:70 mask=0xc0000 depth=3 type=5 ops=- onDrag=[15308] deadZone=0 deadTime=0 renderBehaviour=2
+  422:74 mask=0xc0000 depth=3 type=5 ops=- onDrag=[15308] deadZone=0 deadTime=0 renderBehaviour=2
+  422:78 mask=0xc0000 depth=3 type=5 ops=- onDrag=[15308] deadZone=0 deadTime=0 renderBehaviour=2
+  422:84 mask=0xc0000 depth=3 type=5 ops=- onDrag=[15308] deadZone=0 deadTime=0 renderBehaviour=2
+  422:88 mask=0xc0000 depth=3 type=5 ops=- onDrag=[15308] deadZone=0 deadTime=0 renderBehaviour=2
+  422:92 mask=0xc0000 depth=3 type=5 ops=- onDrag=[15308] deadZone=0 deadTime=0 renderBehaviour=2
+
+interface 1430 components=271
+  1430:2 mask=0x2 depth=0 type=0 ops=[Select]
+  1430:3 mask=0x2 depth=0 type=0 ops=[Select]
+  1430:4 mask=0x5002 depth=0 type=0 ops=[Target]
+  1430:5 mask=0x6 depth=0 type=0 ops=[Next-Target, Prev-Target]
+  1430:13 mask=0x6 depth=0 type=5 ops=[Regenerate, Cure Poison]
+  1430:18 mask=0x6 depth=0 type=0 ops=[Turn Quick Prayers On, Select Quick Prayers]
+  1430:22 mask=0x2 depth=0 type=0 ops=[Toggle Display]
+  1430:24 mask=0x2 depth=0 type=0 ops=[Restore Points]
+  1430:25 mask=0x40 depth=0 type=0 ops=[, , , , , Restore Points]
+  1430:27 mask=0x400 depth=0 type=0 ops=[, , , , , , , , , Settings]
+  1430:30 mask=0x40 depth=0 type=0 ops=[, , , , , Take BoB]
+  1430:31 mask=0x40 depth=0 type=0 ops=[, , , , , Give BoB]
+  1430:32 mask=0x40 depth=0 type=0 ops=[, , , , , Renew Familiar]
+  1430:33 mask=0x5000 depth=0 type=0 ops=-
+  1430:34 mask=0x40 depth=0 type=0 ops=[, , , , , Interact]
+  1430:37 mask=0x2 depth=0 type=5 ops=[Cast]
+  1430:39 mask=0x2 depth=0 type=0 ops=[Cast]
+  1430:40 mask=0x2 depth=0 type=0 ops=[Take BoB]
+  1430:41 mask=0x2 depth=0 type=0 ops=[Give BoB]
+  1430:42 mask=0x2 depth=0 type=0 ops=[Renew Familiar]
+  1430:43 mask=0x5000 depth=0 type=0 ops=-
+  1430:44 mask=0x2 depth=0 type=0 ops=[Interact]
+  1430:45 mask=0x40 depth=0 type=0 ops=[, , , , , Follower Details]
+  1430:46 mask=0x2 depth=0 type=0 ops=[Follower Details]
+  ...
+interface 1436 components=210
+  1436:3 mask=0x200002 depth=0 bit21 type=5 ops=[Share]
+  1436:5 mask=0x200006 depth=0 bit21 type=5 ops=[Help, Clear-all]
+  1436:7 mask=0x1c0 depth=0 type=0 ops=[, , , , , 16, 17, 18]
+  1436:8 mask=0x7c0 depth=0 type=0 ops=[, , , , , 11, 12, 13, 14, 15]
+  1436:9 mask=0x7c0 depth=0 type=0 ops=[, , , , , 6, 7, 8, 9, 10]
+  1436:10 mask=0x7c0 depth=0 type=0 ops=[, , , , , 1, 2, 3, 4, 5]
+  1436:13 mask=0x2 depth=0 type=5 ops=[Previous]
+  1436:14 mask=0x2 depth=0 type=5 ops=[Next]
+  1436:19 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1436:20 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1436:32 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1436:33 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1436:45 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1436:46 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1436:58 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1436:59 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1436:71 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1436:72 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1436:84 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1436:85 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1436:97 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1436:98 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1436:110 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1436:111 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  ...
+interface 1670 components=199
+  1670:3 mask=0x20001e depth=0 bit21 type=5 ops=[Action Bar Settings, Auto-setup Action Bar, Clear Action Bar, Share Action Bar]
+  1670:5 mask=0x1c0 depth=0 type=0 ops=[, , , , , 16, 17, 18]
+  1670:6 mask=0x7c0 depth=0 type=0 ops=[, , , , , 11, 12, 13, 14, 15]
+  1670:7 mask=0x7c0 depth=0 type=0 ops=[, , , , , 6, 7, 8, 9, 10]
+  1670:8 mask=0x7c0 depth=0 type=0 ops=[, , , , , 1, 2, 3, 4, 5]
+  1670:14 mask=0x2 depth=0 type=5 ops=[Previous]
+  1670:15 mask=0x2 depth=0 type=5 ops=[Next]
+  1670:20 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1670:21 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1670:33 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1670:34 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1670:46 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1670:47 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1670:59 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1670:60 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1670:72 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1670:73 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1670:85 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1670:86 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1670:98 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1670:99 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1670:111 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1670:112 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1670:124 mask=0x200000 depth=0 bit21 type=0 ops=-
+  ...
+interface 1671 components=199
+  1671:3 mask=0x20001e depth=0 bit21 type=5 ops=[Action Bar Settings, Auto-setup Action Bar, Clear Action Bar, Share Action Bar]
+  1671:5 mask=0x1c0 depth=0 type=0 ops=[, , , , , 16, 17, 18]
+  1671:6 mask=0x7c0 depth=0 type=0 ops=[, , , , , 11, 12, 13, 14, 15]
+  1671:7 mask=0x7c0 depth=0 type=0 ops=[, , , , , 6, 7, 8, 9, 10]
+  1671:8 mask=0x7c0 depth=0 type=0 ops=[, , , , , 1, 2, 3, 4, 5]
+  1671:18 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1671:19 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1671:31 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1671:32 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1671:44 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1671:45 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1671:57 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1671:58 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1671:70 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1671:71 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1671:83 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1671:84 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1671:96 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1671:97 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1671:109 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1671:110 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1671:122 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1671:123 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1671:135 mask=0x200000 depth=0 bit21 type=0 ops=-
+  ...
+interface 1672 components=194
+  1672:3 mask=0x20001e depth=0 bit21 type=5 ops=[Action Bar Settings, Auto-setup Action Bar, Clear Action Bar, Share Action Bar]
+  1672:5 mask=0x1c0 depth=0 type=0 ops=[, , , , , 16, 17, 18]
+  1672:6 mask=0x7c0 depth=0 type=0 ops=[, , , , , 11, 12, 13, 14, 15]
+  1672:7 mask=0x7c0 depth=0 type=0 ops=[, , , , , 6, 7, 8, 9, 10]
+  1672:8 mask=0x7c0 depth=0 type=0 ops=[, , , , , 1, 2, 3, 4, 5]
+  1672:15 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1672:16 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1672:28 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1672:29 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1672:41 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1672:42 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1672:54 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1672:55 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1672:67 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1672:68 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1672:80 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1672:81 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1672:93 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1672:94 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1672:106 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1672:107 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1672:119 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1672:120 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1672:132 mask=0x200000 depth=0 bit21 type=0 ops=-
+  ...
+interface 1673 components=194
+  1673:3 mask=0x20001e depth=0 bit21 type=5 ops=[Action Bar Settings, Auto-setup Action Bar, Clear Action Bar, Share Action Bar]
+  1673:5 mask=0x1c0 depth=0 type=0 ops=[, , , , , 16, 17, 18]
+  1673:6 mask=0x7c0 depth=0 type=0 ops=[, , , , , 11, 12, 13, 14, 15]
+  1673:7 mask=0x7c0 depth=0 type=0 ops=[, , , , , 6, 7, 8, 9, 10]
+  1673:8 mask=0x7c0 depth=0 type=0 ops=[, , , , , 1, 2, 3, 4, 5]
+  1673:15 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1673:16 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1673:28 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1673:29 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1673:41 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1673:42 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1673:54 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1673:55 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1673:67 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1673:68 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1673:80 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1673:81 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1673:93 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1673:94 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1673:106 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1673:107 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1673:119 mask=0x200000 depth=0 bit21 type=0 ops=-
+  1673:120 mask=0x200002 depth=0 bit21 type=5 ops=[Use] onDragComplete=[7001, -2147483645, -2147483643, -2147483642]
+  1673:132 mask=0x200000 depth=0 bit21 type=0 ops=-
+  ...
+interface 1449 components=12
+interface 1450 components=12
+interface 1456 components=12
+interface 1459 components=12
+interface 1880 components=12
+interface 1473 components=23
+  1473:14 mask=0x2 depth=0 type=5 ops=[Minimise]
+  1473:15 mask=0x2 depth=0 type=5 ops=[Settings]
+decodeFailures=0 incomplete=0

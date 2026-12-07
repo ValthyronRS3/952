@@ -1,0 +1,32 @@
+# world-7-3: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 3584..4095, y 1536..2047.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 7 rows over 7 distinct ids and 1 regions; 7 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 3845..3882, y 1932..1958.
+# Wiki pages this block draws from, most pins first:
+#   [[Waiko islander]] x6; [[Archaeologist (excavation sites)]] x1
+26916	3880	1958	0	0	Archaeologist	world-7-3
+23096	3845	1942	0	0	Waiko islander	world-7-3
+23103	3849	1938	0	0	Waiko islander	world-7-3
+23082	3855	1939	0	0	Waiko islander	world-7-3
+23102	3858	1942	0	0	Waiko islander	world-7-3
+23111	3873	1934	0	0	Waiko islander	world-7-3
+23110	3882	1932	0	0	Waiko islander	world-7-3

@@ -1,0 +1,94 @@
+// script 17445  args int=1 str=0 callers=967,7004
+0000 iload                        0
+0001 gosub                        17446
+0002 istore                       1
+0003 getvar                       3152384 ; varp 12314
+0004 push                         -1
+0005 branch_eq                    1
+0006 branch                       6
+0007 getvarbit                    15791360 ; varbit 61685
+0008 push                         1
+0009 branch_eq                    1
+0010 branch                       2
+0011 push                         0
+0012 return                       0
+0013 iload                        0
+0014 switch                       0
+0015 branch                       8
+0016 push                         0
+0017 iload                        1
+0018 push                         100
+0019 getvar                       2812416 ; varp 10986
+0020 multiply                     0
+0021 op947_730                    0
+0022 max                          0
+0023 istore                       1
+0024 iload                        0
+0025 push                         2806
+0026 op947_540                    0
+0027 switch                       1
+0028 branch                       59
+0029 iload                        1
+0030 push                         0
+0031 op947_ab                     1
+0032 branch                       11
+0033 getvar                       3238912 ; varp 12652
+0034 push                         1
+0035 branch_eq                    1
+0036 branch                       7
+0037 push                         0
+0038 iload                        1
+0039 push                         450
+0040 op947_730                    0
+0041 max                          0
+0042 istore                       1
+0043 branch                       44
+0044 iload                        1
+0045 push                         0
+0046 op947_ab                     1
+0047 branch                       11
+0048 getvar                       3238400 ; varp 12650
+0049 push                         1
+0050 branch_eq                    1
+0051 branch                       7
+0052 push                         0
+0053 iload                        1
+0054 push                         350
+0055 op947_730                    0
+0056 max                          0
+0057 istore                       1
+0058 branch                       29
+0059 iload                        1
+0060 push                         0
+0061 op947_ab                     1
+0062 branch                       11
+0063 getvar                       3238656 ; varp 12651
+0064 push                         1
+0065 branch_eq                    1
+0066 branch                       7
+0067 push                         0
+0068 iload                        1
+0069 push                         200
+0070 op947_730                    0
+0071 max                          0
+0072 istore                       1
+0073 branch                       14
+0074 iload                        1
+0075 push                         0
+0076 op947_ab                     1
+0077 branch                       10
+0078 getvar                       3238144 ; varp 12649
+0079 push                         1
+0080 branch_eq                    1
+0081 branch                       6
+0082 push                         0
+0083 iload                        1
+0084 push                         100
+0085 op947_730                    0
+0086 max                          0
+0087 istore                       1
+0088 iload                        1
+0089 return                       0
+0090 push                         0
+0091 return                       0
+SWITCHES [{"48297":1},{"4":1}]

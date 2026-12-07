@@ -1,0 +1,48 @@
+# Fourth-pass Woodcutting tree families. RS3 wiki Module:SkillUtils/TreeData plus the tree
+# infobox respawn times; XP is stored x10, chance and ratio in 1/10000 units (wiki formula).
+# family	level	xp10	chance10000	ratio10000	fell256	respawnMinTicks	respawnMaxTicks	logId	nests	option	flags
+tree	1	250	640000	31250	96	59	98	1511	0	Chop down	-
+achey	1	250	640000	31250	256	60	100	2862	0	Chop	approxRespawn,oneLog
+oak	10	375	320000	31250	32	22	22	1521	1	Chop down	-
+willow	20	675	160000	31250	32	22	22	1519	1	Chop down	-
+teak	30	850	150000	31250	32	22	22	6333	1	Chop down	-
+creeping_ivy	35	1625	70000	18500	32	55	55	-1	1	Chop	-
+maple	40	1000	125000	31250	32	22	22	1517	1	Chop down	-
+hollow	45	825	120000	31250	32	22	22	-1	1	Chop down	bark,approxRespawn
+acadia	50	800	160000	31250	32	22	22	40285	1	Cut down	-
+arctic_pine	54	1450	80000	31250	32	22	22	10810	1	Chop down	-
+eucalyptus	58	1650	70000	31250	32	22	22	12581	1	Chop down	-
+mahogany	60	1250	95000	31250	32	22	22	6332	1	Chop down	-
+choking_ivy	68	3325	70000	18500	32	64	64	-1	1	Chop	-
+yew	70	1875	60000	31250	32	25	25	1515	1	Chop down	-
+magic	80	3650	30000	31250	32	22	22	1513	1	Chop down	-
+elder	90	4250	25000	31250	0	0	0	29556	1	Chop down	elder
+bamboo	90	2025	90000	15000	8	22	22	37770	0	Chop down	approxRespawn
+eternal_magic	100	6350	32000	31250	0	199	199	58250	1	Chop down	timed
+
+# RS3 Wiki Crystal tree37179106 / shard36609040: current350XP,7% base chance.
+crystal	94	3500	70000	18500	0	65	65	-1	0	Chop	crystal
+# SKILLS15: Jungle Tree ("equivalent to the normal tree", Woodcutting Mechanics notes; option Chop-down; respawn APPROX).
+jungle_tree	1	250	640000	31250	96	59	98	1511	0	Chop-down	approxRespawn,noArmyAxe
+# SKILLS15: Fenmoor (Havenhythe Part II, 28 Sep 2026). Chima moss (scenery) 62 / xp 86 / 38.4 s, Chimera tree 72 / xp 195 /
+# 13.2 s (seven log types, each Common), Fenn ivy 103 / xp 410 / 38.4 s. Chance/ratio/fell are not published: APPROX
+# (ivy curve 7 / 1.85 for the moss and Fenn ivy, the yew curve 6 / 3.125 for the chimera tree, fell 32/256).
+chima_moss	62	860	70000	18500	32	64	64	63892	0	Chop	approxChance,approxFell,nobox,fenmoor
+chimera	72	1950	60000	31250	32	22	22	1511	1	Chop down	chimera,approxChance,approxFell,fenmoor
+fenn_ivy	103	4100	70000	18500	32	64	64	-1	1	Chop	approxChance,approxFell,fenmoor
+# SKILLS15: Blisterwood Tree (Darkmeyer, The Branches of Darkmeyer): 76 / 265 XP / chance 4 / fell 64 (Module:SkillUtils/TreeData),
+# respawn "time = 21 seconds" (Blisterwood Tree); "Bird nests are not dropped". Repair is the per-player multiloc form 61324.
+blisterwood	76	2650	40000	31250	64	35	35	21600	0	Chop	blisterwood
+# SKILLS15: bloodwood (Bloodwood tree: 85 / 320 XP / chance 12 / "each log gained having a 25% chance to fell the tree"); per-player
+# multilocs with a six-hour regrowth (Native950WoodcuttingSkills15Bloodwood), so no shared respawn; logs crumble, not a wood box item.
+bloodwood	85	3200	120000	31250	64	0	0	24121	0	Chop down	bloodwood,multilocOnly,nobox
+# SKILLS15: overgrown idols (Overgrown idol / Light, Medium, Dense jungle vines: 81, 315 XP, idol chance 4 "back calculated"
+# in TreeData; vine chance not published -> APPROX the idol's). Hardness 5/10/15/25 successful cuts (flag vineN); removal and
+# regrowth are the group's (Native950WoodcuttingSkills15Idols), so no fell roll. "chopping vines may drop a bird's nest".
+idol_light	81	3150	40000	31250	0	0	0	-1	1	Chop down	idol,vine5,approxChance
+idol_medium	81	3150	40000	31250	0	0	0	-1	1	Chop down	idol,vine10,approxChance
+idol_dense	81	3150	40000	31250	0	0	0	-1	1	Chop down	idol,vine15,approxChance
+overgrown_idol	81	3150	40000	31250	0	0	0	-1	1	Chop down	idol,idolCentre,vine25
+# SKILLS15: Branching crystal (Tarddiad, The Light Within): 80 / 160 XP / chance 7 / ratio 3.125 (TreeData), "Crystal fragment
+# |quantity=1-2". TreeData fell=-1 and no respawn time: APPROX fell 32/256 and 22 ticks; the stump form 98536 exists.
+branching_crystal	80	1600	70000	31250	32	22	22	35442	0	Chop	fragments,nobox,approxFell,approxRespawn

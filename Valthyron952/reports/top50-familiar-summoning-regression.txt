@@ -1,0 +1,22 @@
+[19 Sep 2026, 8:05:31 AM] [INFO] Modern read-only cache initiated from <project>\cache
+[19 Sep 2026, 8:05:31 AM] [INFO] ServiceProvider active and waiting for requests.
+[19 Sep 2026, 8:05:31 AM] [INFO] ServiceProvider => native 947 tick wheel installed; legacy WorldThread and pools are not started.
+[Valthyron952] Toolbelt default tools are unverified without the legacy enum chain (13730 -> 6979/6980 -> 2433); starting every belt on this cache empty
+PASS: enum 6932 yields 92 pouch and 91 scroll records; 8 records refused on purpose
+PASS: 59 small obelisks and both Infuse pouch obelisks are recognised and restore points in reach
+PASS: every new pouch and scroll record makes its exact output, gates on level, and refuses a missing charm or currency
+PASS: 91 familiars summon from the current index, charging one pouch and their exact point cost and experience
+PASS: a familiar drains its summoning level in points over its whole life and survives an empty bar
+PASS: beasts of burden carry their parameter-379 capacity, refuse essence, survive a version5 save and drop on dismissal
+PASS: scroll costs come from parameter 396, points cap at 60 and recharge 15 per 50 ticks, and renewal accepts a pouch
+[Valthyron952] Per-item NIS variables are not forwarded to 947 containers (parameter records disabled)
+PASS: Stony Shell, Volcanic Strength, Abyssal Stealth, Egg Spawn and Essence Shipment resolve; every other scroll refuses untouched
+PASS: 535 pinned monsters roll each charm colour independently; unlisted monsters never do
+PASS: spirit shards cost their cache value and a swap pays parameter 457 behind its own level gate
+[Valthyron952] Write of sendSkillLevel failed after being counted as sent: java.nio.channels.ClosedChannelException
+[Valthyron952] Write of sendConfigByFile failed after being counted as sent: java.nio.channels.ClosedChannelException
+[Valthyron952] Write of sendGameMessage failed after being counted as sent: java.nio.channels.ClosedChannelException
+[Valthyron952] Write of sendUpdateItems failed after being counted as sent: java.nio.channels.ClosedChannelException
+[Valthyron952] Write of sendConfig failed after being counted as sent: java.nio.channels.ClosedChannelException
+PASS Summoning fourth pass: 7579 actual-cache checks, 160 original engine ticks, 1273 decoded native frames.
+LIMIT: the Follower-details panel, familiar combat and scroll storage are not bound in this cache; see reports/summoning.md.

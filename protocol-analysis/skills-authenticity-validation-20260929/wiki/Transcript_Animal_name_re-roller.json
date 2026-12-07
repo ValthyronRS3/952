@@ -1,0 +1,12 @@
+{
+  "source": "https://runescape.wiki/w/Transcript%3AAnimal_name_re-roller",
+  "fetchedAt": "2026-09-30T11:34:54.909Z",
+  "parse": {
+    "title": "Transcript:Animal name re-roller",
+    "pageid": 681441,
+    "revid": 36898341,
+    "wikitext": {
+      "*": "{{Dialogue|item}}\n\n==Using on an animal==\n* {{tselect|Are you sure?}}\n** {{topt|Yes, pick a different name.}}\n*** {{RSFont|colour=white|The animal is now called '[Name]'!}}\n*** {{tact|popup}}\n**** {{popup|The animal is now called<br>'[Name]'!}}\n*** {{tcond|If the player is carrying more name re-rollers:}}\n**** {{tselect|Are you happy with [Name]?}}\n***** {{topt|Yes}}\n****** {{tact|end}}\n***** {{topt|No (re-roll)}}\n****** {{tact|initial}}\n** {{topt|No, leave their name as is.}}\n*** {{tact|end}}"
+    }
+  }
+}

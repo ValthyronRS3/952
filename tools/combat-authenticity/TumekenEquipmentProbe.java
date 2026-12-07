@@ -1,0 +1,3 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.ItemDefinitions;import java.nio.file.Paths;import java.util.*;
+public final class TumekenEquipmentProbe{public static void main(String[]args)throws Exception{Cache.initFlatReadOnly(Paths.get(args[0]));for(int id=59336;id<=59349;id++){ItemDefinitions d=Native950CacheItems.definition(id);System.out.println("ITEM "+id+" "+d.name+" slot="+d.equipSlot+" noted="+d.isNoted()+" options="+Arrays.toString(d.inventoryOptions)+" params="+(d.clientScriptData==null?null:new TreeMap<Integer,Object>(d.clientScriptData)));}System.exit(0);}}

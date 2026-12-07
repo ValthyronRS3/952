@@ -1,0 +1,46 @@
+# world-6-14: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 3072..3583, y 7168..7679.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 21 rows over 1 distinct ids and 1 regions; 0 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 3268..3318, y 7557..7601.
+# Wiki pages this block draws from, most pins first:
+#   [[Profane Scabarite]] x21
+31433	3268	7570	0	5	Profane Scabarite	world-6-14
+31433	3268	7596	0	5	Profane Scabarite	world-6-14
+31433	3271	7589	0	5	Profane Scabarite	world-6-14
+31433	3271	7593	0	5	Profane Scabarite	world-6-14
+31433	3273	7571	0	5	Profane Scabarite	world-6-14
+31433	3273	7577	0	5	Profane Scabarite	world-6-14
+31433	3273	7590	0	5	Profane Scabarite	world-6-14
+31433	3277	7571	0	5	Profane Scabarite	world-6-14
+31433	3277	7575	0	5	Profane Scabarite	world-6-14
+31433	3285	7557	0	5	Profane Scabarite	world-6-14
+31433	3286	7560	0	5	Profane Scabarite	world-6-14
+31433	3289	7559	0	5	Profane Scabarite	world-6-14
+31433	3292	7558	0	5	Profane Scabarite	world-6-14
+31433	3296	7586	0	5	Profane Scabarite	world-6-14
+31433	3300	7580	0	5	Profane Scabarite	world-6-14
+31433	3302	7584	0	5	Profane Scabarite	world-6-14
+31433	3303	7579	0	5	Profane Scabarite	world-6-14
+31433	3304	7584	0	5	Profane Scabarite	world-6-14
+31433	3312	7596	0	5	Profane Scabarite	world-6-14
+31433	3313	7601	0	5	Profane Scabarite	world-6-14
+31433	3318	7598	0	5	Profane Scabarite	world-6-14

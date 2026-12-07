@@ -1,0 +1,39 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 2 of 18 rows are blocked.
+#
+# 18 source rows -> 18 placed rows over 18 distinct ids (0 duplicate id+tile, 0 refused).
+1361	2616	3899	0	0	Arnor	etceteria
+1366	2603	3858	0	0	Ashild	etceteria
+# NPCSPAWNS2 rellekka-miscellania: banker re-id 44 -> 1360 ([[Banker (Etceteria)]] id 1360; Bank is option-driven).
+1360	2620	3895	0	0	Banker	etceteria
+3916	2594	3891	0	0	Carpenter Kjallak	etceteria
+# NPCSPAWNS3 fixes: fishmonger re-id 1315 -> 1369 ([[Fishmonger]] version Etceteria, id1 = 1369; 1315 is [[Fishmonger (Rellekka)]]).
+# 1369 is routed to Etceteria Fish (2041); 1315 now opens Fremennik Fishmonger (2196).
+1369	2605	3876	0	0	Fishmonger	etceteria
+3917	2582	3864	0	0	Farmer Fromund	etceteria
+2337	2591	3865	0	0	Rhazien	etceteria
+4561	2616	3859	0	0	Yulf Squecks	etceteria
+1397	2576	3851	0	0	Fisherman Frodi	etceteria
+1370	2602	3876	0	0	Greengrocer	etceteria
+1362	2604	3881	0	0	Haming	etceteria
+1364	2614	3883	0	0	Helga	etceteria
+# NPCSPAWNS2 rellekka-miscellania: [[Guard (Etceteria)]] id 3942, map 2620,3865 (dungeon entrance, Talk-to only).
+3942	2620	3865	0	0	Guard	etceteria
+1365	2603	3871	0	0	Matilda	etceteria
+1363	2594	3886	0	0	Moldof	etceteria
+9088	2612	3877	1	0	Queen Sigrid	etceteria
+1368	2603	3877	0	5	Skraeling	etceteria
+1367	2605	3877	0	5	Skraeling	etceteria
+7557	2589	3863	0	0	Tool leprechaun	etceteria

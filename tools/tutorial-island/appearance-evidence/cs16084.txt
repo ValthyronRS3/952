@@ -1,0 +1,479 @@
+0000 0511 push         (0, 1)
+0001 0592 istore       1
+0002 0511 push         (0, -1)
+0003 0592 istore       2
+0004 0511 push         (0, -1)
+0005 0592 istore       3
+0006 0511 push         (2, '')
+0007 0717 sstore       0
+0008 0511 push         (0, -1)
+0009 0592 istore       4
+0010 035e iload        0
+0011 051a switch       0
+0012 0713 branch       455
+0013 0511 push         (2, 'This boss is located in the Wilderness.')
+0014 0717 sstore       0
+0015 0511 push         (0, 18714)
+0016 0592 istore       3
+0017 0511 push         (0, 1)
+0018 0592 istore       1
+0019 0713 branch       448
+0020 0511 push         (0, 85)
+0021 0592 istore       4
+0022 035e iload        4
+0023 0895 gosub        2103
+0024 0717 sstore       0
+0025 0511 push         (2, "Defeat Dad ('")
+0026 025a sload        0
+0027 0511 push         (2, "' quest) to access Trollheim.")
+0028 0267              3
+0029 0717 sstore       0
+0030 035e iload        4
+0031 0895 gosub        2107
+0032 0592 istore       3
+0033 01ca getvar       600832
+0034 0511 push         (0, 20)
+0035 03f2              1
+0036 0713 branch       2
+0037 0511 push         (0, 0)
+0038 0592 istore       1
+0039 0713 branch       428
+0040 0511 push         (0, 60)
+0041 0511 push         (0, 10)
+0042 02b5              0
+0043 0511 push         (2, ' Strength or ')
+0044 0511 push         (0, 60)
+0045 0511 push         (0, 10)
+0046 02b5              0
+0047 0511 push         (2, ' Agility to push the boulder.')
+0048 0267              4
+0049 0717 sstore       0
+0050 0895 gosub        6431
+0051 0511 push         (0, 1)
+0052 0647 branch_eq    1
+0053 0713 branch       5
+0054 0511 push         (0, 28493)
+0055 0511 push         (0, 2802)
+0056 0540              0
+0057 0592 istore       3
+0058 0713 branch       4
+0059 0511 push         (0, 28493)
+0060 0511 push         (0, 8120)
+0061 0540              0
+0062 0592 istore       3
+0063 0511 push         (0, 2)
+0064 0014              0
+0065 0511 push         (0, 60)
+0066 03f2              1
+0067 0713 branch       7
+0068 0511 push         (0, 16)
+0069 0014              0
+0070 0511 push         (0, 60)
+0071 03f2              1
+0072 0713 branch       2
+0073 0511 push         (0, 0)
+0074 0592 istore       1
+0075 0713 branch       392
+0076 0511 push         (2, "Obtain the dying knight's notes at the God Wars dungeon entrance.")
+0077 0717 sstore       0
+0078 0511 push         (0, 11734)
+0079 0592 istore       2
+0080 0030 getvarbit    3880448
+0081 0511 push         (0, 0)
+0082 0647 branch_eq    1
+0083 0713 branch       2
+0084 0511 push         (0, 0)
+0085 0592 istore       1
+0086 0713 branch       381
+0087 0511 push         (2, 'You must first travel to Anachronia, via the boat at the dig site east of Varrock.')
+0088 0717 sstore       0
+0089 0511 push         (0, 10371)
+0090 0592 istore       3
+0091 0030 getvarbit    11384064
+0092 0511 push         (0, 50)
+0093 0412 branch_ne    1
+0094 0713 branch       2
+0095 0511 push         (0, 0)
+0096 0592 istore       1
+0097 0713 branch       370
+0098 0511 push         (0, 512)
+0099 0592 istore       4
+0100 035e iload        4
+0101 0895 gosub        2103
+0102 0717 sstore       0
+0103 0511 push         (2, 'You must have completed the ')
+0104 025a sload        0
+0105 0511 push         (2, ' quest in order to access Osseous.')
+0106 0267              3
+0107 0717 sstore       0
+0108 035e iload        4
+0109 0895 gosub        2107
+0110 0592 istore       3
+0111 0713 branch       356
+0112 0511 push         (2, "You must own a frozen key which has charges remaining, or sacrifice one ('")
+0113 0511 push         (0, 1364)
+0114 0348              0
+0115 0511 push         (2, "' achievement).")
+0116 0267              3
+0117 0717 sstore       0
+0118 0511 push         (0, 20120)
+0119 0592 istore       2
+0120 035e iload        2
+0121 0895 gosub        259
+0122 0511 push         (0, 0)
+0123 0647 branch_eq    1
+0124 0713 branch       6
+0125 0030 getvarbit    12349184
+0126 0511 push         (0, 0)
+0127 0647 branch_eq    1
+0128 0713 branch       2
+0129 0511 push         (0, 0)
+0130 0592 istore       1
+0131 0713 branch       336
+0132 0511 push         (2, 'You need a Barrows totem.')
+0133 0717 sstore       0
+0134 0511 push         (0, 30004)
+0135 0592 istore       2
+0136 035e iload        2
+0137 0895 gosub        259
+0138 0511 push         (0, 0)
+0139 0647 branch_eq    1
+0140 0713 branch       2
+0141 0511 push         (0, -1)
+0142 0592 istore       1
+0143 0713 branch       324
+0144 0511 push         (2, 'You need an Ascension Keystone to enter an Ascension Laboratory.')
+0145 0717 sstore       0
+0146 0511 push         (0, 28445)
+0147 0592 istore       2
+0148 0511 push         (0, 28445)
+0149 0895 gosub        259
+0150 0511 push         (0, 0)
+0151 00ab              1
+0152 0713 branch       3
+0153 0511 push         (0, 1)
+0154 0592 istore       1
+0155 0713 branch       2
+0156 0511 push         (0, -1)
+0157 0592 istore       1
+0158 0713 branch       309
+0159 0511 push         (2, 'You must have previously sacrificed a fire cape.')
+0160 0717 sstore       0
+0161 0511 push         (0, 6570)
+0162 0592 istore       2
+0163 0030 getvarbit    1000960
+0164 0511 push         (0, 0)
+0165 0647 branch_eq    1
+0166 0713 branch       2
+0167 0511 push         (0, 0)
+0168 0592 istore       1
+0169 0713 branch       298
+0170 0511 push         (2, 'You must have found all parts and assembled the Ancient Sigil.')
+0171 0717 sstore       0
+0172 0511 push         (0, 37614)
+0173 0592 istore       2
+0174 0030 getvarbit    8347648
+0175 0511 push         (0, 0)
+0176 0647 branch_eq    1
+0177 0713 branch       2
+0178 0511 push         (0, 0)
+0179 0592 istore       1
+0180 0713 branch       287
+0181 0511 push         (2, 'You need a Key to the Crossing.')
+0182 0717 sstore       0
+0183 0511 push         (0, 40310)
+0184 0592 istore       2
+0185 035e iload        2
+0186 0895 gosub        259
+0187 0511 push         (0, 0)
+0188 0647 branch_eq    1
+0189 0713 branch       2
+0190 0511 push         (0, -1)
+0191 0592 istore       1
+0192 0713 branch       275
+0193 0511 push         (0, 276)
+0194 0592 istore       4
+0195 035e iload        4
+0196 0895 gosub        2103
+0197 0717 sstore       0
+0198 0511 push         (2, "This boss is located in Morytania, accessed during the '")
+0199 025a sload        0
+0200 0511 push         (2, "' quest.")
+0201 0267              3
+0202 0717 sstore       0
+0203 0511 push         (0, 37209)
+0204 0895 gosub        13286
+0205 0592 istore       3
+0206 0030 getvarbit    2473728
+0207 0511 push         (0, 0)
+0208 0647 branch_eq    1
+0209 0713 branch       2
+0210 0511 push         (0, -1)
+0211 0592 istore       1
+0212 0713 branch       255
+0213 0511 push         (0, 194)
+0214 0592 istore       4
+0215 035e iload        4
+0216 0895 gosub        2103
+0217 0717 sstore       0
+0218 0511 push         (2, "Optional quest: '")
+0219 025a sload        0
+0220 0511 push         (2, "' to face Akrisae.")
+0221 0267              3
+0222 0717 sstore       0
+0223 035e iload        4
+0224 0895 gosub        2107
+0225 0592 istore       3
+0226 035e iload        4
+0227 0895 gosub        2156
+0228 0511 push         (0, 0)
+0229 0647 branch_eq    1
+0230 0713 branch       2
+0231 0511 push         (0, -1)
+0232 0592 istore       1
+0233 0713 branch       234
+0234 0511 push         (0, 384)
+0235 0592 istore       4
+0236 035e iload        4
+0237 0895 gosub        2103
+0238 0717 sstore       0
+0239 0511 push         (2, "Optional quest: '")
+0240 025a sload        0
+0241 0511 push         (2, "' to face Linza.")
+0242 0267              3
+0243 0717 sstore       0
+0244 035e iload        4
+0245 0895 gosub        2107
+0246 0592 istore       3
+0247 035e iload        4
+0248 0895 gosub        2156
+0249 0511 push         (0, 0)
+0250 0647 branch_eq    1
+0251 0713 branch       2
+0252 0511 push         (0, -1)
+0253 0592 istore       1
+0254 0713 branch       213
+0255 0511 push         (0, 352)
+0256 0592 istore       4
+0257 035e iload        4
+0258 0895 gosub        2103
+0259 0717 sstore       0
+0260 0511 push         (2, "Optional quest: '")
+0261 025a sload        0
+0262 0511 push         (2, "' to reduce incoming damage from the Queen Black Dragon.")
+0263 0267              3
+0264 0717 sstore       0
+0265 035e iload        4
+0266 0895 gosub        2107
+0267 0592 istore       3
+0268 035e iload        4
+0269 0895 gosub        2156
+0270 0511 push         (0, 0)
+0271 0647 branch_eq    1
+0272 0713 branch       2
+0273 0511 push         (0, -1)
+0274 0592 istore       1
+0275 0713 branch       192
+0276 0511 push         (0, 287)
+0277 0592 istore       4
+0278 035e iload        4
+0279 0895 gosub        2103
+0280 0717 sstore       0
+0281 0511 push         (2, "Partial completion of the quest '")
+0282 025a sload        0
+0283 0511 push         (2, "' and 88 Slayer to access the Sophanem Slayer dungeon.")
+0284 0267              3
+0285 0717 sstore       0
+0286 035e iload        4
+0287 0895 gosub        2107
+0288 0592 istore       3
+0289 0030 getvarbit    2812672
+0290 0511 push         (0, 15)
+0291 03f2              5
+0292 0511 push         (0, 18)
+0293 0014              0
+0294 0511 push         (0, 88)
+0295 03f2              1
+0296 0713 branch       2
+0297 0511 push         (0, 0)
+0298 0592 istore       1
+0299 0713 branch       168
+0300 0511 push         (0, 521)
+0301 0592 istore       4
+0302 035e iload        4
+0303 0895 gosub        2103
+0304 0717 sstore       0
+0305 0511 push         (2, "You must complete the quest: '")
+0306 025a sload        0
+0307 0511 push         (2, "'.")
+0308 0267              3
+0309 0717 sstore       0
+0310 035e iload        4
+0311 0895 gosub        2107
+0312 0592 istore       3
+0313 035e iload        4
+0314 0895 gosub        2156
+0315 0511 push         (0, 0)
+0316 0647 branch_eq    1
+0317 0713 branch       6
+0318 0895 gosub        20163
+0319 0511 push         (0, 0)
+0320 0647 branch_eq    1
+0321 0713 branch       2
+0322 0511 push         (0, 0)
+0323 0592 istore       1
+0324 0713 branch       143
+0325 0511 push         (0, 514)
+0326 0592 istore       4
+0327 035e iload        4
+0328 0895 gosub        2103
+0329 0717 sstore       0
+0330 0511 push         (2, "You must complete the quest: '")
+0331 025a sload        0
+0332 0511 push         (2, "'.")
+0333 0267              3
+0334 0717 sstore       0
+0335 035e iload        4
+0336 0895 gosub        2107
+0337 0592 istore       3
+0338 035e iload        4
+0339 0895 gosub        2156
+0340 0511 push         (0, 0)
+0341 0647 branch_eq    1
+0342 0713 branch       6
+0343 0895 gosub        20164
+0344 0511 push         (0, 0)
+0345 0647 branch_eq    1
+0346 0713 branch       2
+0347 0511 push         (0, 0)
+0348 0592 istore       1
+0349 0713 branch       118
+0350 0511 push         (0, 507)
+0351 0592 istore       4
+0352 035e iload        4
+0353 0895 gosub        2103
+0354 0717 sstore       0
+0355 0511 push         (2, "You must complete the quest: '")
+0356 025a sload        0
+0357 0511 push         (2, "'.")
+0358 0267              3
+0359 0717 sstore       0
+0360 035e iload        4
+0361 0895 gosub        2107
+0362 0592 istore       3
+0363 035e iload        4
+0364 0895 gosub        2156
+0365 0511 push         (0, 0)
+0366 0647 branch_eq    1
+0367 0713 branch       6
+0368 0895 gosub        20165
+0369 0511 push         (0, 0)
+0370 0647 branch_eq    1
+0371 0713 branch       2
+0372 0511 push         (0, 0)
+0373 0592 istore       1
+0374 0713 branch       93
+0375 0511 push         (0, 496)
+0376 0592 istore       4
+0377 035e iload        4
+0378 0895 gosub        2103
+0379 0717 sstore       0
+0380 0511 push         (2, "You must complete the quest: '")
+0381 025a sload        0
+0382 0511 push         (2, "'.")
+0383 0267              3
+0384 0717 sstore       0
+0385 035e iload        4
+0386 0895 gosub        2107
+0387 0592 istore       3
+0388 035e iload        4
+0389 0895 gosub        2156
+0390 0511 push         (0, 0)
+0391 0647 branch_eq    1
+0392 0713 branch       7
+0393 0511 push         (0, 13)
+0394 0895 gosub        1858
+0395 0511 push         (0, 0)
+0396 0647 branch_eq    1
+0397 0713 branch       2
+0398 0511 push         (0, 0)
+0399 0592 istore       1
+0400 0713 branch       67
+0401 0511 push         (0, 499)
+0402 0592 istore       4
+0403 035e iload        4
+0404 0895 gosub        2103
+0405 0717 sstore       0
+0406 0511 push         (2, "You must complete the quest: '")
+0407 025a sload        0
+0408 0511 push         (2, "'.")
+0409 0267              3
+0410 0717 sstore       0
+0411 035e iload        4
+0412 0895 gosub        2107
+0413 0592 istore       3
+0414 035e iload        4
+0415 0895 gosub        2156
+0416 0511 push         (0, 0)
+0417 0647 branch_eq    1
+0418 0713 branch       7
+0419 0511 push         (0, 14)
+0420 0895 gosub        1858
+0421 0511 push         (0, 0)
+0422 0647 branch_eq    1
+0423 0713 branch       2
+0424 0511 push         (0, 0)
+0425 0592 istore       1
+0426 0713 branch       41
+0427 0511 push         (0, 526)
+0428 0592 istore       4
+0429 035e iload        4
+0430 0895 gosub        2103
+0431 0717 sstore       0
+0432 0511 push         (2, "You must complete the quest: '")
+0433 025a sload        0
+0434 0511 push         (2, "'.")
+0435 0267              3
+0436 0717 sstore       0
+0437 035e iload        4
+0438 0895 gosub        2107
+0439 0592 istore       3
+0440 035e iload        4
+0441 0895 gosub        2156
+0442 0511 push         (0, 0)
+0443 0647 branch_eq    1
+0444 0713 branch       2
+0445 0511 push         (0, 0)
+0446 0592 istore       1
+0447 0713 branch       20
+0448 0511 push         (0, 527)
+0449 0592 istore       4
+0450 035e iload        4
+0451 0895 gosub        2103
+0452 0717 sstore       0
+0453 0511 push         (2, "You must complete the quest: '")
+0454 025a sload        0
+0455 0511 push         (2, "'.")
+0456 0267              3
+0457 0717 sstore       0
+0458 035e iload        4
+0459 0895 gosub        2107
+0460 0592 istore       3
+0461 035e iload        4
+0462 0895 gosub        2156
+0463 0511 push         (0, 0)
+0464 0647 branch_eq    1
+0465 0713 branch       2
+0466 0511 push         (0, 0)
+0467 0592 istore       1
+0468 035e iload        1
+0469 035e iload        2
+0470 035e iload        3
+0471 025a sload        0
+0472 0495 return       0
+0473 0511 push         (0, 0)
+0474 0511 push         (0, -1)
+0475 0511 push         (0, -1)
+0476 0511 push         (2, '')
+0477 0495 return       0
+SWITCHES [{1: 1, 2: 8, 3: 28, 4: 64, 5: 75, 17: 86, 6: 100, 7: 120, 8: 132, 9: 147, 10: 158, 11: 169, 12: 181, 13: 201, 14: 222, 15: 243, 16: 264, 18: 288, 19: 313, 20: 338, 21: 363, 22: 389, 23: 415, 24: 436}]

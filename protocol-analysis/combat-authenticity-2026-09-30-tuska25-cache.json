@@ -1,0 +1,201 @@
+{
+  "rows": {
+    "29": 31649
+  },
+  "struct": {
+    "2793": 29,
+    "2794": "Tuska's Wrath",
+    "2806": 6,
+    "2807": 50,
+    "2795": "Invoke the wrath of Tuska on the target.",
+    "2802": 8861,
+    "8120": 3124,
+    "4030": 12386,
+    "2809": 1,
+    "2796": 25,
+    "2799": 1,
+    "2800": 90,
+    "2915": 10070,
+    "5112": 10071,
+    "2880": 5,
+    "2819": 1,
+    "6608": 15000,
+    "5542": 5,
+    "8170": 1,
+    "4650": "Unlocked by reading an ability codex dropped from either airut or beastmaster's hounds, or purchased directly from the Armoursmith on Mazcab."
+  },
+  "scripts": {
+    "15411": [
+      {
+        "struct": 31649,
+        "switch": 21,
+        "start": 282,
+        "instructions": [
+          "0030 getvarbit    7210496",
+          "0495 return       0",
+          "0713 branch       349",
+          "0030 getvarbit    7358208",
+          "0495 return       0",
+          "0713 branch       346",
+          "0030 getvarbit    7357952",
+          "0495 return       0",
+          "0713 branch       343",
+          "0030 getvarbit    7359232",
+          "0495 return       0",
+          "0713 branch       340",
+          "0030 getvarbit    7359232",
+          "0495 return       0"
+        ]
+      }
+    ],
+    "4252": [
+      {
+        "struct": 48291,
+        "switch": 7,
+        "start": 1017,
+        "instructions": [
+          "035e iload        2",
+          "0195 setvar       2895104",
+          "0713 branch       253",
+          "035e iload        2",
+          "0195 setvar       35703808",
+          "0713 branch       250",
+          "035e iload        2",
+          "0195 setvar       35420928",
+          "0713 branch       247",
+          "035e iload        2",
+          "0195 setvar       35433728",
+          "0713 branch       244",
+          "035e iload        2",
+          "0195 setvar       35433984"
+        ]
+      }
+    ],
+    "11073": [
+      {
+        "struct": 48291,
+        "switch": 1,
+        "start": 1127,
+        "instructions": [
+          "01ca getvar       2895104",
+          "0495 return       0",
+          "0713 branch       239",
+          "01ca getvar       35703808",
+          "0495 return       0",
+          "0713 branch       236",
+          "01ca getvar       35420928",
+          "0495 return       0",
+          "0713 branch       233",
+          "01ca getvar       35433728",
+          "0495 return       0",
+          "0713 branch       230",
+          "01ca getvar       35433984",
+          "0495 return       0"
+        ]
+      }
+    ],
+    "6570": [
+      {
+        "struct": 31649,
+        "switch": 28,
+        "start": 1296,
+        "instructions": [
+          "035e iload        3",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       2",
+          "0389              0",
+          "0195 setvar       35544064",
+          "035e iload        4",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       8",
+          "035e iload        2",
+          "035e iload        1",
+          "0730              0",
+          "0511 push         (0, 30)"
+        ]
+      }
+    ]
+  },
+  "named_statuses": {
+    "33063": {
+      "2794": "Warpriest of Tuska",
+      "2795": "1% chance to deal critical damage to the target. +1% chance per piece equipped.",
+      "3825": 1,
+      "3830": 1,
+      "5818": 3,
+      "3205": 34872,
+      "3206": 34873,
+      "3207": 34874,
+      "3210": 34866,
+      "3211": 34867,
+      "3212": 34868,
+      "3215": 34869,
+      "3216": 34870,
+      "3217": 34871,
+      "3220": 34860,
+      "3221": 34861,
+      "3222": 34862,
+      "3225": 34863,
+      "3226": 34864,
+      "3227": 34865,
+      "5559": 34875,
+      "5560": 34876,
+      "5561": 34877,
+      "9474": 6,
+      "9473": 1
+    },
+    "48291": {
+      "2794": "The empowered effect of Tuska's Wrath is on cooldown.",
+      "2802": 8861,
+      "8109": 1,
+      "8114": 1,
+      "8115": 50,
+      "8112": 1
+    },
+    "31649": {
+      "2793": 29,
+      "2794": "Tuska's Wrath",
+      "2806": 6,
+      "2807": 50,
+      "2795": "Invoke the wrath of Tuska on the target.",
+      "2802": 8861,
+      "8120": 3124,
+      "4030": 12386,
+      "2809": 1,
+      "2796": 25,
+      "2799": 1,
+      "2800": 90,
+      "2915": 10070,
+      "5112": 10071,
+      "2880": 5,
+      "2819": 1,
+      "6608": 15000,
+      "5542": 5,
+      "8170": 1,
+      "4650": "Unlocked by reading an ability codex dropped from either airut or beastmaster's hounds, or purchased directly from the Armoursmith on Mazcab."
+    }
+  },
+  "enum": {
+    "id": 10070,
+    "entries": {
+      "14933": 18356,
+      "14930": 18357,
+      "14937": 18379,
+      "14931": 18381,
+      "14939": 18382,
+      "14940": 18382,
+      "14932": 18356
+    }
+  },
+  "additional_enum": {
+    "id": 10071,
+    "entries": {
+      "0": 5520,
+      "1": 5522,
+      "2": 5521,
+      "3": 5523
+    }
+  }
+}

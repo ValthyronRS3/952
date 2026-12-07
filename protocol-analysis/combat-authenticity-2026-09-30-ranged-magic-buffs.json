@@ -1,0 +1,925 @@
+{
+  "revision": 950,
+  "timer_formula": "client clock + ticks * 30",
+  "rows": [
+    {
+      "struct": 52778,
+      "name": "Anima Charged",
+      "timer_variable": 35703296,
+      "timer_varc": 8394,
+      "params": {
+        "2794": "Anima Charged",
+        "2802": 23725,
+        "8109": 0,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1,
+        "8119": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35703296",
+        "0713 branch       265"
+      ],
+      "reader": [
+        "01ca getvar       35703296",
+        "0495 return       0",
+        "0713 branch       251"
+      ]
+    },
+    {
+      "struct": 46308,
+      "name": "Flow",
+      "timer_variable": 35377664,
+      "timer_varc": 7122,
+      "params": {
+        "2794": "Flow",
+        "2802": 27430,
+        "8120": 27431,
+        "8109": 0,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1,
+        "8110": 1,
+        "8119": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35377664",
+        "0713 branch       454"
+      ],
+      "reader": [
+        "01ca getvar       35377664",
+        "0495 return       0",
+        "0713 branch       458"
+      ],
+      "limitation": "950 stack reader returns zero; painter hides zero. Timer/icon only, no invented reduction counter."
+    },
+    {
+      "struct": 46309,
+      "name": "Greater Flow",
+      "timer_variable": 35377664,
+      "timer_varc": 7122,
+      "params": {
+        "2794": "Greater Flow",
+        "2802": 27432,
+        "8120": 27433,
+        "8109": 0,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1,
+        "8110": 1,
+        "8119": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35377664",
+        "0713 branch       457"
+      ],
+      "reader": [
+        "01ca getvar       35377664",
+        "0495 return       0",
+        "0713 branch       461"
+      ],
+      "limitation": "950 stack reader returns zero; painter hides zero. Timer/icon only, no invented reduction counter."
+    },
+    {
+      "struct": 52801,
+      "name": "Searing Winds",
+      "timer_variable": 35702016,
+      "timer_varc": 8389,
+      "params": {
+        "2794": "Searing Winds",
+        "2802": 23877,
+        "8109": 0,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1,
+        "8119": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35702016",
+        "0713 branch       268"
+      ],
+      "reader": [
+        "01ca getvar       35702016",
+        "0495 return       0",
+        "0713 branch       257"
+      ]
+    },
+    {
+      "struct": 52802,
+      "name": "Shadow Imbued",
+      "timer_variable": 35701760,
+      "timer_varc": 8388,
+      "params": {
+        "2794": "Shadow Imbued",
+        "2802": 31925,
+        "8109": 0,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1,
+        "8119": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35701760",
+        "0713 branch       271"
+      ],
+      "reader": [
+        "01ca getvar       35701760",
+        "0495 return       0",
+        "0713 branch       260"
+      ]
+    },
+    {
+      "struct": 45563,
+      "name": "Channelled Might",
+      "timer_variable": 35706368,
+      "timer_varc": 8406,
+      "params": {
+        "2794": "Channelled Might",
+        "2802": 17606,
+        "8109": 0,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1,
+        "8119": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35706368",
+        "0713 branch       95"
+      ],
+      "reader": [
+        "01ca getvar       35706368",
+        "0495 return       0",
+        "0713 branch       89"
+      ]
+    },
+    {
+      "struct": 52779,
+      "name": "Blast Infused",
+      "timer_variable": 35703552,
+      "timer_varc": 8395,
+      "params": {
+        "2794": "Blast Infused",
+        "2802": 14239,
+        "8109": 0,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1,
+        "8119": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35703552",
+        "0713 branch       262"
+      ],
+      "reader": [
+        "01ca getvar       35703552",
+        "0495 return       0",
+        "0713 branch       248"
+      ]
+    },
+    {
+      "struct": 48283,
+      "name": "Magic critical strikes generate an additional 8% adrenaline.",
+      "timer_variable": 35420416,
+      "timer_varc": 7289,
+      "params": {
+        "2794": "Magic critical strikes generate an additional 8% adrenaline.",
+        "2802": 33962,
+        "8109": 0,
+        "8114": 6,
+        "8115": 60,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35420416",
+        "0713 branch       259"
+      ],
+      "reader": [
+        "01ca getvar       35420416",
+        "0495 return       0",
+        "0713 branch       245"
+      ]
+    },
+    {
+      "struct": 44066,
+      "name": "Glacial Embrace",
+      "timer_variable": 35324160,
+      "timer_varc": 6913,
+      "params": {
+        "2794": "Glacial Embrace",
+        "2802": 14766,
+        "2799": 6,
+        "8109": 0,
+        "8114": 1,
+        "8115": 50,
+        "8112": 1,
+        "8110": 1,
+        "2880": 5,
+        "2873": 2,
+        "8119": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35324160",
+        "0713 branch       466"
+      ],
+      "reader": [
+        "01ca getvar       35324160",
+        "0495 return       0",
+        "0713 branch       455"
+      ],
+      "stack_varp": 9912,
+      "stack_reader": [
+        "01ca getvar       2537472",
+        "0495 return       0",
+        "0713 branch       273"
+      ]
+    },
+    {
+      "struct": 44820,
+      "name": "Blood Tithe",
+      "timer_variable": 35324672,
+      "timer_varc": 6915,
+      "params": {
+        "2794": "Blood Tithe",
+        "2802": 14765,
+        "8109": 0,
+        "8114": 1,
+        "8115": 50,
+        "8112": 1,
+        "8110": 1,
+        "8119": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35324672",
+        "0713 branch       460"
+      ],
+      "reader": [
+        "01ca getvar       35324672",
+        "0495 return       0",
+        "0713 branch       449"
+      ],
+      "stack_varp": 9913,
+      "stack_reader": [
+        "01ca getvar       2537728",
+        "0495 return       0",
+        "0713 branch       270"
+      ]
+    },
+    {
+      "struct": 44068,
+      "name": "Frost Surge - Currently on cooldown.",
+      "timer_variable": 35324416,
+      "timer_varc": 6914,
+      "params": {
+        "2794": "Frost Surge - Currently on cooldown.",
+        "2802": 14766,
+        "8109": 1,
+        "8114": 1,
+        "8115": 50,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35324416",
+        "0713 branch       463"
+      ],
+      "reader": [
+        "01ca getvar       35324416",
+        "0495 return       0",
+        "0713 branch       452"
+      ]
+    },
+    {
+      "struct": 49070,
+      "name": "Dracolich infusion",
+      "timer_variable": 35436032,
+      "timer_varc": 7350,
+      "params": {
+        "2794": "Dracolich infusion",
+        "2795": "Ranged critical strike chance increased.",
+        "2802": 31271,
+        "8109": 0,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35436032",
+        "0713 branch       226"
+      ],
+      "reader": [
+        "01ca getvar       35436032",
+        "0495 return       0",
+        "0713 branch       212"
+      ]
+    },
+    {
+      "struct": 50228,
+      "name": "Eclipsed Soul",
+      "timer_variable": 35550464,
+      "timer_varc": 7797,
+      "params": {
+        "2794": "Eclipsed Soul",
+        "2793": 91,
+        "2806": 7,
+        "2807": 75,
+        "2808": "You need a Strength, Ranged, Magic, Necromancy and Prayer level of 75 (requires an Eclipsed Soul Codex).",
+        "6743": 2,
+        "6744": 75,
+        "6745": 4,
+        "6746": 75,
+        "6747": 6,
+        "6748": 75,
+        "6749": 28,
+        "6750": 75,
+        "2802": 34199,
+        "8120": 34221,
+        "735": 34199,
+        "736": 34200,
+        "2795": "Increases <col=ffffff>Critical Strike Chance</col> by <col=ffffff>4%</col> and heals you for <col=ffffff>10%</col> of your max lifepoints over <col=ffffff>6 seconds</col> each time you critically strike.",
+        "2945": 15,
+        "2809": 1,
+        "3394": 0,
+        "6670": 27,
+        "8109": 0,
+        "8114": 11,
+        "8115": 60,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35550464",
+        "0713 branch       163"
+      ],
+      "reader": [
+        "01ca getvar       35550464",
+        "0495 return       0",
+        "0713 branch       149"
+      ]
+    },
+    {
+      "struct": 48348,
+      "name": "Death Grasp",
+      "timer_variable": 35419392,
+      "timer_varc": 7285,
+      "params": {
+        "2794": "Death Grasp",
+        "2795": "Weapon special ability is on cooldown.",
+        "4677": 55524,
+        "8109": 1,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35419392",
+        "0713 branch       277"
+      ],
+      "reader": [
+        "01ca getvar       35419392",
+        "0495 return       0",
+        "0713 branch       266"
+      ]
+    },
+    {
+      "struct": 48349,
+      "name": "Death Essence",
+      "timer_variable": 35419904,
+      "timer_varc": 7287,
+      "params": {
+        "2794": "Death Essence",
+        "2795": "Weapon special ability is on cooldown.",
+        "4677": 55480,
+        "8109": 1,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35419904",
+        "0713 branch       274"
+      ],
+      "reader": [
+        "01ca getvar       35419904",
+        "0495 return       0",
+        "0713 branch       263"
+      ]
+    },
+    {
+      "struct": 52063,
+      "name": "Soul Crush",
+      "timer_variable": 35686144,
+      "timer_varc": 8327,
+      "params": {
+        "2794": "Soul Crush",
+        "2795": "Weapon special ability is on cooldown.",
+        "4677": 59354,
+        "8109": 1,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35686144",
+        "0713 branch       98"
+      ],
+      "reader": [
+        "01ca getvar       35686144",
+        "0495 return       0",
+        "0713 branch       92"
+      ]
+    },
+    {
+      "struct": 48351,
+      "name": "Death Essence",
+      "timer_variable": 35420160,
+      "timer_varc": 7288,
+      "params": {
+        "2794": "Death Essence",
+        "4677": 55480,
+        "8109": 0,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1,
+        "8119": 1,
+        "3740": 50
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35420160",
+        "0713 branch       289"
+      ],
+      "reader": [
+        "01ca getvar       35420160",
+        "0495 return       0",
+        "0713 branch       275"
+      ]
+    },
+    {
+      "struct": 52065,
+      "name": "Soul Crush",
+      "timer_variable": 35685888,
+      "timer_varc": 8326,
+      "params": {
+        "2794": "Soul Crush",
+        "4677": 59354,
+        "8109": 0,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1,
+        "8119": 1,
+        "3740": 50
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35685888",
+        "0713 branch       286"
+      ],
+      "reader": [
+        "01ca getvar       35685888",
+        "0495 return       0",
+        "0713 branch       272"
+      ]
+    },
+    {
+      "struct": 52776,
+      "name": "Melee basic abilities generate 1.5x adrenaline<br>Regenerate 4.5% adrenaline every 0.6s.",
+      "timer_variable": 35703808,
+      "timer_varc": 8396,
+      "params": {
+        "2794": "Melee basic abilities generate 1.5x adrenaline<br>Regenerate 4.5% adrenaline every 0.6s.",
+        "2802": 21363,
+        "8109": 0,
+        "8114": 6,
+        "8115": 60,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35703808",
+        "0713 branch       250"
+      ],
+      "reader": [
+        "01ca getvar       35703808",
+        "0495 return       0",
+        "0713 branch       236"
+      ]
+    },
+    {
+      "struct": 49534,
+      "name": "Your next Melee attack is guaranteed to Critically Strike.",
+      "timer_variable": 35449344,
+      "timer_varc": 7402,
+      "params": {
+        "2794": "Your next Melee attack is guaranteed to Critically Strike.",
+        "2802": 842,
+        "8109": 0,
+        "8114": 6,
+        "8115": 60,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35449344",
+        "0713 branch       1228"
+      ],
+      "reader": [
+        "01ca getvar       35449344",
+        "0495 return       0",
+        "0713 branch       776"
+      ]
+    },
+    {
+      "struct": 40939,
+      "name": "Endless Assault - Your next melee channelled ability will be instant cast and deal damage over time to your opponent instead.",
+      "timer_variable": 35214848,
+      "timer_varc": 6486,
+      "params": {
+        "2794": "Endless Assault - Your next melee channelled ability will be instant cast and deal damage over time to your opponent instead.",
+        "2802": 14221,
+        "8109": 0,
+        "8114": 6,
+        "8115": 60,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35214848",
+        "0713 branch       787"
+      ],
+      "reader": [
+        "01ca getvar       35214848",
+        "0495 return       0",
+        "0713 branch       773"
+      ]
+    },
+    {
+      "struct": 14662,
+      "name": "Your Equilibrium perk is cooling down, you cannot critically strike.",
+      "timer_variable": 35704576,
+      "timer_varc": 8399,
+      "params": {
+        "2794": "Your Equilibrium perk is cooling down, you cannot critically strike.",
+        "2802": 26473,
+        "8109": 1,
+        "8115": 50,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35704576",
+        "0713 branch       505"
+      ],
+      "reader": [
+        "01ca getvar       35704576",
+        "0495 return       0",
+        "0713 branch       500"
+      ],
+      "category_default": "0: parameter8114 opcode101 type0, opcode2 int0; exact statuses omit explicit category"
+    },
+    {
+      "struct": 44793,
+      "name": "Your Asylum surgeon's ring will not activate for at least 30 seconds.",
+      "timer_variable": 35311104,
+      "timer_varc": 6862,
+      "params": {
+        "2794": "Your Asylum surgeon's ring will not activate for at least 30 seconds.",
+        "4677": 32525,
+        "8109": 1,
+        "8115": 50,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35311104",
+        "0713 branch       511"
+      ],
+      "reader": [
+        "01ca getvar       35311104",
+        "0495 return       0",
+        "0713 branch       506"
+      ],
+      "category_default": "0: parameter8114 opcode101 type0, opcode2 int0; exact statuses omit explicit category"
+    },
+    {
+      "struct": 46213,
+      "name": "Havoc",
+      "timer_variable": 35363840,
+      "timer_varc": 7068,
+      "params": {
+        "2794": "Havoc",
+        "4677": 53378,
+        "8109": 0,
+        "8114": 3,
+        "8115": 60,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35363840",
+        "0713 branch       355"
+      ],
+      "reader": [
+        "01ca getvar       35363840",
+        "0495 return       0",
+        "0713 branch       347"
+      ]
+    },
+    {
+      "struct": 37216,
+      "name": "Ingenuity of the Humans - The next strike from an ability you use is guaranteed to hit.",
+      "timer_variable": 35248128,
+      "timer_varc": 6616,
+      "params": {
+        "2794": "Ingenuity of the Humans - The next strike from an ability you use is guaranteed to hit.",
+        "2802": 1521,
+        "8109": 0,
+        "8114": 3,
+        "8115": 100,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35248128",
+        "0713 branch       763"
+      ],
+      "reader": [
+        "01ca getvar       35248128",
+        "0495 return       0",
+        "0713 branch       830"
+      ]
+    },
+    {
+      "struct": 47053,
+      "name": "Rampage",
+      "timer_variable": 35369728,
+      "timer_varc": 7091,
+      "params": {
+        "2794": "Rampage",
+        "4677": 1377,
+        "8109": 0,
+        "8115": 50,
+        "8114": 6,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35369728",
+        "0713 branch       349"
+      ],
+      "reader": [
+        "01ca getvar       35369728",
+        "0495 return       0",
+        "0713 branch       341"
+      ]
+    },
+    {
+      "struct": 45447,
+      "name": "Instability",
+      "timer_variable": 35335680,
+      "timer_varc": 6958,
+      "params": {
+        "2794": "Instability",
+        "4677": 51772,
+        "8109": 0,
+        "8114": 1,
+        "8115": 80,
+        "8112": 1,
+        "8119": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35335680",
+        "0713 branch       448"
+      ],
+      "reader": [
+        "01ca getvar       35335680",
+        "0495 return       0",
+        "0713 branch       443"
+      ]
+    },
+    {
+      "struct": 49540,
+      "name": "Instability",
+      "timer_variable": 35451136,
+      "timer_varc": 7409,
+      "params": {
+        "2794": "Instability",
+        "2795": "Weapon special ability is on cooldown.",
+        "4677": 51772,
+        "8109": 1,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35451136",
+        "0713 branch       208"
+      ],
+      "reader": [
+        "01ca getvar       35451136",
+        "0495 return       0",
+        "0713 branch       194"
+      ]
+    },
+    {
+      "struct": 51667,
+      "name": "Igneous Showdown",
+      "timer_variable": 35679488,
+      "timer_varc": 8301,
+      "params": {
+        "2794": "Igneous Showdown",
+        "2795": "Weapon special ability is on cooldown.",
+        "4677": 52511,
+        "8109": 1,
+        "8114": 1,
+        "8115": 60,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35679488",
+        "0713 branch       211"
+      ],
+      "reader": [
+        "01ca getvar       35679488",
+        "0495 return       0",
+        "0713 branch       197"
+      ]
+    },
+    {
+      "struct": 44040,
+      "name": "Animate Dead",
+      "timer_variable": 35323904,
+      "timer_varc": 6912,
+      "params": {
+        "2794": "Animate Dead",
+        "2802": 14764,
+        "8109": 0,
+        "8114": 2,
+        "8115": 60,
+        "8112": 1,
+        "8110": 1,
+        "8119": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35323904",
+        "0713 branch       469"
+      ],
+      "reader": [
+        "01ca getvar       35323904",
+        "0495 return       0",
+        "0713 branch       464"
+      ],
+      "stack_varp": 9911,
+      "stack_reader": [
+        "01ca getvar       2537216",
+        "0495 return       0",
+        "0713 branch       279"
+      ]
+    },
+    {
+      "struct": 39029,
+      "name": "Your Vengeance ability is on cooldown.",
+      "timer_variable": 35180544,
+      "timer_varc": 6352,
+      "params": {
+        "2794": "Your Vengeance ability is on cooldown.",
+        "2802": 14423,
+        "8109": 1,
+        "8114": 1,
+        "8115": 50,
+        "8112": 1
+      },
+      "writer": [
+        "035e iload        2",
+        "0195 setvar       35180544",
+        "0713 branch       853"
+      ],
+      "reader": [
+        "01ca getvar       35180544",
+        "0495 return       0",
+        "0713 branch       683"
+      ]
+    },
+    {
+      "struct": 48350,
+      "name": "Death Spark",
+      "params": {
+        "2794": "Death Spark",
+        "2802": 30128,
+        "8109": 0,
+        "8114": 1,
+        "8115": 80,
+        "8110": 1,
+        "8119": 1,
+        "8118": 1
+      },
+      "stack_varp": 11085,
+      "stack_reader": [
+        "01ca getvar       2837760",
+        "0895 gosub        17464",
+        "00c2              0",
+        "0495 return       0",
+        "0713 branch       95"
+      ],
+      "maximum_helper": 17464
+    },
+    {
+      "struct": 52064,
+      "name": "Soul Reave",
+      "params": {
+        "2794": "Soul Reave",
+        "2802": 35069,
+        "8109": 0,
+        "8114": 1,
+        "8115": 80,
+        "8110": 1,
+        "8119": 1,
+        "8118": 1
+      },
+      "stack_varp": 12291,
+      "stack_reader": [
+        "01ca getvar       3146496",
+        "0895 gosub        20086",
+        "00c2              0",
+        "0495 return       0",
+        "0713 branch       90"
+      ],
+      "maximum_helper": 20086
+    },
+    {
+      "struct": 40938,
+      "name": "Casting greater barge will make your next melee channelled ability instant and deal damage over time instead.",
+      "params": {
+        "2794": "Casting greater barge will make your next melee channelled ability instant and deal damage over time instead.",
+        "2802": 840,
+        "8109": 0,
+        "8114": 6,
+        "8115": 60
+      },
+      "route": "untimed readiness icon"
+    },
+    {
+      "struct": 14865,
+      "name": "Disruption Shield",
+      "params": {
+        "2793": 145,
+        "2794": "Disruption Shield",
+        "2806": 4,
+        "2807": 90,
+        "2795": "The next hit you receive from another player or NPC is negated.",
+        "2802": 14450,
+        "8120": 6148,
+        "4030": 35022,
+        "2871": 2,
+        "2880": 0,
+        "2908": 3,
+        "2906": 3,
+        "2903": 10,
+        "2891": 970,
+        "2796": 100,
+        "2975": 410,
+        "2809": 1,
+        "3394": 0,
+        "4499": 1,
+        "5542": 2,
+        "5550": 1,
+        "8109": 0,
+        "8114": 2,
+        "8115": 80,
+        "2882": 1,
+        "2819": 1,
+        "4650": "Unlocked from the Livid Farm at 90,000 produce points."
+      },
+      "route": "untimed armed spell icon"
+    },
+    {
+      "struct": 39026,
+      "name": "The next time you receive damage, <col=ffffff>75%</col> of the damage received is also dealt to the attacker.",
+      "params": {
+        "2794": "The next time you receive damage, <col=ffffff>75%</col> of the damage received is also dealt to the attacker.",
+        "2802": 14423,
+        "8109": 0,
+        "8114": 1,
+        "8115": 60
+      },
+      "route": "untimed armed spell icon"
+    }
+  ]
+}

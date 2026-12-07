@@ -1,0 +1,414 @@
+# world-6-5: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 3072..3583, y 2560..3071.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# NPCSPAWNS menaphos-sophanem (29 Sep 2026): the 69 Sophanem-town rows of this block moved to the
+# sophanem takeover table (sophanem-npcs-950.tsv); a regeneration drops them itself, as those tiles
+# are now claimed by a city table. 372 rows remain. Generator figures as first generated:
+# 441 rows over 112 distinct ids and 27 regions; 3 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 3095..3500, y 2654..3070.
+# Wiki pages this block draws from, most pins first:
+#   [[Jackal]] x41; [[Desert wolf]] x40; [[Crocodile]] x39; [[Small lizard]] x31; [[Bandit (Kharidian Desert Bandit Camp)]] x26
+#   [[Locust]] x18; [[Plover bird]] x16; [[Plague frog]] x15; [[Crimson skillchompa (Hunter)]] x14
+#   [[Desert snake]] x14
+832	3171	3025	0	0	Al Shabim	world-6-5
+16711	3169	2912	0	0	Aligra Nite	world-6-5
+13194	3226	2984	0	0	Armed monkey guard	world-6-5
+1918	3178	3043	0	0	Asgarnia Smith	world-6-5
+13236	3226	2984	0	0	Assistant	world-6-5
+1926	3157	2986	0	5	Bandit	world-6-5
+1926	3157	2989	0	5	Bandit	world-6-5
+1926	3158	2977	0	5	Bandit	world-6-5
+1926	3158	2987	0	5	Bandit	world-6-5
+1926	3159	2977	0	5	Bandit	world-6-5
+1926	3159	2979	0	5	Bandit	world-6-5
+1926	3161	2977	0	5	Bandit	world-6-5
+1926	3161	2981	0	5	Bandit	world-6-5
+1926	3161	2982	0	5	Bandit	world-6-5
+1926	3161	2983	0	5	Bandit	world-6-5
+1926	3161	2986	0	5	Bandit	world-6-5
+1926	3162	2987	0	5	Bandit	world-6-5
+1926	3162	2989	0	5	Bandit	world-6-5
+1926	3163	2977	0	5	Bandit	world-6-5
+1926	3163	2980	0	5	Bandit	world-6-5
+1926	3163	2982	0	5	Bandit	world-6-5
+1926	3163	2986	0	5	Bandit	world-6-5
+1926	3164	2978	0	5	Bandit	world-6-5
+1926	3164	2984	0	5	Bandit	world-6-5
+1931	3165	2960	0	5	Bandit	world-6-5
+1931	3168	2989	0	5	Bandit	world-6-5
+1931	3171	2975	0	5	Bandit	world-6-5
+1931	3173	2972	0	5	Bandit	world-6-5
+1931	3173	2981	0	5	Bandit	world-6-5
+1931	3175	2974	0	5	Bandit	world-6-5
+1931	3180	2992	0	5	Bandit	world-6-5
+1931	3183	2974	0	5	Bandit	world-6-5
+1931	3183	2975	0	5	Bandit	world-6-5
+1931	3185	2985	0	5	Bandit	world-6-5
+1931	3187	2984	0	5	Bandit	world-6-5
+1931	3272	2977	0	5	Bandit	world-6-5
+1931	3280	2957	0	5	Bandit	world-6-5
+1931	3281	2969	0	5	Bandit	world-6-5
+1931	3293	2959	0	5	Bandit	world-6-5
+1931	3302	2977	0	5	Bandit	world-6-5
+7492	3488	3028	0	5	Bandit looter	world-6-5
+7496	3500	3040	0	5	Bandit looter	world-6-5
+1917	3175	2988	0	0	Bandit shopkeeper	world-6-5
+1921	3159	2981	0	0	Bartender	world-6-5
+833	3159	3042	0	0	Bedabin nomad	world-6-5
+833	3160	3039	0	0	Bedabin nomad	world-6-5
+833	3163	3035	0	0	Bedabin nomad	world-6-5
+833	3169	3030	0	0	Bedabin nomad	world-6-5
+833	3172	3031	0	0	Bedabin nomad	world-6-5
+833	3173	3035	0	0	Bedabin nomad	world-6-5
+833	3176	3038	0	0	Bedabin nomad	world-6-5
+833	3176	3043	0	0	Bedabin nomad	world-6-5
+1239	3160	3031	0	5	Bedabin nomad fighter	world-6-5
+1239	3162	3033	0	5	Bedabin nomad fighter	world-6-5
+1239	3164	3031	0	5	Bedabin nomad fighter	world-6-5
+1239	3177	3033	0	5	Bedabin nomad fighter	world-6-5
+1239	3178	3030	0	5	Bedabin nomad fighter	world-6-5
+1239	3180	3033	0	5	Bedabin nomad fighter	world-6-5
+834	3170	3045	0	0	Bedabin nomad guard	world-6-5
+4935	3324	2841	0	5	Billy Goat	world-6-5
+80	3173	3039	0	0	Camel	world-6-5
+22001	3350	2728	0	5	Camel Warrior	world-6-5
+22001	3363	2732	0	5	Camel Warrior	world-6-5
+22001	3366	2716	0	5	Camel Warrior	world-6-5
+22001	3373	2732	0	5	Camel Warrior	world-6-5
+22001	3384	2716	0	5	Camel Warrior	world-6-5
+22001	3385	2741	0	5	Camel Warrior	world-6-5
+22001	3386	2702	0	5	Camel Warrior	world-6-5
+22001	3396	2705	0	5	Camel Warrior	world-6-5
+22001	3404	2723	0	5	Camel Warrior	world-6-5
+22001	3404	2740	0	5	Camel Warrior	world-6-5
+22001	3415	2732	0	5	Camel Warrior	world-6-5
+831	3291	3032	1	0	Captain Siad	world-6-5
+4979	3286	3022	0	0	Cart Camel	world-6-5
+13199	3226	2984	0	0	Chimp ice chimp	world-6-5
+19443	3147	2866	0	5	Crimson skillchompa	world-6-5
+19443	3149	2861	0	5	Crimson skillchompa	world-6-5
+19443	3149	2870	0	5	Crimson skillchompa	world-6-5
+19443	3154	2865	0	5	Crimson skillchompa	world-6-5
+19443	3156	2860	0	5	Crimson skillchompa	world-6-5
+19443	3157	2869	0	5	Crimson skillchompa	world-6-5
+19443	3160	2866	0	5	Crimson skillchompa	world-6-5
+19443	3177	2860	0	5	Crimson skillchompa	world-6-5
+19443	3179	2857	0	5	Crimson skillchompa	world-6-5
+19443	3180	2863	0	5	Crimson skillchompa	world-6-5
+19443	3183	2859	0	5	Crimson skillchompa	world-6-5
+19443	3184	2862	0	5	Crimson skillchompa	world-6-5
+19443	3184	2867	0	5	Crimson skillchompa	world-6-5
+19443	3188	2863	0	5	Crimson skillchompa	world-6-5
+24069	3314	2939	0	0	Croc	world-6-5
+1993	3251	2837	0	5	Crocodile	world-6-5
+1993	3252	2831	0	5	Crocodile	world-6-5
+1993	3253	2843	0	5	Crocodile	world-6-5
+1993	3253	2885	0	5	Crocodile	world-6-5
+1993	3254	2870	0	5	Crocodile	world-6-5
+1993	3255	2851	0	5	Crocodile	world-6-5
+1993	3255	2859	0	5	Crocodile	world-6-5
+1993	3257	2892	0	5	Crocodile	world-6-5
+1993	3276	2828	0	5	Crocodile	world-6-5
+1993	3276	2835	0	5	Crocodile	world-6-5
+1993	3276	2870	0	5	Crocodile	world-6-5
+1993	3276	2876	0	5	Crocodile	world-6-5
+1993	3279	2839	0	5	Crocodile	world-6-5
+1993	3279	2881	0	5	Crocodile	world-6-5
+1993	3280	2824	0	5	Crocodile	world-6-5
+1993	3284	2837	0	5	Crocodile	world-6-5
+1993	3284	2866	0	5	Crocodile	world-6-5
+1993	3284	2884	0	5	Crocodile	world-6-5
+1993	3292	2845	0	5	Crocodile	world-6-5
+1993	3296	2920	0	5	Crocodile	world-6-5
+1993	3300	2922	0	5	Crocodile	world-6-5
+1993	3300	2930	0	5	Crocodile	world-6-5
+1993	3301	2899	0	5	Crocodile	world-6-5
+1993	3305	2926	0	5	Crocodile	world-6-5
+1993	3308	2898	0	5	Crocodile	world-6-5
+1993	3311	2929	0	5	Crocodile	world-6-5
+1993	3322	2905	0	5	Crocodile	world-6-5
+1993	3325	2904	0	5	Crocodile	world-6-5
+6779	3337	2762	0	5	Crocodile	world-6-5
+6779	3340	2767	0	5	Crocodile	world-6-5
+6779	3345	2763	0	5	Crocodile	world-6-5
+6779	3350	2766	0	5	Crocodile	world-6-5
+6779	3352	2761	0	5	Crocodile	world-6-5
+6779	3356	2769	0	5	Crocodile	world-6-5
+6779	3358	2758	0	5	Crocodile	world-6-5
+6779	3359	2763	0	5	Crocodile	world-6-5
+6779	3365	2769	0	5	Crocodile	world-6-5
+6779	3368	2764	0	5	Crocodile	world-6-5
+6779	3375	2762	0	5	Crocodile	world-6-5
+13210	3226	2984	0	0	Dead monkey	world-6-5
+2804	3384	3015	0	5	Desert lizard	world-6-5
+2805	3386	3065	0	5	Desert lizard	world-6-5
+2805	3405	3059	0	5	Desert lizard	world-6-5
+2805	3411	3034	0	5	Desert lizard	world-6-5
+2806	3414	3032	0	5	Desert lizard	world-6-5
+2804	3438	3060	0	5	Desert lizard	world-6-5
+2805	3445	3031	0	5	Desert lizard	world-6-5
+1874	3266	2955	0	5	Desert snake	world-6-5
+1874	3271	2967	0	5	Desert snake	world-6-5
+1874	3279	2957	0	5	Desert snake	world-6-5
+1874	3280	2965	0	5	Desert snake	world-6-5
+1874	3280	2975	0	5	Desert snake	world-6-5
+1874	3284	2959	0	5	Desert snake	world-6-5
+1874	3288	2972	0	5	Desert snake	world-6-5
+1874	3295	2955	0	5	Desert snake	world-6-5
+1874	3295	2978	0	5	Desert snake	world-6-5
+1874	3396	3029	0	5	Desert snake	world-6-5
+1874	3397	3044	0	5	Desert snake	world-6-5
+1874	3398	3038	0	5	Desert snake	world-6-5
+1874	3403	2963	0	5	Desert snake	world-6-5
+1874	3429	2976	0	5	Desert snake	world-6-5
+839	3150	3044	0	5	Desert wolf	world-6-5
+6051	3153	3047	0	5	Desert wolf	world-6-5
+6050	3174	3010	0	5	Desert wolf	world-6-5
+6051	3196	3063	0	5	Desert wolf	world-6-5
+839	3197	3012	0	5	Desert wolf	world-6-5
+839	3198	3040	0	5	Desert wolf	world-6-5
+6050	3198	3061	0	5	Desert wolf	world-6-5
+6050	3199	3016	0	5	Desert wolf	world-6-5
+6051	3199	3036	0	5	Desert wolf	world-6-5
+6050	3223	3011	0	5	Desert wolf	world-6-5
+6051	3223	3035	0	5	Desert wolf	world-6-5
+839	3224	3013	0	5	Desert wolf	world-6-5
+6051	3225	3011	0	5	Desert wolf	world-6-5
+839	3225	3034	0	5	Desert wolf	world-6-5
+839	3226	3060	0	5	Desert wolf	world-6-5
+6050	3228	3060	0	5	Desert wolf	world-6-5
+839	3237	2968	0	5	Desert wolf	world-6-5
+839	3250	3057	0	5	Desert wolf	world-6-5
+6050	3251	3059	0	5	Desert wolf	world-6-5
+6050	3264	3008	0	5	Desert wolf	world-6-5
+839	3265	3066	0	5	Desert wolf	world-6-5
+6050	3266	3008	0	5	Desert wolf	world-6-5
+6051	3266	3010	0	5	Desert wolf	world-6-5
+839	3267	3066	0	5	Desert wolf	world-6-5
+6051	3267	3068	0	5	Desert wolf	world-6-5
+6050	3285	3066	0	5	Desert wolf	world-6-5
+6051	3287	3065	0	5	Desert wolf	world-6-5
+6051	3287	3067	0	5	Desert wolf	world-6-5
+839	3310	3068	0	5	Desert wolf	world-6-5
+6051	3310	3070	0	5	Desert wolf	world-6-5
+6051	3312	3068	0	5	Desert wolf	world-6-5
+6051	3320	3054	0	5	Desert wolf	world-6-5
+839	3322	3011	0	5	Desert wolf	world-6-5
+6050	3322	3032	0	5	Desert wolf	world-6-5
+839	3322	3052	0	5	Desert wolf	world-6-5
+6050	3323	3055	0	5	Desert wolf	world-6-5
+6051	3324	3013	0	5	Desert wolf	world-6-5
+839	3324	3030	0	5	Desert wolf	world-6-5
+6050	3325	3010	0	5	Desert wolf	world-6-5
+6051	3325	3033	0	5	Desert wolf	world-6-5
+6762	3420	2829	1	5	Dried zombie	world-6-5
+6761	3424	2828	1	5	Dried zombie	world-6-5
+6763	3427	2832	1	5	Dried zombie	world-6-5
+6762	3429	2827	1	5	Dried zombie	world-6-5
+6761	3430	2835	1	5	Dried zombie	world-6-5
+6763	3432	2828	1	5	Dried zombie	world-6-5
+6762	3432	2832	1	5	Dried zombie	world-6-5
+6763	3435	2835	1	5	Dried zombie	world-6-5
+6761	3436	2830	1	5	Dried zombie	world-6-5
+24068	3317	2939	0	0	Dundee	world-6-5
+24072	3289	2921	0	0	Elon	world-6-5
+24070	3288	2918	0	0	Emperor Wing	world-6-5
+18170	3298	2654	0	0	Enriched luminous wisp	world-6-5
+1766	3293	3016	0	0	Female slave	world-6-5
+1791	3303	3024	0	0	Female slave	world-6-5
+21320	3095	3016	3	0	Garlandia	world-6-5
+13189	3226	2984	0	0	Gem merchant	world-6-5
+13190	3226	2984	0	0	General store merchant	world-6-5
+4930	3335	3019	0	5	Goat	world-6-5
+4931	3338	3021	0	5	Goat	world-6-5
+4931	3364	3033	0	5	Goat	world-6-5
+24071	3284	2914	0	0	Gordon	world-6-5
+5000	3279	3026	0	5	Guard	world-6-5
+4999	3279	3030	0	5	Guard	world-6-5
+4998	3286	3036	1	5	Guard	world-6-5
+4998	3287	3030	0	5	Guard	world-6-5
+4994	3288	3018	0	5	Guard	world-6-5
+4997	3291	3035	0	5	Guard	world-6-5
+4996	3296	3018	0	5	Guard	world-6-5
+5002	3296	3026	0	5	Guard	world-6-5
+4995	3301	3022	0	5	Guard	world-6-5
+4994	3302	3032	0	5	Guard	world-6-5
+4993	3303	3035	0	5	Guard	world-6-5
+24073	3285	2916	0	0	Hugh	world-6-5
+1994	3265	2935	0	5	Jackal	world-6-5
+1994	3268	2932	0	5	Jackal	world-6-5
+1994	3268	2935	0	5	Jackal	world-6-5
+1994	3314	2861	0	5	Jackal	world-6-5
+1994	3316	2900	0	5	Jackal	world-6-5
+1994	3318	2818	0	5	Jackal	world-6-5
+1994	3319	2821	0	5	Jackal	world-6-5
+1994	3319	2873	0	5	Jackal	world-6-5
+1994	3319	2897	0	5	Jackal	world-6-5
+1994	3320	2901	0	5	Jackal	world-6-5
+1994	3321	2819	0	5	Jackal	world-6-5
+1994	3321	2871	0	5	Jackal	world-6-5
+1994	3321	2899	0	5	Jackal	world-6-5
+1994	3323	2821	0	5	Jackal	world-6-5
+1994	3324	2870	0	5	Jackal	world-6-5
+1994	3327	2858	0	5	Jackal	world-6-5
+1994	3331	2940	0	5	Jackal	world-6-5
+1994	3332	2938	0	5	Jackal	world-6-5
+1994	3333	2940	0	5	Jackal	world-6-5
+1994	3343	2895	0	5	Jackal	world-6-5
+1994	3345	2896	0	5	Jackal	world-6-5
+1994	3346	2894	0	5	Jackal	world-6-5
+1994	3348	2894	0	5	Jackal	world-6-5
+1994	3376	2907	0	5	Jackal	world-6-5
+1994	3376	2934	0	5	Jackal	world-6-5
+1994	3378	2905	0	5	Jackal	world-6-5
+1994	3378	2906	0	5	Jackal	world-6-5
+1994	3378	2908	0	5	Jackal	world-6-5
+1994	3378	2933	0	5	Jackal	world-6-5
+1994	3378	2935	0	5	Jackal	world-6-5
+1994	3400	2997	0	5	Jackal	world-6-5
+1994	3402	2999	0	5	Jackal	world-6-5
+1994	3403	2997	0	5	Jackal	world-6-5
+1994	3406	3014	0	5	Jackal	world-6-5
+1994	3408	3013	0	5	Jackal	world-6-5
+1994	3408	3016	0	5	Jackal	world-6-5
+1994	3410	3015	0	5	Jackal	world-6-5
+1994	3445	2993	0	5	Jackal	world-6-5
+1994	3446	2992	0	5	Jackal	world-6-5
+1994	3448	2991	0	5	Jackal	world-6-5
+1994	3448	2994	0	5	Jackal	world-6-5
+24075	3286	2925	0	0	Lara	world-6-5
+3147	3191	2926	0	0	Lazim	world-6-5
+2803	3338	2804	0	5	Lizard	world-6-5
+2803	3339	2815	0	5	Lizard	world-6-5
+2803	3342	2809	0	5	Lizard	world-6-5
+2803	3344	2800	0	5	Lizard	world-6-5
+2803	3348	2809	0	5	Lizard	world-6-5
+2803	3349	2814	0	5	Lizard	world-6-5
+2803	3357	2806	0	5	Lizard	world-6-5
+2803	3357	2813	0	5	Lizard	world-6-5
+2803	3365	2815	0	5	Lizard	world-6-5
+2803	3387	3017	0	5	Lizard	world-6-5
+2803	3387	3068	0	5	Lizard	world-6-5
+2803	3404	3062	0	5	Lizard	world-6-5
+2803	3441	3061	0	5	Lizard	world-6-5
+2803	3445	3034	0	5	Lizard	world-6-5
+1753	3286	3017	0	0	Male slave	world-6-5
+1768	3299	3018	0	0	Male slave	world-6-5
+825	3303	3025	0	0	Male slave	world-6-5
+4992	3265	3031	0	5	Mercenary	world-6-5
+4991	3266	3027	0	5	Mercenary	world-6-5
+4990	3268	3030	0	5	Mercenary	world-6-5
+4991	3269	3027	0	5	Mercenary	world-6-5
+4989	3272	3028	0	5	Mercenary	world-6-5
+830	3270	3029	0	5	Mercenary Captain	world-6-5
+841	3287	3022	0	0	Mine-cart driver	world-6-5
+2301	3181	3043	0	0	Monkey	world-6-5
+2301	3400	2918	0	0	Monkey	world-6-5
+16712	3170	2912	0	0	Mostafa the Camel	world-6-5
+6753	3381	2816	1	5	Mummy	world-6-5
+6755	3382	2820	1	5	Mummy	world-6-5
+6754	3386	2824	1	5	Mummy	world-6-5
+24076	3281	2912	0	0	Penguin henchman	world-6-5
+24076	3281	2921	0	0	Penguin henchman	world-6-5
+24076	3283	2910	0	0	Penguin henchman	world-6-5
+24076	3283	2923	0	0	Penguin henchman	world-6-5
+24076	3291	2922	0	0	Penguin henchman	world-6-5
+24076	3292	2919	0	0	Penguin henchman	world-6-5
+24493	3275	2682	0	0	Plover bird	world-6-5
+24493	3278	2685	0	0	Plover bird	world-6-5
+24493	3279	2675	0	0	Plover bird	world-6-5
+24493	3279	2682	0	0	Plover bird	world-6-5
+24493	3279	2685	0	0	Plover bird	world-6-5
+24493	3281	2677	0	0	Plover bird	world-6-5
+24493	3281	2680	0	0	Plover bird	world-6-5
+24493	3284	2670	0	0	Plover bird	world-6-5
+24493	3284	2676	0	0	Plover bird	world-6-5
+24493	3285	2664	0	0	Plover bird	world-6-5
+24493	3286	2674	0	0	Plover bird	world-6-5
+24493	3287	2670	0	0	Plover bird	world-6-5
+24493	3289	2666	0	0	Plover bird	world-6-5
+24493	3289	2668	0	0	Plover bird	world-6-5
+24493	3291	2664	0	0	Plover bird	world-6-5
+24493	3292	2662	0	0	Plover bird	world-6-5
+24074	3288	2925	0	0	Rose	world-6-5
+13238	3226	2984	0	0	Rug merchant	world-6-5
+3123	3349	2827	0	0	Simon Templeton	world-6-5
+6768	3414	2844	1	5	Skeleton	world-6-5
+6764	3415	2840	1	5	Skeleton	world-6-5
+6764	3426	2852	1	5	Skeleton	world-6-5
+6768	3439	2851	1	5	Skeleton	world-6-5
+6764	3439	2857	1	5	Skeleton	world-6-5
+2807	3384	3013	0	5	Small lizard	world-6-5
+2808	3385	3067	0	5	Small lizard	world-6-5
+2807	3387	3014	0	5	Small lizard	world-6-5
+2808	3389	3065	0	5	Small lizard	world-6-5
+2808	3400	3032	0	5	Small lizard	world-6-5
+2808	3402	3061	0	5	Small lizard	world-6-5
+2808	3404	3060	0	5	Small lizard	world-6-5
+2808	3407	3067	0	5	Small lizard	world-6-5
+2808	3408	3060	0	5	Small lizard	world-6-5
+2808	3411	3065	0	5	Small lizard	world-6-5
+2808	3412	3032	0	5	Small lizard	world-6-5
+2808	3412	3049	0	5	Small lizard	world-6-5
+2808	3414	3029	0	5	Small lizard	world-6-5
+2808	3417	3036	0	5	Small lizard	world-6-5
+2808	3418	3032	0	5	Small lizard	world-6-5
+2808	3419	3034	0	5	Small lizard	world-6-5
+2808	3422	3058	0	5	Small lizard	world-6-5
+2808	3424	3059	0	5	Small lizard	world-6-5
+2808	3435	3057	0	5	Small lizard	world-6-5
+2808	3435	3062	0	5	Small lizard	world-6-5
+2808	3439	3013	0	5	Small lizard	world-6-5
+2808	3439	3065	0	5	Small lizard	world-6-5
+2808	3440	3016	0	5	Small lizard	world-6-5
+2807	3441	3059	0	5	Small lizard	world-6-5
+2808	3443	3012	0	5	Small lizard	world-6-5
+2808	3443	3017	0	5	Small lizard	world-6-5
+2807	3443	3033	0	5	Small lizard	world-6-5
+2808	3443	3034	0	5	Small lizard	world-6-5
+2808	3443	3047	0	5	Small lizard	world-6-5
+2807	3443	3059	0	5	Small lizard	world-6-5
+2808	3446	3014	0	5	Small lizard	world-6-5
+14363	3350	2831	0	0	Talent scout	world-6-5
+22306	3380	2875	0	0	The Curator	world-6-5
+840	3190	3054	0	5	Ugthanki	world-6-5
+840	3192	3016	0	5	Ugthanki	world-6-5
+840	3208	3032	0	5	Ugthanki	world-6-5
+840	3217	3064	0	5	Ugthanki	world-6-5
+840	3237	3000	0	5	Ugthanki	world-6-5
+840	3238	3015	0	5	Ugthanki	world-6-5
+840	3245	2960	0	5	Ugthanki	world-6-5
+840	3268	3052	0	5	Ugthanki	world-6-5
+840	3281	3056	0	5	Ugthanki	world-6-5
+840	3307	3055	0	5	Ugthanki	world-6-5
+840	3318	3020	0	5	Ugthanki	world-6-5
+840	3318	3040	0	5	Ugthanki	world-6-5
+13193	3226	2984	0	0	Unarmed monkey guard	world-6-5
+3675	3295	2866	0	5	Vulture	world-6-5
+3675	3297	2863	0	5	Vulture	world-6-5
+3675	3301	2864	0	5	Vulture	world-6-5
+3675	3333	2864	0	5	Vulture	world-6-5
+3675	3335	2860	0	5	Vulture	world-6-5
+3675	3336	2778	0	5	Vulture	world-6-5
+3675	3338	2864	0	5	Vulture	world-6-5
+3675	3343	2793	0	5	Vulture	world-6-5
+3675	3367	2791	0	5	Vulture	world-6-5
+4577	3379	2893	0	0	Wingstone	world-6-5

@@ -1,0 +1,40 @@
+// script 20953  args int=3 str=0 callers=
+0000 iload                        1
+0001 push                         1343536
+0002 push                         0
+0003 db_getfield                  0
+0004 istore                       3
+0005 iload                        3
+0006 push                         0
+0007 branch_eq                    1
+0008 branch                       2
+0009 push                         1
+0010 return                       0
+0011 op947_34f                    0
+0012 push                         1
+0013 branch_eq                    1
+0014 branch                       2
+0015 push                         1
+0016 return                       0
+0017 op947_33a                    0
+0018 push                         0
+0019 branch_eq                    1
+0020 branch                       7
+0021 iload                        2
+0022 push                         1
+0023 branch_eq                    1
+0024 branch                       2
+0025 push                         "You need to be a member to unlock this relic."
+0026 gosub                        1296
+0027 branch                       6
+0028 iload                        2
+0029 push                         1
+0030 branch_eq                    1
+0031 branch                       2
+0032 push                         "You need to be on a members' world to unlock this relic."
+0033 gosub                        1296
+0034 push                         0
+0035 return                       0
+0036 push                         -1
+0037 return                       0
+SWITCHES []

@@ -1,0 +1,35 @@
+SCRIPT 14240 SWITCHES []
+0 0511 push         (0, 0)
+1 0592 istore       0
+2 0511 push         (0, 0)
+3 0592 istore       1
+4 0511 push         (0, 0)
+5 0592 istore       2
+6 0511 push         (0, 0)
+7 0592 istore       3
+8 0895 gosub        2956
+9 0592 istore       3
+10 0592 istore       2
+11 0592 istore       1
+12 0592 istore       0
+13 035e iload        0
+14 0511 push         (0, 264)
+15 001d add          0
+16 0511 push         (0, 0)
+17 0511 push         (0, 0)
+18 0511 push         (0, 1)
+19 0511 push         (0, 56360994)
+20 0055              0
+21 035e iload        0
+22 0511 push         (0, 264)
+23 001d add          0
+24 0511 push         (0, 0)
+25 0511 push         (0, 1)
+26 0511 push         (0, 1)
+27 0511 push         (0, 56360961)
+28 0055              0
+29 0895 gosub        15726
+30 0511 push         (0, 96)
+31 0511 push         (0, 1)
+32 0895 gosub        8841
+33 0495 return       0

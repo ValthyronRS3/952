@@ -1,0 +1,173 @@
+{{Dialogue|npc}}
+{{transcript npc|Irwinsson}}
+
+==Anachronia Base camp==
+===Initial dialogue===
+* '''Irwinsson:''' Corr blimey mate, you scared the life out of me, sneaking up like that!
+* '''Player:''' Oh, sorry. I've just got here, who are you?
+* '''Irwinsson:''' I'm Irwinsson, I think, and I've lived here as long as I can remember.
+* '''Player:''' You think? How do you not know your own name?
+* '''Irwinsson:''' Well, I was out on me dinghy when that big storm hit forever back and KABLAM, I woke up on this island left damn stranded. I've been struggling with me memory ever since.
+* '''Player:''' Forever ago? The storm wall around the island only broke recently... You can't have been here that long.
+* '''Irwinsson:''' WHAT? 
+* '''Irwinsson:''' N..n..no surely not, you're dreaming again Irwinsson, get it together man.
+* '''Player:''' Errr... are you ok?
+* '''Irwinsson:''' Huh? Oh, yeah, I'm fine, must get back to the hunt...
+* {{tact|continue|menu}}
+
+===Normal dialogue===
+* '''Irwinsson:''' What can I do ye for mate? Be quick, though, I gotta get back to the hunt.
+* {{anchor|menu}} {{tselect|Select an option}}
+** {{topt|''(Only before Father and Son)'' Tell me more about yourself.}}
+*** {{tact|see|Father and Son (miniquest)}}
+** {{topt|''(Only after Father and Son)'' How have you been surviving out here along for so long?}}
+*** '''Player:''' So tell me, what's your trick to surviving out here for so long?
+*** '''Irwinsson:''' It's been tough. I've had to hunt all me own tucker, but when it's one of those biggens, it lasts for days! 
+*** '''Irwinsson:''' And I've been camped out here, the walls have kept me hidden and protected from everything out there. 
+*** '''Irwinsson:''' Oh and the water, how did I forget the water!
+*** '''Player:''' Really? Water? What's so special about the water?
+*** '''Irwinsson:''' Ah mate it's the best! Makes me a little lightheaded for a while afterwards but it gives me so much energy, I feel great. And the colours, the colours are incredible.
+*** '''Player:''' Err... I think you should maybe lay off the water for a while.
+*** '''Player:''' It sounds like you've had a pretty scary time though.
+*** '''Irwinsson:''' It would have been easier if I had me compass with me. Wouldn't have been getting so lost all the time.
+*** ''(Before returning the compass:)''
+**** '''Irwinsson:''' Oh wait... yes... my compass! Irwinsson you idiot, you lost it. How could you be so stupid.
+**** '''Player:''' Woah, hang on. What are you talking about? Have you lost something?
+**** '''Irwinsson:''' I've lost everything! That compass has been in me family for generations and I've lost it!
+**** '''Player:''' Please help me find it, I'll give ya a reward for your time if you do.
+**** '''Player:''' Leave it with me and I'll see what I can do.
+**** {{Tact|continue}}
+*** ''(After returning the compass:)''
+**** '''Irwinsson:''' And now that you have arrived and four it for me, I will be able to get around here even quicker.
+**** {{Tact|continue}}
+*** '''Irwinsson:''' Cheers cobber.
+*** '''Player:''' Is there anything else I can do ye for mate?
+*** {{tact|initial}}
+** {{topt|''(Only after Father and Son)'' What's that thing you're wielding?}}
+*** '''Player:''' Woah that weapon looks so cool, what is it?
+*** '''Irwinsson:''' Ah, you mean this thing? I made it me'self. When I was out there killing some beasts, I managed to scavenge parts of the creature that helped me make this thing.
+*** '''Irwinsson:''' It's not from the same giant creatures as the ones you hunt though. These are a completely different challenge where only the strongest will bring them down.
+*** '''Player:''' Wow, that's incredible. How does it work?
+*** '''Irwinsson:''' Well it's super small which means I can fire it quickly to catch my enemies by surprise. 
+*** '''Irwinsson:''' And there's enough poison in here to last a lifetime, so everything that I fire from it is full to the brim with poison.
+*** '''Irwinsson:''' Why did you say that? He's gonna come back in yer sleep and take it from ye.
+*** '''Player:''' You don't have to worry about me. I hope to make my self one too!
+*** '''Irwinsson:''' Is there anything else I can do ye for mate?
+*** {{tact|initial}}
+** {{topt|So, you're a bit of a hunter then are you?}}
+*** '''Player:''' So, you're a bit of a hunter then are you?
+*** '''Irwinsson:''' What? How do they know this? Have we spoken to them before?
+*** '''Player:''' Hello?
+*** '''Irwinsson:''' Oh alright there mate, what can I do ye for?
+*** '''Player:''' You spoke about getting back to the hunt?
+*** '''Irwinsson:''' Ah right, yeah, there's this special creature out there, somewhere, and for the life of me I can't find it.
+*** '''Irwinsson:''' Whenever I think I've gotten close, or when I've hunted something, it always turns out to be the wrong thing. I will never forget the glow in its eyes, the beauty.
+*** '''Player:''' Wait, there's more big creatures out there? 
+*** '''Irwinsson:''' There's loadsss of them, majestic things. They live across the lisand in these big open spaces. 
+*** '''Irwinsson:''' Give 'em the food they like and you can hunt one for ye'self! 
+*** '''Irwinsson:''' Don't let 'em spot ya though or you will lose 'em and need to lure out another.
+*** '''Player:''' Right on!
+*** '''Irwinsson:''' Huh?
+*** '''Player:''' Nothing...
+*** '''Irwinsson:''' Is there anything else I can do ye for mate?
+*** {{tact|initial}}
+** {{topt|Do you have anything for sale?}}
+*** '''Irwinsson:''' Yeah I got some bits I made to help me hunt those bloody creatures. I'll sell 'em to ya in exchange for hunter marks. I can also set you up with any other supplies you might need for hunting.
+*** {{tselect|Select an option}}
+**** {{topt|Hunter mark shop.}}
+***** {{tact|opens=Hunter Mark Shop}}
+**** {{topt|Hunter supply shop.}}
+***** {{tact|opens=Irwinsson's Hunter Supplies}}
+** {{topt|What are hunter marks?}}
+*** '''Player:''' Can you tell me about hunter marks please?
+*** '''Irwinsson:''' Well, ye see, I've got eyes everywhere on this island so I see everything. 
+*** '''Irwinsson:''' That includes everything you hunt, big or small and for every successful catch, I'll tally up some hunter marks for ya. 
+*** '''Irwinsson:''' Trade the marks to me for some stuff I found since I was stranded here.
+*** '''Player:''' Great, thank you.
+*** '''Irwinsson:''' Is there anything else I can do ye for mate?
+*** {{tact|initial}}
+** {{topt|''(Only before Father and Son)'' Goodbye.}}
+*** '''Irwinsson:''' See ya around, cobber.
+
+===Talking to with broken compass in backpack or using broken compass===
+* '''Irwinsson:''' What is that you've got there?
+* '''Player:''' You mean this compass? I found it at a shipwreck.
+* '''Irwinsson:''' It's my lucky compass! I thought I'd lost it forever. Can you give it back, mate?
+* '''Player:''' I can, but... it's broken. It looks the glass has smashed and the arrow has been lost.
+* '''Irwinsson:''' This can't be... Listen, I know it sounds silly but if there's anyway you could repair this it would mean everything to me.
+* Select an option
+** {{topt|I'll see what I can do.}}
+*** '''Irwinsson:''' Yer the best! What can I do ye for mate?
+*** ''(Continues with [[#Normal dialogue|normal dialogue]] if dialogue was triggered by talking.)''
+** {{topt|Seems like a waste of my time.}}
+*** '''Irwinsson:''' I get it, you're busy but if you change your mind, I'd love your help.
+
+===Using compass arrow or Survivor's Journal===
+* '''Irwinsson:''' Hmm... that looks familiar. Strange.
+
+===Talking to with engraved compass in backpack or using engraved compass===
+* '''Irwinsson:''' What is that you've got there?
+* '''Player:''' You mean this compass? I found it at a shipwreck.
+* '''Irwinsson:''' It's my lucky compass! I thought I'd lost it forever. Can you give it back, mate?
+* Hand over the compass?
+** {{topt|Yes.}}
+*** '''Irwinsson:''' You are incredible! I feel much luckier already. Listen I know it's not much but take these hunter marks for being such a friend.
+*** {{RSFont|Congratulations! You have completed: 'A New Direction' - Reunite Irwinsson with his lost compass.|color=#FFFFFF|bg=#0A1720}}
+*** {{RSFont|You earn 25 hunter marks. You now have [amount] available to spend in the reward shop.|color=#00FF00|bg=#0A1720}}
+*** Irwinsson hands you 25 hunter marks.
+*** ''(Continues with [[#Normal dialogue|normal dialogue]] if dialogue was triggered by talking.)''
+** {{topt|No.}}
+*** ''(Continues above with [[#Normal dialogue|normal dialogue]] if dialogue was triggered by talking.)''
+
+===Claiming the medium Hunter lamp by completing the Father and Son achievement before it became a miniquest===
+* '''Irwinsson:''' Ahh I forgot to give ya this for helping reunite me with me 'ol cobber.
+* {{tact|receives=[[Medium Hunter XP lamp (Father and Son)]]}}
+
+==Anachronia Dinosaur Farm==
+===Sell Animals===
+* '''Irwinsson (rex rider):''' I have a special request for [Breed]. Especially if it has the [Trait] trait!
+* '''Irwinsson (rex rider):''' I'm also after some Pavosaurus rex, in fact I'll buy up to [number] more while I'm here.
+* {{Tact|(Repeated for each pavosaurus rex in backpack:)}}
+** Would you like to sell [name] for [number] beans?
+** '''SELL [NAME] FOR [NUMBER] BEANS?
+*** {{topt|Yes.}}
+**** {{Tact|(If the player has a million beans:)}}
+***** {{Transcript missing}}
+**** {{Tact|(If transaction would take the player over a million beans:)}}
+***** This transaction would take you over the cap of one million beans. In doing so, you would lose out on [number] beans.
+***** '''COMPLETE TRANSACTION ANYWAY?'''
+****** {{topt|Yes.}}
+******* {{Qact|The animal is sold.}}
+******* {{RSFont|[number] beans added to your currency pouch.}}
+******* {{RSFont|Your currency pouch is full of beans! You need to spend some beans before you can earn any more.|color=#FF0000}}
+****** {{topt|No.}}
+******* '''Irwinsson (rex rider):''' You can't hold anymore beans, I can't purchase this animal off you.
+******* {{Tact|continue}}
+**** {{Tact|(Otherwise:)}}
+***** {{Transcript missing}}
+*** No.
+**** {{Tact|continue}}
+
+===Quick-sell animals===
+* '''Irwinsson (rex rider):''' Are you sure you want me to take all the Pavosaurus rex you're holding? I won't take any of your favourites.
+* '''SELL ALL OF YOUR PAVOSAURUS REX?'''
+** {{topt|Yes}}
+*** {{Tact|(With pavosaurus rexes in backpack:)}}
+**** {{Tact|(If the player has a million beans:)}}
+***** {{Transcript missing}}
+**** {{Tact|(If transaction would take the player over a million beans:)}}
+***** This transaction would take you over the cap of one million beans. In doing so, you would lose out on [number] beans.
+***** '''COMPLETE TRANSACTION ANYWAY?'''
+****** {{topt|Yes.}}
+******* {{Qact|The animal is sold.}}
+******* {{RSFont|[number] beans added to your currency pouch.}}
+******* {{RSFont|Your currency pouch is full of beans! You need to spend some beans before you can earn any more.|color=#FF0000}}
+****** {{topt|No.}}
+******* '''Irwinsson (rex rider):''' You can't hold anymore beans, I can't purchase this animal off you.
+******* {{RSFont|You don't have any animals to sell. Zero animals, Zero beans!}}
+**** {{Tact|(Otherwise:)}}
+***** {{Transcript missing}}
+*** {{Tact|(Without pavosaurus rexes in backpack:)}}
+**** {{RSFont|You don't have any animals to sell. Zero animals, Zero beans!}}
+** {{topt|No}}
+*** {{Tact|end}}

@@ -1,0 +1,80 @@
+// script 367  args int=1 str=0 callers=366
+0000 iload                        0
+0001 push                         1
+0002 branch_eq                    1
+0003 branch                       3
+0004 push                         1
+0005 setvar                       34499840 ; varp 134765
+0006 branch                       2
+0007 push                         0
+0008 setvar                       34499840 ; varp 134765
+0009 iload                        0
+0010 push                         1
+0011 branch_eq                    1
+0012 branch                       26
+0013 getvar                       3152384 ; varp 12314
+0014 push                         0
+0015 op947_ab                     1
+0016 branch                       6
+0017 push                         37398
+0018 push                         3503
+0019 op947_540                    0
+0020 op947_308                    0
+0021 gosub                        42
+0022 setvarbit                    14945536 ; varbit 58381
+0023 push                         -1
+0024 setvar                       33564928 ; varp 131113
+0025 gosub                        8869
+0026 getvarbit                    9943552 ; varbit 38842
+0027 push                         1
+0028 branch_eq                    1
+0029 branch                       3
+0030 push                         1
+0031 gosub                        13893
+0032 branch                       5
+0033 getvarbit                    6955264 ; varbit 27169
+0034 push                         1
+0035 branch_eq                    1
+0036 branch                       1
+0037 gosub                        9944
+0038 branch                       14
+0039 getvar                       3152384 ; varp 12314
+0040 push                         0
+0041 op947_ab                     1
+0042 branch                       6
+0043 getvarbit                    14945536 ; varbit 58381
+0044 gosub                        734
+0045 push                         37398
+0046 push                         3503
+0047 op947_540                    0
+0048 op947_e4                     0
+0049 push                         0
+0050 setvar                       33564928 ; varp 131113
+0051 gosub                        2464
+0052 gosub                        2466
+0053 iload                        0
+0054 push                         96797488
+0055 op947_e4                     0
+0056 iload                        0
+0057 push                         96797551
+0058 op947_e4                     0
+0059 iload                        0
+0060 push                         1
+0061 branch_eq                    1
+0062 branch                       4
+0063 push                         6
+0064 push                         0
+0065 op947_6fe                    0
+0066 branch                       6
+0067 push                         6
+0068 getvar                       33807104 ; varp 132059
+0069 gosub                        42
+0070 op947_6fe                    0
+0071 push                         0
+0072 setvar                       33564928 ; varp 131113
+0073 push                         -1
+0074 push                         9
+0075 gosub                        8702
+0076 gosub                        20344
+0077 return                       0
+SWITCHES []

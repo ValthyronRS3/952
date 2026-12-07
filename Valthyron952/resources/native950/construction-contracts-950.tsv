@@ -1,0 +1,198 @@
+# SKILLS11 construction: Construction Contracts (RS3 wiki "Construction Contracts", sections Locations and Furniture, 28 Sep 2026).
+# contractee <key> <display> <town> <directions>   (wiki Locations table, "Directions" = as appearing in the contract)
+# spot <key> <base multiloc id> <x> <y> <plane> <furniture>
+#   The wiki map pins of each contractee resolved to the 950 map multiloc on that tile whose form 1 is a "<furniture> space"
+#   Repair families use the exact client DB116 object/product tuples (paired950), including Shelf/Shelves and both bed sizes.
+contractee	aggie	Aggie	Draynor Village	Can be found to the west of the town centre.
+contractee	bartender	The bartender	Varrock	Can be found on the road leading north from the Varrock lodestone.
+contractee	bob	Bob's Brilliant Axes	Lumbridge	Can be found west of the Lumbridge graveyard.
+contractee	charos	Charos	Varrock	Can be found south of the Varrock estate agent.
+contractee	aereck	Father Aereck	Lumbridge	Can be found outside the Lumbridge courtyard.
+contractee	ned	Ned	Draynor Village	Can be found northeast of the bank.
+contractee	shopedge	The shopkeeper	Edgeville	Can be found north-west of the bank.
+contractee	shoplumb	The shopkeeper	Lumbridge	Can be found north of the castle.
+contractee	shopvarr	The shopkeeper	Varrock	Can be found southeast of the main square.
+contractee	victoria	Victoria	Lumbridge	Can be found south of the Lumbridge lodestone.
+contractee	wom	The Wise Old Man	Draynor Village	Can be found north of the bank.
+spot	aggie	118431	3081	3262	0	Wardrobe
+spot	aggie	118435	3086	3262	0	Lighting
+spot	aggie	118434	3081	3261	0	Lighting
+spot	aggie	118432	3081	3258	0	Wardrobe
+spot	aggie	118433	3085	3258	0	Lighting
+spot	aggie	118430	3081	3257	0	Bench
+spot	aggie	118439	3081	3262	1	Wardrobe
+spot	aggie	118441	3088	3261	1	Chair
+spot	aggie	118436	3081	3260	1	Lighting
+spot	aggie	118438	3088	3260	1	Lighting
+spot	aggie	118440	3087	3258	1	Bed (large)
+spot	aggie	118437	3085	3258	1	Lighting
+spot	bartender	118397	3220	3402	1	Bed (large)
+spot	bartender	118399	3231	3401	1	Bed (small)
+spot	bartender	118407	3232	3402	1	Chest
+spot	bartender	118406	3218	3401	1	Chest
+spot	bartender	118408	3218	3400	1	Portrait
+spot	bartender	118403	3223	3399	1	Drawers
+spot	bartender	118404	3232	3399	1	Drawers
+spot	bartender	118409	3223	3398	1	Portrait
+spot	bartender	118400	3227	3397	1	Bookcase
+spot	bartender	118398	3220	3395	1	Bed (small)
+spot	bartender	118405	3221	3396	1	Drawers
+spot	bartender	118410	3218	3395	1	Portrait
+spot	bartender	118401	3232	3394	1	Bookcase
+spot	bartender	118402	3232	3393	1	Bookcase
+spot	bob	118286	3233	3205	0	Shelves
+spot	bob	118287	3227	3201	0	Shelves
+spot	bob	118288	3233	3201	0	Shelves
+spot	bob	118293	3233	3205	1	Table
+spot	bob	118294	3227	3204	1	Drawers
+spot	bob	118291	3233	3204	1	Wardrobe
+spot	bob	118290	3227	3202	1	Bed (large)
+spot	bob	118295	3227	3201	1	Drawers
+spot	bob	118289	3231	3201	1	Bookcase
+spot	bob	118292	3233	3202	1	Table
+spot	charos	118347	3237	3454	0	Chair
+spot	charos	118349	3242	3454	0	Bookcase
+spot	charos	118345	3237	3452	0	Chair
+spot	charos	118350	3237	3450	0	Portrait
+spot	charos	118353	3240	3447	0	Shelf
+spot	charos	118355	3241	3447	0	Shelves
+spot	charos	118352	3242	3447	0	Shelf
+spot	charos	118358	3237	3454	1	Chest
+spot	charos	118359	3242	3454	1	Drawers
+spot	charos	118357	3237	3452	1	Bookcase
+spot	charos	118356	3243	3452	1	Bookcase
+spot	charos	118361	3237	3450	1	Portrait
+spot	charos	118362	3242	3450	1	Portrait
+spot	charos	118363	3240	3446	1	Portrait
+spot	aereck	118317	3242	3215	0	Votary
+spot	aereck	118316	3245	3214	0	Organ
+spot	aereck	118318	3249	3215	0	Votary
+spot	aereck	118328	3243	3213	0	Ladder
+spot	aereck	118329	3248	3213	0	Ladder
+spot	aereck	118322	3242	3213	0	Lighting
+spot	aereck	118312	3243	3212	0	Pew
+spot	aereck	118314	3247	3212	0	Pew
+spot	aereck	118323	3249	3212	0	Lighting
+spot	aereck	118308	3243	3210	0	Pew
+spot	aereck	118310	3247	3210	0	Pew
+spot	aereck	118324	3249	3210	0	Lighting
+spot	aereck	118325	3249	3209	0	Lighting
+spot	aereck	118304	3243	3208	0	Pew
+spot	aereck	118306	3247	3208	0	Pew
+spot	aereck	118327	3242	3206	0	Lighting
+spot	aereck	118326	3249	3207	0	Lighting
+spot	aereck	118321	3245	3206	0	Altar
+spot	aereck	118319	3242	3204	0	Stand
+spot	aereck	118320	3249	3204	0	Stand
+spot	ned	118423	3098	3260	0	Chair
+spot	ned	118415	3099	3260	0	Stool
+spot	ned	118417	3100	3260	0	Shelves
+spot	ned	118418	3101	3260	0	Shelves
+spot	ned	118421	3097	3259	0	Lighting
+spot	ned	118420	3102	3258	0	Lighting
+spot	ned	118414	3099	3258	0	Table
+spot	ned	118422	3097	3256	0	Lighting
+spot	ned	118416	3099	3257	0	Stool
+spot	ned	118419	3102	3256	0	Lighting
+spot	ned	118413	3098	3255	0	Wheel
+spot	ned	118411	3098	3254	0	Bench
+spot	ned	118428	3097	3260	1	Drawers
+spot	ned	118424	3098	3259	1	Bed (large)
+spot	ned	118429	3101	3260	1	Chair
+spot	ned	118427	3097	3258	1	Lighting
+spot	ned	118426	3102	3257	1	Lighting
+spot	ned	118425	3097	3256	1	Shelves
+spot	shopedge	118469	3077	3513	0	Shelves
+spot	shopedge	118476	3078	3513	0	Lighting
+spot	shopedge	118468	3079	3513	0	Shelves
+spot	shopedge	118470	3076	3512	0	Shelves
+spot	shopedge	118471	3076	3510	0	Shelves
+spot	shopedge	118472	3076	3509	0	Shelves
+spot	shopedge	118475	3084	3509	0	Lighting
+spot	shopedge	118477	3079	3507	0	Lighting
+spot	shopedge	118479	3076	3513	1	Bed (small)
+spot	shopedge	118486	3084	3512	1	Table
+spot	shopedge	118485	3081	3510	1	Table
+spot	shopedge	118484	3082	3511	1	Chair
+spot	shopedge	118482	3080	3510	1	Chair
+spot	shopedge	118483	3082	3510	1	Chair
+spot	shopedge	118478	3077	3507	1	Bed (large)
+spot	shopedge	118487	3084	3508	1	Wardrobe
+spot	shopedge	118480	3076	3507	1	Drawers
+spot	shopedge	118481	3079	3507	1	Drawers
+spot	shoplumb	118330	3216	3243	0	Shelves
+spot	shoplumb	118335	3211	3241	0	Shelves
+spot	shoplumb	118336	3213	3241	0	Table
+spot	shoplumb	118337	3215	3241	0	Table
+spot	shoplumb	118334	3211	3240	0	Shelves
+spot	shoplumb	118331	3218	3240	0	Shelves
+spot	shoplumb	118333	3213	3239	0	Shelves
+spot	shoplumb	118332	3214	3239	0	Shelves
+spot	shoplumb	118344	3211	3243	1	Stove
+spot	shoplumb	118343	3214	3243	1	Shelves
+spot	shoplumb	118340	3216	3243	1	Drawers
+spot	shoplumb	118338	3217	3242	1	Bed (large)
+spot	shoplumb	118339	3212	3239	1	Bed (small)
+spot	shoplumb	118341	3211	3239	1	Drawers
+spot	shoplumb	118342	3218	3239	1	Desk
+spot	shopvarr	118372	3218	3418	0	Shelves
+spot	shopvarr	118364	3220	3418	0	Shelves
+spot	shopvarr	118373	3218	3417	0	Shelves
+spot	shopvarr	118365	3220	3417	0	Shelves
+spot	shopvarr	118374	3218	3416	0	Shelves
+spot	shopvarr	118375	3218	3414	0	Shelves
+spot	shopvarr	118366	3220	3414	0	Shelves
+spot	shopvarr	118369	3218	3411	0	Shelves
+spot	shopvarr	118368	3219	3411	0	Shelves
+spot	shopvarr	118367	3220	3411	0	Shelves
+spot	shopvarr	118371	3215	3410	0	Shelves
+spot	shopvarr	118370	3217	3410	0	Shelves
+spot	shopvarr	118387	3215	3419	1	Shelf
+spot	shopvarr	118388	3216	3419	1	Shelf
+spot	shopvarr	118394	3217	3419	1	Lighting
+spot	shopvarr	118389	3218	3419	1	Shelf
+spot	shopvarr	118386	3214	3418	1	Shelf
+spot	shopvarr	118383	3219	3417	1	Stool
+spot	shopvarr	118385	3214	3417	1	Shelf
+spot	shopvarr	118380	3215	3416	1	Bed (large)
+spot	shopvarr	118381	3218	3416	1	Table
+spot	shopvarr	118395	3214	3416	1	Portrait
+spot	shopvarr	118382	3217	3416	1	Stool
+spot	shopvarr	118384	3219	3416	1	Stool
+spot	shopvarr	118393	3214	3415	1	Lighting
+spot	shopvarr	118396	3214	3414	1	Portrait
+spot	shopvarr	118391	3219	3415	1	Shelf
+spot	shopvarr	118392	3219	3414	1	Shelf
+spot	victoria	118296	3229	3208	0	Bookcase
+spot	victoria	118297	3230	3206	0	Sink
+spot	victoria	118298	3232	3206	0	Chair
+spot	victoria	118299	3232	3209	1	Drawers
+spot	victoria	118300	3233	3208	1	Bed (large)
+spot	victoria	118302	3229	3206	1	Table
+spot	victoria	118303	3230	3206	1	Chair
+spot	victoria	118301	3231	3206	1	Wardrobe
+spot	wom	118453	3090	3255	0	Bookcase
+spot	wom	118449	3091	3255	0	Bookcase
+spot	wom	118442	3092	3255	0	Portrait
+spot	wom	118444	3086	3253	0	Bench
+spot	wom	118451	3087	3254	0	Bookcase
+spot	wom	118454	3094	3254	0	Bookcase
+spot	wom	118452	3087	3253	0	Bookcase
+spot	wom	118445	3089	3253	0	Bookcase
+spot	wom	118446	3090	3253	0	Bookcase
+spot	wom	118447	3091	3253	0	Bookcase
+spot	wom	118448	3092	3253	0	Bookcase
+spot	wom	118450	3094	3253	0	Bookcase
+spot	wom	118455	3087	3252	0	Bookcase
+spot	wom	118443	3089	3251	0	Lighting
+spot	wom	118456	3093	3251	0	Desk
+spot	wom	118459	3089	3255	1	Bookcase
+spot	wom	118460	3090	3255	1	Bookcase
+spot	wom	118466	3091	3255	1	Bookcase
+spot	wom	118465	3093	3255	1	Bookcase
+spot	wom	118467	3094	3254	1	Bookcase
+spot	wom	118457	3091	3253	1	Bookcase
+spot	wom	118458	3092	3253	1	Bookcase
+spot	wom	118462	3094	3253	1	Bookcase
+spot	wom	118463	3094	3252	1	Bookcase
+spot	wom	118464	3088	3251	1	Bookcase

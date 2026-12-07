@@ -1,0 +1,106 @@
+SCRIPT 12154 SWITCHES [{0: 1, 1: 4, 2: 7, 3: 10, 4: 13}, {0: 1, 1: 6, 2: 11, 3: 16, 4: 21}, {0: 1, 1: 4, 2: 7, 3: 10, 4: 13}]
+0 035e iload        0
+1 04c1              0
+2 0592 istore       2
+3 035e iload        1
+4 04c1              0
+5 035e iload        0
+6 033b              0
+7 035e iload        2
+8 035e iload        1
+9 033b              0
+10 0511 push         (0, 0)
+11 0592 istore       3
+12 0511 push         (0, 0)
+13 0592 istore       4
+14 035e iload        0
+15 05a2              0
+16 0511 push         (0, 1)
+17 0647 branch_eq    1
+18 0713 branch       3
+19 0511 push         (0, 5534)
+20 071f              0
+21 0592 istore       3
+22 035e iload        1
+23 05a2              0
+24 0511 push         (0, 1)
+25 0647 branch_eq    1
+26 0713 branch       3
+27 0511 push         (0, 5534)
+28 071f              0
+29 0592 istore       4
+30 0511 push         (0, 0)
+31 0592 istore       5
+32 0511 push         (0, 0)
+33 0592 istore       6
+34 035e iload        3
+35 051a switch       0
+36 0713 branch       14
+37 0030 getvarbit    7747584
+38 0592 istore       5
+39 0713 branch       11
+40 0030 getvarbit    7747840
+41 0592 istore       5
+42 0713 branch       8
+43 0030 getvarbit    7748096
+44 0592 istore       5
+45 0713 branch       5
+46 0030 getvarbit    7748352
+47 0592 istore       5
+48 0713 branch       2
+49 0030 getvarbit    7748608
+50 0592 istore       5
+51 035e iload        4
+52 051a switch       1
+53 0713 branch       24
+54 0030 getvarbit    7747584
+55 0592 istore       6
+56 035e iload        5
+57 00a2 setvarbit    7747584
+58 0713 branch       19
+59 0030 getvarbit    7747840
+60 0592 istore       6
+61 035e iload        5
+62 00a2 setvarbit    7747840
+63 0713 branch       14
+64 0030 getvarbit    7748096
+65 0592 istore       6
+66 035e iload        5
+67 00a2 setvarbit    7748096
+68 0713 branch       9
+69 0030 getvarbit    7748352
+70 0592 istore       6
+71 035e iload        5
+72 00a2 setvarbit    7748352
+73 0713 branch       4
+74 0030 getvarbit    7748608
+75 0592 istore       6
+76 035e iload        5
+77 00a2 setvarbit    7748608
+78 035e iload        3
+79 051a switch       2
+80 0713 branch       14
+81 035e iload        6
+82 00a2 setvarbit    7747584
+83 0713 branch       11
+84 035e iload        6
+85 00a2 setvarbit    7747840
+86 0713 branch       8
+87 035e iload        6
+88 00a2 setvarbit    7748096
+89 0713 branch       5
+90 035e iload        6
+91 00a2 setvarbit    7748352
+92 0713 branch       2
+93 035e iload        6
+94 00a2 setvarbit    7748608
+95 0895 gosub        12152
+96 0511 push         (0, 40090)
+97 0511 push         (0, 1)
+98 0511 push         (0, 0)
+99 0511 push         (0, 120)
+100 0511 push         (0, 350)
+101 05e9              0
+102 0895 gosub        12125
+103 0895 gosub        12150
+104 0495 return       0

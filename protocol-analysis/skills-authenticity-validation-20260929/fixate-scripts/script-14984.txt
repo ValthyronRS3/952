@@ -1,0 +1,116 @@
+SCRIPT 14984 SWITCHES []
+0 0511 push         (0, 0)
+1 0592 istore       4
+2 0511 push         (0, 0)
+3 0592 istore       5
+4 0511 push         (0, 0)
+5 0592 istore       6
+6 035e iload        1
+7 0511 push         (0, -1)
+8 0647 branch_eq    1
+9 0713 branch       7
+10 035e iload        0
+11 0895 gosub        8407
+12 0592 istore       4
+13 035e iload        0
+14 0895 gosub        8408
+15 0592 istore       5
+16 0713 branch       5
+17 035e iload        0
+18 035e iload        1
+19 0895 gosub        8406
+20 0592 istore       5
+21 0592 istore       4
+22 035e iload        1
+23 0511 push         (0, -1)
+24 0647 branch_eq    1
+25 0713 branch       4
+26 035e iload        0
+27 05a2              0
+28 0511 push         (0, 1)
+29 0647 branch_eq    6
+30 035e iload        0
+31 035e iload        1
+32 0109              0
+33 0511 push         (0, 1)
+34 0647 branch_eq    1
+35 0713 branch       16
+36 035e iload        4
+37 035e iload        2
+38 0511 push         (0, 2)
+39 0585 divide       0
+40 0730              0
+41 06dc              0
+42 0511 push         (0, 2)
+43 0585 divide       0
+44 001d add          0
+45 0592 istore       4
+46 035e iload        5
+47 035e iload        3
+48 0730              0
+49 0592 istore       5
+50 0511 push         (0, 1)
+51 0592 istore       6
+52 0895 gosub        10074
+53 0592 istore       7
+54 0511 push         (0, 1)
+55 0895 gosub        15709
+56 0592 istore       8
+57 035e iload        7
+58 087a              0
+59 0592 istore       9
+60 035e iload        7
+61 054e              0
+62 0592 istore       10
+63 0511 push         (0, 0)
+64 0592 istore       11
+65 0511 push         (0, 0)
+66 0592 istore       12
+67 01ca getvar       35193600
+68 0511 push         (0, 0)
+69 0412 branch_ne    1
+70 0713 branch       5
+71 0895 gosub        14244
+72 0592 istore       10
+73 0592 istore       9
+74 0592 istore       12
+75 0592 istore       11
+76 035e iload        11
+77 035e iload        4
+78 035e iload        9
+79 035e iload        2
+80 0730              0
+81 04d3 min          0
+82 01f9 max          0
+83 0592 istore       4
+84 035e iload        12
+85 035e iload        5
+86 035e iload        10
+87 035e iload        3
+88 0730              0
+89 04d3 min          0
+90 01f9 max          0
+91 0592 istore       5
+92 035e iload        8
+93 05a2              0
+94 0511 push         (0, 1)
+95 0647 branch_eq    1
+96 0713 branch       17
+97 035e iload        6
+98 0511 push         (0, 1)
+99 0647 branch_eq    1
+100 0713 branch       7
+101 035e iload        4
+102 035e iload        5
+103 0511 push         (0, 0)
+104 0511 push         (0, 0)
+105 035e iload        8
+106 07c5              0
+107 0713 branch       6
+108 0511 push         (0, 0)
+109 0511 push         (0, 0)
+110 0511 push         (0, 1)
+111 0511 push         (0, 1)
+112 035e iload        8
+113 07c5              0
+114 0495 return       0

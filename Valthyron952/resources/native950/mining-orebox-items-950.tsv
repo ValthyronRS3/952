@@ -1,0 +1,52 @@
+# Items an ore box stores (Ore boxes and Stone spirits wiki pages). tier = lowest box tier that stores the item; capacityLevel = Mining level
+# raising the 100 cap to 120 (not applied when fixed100 = Y: silver, gold and platinum ores stay at 100; spirits have ordinary stack capacity). spiritItem = the stone
+# spirit consumed when the ore is mined (one spirit per base ore; the primal spirit is shared by all primal ores). Stone spirit tiers follow
+# their ore ("stored in ore boxes of the same or higher tier").
+# itemId	kind	tier	capacityLevel	fixed100	spiritItem
+436	ORE	0	7	N	44799
+438	ORE	0	7	N	44800
+440	ORE	1	18	N	44801
+453	ORE	2	29	N	44804
+442	ORE	2	29	Y	44802
+447	ORE	3	37	N	44805
+449	ORE	4	41	N	44807
+44820	ORE	4	41	N	44806
+444	ORE	4	41	Y	44803
+451	ORE	5	55	N	44808
+44822	ORE	6	66	N	44809
+44824	ORE	6	66	N	44810
+44826	ORE	7	72	N	44811
+44828	ORE	7	72	N	44812
+21778	ORE	8	85	N	44813
+44830	ORE	9	95	N	44814
+44832	ORE	9	95	N	44815
+57175	ORE	10	102	N	57174
+57177	ORE	10	102	N	57174
+57179	ORE	10	102	N	57174
+57181	ORE	10	102	N	57174
+57183	ORE	10	102	N	57174
+57185	ORE	10	102	N	57174
+57187	ORE	10	102	N	57174
+57189	ORE	10	102	N	57174
+57191	ORE	10	102	N	57174
+57193	ORE	10	102	N	57174
+59207	ORE	10	102	Y	59209
+44799	SPIRIT	0	7	N	-
+44800	SPIRIT	0	7	N	-
+44801	SPIRIT	1	18	N	-
+44804	SPIRIT	2	29	N	-
+44802	SPIRIT	2	29	Y	-
+44805	SPIRIT	3	37	N	-
+44807	SPIRIT	4	41	N	-
+44806	SPIRIT	4	41	N	-
+44803	SPIRIT	4	41	Y	-
+44808	SPIRIT	5	55	N	-
+44809	SPIRIT	6	66	N	-
+44810	SPIRIT	6	66	N	-
+44811	SPIRIT	7	72	N	-
+44812	SPIRIT	7	72	N	-
+44813	SPIRIT	8	85	N	-
+44814	SPIRIT	9	95	N	-
+44815	SPIRIT	9	95	N	-
+57174	SPIRIT	10	102	N	-
+59209	SPIRIT	10	102	Y	-

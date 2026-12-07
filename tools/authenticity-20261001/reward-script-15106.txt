@@ -1,0 +1,46 @@
+SWITCHES []
+0 0511 push         (2, '')
+1 0717 sstore       0
+2 0030 getvarbit    12212992
+3 0511 push         (0, 0)
+4 0647 branch_eq    1
+5 0713 branch       14
+6 0511 push         (0, 11010118)
+7 0511 push         (0, 28222)
+8 0511 push         (0, 0)
+9 0511 push         (0, 0)
+10 0895 gosub        13960
+11 0511 push         (0, 1428)
+12 0511 push         (0, 11010119)
+13 033b              0
+14 0511 push         (0, 128)
+15 0511 push         (0, 11010119)
+16 07be              0
+17 0511 push         (2, 'Switch to noted withdrawal mode.')
+18 0717 sstore       0
+19 0713 branch       13
+20 0511 push         (0, 11010118)
+21 0511 push         (0, 28222)
+22 0511 push         (0, 0)
+23 0511 push         (0, 1)
+24 0895 gosub        13960
+25 0511 push         (0, 1427)
+26 0511 push         (0, 11010119)
+27 033b              0
+28 0511 push         (0, 0)
+29 0511 push         (0, 11010119)
+30 07be              0
+31 0511 push         (2, 'Switch to item withdrawal mode.')
+32 0717 sstore       0
+33 0511 push         (0, 1)
+34 025a sload        0
+35 0511 push         (0, 11010118)
+36 0113              0
+37 0511 push         (0, 10009)
+38 025a sload        0
+39 0511 push         (0, -2147483645)
+40 0511 push         (0, -2147483643)
+41 0511 push         (2, 'sii')
+42 0511 push         (0, 11010118)
+43 054b              0
+44 0495 return       0

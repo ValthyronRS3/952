@@ -1,0 +1,81 @@
+{{Otheruses|the low level location}}
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine tree
+|image = [[File:Divine tree.png]]
+|release = [[20 August]] [[2013]]
+|update = Divination Skill - Now Live
+|members = Yes
+|quest = no
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 70
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to chop logs. Others may use your tree, and have a chance to give you additional logs in noted form when they do. Chopping requires a minimum Woodcutting level of 1.
+|weight = 0.5
+|id = 29304
+|calcvalue = {GETotalqty¦name1=Pale energy¦qty1=5¦name2=Logs¦qty2=20}
+|leagueRegion = No
+}}
+[[File:Divine tree detail.png|left|120px]]
+The '''divine tree''' is a [[divine location]] that could be created at level 7 [[Divination]], using 5 [[Pale energy]] and 20 [[logs]]. It can then be chopped by anyone for logs. If anyone other than the owner chops it, the owner can randomly be awarded [[note]]d logs.
+
+==Woodcutting info==
+{{Woodcutting info
+|name = Divine tree
+|level = 1
+|xp = 
+|tool = [[Hatchets|Hatchet]]
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 7
+|skill1boostable = 
+|skill1exp = 1.8
+|mat1 = Pale energy
+|mat1img = Pale energy 1.png
+|mat1qty = 5
+|mat2 = Logs
+|mat2qty = 20
+|output1 = Divine tree
+|output1cost = No
+|bucket=no
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineWC|name=Logs|level=1|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 7
+|category = divination
+|calcvalue = {#expr:{{GEP|Pale energy|5}} + {{GEP|Logs|20}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=update|update=Divination Skill - Now Live|date=20 August 2013}}
+** Added to game.
+}}
+
+{{Divine locations}}

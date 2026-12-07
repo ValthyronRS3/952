@@ -1,0 +1,22 @@
+SCRIPT 6423 SWITCHES []
+0 0511 push         (0, 0)
+1 0592 istore       8
+2 0511 push         (0, 0)
+3 0592 istore       9
+4 035e iload        0
+5 025a sload        0
+6 035e iload        3
+7 04d0              0
+8 035e iload        4
+9 035e iload        5
+10 035e iload        6
+11 035e iload        7
+12 0895 gosub        7775
+13 0592 istore       9
+14 0592 istore       8
+15 035e iload        1
+16 035e iload        2
+17 035e iload        8
+18 035e iload        9
+19 0895 gosub        14984
+20 0495 return       0

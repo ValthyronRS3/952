@@ -1,0 +1,80 @@
+// script 6346  args int=3 str=0 callers=5690,5691
+0000 push                         ""
+0001 sstore                       0
+0002 push                         -1
+0003 istore                       3
+0004 iload                        0
+0005 switch                       0
+0006 branch                       67
+0007 getvarbit                    7737088 ; varbit 30223
+0008 push                         105
+0009 op947_3f2                    1
+0010 branch                       24
+0011 push                         12
+0012 op947_14                     0
+0013 push                         80
+0014 op947_454                    1
+0015 branch                       19
+0016 push                         25
+0017 op947_14                     0
+0018 push                         80
+0019 op947_454                    1
+0020 branch                       14
+0021 push                         13
+0022 op947_14                     0
+0023 push                         80
+0024 op947_454                    1
+0025 branch                       9
+0026 push                         26544
+0027 istore                       3
+0028 push                         "Visit the <col=FFFFFF>Invention Guild</col> north-east of the <col=FFFFFF>Falador lodestone</col> to get started."
+0029 sstore                       0
+0030 iload                        2
+0031 sload                        0
+0032 iload                        3
+0033 gosub                        8790
+0034 return                       0
+0035 branch                       38
+0036 iload                        1
+0037 push                         4
+0038 branch_eq                    1
+0039 branch                       7
+0040 push                         "Potency of an incense affects how powerful its effect is. Potency starts at 1 when incense is lit and will increase every 10 minutes, capping at 4, as long as the incense doesn't run out. Overloading incense means it starts at full potency, but uses 6 incense sticks in the process."
+0041 sstore                       0
+0042 iload                        2
+0043 sload                        0
+0044 iload                        3
+0045 gosub                        8790
+0046 return                       0
+0047 branch                       26
+0048 getvarbit                    11894528 ; varbit 46463
+0049 push                         100
+0050 op947_3f2                    1
+0051 branch                       10
+0052 push                         10785
+0053 istore                       3
+0054 push                         "Visit the <col=FFFFFF>Archaeology campus</col> east of the <col=FFFFFF>Varrock lodestone</col> to get started."
+0055 sstore                       0
+0056 iload                        2
+0057 sload                        0
+0058 iload                        3
+0059 gosub                        8790
+0060 return                       0
+0061 branch                       12
+0062 iload                        1
+0063 switch                       1
+0064 branch                       9
+0065 branch                       8
+0066 branch                       7
+0067 push                         "Relics are objects of immense power which can be found on your archaeological journey.<br>The power that is contained within these relics can be harnessed by offering them to the <col=FFFFFF>Monolith</col> at the <col=FFFFFF>Archaeology campus</col>."
+0068 sstore                       0
+0069 iload                        2
+0070 sload                        0
+0071 iload                        3
+0072 gosub                        8790
+0073 return                       0
+0074 iload                        2
+0075 return                       0
+0076 push                         0
+0077 return                       0
+SWITCHES [{"17":30,"27":1,"28":42},{"4":1,"5":1,"6":1,"7":1,"8":1,"9":1,"10":1,"11":2,"12":3}]

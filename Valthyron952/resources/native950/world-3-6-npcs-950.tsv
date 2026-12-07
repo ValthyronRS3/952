@@ -1,0 +1,147 @@
+# world-3-6: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 1536..2047, y 3072..3583.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 122 rows over 14 distinct ids and 9 regions; 105 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 1876..2020, y 3094..3240.
+# Wiki pages this block draws from, most pins first:
+#   [[Firefly (The Lost Grove)]] x70; [[Vinecrawler]] x13; [[Moss golem]] x12; [[Bulbous crawler]] x8
+#   [[Mossy rock (NPC)]] x8; [[Will o' the wisp]] x5; [[Chester]] x1; [[Headless moss golem]] x1; [[Juna]] x1
+#   [[Merethiel]] x1
+24831	1931	3224	0	5	Bulbous crawler	world-3-6
+24831	1946	3228	0	5	Bulbous crawler	world-3-6
+24831	1946	3240	0	5	Bulbous crawler	world-3-6
+24831	1952	3236	0	5	Bulbous crawler	world-3-6
+24831	1953	3224	0	5	Bulbous crawler	world-3-6
+24831	1957	3229	0	5	Bulbous crawler	world-3-6
+24831	1961	3236	0	5	Bulbous crawler	world-3-6
+24831	1966	3227	0	5	Bulbous crawler	world-3-6
+24848	1930	3131	0	0	Chester	world-3-6
+24842	1894	3155	0	0	Firefly	world-3-6
+24842	1894	3156	0	0	Firefly	world-3-6
+24842	1894	3157	0	0	Firefly	world-3-6
+24842	1895	3155	0	0	Firefly	world-3-6
+24842	1895	3156	0	0	Firefly	world-3-6
+24842	1895	3157	0	0	Firefly	world-3-6
+24842	1896	3155	0	0	Firefly	world-3-6
+24842	1896	3156	0	0	Firefly	world-3-6
+24842	1896	3157	0	0	Firefly	world-3-6
+24841	1902	3097	0	0	Firefly	world-3-6
+24841	1902	3098	0	0	Firefly	world-3-6
+24841	1902	3099	0	0	Firefly	world-3-6
+24841	1903	3097	0	0	Firefly	world-3-6
+24841	1903	3098	0	0	Firefly	world-3-6
+24841	1903	3099	0	0	Firefly	world-3-6
+24841	1904	3097	0	0	Firefly	world-3-6
+24841	1904	3098	0	0	Firefly	world-3-6
+24841	1904	3099	0	0	Firefly	world-3-6
+24842	1910	3205	0	0	Firefly	world-3-6
+24842	1911	3204	0	0	Firefly	world-3-6
+24842	1911	3205	0	0	Firefly	world-3-6
+24842	1911	3206	0	0	Firefly	world-3-6
+24842	1912	3204	0	0	Firefly	world-3-6
+24842	1912	3205	0	0	Firefly	world-3-6
+24842	1933	3106	0	0	Firefly	world-3-6
+24842	1934	3106	0	0	Firefly	world-3-6
+24842	1934	3107	0	0	Firefly	world-3-6
+24842	1934	3109	0	0	Firefly	world-3-6
+24842	1935	3107	0	0	Firefly	world-3-6
+24842	1935	3108	0	0	Firefly	world-3-6
+24842	1935	3109	0	0	Firefly	world-3-6
+24842	1936	3106	0	0	Firefly	world-3-6
+24842	1936	3108	0	0	Firefly	world-3-6
+24841	1945	3219	0	0	Firefly	world-3-6
+24841	1946	3219	0	0	Firefly	world-3-6
+24841	1946	3220	0	0	Firefly	world-3-6
+24841	1946	3221	0	0	Firefly	world-3-6
+24841	1947	3219	0	0	Firefly	world-3-6
+24841	1947	3220	0	0	Firefly	world-3-6
+24841	1972	3095	0	0	Firefly	world-3-6
+24841	1972	3096	0	0	Firefly	world-3-6
+24841	1973	3095	0	0	Firefly	world-3-6
+24841	1973	3097	0	0	Firefly	world-3-6
+24841	1974	3096	0	0	Firefly	world-3-6
+24841	1974	3097	0	0	Firefly	world-3-6
+24841	1975	3094	0	0	Firefly	world-3-6
+24841	1993	3217	0	0	Firefly	world-3-6
+24841	1994	3216	0	0	Firefly	world-3-6
+24841	1994	3217	0	0	Firefly	world-3-6
+24841	1994	3218	0	0	Firefly	world-3-6
+24841	1995	3216	0	0	Firefly	world-3-6
+24841	1995	3217	0	0	Firefly	world-3-6
+24842	1996	3116	0	0	Firefly	world-3-6
+24842	1997	3114	0	0	Firefly	world-3-6
+24842	1998	3115	0	0	Firefly	world-3-6
+24842	1998	3116	0	0	Firefly	world-3-6
+24842	1998	3117	0	0	Firefly	world-3-6
+24842	1999	3117	0	0	Firefly	world-3-6
+24841	2014	3136	0	0	Firefly	world-3-6
+24841	2015	3137	0	0	Firefly	world-3-6
+24842	2015	3169	0	0	Firefly	world-3-6
+24842	2015	3171	0	0	Firefly	world-3-6
+24841	2016	3137	0	0	Firefly	world-3-6
+24841	2016	3138	0	0	Firefly	world-3-6
+24842	2016	3169	0	0	Firefly	world-3-6
+24842	2016	3170	0	0	Firefly	world-3-6
+24842	2016	3172	0	0	Firefly	world-3-6
+24841	2017	3136	0	0	Firefly	world-3-6
+24841	2017	3138	0	0	Firefly	world-3-6
+24842	2017	3171	0	0	Firefly	world-3-6
+24839	2019	3164	0	0	Headless moss golem	world-3-6
+29135	1959	3164	0	0	Juna	world-3-6
+24832	1993	3106	0	5	Moss golem	world-3-6
+24832	1995	3101	0	5	Moss golem	world-3-6
+24832	2000	3107	0	5	Moss golem	world-3-6
+24832	2001	3097	0	5	Moss golem	world-3-6
+24832	2004	3104	0	5	Moss golem	world-3-6
+24832	2005	3110	0	5	Moss golem	world-3-6
+24832	2007	3100	0	5	Moss golem	world-3-6
+24832	2007	3113	0	5	Moss golem	world-3-6
+24832	2008	3116	0	5	Moss golem	world-3-6
+24832	2012	3103	0	5	Moss golem	world-3-6
+24832	2012	3111	0	5	Moss golem	world-3-6
+24832	2014	3097	0	5	Moss golem	world-3-6
+24851	2010	3237	0	0	Mossy rock	world-3-6
+24852	2012	3234	0	0	Mossy rock	world-3-6
+24851	2012	3236	0	0	Mossy rock	world-3-6
+24851	2013	3233	0	0	Mossy rock	world-3-6
+24851	2016	3230	0	0	Mossy rock	world-3-6
+24852	2018	3235	0	0	Mossy rock	world-3-6
+24852	2019	3231	0	0	Mossy rock	world-3-6
+24852	2020	3227	0	0	Mossy rock	world-3-6
+24829	1969	3121	0	0	Teelee	world-3-6
+24830	1876	3124	0	5	Vinecrawler	world-3-6
+24830	1878	3128	0	5	Vinecrawler	world-3-6
+24830	1883	3122	0	5	Vinecrawler	world-3-6
+24830	1884	3130	0	5	Vinecrawler	world-3-6
+24830	1886	3115	0	5	Vinecrawler	world-3-6
+24830	1886	3138	0	5	Vinecrawler	world-3-6
+24830	1888	3143	0	5	Vinecrawler	world-3-6
+24830	1889	3120	0	5	Vinecrawler	world-3-6
+24830	1891	3129	0	5	Vinecrawler	world-3-6
+24830	1892	3136	0	5	Vinecrawler	world-3-6
+24830	1894	3115	0	5	Vinecrawler	world-3-6
+24830	1896	3109	0	5	Vinecrawler	world-3-6
+24830	1903	3109	0	5	Vinecrawler	world-3-6
+15233	1943	3181	0	0	Will o' the wisp	world-3-6
+15233	1946	3169	0	0	Will o' the wisp	world-3-6
+15233	1953	3185	0	0	Will o' the wisp	world-3-6
+15233	1957	3178	0	0	Will o' the wisp	world-3-6
+15233	1958	3167	0	0	Will o' the wisp	world-3-6

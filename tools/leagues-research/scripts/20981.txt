@@ -1,0 +1,31 @@
+// script 20981  args int=1 str=0 callers=
+0000 push                         -1
+0001 switch                       0
+0002 branch                       15
+0003 push                         0
+0004 return                       0
+0005 branch                       21
+0006 iload                        0
+0007 push                         1368080
+0008 push                         0
+0009 db_getfield                  0
+0010 return                       0
+0011 branch                       15
+0012 iload                        0
+0013 push                         1368096
+0014 push                         0
+0015 db_getfield                  0
+0016 return                       0
+0017 branch                       9
+0018 push                         "League "
+0019 push                         -1
+0020 push                         10
+0021 op947_2b5                    0
+0022 push                         " has not been plugged in to task validation."
+0023 op947_267                    3
+0024 gosub                        12478
+0025 push                         0
+0026 return                       0
+0027 push                         -1
+0028 return                       0
+SWITCHES [{"1":4,"2":10,"-1":1}]

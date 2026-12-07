@@ -1,0 +1,243 @@
+# combat2: the authored rows the catalogue refuses with "special attack style requires an
+# encounter script". Their attackStyle is SPECIAL / SPECIAL2 / MAGIC (a one-off spelling),
+# none of which names a basic attack the generic loop can run. Each needs a scripted
+# encounter: a phase/rotation owner, the special attack itself, and - for anything that
+# throws or casts - a verified projectile graphic, which this revision still lacks.
+# The legacySpawnRows column is the number of rows this id has in the legacy
+# data/npcs/spawns.json table (the file the live server drains with
+# -Dvalthyron952.npcSpawns=true). It is a spawn-TABLE count, NOT proof of placement:
+# nothing here was observed in decoded NPC_INFO frames, and only 5 of the 58 ids with
+# a row also appear in this revision's own resources/native950/*-npcs-950.tsv overlays.
+id	name950	authoredStyle	legacySpawnRows	authoredMaxHit	attackProjectile	attackGfx	wikiPage
+1591	Iron dragon	SPECIAL	38	203	-1	-1	
+1592	Steel dragon	SPECIAL	33	225	-1	-1	
+15463	Mature grotworm	SPECIAL	24	180	-1	-1	
+14301	Glacor	SPECIAL	22	294	-1	-1	
+21135	Adamant dragon	SPECIAL	20	410	-1	-1	
+8833	Living rock striker	SPECIAL	17	140	-1	-1	
+19109	Celestial dragon	SPECIAL	16	300	-1	-1	
+53	Red dragon	SPECIAL2	14	144	-1	-1	
+55	Blue dragon	SPECIAL2	12	110	-1	-1	
+24595	Corrupted dust devil	SPECIAL	12	112	-1	-1	
+21136	Rune dragon	SPECIAL	11	460	-1	-1	
+51	Frost dragon	SPECIAL	10	213	-1	-1	
+941	Green dragon	SPECIAL2	9	85	-1	-1	
+1590	Bronze dragon	SPECIAL	9	123	-1	-1	
+22001	Camel Warrior	SPECIAL	9	300	-1	-1	
+5362	Brutal green dragon	SPECIAL	8	182	-1	-1	
+20290	Edimmu	SPECIAL	7	300	-1	-1	
+4681	Blue dragon	SPECIAL2	6	110	-1	-1	
+24170	Dragonstone dragon	SPECIAL	6	500	-1	-1	
+24171	Onyx dragon	SPECIAL	6	500	-1	-1	
+24172	Hydrix dragon	SPECIAL	6	600	-1	-1	
+5363	Mithril dragon	SPECIAL	5	300	-1	-1	
+8349	Tormented demon	SPECIAL	5	269	-1	-1	
+4677	Green dragon	SPECIAL2	4	85	-1	-1	
+4678	Green dragon	SPECIAL2	4	85	-1	-1	
+4679	Green dragon	SPECIAL2	3	85	-1	-1	
+14973	Kal'gerion demon	SPECIAL	3	500	-1	-1	
+54	Black dragon	SPECIAL2	2	214	-1	-1	
+13465	Revenant imp	SPECIAL	2	90	-1	-1	
+14974	Kal'gerion demon	SPECIAL	2	500	-1	-1	
+14975	Kal'gerion demon	SPECIAL	2	500	-1	-1	
+14976	Kal'gerion demon	SPECIAL	2	500	-1	-1	
+14977	Kal'gerion demon	SPECIAL	2	500	-1	-1	
+50	King Black Dragon	SPECIAL	1	254	-1	-1	
+742	Elvarg	SPECIAL2	1	100	-1	-1	
+1158	Kalphite Queen	SPECIAL	1	314	-1	-1	
+3200	Chaos Elemental	SPECIAL	1	430	-1	-1	
+4675	Black dragon	SPECIAL2	1	214	-1	-1	
+4676	Black dragon	SPECIAL2	1	214	-1	-1	
+4680	Green dragon	SPECIAL2	1	85	-1	-1	
+6222	Kree'arra	SPECIAL	1	715	-1	-1	
+6247	Commander Zilyana	SPECIAL	1	315	-1	-1	
+6260	General Graardor	SPECIAL2	1	610	-1	-1	
+8133	Corporeal Beast	SPECIAL	1	513	-1	-1	
+13466	Revenant goblin	SPECIAL	1	120	-1	-1	
+13468	Revenant goblin	SPECIAL	1	120	-1	-1	
+13469	Revenant goblin	SPECIAL	1	120	-1	-1	
+13470	Revenant icefiend	SPECIAL	1	180	-1	-1	
+13471	Revenant pyrefiend	SPECIAL	1	200	-1	-1	
+13472	Revenant hobgoblin	SPECIAL	1	200	-1	-1	
+13473	Revenant vampyre	SPECIAL	1	220	-1	-1	
+13474	Revenant werewolf	SPECIAL	1	220	-1	-1	
+13476	Revenant hellhound	SPECIAL	1	250	-1	-1	
+13477	Revenant demon	SPECIAL	1	250	-1	-1	
+13478	Revenant ork	SPECIAL	1	270	-1	-1	
+13479	Revenant dark beast	SPECIAL	1	275	-1	-1	
+13480	Revenant knight	SPECIAL	1	300	-1	-1	
+13481	Revenant dragon	SPECIAL	1	302	-1	-1	
+1160	Kalphite Queen	SPECIAL	0	314	-1	-1	
+1234	Ochre Blamish Snail	SPECIAL	0	152	-1	-1	
+2743	Ket-Zek	SPECIAL	0	540	-1	-1	
+2744	Ket-Zek	SPECIAL	0	540	-1	-1	
+2745	TzTok-Jad	SPECIAL	0	998	-1	-1	
+3375	Evil Chicken	SPECIAL2	0	50	-1	-1	
+3590	Steel dragon	SPECIAL	0	0	-1	-1	
+3732	Shifter	SPECIAL	0	50	-1	-1	
+3733	Shifter	SPECIAL	0	50	-1	-1	
+3734	Shifter	SPECIAL	0	50	-1	-1	
+3735	Shifter	SPECIAL	0	60	-1	-1	
+3736	Shifter	SPECIAL	0	80	-1	-1	
+3737	Shifter	SPECIAL	0	80	-1	-1	
+3738	Shifter	SPECIAL	0	80	-1	-1	
+3739	Shifter	SPECIAL	0	80	-1	-1	
+3740	Shifter	SPECIAL	0	90	-1	-1	
+3741	Shifter	SPECIAL	0	90	-1	-1	
+4669	Red dragon	SPECIAL2	0	144	-1	-1	
+4670	Red dragon	SPECIAL2	0	144	-1	-1	
+4671	Red dragon	SPECIAL2	0	144	-1	-1	
+4672	Red dragon	SPECIAL2	0	144	-1	-1	
+4673	Black dragon	SPECIAL2	0	214	-1	-1	
+4674	Black dragon	SPECIAL2	0	214	-1	-1	
+4682	Blue dragon	SPECIAL2	0	110	-1	-1	
+4683	Blue dragon	SPECIAL2	0	110	-1	-1	
+4684	Blue dragon	SPECIAL2	0	110	-1	-1	
+8335	Mercenary mage	SPECIAL	0	3000	-1	-1	
+8350	Tormented demon	SPECIAL	0	269	-1	-1	
+8351	Tormented demon	SPECIAL	0	269	-1	-1	
+8352	Tormented demon	SPECIAL	0	269	-1	-1	
+8353	Tormented demon	SPECIAL	0	269	-1	-1	
+8354	Tormented demon	SPECIAL	0	269	-1	-1	
+8355	Tormented demon	SPECIAL	0	269	-1	-1	
+8356	Tormented demon	SPECIAL	0	269	-1	-1	
+8357	Tormented demon	SPECIAL	0	269	-1	-1	
+8358	Tormented demon	SPECIAL	0	269	-1	-1	
+8359	Tormented demon	SPECIAL	0	269	-1	-1	
+8360	Tormented demon	SPECIAL	0	269	-1	-1	
+8361	Tormented demon	SPECIAL	0	269	-1	-1	
+8362	Tormented demon	SPECIAL	0	269	-1	-1	
+8363	Tormented demon	SPECIAL	0	269	-1	-1	
+8364	Tormented demon	SPECIAL	0	269	-1	-1	
+8365	Tormented demon	SPECIAL	0	269	-1	-1	
+8366	Tormented demon	SPECIAL	0	269	-1	-1	
+8528	Nomad	SPECIAL	0	322	-1	-1	
+8529	Nomad	SPECIAL	0	322	-1	-1	
+9463	Ice strykewyrm	SPECIAL	0	170	2314	-1	
+9465	Desert strykewyrm	SPECIAL	0	110	2310	-1	
+9467	Jungle strykewyrm	SPECIAL	0	87	2312	-1	
+9948	Gluttonous behemoth	SPECIAL	0	135	-1	-1	
+9949	Gluttonous behemoth	SPECIAL	0	135	-1	-1	
+9950	Gluttonous behemoth	SPECIAL	0	135	-1	-1	
+9951	Gluttonous behemoth	SPECIAL	0	135	-1	-1	
+9952	Gluttonous behemoth	SPECIAL	0	135	-1	-1	
+9953	Gluttonous behemoth	SPECIAL	0	135	-1	-1	
+9954	Gluttonous behemoth	SPECIAL	0	169	-1	-1	
+9955	Gluttonous behemoth	SPECIAL	0	169	-1	-1	
+9956	Gluttonous behemoth	SPECIAL	0	221	-1	-1	
+9957	Gluttonous behemoth	SPECIAL	0	221	-1	-1	
+9958	Gluttonous behemoth	SPECIAL	0	221	-1	-1	
+9959	Gluttonous behemoth	SPECIAL	0	221	-1	-1	
+9960	Gluttonous behemoth	SPECIAL	0	221	-1	-1	
+9961	Gluttonous behemoth	SPECIAL	0	221	-1	-1	
+9962	Gluttonous behemoth	SPECIAL	0	300	-1	-1	
+9963	Gluttonous behemoth	SPECIAL	0	350	-1	-1	
+9964	Gluttonous behemoth	SPECIAL	0	407	-1	-1	
+9965	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9966	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9967	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9968	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9969	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9970	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9971	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9972	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9973	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9974	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9975	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9976	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9977	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9978	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9979	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9980	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9981	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9982	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9983	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9984	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9985	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9986	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9987	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9988	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9989	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9990	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9991	Astea Frostweb	SPECIAL	0	124	-1	-1	
+9992	Astea Frostweb	SPECIAL	0	177	-1	-1	
+9993	Astea Frostweb	SPECIAL	0	177	-1	-1	
+9994	Astea Frostweb	SPECIAL	0	177	-1	-1	
+9995	Astea Frostweb	SPECIAL	0	197	-1	-1	
+9996	Astea Frostweb	SPECIAL	0	197	-1	-1	
+9997	Astea Frostweb	SPECIAL	0	197	-1	-1	
+9998	Astea Frostweb	SPECIAL	0	197	-1	-1	
+9999	Astea Frostweb	SPECIAL	0	197	-1	-1	
+10000	Astea Frostweb	SPECIAL	0	197	-1	-1	
+10001	Astea Frostweb	SPECIAL	0	220	-1	-1	
+10002	Astea Frostweb	SPECIAL	0	220	-1	-1	
+10003	Astea Frostweb	SPECIAL	0	220	-1	-1	
+10004	Astea Frostweb	SPECIAL	0	220	-1	-1	
+10005	Astea Frostweb	SPECIAL	0	220	-1	-1	
+10006	Astea Frostweb	SPECIAL	0	220	-1	-1	
+10007	Astea Frostweb	SPECIAL	0	220	-1	-1	
+10008	Astea Frostweb	SPECIAL	0	220	-1	-1	
+10009	Astea Frostweb	SPECIAL	0	220	-1	-1	
+10010	Astea Frostweb	SPECIAL	0	250	-1	-1	
+10011	Astea Frostweb	SPECIAL	0	250	-1	-1	
+10012	Astea Frostweb	SPECIAL	0	250	-1	-1	
+10013	Astea Frostweb	SPECIAL	0	250	-1	-1	
+10014	Astea Frostweb	SPECIAL	0	250	-1	-1	
+10015	Astea Frostweb	SPECIAL	0	250	-1	-1	
+10016	Astea Frostweb	SPECIAL	0	300	-1	-1	
+10017	Astea Frostweb	SPECIAL	0	300	-1	-1	
+10018	Astea Frostweb	SPECIAL	0	300	-1	-1	
+10019	Astea Frostweb	SPECIAL	0	300	-1	-1	
+10020	Astea Frostweb	SPECIAL	0	300	-1	-1	
+10021	Astea Frostweb	SPECIAL	0	300	-1	-1	
+10219	Black dragon	SPECIAL	0	1	-1	-1	
+10604	Green dragon	SPECIAL	0	1	-1	-1	
+10770	Frost dragon	SPECIAL	0	1	-1	-1	
+10773	Frost dragon	SPECIAL	0	213	-1	-1	
+10776	Iron dragon	SPECIAL	0	1	-1	-1	
+10815	Red dragon	SPECIAL	0	1	-1	-1	
+11633	Frost dragon	SPECIAL	0	213	-1	-1	
+11634	Frost dragon	SPECIAL	0	213	-1	-1	
+11635	Frost dragon	SPECIAL	0	213	-1	-1	
+11636	Frost dragon	SPECIAL	0	213	-1	-1	
+13447	Nex	SPECIAL	0	499	-1	-1	
+13448	Nex	SPECIAL	0	499	-1	-1	
+13449	Nex	SPECIAL	0	499	-1	-1	
+13450	Nex	SPECIAL	0	499	-1	-1	
+13467	Revenant goblin	SPECIAL	0	120	-1	-1	
+13475	Revenant cyclops	SPECIAL	0	240	-1	-1	
+14256	Lucien	SPECIAL	0	1500	-1	-1	
+14302	Unstable glacyte	SPECIAL	0	54	-1	-1	
+14303	Sapping glacyte	SPECIAL	0	64	-1	-1	
+14416	Vorago	SPECIAL	0	550	-1	-1	
+14548	Elvarg	SPECIAL2	0	100	-1	-1	
+15203	TokHaar-Mej	SPECIAL	0	245	-1	-1	
+15205	TokHaar-Tok-Xil	SPECIAL	0	234	-1	-1	
+15207	TokHaar-Ket-Zek	SPECIAL	0	780	-1	-1	
+15208	TokHaar-Jad	SPECIAL	0	1014	-1	-1	
+15209	Har-Aken (Ranged Tentacle)	SPECIAL	0	230	-1	-1	
+15210	Har-Aken (Magic Tentacle)	SPECIAL	0	230	-1	-1	
+15211	Har-Aken	SPECIAL	0	1	-1	-1	
+15454	Queen Black Dragon	SPECIAL	0	0	-1	-1	
+17149	Legio Primus	SPECIAL	0	300	-1	-1	
+17150	Legio Secundus	SPECIAL	0	320	-1	-1	
+17151	Legio Tertius	SPECIAL	0	340	-1	-1	
+17152	Legio Quartus	SPECIAL	0	360	-1	-1	
+17153	Legio Quintus	SPECIAL	0	380	-1	-1	
+17154	Legio Sextus	SPECIAL	0	400	-1	-1	
+17182	Vorago	SPECIAL	0	2000	-1	-1	
+17183	Vorago	SPECIAL	0	2000	-1	-1	
+17184	Vorago	SPECIAL	0	2000	-1	-1	
+19457	Araxxor	SPECIAL	0	500	4979	-1	
+19462	Araxxor	SPECIAL	0	500	4979	-1	
+19463	Araxxor	SPECIAL	0	500	4979	-1	
+19464	Araxxi	SPECIAL	0	600	4979	-1	
+19465	Araxxor (acidic)	SPECIAL	0	500	4979	-1	
+19466	Araxxor (acidic)	SPECIAL	0	500	4979	-1	
+19467	Araxxor (acidic)	SPECIAL	0	500	4979	-1	
+20630	Lava strykewyrm	SPECIAL	0	300	58	-1	
+21137	Rune dragon	SPECIAL	0	460	-1	-1	
+21140	Rune dragon	SPECIAL	0	460	-1	-1	
+22485	Shadow demon	SPECIAL	0	130	-1	-1	
+22502	Mighty Blood reaver	SPECIAL	0	119	-1	-1	
+25587	The Sanctum Guardian	SPECIAL	0	350	-1	-1	

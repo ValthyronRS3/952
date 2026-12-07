@@ -1,0 +1,8 @@
+SWITCHES []
+0 0511 push         (0, 96797478)
+1 0308              0
+2 0511 push         (0, 0)
+3 0647 branch_eq    1
+4 0713 branch       1
+5 0895 gosub        8179
+6 0495 return       0

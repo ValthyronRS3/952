@@ -1,0 +1,22 @@
+// 20145 iargs=0
+0000 getvarbit                    15742208 ; varbit 61493
+0001 switch                       0
+0002 branch                       15
+0003 getvarbit                    14951936 ; varbit 58406
+0004 push                         0
+0005 branch_eq                    1
+0006 branch                       1
+0007 gosub                        20147
+0008 getvarbit                    14951424 ; varbit 58404
+0009 return                       0
+0010 branch                       7
+0011 getvarbit                    15743488 ; varbit 61498
+0012 push                         0
+0013 branch_eq                    1
+0014 branch                       1
+0015 gosub                        20952
+0016 getvarbit                    15743744 ; varbit 61499
+0017 return                       0
+0018 push                         0
+0019 return                       0
+SWITCHES [{"0":1,"1":9}]

@@ -1,0 +1,96 @@
+{{Dialogue|item}}
+
+==Investigate==
+* {{tbox|As you inspect the ancient effigy, you begin to feel a strange sensation of the relic searching your mind, drawing on your knowledge.|pic=Ancient effigy detail.png}}
+* {{tcond|For a Construction & Thieving effigy:}}
+** {{tbox|Images from your experiences of buildings and security fill your mind.|pic=Ancient effigy detail.png}}
+** {{tselect|Which images do you wish to focus on?}}
+*** {{topt|Construction}}
+**** {{tact|continue}}
+*** {{topt|Thieving}}
+**** {{tact|continue}}
+* {{tcond|For a Crafting & Agility effigy:}}
+** {{tbox|Images from your experiences of deftness and precision fill your mind.|pic=Ancient effigy detail.png}}
+** {{tselect|Which images do you wish to focus on?}}
+*** {{topt|Crafting}}
+**** {{tact|continue}}
+*** {{topt|Agility}}
+**** {{tact|continue}}
+* {{tcond|For a Firemaking & Cooking effigy:}}
+** {{tbox|Images from your experiences of fire and preparation fill your mind.|pic=Ancient effigy detail.png}}
+** {{tselect|Which images do you wish to focus on?}}
+*** {{topt|Firemaking}}
+**** {{tact|continue}}
+*** {{topt|Cooking}}
+**** {{tact|continue}}
+* {{tcond|For a Fishing & Farming effigy:}}
+** {{tbox|Images from your experiences of life and cultivation fill your mind.|pic=Ancient effigy detail.png}}
+** {{tselect|Which images do you wish to focus on?}}
+*** {{topt|Fishing}}
+**** {{tact|continue}}
+*** {{topt|Farming}}
+**** {{tact|continue}}
+* {{tcond|For a Fletching & Woodcutting effigy:}}
+** {{tbox|Images from your experiences of lumber and woodworking fill your mind.|pic=Ancient effigy detail.png}}
+** {{tselect|Which images do you wish to focus on?}}
+*** {{topt|Fletching}}
+**** {{tact|continue}}
+*** {{topt|Woodcutting}}
+**** {{tact|continue}}
+* {{tcond|For a Hunter & Herblore effigy:}}
+** {{tbox|Images from your experiences of flora and fauna fill your mind.|pic=Ancient effigy detail.png}}
+** {{tselect|Which images do you wish to focus on?}}
+*** {{topt|Hunter}}
+**** {{tact|continue}}
+*** {{topt|Herblore}}
+**** {{tact|continue}}
+* {{tcond|For a Runecrafting & Summoning effigy:}}
+** {{tbox|Images from your experiences of binding essence and spirits fill your mind.|pic=Ancient effigy detail.png}}
+** {{tselect|Which images do you wish to focus on?}}
+*** {{topt|Runecrafting}}
+**** {{tact|continue}}
+*** {{topt|Summoning}}
+**** {{tact|continue}}
+* {{tcond|For a Smithing & Mining effigy:}}
+** {{tbox|Images from your experiences of metalwork and minerals fill your mind.|pic=Ancient effigy detail.png}}
+** {{tselect|Which images do you wish to focus on?}}
+*** {{topt|Smithing}}
+**** {{tact|continue}}
+*** {{topt|Mining}}
+**** {{tact|continue}}
+* {{tbox|As you focus on your memories, you can almost hear a voice in the back of your mind whispering to you...|pic=Ancient effigy detail.png}}
+** {{tcond|If the skill requirement is not met:}}
+*** {{tbox|The images in your mind fade; the ancient effigy seems to desire knowledge of experiences you have not yet had.|pic=Ancient effigy detail.png}}
+*** {{tbox|If you are unable to provide the ancient effigy with the knowledge it seeks, perhaps someone in the Varrock Museum might be able to help?|pic=Ancient effigy detail.png}}
+** {{tcond|If the skill requirement is met:}}
+*** {{qact|Effigy opening sound plays.}}
+*** {{tcond|For a starved ancient effigy:}}
+**** {{tact|receives=15,000 experience in the selected skill}}
+**** {{RSFont|colour=white|You have gained 15,000 [Skill] experience!}}
+**** {{tbox|The ancient effigy glows briefly; it seems changed somehow and no longer responds to the same memories as before.|pic=Ancient effigy detail.png}}
+**** {{tact|removes=[[starved ancient effigy]]}} {{tact|receives=[[nourished ancient effigy]]}}
+**** {{tact|continue}}
+*** {{tcond|For a nourished ancient effigy:}}
+**** {{tact|receives=20,000 experience in the selected skill}}
+**** {{RSFont|colour=white|You have gained 20,000 [Skill] experience!}}
+**** {{tbox|The ancient effigy glows briefly; it seems changed somehow and no longer responds to the same memories as before.|pic=Ancient effigy detail.png}}
+**** {{tact|removes=[[nourished ancient effigy]]}} {{tact|receives=[[sated ancient effigy]]}}
+**** {{tact|continue}}
+*** {{tcond|For a sated ancient effigy:}}
+**** {{tact|receives=25,000 experience in the selected skill}}
+**** {{RSFont|colour=white|You have gained 25,000 [Skill] experience!}}
+**** {{tbox|The ancient effigy glows briefly; it seems changed somehow and no longer responds to the same memories as before.|pic=Ancient effigy detail.png}}
+**** {{tact|removes=[[sated ancient effigy]]}} {{tact|receives=[[gorged ancient effigy]]}}
+**** {{tact|continue}}
+*** {{tcond|For a gorged ancient effigy:}}
+**** {{tact|receives=30,000 experience in the selected skill}}
+**** {{RSFont|colour=white|You have gained 30,000 [Skill] experience!}}
+**** {{tbox|The ancient effigy crumbles to dust, revealing a strange lamp that had been hidden inside.|pic=Dragonkin lamp detail.png}}
+**** {{tact|removes=[[gorged ancient effigy]]}} {{tact|receives=[[dragonkin lamp]]}}
+**** {{tact|continue}}
+*** {{qact|Experience gained sound plays.}}
+*** {{tbox|A sudden bolt of inspiration flashes through your mind, revealing new insight into your experiences!|pic=Ancient effigy detail.png}}
+
+==Opening bank or loot chest while owning 5 effigies for the first time==
+* {{tbox|You feel the ancient effigies in your bank clawing urgently at the back of your mind. They seem terrified, as if they believe a concentration of effigies in one place will draw the attention of a powerful evil.|pic=Ancient effigy detail.png}}
+* {{tbox|Your effigies will use their magic to prevent you from finding more of their siblings until you have exhausted the ones you own.|pic=Ancient effigy detail.png}}

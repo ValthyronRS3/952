@@ -1,0 +1,120 @@
+# BIG8P2 Archaeology lore pages and Daemonheim memory objects (the finds that solve mysteries).
+# domain L = lore book bit (cache DB table 81 col0; client varps 9205/9206/9207/9564/11732, 32 bits each, script 13039);
+# domain M = Daemonheim memory object (DB table 7938 col0; varp 11733, script 18966).
+# sources: excavation hotspots from the RS3 wiki drop tables (Bucket dropsline, 28 Sep 2026) as name:rarity
+# (U Uncommon, R Rare). "Each page will be received only once" (Template:Journal drop rate description).
+# The wiki publishes no rate: this port rolls 1/50 (U) or 1/200 (R) per successful excavation - APPROXIMATION.
+# domain	bit	item	name	sources
+L	22	50000	Queen's journal page 1	Prodromoi remains:U|Monoceros remains:U
+L	23	50001	Queen's journal page 2	Prodromoi remains:U|Monoceros remains:U
+L	24	50002	Queen's journal page 3	Prodromoi remains:U|Monoceros remains:U
+L	25	50003	Queen's journal page 4	Prodromoi remains:U|Monoceros remains:U
+L	26	50004	Archon's journal page 1	Oikos studio debris:R|Oikos fishing hut remnants:R
+L	27	50005	Archon's journal page 2	Oikos studio debris:R|Oikos fishing hut remnants:R
+L	28	50006	Archon's journal page 3	Oikos studio debris:R|Oikos fishing hut remnants:R
+L	29	50007	Archon's journal page 4	Oikos studio debris:R|Oikos fishing hut remnants:R
+L	30	50008	Athlete's journal page 1	Stadio debris:R|Dominion Games podium:U|Icyene weapon rack:U
+L	31	50009	Athlete's journal page 2	Stadio debris:R|Dominion Games podium:U|Icyene weapon rack:U
+L	32	50010	Athlete's journal page 3	Stadio debris:R|Dominion Games podium:U|Icyene weapon rack:U
+L	33	50011	Athlete's journal page 4	Stadio debris:R|Dominion Games podium:U|Icyene weapon rack:U
+L	34	50012	Athlete's journal page 5	Stadio debris:R|Dominion Games podium:U|Icyene weapon rack:U
+L	35	50013	Epic of Hebe, excerpt 1	Acropolis debris:U|Bibliotheke debris:U
+L	36	50014	Epic of Hebe, excerpt 2	Acropolis debris:U|Bibliotheke debris:U
+L	37	50015	Epic of Hebe, excerpt 3	Acropolis debris:U|Bibliotheke debris:U
+L	38	50016	Epic of Hebe, excerpt 4	Acropolis debris:U|Bibliotheke debris:U
+L	39	50017	Epic of Hebe, excerpt 5	Acropolis debris:U|Bibliotheke debris:U
+L	40	50018	Founder's journal page 1	Lodge art storage:U|Lodge bar storage:U
+L	41	50019	Founder's journal page 2	Lodge art storage:U|Lodge bar storage:U
+L	42	50020	Founder's journal page 3	Lodge art storage:U|Lodge bar storage:U
+L	43	50021	Founder's journal page 4	Lodge art storage:U|Lodge bar storage:U
+L	44	50022	Cultist's diary page 1	Cultist footlocker:U|Sacrificial altar:U|Dis dungeon debris:U
+L	45	50023	Cultist's diary page 2	Cultist footlocker:U|Sacrificial altar:U|Dis dungeon debris:U
+L	46	50024	Cultist's diary page 3	Cultist footlocker:U|Sacrificial altar:U|Dis dungeon debris:U
+L	47	50025	Cultist's diary page 4	Cultist footlocker:U|Sacrificial altar:U|Dis dungeon debris:U
+L	0	50066	Custodian's log page 1	Legionary remains:U|Castra debris:U|Administratum debris:U
+L	1	50067	Custodian's log page 2	Legionary remains:U|Castra debris:U|Administratum debris:U
+L	2	50068	Custodian's log page 3	Legionary remains:U|Castra debris:U|Administratum debris:U|Praesidio remains:U|Carcerem debris:U
+L	3	50069	Custodian's log page 4	Legionary remains:U|Castra debris:U|Administratum debris:U|Praesidio remains:U|Carcerem debris:U
+L	4	50070	Commander's log page 1	Ancient magick munitions:U|Praetorian remains:U|War table debris:U
+L	5	50071	Commander's log page 2	Ancient magick munitions:U|Praetorian remains:U|War table debris:U
+L	6	50072	Commander's log page 3	Ancient magick munitions:U|Praetorian remains:U|War table debris:U
+L	7	50073	Commander's log page 4	Ancient magick munitions:U|Praetorian remains:U|War table debris:U
+L	8	50074	Commander's log page 5	Ancient magick munitions:U|Praetorian remains:U|War table debris:U
+L	9	50075	Commander's log page 6	Ancient magick munitions:U|Praetorian remains:U|War table debris:U
+L	10	50076	Pater's log page 1	Kharid-et chapel debris:U|Pontifex remains:U|Orcus altar:U
+L	11	50077	Pater's log page 2	Kharid-et chapel debris:U|Pontifex remains:U|Orcus altar:U
+L	12	50078	Pater's log page 3	Kharid-et chapel debris:U|Pontifex remains:U|Orcus altar:U
+L	13	50079	Praetorian's log page 1	Ancient magick munitions:U|Praetorian remains:U|War table debris:U
+L	14	50080	Praetorian's log page 2	Ancient magick munitions:U|Praetorian remains:U|War table debris:U
+L	15	50081	Praetorian's log page 3	Ancient magick munitions:U|Praetorian remains:U|War table debris:U
+L	16	50082	Praetorian's log page 4	Ancient magick munitions:U|Praetorian remains:U|War table debris:U
+L	17	50083	Praetorian's log page 5	Ancient magick munitions:U|Praetorian remains:U|War table debris:U
+L	61	50097	Exile's vow	Ikovian memorial:R
+L	62	50098	Mission Report: Everlight Silvthril	Keshik ger:U|Tailory debris:U
+L	63	50099	Mission Report: Warforged Bronze	Keshik ger:U|Tailory debris:U
+L	64	50100	Mission Report: Hellfire Metal	Keshik ger:U|Tailory debris:U
+L	65	50101	Project Blackfire	Weapons research debris:U|Gravitron research debris:U|Flight research debris:U|Keshik tower debris:U|Destroyed golem:U|Keshik weapon rack:U|Aetherium forge:U|Howl's workshop debris:U
+L	66	50102	Projects Night Owl and Hawkeye	Weapons research debris:U|Gravitron research debris:U|Flight research debris:U|Keshik tower debris:U|Destroyed golem:U|Keshik weapon rack:U|Aetherium forge:U|Howl's workshop debris:U
+L	67	50103	Project Carina	Weapons research debris:U|Gravitron research debris:U|Flight research debris:U|Keshik tower debris:U|Destroyed golem:U|Keshik weapon rack:U|Aetherium forge:U|Howl's workshop debris:U
+L	68	50104	Project Talon	Weapons research debris:U|Gravitron research debris:U|Flight research debris:U|Keshik tower debris:U|Destroyed golem:U|Keshik weapon rack:U|Aetherium forge:U|Howl's workshop debris:U
+L	69	50105	Project Woodpecker	Weapons research debris:U|Gravitron research debris:U|Flight research debris:U|Keshik tower debris:U|Destroyed golem:U|Keshik weapon rack:U|Aetherium forge:U|Howl's workshop debris:U
+L	70	50123	Hob-da-Gob	Gladiatorial goblin remains:U|Crucible stands debris:U|Bandos's sanctum debris:U|Goblin dorm debris:U|Yu'biusk animal pen:U|Kyzaj champion's boudoir:U
+L	71	50124	Chained Heat	Gladiatorial goblin remains:U|Crucible stands debris:U|Bandos's sanctum debris:U|Goblin dorm debris:U|Yu'biusk animal pen:U|Kyzaj champion's boudoir:U
+L	72	50125	It a Knockout	Gladiatorial goblin remains:U|Crucible stands debris:U|Bandos's sanctum debris:U|Goblin dorm debris:U|Yu'biusk animal pen:U|Kyzaj champion's boudoir:U
+L	73	50126	Nosorog Horn Toss	Gladiatorial goblin remains:U|Crucible stands debris:U|Bandos's sanctum debris:U|Goblin dorm debris:U|Yu'biusk animal pen:U|Kyzaj champion's boudoir:U
+L	74	50127	First Chosen	Gladiatorial goblin remains:U|Crucible stands debris:U|Bandos's sanctum debris:U|Goblin dorm debris:U|Yu'biusk animal pen:U|Kyzaj champion's boudoir:U
+L	75	50128	Farewell to Kili	Warforge weapon rack:U|Makeshift pie oven:U
+L	76	50129	Bertha	Warforge weapon rack:U|Makeshift pie oven:U
+L	77	50130	The Bronze Age	Warforge weapon rack:U|Makeshift pie oven:U
+L	78	50131	Rockfish Pie	Warforge weapon rack:U|Makeshift pie oven:U
+L	79	50132	For Peat's Sake	Warforge weapon rack:U|Makeshift pie oven:U
+L	80	50133	Forge War!	Big High War God shrine:U|Goblin trainee remains:U|Warforge scrap pile:U
+L	82	50757	Foothold	Varanusaur remains:U|Dragonkin reliquary:U|Dragonkin coffin:U
+L	83	50758	On Varanusaurs	Varanusaur remains:U|Dragonkin reliquary:U|Dragonkin coffin:U
+L	84	50759	Rumours of the Raksha	Varanusaur remains:U|Dragonkin reliquary:U|Dragonkin coffin:U
+L	85	50760	The Greatest Hunt	Varanusaur remains:U|Dragonkin reliquary:U|Dragonkin coffin:U
+L	86	50761	Dinosaurs 101	Autopsy table:U|Experiment workbench:U
+L	87	50762	Next of Kin	Autopsy table:U|Experiment workbench:U
+L	88	50763	Cosmic Ordering	Autopsy table:U|Experiment workbench:U
+L	89	50764	Pain! It! Black!	Autopsy table:U|Experiment workbench:U
+L	90	50765	Ethical Concerns	Aughra remains:U|Moksha device:U
+L	91	50766	Higher States	Aughra remains:U|Moksha device:U
+L	92	50767	Moksha	Aughra remains:U|Moksha device:U
+L	93	50768	Raksha	Aughra remains:U|Moksha device:U
+L	94	50769	The One Above All	Xolo mine:U|Xolo remains:U|Saurthen debris:U
+L	95	50770	Father of Dragons	Xolo mine:U|Xolo remains:U|Saurthen debris:U
+L	96	50771	Raksha Observations	Xolo mine:U|Xolo remains:U|Saurthen debris:U
+L	97	50772	One... Voice...	Xolo mine:U|Xolo remains:U|Saurthen debris:U
+L	107	51925	A warning letter	Marketplace debris:U
+L	108	51926	A scrawled note	Gladiator remains:U
+L	111	51929	A bloodstained note	Marketplace debris:U
+L	113	51931	A critic's review (article 1)	Cathedral debris:U
+L	114	51932	A critic's review (article 2)	Cathedral debris:U
+L	115	51933	A critic's review (article 3)	Inquisitor remains:U
+L	116	51934	A critic's review (article 4)	Marketplace debris:U
+L	117	51935	A critic's review (article 5)	Citizen remains:U
+L	98	51916	Inquisitor's Memoirs (page 1)	Ministry remains:R
+L	99	51917	Inquisitior's Memoirs (page 2)	Cathedral debris:U
+L	100	51918	Inquisitior's Memoirs (page 3)	Inquisitor remains:U
+L	101	51919	Inquisitior's Memoirs (page 4)	Inquisitor remains:U
+L	103	51921	Inquisitior's Memoirs (page 6)	Citizen remains:U
+L	104	51922	Inquisitior's Memoirs (page 7)	Citizen remains:U
+L	105	51923	Inquisitior's Memoirs (page 8)	Ministry remains:R
+L	123	61745	Ancient tablet I	Shrine debris:U|Weaver's hut debris:U|Arbour rubble:U|Lunar wheel debris:U
+L	124	61746	Ancient tablet II	Shrine debris:U|Weaver's hut debris:U|Arbour rubble:U|Lunar wheel debris:U
+L	125	61747	Ancient tablet III	Shrine debris:U|Weaver's hut debris:U|Arbour rubble:U|Lunar wheel debris:U
+L	126	61748	Ancient tablet IV	Shrine debris:U|Weaver's hut debris:U|Arbour rubble:U|Lunar wheel debris:U
+L	127	61749	Ancient tablet V	Blood altar:U|Cauldron debris:U
+L	128	61750	Ancient tablet VI	Blood altar:U|Cauldron debris:U
+L	129	61751	Ancient tablet VII	Blood altar:U|Cauldron debris:U
+L	130	61752	Ancient tablet VIII	Blood altar:U|Cauldron debris:U
+M	0	57003	Tokshak's ring	Castle hall rubble:U
+M	9	57004	Balarak's ring	Castle hall rubble:U
+M	8	57005	Halak's ring	Tunnelling equipment repository:U
+M	7	57006	Yorga's pipe	Botanical reserve:U
+M	6	57007	Tarnished plaque	Communal space:U
+M	5	57008	Polished stone	Projection space:U
+M	4	57009	'Charm plate'	Projection space:U
+M	3	57010	Chunk of primal alloy	Security booth:U
+M	2	57011	Cracked totem	Traveller's station:U
+M	1	57012	Mangled trinket	Traveller's station:U

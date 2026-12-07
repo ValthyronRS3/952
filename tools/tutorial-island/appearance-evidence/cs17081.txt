@@ -1,0 +1,39 @@
+0000 035e iload        0
+0001 051a switch       0
+0002 0713 branch       24
+0003 0030 getvarbit    13413376
+0004 0495 return       0
+0005 0713 branch       30
+0006 0030 getvarbit    13413632
+0007 0495 return       0
+0008 0713 branch       27
+0009 0030 getvarbit    13413888
+0010 0495 return       0
+0011 0713 branch       24
+0012 0030 getvarbit    13414144
+0013 0495 return       0
+0014 0713 branch       21
+0015 0030 getvarbit    13414400
+0016 0495 return       0
+0017 0713 branch       18
+0018 0030 getvarbit    13414656
+0019 0495 return       0
+0020 0713 branch       15
+0021 0030 getvarbit    13414912
+0022 0495 return       0
+0023 0713 branch       12
+0024 0030 getvarbit    13415168
+0025 0495 return       0
+0026 0713 branch       9
+0027 0511 push         (2, 'Slot ')
+0028 035e iload        0
+0029 0511 push         (0, 10)
+0030 02b5              0
+0031 0511 push         (2, ' does not have a slot version variable defined, returning the current version as it must be new.')
+0032 0267              3
+0033 0895 gosub        12478
+0034 0511 push         (0, 1)
+0035 0495 return       0
+0036 0511 push         (0, 0)
+0037 0495 return       0
+SWITCHES [{0: 1, 1: 4, 2: 7, 3: 10, 4: 13, 5: 16, 6: 19, 7: 22}]

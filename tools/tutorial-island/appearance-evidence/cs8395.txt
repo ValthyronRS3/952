@@ -1,0 +1,60 @@
+0000 0511 push         (0, 0)
+0001 0592 istore       2
+0002 0511 push         (0, 0)
+0003 0592 istore       3
+0004 0511 push         (0, 0)
+0005 0592 istore       4
+0006 0511 push         (0, 0)
+0007 0592 istore       5
+0008 0511 push         (0, 0)
+0009 0592 istore       6
+0010 0511 push         (0, 0)
+0011 0592 istore       7
+0012 0511 push         (0, 0)
+0013 0592 istore       8
+0014 0511 push         (0, 0)
+0015 0592 istore       9
+0016 035e iload        0
+0017 0895 gosub        8405
+0018 0592 istore       4
+0019 0592 istore       2
+0020 035e iload        2
+0021 035e iload        0
+0022 087a              0
+0023 001d add          0
+0024 0592 istore       3
+0025 035e iload        4
+0026 035e iload        0
+0027 054e              0
+0028 001d add          0
+0029 0592 istore       5
+0030 035e iload        1
+0031 0895 gosub        8405
+0032 0592 istore       8
+0033 0592 istore       6
+0034 035e iload        6
+0035 035e iload        1
+0036 087a              0
+0037 001d add          0
+0038 0592 istore       7
+0039 035e iload        8
+0040 035e iload        1
+0041 054e              0
+0042 001d add          0
+0043 0592 istore       9
+0044 035e iload        2
+0045 035e iload        4
+0046 035e iload        3
+0047 035e iload        5
+0048 035e iload        6
+0049 035e iload        8
+0050 035e iload        7
+0051 035e iload        9
+0052 0895 gosub        8398
+0053 0495 return       0
+0054 0511 push         (0, 0)
+0055 0511 push         (0, 0)
+0056 0511 push         (0, 0)
+0057 0511 push         (0, 0)
+0058 0495 return       0
+SWITCHES []

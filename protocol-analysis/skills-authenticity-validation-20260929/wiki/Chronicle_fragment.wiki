@@ -1,0 +1,315 @@
+{{Bugged|'Offer-1'', and ''Offer-x'' will always offer all Chronicle fragment in the inventory and bank|minor}}
+
+
+{{Switch infobox
+|text1 = Item
+|item1 = 
+{{Infobox Item
+|name = Chronicle fragment
+|image = [[File:Chronicle fragment.png]]
+|release = [[20 August]] [[2013]]
+|update = Divination Skill - Now Live
+|members = No
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|disassembly = No
+|actions = Offer-1, Offer-All, Offer-X, Use, Destroy, Examine
+|value = 0
+|alchable = No
+|destroy = You will need to harvest more springs to have the chance to find more chronicle fragments.
+|kept = always
+|examine = A fragment of the chronicle of Guthix's past.
+|weight = 0
+|id = 29293
+}}
+|text2 = Scenery
+|item2 = 
+{{Infobox Scenery
+|name = Chronicle fragment
+|image = File:Chronicle fragment (uncaptured).png
+|release = [[20 August]] [[2013]]
+|update = Divination Skill - Now Live
+|members = No
+|quest = No
+|location = 
+|actions = Capture
+|examine = A fragment of a chronicle of Guthix's past.
+|map = No
+|npcid = 18204, 18205
+}}
+}}
+[[File:Chronicle fragment detail.png|left|100px]]
+'''Chronicle fragments''' are randomly obtained [[Divination]] items that can be spent in certain ways for Divination benefits, such as buffs, [[enriched memory|enriched memories]], and experience.
+
+==Obtaining==
+When harvesting from a [[wisp]] or a [[Spring (Divination)|spring]], a chronicle fragment may spawn and prompt the following message: {{RSFont|A chronicle escapes from the spring!|colour=yellow}}. It will then appear as an interactive [[scenery]] object to be clicked. On spawn the chronicle will be temporarily instanced so that only the player for whom it spawned may see it, but after a short while, other players will be able to catch it (excluding [[Ironman Mode|Ironmen]] and Hardcore Ironmen). The chronicle can get stuck under the springs or other objects and appear to be invisible, so it can be helpful to right click the area. Capturing the chronicle fragment manually within 6 seconds of it spawning will turn it into an [[enhanced chronicle fragment]]. Alternatively if the [[Chronicle Attraction]] curse or a [[spirit attraction potion]] is active when the chronicle fragment spawns, the chronicle will be automatically harvested and enhanced. Enhanced chronicle fragments do the same thing as regular fragments, but each one is more effective.
+
+Prior to completion of the [[Memorial to Guthix]] tutorial, a maximum of 30 chronicle fragments may be possessed at once. Once players reach the limit, they will need to offer chronicles to an [[energy rift]], [[May Stormbrewer]], [[Eilwynn]], or the [[Guthixian ruins]] in exchange for [[Divination]] experience before gathering more. This limit is removed after completing the Memorial to Guthix tutorial, at which point players are able to possess an unlimited number of fragments before turning them in. Another quest that affects chronicles is [[Fate of the Gods]], as harvesting at the [[elder wisp]]s on [[Freneskae]] will always grant [[Elder chronicle (Freneskae)|elder chronicles]] instead.
+
+The chronicle fragments spawn rate can be increased by three methods: 
+
+1. Wearing a [[pontifex shadow ring]] (or the [[enriched pontifex shadow ring|enriched version]]). 
+
+2. Filling the [[Memory-storage bot (Juna)]] while training divination at the [[Hall of Memories]] accessible via pool at the [[Memorial to Guthix]].
+
+3. Wearing the [[elder divination outfit]] has a 7% chance of receiving an extra chronicle along with a chat message stating {{RSFont|Your elder divination set split the chronicle in two, and you catch them both.|colour=orange}}.
+
+A secondary benefit of gathering a chronicle fragment is that it gives [[Hunter]] experience equal to 10 times the player's Hunter level. The [[experience]] is affected by boosts such as the [[enhanced yaktwee stick]] and bonus experience (however, the Divination experience gained by turning in fragments is not affected). Players also have a chance at obtaining [[Ace]], the Hunter pet, when capturing a chronicle fragment. While chronicle fragments are uncommon, it is possible to get multiple fragments in quick succession, even from a single divine spring. 
+
+An alternative method of obtaining chronicles is available when the [[Voice of Seren]] is active in the Amlodd district, [[shadow creature]]s in Prifddinas have a chance to spawn a chronicle fragment when killed.
+
+==Offering chronicle fragments==
+[[File:Chronicle fragment (uncaptured).png|thumb|A recently escaped chronicle fragment]]
+The player can offer captured chronicles fragments to an [[energy rift]] to empower it. Each chronicle fragment offered will yield the player experience based on their Divination level. Once players have offered 30 fragments (15 if the [[Memorial to Guthix#Benefits|Abyssal Transit]] benefit in the [[Memorial to Guthix]] is active) and the crater reaches 100% charge, it will overflow with energy and provide the [[Memory Overflow]] buff to all players near the rift. This will also spawn an [[enriched wisp]] of the corresponding type. Enhanced chronicle fragments provide double progress towards 100% charge, requiring only 15 enhanced fragments (8 if Abyssal Transit is active). Only the amount enough to reach 100% would be offered, but any % charge over 100% would be lost. Enhanced fragments are prioritised, even if regular fragments are used on the rift. If an enriched wisp/spring is already active, empowering to 100% only refreshes the Memory Overflow buff without spawning another.
+
+Alternatively, chronicle fragments can be offered at [[Guthix's Cave|Guthix's shrine]] after completion of [[The World Wakes]]. This grants the same amount of Divination experience as using them to empower a rift. Offering 100 chronicle or enhanced chronicle fragments to the shrine will unlock the {{TitleAnchor|of Guthix}} title. To reach the shrine quickly, use the [[Sixth-Age circuit]]'s or the [[modified diviner's headwear]]'s teleport options. Alternative teleport options include the [[cape of legends]], the [[Ardougne lodestone]], or [[Manor farm Teleport]].
+
+Lastly, chronicle fragments can be given to [[May Stormbrewer]] (or [[Eilwynn]] after completion of the [[hard Tirannwn achievements]]) for 75% of their normal experience value.
+
+Players can offer chronicle fragments directly from their inventory. This will grant the same amount of experience as offering them to Guthix's shrine if the player has completed [[The World Wakes]], or as handing them to May or Eilwynn if the player has not completed it.
+
+When offering fragments to Guthix's shrine, May or Eilwynn, the player's bank and backpack are checked for fragments. Any fragments in either location will be removed and the player will be awarded experience relative to the total number of fragments offered.
+
+==Calculator==
+{{Calc use|Template:Chronicle fragment}}
+{{Form calculator
+|page=Chronicle fragment
+|template=Chronicle fragment
+|form=batcalcin
+|result=batcalcout
+|outputtype=verticaltable
+|param1=level
+|label1=Divination level
+|default1=1
+|type1=int
+|range1=1-99
+|param2=num
+|label2=Number of chronicle fragments
+|type2=int
+|range2=0-inf
+|default2=1
+|param3=num_enh
+|label3=Number of enhanced chronicle fragments
+|type3=int
+|range3=0-inf
+|default3=0
+|param4=may
+|label4=May Stormbrewer or Eilwynn
+|type4=check
+|default4=false
+}}
+
+==Experience table==
+[[File:Capturing chronicle fragment.gif|200px|thumb|A player captures a fragment]]
+The following table shows the Divination experience gained from each chronicle fragment at various levels. The experience gained from [[May Stormbrewer]] and [[Eilwynn]] is 75% of that gained from an energy rift or Guthix's shrine.
+{| class="wikitable" style="text-align:center"
+|-
+! rowspan="2" | {{Skill clickpic|Divination}} level
+! colspan="2" | Experience
+! rowspan="52" |
+! rowspan="2" | {{Skill clickpic|Divination}} level
+! colspan="2" | Experience
+|-
+! [[Energy rift]] / [[Guthix's Cave|Guthix's shrine]]
+! [[May Stormbrewer]] / [[Eilwynn]]
+! [[Energy rift]] / [[Guthix's Cave|Guthix's shrine]]
+! [[May Stormbrewer]] / [[Eilwynn]]
+|-
+| 1 || 51.6 || 38.7
+| 50 || 294.8 || 221.1
+|-
+| 2 || 52.8 || 39.6
+| 51 || 301.6 || 226.2
+|-
+| 3 || 53.6 || 40.2
+| 52 || 308.8 || 231.6
+|-
+| 4 || 54.8 || 41.1
+| 53 || 315.2 || 236.4
+|-
+| 5 || 55.6 || 41.7
+| 54 || 322.0 || 241.5
+|-
+| 6 || 56.8 || 42.6
+| 55 || 328.4 || 246.3
+|-
+| 7 || 57.6 || 43.2
+| 56 || 334.4 || 250.8
+|-
+| 8 || 58.4 || 43.8
+| 57 || 340.8 || 255.6
+|-
+| 9 || 59.6 || 44.7
+| 58 || 346.4 || 259.8
+|-
+| 10 || 69.6 || 52.2
+| 59 || 352.0 || 264.0
+|-
+| 11 || 71.2 || 53.4
+| 60 || 401.2 || 300.9
+|-
+| 12 || 72.8 || 54.6
+| 61 || 411.2 || 308.4
+|-
+| 13 || 74.4 || 55.8
+| 62 || 421.2 || 315.9
+|-
+| 14 || 76.0 || 57.0
+| 63 || 430.8 || 323.1
+|-
+| 15 || 77.6 || 58.2
+| 64 || 440.0 || 330.0
+|-
+| 16 || 79.2 || 59.4
+| 65 || 448.8 || 336.6
+|-
+| 17 || 80.8 || 60.6
+| 66 || 457.6 || 343.2
+|-
+| 18 || 82.4 || 61.8
+| 67 || 466.0 || 349.5
+|-
+| 19 || 84.0 || 63.0
+| 68 || 474.4 || 355.8
+|-
+| 20 || 93.6 || 70.2
+| 69 || 482.0 || 361.5
+|-
+| 21 || 95.6 || 71.7
+| 70 || 544.8 || 408.6
+|-
+| 22 || 97.6 || 71.7
+| 71 || 557.6 || 418.2
+|-
+| 23 || 100.0 || 75.0
+| 72 || 569.6 || 427.2
+|-
+| 24 || 102.0 || 76.5
+| 73 || 581.6 || 436.2
+|-
+| 25 || 104.0 || 78.0
+| 74 || 592.8 || 444.6
+|-
+| 26 || 106.0 || 79.5
+| 75 || 603.6 || 452.7
+|-
+| 27 || 108.0 || 81.0
+| 76 || 614.0 || 460.5
+|-
+| 28 || 110.4 || 82.8
+| 77 || 624.0 || 468.0
+|-
+| 29 || 112.0 || 84.0
+| 78 || 633.2 || 474.9
+|-
+| 30 || 140.4 || 105.3
+| 79 || 641.6 || 481.2
+|-
+| 31 || 144.0 || 108.0
+| 80 || 695.6 || 521.7
+|-
+| 32 || 147.2 || 110.4
+| 81 || 713.2 || 534.9
+|-
+| 33 || 150.4 || 112.8
+| 82 || 727.2 || 545.4
+|-
+| 34 || 153.6 || 115.2
+| 83 || 738.0 || 553.5
+|-
+| 35 || 156.4 || 117.3
+| 84 || 745.2 || 558.9
+|-
+| 36 || 159.6 || 119.7
+| 85 || 787.6 || 590.7
+|-
+| 37 || 162.8 || 122.1
+| 86 || 805.2 || 603.9
+|-
+| 38 || 165.6 || 124.2
+| 87 || 819.2 || 614.4
+|-
+| 39 || 168.4 || 126.3
+| 88 || 829.2 || 621.9
+|-
+| 40 || 211.2 || 158.4
+| 89 || 835.6 || 626.7
+|-
+| 41 || 216.4 || 162.3
+| 90 || 891.6 || 668.7
+|-
+| 42 || 221.2 || 165.9
+| 91 || 910.4 || 682.8
+|-
+| 43 || 226.0 || 169.5
+| 92 || 924.8 || 693.6
+|-
+| 44 || 230.8 || 173.1
+| 93 || 934.8 || 701.1
+|-
+| 45 || 235.6 || 176.7
+| 94 || 940.0 || 705.0
+|-
+| 46 || 240.0 || 180.0
+| 95 || 964.0 || 723.0
+|-
+| 47 || 244.8 || 183.6
+| 96 || 985.6 || 739.2
+|-
+| 48 || 249.2 || 186.9
+| 97 || 1,001.2 || 750.9
+|-
+| 49 || 253.2 || 189.9
+| 98 || 1,010.4 || 757.8
+|-
+! colspan="3" |
+| 99 || 1,012.8 || 759.6
+|}
+
+==Messages==
+[[File:Offering chronicle fragments.gif|200px|thumb|A player offering fragments at the Guthix altar.]]
+
+You gather together the chronicle fragments and offer them at the monument. As the chronicle fragments flow from you the following words float into your mind...
+* First find balance within yourself.
+* Memory and truth are different sides of the same coin.
+* Balance is ever changing; what is balance now may not be in times to come.
+* Within everyone is the choice, the freedom to embrace cruelty or empathy.
+* Sometimes you must lose everything to maintain balance.
+* The darkness from the experiences within you is neither good nor evil, unless you choose it to be so.
+* Always resist the temptation to forget the painful parts of your past.
+* The Universe is ever moving, and you cannot plan the future from past experience.
+* Changing your thoughts will change your experiences.
+* No-one can live in the light all of the time.
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item is now always kept upon death outside the Wilderness.
+
+* {{UL|type=update|update=This Week In RuneScape: Double XP LIVE & Improved Divination Training|date=4 May 2021}}
+** Chronicle fragments will now spawn next to you and remain immobile. If you're paying attention and grab the Chronicle Fragment within six seconds, you'll get an [[Enhanced chronicle fragment|Enriched Chronicle]] worth a little bit more XP - and a lot more progress towards Overloaded Energy Rifts.
+
+* {{UL|type=patch|update=Patch Notes (6 January 2020)|date=6 January 2020}}
+** Chronicle Fragment placeholders no longer get removed from the bank once they are converted.
+
+* {{UL|type=patch|update=Patch Notes (21 January 2014)|date=21 January 2014}}
+** Chronicle fragment spawns have been altered to prevent more chronicles than intended being gathered.
+
+* {{UL|type=patch|update=Patch Notes (29 August 2013)|date=29 August 2013}}
+** Players training [[Divination]] will now receive a message when a chronicle wisp spawns for them.
+
+* {{UL|type=update|update=Divination Skill - Now Live|date=20 August 2013}}
+** Added to game.
+}}
+
+==Trivia==
+* You would need to harvest 15,057 chronicle fragments to get from 1-99 Hunter.
+* At one point, multiple players could each obtain a chronicle fragment from a single spawn. This was hotfixed to only allowing one player to capture it. Now attempting to do so prompts the message "That chronicle has already been caught."
+* The Hunter experience received when capturing a chronicle was removed in an update (early 2014), then later restored due apparently to public opinion.{{Nameupdate}}
+
+{{Divination gathering}}

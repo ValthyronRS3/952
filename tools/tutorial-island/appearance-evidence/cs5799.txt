@@ -1,0 +1,87 @@
+0000 035e iload        0
+0001 051a switch       0
+0002 0713 branch       73
+0003 0511 push         (0, 1920)
+0004 0030 getvarbit    11556608
+0005 0730              0
+0006 0030 getvarbit    11556864
+0007 0730              0
+0008 0030 getvarbit    11557120
+0009 0730              0
+0010 0030 getvarbit    11557376
+0011 0730              0
+0012 0030 getvarbit    11557632
+0013 0730              0
+0014 0030 getvarbit    11557888
+0015 0730              0
+0016 0030 getvarbit    11558144
+0017 0730              0
+0018 0030 getvarbit    11558400
+0019 0730              0
+0020 0030 getvarbit    11558656
+0021 0730              0
+0022 0030 getvarbit    11558912
+0023 0730              0
+0024 0030 getvarbit    11559168
+0025 0730              0
+0026 0030 getvarbit    11559424
+0027 0730              0
+0028 0030 getvarbit    11559680
+0029 0730              0
+0030 0030 getvarbit    11559936
+0031 0730              0
+0032 0495 return       0
+0033 0713 branch       50
+0034 0030 getvarbit    11556608
+0035 0495 return       0
+0036 0713 branch       47
+0037 0030 getvarbit    11556864
+0038 0495 return       0
+0039 0713 branch       44
+0040 0030 getvarbit    11557120
+0041 0495 return       0
+0042 0713 branch       41
+0043 0030 getvarbit    11557376
+0044 0495 return       0
+0045 0713 branch       38
+0046 0030 getvarbit    11557632
+0047 0495 return       0
+0048 0713 branch       35
+0049 0030 getvarbit    11557888
+0050 0495 return       0
+0051 0713 branch       32
+0052 0030 getvarbit    11558144
+0053 0495 return       0
+0054 0713 branch       29
+0055 0030 getvarbit    11558400
+0056 0495 return       0
+0057 0713 branch       26
+0058 0030 getvarbit    11558656
+0059 0495 return       0
+0060 0713 branch       23
+0061 0030 getvarbit    11558912
+0062 0495 return       0
+0063 0713 branch       20
+0064 0030 getvarbit    11559168
+0065 0495 return       0
+0066 0713 branch       17
+0067 0030 getvarbit    11559424
+0068 0495 return       0
+0069 0713 branch       14
+0070 0030 getvarbit    11559680
+0071 0495 return       0
+0072 0713 branch       11
+0073 0030 getvarbit    11559936
+0074 0495 return       0
+0075 0713 branch       8
+0076 0511 push         (2, 'Unhandled tab: ')
+0077 035e iload        0
+0078 0511 push         (0, 10)
+0079 02b5              0
+0080 0267              2
+0081 0895 gosub        12478
+0082 0511 push         (0, -1)
+0083 0495 return       0
+0084 0511 push         (0, 0)
+0085 0495 return       0
+SWITCHES [{1: 1, 2: 32, 3: 35, 4: 38, 5: 41, 6: 44, 7: 47, 8: 50, 9: 53, 10: 56, 11: 59, 12: 62, 13: 65, 14: 68, 15: 71}]

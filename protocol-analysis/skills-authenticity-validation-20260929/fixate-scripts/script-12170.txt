@@ -1,0 +1,212 @@
+SCRIPT 12170 SWITCHES []
+0 035e iload        0
+1 086b              0
+2 0511 push         (0, 112263169)
+3 03c8              0
+4 035e iload        0
+5 0511 push         (0, -1)
+6 0511 push         (0, 112263170)
+7 03c0              0
+8 0511 push         (0, 112263178)
+9 0592 istore       5
+10 0511 push         (2, 'null')
+11 0717 sstore       0
+12 0511 push         (0, 0)
+13 0592 istore       6
+14 0511 push         (0, 10)
+15 0592 istore       7
+16 0511 push         (0, 10)
+17 0592 istore       8
+18 035e iload        5
+19 087a              0
+20 0511 push         (0, 20)
+21 0730              0
+22 0592 istore       9
+23 0511 push         (0, -1)
+24 0592 istore       10
+25 035e iload        5
+26 0005              0
+27 035e iload        1
+28 0511 push         (0, 0)
+29 0647 branch_eq    1
+30 0713 branch       21
+31 035e iload        5
+32 035e iload        6
+33 035e iload        8
+34 035e iload        7
+35 035e iload        9
+36 0511 push         (2, 'This gizmo has no perks.')
+37 0511 push         (0, 29166)
+38 0895 gosub        12086
+39 07ca              0
+40 07ca              0
+41 0511 push         (0, 0)
+42 0511 push         (0, 0)
+43 035e iload        5
+44 00a0              0
+45 0511 push         (0, 0)
+46 0511 push         (0, 0)
+47 035e iload        5
+48 01a2              0
+49 0511 push         (0, 1)
+50 0511 push         (0, 112263177)
+51 00e4              0
+52 035e iload        1
+53 0895 gosub        12076
+54 0592 istore       10
+55 0511 push         (2, '<col=ffff00>')
+56 035e iload        10
+57 035e iload        2
+58 0511 push         (0, -1)
+59 0895 gosub        12079
+60 0511 push         (2, '</col>')
+61 0267              3
+62 0717 sstore       0
+63 025a sload        0
+64 0511 push         (2, '<br>')
+65 035e iload        10
+66 0511 push         (0, 32832)
+67 0511 push         (0, 0)
+68 07a3              0
+69 0267              3
+70 0717 sstore       0
+71 035e iload        10
+72 0511 push         (0, 32864)
+73 0511 push         (0, 0)
+74 07a3              0
+75 0592 istore       11
+76 035e iload        5
+77 035e iload        6
+78 035e iload        8
+79 035e iload        7
+80 035e iload        9
+81 035e iload        10
+82 0511 push         (0, 32800)
+83 0511 push         (0, 0)
+84 07a3              0
+85 0511 push         (0, 32)
+86 0511 push         (0, 32)
+87 025a sload        0
+88 0511 push         (0, 29166)
+89 0895 gosub        176
+90 0592 istore       7
+91 0592 istore       6
+92 035e iload        7
+93 0511 push         (0, 10)
+94 001d add          0
+95 0592 istore       7
+96 035e iload        11
+97 0511 push         (0, 1)
+98 00ab              1
+99 0713 branch       33
+100 0511 push         (2, '<col=ffff00>')
+101 035e iload        10
+102 035e iload        2
+103 0511 push         (0, -1)
+104 0895 gosub        12079
+105 0511 push         (2, '</col>')
+106 0267              3
+107 0717 sstore       0
+108 025a sload        0
+109 0511 push         (2, '<br>This perk uses up two slots on a gizmo.')
+110 0267              2
+111 0717 sstore       0
+112 035e iload        5
+113 035e iload        6
+114 035e iload        8
+115 035e iload        7
+116 035e iload        9
+117 035e iload        10
+118 0511 push         (0, 32816)
+119 0511 push         (0, 0)
+120 07a3              0
+121 0511 push         (0, 32)
+122 0511 push         (0, 32)
+123 025a sload        0
+124 0511 push         (0, 29166)
+125 0895 gosub        176
+126 0592 istore       7
+127 0592 istore       6
+128 035e iload        7
+129 0511 push         (0, 10)
+130 001d add          0
+131 0592 istore       7
+132 0713 branch       43
+133 035e iload        3
+134 0511 push         (0, 0)
+135 00ab              1
+136 0713 branch       39
+137 035e iload        3
+138 0895 gosub        12076
+139 0592 istore       10
+140 0511 push         (2, '<col=ffff00>')
+141 035e iload        10
+142 035e iload        4
+143 0511 push         (0, -1)
+144 0895 gosub        12079
+145 0511 push         (2, '</col>')
+146 0267              3
+147 0717 sstore       0
+148 025a sload        0
+149 0511 push         (2, '<br>')
+150 035e iload        10
+151 0511 push         (0, 32832)
+152 0511 push         (0, 0)
+153 07a3              0
+154 0267              3
+155 0717 sstore       0
+156 035e iload        5
+157 035e iload        6
+158 035e iload        8
+159 035e iload        7
+160 035e iload        9
+161 035e iload        10
+162 0511 push         (0, 32800)
+163 0511 push         (0, 0)
+164 07a3              0
+165 0511 push         (0, 32)
+166 0511 push         (0, 32)
+167 025a sload        0
+168 0511 push         (0, 29166)
+169 0895 gosub        176
+170 0592 istore       7
+171 0592 istore       6
+172 035e iload        7
+173 0511 push         (0, 10)
+174 001d add          0
+175 0592 istore       7
+176 035e iload        5
+177 054e              0
+178 035e iload        7
+179 0511 push         (0, 8)
+180 0730              0
+181 0454              1
+182 0713 branch       12
+183 0511 push         (0, 0)
+184 0511 push         (0, 0)
+185 035e iload        5
+186 00a0              0
+187 0511 push         (0, 0)
+188 0511 push         (0, 0)
+189 035e iload        5
+190 01a2              0
+191 0511 push         (0, 1)
+192 0511 push         (0, 112263177)
+193 00e4              0
+194 0713 branch       15
+195 035e iload        5
+196 087a              0
+197 035e iload        7
+198 035e iload        5
+199 00a0              0
+200 0511 push         (0, 0)
+201 0511 push         (0, 0)
+202 035e iload        5
+203 01a2              0
+204 0511 push         (0, 0)
+205 0511 push         (0, 112263177)
+206 00e4              0
+207 0511 push         (0, 112263177)
+208 035e iload        5
+209 0895 gosub        7791
+210 0495 return       0

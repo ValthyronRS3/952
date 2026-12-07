@@ -1,0 +1,101 @@
+{{Dialogue|spell}}
+
+==Tooltip==
+===Locked===
+====Without a fixated artefact====
+{{Spell tooltip|
+<poem>
+Fixate on an artefact from the targeted excavation to guarantee it on your next discovery.
+
+Energy available: {{Colour|#FFFFFF|[number]}}
+
+{{Colour|#FF0000|Unlocked by wearing the full master archaeologist's outfit or consuming a Fixate charge token.}}
+</poem>
+}}
+====With a fixated artefact====
+{{Spell tooltip|
+<poem>
+Fixate on an artefact from the targeted excavation to guarantee it on your next discovery.
+
+Energy available: {{Colour|#FFFFFF|[number]}}
+Current fixation: {{Colour|#FFF|[Artefact]}}
+
+{{Colour|#FF0000|Unlocked by wearing the full master archaeologist's outfit or consuming a Fixate charge token.}}
+</poem>
+}}
+
+===Unlocked===
+====Without a fixated artefact====
+{{Spell tooltip|
+<poem>
+Fixate on an artefact from the targeted excavation to guarantee it on your next discovery.
+
+Energy available: {{Colour|#FFFFFF|[number]}}
+</poem>
+}}
+====With a fixated artefact====
+{{Spell tooltip|
+<poem>
+Fixate on an artefact from the targeted excavation to guarantee it on your next discovery.
+
+Energy available: {{Colour|#FFFFFF|[number]}}
+Current fixation: {{Colour|#FFF|[Artefact]}}
+</poem>
+}}
+
+==Activate==
+===Without charges and while not wearing the master archaeologist's outfit===
+* {{RSFont|Fixate. Unlocked by wearing the full master archaeologist's outfit or consume a Fixate charge token.|colour=#eb2f2f}}
+* {{tact|popup}}
+** {{popup|Fixate. Unlocked by wearing<br>the full master<br>archaeologist's outfit or<br>consume a Fixate charge<br>token.|warning=yes}}
+===Without charges, while wearing the master archaeologist's outfit and selecting a hotspot===
+* {{RSFont|You must be wearing the master archaeologist's outfit and have the energy to fixate on an excavation.|colour=#eb2f2f}}
+* {{tact|popup}}
+** {{popup|You must be wearing the<br>master archaeologist's<br>outfit and have the energy<br>to fixate on an excavation.|warning=yes}}
+===With charges and selecting a hotspot===
+* {{tact|(The following is shown in an interface titled 'SELECT AN OPTION':)}}
+** {{RSFont|Choose an artefact.|colour=#ffcb05}} <!-- yellow/orange depending on new/legacy interface -->
+** {{topt|1. [Artefact]}}
+*** {{tact|continue}}
+** {{topt|2. [Artefact]}}
+*** {{tact|continue}}
+** {{topt|3. [Artefact]|cond=If the hotspot can give 3 different artefacts:}}
+*** {{tact|continue}}
+* {{tcond|If the player is already fixated on the artefact:}}
+** {{RSFont|You are already fixating on that artefact.}}
+** {{tact|popup}}
+*** {{popup|You are already fixating on<br>that artefact.}}
+** {{tact|end}}
+* {{tact|The following is shown in an interface titled 'FIXATION':)}}
+** {{RSFont|You are about to fixate on the artefact: [Artefact]|colour=#8facbb|bg=#0a1f29}}
+** {{tcond|If the player is fixated on another artefact:}}
+*** {{RSFont|You are currently fixating on the artefact: [Artefact]|colour=#8facbb|bg=#0a1f29}}
+** {{RSFont|You have enough energy to fixate on [number] more artefact[s].|colour=#8facbb|bg=#0a1f29}}
+** {{RSFont|Do you wish to continue?|colour=#8facbb|bg=#0a1f29}}
+** {{topt|CANCEL}}
+*** {{tact|(Interface closes.)}}
+** {{topt|OK}}
+*** {{tact|(Interface closes.)}}
+*** {{qact|Sound effect plays.}}
+*** {{RSFont|You fixate on the artefact: [Artefact]|colour=#0f0}}
+*** {{tact|popup}}
+**** {{popup|You fixate on the artefact:<br>[Artefact]|colour=#0f0}}
+*** {{tcond|If the player has Fixate charges left:}}
+**** {{RSFont|You have enough energy to fixate on [number] more artefact[s].}}
+*** {{tcond|If the player has no Fixate charges left:}}
+**** {{RSFont|You use the last of your energy.}}
+
+==Clear==
+===While fixated on an artefact===
+* {{tact|(The following is shown in an interface titled 'FIXATION':)}}
+** {{RSFont|You are about to stop fixating on the artefact: [artefact]|colour=#8facbb|bg=#0a1f29}}
+** {{RSFont|Do you wish to continue?|colour=#8facbb|bg=#0a1f29}}
+** {{topt|CANCEL}}
+*** {{tact|(Interface closes.)}}
+** {{topt|OK}}
+*** {{tact|(Interface closes.)}}
+*** {{RSFont|You stop fixating on the artefact.}}
+===While not fixated on an artefact===
+* {{RSFont|You are not fixating on an artefact.}}
+* {{tact|popup}}
+** {{popup|You are not fixating on an<br>artefact.}}

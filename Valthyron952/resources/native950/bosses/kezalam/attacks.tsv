@@ -1,0 +1,64 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Melee auto	31100	MELEE	-	0	2500	0.5	ROLL	LANDING	0	5	-	-	-	Kezalam, the Wanderer	infobox	37170886	max_melee = 2500	-
+Magic auto	31100	MAGIC	-	0	3000	0.5	ROLL	LANDING	2	5	-	-	-	Kezalam, the Wanderer	infobox	37170886	max_magic = 3000	APX-kezalam-magic-flight
+Sanctum Blast (scattered)	31100	TYPELESS	SOFT	9079	9079	0	ALWAYS	LANDING	4	0	phase3:1	-	-	Sanctum of Rebirth/Strategies	Sanctum Blast	37180951	will deal up to over 9,079 typeless damage if not avoided	APX-kezalam-blast-fixed
+Sanctum Blast (targeted)	31100	TYPELESS	SOFT	9079	9079	0	ALWAYS	LANDING	4	0	phase3:1	-	-	Sanctum of Rebirth/Strategies	Sanctum Blast	37180951	will deal up to over 9,079 typeless damage if not avoided	APX-kezalam-blast-fixed
+Sanctum Blast (line)	31100	TYPELESS	SOFT	9079	9079	0	ALWAYS	LANDING	2	0	-	-	-	Sanctum of Rebirth/Strategies	Sanctum Blast	37180951	will deal up to over 9,079 typeless damage if not avoided	APX-kezalam-blast-fixed
+Soul Bomb	31100	TYPELESS	SOFT	8000	8000	0	ALWAYS	LANDING	11	0	-	-	-	Sanctum of Rebirth/Strategies	Moonstone Prison + Ice Bomb	37180951	they will take up to over 8,000 soft typeless damage	APX-kezalam-bomb-fixed
+Obelisk sweep	31100	TYPELESS	SOFT	9079	9079	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Moonstone Obelisks	37180951	Kezalam will unleash a massive sanctum blast covering nearly the entire arena twice	APX-kezalam-sweep-damage
+Scarab explosion	31097	TYPELESS	SOFT	6300	6300	0	ALWAYS	LANDING	50	0	-	-	-	Volatile scarab akh	infobox	37143227	max_spec = 6,300	APX-kezalam-scarab-hardness
+const:autoTicks	31100	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Overview	37180951	She auto-attacks with magic from a distance and melee up close at a rate of 5 ticks	-
+const:autoTicksHard	31100	TYPELESS	SOFT	4	4	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies (Hard Mode)	Overview	37176137	She auto-attacks with magic from a distance and melee up close at a rate of 4 ticks (2.4 seconds)	-
+const:autosPerSpecial	31100	TYPELESS	SOFT	4	4	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Overview	37180951	which she uses after every four auto-attacks made	-
+const:adrenalinePerAuto	31100	TYPELESS	SOFT	25	25	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Overview	37180951	Each auto-attack fills 25% of her adrenaline bar	-
+const:blastMessageTicks	31100	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Scattered	37180951	Takes 2 ticks from message to telegraphing to begin	-
+const:blastTelegraphTicks	31100	TYPELESS	SOFT	4	4	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Scattered	37180951	and 4 ticks from telegraphing to damage	-
+const:blastTelegraphTicksHard	31100	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies (Hard Mode)	Scattered	37176137	and 3 ticks (1.8 seconds) from telegraphing to damage	-
+const:targetedCount	31100	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Targeted	37180951	Two of these are always launched in a row, with 6 ticks between triggering the blasts	-
+const:targetedGap	31100	TYPELESS	SOFT	6	6	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Targeted	37180951	Two of these are always launched in a row, with 6 ticks between triggering the blasts	-
+const:targetedGapHard	31100	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Hard Mode	37180951	The gap between triggering the blasts is reduced to 5 ticks	-
+const:blastExtraHard	31100	TYPELESS	SOFT	1	1	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Hard Mode	37180951	are used an additional time in a row	-
+const:graaahRange	31100	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Targeted	37180951	large 10x10 grid directly on boss if someone is within 2 tiles of the boss	-
+const:graaahSize	31100	TYPELESS	SOFT	10	10	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Targeted	37180951	large 10x10 grid directly on boss if someone is within 2 tiles of the boss	-
+const:kyaaaRange	31100	TYPELESS	SOFT	6	6	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Targeted	37180951	large 7x7 grid in a 3x3 area surrounding boss if a player is within 3–6 tiles of the boss	-
+const:kyaaaSize	31100	TYPELESS	SOFT	7	7	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Targeted	37180951	large 7x7 grid in a 3x3 area surrounding boss if a player is within 3–6 tiles of the boss	-
+const:hrrrrSize	31100	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Targeted	37180951	small 5x5 grids away from the boss if a player is more than 6 tiles away from the boss	-
+const:scatteredSize	31100	TYPELESS	SOFT	7	7	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Scattered	37180951	large 7x7 grid with a gap between tiles; gap is smaller if closer to the boss	APX-kezalam-scattered-geometry
+const:lineSize	31100	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Line	37180951	single 3x3 grids in a column or row on the player	-
+const:lineTelegraphTicks	31100	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Line	37180951	2 ticks from telegraphing to damage	-
+const:lineStepTicks	31100	TYPELESS	SOFT	1	1	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Line	37180951	and 1 tick between each pair of two adjacent squares (or the final middle square) appearing or dealing damage	-
+const:prisonBarTicks	31100	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Moonstone Prison + Ice Bomb	37180951	a quick filling blue bar will appear below the players ability bar lasting only 3 ticks	-
+const:prisonStunTicks	31100	TYPELESS	SOFT	6	6	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Moonstone Prison + Ice Bomb	37180951	Kezalam will apply the bound and stunned statuses to the player for 6 ticks	-
+const:prisonKnockback	31100	TYPELESS	SOFT	1	1	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Moonstone Prison + Ice Bomb	37180951	Players within melee range of Kezalam will get knocked back one tile	-
+const:bombTicks	31100	TYPELESS	SOFT	11	11	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Moonstone Prison + Ice Bomb	37180951	soft typeless damage 11 ticks seconds after the moonstone shards appear	-
+const:bombRadius	31100	TYPELESS	SOFT	1	1	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Moonstone Prison + Ice Bomb	37180951	The player must break one of these shards and get out of the blast radius	APX-kezalam-bomb-radius
+const:shardLp	31100	TYPELESS	SOFT	7000	7000	0	ALWAYS	LANDING	0	0	-	-	-	Moonstone shards	infobox	37144579	lifepoints1 = 7000	-
+const:shardLpHard	31100	TYPELESS	SOFT	10500	10500	0	ALWAYS	LANDING	0	0	-	-	-	Moonstone shards	infobox	37144579	lifepoints7 = 10500	-
+const:scarabsPerPlayer	31100	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Unstable Scarabs	37180951	Kezalam will summon two volatile scarab akhs from the moonstone obelisks for each player	-
+const:scarabLp	31100	TYPELESS	SOFT	2000	2000	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Unstable Scarabs	37180951	These have 2,000 life points and are immune to damage unless hit with a stun beforehand	-
+const:scarabLpHard	31100	TYPELESS	SOFT	3000	3000	0	ALWAYS	LANDING	0	0	-	-	-	Volatile scarab akh	infobox	37143227	lifepoints2 = 3,000	-
+const:scarabDelayTicks	31100	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Unstable Scarabs	37180951	2 ticks after spawning, they will start to charge a blue bar	-
+const:scarabChargeTicks	31100	TYPELESS	SOFT	50	50	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Unstable Scarabs	37180951	if allowed to fully charge it, taking 50 ticks, they will explode	-
+const:scarabChargeTicksHard	31100	TYPELESS	SOFT	25	25	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies (Hard Mode)	Unstable Scarabs	37176137	if allowed to fully charge it, taking 25 ticks, they will explode	-
+const:obeliskLp	31100	TYPELESS	SOFT	60000	60000	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Moonstone Obelisks	37180951	The obelisks have 60,000 life points and will heal Kezalam for 6,000 life points every 5 ticks	-
+const:obeliskLpHard	31100	TYPELESS	SOFT	90000	90000	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies (Hard Mode)	Moonstone Obelisks	37176137	The obelisks have 90,000 life points and will heal Kezalam for 6,000 life points every 5 ticks	-
+const:obeliskHeal	31100	TYPELESS	SOFT	6000	6000	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Moonstone Obelisks	37180951	The obelisks have 60,000 life points and will heal Kezalam for 6,000 life points every 5 ticks	APX-kezalam-heal-total
+const:obeliskHealTicks	31100	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Moonstone Obelisks	37180951	The obelisks have 60,000 life points and will heal Kezalam for 6,000 life points every 5 ticks	-
+const:obeliskTimerTicks	31100	TYPELESS	SOFT	40	40	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Moonstone Obelisks	37180951	If the player does not destroy an obelisk in 40 ticks	APX-kezalam-timer-conflict
+const:sweepDelayTicks	31100	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Moonstone Obelisks	37180951	Kezalam will unleash a massive sanctum blast covering nearly the entire arena twice (once in each direction)	APX-kezalam-sweep-timing
+const:lifePointsHard	31100	TYPELESS	SOFT	900000	900000	0	ALWAYS	LANDING	0	0	-	-	-	Kezalam, the Wanderer	infobox	37170886	lifepoints2 = 900000	-
+const:phaseDivisor	31100	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Kezalam, the Wanderer	Update history	37170886	Updated Kezalam within the Sanctum of Rebirth to now phase at 33.3333....% lifepoints instead of 33%	-
+const:maxPlayers	31100	TYPELESS	SOFT	4	4	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth	intro	37184986	A group of up to four players can attempt the dungeon	-
+const:affMeleeHard	31100	TYPELESS	SOFT	60	60	0	ALWAYS	LANDING	0	0	-	-	-	Kezalam, the Wanderer	infobox	37170886	aff_melee2 = 60	-
+const:affRangedHard	31100	TYPELESS	SOFT	60	60	0	ALWAYS	LANDING	0	0	-	-	-	Kezalam, the Wanderer	infobox	37170886	aff_ranged2 = 60	-
+const:affMagicHard	31100	TYPELESS	SOFT	70	70	0	ALWAYS	LANDING	0	0	-	-	-	Kezalam, the Wanderer	infobox	37170886	aff_magic2 = 70	-
+const:divineStacks	31100	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Divine Protection	Status effect info	36795588	3 stacks are given when entering a boss during [[Sanctum of Rebirth]] in normal mode	-
+const:resurrectedTicks	31100	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Recently Resurrected	Status effect info	36795594	duration = {{Ticks|5}}	-
+const:sicknessTicks	31100	TYPELESS	SOFT	20	20	0	ALWAYS	LANDING	0	0	-	-	-	Resurrection Sickness	Status effect info	36795585	duration = {{Ticks|20}}	-
+const:sicknessPercent	31100	TYPELESS	SOFT	75	75	0	ALWAYS	LANDING	0	0	-	-	-	Resurrection Sickness	Status effect info	36795585	Reduces the player's damage output by 75%	-
+const:aggroRange	31100	TYPELESS	SOFT	4	4	0	ALWAYS	LANDING	0	0	-	-	-	Sanctum of Rebirth/Strategies	Arena	37180951	Just be careful not to get too close to Kezalam when attempting to reach the obelisks.	APX-kezalam-aggro-radius
+const:uniqueRate	31100	TYPELESS	SOFT	125	125	0	ALWAYS	LANDING	0	0	-	-	-	Kezalam, the Wanderer	Drops (normal mode)	37170886	There is a 1/125 chance of rolling the unique table	-
+const:uniqueRateHard	31100	TYPELESS	SOFT	100	100	0	ALWAYS	LANDING	0	0	-	-	-	Kezalam, the Wanderer	Drops (hard mode)	37170886	There is a 1/100 chance of rolling the unique table	-
+const:commonRolls	31100	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Kezalam, the Wanderer	Drops (normal mode)	37170886	There is a guaranteed chance of rolling two times on the common table	-
+const:commonRollsHard	31100	TYPELESS	SOFT	4	4	0	ALWAYS	LANDING	0	0	-	-	-	Kezalam, the Wanderer	Drops (hard mode)	37170886	There is a guaranteed chance of rolling four times on the common table	-
+const:lineAttackDelayTicks	31100	TYPELESS	SOFT	7	7	0	ALWAYS	LANDING	0	0	-	-	-	Kezalam, the Wanderer	Update history	37170886	Fixed an issue where Kezalam's line attack didn't apply an attack delay, resulting in the animation being cut short.	APX-kezalam-line-delay

@@ -1,0 +1,147 @@
+0000 01ca getvar       3221248
+0001 0511 push         (0, 0)
+0002 0647 branch_eq    1
+0003 0713 branch       1
+0004 0495 return       0
+0005 0511 push         (0, 6)
+0006 0278              0
+0007 051a switch       0
+0008 0713 branch       41
+0009 0511 push         (0, 59077)
+0010 0511 push         (0, 1)
+0011 0511 push         (0, 0)
+0012 0511 push         (0, 150)
+0013 0511 push         (0, 350)
+0014 05e9              0
+0015 0713 branch       34
+0016 0511 push         (0, 59078)
+0017 0511 push         (0, 1)
+0018 0511 push         (0, 0)
+0019 0511 push         (0, 150)
+0020 0511 push         (0, 350)
+0021 05e9              0
+0022 0713 branch       27
+0023 0511 push         (0, 59079)
+0024 0511 push         (0, 1)
+0025 0511 push         (0, 0)
+0026 0511 push         (0, 150)
+0027 0511 push         (0, 350)
+0028 05e9              0
+0029 0713 branch       20
+0030 0511 push         (0, 59080)
+0031 0511 push         (0, 1)
+0032 0511 push         (0, 0)
+0033 0511 push         (0, 150)
+0034 0511 push         (0, 350)
+0035 05e9              0
+0036 0713 branch       13
+0037 0511 push         (0, 59081)
+0038 0511 push         (0, 1)
+0039 0511 push         (0, 0)
+0040 0511 push         (0, 150)
+0041 0511 push         (0, 350)
+0042 05e9              0
+0043 0713 branch       6
+0044 0511 push         (0, 59082)
+0045 0511 push         (0, 1)
+0046 0511 push         (0, 0)
+0047 0511 push         (0, 150)
+0048 0511 push         (0, 350)
+0049 05e9              0
+0050 0511 push         (0, 0)
+0051 0511 push         (0, 17)
+0052 0511 push         (0, 681)
+0053 01ca getvar       3221248
+0054 067c              0
+0055 0592 istore       0
+0056 0511 push         (0, 17)
+0057 0511 push         (0, 36)
+0058 0511 push         (0, 680)
+0059 035e iload        0
+0060 067c              0
+0061 0717 sstore       0
+0062 0511 push         (0, 0)
+0063 0592 istore       1
+0064 0511 push         (0, 0)
+0065 0592 istore       2
+0066 01ca getvar       3221248
+0067 01ca getvar       3221504
+0068 0895 gosub        20455
+0069 0592 istore       2
+0070 0592 istore       1
+0071 0511 push         (2, '')
+0072 0717 sstore       1
+0073 0511 push         (2, '')
+0074 0717 sstore       2
+0075 035e iload        0
+0076 0895 gosub        20568
+0077 0592 istore       3
+0078 035e iload        3
+0079 0511 push         (0, 2)
+0080 0647 branch_eq    1
+0081 0713 branch       3
+0082 0511 push         (2, '<col=FA3232>You cannot place Bonus XP in this skill as you have reached the 100m Bonus XP cap.</col>')
+0083 0717 sstore       1
+0084 0713 branch       29
+0085 035e iload        3
+0086 0511 push         (0, 0)
+0087 0647 branch_eq    1
+0088 0713 branch       3
+0089 0511 push         (2, '<col=FA3232>You cannot place Bonus XP in this skill.</col>')
+0090 0717 sstore       1
+0091 0713 branch       22
+0092 035e iload        3
+0093 0511 push         (0, 3)
+0094 0647 branch_eq    1
+0095 0713 branch       3
+0096 0511 push         (2, '<col=FA3232>You cannot place Bonus XP in this skill because it has reached the 200m XP cap.</col>')
+0097 0717 sstore       1
+0098 0713 branch       15
+0099 035e iload        2
+0100 0511 push         (0, 1)
+0101 0647 branch_eq    1
+0102 0713 branch       2
+0103 0511 push         (2, '<col=FA3232>You are receiving less Bonus XP as this redemption will exceed the 100m Bonus XP cap.</col><br>')
+0104 0717 sstore       1
+0105 0511 push         (2, 'You will receive ')
+0106 035e iload        1
+0107 0511 push         (0, 1)
+0108 06a4              0
+0109 0511 push         (2, ' Bonus XP in ')
+0110 025a sload        0
+0111 0511 push         (2, '.')
+0112 0267              5
+0113 0717 sstore       2
+0114 025a sload        1
+0115 025a sload        2
+0116 0267              2
+0117 0511 push         (0, 97321028)
+0118 0511 push         (0, 50)
+0119 0895 gosub        6046
+0120 01ca getvar       3221504
+0121 0511 push         (0, 1)
+0122 06a4              0
+0123 0511 push         (0, 97321042)
+0124 03c8              0
+0125 0511 push         (2, 'You are using ')
+0126 01ca getvar       3221504
+0127 0511 push         (0, 10)
+0128 02b5              0
+0129 0511 push         (2, ' Radiant ')
+0130 01ca getvar       3221504
+0131 0511 push         (2, 'Star')
+0132 0511 push         (2, 'Stars')
+0133 0895 gosub        4583
+0134 0511 push         (2, '.<br>You will receive ')
+0135 035e iload        1
+0136 0511 push         (0, 1)
+0137 06a4              0
+0138 0511 push         (2, ' Bonus XP in ')
+0139 025a sload        0
+0140 0511 push         (2, '.')
+0141 0267              9
+0142 0511 push         (0, 97321085)
+0143 03c8              0
+0144 0895 gosub        20560
+0145 0495 return       0
+SWITCHES [{0: 1, 1: 8, 2: 15, 3: 22, 4: 29, 5: 36}]

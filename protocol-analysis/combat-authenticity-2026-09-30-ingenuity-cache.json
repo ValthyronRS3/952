@@ -1,0 +1,126 @@
+{
+  "rows": {
+    "34": 37199,
+    "38": 37203
+  },
+  "structs": {
+    "37199": {
+      "params": {
+        "2793": 34,
+        "2794": "Ingenuity of the Humans",
+        "2806": 6,
+        "2807": 1,
+        "2795": "Study the target.",
+        "2802": 1521,
+        "8120": 6889,
+        "4030": 12131,
+        "2809": 1,
+        "2796": 150,
+        "2799": 7,
+        "2800": 0,
+        "2819": 1,
+        "3394": 0,
+        "6528": 1,
+        "3740": 10,
+        "5542": 5,
+        "5550": 1,
+        "4499": 1,
+        "8018": 1,
+        "8019": 1,
+        "8170": 3,
+        "4650": "Unlocked by reading the Ingenuity of the Humans ability codex."
+      },
+      "sha256": "b2748ef8fe9c289e917cbb77a2d5cb6b6591c64967354c4b6f9cce94530e1eaf"
+    },
+    "37216": {
+      "params": {
+        "2794": "Ingenuity of the Humans - The next strike from an ability you use is guaranteed to hit.",
+        "2802": 1521,
+        "8109": 0,
+        "8114": 3,
+        "8115": 100,
+        "8112": 1
+      },
+      "sha256": "d373d8fe0709ae0ed1e822686afad14cbede9c237cac345ef27c48d0f69a704b"
+    }
+  },
+  "codex": {
+    "id": 48341,
+    "sha256": "a6d27e9665a45f9f5380fcd5bb516dfe26e09295f59f977696e2b1cc67ee714b"
+  },
+  "unlock": {
+    "switch": 21,
+    "offset": 206,
+    "start": 228,
+    "instructions": [
+      "0030 getvarbit    8719616",
+      "0495 return       0",
+      "0713 branch       403",
+      "0030 getvarbit    8722432",
+      "0495 return       0",
+      "0713 branch       400",
+      "0030 getvarbit    8722176",
+      "0495 return       0",
+      "0713 branch       397",
+      "0030 getvarbit    8722688"
+    ]
+  },
+  "status_scripts": {
+    "4252": {
+      "sha256": "6d402a6927460ab811115b4a221381a7c7e5e4fecb5eed46dac5439b8932d3a7",
+      "cases": [
+        {
+          "switch": 7,
+          "offset": 499,
+          "start": 507,
+          "instructions": [
+            "035e iload        2",
+            "0195 setvar       35248128",
+            "0713 branch       763",
+            "035e iload        2",
+            "0195 setvar       35248384",
+            "0713 branch       760",
+            "035e iload        2",
+            "0195 setvar       35248640",
+            "0713 branch       757",
+            "035e iload        2",
+            "0195 setvar       35248896",
+            "0713 branch       754",
+            "035e iload        2",
+            "0195 setvar       35225600",
+            "0713 branch       751",
+            "035e iload        2"
+          ]
+        }
+      ]
+    },
+    "11073": {
+      "sha256": "f86e0f32320fb5c35ba702f315d000a9ec65e27206be4d436005cea224a1f906",
+      "cases": [
+        {
+          "switch": 1,
+          "offset": 534,
+          "start": 536,
+          "instructions": [
+            "01ca getvar       35248128",
+            "0495 return       0",
+            "0713 branch       830",
+            "01ca getvar       35248384",
+            "0495 return       0",
+            "0713 branch       827",
+            "01ca getvar       35248640",
+            "0495 return       0",
+            "0713 branch       824",
+            "01ca getvar       35248896",
+            "0495 return       0",
+            "0713 branch       821",
+            "01ca getvar       35225600",
+            "0495 return       0",
+            "0713 branch       818",
+            "01ca getvar       35186944"
+          ]
+        }
+      ]
+    }
+  }
+}

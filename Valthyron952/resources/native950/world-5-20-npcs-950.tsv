@@ -1,0 +1,87 @@
+# world-5-20: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 2560..3071, y 10240..10751.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 60 rows over 22 distinct ids and 3 regions; 1 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 2571..2930, y 10247..10426.
+# Wiki pages this block draws from, most pins first:
+#   [[Icefiend (Ghorrock)]] x24; [[Sea Snake Young]] x10; [[Office penguin]] x8; [[Sea Snake Hatchling]] x7
+#   [[Icelord]] x4; [[Armod]] x1; [[Beigarth]] x1; [[Hild (Miscellania)]] x1; [[KGP Interrogator]] x1
+#   [[Reinn]] x1
+3930	2572	10277	0	0	Armod	world-5-20
+3931	2573	10277	0	0	Beigarth	world-5-20
+3929	2573	10278	0	0	Hild	world-5-20
+9066	2893	10385	1	5	Icefiend	world-5-20
+9066	2895	10381	1	5	Icefiend	world-5-20
+9066	2895	10408	1	5	Icefiend	world-5-20
+9066	2896	10391	1	5	Icefiend	world-5-20
+9066	2896	10400	1	5	Icefiend	world-5-20
+9066	2896	10414	1	5	Icefiend	world-5-20
+9066	2897	10417	1	5	Icefiend	world-5-20
+9066	2899	10385	1	5	Icefiend	world-5-20
+9066	2904	10414	1	5	Icefiend	world-5-20
+9066	2907	10416	1	5	Icefiend	world-5-20
+9066	2908	10401	1	5	Icefiend	world-5-20
+9066	2909	10385	1	5	Icefiend	world-5-20
+9066	2910	10381	1	5	Icefiend	world-5-20
+9066	2911	10405	1	5	Icefiend	world-5-20
+9066	2912	10416	1	5	Icefiend	world-5-20
+9066	2915	10383	1	5	Icefiend	world-5-20
+9066	2915	10399	1	5	Icefiend	world-5-20
+9066	2923	10383	1	5	Icefiend	world-5-20
+9066	2925	10385	1	5	Icefiend	world-5-20
+9066	2925	10416	1	5	Icefiend	world-5-20
+9066	2927	10408	1	5	Icefiend	world-5-20
+9066	2928	10386	1	5	Icefiend	world-5-20
+9066	2928	10392	1	5	Icefiend	world-5-20
+9066	2930	10415	1	5	Icefiend	world-5-20
+5452	2641	10426	0	5	Icelord	world-5-20
+5453	2644	10424	0	5	Icelord	world-5-20
+5454	2647	10425	0	5	Icelord	world-5-20
+5455	2650	10423	0	5	Icelord	world-5-20
+7582	2649	10383	0	0	KGP Interrogator	world-5-20
+7588	2668	10381	0	0	Office penguin	world-5-20
+7589	2669	10385	0	0	Office penguin	world-5-20
+7587	2671	10378	0	0	Office penguin	world-5-20
+7590	2671	10386	0	0	Office penguin	world-5-20
+7591	2672	10387	0	0	Office penguin	world-5-20
+7592	2673	10383	0	0	Office penguin	world-5-20
+7586	2677	10377	0	0	Office penguin	world-5-20
+7585	2679	10378	0	0	Office penguin	world-5-20
+3932	2572	10278	0	0	Reinn	world-5-20
+3940	2577	10295	0	5	Sea Snake Hatchling	world-5-20
+3940	2581	10297	0	5	Sea Snake Hatchling	world-5-20
+3940	2583	10294	0	5	Sea Snake Hatchling	world-5-20
+3940	2587	10294	0	5	Sea Snake Hatchling	world-5-20
+3940	2589	10287	0	5	Sea Snake Hatchling	world-5-20
+3940	2589	10291	0	5	Sea Snake Hatchling	world-5-20
+3940	2592	10288	0	5	Sea Snake Hatchling	world-5-20
+3939	2595	10271	0	5	Sea Snake Young	world-5-20
+3939	2595	10280	0	5	Sea Snake Young	world-5-20
+3939	2597	10263	0	5	Sea Snake Young	world-5-20
+3939	2597	10275	0	5	Sea Snake Young	world-5-20
+3939	2598	10253	0	5	Sea Snake Young	world-5-20
+3939	2599	10257	0	5	Sea Snake Young	world-5-20
+3939	2599	10267	0	5	Sea Snake Young	world-5-20
+3939	2604	10247	0	5	Sea Snake Young	world-5-20
+3939	2605	10251	0	5	Sea Snake Young	world-5-20
+3939	2611	10251	0	5	Sea Snake Young	world-5-20
+3928	2571	10278	0	0	Signy	world-5-20
+7593	2661	10382	0	0	Trainee KGP agent	world-5-20

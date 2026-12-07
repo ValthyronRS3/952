@@ -1,0 +1,45 @@
+// script 20225  args int=0 str=0 callers=20214,20219
+0000 push                         1
+0001 push                         "League progression is separate to your regular RuneScape save. When the League ends, points will be transferred to your nominated RuneScape account to be used in the Sage's shop to unlock cosmetic rewards."
+0002 gosub                        20209
+0003 push                         0
+0004 gosub                        20211
+0005 push                         91815957
+0006 op947_5                      0
+0007 push                         91815963
+0008 op947_5                      0
+0009 push                         91815956
+0010 op947_87a                    0
+0011 push                         16
+0012 op947_730                    0
+0013 istore                       0
+0014 push                         4
+0015 istore                       1
+0016 push                         0
+0017 istore                       2
+0018 push                         91815957
+0019 op947_5a2                    0
+0020 push                         1
+0021 branch_eq                    1
+0022 branch                       7
+0023 push                         91815958
+0024 push                         91815957
+0025 iload                        0
+0026 push                         1
+0027 push                         0
+0028 push                         44
+0029 gosub                        20226
+0030 push                         91815963
+0031 op947_5a2                    0
+0032 push                         1
+0033 branch_eq                    1
+0034 branch                       7
+0035 push                         91815964
+0036 push                         91815963
+0037 iload                        0
+0038 push                         1
+0039 push                         0
+0040 push                         44
+0041 gosub                        20227
+0042 return                       0
+SWITCHES []

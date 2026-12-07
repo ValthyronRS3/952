@@ -1,0 +1,42 @@
+SCRIPT 422 SWITCHES []
+0 0511 push         (0, 5)
+1 0592 istore       2
+2 0511 push         (0, 5)
+3 0592 istore       3
+4 035e iload        0
+5 035e iload        2
+6 073d              4
+7 035e iload        1
+8 035e iload        3
+9 073d              1
+10 0713 branch       3
+11 035e iload        2
+12 035e iload        3
+13 0495 return       0
+14 035e iload        0
+15 035e iload        1
+16 00ab              1
+17 0713 branch       7
+18 035e iload        2
+19 035e iload        0
+20 035e iload        1
+21 0585 divide       0
+22 051e multiply     0
+23 0592 istore       2
+24 0713 branch       10
+25 035e iload        1
+26 035e iload        0
+27 00ab              1
+28 0713 branch       6
+29 035e iload        3
+30 035e iload        1
+31 035e iload        0
+32 0585 divide       0
+33 051e multiply     0
+34 0592 istore       3
+35 035e iload        2
+36 035e iload        3
+37 0495 return       0
+38 0511 push         (0, 0)
+39 0511 push         (0, 0)
+40 0495 return       0

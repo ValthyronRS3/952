@@ -1,0 +1,16 @@
+# SKILLS11P2 hunter (29 Sep 2026): Hunter creatures that fight back once provoked (shared capability "provoked creatures",
+# owner hunter; driver Native950HunterProvoked). The creature keeps its cache menu (Tease, no Attack): retail they "cannot be
+# attacked" but "will however become aggressive after being teased and attack the player" (wiki Spined larupia, Sabre-toothed
+# kyatt; Horned graahk: "use melee to damage the player when teased"; Pitfall trapping: "The creature will often jump over the
+# pit and attack you. Unlike most other hunted creatures, pitfall trapping creatures will do damage").
+# Numbers: combat level = wiki infobox level (40 / 50 / 60, equal to the 950 definition). Maximum hit = the 950 cache melee
+# max-hit store (param 641 / 10), re-checked at load: larupia 384, graahk 336, kyatt 403 life points. The wiki "Hunter info"
+# retaliation field still prints the pre-2016 figures (max 50 / 70 / 70 old life points) and the prose says larupia hit "up
+# to 500", graahk "a few hundred", kyatt "over 300"; the stats were rebalanced on 7 March 2016 (each page's update history)
+# and the cache store is this revision's value. Accuracy (param 29), armour (2865), speed (14), class (26) are read from the
+# cache. APPROX (wiki silent, the creatures cannot be attacked so no infobox monster exists): attack = defence = combat level;
+# life points = 100 x combat level (never reachable: the player cannot hit them).
+# npcId	name	combatLevel	attack	defence	lifePoints	maxHitLp	wikiPage
+5104	Spined larupia	40	40	40	4000	384	Spined larupia
+5105	Horned graahk	50	50	50	5000	336	Horned graahk
+5103	Sabre-toothed kyatt	60	60	60	6000	403	Sabre-toothed kyatt

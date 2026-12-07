@@ -1,0 +1,62 @@
+# BIG8P2 Archaeology mysteries: the cache's DB table 92 (52 rows; col0 index, col1 name, col3 dig site row, col4 lore rows
+# (table 81), col5 memory objects (table 7938)) joined to client script 14584's completion checks and the RS3 wiki's
+# mystery pages (level = {{Skillreq}}, xp = {{Sxp}} reward; 0 where the wiki names none). kind:
+#   LORE     complete when every lore page is found (14584 returns 3), solved by talking to the site manager
+#   PAGES    a VAR mystery the client also counts complete once every page is found (Eyes in Their Stars)
+#   MEMORY   Daemonheim: memory objects handed to Skaldrun (varp 11733 bits), then solved with him
+#   RESEARCH Secrets of the Monolith: Mysterious Monolith: Existence completed (research index 38)
+#   WRITINGS Writings on the Walls: the five strange writings studied, researched and studied again (varbit 46695)
+#   VAR      puzzle mystery: the varbit reaching value (op eq / ge) is completion
+# row	index	name	site	level	xp	kind	varbit	value	op	pages	manager
+3274	0	Breaking the Seal	Kharid-et	12	900	VAR	47184	6	eq	-	26966
+3276	1	Prison Break	Kharid-et	12	900	VAR	47181	5	eq	0,1,2,3	26966
+3275	2	Time Served	Kharid-et	47	2800	VAR	47185	2	eq	-	26966
+3277	3	The Forgotten Prisoner	Kharid-et	107	54000	VAR	47183	3	eq	-	26966
+3278	4	The Cult of Orcus	Kharid-et	74	11000	LORE	-1	0	eq	10,11,12	26966
+3281	5	Shadow Fall	Kharid-et	107	54000	LORE	-1	0	eq	13,14,15,16,17	26966
+3279	6	Decimation	Kharid-et	107	54000	LORE	-1	0	eq	4,5,6,7,8,9	26966
+3280	7	The Vault of Shadows	Kharid-et	107	2500	VAR	47175	3	eq	18,19,20,21	26966
+3153	8	Queen of the Icyene	Everlight	42	2100	LORE	-1	0	eq	22,23,24,25	26939
+3154	9	The Dour of Bable	Everlight	72	10000	LORE	-1	0	eq	26,27,28,29	26939
+3158	10	Fall and Rise	Everlight	61	5100	LORE	-1	0	eq	30,31,32,33,34	26939
+3157	11	The Epic of Hebe	Everlight	92	23000	LORE	-1	0	eq	35,36,37,38,39	26939
+3152	12	Fallen Angels	Everlight	42	2100	VAR	47035	3	eq	-	26939
+3155	13	Hallowed Be...	Everlight	105	49000	VAR	47036	3	eq	-	26939
+3156	14	The Everlight	Everlight	105	49000	VAR	47037	6	eq	-	26939
+3212	15	Eyes in Their Stars	Infernal Source	24	1300	PAGES	47082	6	eq	40,41,42,43	26952
+3213	16	Embrace the Chaos	Infernal Source	29	1400	VAR	47083	3	eq	44,45,46,47	26952
+3214	17	Contract Claws	Infernal Source	29	1400	VAR	47151	1	eq	48,49,50,51,52,53,54,55,56,57,58,59	26952
+3215	18	Dagon Bye	Infernal Source	68	8400	VAR	47104	7	eq	60	26952
+3328	19	Atonement	Stormguard Citadel	70	9300	LORE	-1	0	eq	61	26985
+3331	20	The Spy Who Loved Metal	Stormguard Citadel	76	12000	LORE	-1	0	eq	62,63,64	26985
+3333	21	A Study in Aether	Stormguard Citadel	85	18000	LORE	-1	0	eq	65,66,67,68,69	26985
+3329	22	Leap of Faith	Stormguard Citadel	70	9300	VAR	47247	5	eq	-	26985
+3330	23	Wing Out	Stormguard Citadel	76	12000	VAR	47248	5	eq	-	26985
+3332	24	Howl's Floating Workshop	Stormguard Citadel	95	28000	VAR	47252	6	eq	-	26985
+3380	25	The First Commander	Warforge	76	12000	LORE	-1	0	eq	70,71,72,73,74	26997
+3381	26	Heart of the Forge	Warforge	110	62000	LORE	-1	0	eq	75,76,77,78,79	26997
+3378	27	Forge War!	Warforge	89	21000	LORE	-1	0	eq	80	26997
+3376	28	Out of the Crucible	Warforge	83	16000	VAR	47271	7	eq	-	26997
+3377	29	Into the Forge	Warforge	83	21000	VAR	47272	3	eq	-	26997
+3379	30	You Have Chosen...	Warforge	100	37000	VAR	47284	7	eq	-	26997
+2889	31	Secrets of the Monolith	Monolith	40	2000	RESEARCH	-1	0	eq	-	26931
+2890	32	Writings on the Walls	Monolith	99	35000	WRITINGS	46695	2	eq	-	26931
+3776	33	Crypt o' Zoology	Orthen	90	21500	LORE	-1	0	eq	82,83,84,85	26402
+3772	34	Teleport Node On	Orthen	90	35000	VAR	48161	10	eq	-	26402
+3777	35	Death Watch	Orthen	101	39500	LORE	-1	0	eq	86,87,88,89	26402
+3773	36	Know Thy Measure	Orthen	90	39500	VAR	48162	12	eq	-	26402
+3778	37	Free Your Mind	Orthen	106	51500	LORE	-1	0	eq	90,91,92,93	26402
+3774	38	Fragmented Memories	Orthen	108	56500	VAR	48163	9	ge	-	26402
+3779	39	I Am Become Death	Orthen	113	67000	LORE	-1	0	eq	94,95,96,97	26402
+3775	40	Mysterious City	Orthen	120	80000	VAR	48164	6	eq	-	26402
+4460	41	Empty Children	Senntisten	66	7300	VAR	49892	5	eq	107,108,109,110,111,112	22441
+4461	42	Night Theatre	Senntisten	67	7800	LORE	-1	0	eq	113,114,115,116,117	22441
+4462	43	Secrets of the Inquisition	Senntisten	67	7800	VAR	49893	5	eq	98,99,100,101,102,103,104,105,106	22441
+13730	44	A New Home	Daemonheim	87	19500	MEMORY	-1	0	eq	0,9,8,7,6	4661
+13731	45	A New Form	Daemonheim	113	67000	MEMORY	-1	0	eq	5,4,3,2,1	4661
+13732	46	A New Age	Daemonheim	113	67000	VAR	55622	7	eq	-	4661
+18331	47	Shadows of the Colossi	Moonrise	52	3500	LORE	-1	0	eq	123,124,125,126	22529
+18332	48	Path of the Initiate	Moonrise	75	11500	VAR	61071	4	eq	-	22529
+18333	49	Cult Classic	Moonrise	82	15000	LORE	-1	0	eq	127,128,129,130	22529
+18334	50	Inside You There Are Two Wolves	Moonrise	88	23000	VAR	61075	4	eq	-	22529
+18335	51	The Final Revolution	Moonrise	88	0	VAR	61088	4	eq	131	22529

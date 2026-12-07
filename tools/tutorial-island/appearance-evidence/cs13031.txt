@@ -1,0 +1,82 @@
+0000 0511 push         (0, -1)
+0001 0592 istore       1
+0002 0511 push         (0, -1)
+0003 0592 istore       2
+0004 0511 push         (0, -1)
+0005 0592 istore       3
+0006 0511 push         (0, -1)
+0007 0592 istore       4
+0008 0511 push         (0, -1)
+0009 0592 istore       5
+0010 0511 push         (0, -1)
+0011 0592 istore       6
+0012 0895 gosub        13029
+0013 0592 istore       6
+0014 0592 istore       5
+0015 0592 istore       4
+0016 0592 istore       3
+0017 0592 istore       2
+0018 0592 istore       1
+0019 0511 push         (0, 26)
+0020 0895 gosub        12970
+0021 0511 push         (0, 0)
+0022 0647 branch_eq    1
+0023 0713 branch       34
+0024 035e iload        1
+0025 0511 push         (0, 26)
+0026 0647 branch_eq    1
+0027 0713 branch       3
+0028 035e iload        6
+0029 0592 istore       1
+0030 0713 branch       27
+0031 035e iload        2
+0032 0511 push         (0, 26)
+0033 0647 branch_eq    1
+0034 0713 branch       3
+0035 035e iload        6
+0036 0592 istore       2
+0037 0713 branch       20
+0038 035e iload        3
+0039 0511 push         (0, 26)
+0040 0647 branch_eq    1
+0041 0713 branch       3
+0042 035e iload        6
+0043 0592 istore       3
+0044 0713 branch       13
+0045 035e iload        4
+0046 0511 push         (0, 26)
+0047 0647 branch_eq    1
+0048 0713 branch       3
+0049 035e iload        6
+0050 0592 istore       4
+0051 0713 branch       6
+0052 035e iload        5
+0053 0511 push         (0, 26)
+0054 0647 branch_eq    1
+0055 0713 branch       2
+0056 035e iload        6
+0057 0592 istore       5
+0058 035e iload        0
+0059 035e iload        1
+0060 0647 branch_eq    13
+0061 035e iload        0
+0062 035e iload        2
+0063 0647 branch_eq    10
+0064 035e iload        0
+0065 035e iload        3
+0066 0647 branch_eq    7
+0067 035e iload        0
+0068 035e iload        4
+0069 0647 branch_eq    4
+0070 035e iload        0
+0071 035e iload        5
+0072 0647 branch_eq    1
+0073 0713 branch       3
+0074 0511 push         (0, 1)
+0075 0495 return       0
+0076 0713 branch       2
+0077 0511 push         (0, 0)
+0078 0495 return       0
+0079 0511 push         (0, -1)
+0080 0495 return       0
+SWITCHES []

@@ -1,0 +1,20 @@
+SCRIPT 12166 SWITCHES [{2: 1, 1: 4, 3: 7}]
+0 034f              0
+1 0511 push         (0, 0)
+2 0647 branch_eq    1
+3 0713 branch       2
+4 0511 push         (2, 'Members Item')
+5 0495 return       0
+6 035e iload        0
+7 051a switch       0
+8 0713 branch       8
+9 0511 push         (2, 'Bag of Materials')
+10 0495 return       0
+11 0713 branch       5
+12 0511 push         (2, "Inventor's Tools")
+13 0495 return       0
+14 0713 branch       2
+15 0511 push         (2, 'Charge Pack')
+16 0495 return       0
+17 0511 push         (2, '')
+18 0495 return       0

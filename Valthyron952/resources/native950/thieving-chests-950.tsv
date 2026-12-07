@@ -1,0 +1,36 @@
+# Thieving fourth pass - thievable (multi-step) chests.
+# key<TAB>level<TAB>totalXp<TAB>respawnSeconds<TAB>pickLockObjectId<TAB>searchObjectId<TAB>lootTable<TAB>parentObjectIds
+#   level / totalXp / respawnSeconds: wiki "Thieving" #Thievable chests table.
+#   Each parent object id is a transform parent whose 8-entry transform array is
+#   [search, pickLock x6, search] and whose own varbit is the 0..7 step counter
+#   (verified for every id below by tools/ThievingChestDump950.java).
+#   Index 0 is treated as "available" and index 7 as "looted"; see
+#   Native950ThievingChests.AVAILABLE_STEP / LOOTED_STEP.
+#   lootTable = the chest's own rendered wiki drop table (RS3-wiki pass, 26 Sep 2026): one weighted
+#   draw per successful search, coins included as one of the draws.
+SIMPLE_CHEST	13	80.0	18.0	135724	135725	chest_simple	135682,135683,135684
+MAGIC_AXE_HUT_CHEST	23	135.0	18.0	135716	135717	chest_magic_axe_hut	135696,135697,135698
+SECURE_CHEST_NATURE	28	160.0	18.0	135722	135723	chest_secure_nature	135680,135681
+REINFORCED_CHEST_ARDOUGNE	43	315.0	18.0	135718	135719	chest_reinforced_ardougne	135685,135686,135687
+ROBUST_CHEST	47	372.5	9.0	135720	135721	chest_robust	135688,135689
+SECURE_CHEST_DORGESHKAAN	52	460.0	9.0	135726	135727	chest_dorgesh_secure	135699,135700
+SECURE_CHEST_ZANIK	52	460.0	9.0	135726	135727	chest_dorgesh_zanik	135701,135702
+SECURE_CHEST_OLDAK	52	460.0	9.0	135726	135727	chest_dorgesh_oldak	135703,135704
+CHAOS_DRUID_DUNGEON_CHEST	59	620.0	18.0	135716	135717	chest_chaos_dungeon	135690,135691,135692
+ROGUES_CASTLE_CHEST	65	810.0	18.0	135716	135717	chest_rogues_castle	135707,135708,135709
+SCABARITE_CAVERN_CHEST	70	1035.0	9.0	134681	134682	chest_scabarite	135713,135714,135715
+DWARVEN_MINES_CHEST	71	1078.4	18.0	134671	134672	chest_dwarven_mines	134635,134636,134637
+ARDOUGNE_CASTLE_CHEST	72	1130.0	18.0	135716	135717	chest_ardougne_castle	135693,135694,135695
+CHAOS_DRUID_TOWER_CHEST	75	1282.0	18.0	134673	134674	chest_chaos_tower	134638,134639,134640
+WIZARDS_TOWER_CHEST	77	1400.0	15.0	134675	134676	chest_wizards_tower	134641,134642,134643
+REINFORCED_CHEST_DORGESHKAAN	78	1455.0	9.0	135728	135729	chest_dorgesh_reinforced	135705,135706
+WHITE_KNIGHTS_CASTLE_CHEST	88	2274.0	18.0	134681	134682	chest_white_knights	134644,134645,134646
+KELDAGRIM_CHEST	94	2892.0	18.0	134671	134672	chest_keldagrim	134647,134648,134649
+BLACK_KNIGHTS_FORTRESS_CHEST	98	3638.0	18.0	134679	134680	chest_black_knights	134650,134651,134652
+LIVING_ROCK_CAVERNS_CHEST	101	3874.0	9.0	134679	134680	chest_living_rock	134653,134654
+CADARN_DISTRICT_CHEST	103	4144.0	9.0	134677	134678	chest_cadarn	134655,134656
+OURANIA_CAVE_CHEST	107	4689.0	18.0	134681	134682	chest_ourania	134657,134658,134659
+WIZARDS_GUILD_CHEST	110	5098.0	9.0	134671	134672	chest_wizards_guild	134660,134661
+CITY_OF_UM_CHEST	112	5370.0	18.0	134683	134684	chest_city_of_um	134662,134663,134664
+DARKMEYER_CHEST	116	5914.0	18.0	134671	134672	chest_darkmeyer	134665,134666,134667
+RASIALS_CITADEL_CHEST	119	6420.4	18.0	134683	134684	chest_rasial	134668,134669,134670

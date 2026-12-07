@@ -1,0 +1,16 @@
+# SKILLS15 mining (4 Oct 2026): rocks placed in the 2721 map that the fourth-pass table lacked. Same 21 columns as
+# mining-rocks-950.tsv; every value is the rock page's {{Infobox ores}} (fetched 4 Oct 2026 into temp/skills15/wiki):
+#   Havensilver rock "|level = 1 |hardness = 0 |hp = 40 |multiplier = 0.66 |core = No |output = Havensilver ore" (60295);
+#   Solid crystal "|level = 75 |hardness = 105 |hp = 800 |multiplier = 0.8 |core = No |output = Crystal fragment" (35442);
+#   Meteorite "|level = 85 |hardness = 125 |hp = 600 |multiplier = 0.94 |core = No |output = Meteorite chunk" (59757);
+#   Moulding Varrock/Lumbridge guard, Regular "|level = 88 |hardness = 140 |hp = 1800 |multiplier = 0.82 |core = No
+#     |output = Calcified fungus" (52317; the page notes the values are "estimated"); the Enriched version (92, 225, 1900,
+#     0.84, Enriched calcified fungus 52319) shares the object name and is built by id in Native950MiningSkills15;
+#   Crust "|level = 68 |hardness = 105 |hp = 65000 |multiplier = 0.78 |core = No" (no output: the progress bar summons the
+#     Liquid Gold Nymph, Native950MiningLavaFlow).
+# Non-core rocks: no geodes, no rockertunities, base critical chance only (Mining "Miscellaneous rocks"); stamina applies.
+havensilver	havensilver rock	1	40	0	0.66	N	60295	1	-	-	-	-	-	-	-	-	-	-	Y	N
+solid_crystal	solid crystal	75	800	105	0.80	N	35442	1	-	-	-	-	-	-	-	-	-	-	Y	N
+meteorite	meteorite	85	600	125	0.94	N	59757	1	-	-	-	-	-	-	-	-	-	-	Y	N
+moulding_guard	moulding varrock guard|moulding lumbridge guard	88	1800	140	0.82	N	52317	1	-	-	-	-	-	-	-	-	-	-	Y	N
+crust	crust	68	65000	105	0.78	N	NONE	1	-	-	-	-	-	-	-	-	-	-	Y	N

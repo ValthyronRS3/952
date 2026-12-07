@@ -1,0 +1,72 @@
+{{Infobox Scenery
+|name = Automatic hide tanner
+|image = [[File:Automatic hide tanner.png]]
+|release = [[18 September]] [[2017]]
+|update = Invention Batch 2 Launch
+|members = Yes
+|quest = No
+|location = [[Invention Guild]]
+|options = Manage, Withdraw products, Modify, Remove
+|examine = Automatically ensures tanners are never found.
+|map = no
+|id = 109767
+}}
+{{Calcvalue|set={#expr:{GEP¦Needle¦50}+{matcost¦Protective components¦raw}*3+{matcost¦Padded parts¦raw}*100+{matcost¦Deflecting parts¦raw}*100} }}
+The '''automatic hide tanner''' is a [[machine]] that can be built in the [[Invention Guild]] basement at level 93 [[Invention]]. It is a lower-level version of the [[optimised hide tanner]]. It automatically converts hides into leather, even while the player is offline. The automatic hide tanner does not incur the normal coin/rune cost for converting hides into leather.
+
+Every hour, on the hour, the automatic hide tanner will process up to 45 items deposited in it, consuming up to 225 [[machine charge]]. Building it requires 25 of the power allotment supplied by the [[Machines#Generators|generator]]. It can hold up to 10,000 items over the three input slots.
+
+Once the automatic hide tanner has processed some hides, the resulting leathers may be withdrawn via the machine management interface.
+
+==Analysis==
+The automatic hide tanner processes 45 items per hour at a cost of 225 machine charge. Thus, each item costs {{#expr: 225 / 45 round 1}} machine charge to process - an equivalent of {{NoCoins|{{GEP|Divine charge}}/3000 * 225 / 45 round 1|c}} per item.
+
+The automatic hide tanner processes {{fe|24 * 45}} items per day at a cost of {{fe|225 * 24}} machine charge (approximately {{#expr: 225 * 24 / 3000 round 1}} divine charges). When completely filled, it will take 9 days and 7 hours to process the 10,000 input items, using {{fe| 225 * (24 * 9 + 7)}} machine charges (approximately {{#expr: 225 * (24 * 9 + 7) / 3000 round 1}} divine charges).
+
+===Profit===
+{{Hide tanner profits|ph=45|mc=225}}
+
+==Creation==
+{{Infobox Recipe
+|questReq = None
+|members = Yes
+|ticks = 5
+|skill1 = Invention
+|skill1lvl = 93
+|skill1boostable = Yes
+|skill1exp = 2950
+|discovery = Automatic hide tanner
+|misc2 = [[File:Power (icon).png]] Power required: 25
+|mat1 = Needle
+|mat1qty = 50
+|mat2 = Protective components
+|mat2qty = 3
+|mat2cost = mat
+|mat3 = Padded parts
+|mat3qty = 100
+|mat3cost = mat
+|mat4 = Deflecting parts
+|mat4qty = 100
+|mat4cost = mat
+|output1 = Automatic hide tanner
+|output1img = Automatic hide tanner (icon).png
+|output1cost = no
+}}
+
+==Products==
+{{Uses material list}}
+
+==Update history==
+{{UH|
+* {{UL|type=ninja|update=TWIR - Violet is Blue Too, Yak Track And More!|date=14 December 2020}}
+** Players will now receive log in and update messages whenever their Invention [[machines]] have finished processing their inputs, run out of secondary inputs, or run out of charges.
+*** These messages can be toggled in the Login Messages or Notification Messages option menus.
+
+* {{UL|type=patch|update=Patch Notes (23 September 2019)|date=23 September 2019}}
+** The automatic hide tanner in the [[Invention Guild]] will now accept [[dinosaur hide]].
+
+* {{UL|type=update|update=Invention Batch 2 Launch|date=18 September 2017}}
+** Added to game.
+}}
+
+{{Machines}}

@@ -1,0 +1,22 @@
+SCRIPT 12162 SWITCHES []
+0 0511 push         (0, 20480)
+1 035e iload        0
+2 0511 push         (0, 0)
+3 022b              0
+4 072d              0
+5 0592 istore       1
+6 035e iload        1
+7 0511 push         (0, -1)
+8 0647 branch_eq    1
+9 0713 branch       2
+10 0511 push         (2, '')
+11 0495 return       0
+12 0511 push         (2, 'Discover: ')
+13 035e iload        1
+14 0511 push         (0, 20496)
+15 0511 push         (0, 0)
+16 07a3              0
+17 0267              2
+18 0495 return       0
+19 0511 push         (2, '')
+20 0495 return       0

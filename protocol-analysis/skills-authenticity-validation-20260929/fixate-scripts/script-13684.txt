@@ -1,0 +1,36 @@
+SCRIPT 13684 SWITCHES []
+0 0511 push         (2, '')
+1 0717 sstore       0
+2 0030 getvarbit    9628928
+3 035e iload        4
+4 0730              0
+5 0592 istore       4
+6 035e iload        2
+7 0511 push         (0, 0)
+8 0647 branch_eq    1
+9 0713 branch       14
+10 0511 push         (2, '<col=f5b241>Current power available:</col> <col=ffffff>')
+11 0030 getvarbit    9628672
+12 035e iload        4
+13 0730              0
+14 0511 push         (0, 10)
+15 02b5              0
+16 0511 push         (2, '/')
+17 0030 getvarbit    9628672
+18 0511 push         (0, 10)
+19 02b5              0
+20 0511 push         (2, '</col>')
+21 0267              5
+22 0717 sstore       0
+23 0713 branch       6
+24 0511 push         (2, '<col=f5b241>Power limit supplied:</col> <col=ffffff>')
+25 035e iload        3
+26 0511 push         (0, 10)
+27 02b5              0
+28 0267              2
+29 0717 sstore       0
+30 025a sload        0
+31 035e iload        0
+32 035e iload        1
+33 0895 gosub        3877
+34 0495 return       0

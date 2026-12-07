@@ -1,0 +1,48 @@
+0000 035e iload        0
+0001 051a switch       0
+0002 0713 branch       33
+0003 0511 push         (0, 28943)
+0004 0495 return       0
+0005 0713 branch       39
+0006 0511 push         (0, 28304)
+0007 0495 return       0
+0008 0713 branch       36
+0009 0511 push         (0, 33478)
+0010 0495 return       0
+0011 0713 branch       33
+0012 0511 push         (0, 35244)
+0013 0495 return       0
+0014 0713 branch       30
+0015 0511 push         (0, 35441)
+0016 0495 return       0
+0017 0713 branch       27
+0018 0511 push         (0, 31910)
+0019 0495 return       0
+0020 0713 branch       24
+0021 0511 push         (0, 34810)
+0022 0495 return       0
+0023 0713 branch       21
+0024 0511 push         (0, 34949)
+0025 0495 return       0
+0026 0713 branch       18
+0027 0511 push         (0, 40380)
+0028 0495 return       0
+0029 0713 branch       15
+0030 0511 push         (0, 1324)
+0031 0495 return       0
+0032 0713 branch       12
+0033 0511 push         (0, 38967)
+0034 0495 return       0
+0035 0713 branch       9
+0036 0511 push         (2, 'ID ')
+0037 035e iload        0
+0038 0511 push         (0, 10)
+0039 02b5              0
+0040 0511 push         (2, ' does not have an entry in ~trh130_get_promo_struct! Please fix!')
+0041 0267              3
+0042 0895 gosub        12478
+0043 0511 push         (0, 38726)
+0044 0495 return       0
+0045 0511 push         (0, -1)
+0046 0495 return       0
+SWITCHES [{0: 1, 1: 4, 2: 7, 3: 10, 4: 13, 5: 16, 6: 19, 7: 22, 8: 25, 9: 28, 10: 31}]

@@ -1,0 +1,393 @@
+# world-scattered: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This file is the collection of every block that held fewer than twenty rows, so the world does not ship dozens of one-row tables.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 363 rows over 224 distinct ids and 106 regions; 83 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 342..9376, y 69..12478.
+# Wiki pages this block draws from, most pins first:
+#   [[Parasite]] x16; [[Saradominist crusader]] x16; [[Ravenous ghoul]] x14; [[Mouse]] x13; [[Celestial dragon]] x12
+#   [[Starving elf]] x12; [[Arhat]] x11; [[Zombie pirate (Harmony Island)]] x11; [[Chaos Giant]] x10
+#   [[Nightmare]] x9
+31311	621	1696	0	0	'No Gums' Murray	world-scattered
+21135	1247	4172	0	5	Adamant dragon	world-scattered
+21135	1250	4178	0	5	Adamant dragon	world-scattered
+21135	1254	4173	0	5	Adamant dragon	world-scattered
+8082	3550	5606	0	0	Agility assistant	world-scattered
+8835	5032	9645	0	0	Almas	world-scattered
+8865	5020	9655	0	0	Angelica	world-scattered
+28961	2171	1595	0	0	Apothecary	world-scattered
+22863	997	5399	1	0	Apropos	world-scattered
+23075	1372	7332	0	5	Arhat	world-scattered
+23075	1378	7345	0	5	Arhat	world-scattered
+23075	1378	7366	0	5	Arhat	world-scattered
+23075	1378	7380	0	5	Arhat	world-scattered
+23075	1386	7344	0	5	Arhat	world-scattered
+23075	1393	7334	0	5	Arhat	world-scattered
+23075	1395	7366	0	5	Arhat	world-scattered
+23075	1395	7380	0	5	Arhat	world-scattered
+23075	1403	7340	0	5	Arhat	world-scattered
+23075	1418	7358	0	5	Arhat	world-scattered
+23075	1422	7344	0	5	Arhat	world-scattered
+27292	1133	239	1	0	Associate Colette	world-scattered
+15686	3563	5921	1	0	Astoria	world-scattered
+29418	9376	4512	0	0	Avaryss, the Unceasing	world-scattered
+6549	3563	4594	0	0	Bolrie	world-scattered
+24828	1945	3054	0	0	Bub	world-scattered
+5867	2511	5532	0	0	Builder	world-scattered
+5864	2511	5536	0	0	Builder	world-scattered
+5865	2512	5535	0	0	Builder	world-scattered
+5866	2513	5533	0	0	Builder	world-scattered
+7583	3570	5802	1	0	Captain Marlin	world-scattered
+25387	2780	1505	0	0	Cassie Toebeard	world-scattered
+19109	2247	5978	0	5	Celestial dragon	world-scattered
+19109	2252	5970	0	5	Celestial dragon	world-scattered
+19109	2255	5984	0	5	Celestial dragon	world-scattered
+19109	2261	5974	0	5	Celestial dragon	world-scattered
+19109	2262	5963	0	5	Celestial dragon	world-scattered
+19109	2271	5966	0	5	Celestial dragon	world-scattered
+19109	2273	5999	0	5	Celestial dragon	world-scattered
+19109	2273	6007	0	5	Celestial dragon	world-scattered
+19109	2279	5989	0	5	Celestial dragon	world-scattered
+19109	2286	6005	0	5	Celestial dragon	world-scattered
+19109	2288	5987	0	5	Celestial dragon	world-scattered
+19109	2288	5997	0	5	Celestial dragon	world-scattered
+18373	1941	6249	0	5	Chaos Giant	world-scattered
+18373	1942	6256	0	5	Chaos Giant	world-scattered
+18373	1943	6241	0	5	Chaos Giant	world-scattered
+18373	1947	6247	0	5	Chaos Giant	world-scattered
+18373	1950	6234	0	5	Chaos Giant	world-scattered
+18373	1950	6240	0	5	Chaos Giant	world-scattered
+18373	1950	6253	0	5	Chaos Giant	world-scattered
+18373	1954	6243	0	5	Chaos Giant	world-scattered
+18373	1955	6238	0	5	Chaos Giant	world-scattered
+18373	1962	6248	0	5	Chaos Giant	world-scattered
+8846	5021	9634	0	0	Charlie	world-scattered
+30747	5214	9829	0	0	Clementine	world-scattered
+22851	1007	5398	0	0	Commander Zilyana	world-scattered
+28869	2164	1571	0	0	Craftmaster	world-scattered
+31378	608	1710	0	0	Death	world-scattered
+20164	2844	6159	0	0	Death	world-scattered
+19573	4644	6469	0	0	Delivery gnome	world-scattered
+11298	4746	5787	0	0	Dodgy Derek	world-scattered
+30749	5220	9833	0	0	Dolph	world-scattered
+23508	6298	1043	0	0	Dr Fenkenbrain	world-scattered
+24170	2959	8995	0	5	Dragonstone dragon	world-scattered
+24170	2965	9005	0	5	Dragonstone dragon	world-scattered
+24170	2972	8997	0	5	Dragonstone dragon	world-scattered
+24170	2979	9006	0	5	Dragonstone dragon	world-scattered
+24170	2983	8990	0	5	Dragonstone dragon	world-scattered
+24170	2986	8997	0	5	Dragonstone dragon	world-scattered
+27544	1256	6752	1	0	Drunken Dwarf	world-scattered
+31824	2277	1644	2	0	Duckling's dad	world-scattered
+31812	2277	1644	2	0	Duckling's mum	world-scattered
+31287	580	1737	0	0	Eep	world-scattered
+28941	2148	1542	0	0	Elder Chahoua	world-scattered
+8856	5023	9621	0	0	Eliza	world-scattered
+22841	976	5407	1	0	Environment artist	world-scattered
+22845	983	5405	1	0	Environment artist	world-scattered
+22842	986	5410	1	0	Environment artist	world-scattered
+22844	1005	5405	1	0	Environment artist	world-scattered
+22843	1009	5407	1	0	Environment artist	world-scattered
+24719	1825	6685	0	0	Faiza	world-scattered
+30776	5218	9775	0	0	Falador representative	world-scattered
+19115	3488	6173	0	5	False User	world-scattered
+23974	3812	11538	0	0	Fame	world-scattered
+14392	4254	5218	0	0	Fame	world-scattered
+31376	605	1707	0	0	Famine	world-scattered
+24085	4960	69	0	0	Filip	world-scattered
+7773	2074	5670	1	5	Fire monster	world-scattered
+7773	2084	5671	2	5	Fire monster	world-scattered
+24841	1940	3051	0	0	Firefly	world-scattered
+24841	1941	3047	0	0	Firefly	world-scattered
+24841	1941	3049	0	0	Firefly	world-scattered
+24841	1941	3050	0	0	Firefly	world-scattered
+24841	1942	3050	0	0	Firefly	world-scattered
+28959	2159	1547	0	0	Fisher	world-scattered
+21185	2031	3802	0	0	Fisherman	world-scattered
+28960	2130	1590	0	0	Fletcher	world-scattered
+23515	6315	1046	0	0	Former assistant.	world-scattered
+31379	604	1705	0	0	Frank	world-scattered
+28971	5211	2358	0	0	Galgalar	world-scattered
+22850	1010	5401	1	0	General Graardor	world-scattered
+27460	472	673	0	0	Giant spider	world-scattered
+19572	4643	6469	0	0	Gnomecopter pilot	world-scattered
+16825	1124	6947	0	0	Gorajo hoardstalker	world-scattered
+6558	3565	4584	0	0	Guard no. 103	world-scattered
+9334	4454	5927	1	0	Gull	world-scattered
+9334	4464	5917	1	0	Gull	world-scattered
+8014	3306	5273	0	0	Haluned	world-scattered
+30772	5212	9777	0	0	Head snow imp	world-scattered
+30753	5221	9792	0	0	Holly	world-scattered
+28962	2118	1600	0	0	Hunter	world-scattered
+9488	3670	5532	0	0	Hydra	world-scattered
+9488	3678	5579	0	0	Hydra	world-scattered
+9488	3718	5613	0	0	Hydra	world-scattered
+9488	3737	5525	0	0	Hydra	world-scattered
+24172	3010	9019	0	5	Hydrix dragon	world-scattered
+24172	3010	9027	0	5	Hydrix dragon	world-scattered
+24172	3022	9018	0	5	Hydrix dragon	world-scattered
+24172	3022	9028	0	5	Hydrix dragon	world-scattered
+24172	3023	9008	0	5	Hydrix dragon	world-scattered
+24172	3023	9035	0	5	Hydrix dragon	world-scattered
+19559	2258	9766	0	0	Iestin Edern	world-scattered
+14380	4095	5273	1	0	Infinity	world-scattered
+23507	4532	11565	0	0	Iron Doc	world-scattered
+8015	3301	5279	0	0	Jack	world-scattered
+25385	2782	1506	0	0	Jennifer Bloodspatter	world-scattered
+25384	2773	1513	0	0	Jimmy the Parrot	world-scattered
+17556	2237	6434	0	0	Kara-Meir	world-scattered
+31310	621	1694	0	0	Lady Grey	world-scattered
+8004	3307	5291	0	0	Laura	world-scattered
+11294	4774	5789	0	0	Locks and traps trainer	world-scattered
+30220	681	552	0	0	Lord Yudura	world-scattered
+30778	5215	9775	0	0	Lumbridge representative	world-scattered
+21871	4396	794	0	0	Lunch	world-scattered
+21832	4706	802	0	0	Lunch	world-scattered
+8083	3559	5604	0	0	Magic assistant	world-scattered
+19265	2475	12478	1	0	Mah	world-scattered
+22860	1007	5416	1	0	Man	world-scattered
+8009	3370	5202	0	0	Max the traveller	world-scattered
+21378	4186	831	0	0	Mazcab guide	world-scattered
+21378	4199	930	0	0	Mazcab guide	world-scattered
+21378	4226	795	0	0	Mazcab guide	world-scattered
+21378	4357	784	0	0	Mazcab guide	world-scattered
+8308	3435	5103	0	0	Mazchna	world-scattered
+14966	1632	6176	0	0	Memory echo	world-scattered
+22714	6163	1047	0	0	Mind-controlled monkey butler	world-scattered
+6614	3548	4523	0	0	Mining tortoise	world-scattered
+6613	3550	4501	0	0	Mining tortoise	world-scattered
+12394	4316	5341	0	0	Minstrel Web	world-scattered
+8836	5064	9620	0	0	Mirka	world-scattered
+5995	2264	5516	3	5	Mouse	world-scattered
+5995	2267	5516	0	5	Mouse	world-scattered
+5994	2267	5516	1	5	Mouse	world-scattered
+5995	2270	5516	2	5	Mouse	world-scattered
+5995	2277	5525	1	5	Mouse	world-scattered
+5994	2277	5526	2	5	Mouse	world-scattered
+5994	2278	5523	3	5	Mouse	world-scattered
+5995	2278	5533	0	5	Mouse	world-scattered
+5994	2278	5544	3	5	Mouse	world-scattered
+5994	2278	5545	1	5	Mouse	world-scattered
+5994	2278	5549	0	5	Mouse	world-scattered
+5995	2279	5541	2	5	Mouse	world-scattered
+5994	2279	5554	2	5	Mouse	world-scattered
+11299	4745	5795	0	0	Mr Pinsworth	world-scattered
+2016	3277	9186	0	5	Mummy	world-scattered
+2015	3279	9176	0	5	Mummy	world-scattered
+2018	3284	9189	0	5	Mummy	world-scattered
+2018	3287	9177	0	5	Mummy	world-scattered
+2019	3306	9183	0	5	Mummy	world-scattered
+2017	3310	9171	0	5	Mummy	world-scattered
+7910	417	681	0	0	Muncher	world-scattered
+22849	1014	5401	1	0	Nex	world-scattered
+23696	2458	12450	1	5	Nightmare	world-scattered
+23696	2458	12472	1	5	Nightmare	world-scattered
+23696	2460	12460	1	5	Nightmare	world-scattered
+23696	2471	12429	1	5	Nightmare	world-scattered
+23696	2471	12451	1	5	Nightmare	world-scattered
+23696	2478	12439	1	5	Nightmare	world-scattered
+23696	2483	12448	1	5	Nightmare	world-scattered
+23696	2487	12439	1	5	Nightmare	world-scattered
+23696	2494	12445	1	5	Nightmare	world-scattered
+30746	5208	9823	0	0	Noel	world-scattered
+30751	5206	9796	0	0	Not-So-Secret-Santa	world-scattered
+24171	2959	9048	0	5	Onyx dragon	world-scattered
+24171	2963	9041	0	5	Onyx dragon	world-scattered
+24171	2970	9034	0	5	Onyx dragon	world-scattered
+24171	2970	9047	0	5	Onyx dragon	world-scattered
+24171	2981	9039	0	5	Onyx dragon	world-scattered
+24171	2986	9052	0	5	Onyx dragon	world-scattered
+17554	2011	6469	0	0	Padomenes	world-scattered
+21106	342	485	3	0	Parasite	world-scattered
+21106	342	488	3	0	Parasite	world-scattered
+21106	343	492	3	0	Parasite	world-scattered
+21106	344	483	3	0	Parasite	world-scattered
+21106	345	488	3	0	Parasite	world-scattered
+21106	346	490	3	0	Parasite	world-scattered
+21106	347	483	3	0	Parasite	world-scattered
+21106	347	485	3	0	Parasite	world-scattered
+21106	359	484	3	0	Parasite	world-scattered
+21106	361	487	3	0	Parasite	world-scattered
+21106	362	483	3	0	Parasite	world-scattered
+21106	363	485	3	0	Parasite	world-scattered
+21106	365	486	3	0	Parasite	world-scattered
+21106	365	489	3	0	Parasite	world-scattered
+21106	366	484	3	0	Parasite	world-scattered
+21106	367	488	3	0	Parasite	world-scattered
+23234	3557	11549	0	0	Party Pete	world-scattered
+28870	2153	1550	0	0	Pastkeeper	world-scattered
+21823	4400	786	0	0	Peck	world-scattered
+21831	4706	801	0	0	Peck	world-scattered
+31286	571	1731	0	0	Peckish	world-scattered
+8825	5023	9612	0	0	Peggy	world-scattered
+31375	613	1705	0	0	Pestilence	world-scattered
+17387	1054	5735	0	0	Pigzilla pig	world-scattered
+17385	1054	5735	0	0	Pigzilla piglet	world-scattered
+28866	2144	1580	0	0	Plantkeeper	world-scattered
+28867	2144	1581	0	0	Plantkeeper's Sister	world-scattered
+15709	3563	5919	1	0	Plaza	world-scattered
+28868	2154	1593	0	0	Pondkeeper	world-scattered
+25390	2776	1505	0	0	Prison guard	world-scattered
+25389	2776	1512	0	0	Prison guard	world-scattered
+25391	2777	1505	0	0	Prison guard	world-scattered
+27289	1117	209	1	0	Professor Alfredo	world-scattered
+27294	1134	238	1	0	Professor Alfredo	world-scattered
+27291	1132	240	1	0	Professor Salamander	world-scattered
+9398	2655	5678	0	0	Queen of Snow	world-scattered
+9398	2655	5742	0	0	Queen of Snow	world-scattered
+8084	3541	5591	0	0	Ranged assistant	world-scattered
+22544	4431	7898	0	5	Ravenous ghoul	world-scattered
+22544	4432	7909	0	5	Ravenous ghoul	world-scattered
+22544	4435	7893	0	5	Ravenous ghoul	world-scattered
+22544	4435	7904	0	5	Ravenous ghoul	world-scattered
+22544	4436	7912	0	5	Ravenous ghoul	world-scattered
+22544	4437	7899	0	5	Ravenous ghoul	world-scattered
+22544	4440	7894	0	5	Ravenous ghoul	world-scattered
+22544	4440	7908	0	5	Ravenous ghoul	world-scattered
+22544	4442	7899	0	5	Ravenous ghoul	world-scattered
+22544	4445	7905	0	5	Ravenous ghoul	world-scattered
+22544	4447	7909	0	5	Ravenous ghoul	world-scattered
+22544	4448	7899	0	5	Ravenous ghoul	world-scattered
+22544	4450	7895	0	5	Ravenous ghoul	world-scattered
+22544	4453	7902	0	5	Ravenous ghoul	world-scattered
+13281	2717	5727	0	0	Rewards trader	world-scattered
+31290	622	1703	0	0	Reynold	world-scattered
+22873	1007	5554	0	0	Riding tutor	world-scattered
+8085	3550	5598	0	0	Ringmaster	world-scattered
+30748	5212	9833	0	0	Ru	world-scattered
+15098	3403	4284	2	0	Sabbot	world-scattered
+11295	4772	5799	0	0	Safe-cracking trainer	world-scattered
+22043	2655	5727	0	0	Santa Claus	world-scattered
+30774	5207	9777	0	0	Santa Claus	world-scattered
+30774	5216	9840	0	0	Santa Claus	world-scattered
+17573	1996	6419	1	0	Saradominist crusader	world-scattered
+17575	1996	6419	2	0	Saradominist crusader	world-scattered
+17573	2002	6451	1	0	Saradominist crusader	world-scattered
+17575	2003	6451	2	0	Saradominist crusader	world-scattered
+17573	2060	6419	1	0	Saradominist crusader	world-scattered
+17575	2060	6419	2	0	Saradominist crusader	world-scattered
+17573	2066	6451	1	0	Saradominist crusader	world-scattered
+17575	2067	6451	2	0	Saradominist crusader	world-scattered
+17573	2124	6419	1	0	Saradominist crusader	world-scattered
+17575	2124	6419	2	0	Saradominist crusader	world-scattered
+17573	2130	6451	1	0	Saradominist crusader	world-scattered
+17575	2131	6451	2	0	Saradominist crusader	world-scattered
+17573	2188	6419	1	0	Saradominist crusader	world-scattered
+17575	2188	6419	2	0	Saradominist crusader	world-scattered
+17573	2194	6451	1	0	Saradominist crusader	world-scattered
+17575	2195	6451	2	0	Saradominist crusader	world-scattered
+31289	627	1714	0	0	Scuffle	world-scattered
+16518	4456	7525	0	0	Seasinger Umi	world-scattered
+40	3484	4808	0	0	Shark	world-scattered
+40	3507	4852	0	0	Shark	world-scattered
+25386	2781	1505	0	0	Sharktooth Emma	world-scattered
+4297	3437	5100	0	0	Sloane	world-scattered
+31320	559	1728	0	0	Smashing Pumpkin	world-scattered
+18605	2514	9093	0	0	Smith	world-scattered
+31288	585	1740	0	0	Sneezy	world-scattered
+14367	3222	1493	0	0	Snotgut	world-scattered
+14369	3252	1529	0	0	Snotgut	world-scattered
+8845	5020	9638	0	0	Snowcone seller	world-scattered
+17386	1054	5735	0	0	Son of Pigzilla	world-scattered
+23514	6311	1044	0	0	Spare parts	world-scattered
+23514	6319	1044	0	0	Spare parts	world-scattered
+8979	3811	5156	0	0	Spider	world-scattered
+11491	4383	5532	1	0	Spinner	world-scattered
+11491	4387	5525	1	0	Spinner	world-scattered
+11490	4385	5526	1	0	Splatter	world-scattered
+11490	4387	5534	1	0	Splatter	world-scattered
+19583	4637	6492	0	0	Starving elf	world-scattered
+19581	4638	6501	0	0	Starving elf	world-scattered
+19575	4639	6488	0	0	Starving elf	world-scattered
+19581	4643	6494	0	0	Starving elf	world-scattered
+19577	4645	6486	0	0	Starving elf	world-scattered
+19575	4646	6502	0	0	Starving elf	world-scattered
+19578	4651	6485	0	0	Starving elf	world-scattered
+19579	4653	6493	0	0	Starving elf	world-scattered
+19577	4656	6499	0	0	Starving elf	world-scattered
+19579	4661	6486	0	0	Starving elf	world-scattered
+19578	4661	6492	0	0	Starving elf	world-scattered
+19583	4661	6500	0	0	Starving elf	world-scattered
+20224	2957	6203	1	0	Statue	world-scattered
+20223	2979	6231	0	0	Statue	world-scattered
+28957	2164	1571	0	0	Stonemason	world-scattered
+31292	623	1699	0	0	Sundae	world-scattered
+13286	2735	5727	0	0	Swensen the Navigator	world-scattered
+28958	2131	1542	0	0	Tanner	world-scattered
+15677	3550	5987	1	0	Teddy	world-scattered
+24419	1951	6673	0	0	Tefimhet	world-scattered
+138	3550	4552	0	5	Terrorbird	world-scattered
+139	3550	4559	0	5	Terrorbird	world-scattered
+1751	3552	4562	0	5	Terrorbird	world-scattered
+1751	3553	4553	0	5	Terrorbird	world-scattered
+138	3554	4557	0	5	Terrorbird	world-scattered
+138	3555	4560	0	5	Terrorbird	world-scattered
+139	3557	4564	0	5	Terrorbird	world-scattered
+16550	4436	7542	0	0	The Barmaid	world-scattered
+16552	4422	7542	0	0	The Black Marketeer	world-scattered
+16557	4460	7548	0	0	The Navigator	world-scattered
+16554	4452	7529	0	0	The Partner	world-scattered
+25587	4739	9135	1	5	The Sanctum Guardian	world-scattered
+18891	4468	7518	0	0	The Trader	world-scattered
+29035	2144	1583	0	0	Therragorn	world-scattered
+19107	2342	6250	0	0	Therragorn	world-scattered
+22861	1000	5411	1	0	Thingummywut	world-scattered
+14711	1381	4373	2	0	Timmy	world-scattered
+11492	4383	5525	1	0	Torcher	world-scattered
+11492	4386	5532	1	0	Torcher	world-scattered
+8959	1944	11788	0	0	Tortle	world-scattered
+3819	3562	4554	0	5	Tortoise	world-scattered
+3819	3569	4553	0	5	Tortoise	world-scattered
+8765	5023	9646	0	0	Trevor	world-scattered
+21824	4399	785	0	0	Tunks	world-scattered
+21833	4702	802	0	0	Tunks	world-scattered
+25383	2774	1513	0	0	Two-Eyed Eric	world-scattered
+7752	4431	5095	0	0	TzHaar-Mej-Lor	world-scattered
+31071	1379	5640	0	0	Valluta	world-scattered
+12285	4501	5588	0	0	Valluta	world-scattered
+22070	1395	7730	0	0	Vannaka	world-scattered
+30777	5216	9777	0	0	Varrock representative	world-scattered
+8760	5025	9646	0	0	Violet	world-scattered
+8796	5214	9625	0	0	Violet	world-scattered
+31377	611	1708	0	0	War	world-scattered
+14750	1183	4314	0	0	Wizard Acantha	world-scattered
+14732	1378	4372	0	0	Wizard Frumscone	world-scattered
+14752	1185	4317	0	0	Wizard Korvak	world-scattered
+14718	1381	4379	2	0	Wizard Mizgog	world-scattered
+32312	4897	5493	1	0	Wizard Rosalina	world-scattered
+14756	1183	4323	0	0	Wizard Shug	world-scattered
+8826	5015	9631	0	0	Yeren	world-scattered
+23000	1385	7308	0	0	Yulong	world-scattered
+5649	3792	9254	1	5	Zombie pirate	world-scattered
+5630	3797	9253	1	5	Zombie pirate	world-scattered
+5653	3798	9258	1	5	Zombie pirate	world-scattered
+5655	3799	9247	1	5	Zombie pirate	world-scattered
+5636	3803	9249	1	5	Zombie pirate	world-scattered
+5662	3805	9255	1	5	Zombie pirate	world-scattered
+5651	3809	9253	1	5	Zombie pirate	world-scattered
+5657	3814	9250	1	5	Zombie pirate	world-scattered
+5660	3817	9259	1	5	Zombie pirate	world-scattered
+5632	3819	9253	1	5	Zombie pirate	world-scattered
+5664	3823	9254	1	5	Zombie pirate	world-scattered
+31312	622	1696	0	0	Zommy 'Brains' Walker	world-scattered
+32326	4896	5494	1	0	Zoob	world-scattered
+25508	1373	5645	0	0	Merethiel	world-scattered
+25509	1372	5645	0	0	Perdita	world-scattered
+11280	4761	5776	0	0	Chief Thief Robin	world-scattered

@@ -1,0 +1,619 @@
+# Daemonheim room monster stats: RuneScape Wiki {{Infobox Monster}} version rows (life points, max hits, levels,
+# style, aggression, speed) for every floor-monsters.tsv id. Rows without published life points or a maximum hit are
+# omitted (not invented). A missing attack/defence level falls back to the combat level (stated approximation).
+# Accuracy, armour, affinities and speed are read from the 950 cache at load; the native catalogue row wins when it exists.
+npcId	name	level	lifePoints	style	maxHit	attack	defence	aggressive	speed	wikiPage
+10157	Ice spider	1	100	0	4	1	1	y	4	Ice_spider_(Dungeoneering)
+10158	Ice spider	7	500	0	20	5	5	y	4	Ice_spider_(Dungeoneering)
+10159	Ice spider	14	1000	0	40	10	10	y	4	Ice_spider_(Dungeoneering)
+10160	Ice spider	21	1500	0	60	15	15	y	4	Ice_spider_(Dungeoneering)
+10161	Ice spider	28	2000	0	80	20	20	y	4	Ice_spider_(Dungeoneering)
+10162	Ice spider	35	2500	0	100	25	25	y	4	Ice_spider_(Dungeoneering)
+10163	Ice spider	42	3000	0	120	30	30	y	4	Ice_spider_(Dungeoneering)
+10164	Ice spider	49	3500	0	140	35	35	y	4	Ice_spider_(Dungeoneering)
+10165	Ice spider	56	4000	0	160	40	40	y	4	Ice_spider_(Dungeoneering)
+10166	Ice spider	63	4500	0	180	45	45	y	4	Ice_spider_(Dungeoneering)
+10167	Ice spider	70	5000	0	200	50	50	y	4	Ice_spider_(Dungeoneering)
+10168	Animated pickaxe	5	400	0	20	4	4	y	5	Animated_pickaxe
+10169	Animated pickaxe	19	1400	0	70	14	14	y	5	Animated_pickaxe
+10170	Animated pickaxe	35	2500	0	125	25	25	y	5	Animated_pickaxe
+10171	Animated pickaxe	49	3500	0	175	35	35	y	5	Animated_pickaxe
+10172	Animated pickaxe	64	4600	0	230	46	46	y	5	Animated_pickaxe
+10173	Animated pickaxe	78	5600	0	280	56	56	y	5	Animated_pickaxe
+10174	Animated pickaxe	93	6700	0	335	67	67	y	5	Animated_pickaxe
+10175	Animated pickaxe	107	7700	0	385	77	77	y	5	Animated_pickaxe
+10176	Animated pickaxe	123	8800	0	440	88	88	y	5	Animated_pickaxe
+10177	Animated pickaxe	138	9900	0	495	99	99	y	5	Animated_pickaxe
+10178	Earth warrior	4	300	0	12	3	3	y	4	Earth_warrior_(Dungeoneering)
+10179	Earth warrior	18	1300	0	52	13	13	y	4	Earth_warrior_(Dungeoneering)
+10180	Earth warrior	33	2400	0	96	24	24	y	4	Earth_warrior_(Dungeoneering)
+10181	Earth warrior	49	3500	0	140	35	35	y	4	Earth_warrior_(Dungeoneering)
+10182	Earth warrior	63	4500	0	180	45	45	y	4	Earth_warrior_(Dungeoneering)
+10183	Earth warrior	78	5600	0	224	56	56	y	4	Earth_warrior_(Dungeoneering)
+10184	Earth warrior	93	6700	0	268	67	67	y	4	Earth_warrior_(Dungeoneering)
+10185	Earth warrior	107	7700	0	308	77	77	y	4	Earth_warrior_(Dungeoneering)
+10186	Earth warrior	123	8800	0	352	88	88	y	4	Earth_warrior_(Dungeoneering)
+10187	Earth warrior	138	9900	0	396	99	99	y	4	Earth_warrior_(Dungeoneering)
+10212	Icefiend	5	400	1	40	4	4	y	5	Icefiend_(Dungeoneering)
+10213	Icefiend	28	2000	1	100	20	20	y	5	Icefiend_(Dungeoneering)
+10214	Icefiend	50	3600	1	180	36	36	y	5	Icefiend_(Dungeoneering)
+10215	Icefiend	72	5200	1	260	52	52	y	5	Icefiend_(Dungeoneering)
+10216	Icefiend	95	6800	1	340	68	68	y	5	Icefiend_(Dungeoneering)
+10217	Icefiend	117	8400	1	420	84	84	y	5	Icefiend_(Dungeoneering)
+10218	Icefiend	138	9900	1	495	99	99	y	5	Icefiend_(Dungeoneering)
+10219	Black dragon	49	7000	2	420	35	35	n	4	Black_dragon_(Dungeoneering)
+10220	Black dragon	65	9400	2	564	47	47	n	4	Black_dragon_(Dungeoneering)
+10221	Black dragon	84	12000	2	720	60	60	n	4	Black_dragon_(Dungeoneering)
+10222	Black dragon	102	14600	2	876	73	73	n	4	Black_dragon_(Dungeoneering)
+10223	Black dragon	120	17200	2	1032	86	86	n	4	Black_dragon_(Dungeoneering)
+10224	Black dragon	138	19800	2	1188	99	99	n	4	Black_dragon_(Dungeoneering)
+10225	Ice warrior	1	100	0	4	1	1	y	4	Ice_warrior_(Dungeoneering)
+10226	Ice warrior	14	1000	0	40	10	10	y	4	Ice_warrior_(Dungeoneering)
+10227	Ice warrior	28	2000	0	80	20	20	y	4	Ice_warrior_(Dungeoneering)
+10228	Ice warrior	42	3000	0	120	30	30	y	4	Ice_warrior_(Dungeoneering)
+10229	Ice warrior	56	4000	0	160	40	40	y	4	Ice_warrior_(Dungeoneering)
+10230	Ice warrior	70	5000	0	200	50	50	y	4	Ice_warrior_(Dungeoneering)
+10231	Ice warrior	84	6000	0	240	60	60	y	4	Ice_warrior_(Dungeoneering)
+10232	Ice warrior	98	7000	0	280	70	70	y	4	Ice_warrior_(Dungeoneering)
+10233	Ice warrior	112	8000	0	320	80	80	y	4	Ice_warrior_(Dungeoneering)
+10234	Ice warrior	126	9000	0	360	90	90	y	4	Ice_warrior_(Dungeoneering)
+10235	Ice warrior	138	9900	0	396	99	99	y	4	Ice_warrior_(Dungeoneering)
+10236	Hobgoblin	14	1000	0	50	10	10	y	5	Hobgoblin_(Dungeoneering)
+10237	Hobgoblin	28	2000	0	100	20	20	y	5	Hobgoblin_(Dungeoneering)
+10238	Hobgoblin	42	3000	0	150	30	30	y	5	Hobgoblin_(Dungeoneering)
+10239	Hobgoblin	56	4000	0	200	40	40	y	5	Hobgoblin_(Dungeoneering)
+10240	Hobgoblin	70	5000	0	250	50	50	y	5	Hobgoblin_(Dungeoneering)
+10241	Hobgoblin	84	6000	0	300	60	60	y	5	Hobgoblin_(Dungeoneering)
+10242	Hobgoblin	98	7000	0	350	70	70	y	5	Hobgoblin_(Dungeoneering)
+10243	Hobgoblin	112	8000	0	400	80	80	y	5	Hobgoblin_(Dungeoneering)
+10244	Hobgoblin	126	9000	0	450	90	90	y	5	Hobgoblin_(Dungeoneering)
+10245	Hobgoblin	138	9900	0	495	99	99	y	5	Hobgoblin_(Dungeoneering)
+10246	Forgotten warrior	42	3000	0	168	30	30	y	5	Forgotten_warrior_(kratonite)
+10247	Forgotten warrior	42	3000	0	168	30	30	y	5	Forgotten_warrior_(kratonite)
+10248	Forgotten warrior	42	3000	0	168	30	30	y	5	Forgotten_warrior_(kratonite)
+10249	Forgotten warrior	42	3000	0	168	30	30	y	5	Forgotten_warrior_(kratonite)
+10250	Forgotten warrior	39	2800	0	138	28	28	y	5	Forgotten_warrior_(kratonite)
+10251	Forgotten warrior	39	2800	0	138	28	28	y	5	Forgotten_warrior_(kratonite)
+10252	Forgotten warrior	39	1800	0	138	28	28	y	5	Forgotten_warrior_(kratonite)
+10254	Forgotten warrior	43	3100	0	158	31	31	y	5	Forgotten_warrior_(kratonite)
+10255	Forgotten warrior	43	3100	0	158	31	31	y	5	Forgotten_warrior_(kratonite)
+10256	Forgotten warrior	43	3100	0	158	31	31	y	5	Forgotten_warrior_(kratonite)
+10257	Forgotten warrior	43	3100	0	158	31	31	y	5	Forgotten_warrior_(kratonite)
+10258	Forgotten warrior	47	3400	0	158	34	34	y	5	Forgotten_warrior_(kratonite)
+10259	Forgotten warrior	47	3400	0	158	34	34	y	5	Forgotten_warrior_(kratonite)
+10261	Forgotten warrior	47	3400	0	158	34	34	y	5	Forgotten_warrior_(kratonite)
+10265	Forgotten warrior	40	3000	0	168	34	25	y	5	Forgotten_warrior_(kratonite)
+10266	Forgotten warrior	38	3000	0	168	30	25	y	5	Forgotten_warrior_(kratonite)
+10268	Forgotten warrior	56	4000	0	224	40	40	y	5	Forgotten_warrior_(fractite)
+10269	Forgotten warrior	56	4000	0	224	40	40	y	5	Forgotten_warrior_(fractite)
+10270	Forgotten warrior	56	4000	0	224	40	40	y	5	Forgotten_warrior_(fractite)
+10271	Forgotten warrior	53	3800	0	204	38	38	y	5	Forgotten_warrior_(fractite)
+10272	Forgotten warrior	53	3800	0	204	38	38	y	5	Forgotten_warrior_(fractite)
+10273	Forgotten warrior	53	3800	0	204	38	38	y	5	Forgotten_warrior_(fractite)
+10276	Forgotten warrior	58	4200	0	244	42	42	y	5	Forgotten_warrior_(fractite)
+10278	Forgotten warrior	58	4200	0	244	42	42	y	5	Forgotten_warrior_(fractite)
+10280	Forgotten warrior	55	4200	0	244	45	35	y	5	Forgotten_warrior_(fractite)
+10284	Forgotten warrior	56	4240	0	224	40	40	y	5	Forgotten_warrior_(fractite)
+10285	Forgotten warrior	56	4240	0	224	40	40	y	5	Forgotten_warrior_(fractite)
+10286	Forgotten warrior	56	4240	0	224	40	40	y	5	Forgotten_warrior_(fractite)
+10287	Forgotten warrior	56	4240	0	224	40	40	y	5	Forgotten_warrior_(fractite)
+10288	Forgotten warrior	70	5000	0	280	50	50	y	5	Forgotten_warrior_(zephyrium)
+10289	Forgotten warrior	70	5000	0	280	50	50	y	5	Forgotten_warrior_(zephyrium)
+10290	Forgotten warrior	70	5000	0	280	50	50	y	5	Forgotten_warrior_(zephyrium)
+10291	Forgotten warrior	70	5000	0	280	50	50	y	5	Forgotten_warrior_(zephyrium)
+10292	Forgotten warrior	72	5200	0	290	52	52	y	5	Forgotten_warrior_(zephyrium)
+10293	Forgotten warrior	72	5200	0	290	52	52	y	5	Forgotten_warrior_(zephyrium)
+10294	Forgotten warrior	72	5200	0	290	52	52	y	5	Forgotten_warrior_(zephyrium)
+10296	Forgotten warrior	63	4200	0	250	45	45	y	5	Forgotten_warrior_(zephyrium)
+10299	Forgotten warrior	63	4200	0	250	45	45	y	5	Forgotten_warrior_(zephyrium)
+10300	Forgotten warrior	66	5000	0	250	50	45	y	5	Forgotten_warrior_(zephyrium)
+10301	Forgotten warrior	66	5000	0	250	50	45	y	5	Forgotten_warrior_(zephyrium)
+10302	Forgotten warrior	66	4500	0	250	50	45	y	5	Forgotten_warrior_(zephyrium)
+10303	Forgotten warrior	66	5000	0	250	50	45	y	5	Forgotten_warrior_(zephyrium)
+10305	Forgotten warrior	70	5200	0	260	50	50	y	5	Forgotten_warrior_(zephyrium)
+10307	Forgotten warrior	70	5200	0	260	50	50	y	5	Forgotten_warrior_(zephyrium)
+10308	Forgotten warrior	70	5200	0	260	50	50	y	5	Forgotten_warrior_(zephyrium)
+10320	Forgotten ranger	1	100	1	5	1	1	y	5	Forgotten_ranger
+10321	Forgotten ranger	2	200	1	10	2	1	y	5	Forgotten_ranger
+10322	Forgotten ranger	1	100	1	10	1	1	y	5	Forgotten_ranger
+10323	Forgotten ranger	5	100	1	20	2	5	y	5	Forgotten_ranger
+10324	Forgotten ranger	14	1000	1	30	10	10	y	5	Forgotten_ranger
+10325	Forgotten ranger	14	1000	1	40	10	10	y	5	Forgotten_ranger
+10326	Forgotten ranger	14	1000	1	60	10	10	y	5	Forgotten_ranger
+10327	Forgotten ranger	14	1000	1	80	10	10	y	5	Forgotten_ranger
+10328	Forgotten ranger	28	2000	1	100	20	20	y	5	Forgotten_ranger
+10329	Forgotten ranger	28	2000	1	120	20	20	y	5	Forgotten_ranger
+10330	Forgotten ranger	28	2000	1	140	20	20	y	5	Forgotten_ranger
+10331	Forgotten ranger	28	2000	1	160	20	20	y	5	Forgotten_ranger
+10332	Forgotten ranger	42	3000	1	180	30	30	y	5	Forgotten_ranger
+10333	Forgotten ranger	42	3000	1	200	30	30	y	5	Forgotten_ranger
+10334	Forgotten ranger	42	3000	1	220	30	30	y	5	Forgotten_ranger
+10335	Forgotten ranger	42	3000	1	240	30	30	y	5	Forgotten_ranger
+10336	Forgotten ranger	56	4000	1	260	40	40	y	5	Forgotten_ranger
+10337	Forgotten ranger	56	4000	1	280	40	40	y	5	Forgotten_ranger
+10338	Forgotten ranger	56	4000	1	300	40	40	y	5	Forgotten_ranger
+10339	Forgotten ranger	56	4000	1	320	40	40	y	5	Forgotten_ranger
+10340	Forgotten ranger	70	5000	1	340	50	50	y	5	Forgotten_ranger
+10341	Forgotten ranger	70	5000	1	360	50	50	y	5	Forgotten_ranger
+10342	Forgotten ranger	70	5000	1	380	50	50	y	5	Forgotten_ranger
+10343	Forgotten ranger	70	5000	1	400	50	50	y	5	Forgotten_ranger
+10344	Forgotten ranger	84	6000	1	420	60	60	y	5	Forgotten_ranger
+10345	Forgotten ranger	84	6000	1	440	60	60	y	5	Forgotten_ranger
+10346	Forgotten ranger	84	6000	1	460	60	60	y	5	Forgotten_ranger
+10347	Forgotten ranger	84	6000	1	480	60	60	y	5	Forgotten_ranger
+10348	Forgotten ranger	98	7000	1	500	70	70	y	5	Forgotten_ranger
+10349	Forgotten ranger	98	7000	1	520	70	70	y	5	Forgotten_ranger
+10350	Forgotten ranger	98	7000	1	540	70	70	y	5	Forgotten_ranger
+10351	Forgotten ranger	98	7000	1	560	70	70	y	5	Forgotten_ranger
+10352	Forgotten ranger	112	8000	1	580	80	80	y	5	Forgotten_ranger
+10353	Forgotten ranger	112	8000	1	600	80	80	y	5	Forgotten_ranger
+10354	Forgotten ranger	112	8000	1	620	80	80	y	5	Forgotten_ranger
+10355	Forgotten ranger	112	8000	1	640	80	80	y	5	Forgotten_ranger
+10356	Forgotten ranger	126	9000	1	660	90	90	y	5	Forgotten_ranger
+10357	Forgotten ranger	126	9000	1	680	90	90	y	5	Forgotten_ranger
+10358	Forgotten ranger	126	9000	1	700	90	90	y	5	Forgotten_ranger
+10359	Forgotten ranger	126	9000	1	720	90	90	y	5	Forgotten_ranger
+10360	Forgotten ranger	138	10000	1	740	99	99	y	5	Forgotten_ranger
+10361	Forgotten ranger	138	10000	1	760	99	99	y	5	Forgotten_ranger
+10362	Forgotten ranger	138	10000	1	780	99	99	y	5	Forgotten_ranger
+10363	Forgotten ranger	138	10000	1	800	99	99	y	5	Forgotten_ranger
+10364	Zombie	1	100	0	5	1	1	y	5	Zombie_(Dungeoneering,_melee)
+10365	Zombie	14	1000	0	50	10	10	y	5	Zombie_(Dungeoneering,_melee)
+10366	Zombie	28	2000	0	100	20	20	y	5	Zombie_(Dungeoneering,_melee)
+10367	Zombie	42	3000	0	150	30	30	y	5	Zombie_(Dungeoneering,_melee)
+10368	Zombie	56	4000	0	200	40	40	y	5	Zombie_(Dungeoneering,_melee)
+10369	Zombie	70	5000	0	250	50	50	y	5	Zombie_(Dungeoneering,_melee)
+10370	Zombie	82	5900	0	295	59	59	y	5	Zombie_(Dungeoneering,_melee)
+10371	Zombie	96	6900	0	345	69	69	y	5	Zombie_(Dungeoneering,_melee)
+10372	Zombie	110	7900	0	395	79	79	y	5	Zombie_(Dungeoneering,_melee)
+10373	Zombie	124	8900	0	445	89	89	y	5	Zombie_(Dungeoneering,_melee)
+10374	Zombie	138	9900	0	495	99	99	y	5	Zombie_(Dungeoneering,_melee)
+10375	Zombie	1	100	1	5	1	1	y	5	Zombie_(Dungeoneering,_ranged)
+10376	Zombie	14	1000	1	50	10	10	y	5	Zombie_(Dungeoneering,_ranged)
+10377	Zombie	28	2000	1	100	20	20	y	5	Zombie_(Dungeoneering,_ranged)
+10378	Zombie	42	3000	1	150	30	30	y	5	Zombie_(Dungeoneering,_ranged)
+10379	Zombie	56	4000	1	200	40	40	y	5	Zombie_(Dungeoneering,_ranged)
+10380	Zombie	70	5000	1	250	50	50	y	5	Zombie_(Dungeoneering,_ranged)
+10381	Zombie	82	5900	1	295	59	59	y	5	Zombie_(Dungeoneering,_ranged)
+10382	Zombie	96	6900	1	345	69	69	y	5	Zombie_(Dungeoneering,_ranged)
+10383	Zombie	110	7900	1	395	79	79	y	5	Zombie_(Dungeoneering,_ranged)
+10384	Zombie	124	8900	1	445	89	89	y	5	Zombie_(Dungeoneering,_ranged)
+10385	Zombie	138	9900	1	495	99	99	y	5	Zombie_(Dungeoneering,_ranged)
+10397	Forgotten warrior	1	100	0	4	1	1	y	5	Forgotten_warrior_(novite)
+10398	Forgotten warrior	1	100	0	4	1	1	y	5	Forgotten_warrior_(novite)
+10399	Forgotten warrior	1	100	0	4	1	1	y	5	Forgotten_warrior_(novite)
+10400	Forgotten warrior	1	100	0	4	1	1	y	5	Forgotten_warrior_(novite)
+10401	Forgotten warrior	1	100	0	3	1	1	y	5	Forgotten_warrior_(novite)
+10402	Forgotten warrior	1	100	0	4	1	1	y	5	Forgotten_warrior_(novite)
+10403	Forgotten warrior	1	100	0	4	1	1	y	5	Forgotten_warrior_(novite)
+10404	Forgotten warrior	1	100	0	4	1	1	y	5	Forgotten_warrior_(novite)
+10405	Forgotten warrior	2	100	0	2	2	1	y	5	Forgotten_warrior_(novite)
+10406	Forgotten warrior	4	300	0	4	4	2	y	5	Forgotten_warrior_(novite)
+10407	Forgotten warrior	5	400	0	2	5	5	y	5	Forgotten_warrior_(novite)
+10408	Forgotten warrior	4	300	0	2	4	4	y	5	Forgotten_warrior_(novite)
+10409	Forgotten warrior	4	300	0	3	5	1	y	5	Forgotten_warrior_(novite)
+10410	Forgotten warrior	3	200	0	3	4	1	y	5	Forgotten_warrior_(novite)
+10411	Forgotten warrior	2	100	0	4	2	2	y	5	Forgotten_warrior_(novite)
+10412	Forgotten warrior	1	100	0	4	1	1	y	5	Forgotten_warrior_(novite)
+10413	Forgotten warrior	1	100	0	4	1	1	y	5	Forgotten_warrior_(novite)
+10414	Forgotten warrior	1	100	0	4	1	1	y	5	Forgotten_warrior_(novite)
+10415	Forgotten warrior	4	300	0	4	4	4	y	5	Forgotten_warrior_(novite)
+10416	Forgotten warrior	5	500	0	4	5	7	y	5	Forgotten_warrior_(novite)
+10417	Forgotten warrior	4	300	0	4	3	3	y	5	Forgotten_warrior_(novite)
+10419	Forgotten warrior	14	1000	0	56	10	10	y	5	Forgotten_warrior_(bathus)
+10420	Forgotten warrior	14	1000	0	56	10	10	y	5	Forgotten_warrior_(bathus)
+10421	Forgotten warrior	14	1000	0	56	10	10	y	5	Forgotten_warrior_(bathus)
+10422	Forgotten warrior	14	1000	0	45	12	9	y	5	Forgotten_warrior_(bathus)
+10423	Forgotten warrior	14	1000	0	45	12	9	y	5	Forgotten_warrior_(bathus)
+10424	Forgotten warrior	14	1000	0	45	12	9	y	5	Forgotten_warrior_(bathus)
+10425	Forgotten warrior	14	1000	0	45	12	9	y	5	Forgotten_warrior_(bathus)
+10427	Forgotten warrior	14	1000	0	45	9	12	y	5	Forgotten_warrior_(bathus)
+10430	Forgotten warrior	18	1000	0	50	15	11	y	5	Forgotten_warrior_(bathus)
+10431	Forgotten warrior	18	1100	0	50	15	11	y	5	Forgotten_warrior_(bathus)
+10432	Forgotten warrior	18	1000	0	50	15	11	y	5	Forgotten_warrior_(bathus)
+10434	Forgotten warrior	15	1000	0	50	14	8	y	5	Forgotten_warrior_(bathus)
+10438	Forgotten warrior	15	1100	0	50	14	8	y	5	Forgotten_warrior_(bathus)
+10439	Forgotten warrior	28	2000	0	112	20	20	y	5	Forgotten_warrior_(marmaros)
+10440	Forgotten warrior	28	2000	0	112	20	20	y	5	Forgotten_warrior_(marmaros)
+10441	Forgotten warrior	28	2000	0	112	20	20	y	5	Forgotten_warrior_(marmaros)
+10442	Forgotten warrior	28	2000	0	112	20	20	y	5	Forgotten_warrior_(marmaros)
+10443	Forgotten warrior	27	1600	0	90	18	21	y	5	Forgotten_warrior_(marmaros)
+10444	Forgotten warrior	27	1600	0	90	18	21	y	5	Forgotten_warrior_(marmaros)
+10445	Forgotten warrior	27	1600	0	90	18	21	y	5	Forgotten_warrior_(marmaros)
+10447	Forgotten warrior	27	1800	0	120	22	18	y	5	Forgotten_warrior_(marmaros)
+10448	Forgotten warrior	27	1800	0	120	22	18	y	5	Forgotten_warrior_(marmaros)
+10450	Forgotten warrior	27	1800	0	120	22	18	y	5	Forgotten_warrior_(marmaros)
+10451	Forgotten warrior	31	1800	0	80	25	20	y	5	Forgotten_warrior_(marmaros)
+10452	Forgotten warrior	31	1800	0	80	25	20	y	5	Forgotten_warrior_(marmaros)
+10453	Forgotten warrior	31	1800	0	80	25	20	y	5	Forgotten_warrior_(marmaros)
+10454	Forgotten warrior	31	1800	0	80	25	20	y	5	Forgotten_warrior_(marmaros)
+10456	Forgotten warrior	28	1800	0	50	20	20	y	5	Forgotten_warrior_(marmaros)
+10459	Forgotten warrior	24	1800	0	50	20	15	y	5	Forgotten_warrior_(marmaros)
+10460	Ice elemental	12	900	1	36	9	9	y	4	Ice_elemental
+10461	Ice elemental	28	2000	1	80	20	20	y	4	Ice_elemental
+10462	Ice elemental	43	3100	1	124	31	31	y	4	Ice_elemental
+10463	Ice elemental	58	4200	1	168	42	42	y	4	Ice_elemental
+10464	Ice elemental	74	5300	1	212	53	53	y	4	Ice_elemental
+10465	Ice elemental	89	6400	1	256	64	64	y	4	Ice_elemental
+10466	Ice elemental	105	7500	1	300	75	75	y	4	Ice_elemental
+10467	Ice elemental	120	8600	1	344	86	86	y	4	Ice_elemental
+10468	Ice elemental	138	9900	1	396	99	99	y	4	Ice_elemental
+10469	Giant skeleton	12	900	0	45	9	9	y	5	Giant_skeleton_(Dungeoneering)
+10470	Giant skeleton	25	1800	0	90	18	18	y	5	Giant_skeleton_(Dungeoneering)
+10471	Giant skeleton	37	2700	0	135	27	27	y	5	Giant_skeleton_(Dungeoneering)
+10472	Giant skeleton	50	3600	0	180	36	36	y	5	Giant_skeleton_(Dungeoneering)
+10473	Giant skeleton	63	4500	0	225	45	45	y	5	Giant_skeleton_(Dungeoneering)
+10474	Giant skeleton	75	5400	0	270	54	54	y	5	Giant_skeleton_(Dungeoneering)
+10475	Giant skeleton	88	6300	0	315	63	63	y	5	Giant_skeleton_(Dungeoneering)
+10476	Giant skeleton	100	7200	0	360	72	72	y	5	Giant_skeleton_(Dungeoneering)
+10477	Giant skeleton	113	8100	0	405	81	81	y	5	Giant_skeleton_(Dungeoneering)
+10478	Giant skeleton	126	9000	0	455	90	90	y	5	Giant_skeleton_(Dungeoneering)
+10479	Giant skeleton	138	9900	0	495	99	99	y	5	Giant_skeleton_(Dungeoneering)
+10480	Giant rat	4	300	0	12	3	3	y	4	Giant_rat_(Dungeoneering)
+10481	Giant rat	14	1000	0	40	10	10	y	4	Giant_rat_(Dungeoneering)
+10482	Giant rat	25	1800	0	72	18	18	y	4	Giant_rat_(Dungeoneering)
+10483	Giant rat	36	2600	0	104	26	26	y	4	Giant_rat_(Dungeoneering)
+10484	Giant rat	47	3400	0	136	34	34	y	4	Giant_rat_(Dungeoneering)
+10485	Giant rat	58	4200	0	168	42	42	y	4	Giant_rat_(Dungeoneering)
+10486	Giant rat	70	5000	0	200	50	50	y	4	Giant_rat_(Dungeoneering)
+10492	Lesser demon	70	5000	2	200	50	50	y	4	Lesser_demon_(Dungeoneering)
+10493	Lesser demon	105	7500	2	300	75	75	y	4	Lesser_demon_(Dungeoneering)
+10494	Lesser demon	119	8500	2	340	85	85	y	4	Lesser_demon_(Dungeoneering)
+10495	Lesser demon	133	9500	2	380	95	95	y	4	Lesser_demon_(Dungeoneering)
+10496	Dungeon spider	5	350	0	28	7	1	y	4	Dungeon_spider
+10497	Dungeon spider	13	750	0	60	15	5	y	4	Dungeon_spider
+10498	Dungeon spider	22	1150	0	92	23	10	y	4	Dungeon_spider
+10499	Dungeon spider	31	1550	0	124	31	15	y	4	Dungeon_spider
+10500	Dungeon spider	40	1950	0	156	39	20	y	4	Dungeon_spider
+10501	Dungeon spider	47	2300	0	138	46	23	y	4	Dungeon_spider
+10502	Dungeon spider	48	2500	0	140	45	25	y	4	Dungeon_spider
+10503	Dungeon spider	61	3400	0	178	55	34	y	4	Dungeon_spider
+10504	Dungeon spider	77	4300	0	226	70	43	y	4	Dungeon_spider
+10505	Dungeon spider	94	5200	0	276	86	52	y	4	Dungeon_spider
+10507	Forgotten warrior	126	9000	0	504	90	90	y	5	Forgotten_warrior_(promethium)
+10508	Forgotten warrior	126	9000	0	504	90	90	y	5	Forgotten_warrior_(promethium)
+10509	Forgotten warrior	126	9000	0	504	90	90	y	5	Forgotten_warrior_(promethium)
+10510	Forgotten warrior	126	9000	0	504	90	90	y	5	Forgotten_warrior_(promethium)
+10511	Forgotten warrior	127	9000	0	500	92	90	y	5	Forgotten_warrior_(promethium)
+10512	Forgotten warrior	127	9000	0	500	92	90	y	5	Forgotten_warrior_(promethium)
+10513	Forgotten warrior	127	9000	0	500	92	90	y	5	Forgotten_warrior_(promethium)
+10514	Forgotten warrior	127	9000	0	500	92	90	y	5	Forgotten_warrior_(promethium)
+10515	Forgotten warrior	119	8500	0	450	85	85	y	5	Forgotten_warrior_(promethium)
+10516	Forgotten warrior	119	8500	0	450	85	85	y	5	Forgotten_warrior_(promethium)
+10517	Forgotten warrior	119	8500	0	450	85	85	y	5	Forgotten_warrior_(promethium)
+10518	Forgotten warrior	119	8500	0	450	85	85	y	5	Forgotten_warrior_(promethium)
+10519	Forgotten warrior	122	8500	0	500	90	85	y	5	Forgotten_warrior_(promethium)
+10520	Forgotten warrior	122	8500	0	500	90	85	y	5	Forgotten_warrior_(promethium)
+10521	Forgotten warrior	122	8500	0	500	90	85	y	5	Forgotten_warrior_(promethium)
+10522	Forgotten warrior	122	8500	0	500	90	85	y	5	Forgotten_warrior_(promethium)
+10523	Forgotten warrior	126	9000	0	500	90	90	y	5	Forgotten_warrior_(promethium)
+10524	Forgotten warrior	126	9000	0	500	90	90	y	5	Forgotten_warrior_(promethium)
+10527	Forgotten warrior	126	9000	0	500	90	90	y	5	Forgotten_warrior_(promethium)
+10528	Forgotten warrior	138	9900	0	650	99	99	y	5	Forgotten_warrior_(primal)
+10529	Forgotten warrior	138	9900	0	650	99	99	y	5	Forgotten_warrior_(primal)
+10530	Forgotten warrior	138	9900	0	650	99	99	y	5	Forgotten_warrior_(primal)
+10531	Forgotten warrior	138	9900	0	650	99	99	y	5	Forgotten_warrior_(primal)
+10532	Forgotten warrior	141	10000	0	650	101	101	y	5	Forgotten_warrior_(primal)
+10533	Forgotten warrior	141	10000	0	650	101	101	y	5	Forgotten_warrior_(primal)
+10534	Forgotten warrior	141	10000	0	650	101	101	y	5	Forgotten_warrior_(primal)
+10536	Forgotten warrior	138	10000	0	650	99	99	y	5	Forgotten_warrior_(primal)
+10537	Forgotten warrior	138	10000	0	650	99	99	y	5	Forgotten_warrior_(primal)
+10539	Forgotten warrior	138	10000	0	650	99	99	y	5	Forgotten_warrior_(primal)
+10540	Forgotten warrior	138	10000	0	650	99	99	y	5	Forgotten_warrior_(primal)
+10541	Forgotten warrior	138	10000	0	650	99	99	y	5	Forgotten_warrior_(primal)
+10543	Forgotten warrior	138	10000	0	650	99	99	y	5	Forgotten_warrior_(primal)
+10547	Forgotten warrior	138	10000	0	650	99	99	y	5	Forgotten_warrior_(primal)
+10548	Forgotten warrior	138	10000	0	650	99	99	y	5	Forgotten_warrior_(primal)
+10604	Green dragon	39	4800	2	201	28	28	n	4	Green_dragon_(Dungeoneering)
+10605	Green dragon	58	8400	2	302	42	42	n	4	Green_dragon_(Dungeoneering)
+10606	Green dragon	78	11200	2	403	56	56	n	4	Green_dragon_(Dungeoneering)
+10607	Green dragon	98	14000	2	504	70	70	n	4	Green_dragon_(Dungeoneering)
+10608	Green dragon	117	16800	2	604	84	84	n	4	Green_dragon_(Dungeoneering)
+10609	Green dragon	138	19800	2	712	99	99	n	4	Green_dragon_(Dungeoneering)
+10610	Hydra	15	1100	2	55	11	11	y	5	Hydra_(Dungeoneering)
+10611	Hydra	30	2200	2	110	22	22	y	5	Hydra_(Dungeoneering)
+10612	Hydra	46	3300	2	165	33	33	y	5	Hydra_(Dungeoneering)
+10613	Hydra	61	4400	2	220	44	44	y	5	Hydra_(Dungeoneering)
+10614	Hydra	77	5500	2	275	55	55	y	5	Hydra_(Dungeoneering)
+10615	Hydra	92	6600	2	330	66	66	y	5	Hydra_(Dungeoneering)
+10616	Hydra	107	7700	2	385	77	77	y	5	Hydra_(Dungeoneering)
+10617	Hydra	123	8800	2	440	88	88	y	5	Hydra_(Dungeoneering)
+10618	Hydra	138	9900	2	495	99	99	y	5	Hydra_(Dungeoneering)
+10629	Skeleton	18	1300	0	52	13	13	y	4	Skeleton_(Dungeoneering,_melee)
+10630	Skeleton	18	1300	0	52	13	13	y	4	Skeleton_(Dungeoneering,_melee)
+10631	Skeleton	18	1300	0	52	13	13	y	4	Skeleton_(Dungeoneering,_melee)
+10632	Skeleton	18	1300	0	52	13	13	y	4	Skeleton_(Dungeoneering,_melee)
+10633	Skeleton	30	2200	0	88	22	22	y	4	Skeleton_(Dungeoneering,_melee)
+10634	Skeleton	30	2200	0	88	22	22	y	4	Skeleton_(Dungeoneering,_melee)
+10635	Skeleton	30	2200	0	88	22	22	y	4	Skeleton_(Dungeoneering,_melee)
+10636	Skeleton	30	2200	0	88	22	22	y	4	Skeleton_(Dungeoneering,_melee)
+10637	Skeleton	43	3100	0	124	31	31	y	4	Skeleton_(Dungeoneering,_melee)
+10638	Skeleton	43	3100	0	124	31	31	y	4	Skeleton_(Dungeoneering,_melee)
+10639	Skeleton	43	3100	0	124	31	31	y	4	Skeleton_(Dungeoneering,_melee)
+10640	Skeleton	43	3100	0	124	31	31	y	4	Skeleton_(Dungeoneering,_melee)
+10641	Skeleton	43	3100	0	124	31	31	y	4	Skeleton_(Dungeoneering,_melee)
+10642	Skeleton	54	3900	0	156	39	39	y	4	Skeleton_(Dungeoneering,_melee)
+10643	Skeleton	54	3900	0	156	39	39	y	4	Skeleton_(Dungeoneering,_melee)
+10644	Skeleton	54	3900	0	156	39	39	y	4	Skeleton_(Dungeoneering,_melee)
+10645	Skeleton	54	3900	0	156	39	39	y	4	Skeleton_(Dungeoneering,_melee)
+10646	Skeleton	67	4800	0	192	48	48	y	4	Skeleton_(Dungeoneering,_melee)
+10647	Skeleton	67	4800	0	192	48	48	y	4	Skeleton_(Dungeoneering,_melee)
+10648	Skeleton	67	4800	0	192	48	48	y	4	Skeleton_(Dungeoneering,_melee)
+10649	Skeleton	67	4800	0	192	48	48	y	4	Skeleton_(Dungeoneering,_melee)
+10650	Skeleton	78	5600	0	224	56	56	y	4	Skeleton_(Dungeoneering,_melee)
+10651	Skeleton	78	5600	0	224	56	56	y	4	Skeleton_(Dungeoneering,_melee)
+10652	Skeleton	78	5600	0	224	56	56	y	4	Skeleton_(Dungeoneering,_melee)
+10653	Skeleton	78	5600	0	224	56	56	y	4	Skeleton_(Dungeoneering,_melee)
+10654	Skeleton	91	6500	0	260	65	65	y	4	Skeleton_(Dungeoneering,_melee)
+10655	Skeleton	91	6500	0	260	65	65	y	4	Skeleton_(Dungeoneering,_melee)
+10656	Skeleton	91	6500	0	260	65	65	y	4	Skeleton_(Dungeoneering,_melee)
+10657	Skeleton	91	6500	0	260	65	65	y	4	Skeleton_(Dungeoneering,_melee)
+10658	Skeleton	102	7300	0	292	73	73	y	4	Skeleton_(Dungeoneering,_melee)
+10659	Skeleton	102	7300	0	292	73	73	y	4	Skeleton_(Dungeoneering,_melee)
+10660	Skeleton	102	7300	0	292	73	73	y	4	Skeleton_(Dungeoneering,_melee)
+10661	Skeleton	102	7300	0	292	73	73	y	4	Skeleton_(Dungeoneering,_melee)
+10662	Skeleton	114	8200	0	328	82	82	y	4	Skeleton_(Dungeoneering,_melee)
+10663	Skeleton	114	8200	0	328	82	82	y	4	Skeleton_(Dungeoneering,_melee)
+10664	Skeleton	114	8200	0	328	82	82	y	4	Skeleton_(Dungeoneering,_melee)
+10665	Skeleton	114	8200	0	328	82	82	y	4	Skeleton_(Dungeoneering,_melee)
+10666	Skeleton	126	9000	0	360	90	90	y	4	Skeleton_(Dungeoneering,_melee)
+10667	Skeleton	126	9000	0	360	90	90	y	4	Skeleton_(Dungeoneering,_melee)
+10668	Skeleton	126	9000	0	360	90	90	y	4	Skeleton_(Dungeoneering,_melee)
+10669	Skeleton	138	9900	0	396	99	99	y	4	Skeleton_(Dungeoneering,_melee)
+10682	Skeleton	18	1300	2	52	13	13	y	4	Skeleton_(Dungeoneering,_magic)
+10683	Skeleton	30	2200	2	88	22	22	y	4	Skeleton_(Dungeoneering,_magic)
+10684	Skeleton	43	3100	2	124	31	31	y	4	Skeleton_(Dungeoneering,_magic)
+10685	Skeleton	54	3900	2	156	39	39	y	4	Skeleton_(Dungeoneering,_magic)
+10686	Skeleton	67	4800	2	192	48	48	y	4	Skeleton_(Dungeoneering,_magic)
+10687	Skeleton	78	5600	2	224	56	56	y	4	Skeleton_(Dungeoneering,_magic)
+10688	Skeleton	91	6500	2	260	65	65	y	4	Skeleton_(Dungeoneering,_magic)
+10689	Skeleton	102	7300	2	292	73	73	y	4	Skeleton_(Dungeoneering,_magic)
+10690	Skeleton	114	8200	2	328	82	82	y	4	Skeleton_(Dungeoneering,_magic)
+10691	Skeleton	126	9000	2	360	90	90	y	4	Skeleton_(Dungeoneering,_magic)
+10692	Skeleton	138	9900	2	396	99	99	y	4	Skeleton_(Dungeoneering,_magic)
+10693	Skeleton	138	9900	2	396	99	99	y	4	Skeleton_(Dungeoneering,_magic)
+10706	Hill giant	14	1000	0	50	10	10	y	5	Hill_giant_(Dungeoneering)
+10707	Hill giant	21	1500	0	75	15	15	y	5	Hill_giant_(Dungeoneering)
+10708	Hill giant	28	2000	0	100	20	20	y	5	Hill_giant_(Dungeoneering)
+10709	Hill giant	42	3000	0	150	30	30	y	5	Hill_giant_(Dungeoneering)
+10710	Hill giant	49	3500	0	175	35	35	y	5	Hill_giant_(Dungeoneering)
+10711	Hill giant	56	4000	0	200	40	40	y	5	Hill_giant_(Dungeoneering)
+10712	Hill giant	70	5000	0	250	50	50	y	5	Hill_giant_(Dungeoneering)
+10713	Hill giant	84	6000	0	300	60	60	y	5	Hill_giant_(Dungeoneering)
+10714	Hill giant	98	7000	0	350	70	70	y	5	Hill_giant_(Dungeoneering)
+10715	Hill giant	112	8000	0	400	80	80	y	5	Hill_giant_(Dungeoneering)
+10716	Hill giant	126	9000	0	450	90	90	y	5	Hill_giant_(Dungeoneering)
+10717	Hill giant	138	9900	0	495	99	99	y	5	Hill_giant_(Dungeoneering)
+10718	Greater demon	43	3100	0	100	31	31	y	4	Greater_demon_(Dungeoneering)
+10719	Greater demon	74	5300	0	300	53	53	y	4	Greater_demon_(Dungeoneering)
+10720	Greater demon	106	7600	0	400	76	76	y	4	Greater_demon_(Dungeoneering)
+10721	Greater demon	138	9900	0	500	99	99	y	4	Greater_demon_(Dungeoneering)
+10722	Black demon	86	12400	0	500	62	62	y	4	Black_demon_(Dungeoneering)
+10723	Black demon	103	14800	0	600	74	74	y	4	Black_demon_(Dungeoneering)
+10724	Black demon	121	17400	0	700	87	87	y	4	Black_demon_(Dungeoneering)
+10725	Black demon	138	19800	0	800	99	99	y	4	Black_demon_(Dungeoneering)
+10726	Guard dog	4	300	0	13	3	3	y	4	Guard_dog_(Dungeoneering)
+10727	Guard dog	19	1400	0	56	14	14	y	4	Guard_dog_(Dungeoneering)
+10728	Guard dog	35	2500	0	100	25	25	y	4	Guard_dog_(Dungeoneering)
+10729	Guard dog	50	3600	0	144	36	36	y	4	Guard_dog_(Dungeoneering)
+10730	Guard dog	65	4700	0	188	47	47	y	4	Guard_dog_(Dungeoneering)
+10731	Guard dog	81	5800	0	232	58	58	y	4	Guard_dog_(Dungeoneering)
+10732	Guard dog	96	6900	0	276	69	69	y	4	Guard_dog_(Dungeoneering)
+10733	Guard dog	112	8000	0	320	80	80	y	4	Guard_dog_(Dungeoneering)
+10734	Guard dog	127	9100	0	364	91	91	y	4	Guard_dog_(Dungeoneering)
+10735	Guard dog	138	9900	0	369	99	99	y	4	Guard_dog_(Dungeoneering)
+10736	Ankou	7	500	0	20	5	5	n	4	Ankou_(Dungeoneering)
+10737	Ankou	25	1800	0	72	18	18	n	4	Ankou_(Dungeoneering)
+10738	Ankou	43	3100	0	124	31	31	n	4	Ankou_(Dungeoneering)
+10739	Ankou	63	4500	0	180	45	45	n	4	Ankou_(Dungeoneering)
+10740	Ankou	81	5800	0	232	58	58	n	4	Ankou_(Dungeoneering)
+10741	Ankou	100	7200	0	288	72	72	n	4	Ankou_(Dungeoneering)
+10742	Ankou	119	8500	0	340	85	85	n	4	Ankou_(Dungeoneering)
+10743	Ankou	138	9900	0	396	99	99	n	4	Ankou_(Dungeoneering)
+10744	Animated book	2	200	2	8	2	2	y	4	Animated_book
+10745	Animated book	16	1200	2	48	12	12	y	4	Animated_book
+10746	Animated book	32	2300	2	92	23	23	y	4	Animated_book
+10747	Animated book	47	3400	2	136	34	34	y	4	Animated_book
+10748	Animated book	63	4500	2	180	45	45	y	4	Animated_book
+10749	Animated book	77	5500	2	220	55	55	y	4	Animated_book
+10750	Animated book	92	6600	2	264	66	66	y	4	Animated_book
+10751	Animated book	107	7700	2	308	77	77	y	4	Animated_book
+10752	Animated book	123	8800	2	352	88	88	y	4	Animated_book
+10753	Animated book	138	9900	2	396	99	99	y	4	Animated_book
+10754	Fire giant	21	1500	0	75	15	15	y	5	Fire_giant_(Dungeoneering)
+10755	Fire giant	37	2700	0	135	27	27	y	5	Fire_giant_(Dungeoneering)
+10756	Fire giant	54	3900	0	195	39	39	y	5	Fire_giant_(Dungeoneering)
+10757	Fire giant	71	5100	0	255	51	51	y	5	Fire_giant_(Dungeoneering)
+10758	Fire giant	88	6300	0	315	63	63	y	5	Fire_giant_(Dungeoneering)
+10759	Fire giant	105	7500	0	375	75	75	y	5	Fire_giant_(Dungeoneering)
+10760	Fire giant	121	8700	0	435	87	87	y	5	Fire_giant_(Dungeoneering)
+10761	Fire giant	138	9900	0	495	99	99	y	5	Fire_giant_(Dungeoneering)
+10762	Ice giant	18	1300	0	65	13	13	y	5	Ice_giant_(Dungeoneering)
+10763	Ice giant	36	2600	0	130	26	26	y	5	Ice_giant_(Dungeoneering)
+10764	Ice giant	54	3900	0	195	39	39	y	5	Ice_giant_(Dungeoneering)
+10765	Ice giant	72	5200	0	260	52	52	y	5	Ice_giant_(Dungeoneering)
+10766	Ice giant	91	6500	0	325	65	65	y	5	Ice_giant_(Dungeoneering)
+10767	Ice giant	109	7800	0	390	78	78	y	5	Ice_giant_(Dungeoneering)
+10768	Ice giant	127	9100	0	455	91	91	y	5	Ice_giant_(Dungeoneering)
+10769	Ice giant	138	9900	0	495	99	99	y	5	Ice_giant_(Dungeoneering)
+10770	Frost dragon	43	6200	1	124	31	31	y	4	Frost_dragon_(Dungeoneering)
+10771	Frost dragon	61	8800	1	176	44	44	y	4	Frost_dragon_(Dungeoneering)
+10772	Frost dragon	81	11600	1	232	58	58	y	4	Frost_dragon_(Dungeoneering)
+10773	Frost dragon	99	14200	1	284	71	71	y	4	Frost_dragon_(Dungeoneering)
+10774	Frost dragon	119	17000	1	340	85	85	y	4	Frost_dragon_(Dungeoneering)
+10775	Frost dragon	138	19800	1	396	99	99	y	4	Frost_dragon_(Dungeoneering)
+10776	Iron dragon	46	6600	1	132	33	33	y	4	Iron_dragon_(Dungeoneering)
+10777	Iron dragon	57	8200	1	164	41	41	y	4	Iron_dragon_(Dungeoneering)
+10778	Iron dragon	70	10000	1	200	50	50	y	4	Iron_dragon_(Dungeoneering)
+10779	Iron dragon	91	13000	1	260	65	65	y	4	Iron_dragon_(Dungeoneering)
+10780	Iron dragon	112	16000	1	320	80	80	y	4	Iron_dragon_(Dungeoneering)
+10781	Iron dragon	137	19600	1	392	98	98	y	4	Iron_dragon_(Dungeoneering)
+10782	Ice troll	35	2500	0	125	25	25	y	5	Ice_troll_(Dungeoneering)
+10783	Ice troll	47	3400	0	170	34	34	y	5	Ice_troll_(Dungeoneering)
+10784	Ice troll	60	4300	0	215	43	43	y	5	Ice_troll_(Dungeoneering)
+10785	Ice troll	72	5200	0	260	52	52	y	5	Ice_troll_(Dungeoneering)
+10786	Ice troll	86	6200	0	310	62	62	y	5	Ice_troll_(Dungeoneering)
+10787	Ice troll	99	7100	0	360	71	71	y	5	Ice_troll_(Dungeoneering)
+10788	Ice troll	112	8000	0	400	80	80	y	5	Ice_troll_(Dungeoneering)
+10789	Ice troll	124	8900	0	445	89	89	y	5	Ice_troll_(Dungeoneering)
+10790	Ice troll	138	9900	0	495	99	99	y	5	Ice_troll_(Dungeoneering)
+10791	Thrower troll	30	2200	1	132	22	22	y	6	Thrower_troll_(Dungeoneering)
+10792	Thrower troll	51	3700	1	222	37	37	y	6	Thrower_troll_(Dungeoneering)
+10793	Thrower troll	72	5200	1	312	52	52	y	6	Thrower_troll_(Dungeoneering)
+10794	Thrower troll	95	6800	1	408	68	68	y	6	Thrower_troll_(Dungeoneering)
+10795	Thrower troll	116	8300	1	498	83	83	y	6	Thrower_troll_(Dungeoneering)
+10796	Thrower troll	138	9900	1	594	99	99	y	6	Thrower_troll_(Dungeoneering)
+10797	Brute	21	1500	0	84	15	15	y	6	Brute
+10798	Brute	21	1500	0	84	15	15	y	6	Brute
+10799	Brute	36	2600	0	156	26	26	y	6	Brute
+10800	Brute	36	2600	0	156	26	26	y	6	Brute
+10801	Brute	51	3700	0	222	37	37	y	6	Brute
+10802	Brute	51	3700	0	222	37	37	y	6	Brute
+10803	Brute	67	4800	0	288	48	48	y	6	Brute
+10804	Brute	67	4800	0	288	48	48	y	6	Brute
+10805	Brute	82	5900	0	354	59	59	y	6	Brute
+10806	Brute	82	5900	0	354	59	59	y	6	Brute
+10807	Brute	98	7000	0	420	70	70	y	6	Brute
+10808	Brute	98	7000	0	420	70	70	y	6	Brute
+10809	Brute	113	8100	0	486	81	81	y	6	Brute
+10810	Brute	113	8100	0	486	81	81	y	6	Brute
+10811	Brute	128	9200	0	552	92	92	y	6	Brute
+10812	Brute	128	9200	0	552	92	92	y	6	Brute
+10813	Brute	138	9900	0	594	99	99	y	6	Brute
+10814	Brute	138	9900	0	594	99	99	y	6	Brute
+10815	Red dragon	106	15200	1	304	76	76	y	4	Red_dragon_(Dungeoneering)
+10816	Red dragon	113	16200	1	324	81	81	y	4	Red_dragon_(Dungeoneering)
+10817	Red dragon	119	17000	1	340	85	85	y	4	Red_dragon_(Dungeoneering)
+10818	Red dragon	126	18000	1	360	90	90	y	4	Red_dragon_(Dungeoneering)
+10819	Red dragon	133	19000	1	380	95	95	y	4	Red_dragon_(Dungeoneering)
+10820	Red dragon	138	19800	1	396	99	99	y	4	Red_dragon_(Dungeoneering)
+10821	Ghost	2	200	2	8	2	2	y	4	Ghost_(Dungeoneering,_monster)
+10822	Ghost	16	1200	2	48	12	12	y	4	Ghost_(Dungeoneering,_monster)
+10823	Ghost	32	2300	2	92	23	23	y	4	Ghost_(Dungeoneering,_monster)
+10824	Ghost	47	3400	2	136	34	34	y	4	Ghost_(Dungeoneering,_monster)
+10825	Ghost	63	4500	2	180	45	45	y	4	Ghost_(Dungeoneering,_monster)
+10826	Ghost	77	5500	2	220	55	55	y	4	Ghost_(Dungeoneering,_monster)
+10827	Ghost	92	6600	2	264	66	66	y	4	Ghost_(Dungeoneering,_monster)
+10828	Ghost	107	7700	2	308	77	77	y	4	Ghost_(Dungeoneering,_monster)
+10829	Ghost	123	8800	2	352	88	88	y	4	Ghost_(Dungeoneering,_monster)
+10830	Ghost	138	9900	2	396	99	99	y	4	Ghost_(Dungeoneering,_monster)
+10831	Mysterious shade	1	100	1	10	1	1	y	4	Mysterious_shade
+10832	Mysterious shade	2	200	1	100	2	2	y	4	Mysterious_shade
+10833	Mysterious shade	7	500	1	200	5	5	y	4	Mysterious_shade
+10834	Mysterious shade	10	1000	1	300	10	5	y	4	Mysterious_shade
+10835	Mysterious shade	19	1900	1	400	19	10	y	4	Mysterious_shade
+10836	Mysterious shade	31	2500	1	500	25	20	y	4	Mysterious_shade
+10837	Mysterious shade	48	4000	1	550	40	30	y	4	Mysterious_shade
+10838	Mysterious shade	65	5500	1	600	55	40	y	4	Mysterious_shade
+10839	Mysterious shade	79	7000	1	650	70	45	y	4	Mysterious_shade
+10840	Mysterious shade	93	8000	1	700	80	55	y	4	Mysterious_shade
+10841	Mysterious shade	111	9000	1	750	90	70	y	4	Mysterious_shade
+10842	Mysterious shade	128	9900	1	800	99	85	y	4	Mysterious_shade
+10843	Forgotten warrior	84	6000	0	336	60	60	y	5	Forgotten_warrior_(argonite)
+10844	Forgotten warrior	84	6000	0	336	60	60	y	5	Forgotten_warrior_(argonite)
+10845	Forgotten warrior	84	6000	0	336	60	60	y	5	Forgotten_warrior_(argonite)
+10846	Forgotten warrior	84	6000	0	336	60	60	y	5	Forgotten_warrior_(argonite)
+10847	Forgotten warrior	86	6200	0	316	62	62	y	5	Forgotten_warrior_(argonite)
+10848	Forgotten warrior	86	6200	0	316	62	62	y	5	Forgotten_warrior_(argonite)
+10849	Forgotten warrior	86	6200	0	316	62	62	y	5	Forgotten_warrior_(argonite)
+10850	Forgotten warrior	86	6200	0	316	62	62	y	5	Forgotten_warrior_(argonite)
+10851	Forgotten warrior	83	6500	0	326	65	55	y	5	Forgotten_warrior_(argonite)
+10852	Forgotten warrior	86	6200	0	316	62	62	y	5	Forgotten_warrior_(argonite)
+10854	Forgotten warrior	86	6200	0	316	62	62	y	5	Forgotten_warrior_(argonite)
+10855	Forgotten warrior	83	6000	0	306	65	55	y	5	Forgotten_warrior_(argonite)
+10856	Forgotten warrior	83	6000	0	306	65	55	y	5	Forgotten_warrior_(argonite)
+10857	Forgotten warrior	83	6000	0	306	65	55	y	5	Forgotten_warrior_(argonite)
+10860	Forgotten warrior	80	6000	0	306	60	55	y	5	Forgotten_warrior_(argonite)
+10861	Forgotten warrior	80	6000	0	306	60	55	y	5	Forgotten_warrior_(argonite)
+10862	Forgotten warrior	80	6000	0	306	60	55	y	5	Forgotten_warrior_(argonite)
+10863	Forgotten warrior	80	6000	0	306	61	55	y	5	Forgotten_warrior_(argonite)
+10864	Forgotten warrior	98	7000	0	392	70	70	y	5	Forgotten_warrior_(katagon)
+10865	Forgotten warrior	98	7000	0	392	70	70	y	5	Forgotten_warrior_(katagon)
+10866	Forgotten warrior	98	7000	0	392	70	70	y	5	Forgotten_warrior_(katagon)
+10867	Forgotten warrior	98	7000	0	392	70	70	y	5	Forgotten_warrior_(katagon)
+10868	Forgotten warrior	101	7000	0	392	75	70	y	5	Forgotten_warrior_(katagon)
+10869	Forgotten warrior	101	7000	0	392	75	70	y	5	Forgotten_warrior_(katagon)
+10870	Forgotten warrior	101	7000	0	392	75	70	y	5	Forgotten_warrior_(katagon)
+10871	Forgotten warrior	101	7000	0	392	75	70	y	5	Forgotten_warrior_(katagon)
+10873	Forgotten warrior	100	7200	0	392	72	72	y	5	Forgotten_warrior_(katagon)
+10875	Forgotten warrior	100	7200	0	392	72	72	y	5	Forgotten_warrior_(katagon)
+10877	Forgotten warrior	94	6600	0	392	70	65	y	5	Forgotten_warrior_(katagon)
+10880	Forgotten warrior	95	6600	0	392	72	65	y	5	Forgotten_warrior_(katagon)
+10881	Forgotten warrior	95	6600	0	392	72	65	y	5	Forgotten_warrior_(katagon)
+10882	Forgotten warrior	95	6600	0	392	72	65	y	5	Forgotten_warrior_(katagon)
+10884	Forgotten warrior	94	6600	0	392	70	65	y	5	Forgotten_warrior_(katagon)
+10885	Forgotten warrior	112	8000	0	448	80	80	y	5	Forgotten_warrior_(gorgonite)
+10886	Forgotten warrior	112	8000	0	448	80	80	y	5	Forgotten_warrior_(gorgonite)
+10887	Forgotten warrior	112	8000	0	448	80	80	y	5	Forgotten_warrior_(gorgonite)
+10888	Forgotten warrior	112	8000	0	448	80	80	y	5	Forgotten_warrior_(gorgonite)
+10889	Forgotten warrior	108	8000	0	448	75	80	y	5	Forgotten_warrior_(gorgonite)
+10890	Forgotten warrior	108	8000	0	448	75	80	y	5	Forgotten_warrior_(gorgonite)
+10891	Forgotten warrior	108	8000	0	448	75	80	y	5	Forgotten_warrior_(gorgonite)
+10893	Forgotten warrior	112	8000	0	448	80	80	y	5	Forgotten_warrior_(gorgonite)
+10894	Forgotten warrior	112	8000	0	448	80	80	y	5	Forgotten_warrior_(gorgonite)
+10895	Forgotten warrior	112	8000	0	448	80	80	y	5	Forgotten_warrior_(gorgonite)
+10898	Forgotten warrior	112	8200	0	448	80	80	y	5	Forgotten_warrior_(gorgonite)
+10899	Forgotten warrior	112	8200	0	448	80	80	y	5	Forgotten_warrior_(gorgonite)
+10901	Forgotten warrior	112	8000	0	408	80	80	y	5	Forgotten_warrior_(gorgonite)
+10903	Forgotten warrior	112	8000	0	408	80	80	y	5	Forgotten_warrior_(gorgonite)
+10904	Forgotten warrior	112	8000	0	408	80	80	y	5	Forgotten_warrior_(gorgonite)
+10905	Forgotten warrior	112	8000	0	408	80	80	y	5	Forgotten_warrior_(gorgonite)
+10906	Bat	2	200	0	8	2	2	n	4	Bat_(Dungeoneering)
+10907	Bat	19	1400	0	56	14	14	n	4	Bat_(Dungeoneering)
+10908	Bat	36	2600	0	104	26	26	n	4	Bat_(Dungeoneering)
+10909	Bat	53	3800	0	152	38	38	n	4	Bat_(Dungeoneering)
+10910	Giant bat	70	5000	0	200	50	50	y	4	Giant_bat_(Dungeoneering)
+10911	Giant bat	86	6200	0	248	62	62	y	4	Giant_bat_(Dungeoneering)
+10912	Giant bat	103	7400	0	296	74	74	y	4	Giant_bat_(Dungeoneering)
+10913	Giant bat	120	8600	0	344	86	86	y	4	Giant_bat_(Dungeoneering)
+10914	Giant bat	138	9900	0	396	99	99	y	4	Giant_bat_(Dungeoneering)
+11441	Brute	21	1500	0	84	15	15	y	6	Brute
+11442	Brute	36	2600	0	156	26	26	y	6	Brute
+11443	Brute	51	3700	0	222	37	37	y	6	Brute
+11444	Brute	67	4800	0	288	48	48	y	6	Brute
+11445	Brute	82	5900	0	354	59	59	y	6	Brute
+11446	Brute	98	7000	0	420	70	70	y	6	Brute
+11447	Brute	113	8100	0	486	81	81	y	6	Brute
+11448	Brute	128	9200	0	552	92	92	y	6	Brute
+11449	Brute	138	9900	0	594	99	99	y	6	Brute
+12903	Reborn mage	40	3900	2	200	39	20	y	4	Reborn_mage_(Dungeoneering)
+12904	Reborn mage	45	4500	2	250	45	22	y	4	Reborn_mage_(Dungeoneering)
+12905	Reborn mage	51	5100	2	300	51	25	y	4	Reborn_mage_(Dungeoneering)
+12906	Reborn mage	59	5700	2	350	57	59	y	4	Reborn_mage_(Dungeoneering)
+12907	Reborn mage	64	6300	2	400	63	64	y	4	Reborn_mage_(Dungeoneering)
+12908	Reborn mage	71	6900	2	450	69	71	y	4	Reborn_mage_(Dungeoneering)
+12909	Reborn mage	77	7500	2	500	75	77	y	4	Reborn_mage_(Dungeoneering)
+12910	Reborn mage	82	8100	2	550	81	40	y	4	Reborn_mage_(Dungeoneering)
+12911	Reborn mage	90	8700	2	600	87	45	y	4	Reborn_mage_(Dungeoneering)
+12912	Reborn mage	95	9300	2	650	93	95	y	4	Reborn_mage_(Dungeoneering)
+12913	Reborn mage	101	9900	2	700	99	50	y	4	Reborn_mage_(Dungeoneering)
+12922	Guard dog	4	300	0	13	3	3	y	4	Guard_dog_(Dungeoneering)
+12923	Guard dog	19	1400	0	56	14	14	y	4	Guard_dog_(Dungeoneering)
+12924	Guard dog	35	2500	0	100	25	25	y	4	Guard_dog_(Dungeoneering)
+12925	Guard dog	50	3600	0	144	36	36	y	4	Guard_dog_(Dungeoneering)
+12926	Guard dog	65	4700	0	188	47	47	y	4	Guard_dog_(Dungeoneering)
+12927	Guard dog	81	5800	0	232	58	58	y	4	Guard_dog_(Dungeoneering)
+12928	Guard dog	96	6900	0	276	69	69	y	4	Guard_dog_(Dungeoneering)
+12929	Guard dog	112	8000	0	320	80	80	y	4	Guard_dog_(Dungeoneering)
+12930	Guard dog	127	9100	0	364	91	91	y	4	Guard_dog_(Dungeoneering)
+12931	Guard dog	138	9900	0	369	99	99	y	4	Guard_dog_(Dungeoneering)
+12932	Brute	21	1500	0	84	15	15	y	6	Brute
+12933	Brute	36	2600	0	156	26	26	y	6	Brute
+12934	Brute	51	3700	0	222	37	37	y	6	Brute
+12935	Brute	67	4800	0	288	48	48	y	6	Brute
+12936	Brute	82	5900	0	354	59	59	y	6	Brute
+12937	Brute	98	7000	0	420	70	70	y	6	Brute
+12938	Brute	113	8100	0	486	81	81	y	6	Brute
+12939	Brute	128	9200	0	552	92	92	y	6	Brute
+12940	Brute	138	9900	0	594	99	99	y	6	Brute
+12941	Reborn warrior	1	100	0	100	1	1	y	4	Reborn_warrior_(Dungeoneering)
+12942	Reborn warrior	14	1000	0	150	10	10	y	4	Reborn_warrior_(Dungeoneering)
+12943	Reborn warrior	28	2000	0	200	20	20	y	4	Reborn_warrior_(Dungeoneering)
+12944	Reborn warrior	42	3000	0	250	30	30	y	4	Reborn_warrior_(Dungeoneering)
+12945	Reborn warrior	56	4000	0	300	40	40	y	4	Reborn_warrior_(Dungeoneering)
+12946	Reborn warrior	70	5000	0	350	50	50	y	4	Reborn_warrior_(Dungeoneering)
+12947	Reborn warrior	84	6000	0	400	60	60	y	4	Reborn_warrior_(Dungeoneering)
+12948	Reborn warrior	98	7000	0	450	70	70	y	4	Reborn_warrior_(Dungeoneering)
+12949	Reborn warrior	112	8000	0	500	80	80	y	4	Reborn_warrior_(Dungeoneering)
+12950	Reborn warrior	126	9000	0	550	90	90	y	4	Reborn_warrior_(Dungeoneering)
+12951	Reborn warrior	138	9900	0	600	99	99	y	4	Reborn_warrior_(Dungeoneering)

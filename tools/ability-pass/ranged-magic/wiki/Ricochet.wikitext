@@ -1,0 +1,105 @@
+{{otheruses|def=no|the upgraded version|Greater Ricochet}}
+{{Infobox Ability
+|name = Ricochet
+|image = Ricochet.png
+|release = [[20 November]] [[2012]]
+|update = Evolution of Combat: Now Live!
+|skill = Ranged
+|type = Basic
+|target = Multi
+|adrenaline = +9
+|members = No
+|level = 67
+|damage = 115%
+|cooldown = 10.2
+|equipment = Any
+|description = Fire a shot which ricochets off the target.
+* 75-85% [[File:Ability damage.png|16px]] Ranged damage to the target and up to 2 additional enemies within 5 tiles of the target.
+* The target will be hit for an additional 15%-20% [[File:Ability damage.png|16px]] Ranged damage for each enemy that cannot be found.
+* Generates 9% [[File:Adrenaline.png|16px]] Adrenaline
+
+
+{{Tcond|With [[Caroming]] perk}}<br>
+Invention perk: Caroming (rank [number]).
+|anim = Ricochet.gif
+|animresize = 200
+|id = 14668
+|sfx=Ability-Ricochet.wav}}
+'''Ricochet''' is a basic Ranged [[ability]]. It requires level 67 [[Ranged]] to use. Ricochet is often used to increase area damage, attract the attention of monsters and reducing the attention required, as long as not too much damage is taken. It is useful without but also in combination with [[Aggressiveness#Methods to enforce aggression|methods to enforce aggression]]. The ability generates 9% Adrenaline. 
+
+The ability hits the target for 75-85% [[ability damage]], and will also strike 2 nearby targets within a 5 square radius of the primary target. It can hit secondary targets beyond your normal [[attack range]], but cannot hit secondary targets you cannot see (straight line-of-sight required). The primary target will also be hit for an additional 15%-20% Ranged damage for each secondary target that cannot be found. 
+
+Ricochet is a multi-hit ability, so it has synergy with [[Searing Winds]] for increased damage and [[Imbue: Shadows]] for generating adrenaline, as well as special ammo that has on-hit effects, such as [[Hydrix bakriminel bolts (e)]] or [[Bik arrow]]s.
+
+It is similar to the [[Magic]] ability [[Chain]], although instead of causing additional hits on the primary target if secondary targets are not found, Chain causes the next ability to also be multi-target.
+
+The [[Caroming]] perk increases each hit of Ricochet by a flat +4% ability damage per rank.
+
+Reading a [[Greater Ricochet ability codex]] replaces Ricochet with [[Greater Ricochet]].
+
+==Mechanics==
+Any secondary shots that land on the primary target appear as '''separate''' hitsplats and appear 1 [[game tick]] later than the initial shot. The separate hitsplats ensure that these hits are not subjected to the [[damage cap]] that a larger, single hitsplat would be affected by. The section below indicates how the ability works with various flat damage increases.
+
+The table below lists the damage ranges of the '''combined''' hits without any other damage modifiers for the sake of simple comparison to other abilities. However, as stated above, because the hits are separate, the average damage from Ricochet is notably better than the abilities to which it is being compared.
+
+{| class="wikitable" style="text-align:center;"
+|+ Table of Ricochet damage ranges on primary target
+! Number of Ricochet arrows<br/>unable to find secondary targets
+! Average damage
+! with [[Caroming]] 4
+! with [[Searing Winds]]
+! with [[Caroming]] 4 and [[Searing Winds]]
+|-
+| 0 || {{#expr:80+0*17.5}}%  || {{#expr:80+0*17.5+1*16}}% || {{#expr:80+0*17.5+1*20}}% || {{#expr:80+0*17.5+1*36}}%
+|-
+| 1 || {{#expr:80+1*17.5}}%  || {{#expr:80+1*17.5+2*16}}% || {{#expr:80+1*17.5+2*20}}%  || {{#expr:80+1*17.5+2*36}}%
+|-
+| 2 || {{#expr:80+2*17.5}}%  || {{#expr:80+2*17.5+3*16}}% || {{#expr:80+2*17.5+3*20}}%  || {{#expr:80+2*17.5+3*36}}%
+|}
+
+
+==Monsters that use Ricochet==
+{{Ability-using monsters|cols=3}}
+
+==Gallery==
+<gallery>
+File:Ricochet (two-handed crossbow).gif|[[Two-handed crossbows|Two-handed crossbow]] animation
+File:Ricochet (bow).gif|[[Bows|Bow]] animation
+File:Ricochet (blowpipe).gif|[[Bone blowpipe]] and [[upgraded bone blowpipe]] animation
+File:Ricochet (throwing axe).gif|[[Throwing axes]] animation
+File:Ricochet (throwing knife).gif|[[Throwing knives]] animation
+File:Ricochet (dart).gif|[[Darts]] animation
+</gallery>
+
+==Transcript==
+{{Hastranscript}}
+
+==Graphical updates==
+{{GU|subject=icons
+|{{GUL|date=[[20 November]] [[2012]]|update=Evolution of Combat: Now Live!|img=Ricochet (2012).png|name=Ricochet}}
+|{{GUL|date=[[2 March]] [[2026]]|update=March's Month Ahead & Combat Style Modernisation|img=Ricochet.png|name=Ricochet}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Part 1 - Combat Style Modernisation|date=2 March 2026}}
+** Ranged level: 45 → 67
+** Adrenaline gain: 8% → 9%
+** Now includes the previous Greater Ricochet effect by default: the main target will receive additional hits for each secondary target that cannot be found.
+*** Initial hit average damage: 70% → 80%.
+*** Additional hits to the main target now deal 17.5% average damage each.
+
+* {{UL|type=update|update=Update:Combat Update & Thok's Smashing Buffs- This Week In RuneScape|date=4 March 2024}}
+** Damage range: 20-100% → 65-75%
+
+* {{UL|type=patch|update=Patch Notes (25 March 2019)|date=25 March 2019}}
+** Increased the effective range of the Ricochet ability against additional targets (previously it hit enemies within 4 squares of its attack, this is now 6) this change also affects the Caroming perk.
+
+* {{UL|type=update|update=Firemaking Week & PvM Revitalisation|date=25 March 2019)}}
+** The Ricochet ranged ability now targets secondary opponents at range 6, up from 4.
+
+* {{UL|type=update|update=Evolution of Combat: Now Live!|date=20 November 2012}}
+** Added to game.
+}}
+
+{{Ranged Abilities}}

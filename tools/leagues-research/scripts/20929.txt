@@ -1,0 +1,54 @@
+// script 20929  args int=0 str=0 callers=21075
+0000 getvar                       3152384 ; varp 12314
+0001 gosub                        20117
+0002 istore                       0
+0003 iload                        0
+0004 push                         -1
+0005 branch_eq                    1
+0006 branch                       2
+0007 push                         0
+0008 return                       0
+0009 gosub                        13048
+0010 push                         1
+0011 branch_eq                    1
+0012 branch                       2
+0013 push                         999
+0014 return                       0
+0015 iload                        0
+0016 push                         1335648
+0017 push                         0
+0018 db_getfield                  0
+0019 istore                       1
+0020 push                         0
+0021 istore                       2
+0022 push                         0
+0023 istore                       3
+0024 push                         1
+0025 gosub                        20928
+0026 istore                       4
+0027 iload                        2
+0028 iload                        4
+0029 op947_3f2                    1
+0030 branch                       17
+0031 getvarbit                    14947584 ; varbit 58389
+0032 push                         0
+0033 push                         0
+0034 iload                        1
+0035 iload                        2
+0036 op947_67c                    0
+0037 op947_454                    1
+0038 branch                       4
+0039 iload                        3
+0040 push                         1
+0041 add                          0
+0042 istore                       3
+0043 iload                        2
+0044 push                         1
+0045 add                          0
+0046 istore                       2
+0047 branch                       -21
+0048 iload                        3
+0049 return                       0
+0050 push                         0
+0051 return                       0
+SWITCHES []

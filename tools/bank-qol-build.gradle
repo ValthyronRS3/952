@@ -1,0 +1,4 @@
+// Keep validation output separate from other agents' normal game builds.
+allprojects {
+    buildDir = new File(projectDir, 'build-bank-qol')
+}

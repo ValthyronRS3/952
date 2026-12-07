@@ -1,0 +1,3 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.ItemDefinitions;import java.nio.file.Paths;import java.util.*;
+public final class HavocEquipmentProbe{public static void main(String[]args)throws Exception{Cache.initFlatReadOnly(Paths.get(args[0]));for(int id:new int[]{53375,53376,53377,53378,53379,53380,53381,53382,53383,53384,53385,53386,53434,53435,53436,53437}){ItemDefinitions d=Native950CacheItems.definition(id);System.out.println("ITEM "+id+" "+d.name+" slot="+d.equipSlot+" noted="+d.isNoted()+" lend="+d.lendTemplateId+" params="+(d.clientScriptData==null?null:new TreeMap<Integer,Object>(d.clientScriptData)));}System.exit(0);}}

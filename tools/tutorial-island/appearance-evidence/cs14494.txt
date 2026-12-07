@@ -1,0 +1,34 @@
+0000 0511 push         (0, 9498)
+0001 08ac              0
+0002 0592 istore       0
+0003 0511 push         (0, 0)
+0004 0592 istore       1
+0005 0511 push         (0, -1)
+0006 0592 istore       2
+0007 035e iload        2
+0008 0511 push         (0, 1)
+0009 001d add          0
+0010 0592 istore       2
+0011 035e iload        2
+0012 035e iload        0
+0013 03f2              1
+0014 0713 branch       14
+0015 0511 push         (0, 0)
+0016 0511 push         (0, 73)
+0017 0511 push         (0, 9498)
+0018 035e iload        2
+0019 067c              0
+0020 0895 gosub        14503
+0021 0511 push         (0, 0)
+0022 0412 branch_ne    1
+0023 0713 branch       4
+0024 035e iload        1
+0025 0511 push         (0, 1)
+0026 001d add          0
+0027 0592 istore       1
+0028 0713 branch       -22
+0029 035e iload        1
+0030 0495 return       0
+0031 0511 push         (0, 0)
+0032 0495 return       0
+SWITCHES []

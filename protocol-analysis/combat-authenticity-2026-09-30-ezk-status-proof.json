@@ -1,0 +1,66 @@
+{
+  "revision": 950,
+  "timer_struct": 51667,
+  "params": {
+    "2794": "Igneous Showdown",
+    "2795": "Weapon special ability is on cooldown.",
+    "4677": 52511,
+    "8109": 1,
+    "8114": 1,
+    "8115": 60,
+    "8112": 1
+  },
+  "timer_variable": 35679488,
+  "timer_varc": 8301,
+  "timer_cases": {
+    "4252": [
+      "035e iload        2",
+      "0195 setvar       35679488",
+      "0713 branch       211"
+    ],
+    "11073": [
+      "01ca getvar       35679488",
+      "0495 return       0",
+      "0713 branch       197"
+    ]
+  },
+  "rival_struct": 51672,
+  "rival_params": {
+    "2794": "Flamebound Rival",
+    "2802": 34998,
+    "8109": 0,
+    "8114": 1,
+    "8115": 80
+  },
+  "rival_cases": {
+    "152": [
+      "0511 push         (0, 0)",
+      "0030 getvarbit    14865408",
+      "0511 push         (0, 51672)",
+      "0592 istore       5",
+      "0592 istore       4",
+      "0592 istore       7",
+      "0713 branch       594"
+    ],
+    "156": [
+      "0511 push         (0, 1)",
+      "0030 getvarbit    14865152",
+      "0511 push         (0, 51672)",
+      "0592 istore       5",
+      "0592 istore       4",
+      "0592 istore       7",
+      "0713 branch       559"
+    ]
+  },
+  "colour_role": "local7=0 paints0xCC0000 red target debuff;1 paints0x5A9699 green target buff",
+  "pins": {
+    "22.1614.19": "04a9de4819774ab6ed4cff18e87cd87bb1adc1479c6fdefcae4a45ef2b20ec21",
+    "22.1614.24": "656c4bd00f9992f336bb5c9324c49a62903a476a41912ad3f6fee8089ac06852",
+    "2.69.58067": "d9d4b7f93dea454f98c3e13aabda67c8920fec66124d8b605c54cb7db15ceaa6",
+    "2.69.58068": "93b5581d26997a3c5c3553b99df00356ef30a011ecb53d75d76f434f4399a7ef",
+    "8.34998.0": "07fd4f2ba218079dcb3ea8f3b6d871fcc2ea4432be15afd0e6b7b487f5bd685c",
+    "12.4252.0": "6d402a6927460ab811115b4a221381a7c7e5e4fecb5eed46dac5439b8932d3a7",
+    "12.11073.0": "f86e0f32320fb5c35ba702f315d000a9ec65e27206be4d436005cea224a1f906",
+    "12.7962.0": "c538faae37297af41b122e6eb7e7adead0be4d17a8ff159fadf9ee86ef3a27e5"
+  }
+}

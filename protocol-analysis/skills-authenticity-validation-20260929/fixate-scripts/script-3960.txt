@@ -1,0 +1,15 @@
+SCRIPT 3960 SWITCHES []
+0 0511 push         (0, 55574530)
+1 025a sload        0
+2 025a sload        1
+3 025a sload        2
+4 025a sload        3
+5 025a sload        4
+6 035e iload        0
+7 035e iload        1
+8 035e iload        2
+9 035e iload        3
+10 035e iload        4
+11 0511 push         (0, 0)
+12 0895 gosub        3961
+13 0495 return       0

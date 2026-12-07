@@ -1,0 +1,123 @@
+{{Dialogue|npc}}
+{{Transcript NPC|Polletix|Sydekix}}
+
+==Any action before having been asked to farm herbs==
+* '''Player:''' Hello.
+* '''Polletix:''' Greetings, adventurer.
+* {{Tact|(If the player is not on a members world:)}}
+** {{Tact|end}}
+* Select an Option
+** Who are you?
+*** '''Player:''' Who are you?
+*** '''Polletix:''' I am Polletix, Guthixian druid of the Crux, and leader of these druids.
+*** Choose an option:
+**** What's going on here?
+***** '''Player:''' {{Anchor|what}}What's going on here?
+***** '''Polletix:''' I'm glad you asked!
+***** '''Polletix:''' A little while ago, while tending the Tree of Balance, we received word that this part of the Kharidian Desert had started healing.
+***** '''Polletix:''' Needless to say we were ecstatic, and travelled over straight away.
+***** Choose an option:
+****** What are you doing now?
+******* '''Player:''' {{Anchor|doing}}So what are you doing now?
+******* '''Polletix:''' Primarily, we're looking after the area. Life flourishes in the harshest places...but sometimes it needs a little hand.
+******* '''Polletix:''' I've sent a few druids out to try and investigate whether this healing effect has affected Gielinor elsewhere, but we just don't have the hands to maintain this area while investigating other lands.
+******* '''Player:''' Is there anything I can do to help?
+******* {{Tact|(If the player's Farming level is below 50:)}}
+******** '''Polletix:''' I'm not sure you have the skills we need for this task.
+******** You need level 50 Farming to help Polletix.
+******* '''Polletix:''' Now that you ask, we could use some extra help.
+******* '''Polletix:''' I hear you're a pretty experienced farmer.
+******* '''Player:''' What do you want me to do?
+******* '''Polletix:''' We need you to head out and farm herbs - as many as you can.
+******* '''Player:''' Herbs?
+******* '''Polletix:''' Herbs!
+******* '''Player:''' Herbs?
+******* '''Polletix:''' HERBS!
+******* '''Player:''' Why do you need me to farm herbs?
+******* '''Polletix:''' Herbs are peculiar plants requiring specific soil conditions to grow correctly.
+******* '''Polletix:''' If there's anything different with their environment, the plants will tell you.
+******* '''Player:''' Got it, plant herbs and look out for anything odd. Is there any kind of reward?
+******* '''Polletix:''' Guess I should've expected that.
+******* '''Polletix:''' Tell you what, as a reward for helping out I'll award you some Crux Eqal favour every time you harvest a herb patch. I'll give you extra favour if you planted multiple seeds at once.
+******* '''Player:''' Magic druid coins? Great!
+******* '''Polletix:''' Well actually, they're no-
+******* '''Player:''' What can I spend them on?
+******* '''Polletix:''' Well, Sydekix here would be happy to teach you some of our techniques in exchange for favour.
+******* '''Sydekix:''' I would?
+******* '''Polletix:''' Yes, you would.
+******* '''Polletix:''' Adventurer, it's essential we don't disrupt the natural balance of Gielinor. For that reason, I'll also request that you farm a specific herb each day. It'll help us check if different species of herb are being affected and I'll also give you some extra favour for the effort.
+******* '''Player:''' You don't really think that the global balance of Gielinor would be affected by me planting a few random {{Sic|&nbsp;}}herbs do you?
+******* '''Polletix:''' Not on its own. But with all the other adventurers that are pouring in here lately looking to help, maybe. So please check with me for which herb to farm each day.
+******* '''Player:''' Right - harvest herbs, anything weird, magic coins, learn from Sydekix, daily herb request. Anything else?
+******* '''Polletix:''' I think that's it! Thanks for your help, adventurer.
+****** What caused the desert to heal?
+******* '''Player:''' Do you know what has caused the desert to start healing?
+******* '''Polletix:''' We're not quite sure yet, or if the healing is even confined to this area.
+******* Choose an option:
+******** {{Tact|continue}}
+******* {{Tact|(After selecting one of the options:)}}
+******** {{Anchor|cause}}{{Tact|(Continues below with a blank prompt.)}}
+******* {{Tact|(Only if not selected before, and only after having completed Twilight of the Gods:)}}
+******** The Edicts.
+********** '''Player:''' Could the Edicts being reestablished have caused this?
+********** '''Polletix:''' Guthix's Edicts are outside of my field of knowledge, but if they did cause this we'd expect to see similar events happening across Gielinor. The elders seem to think that the Wilderness would be the most likely location to show signs of healing, if this was the case.
+********** {{Tact|continuea|cause}}
+******* {{Tact|(Only if not selected before, and only after having completed Twilight of the Gods:)}}
+******** The Gods.
+********* '''Player:''' Could the gods being banished have caused this?
+********* '''Polletix:''' Hmm, it's a good question. If it were the case, we'd expect the same to have occurred when Guthix initially banished the other gods, but we have no writings to suggest Gielinor spontaneously began to flourish. However, we don't truly know what the gods were capable of. It's possible that they were affecting the true balance of Gielinor. Hmm... I wonder... It's impossible to know what the gods were truly up to behind closed doors. Could the desert healing be part of some master plan, rather than a side effect of their banishment?
+********* '''Player:''' Do you think that's likely?
+********* '''Polletix:''' Impossible to know really, unless we find a different cause.
+********* {{Tact|continuea|cause}}
+******* {{Tact|(Only if not selected before:)}}
+******** Het's Oasis.
+********* '''Player:''' Do you think Het's Oasis could be affecting the surrounding land?
+********* '''Polletix:''' That's my best guess currently. However, if we find that the healing effect isn't localised then it probably rules this out.
+********* '''Polletix:''' Also, we're not certain if the waters of the oasis alone could heal this part of the desert.
+********* '''Player:''' What do you mean?
+********* '''Polletix:''' Well, from all the writings we can find, the Kharidian desert is essentially dead. The River Elid is large and as clean as water gets, yet even on its shores, life struggles to grow.
+******* {{Tact|(Only if not selected before:)}}
+******** The Tree of Balance.
+********* '''Player:''' Do you think the Tree of Balance could be affecting the area?
+********* '''Polletix:''' I don't think so. I think it's more likely that this area and the tree stem from the same root cause.
+********* '''Polletix:''' Some think the tree is the manifestation of Guthix's divine energy.
+********* '''Polletix:''' It could be possible that the energy released when Guthix died is setting and affecting the world.
+********* {{Tact|continuea|cause}}
+******* {{Tact|(Only with more than one option left:)}}
+******** What are you doing now?
+********* {{Tact|above|doing}}
+******* {{Tact|(With only one option left:)}}
+******** {{Tact|above|doing}}
+****** Bye!
+******* '''Player:''' Okay, bye!
+**** Bye!
+***** '''Player:''' Okay, bye!
+** {{Sic|Whats}} going on here?
+*** {{Tact|above|what}}
+** Bye!
+*** '''Player:''' Okay, bye!
+
+==Talk to after having been asked to farm herbs==
+* '''Player:''' Hello.
+* '''Polletix:''' Greetings adventurer.
+* Select an Option
+** {{Tact|(Only if not selected last:)}}
+*** How's it going?
+**** '''Player:''' How goes the desert?
+**** '''Polletix:''' Things are progressing nicely, adventurer.
+**** '''Polletix:''' We've still not found the source of the healing, but the area is flourishing nicely.
+**** {{Tact|previous}}
+** Can I see the daily herb?
+*** '''Player:''' {{Anchor|dailyHerb}}What herb would you like me to harvest today?
+*** '''Polletix:''' To help maintain balance, today I'd like you to plant and harvest: [Herb seed name].
+** {{Tact|(Only if not asked "How's it going?" last:)}}
+*** How do I get more Crux Eqal favour?
+**** '''Player:''' How do I get Crux Eqal favour? I've forgotten.
+**** '''Polletix:''' No problem. You'll be award some favour whenever you harvest a herb patch. You'll get extra for having multiple seeds planted in a patch.
+**** '''Polletix:''' You'll also gain bonus favour if the herbs you harvest match my daily request.
+**** '''Player:''' Okay, thanks!
+** Bye.
+*** '''Player:''' Okay, bye!
+
+==Daily herb after having been asked to farm herbs==
+* {{Tact|above|dailyHerb}}

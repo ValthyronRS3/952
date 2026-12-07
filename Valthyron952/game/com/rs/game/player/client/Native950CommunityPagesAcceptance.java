@@ -1,0 +1,26 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;
+import com.rs.network.protocol.modern950.Native950Protocol.ServerPacket;
+import io.netty.buffer.ByteBuf;
+import io.netty.util.ReferenceCountUtil;
+import java.nio.file.Paths;
+import java.nio.charset.StandardCharsets;
+import java.util.*;
+import java.util.concurrent.TimeUnit;
+/** Real encrypted navigation and outgoing empty-state frames; no retail network or saved accounts. */
+public final class Native950CommunityPagesAcceptance {
+ private static int checks,clicks,frames;private static final Map<Integer,Boolean> hidden=new HashMap<>();private static final Map<Integer,String> texts=new HashMap<>();
+ public static void main(String[] args)throws Exception{System.setProperty(Native950World.SPAWNS_PROPERTY,"false");System.setProperty(Native950World.LEGACY_SPAWNS_PROPERTY,"false");Cache.initFlatReadOnly(Paths.get(args[0]));Native950World.getInstance().execute(()->{run();return null;}).get(120,TimeUnit.SECONDS);System.out.println("PASS Community empty pages: "+checks+" checks, "+clicks+" encrypted operations, "+frames+" decoded frames");}
+ private static void run(){try(Native950ProductionUiAcceptance.Fixture f=new Native950ProductionUiAcceptance.Fixture()){
+  Native950CommunityPages.verify();f.drain();click(f,1431,0,4);click(f,1477,715,3);clear();Native950CommunityPages.opened(f.player,4,1);drain(f);
+  check(parent(f,1029)==((1448<<16)|3),"Vote uses real native navigation mount");check(hide(1029,101)&&!hide(1029,99),"Vote replaces spinner with authored message pane");check(hide(1029,8)&&hide(1029,107),"retail sample polls and Subscribe are hidden");check(texts.get(hash(1029,102)).equals("No local polls are currently available."),"Poll empty state is explicit");
+  click(f,1477,715,23);clear();Native950CommunityPages.opened(f.player,4,6);drain(f);check(parent(f,1029)==-1&&parent(f,1784)==((1448<<16)|3)&&parent(f,1802)==((1448<<16)|5),"Event transition replaces Vote");check(hide(1802,0)&&!hide(1784,6),"dated retail event details hidden; native no-event pane visible");check(texts.get(hash(1784,1)).equals("No local seasonal events are currently active."),"Event empty state is explicit");
+  click(f,1431,0,3);click(f,1477,715,11);clear();Native950CommunityPages.opened(f.player,3,3);drain(f);check(parent(f,1784)==-1&&parent(f,1802)==-1&&parent(f,1343)==((1448<<16)|3),"Challenges transition releases both Event faces");check(hide(1343,6)&&hide(1343,27)&&hide(1343,43)&&hide(1343,56)&&!hide(1343,80),"basic challenge and claim placeholders hidden");check(texts.get(hash(1343,42)).contains("not available"),"Challenge empty state does not claim completion or rewards");
+  click(f,1477,718,1);check(parent(f,1343)==-1&&parent(f,1448)==-1,"native shell Close releases Challenges and management mount");clear();int before=frames;Native950CommunityPages.opened(f.player,3,3);Native950CommunityPages.opened(f.player,4,1);Native950CommunityPages.opened(f.player,4,6);drain(f);check(frames==before,"stale/unmounted empty-page refresh sends nothing");
+  click(f,1431,0,4);click(f,1477,715,11);check(parent(f,1440)==((1448<<16)|3),"Social still opens through normal native navigation");clear();before=frames;Native950CommunityPages.opened(f.player,4,3);drain(f);check(frames==before,"helper leaves real Social functionality untouched");
+ }}
+ private static int hash(int face,int child){return face<<16|child;}private static int parent(Native950ProductionUiAcceptance.Fixture f,int face){return f.player.getInterfaceManager().getInterfaceParentId(face);}private static boolean hide(int face,int child){Boolean v=hidden.get(hash(face,child));check(v!=null,"authored child received hide state "+face+":"+child);return v;}
+ private static void clear(){hidden.clear();texts.clear();}private static void click(Native950ProductionUiAcceptance.Fixture f,int face,int child,int slot){f.nativeButton(face,child,slot,-1);drain(f);clicks++;}
+ private static void drain(Native950ProductionUiAcceptance.Fixture f){f.channel.flush();f.channel.runPendingTasks();Object raw;while((raw=f.channel.readOutbound())!=null)try{ByteBuf b=(ByteBuf)raw;while(b.isReadable()){int opcode=(b.readUnsignedByte()-f.cipher.getAsInt())&255;if(opcode>=128)opcode=((opcode-128)<<8)|((b.readUnsignedByte()-f.cipher.getAsInt())&255);ServerPacket kind=null;for(ServerPacket candidate:ServerPacket.values())if(candidate.opcode()==opcode)kind=candidate;if(kind==null)throw new AssertionError("Unknown opcode "+opcode);int n=kind.size();if(n==-1)n=b.readUnsignedByte();else if(n==-2)n=b.readUnsignedShort();if(n<0||n>b.readableBytes())throw new AssertionError("Truncated frame");int end=b.readerIndex()+n;if(kind==ServerPacket.IF_SETHIDE){int a=b.readUnsignedByte(),c=b.readUnsignedByte(),d=b.readUnsignedByte(),e=b.readUnsignedByte();hidden.put((d<<24)|(e<<16)|(a<<8)|c,b.readUnsignedByte()!=0);}else if(kind==ServerPacket.IF_SETTEXT){int key=b.readInt();byte[] text=new byte[n-5];b.readBytes(text);if(b.readUnsignedByte()!=0)throw new AssertionError("Unterminated UI text");texts.put(key,new String(text,StandardCharsets.ISO_8859_1));}b.readerIndex(end);f.output.add(kind);frames++;}}finally{ReferenceCountUtil.release(raw);}f.channel.checkException();}
+ private static void check(boolean condition,String why){checks++;if(!condition)throw new AssertionError(why);}
+}

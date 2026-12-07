@@ -1,0 +1,101 @@
+{{Infobox Spell
+|name = Fixate
+|image = [[File:Fixate icon.png]]
+|release = [[4 May]] [[2020]]
+|update = Game Update: Double XP LIVE (Friday 8th May) and Ninja Strike 4
+|members = Yes
+|level = 0
+|rune = None
+|spellbook = All
+|type = Skilling
+|exp = 0
+|cooldown = 0
+|description = Fixate on an artefact from the targeted excavation to guarantee it on your next discovery.
+|anim = Fixate.gif
+|animresize = 120
+|sfx = Fixate.ogg
+|id = 43909
+}}
+{{Reset|soft}}
+'''Fixate''' is an [[Archaeology]] spell found under skilling spells on all the [[spellbook]]s. The ability will only appear on the interface if a [[Fixate charge token]] has been redeemed, or if the full [[master archaeologist's outfit]] is worn (which requires having earned the [[Qualification - Guildmaster|guildmaster qualification]] and, by extension, level 99 Archaeology).
+
+Fixate can be activated on any [[excavation hotspot]] (regardless of level requirement) to guarantee the discovery of a chosen [[artefact]] the next time the player completely fills their progress bar. After choosing the artefact, the spell can be hovered over to show the currently fixated artefact. The fixation persists even after logging out and back in, and even after an artefact is excavated from a different excavation.
+
+The spell can only be cast if the player has the energy for it, which is shown in the spell's tooltip. Energy gained from Fixate charge tokens is capped at a maximum of 50 stored charges. If the player owns the master archaeologist's outfit, the energy is topped up to three upon each daily reset, applied upon logging in (these 3 free daily charges from the outfit are considered separate from charges earned from Fixate charge tokens); the 3 free daily charges will always be used up first, and recharged the next daily reset.
+
+Fixate's effect can be cleared by right-clicking the ability's icon; however, this does not refund the charge.
+
+Fixate cannot be cast on [[material caches]].
+
+==Long-term use==
+The daily charges can be used to bias excavation towards one artefact over another over time, for example prioritising [['Da Boss Man' sculpture (damaged)]] instead of [[Horogothgar cooking pot (damaged)]] when completing [[Red Rum Relics III]].
+
+Artefacts obtained while using Fixate remain affected by [[bad luck mitigation]]. When all three charges are used consecutively at the start of a session, the following excavation roll becomes strongly weighted away from the prioritised artefact (approximately 8% at a two-artefact hotspot).
+
+Because bad luck mitigation persists between sessions, distributing charges across consecutive sessions forms a single six-roll streak. The penalty roll therefore occurs during normal excavation rather than immediately after the daily charges, resulting in a higher long-term proportion of the prioritised artefact.
+
+The advantage is greatest during short sessions and gradually decreases as excavation duration increases, though it remains beneficial for all practical excavation lengths.
+
+===Results===
+The following tables compare using all daily charges at the start of each session with distributing charges across consecutive sessions.
+
+Values are based on a simulated excavation rate of 9 artefacts per hour under constant excavation conditions at level 120 Archaeology while wearing the master archaeologist's outfit.
+
+Distributing charges across sessions yields a higher proportion of the prioritised artefact in all tested scenarios. The improvement is most noticeable during short sessions and diminishes as excavation time increases.
+
+====2 Artefact excavation hotspot====
+{| class="wikitable"
+! !! colspan="3" | Fixate at start  !! colspan="3" | Alternate start/end  
+|-
+!  Hours/day !! Ratio !! Boost !! Percent priority !! Ratio !! Boost !! Percent priority 
+|-
+| 1 || 1.72 || 72.05% || 63.24% || 1.84 || 7.02% || 64.80% 
+|-
+| 2 || 1.30 || 30.46% || 56.61% || 1.35 || 3.34% || 57.41% 
+|-
+| 3 || 1.19 || 19.37% || 54.41% || 1.22 || 2.15% || 54.94% 
+|-
+| 4 || 1.14 || 14.22% || 53.31% || 1.16 || 1.60% || 53.70% 
+|-
+| 5 || 1.11 || 11.17% || 52.65% || 1.13 || 1.28% || 52.96%
+|}
+
+====3 Artefact excavation hotspot====
+{| class="wikitable"
+! !! colspan="3" | Fixate at start  !! colspan="3" | Alternate start/end  
+|-
+!  Hours/day !! Ratio !! Boost !! Percent priority !! Ratio !! Boost !! Percent priority 
+|-
+| 1 || 1.12 || 125.09% || 52.92% || 1.18 || 4.83% || 54.09% 
+|-
+| 2 || 0.76 || 51.58% || 43.12% || 0.78 || 2.48% || 43.72% 
+|-
+| 3 || 0.66 || 32.55% || 39.86% || 0.67 || 1.71% || 40.27% 
+|-
+| 4 || 0.62 || 23.81% || 38.23% || 0.63 || 1.32% || 38.54% 
+|-
+| 5 || 0.59 || 18.73% || 37.25% || 0.60 || 0.98% || 37.48%
+|}
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=hidden|update=This Week In RuneScape: Scattershot Ninja Strike|date=17 January 2022}}
+** Updated the icon for the Fixate.
+
+* {{UL|type=update|update=This Week In RuneScape - 19/10/20|date=19 October 2020}}
+** [[Fixate charge token]] added to game, allowing the Fixate ability to gain charges. Obtainable from the Treasure Hunter promotion [[Digsite Delve]].
+
+* {{UL|type=patch|update=Game Update: Double XP LIVE (Friday 8th May) and Ninja Strike 4|date=4 May 2020}}
+** Added to game.
+*** The Master Archaeologist's outfit will now grant access to the 'Fixate' ability. You can activate this from the skilling section of the magic spell book.
+*** Fixate can be activated on Archaeology excavations to guarantee the type of artefact that will be gathered from that spot.
+*** Fixate can be activated 3 times per day.
+}}
+
+==Trivia==
+* Fixate, together with [[Analyse]] and [[Disassemble]], are the only spells whose left-click option is 'Activate' and the only skilling spells to appear in all [[spellbook]]s.
+
+{{Archaeology}}

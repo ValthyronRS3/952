@@ -1,0 +1,37 @@
+01ca getvar       3465472
+0895 gosub        2916
+00ab              17
+0030 getvarbit    4214528
+0511 push         (0, 0)
+00ab              14
+0030 getvarbit    11613184
+0511 push         (0, 0)
+00ab              11
+0030 getvarbit    11970048
+0511 push         (0, 0)
+00ab              8
+0511 push         (0, 0)
+0895 gosub        16843
+0511 push         (0, 0)
+00ab              4
+0030 getvarbit    14916096
+0511 push         (0, 0)
+00ab              1
+0713 branch       4
+0511 push         (0, 14898)
+0511 push         (0, 0)
+0895 gosub        10624
+0713 branch       11
+0895 gosub        2915
+0895 gosub        2916
+03f2              1
+0713 branch       4
+0511 push         (0, 14898)
+0511 push         (0, 1)
+0895 gosub        10624
+0713 branch       3
+0511 push         (0, 14898)
+0511 push         (0, 0)
+0895 gosub        10624
+0495 return       0
+FOOTER 00000024000000000000000000000000000001

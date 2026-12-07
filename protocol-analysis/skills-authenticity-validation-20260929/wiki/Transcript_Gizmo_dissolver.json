@@ -1,0 +1,12 @@
+{
+  "source": "https://runescape.wiki/w/Transcript%3AGizmo_dissolver",
+  "fetchedAt": "2026-09-30T14:28:15.125Z",
+  "parse": {
+    "title": "Transcript:Gizmo dissolver",
+    "pageid": 1109644,
+    "revid": 37037133,
+    "wikitext": {
+      "*": "{{Dialogue|item}}\n\n==Dissolving a gizmo==\n* {{Tcond|If there are two gizmo installed:}}\n** {{Tact|'Select gizmo' interface opens.}}\n** {{Tbox|[Augmented item name]<br>Select a gizmo to remove.<br>[Gizmo 1] [Gizmo 2]}}\n** {{Tcond|Selected a gizmo:}}\n*** {{Tact|continue}}\n* {{Tact|'Dissolve gizmo' interface opens.}}\n* {{Tbox|You are about to dissolve a gizmo from this item with the following perks: [perk 1], [perk 2].<br><br>This cannot be undone, and you will destroy the gizmo entirely.<br><br>Do yo wish to continue?}}\n** {{Topt|Cancel}}\n*** {{Tact|end}}\n** {{Topt|OK}}\n*** {{Tact|removes=gizmo dissolver}}\n*** {{RSFont|You dissolve a gizmo from your item.}}"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+0000 0511 push         (0, -1)
+0001 0592 istore       3
+0002 0511 push         (0, 0)
+0003 0592 istore       4
+0004 0511 push         (0, 0)
+0005 0592 istore       5
+0006 035e iload        0
+0007 051a switch       0
+0008 0511 push         (2, '')
+0009 0495 return       0
+0010 0713 branch       58
+0011 0511 push         (0, 0)
+0012 0511 push         (0, 73)
+0013 0511 push         (0, 6452)
+0014 035e iload        1
+0015 067c              0
+0016 0592 istore       3
+0017 035e iload        3
+0018 0511 push         (0, -1)
+0019 0412 branch_ne    1
+0020 0713 branch       46
+0021 035e iload        3
+0022 0511 push         (0, 1268)
+0023 0540              0
+0024 0895 gosub        9132
+0025 0592 istore       5
+0026 0592 istore       4
+0027 035e iload        4
+0028 051a switch       1
+0029 0713 branch       36
+0030 0511 push         (2, 'Ready')
+0031 0495 return       0
+0032 0713 branch       33
+0033 0511 push         (2, 'Refreshing in ')
+0034 035e iload        5
+0035 0511 push         (0, 1)
+0036 0895 gosub        9171
+0037 0267              2
+0038 0495 return       0
+0039 0713 branch       26
+0040 0511 push         (2, 'Available in ')
+0041 035e iload        5
+0042 0511 push         (0, 1)
+0043 0895 gosub        9171
+0044 0267              2
+0045 0495 return       0
+0046 0713 branch       19
+0047 0511 push         (2, 'Resets in ')
+0048 035e iload        5
+0049 0511 push         (0, 1)
+0050 0895 gosub        9171
+0051 0267              2
+0052 0495 return       0
+0053 0713 branch       12
+0054 0511 push         (2, '--:--')
+0055 0495 return       0
+0056 0713 branch       9
+0057 0511 push         (2, 'Ends in ')
+0058 035e iload        5
+0059 0511 push         (0, 1)
+0060 0895 gosub        9171
+0061 0267              2
+0062 0495 return       0
+0063 0713 branch       2
+0064 0511 push         (2, 'Locked')
+0065 0495 return       0
+0066 0713 branch       2
+0067 0511 push         (2, '')
+0068 0495 return       0
+0069 0511 push         (2, '')
+0070 0495 return       0
+SWITCHES [{6: 3}, {0: 1, 1: 4, 2: 11, 5: 11, 3: 18, 7: 18, 6: 25, 4: 28, -1: 35}]

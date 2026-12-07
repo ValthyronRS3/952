@@ -1,0 +1,29 @@
+SWITCHES [{0: 1, 1: 4, 2: 7, 3: 10, 4: 13, 5: 16, 6: 19, 7: 22}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       23
+3 0511 push         (0, 83755048)
+4 0495 return       0
+5 0713 branch       20
+6 0511 push         (0, 83755050)
+7 0495 return       0
+8 0713 branch       17
+9 0511 push         (0, 83755052)
+10 0495 return       0
+11 0713 branch       14
+12 0511 push         (0, 83755054)
+13 0495 return       0
+14 0713 branch       11
+15 0511 push         (0, 83755056)
+16 0495 return       0
+17 0713 branch       8
+18 0511 push         (0, 83755058)
+19 0495 return       0
+20 0713 branch       5
+21 0511 push         (0, 83755060)
+22 0495 return       0
+23 0713 branch       2
+24 0511 push         (0, 83755062)
+25 0495 return       0
+26 0511 push         (0, -1)
+27 0495 return       0

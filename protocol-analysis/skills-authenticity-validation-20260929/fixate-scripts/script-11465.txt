@@ -1,0 +1,228 @@
+SCRIPT 11465 SWITCHES [{-4: 1, -6: 8, -3: 15, -5: 22, -2: 40, -7: 47}]
+0 01ca getvar       34790144
+1 0511 push         (0, -1)
+2 0412 branch_ne    1
+3 0713 branch       5
+4 01ca getvar       34790400
+5 0511 push         (0, -1)
+6 0412 branch_ne    1
+7 0713 branch       1
+8 0495 return       0
+9 035e iload        2
+10 0511 push         (0, -1)
+11 0647 branch_eq    1
+12 0713 branch       1
+13 0495 return       0
+14 035e iload        3
+15 0895 gosub        11472
+16 0447              0
+17 0511 push         (0, 676)
+18 0592 istore       6
+19 0030 getvarbit    13415936
+20 0511 push         (0, 2)
+21 0647 branch_eq    1
+22 0713 branch       2
+23 0511 push         (0, 930)
+24 0592 istore       6
+25 035e iload        2
+26 035e iload        6
+27 035e iload        3
+28 0895 gosub        12094
+29 04d0              0
+30 0895 gosub        17138
+31 051a switch       0
+32 0713 branch       48
+33 035e iload        0
+34 035e iload        1
+35 035e iload        2
+36 0511 push         (2, '<col=00FF00>Always free to protect, unless in a dangerous situation!')
+37 0895 gosub        11600
+38 0495 return       0
+39 0713 branch       76
+40 035e iload        0
+41 035e iload        1
+42 035e iload        2
+43 0511 push         (2, '<col=00FF00>Always free to protect!')
+44 0895 gosub        11600
+45 0495 return       0
+46 0713 branch       69
+47 035e iload        0
+48 035e iload        1
+49 035e iload        2
+50 0511 push         (2, "<col=FF0000>This is a members-only item. As you died on a members' world you must be on a members' world to save this item.")
+51 0895 gosub        11600
+52 0495 return       0
+53 0713 branch       62
+54 0030 getvarbit    7198208
+55 0511 push         (0, 2)
+56 0647 branch_eq    1
+57 0713 branch       7
+58 035e iload        0
+59 035e iload        1
+60 035e iload        2
+61 0511 push         (2, '<col=00FF00>This is a members-only item. If you died on a free world, it would be free to reclaim.')
+62 0895 gosub        11600
+63 0495 return       0
+64 0713 branch       6
+65 035e iload        0
+66 035e iload        1
+67 035e iload        2
+68 0511 push         (2, '<col=00FF00>This is a members-only item. As you died on a free world, it is free to reclaim.')
+69 0895 gosub        11600
+70 0495 return       0
+71 0713 branch       44
+72 035e iload        0
+73 035e iload        1
+74 035e iload        2
+75 0511 push         (2, '<col=FF0000>This item is always lost on death.')
+76 0895 gosub        11600
+77 0495 return       0
+78 0713 branch       37
+79 0495 return       0
+80 0713 branch       35
+81 035e iload        3
+82 0511 push         (0, 47)
+83 0454              1
+84 0713 branch       31
+85 0030 getvarbit    13415936
+86 0511 push         (0, 2)
+87 0412 branch_ne    1
+88 0713 branch       27
+89 035e iload        4
+90 0511 push         (0, -1)
+91 0412 branch_ne    1
+92 0713 branch       17
+93 035e iload        3
+94 0511 push         (0, 47)
+95 0647 branch_eq    1
+96 0713 branch       13
+97 035e iload        0
+98 035e iload        1
+99 035e iload        2
+100 0511 push         (2, '<col=FF0000>In dangerous PvP, individual items are protected, so you will lose some of this item stack.')
+101 0895 gosub        11600
+102 035e iload        4
+103 0895 gosub        11472
+104 0447              0
+105 035e iload        2
+106 035e iload        6
+107 035e iload        4
+108 0895 gosub        12094
+109 0713 branch       6
+110 035e iload        0
+111 035e iload        1
+112 035e iload        2
+113 0511 push         (2, '<col=FF0000>Your beast of burden is carrying this item. It will be lost on death.')
+114 0895 gosub        11600
+115 0495 return       0
+116 035e iload        6
+117 035e iload        3
+118 0325              0
+119 0592 istore       7
+120 035e iload        0
+121 035e iload        1
+122 0109              0
+123 0511 push         (0, 1)
+124 0647 branch_eq    1
+125 0713 branch       2
+126 053d              0
+127 0592 istore       7
+128 035e iload        2
+129 04d0              0
+130 035e iload        7
+131 0511 push         (0, 1)
+132 0895 gosub        11466
+133 0447              1
+134 0511 push         (1, 0)
+135 0447              2
+136 0511 push         (0, 0)
+137 0592 istore       8
+138 0511 push         (1, 0)
+139 0447              3
+140 0511 push         (2, '<col=00FF00>Item value: ')
+141 04d0              0
+142 0511 push         (0, 1)
+143 0737              0
+144 0267              2
+145 0717 sstore       0
+146 04d0              1
+147 04d0              0
+148 018b              1
+149 0713 branch       9
+150 025a sload        0
+151 0511 push         (2, '<col=00FF00> (')
+152 04d0              1
+153 0511 push         (0, 1)
+154 0737              0
+155 0511 push         (2, ')')
+156 0267              3
+157 0129              0
+158 0717 sstore       0
+159 0030 getvarbit    13415936
+160 0511 push         (0, 2)
+161 0647 branch_eq    1
+162 0713 branch       17
+163 035e iload        2
+164 04d0              0
+165 035e iload        7
+166 0511 push         (0, 7)
+167 0895 gosub        11467
+168 0447              3
+169 0592 istore       8
+170 0447              2
+171 025a sload        0
+172 0511 push         (2, '<br><col=00FF00>Overflow reclaim cost: ')
+173 04d0              2
+174 0511 push         (0, 1)
+175 0737              0
+176 0267              2
+177 0129              0
+178 0717 sstore       0
+179 0713 branch       41
+180 035e iload        5
+181 0511 push         (0, 0)
+182 0647 branch_eq    1
+183 0713 branch       37
+184 035e iload        2
+185 04d0              0
+186 035e iload        7
+187 0511 push         (0, 2)
+188 0895 gosub        11467
+189 0447              3
+190 0592 istore       8
+191 0447              2
+192 025a sload        0
+193 0511 push         (2, '<br><col=00FF00>Cost to save: ')
+194 04d0              2
+195 0511 push         (0, 1)
+196 0737              0
+197 0267              2
+198 0129              0
+199 0717 sstore       0
+200 035e iload        3
+201 0030 getvarbit    7197184
+202 03f2              1
+203 0713 branch       5
+204 025a sload        0
+205 0511 push         (2, ' (Protected for free)')
+206 0129              0
+207 0717 sstore       0
+208 0713 branch       12
+209 035e iload        8
+210 0511 push         (0, 1)
+211 0647 branch_eq    1
+212 0713 branch       8
+213 025a sload        0
+214 0511 push         (2, "<br><col=00FF00>Death's Deal saves: ")
+215 04d0              3
+216 0511 push         (0, 1)
+217 0737              0
+218 0267              2
+219 0129              0
+220 0717 sstore       0
+221 035e iload        0
+222 035e iload        1
+223 035e iload        2
+224 025a sload        0
+225 0895 gosub        11600
+226 0495 return       0

@@ -1,0 +1,27 @@
+SCRIPT 12147 SWITCHES []
+0 035e iload        0
+1 0166              0
+2 0511 push         (0, 5)
+3 0730              0
+4 0592 istore       2
+5 035e iload        2
+6 035e iload        1
+7 073d              1
+8 0713 branch       9
+9 035e iload        1
+10 0592 istore       2
+11 0511 push         (0, -1)
+12 0511 push         (2, '')
+13 035e iload        0
+14 056b              0
+15 0511 push         (0, 0)
+16 0511 push         (0, 111935509)
+17 00e4              0
+18 035e iload        0
+19 00d0              0
+20 035e iload        2
+21 0511 push         (0, 0)
+22 0511 push         (0, 0)
+23 035e iload        0
+24 07c5              0
+25 0495 return       0

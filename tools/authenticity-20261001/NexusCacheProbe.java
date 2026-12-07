@@ -1,0 +1,3 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.ItemDefinitions;import java.nio.file.Paths;import java.util.*;
+public class NexusCacheProbe {public static void main(String[] args)throws Exception {Cache.initFlatReadOnly(Paths.get(args[0]));for(int id:new int[]{56141,56142,56143,59360,55630,55632,55634,55636,55638,55603,2355,1607}){ItemDefinitions d=ItemDefinitions.getItemDefinitions(id);System.out.println(id+"\t"+d.getName()+"\t"+Arrays.toString(d.inventoryOptions)+"\t"+Arrays.toString(d.getEquipmentOptions())+"\t"+d.clientScriptData);}System.exit(0);}}

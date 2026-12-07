@@ -1,0 +1,98 @@
+{{Otheruses|the spell|the Archaeology artefact|'Exsanguinate' spell scroll}}
+{{Infobox Spell
+|image = [[File:Exsanguinate icon.png]]
+|release = [[21 June]] [[2021]]
+|update = This Week In RuneScape: The City of Senntisten
+|name = Exsanguinate
+|members = Yes
+|level = 96
+|rune1 = Fire rune
+|rune1qty = 2
+|rune2 = Blood rune
+|spellbook = Ancient
+|type = Combat
+|autocast = Yes
+|element = Fire
+|damage = 921.6
+|damage_scale = 100
+|exp = 0
+|cooldown = 4
+|description = An extremely powerful fire spell. On ability cast, gain a stack of Blood Tithe (max 12) for 20s. <br>- Each stack of Blood Tithe increases basic ability base damage by 1%<br>Damage scales up to level 100.
+|unlock = Unlocked by completing the quest 'City of Senntisten'.
+|sort = 940
+|anim = Exsanguinate.gif
+|animresize = 230
+|sfx = Exsanguinate.ogg
+|id = 44947
+}}
+'''Exsanguinate''' is a [[Combat spells|combat spell]] in the [[Ancient Magicks]] that requires a level 96 [[Magic]] to cast. It counts as a [[fire spell]] for weaknesses. The base damage of this spell is 921 and scales up to 960 at level 100.
+
+When used with a [[Abilities#Magic|Magic ability]], it adds a stack of the [[Blood Tithe (status)|Blood Tithe]] effect to the caster, even if it misses. Every stack the player accumulates increases the base damage of magic basic abilities by 1%, capping at 12 for a 12% increase.
+
+If no ability is used with Exsanguinate within 20 seconds, all stacks of Blood Tithe will be lost.
+
+Despite being themed as a [[Blood spells|blood spell]], using Exsanguinate will not enrage [[Commander Zilyana]] nor heal the caster 5% of damage done.
+
+The quest [[City of Senntisten]] must be completed to unlock this spell.
+
+==Effect details==
+===Gaining stacks===
+* Exsanguinate must be set as the active spell to be effective
+* Stacks will expire after {{ticks|34}} without using an ability with the Exsanguinate spell
+** Using an ability with Exsanguinate will refresh the timer, even at 12 stacks
+** Switching spells or combat styles will not clear stacks
+* The [[Magic (ability)|Magic basic attack]] generates stacks
+* Channelled abilities ([[Asphyxiate]], [[Smoke Tendrils]], [[Concentrated Blast]]) can apply multiple stacks
+* Multi-hit abilities (e.g. [[Wild Magic]]), will only apply one stack
+* Damage over time abilities (e.g. [[Combust]], [[Corruption Blast]]) will only apply one stack
+* Multi-target abilities (e.g. [[Chain]], [[Dragon Breath]], [[Tsunami]]) will only apply one stack even if they hit multiple targets
+* Secondary targets hit by an ability following [[Chain]]/[[Greater Chain]] will not provide any additional stacks
+* Time strikes from the [[Fractured Staff of Armadyl]]'s special attack, Instability, do not generate stacks
+
+===Damage bonus===
+* The damage bonus applies only to basic magic abilities, including the [[magic (ability)|basic attack]]. It does not apply to enhanced abilities, ultimate abilities, or non-magic abilities (including any [[Weapon Special Attack]]).
+* The stack is generated before the damage is calculated, benefiting the ability that generated it.
+* The damage bonus is applied multiplicatively with bonuses like [[Sunshine]].
+* The damage bonus still applies if the active spell is changed, although this will cause the buff to expire after 20 seconds since no new stacks are being generated.
+* The bonus does not apply to time strikes from the [[Fractured Staff of Armadyl]]'s special attack, Instability.
+* The bonus applies to damage-over-time hits ([[Combust]]).
+
+==Cost==
+{{Spell cost table
+|Rune1 = Fire
+|Rune1num = 2
+|Rune2 = Blood
+|Rune2num = 1
+}}
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Part 2 - Combat Style Modernisation|date=2 March 2026}}
+** Damage bonus now applies to basic ability base damage. This means this now applies to [[Combust]].
+** [[Wrack]], and by extension [[Wrack and Ruin]] and [[Ruin]], have been removed.
+
+* {{UL|type=hidden|update=Weapon Improvements & Necromancy Soundtrack  - This Week In RuneScape|date=27 May 2025}}
+** Exsanguinate now correctly scales from T96 to T100 damage (was T99).
+
+* {{UL|type=patch|update=January Patch Week - This Week In RuneScape|date=20 January 2025}}
+** Fixed an issue where the [[greater runic staff]] could not be charged with the Exsanguinate spell and would instead be charged with the Incite Fear spell.
+
+* {{UL|type=ninja|update=This Week In RuneScape: Ninja Strike 23|date=28 June 2021}}
+** Balancing pass to reduce Exsanguinate Rune Costs
+*** 5 Fire Rune cost reduced to 2
+*** 3 Blood Runes cost reduced to 1
+*** Death Rune cost removed (was 1)
+
+* {{UL|type=update|update=This Week In RuneScape: The City of Senntisten|date=21 June 2021}}
+** Added to game.
+}}
+
+{{Ancient Magicks}}
+{{Combat spells}}
+{{City of Senntisten}}
+[[Category:Senntisten spells]]
+
+[[pt:Dessangrar]]

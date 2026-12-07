@@ -1,0 +1,50 @@
+# Fourth-pass Prayer altar table. Every id, option list and size is read back from the 950 cache by
+# tools/prayer/PrayerFourthPassProbe.java and pinned in prayer-fourthpass-950.properties; the
+# placements quoted in the name column come from the paired scene (reports/prayer-audit-cache-evidence.md).
+# altar rows:  altar  id  prayOpt  offerOpt  sizeX  sizeY  offerPercent  flatPoints  pointPercent  wildTier  summoning  name
+# parent rows: parent id  child  varbit  name      (multi-loc scene parent -> the child the client draws)
+altar	409	1	2	2	1	150	0	100	0	0	Altar (Varrock palace, Ardougne monastery, Seers' Village, Falador castle child)
+altar	2640	1	2	2	1	150	20	100	0	0	Altar (Edgeville Monastery)
+altar	24343	1	2	2	1	150	0	100	0	0	Altar (Varrock church)
+altar	19145	1	2	2	1	150	0	100	0	0	Altar (Camelot castle)
+altar	34616	1	2	2	1	150	0	100	0	0	Altar (West and East Ardougne churches)
+altar	39842	1	2	2	1	150	0	100	0	0	Altar (Port Sarim church)
+altar	86344	1	2	2	1	150	0	100	0	0	Altar (Heroes' Guild)
+altar	66822	1	2	3	1	150	0	100	0	0	Altar (Burthorpe chapel)
+altar	63207	1	2	1	2	150	0	100	0	0	Altar (Citharede Abbey)
+altar	18254	1	2	1	3	150	0	100	0	0	Altar (Witchaven church)
+altar	102033	1	2	2	1	150	0	100	0	0	Altar (Paterdomus)
+altar	107738	1	2	3	1	150	0	100	0	0	Altar (Menaphos worker district)
+altar	20377	1	2	3	1	150	0	100	0	0	Altar (Sophanem)
+altar	94047	1	2	3	1	150	0	100	0	0	Altar (Hefin cathedral)
+altar	93069	1	2	3	1	150	0	100	0	0	Altar (Iorwerth clan)
+altar	8749	1	2	2	1	150	0	100	0	0	Altar (Lletya)
+altar	36972	1	2	2	1	150	0	100	0	0	Altar (Lumbridge church, multi-loc child of 118321)
+altar	67372	1	2	2	2	150	0	100	0	0	Altar of Guthix (Taverley, multi-loc child of 67369)
+altar	127764	1	2	2	1	150	0	100	0	0	Altar (Entrana church, multi-loc child of 10638)
+altar	61	1	2	2	1	150	0	100	0	0	Chaos altar (Varrock sewers)
+altar	78228	1	2	2	2	150	0	100	0	0	Chaos altar (Captured Temple)
+altar	122374	1	2	2	1	150	0	100	1	0	Chaos altar (Wilderness Chaos Temples)
+altar	47120	1	0	3	3	0	0	115	0	0	Altar of Zaros (Senntisten)
+altar	114748	1	0	4	4	0	0	100	0	1	Altar of War (War's Retreat)
+altar	3521	1	0	2	4	0	20	100	0	0	Altar of nature (Nature Grotto, Mort Myre; wiki: +20 prayer points)
+parent	118321	36972	48412	Lumbridge church altar parent
+parent	35400	409	15809	Falador White Knights' castle altar parent
+parent	67369	67372	13376	Taverley Altar of Guthix parent
+parent	10638	127764	11915	Entrana church altar parent
+# SKILLS11P2 prayer: Fort Forinthry chapel altar (wiki "Altar (Fort Forinthry)", "Template:Chapel tiers"): tier 1/2/3 offer
+# at 200/250/300%, options Pray-at / Offer Bones / Offer Ashes (+ Swap Prayers from tier 3). Optional 13th column:
+# ashes=<option> (bones and ashes split across two options), swap=<option> (prayer book swap), chapel=<tier>.
+altar	124844	1	2	1	1	200	0	100	0	0	Altar (Fort Forinthry chapel, tier 1)	ashes=3;chapel=1
+altar	114831	1	2	1	1	250	0	100	0	0	Altar (Fort Forinthry chapel, tier 2)	ashes=3;chapel=2
+altar	112124	1	2	1	1	300	0	100	0	0	Altar (Fort Forinthry chapel, tier 3, Saradomin)	ashes=3;swap=4;chapel=3
+altar	112125	1	2	1	1	300	0	100	0	0	Altar (Fort Forinthry chapel, tier 3, Zamorak)	ashes=3;swap=4;chapel=3
+altar	112126	1	2	1	1	300	0	100	0	0	Altar (Fort Forinthry chapel, tier 3, Guthix)	ashes=3;swap=4;chapel=3
+altar	112127	1	2	1	1	300	0	100	0	0	Altar (Fort Forinthry chapel, tier 3, Zaros)	ashes=3;swap=4;chapel=3
+altar	112128	1	2	1	1	300	0	100	0	0	Altar (Fort Forinthry chapel, tier 3, Armadyl)	ashes=3;swap=4;chapel=3
+altar	125889	1	2	1	1	300	0	100	0	0	Altar (Fort Forinthry chapel, tier 3, Icthlarin)	ashes=3;swap=4;chapel=3
+altar	131053	1	2	1	1	300	0	100	0	0	Altar (Fort Forinthry chapel, tier 3, Amascut)	ashes=3;swap=4;chapel=3
+altar	88557	1	2	5	5	150	0	100	0	0	Bandos's remains (Goblin Village)
+# multi rows: multi  id  varbit  children(by varbit value, '-' = not an altar)  fort-site(or '-')  name
+# The chapel's value comes from the fort state (Native950ConstructionFort tier; 0 = unbuilt planks), decor 4-9 from the varbit.
+multi	124893	52503	-,124844,114831,112124,112125,112126,112127,112128,125889,131053	chapel	Fort Forinthry chapel altar parent (3332,3560)

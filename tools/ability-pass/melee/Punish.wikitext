@@ -1,0 +1,90 @@
+{{Infobox Ability
+|name = Punish
+|image = Punish.png
+|release = [[20 November]] [[2012]]
+|update = Evolution of Combat: Now Live!
+|skill = Melee
+|type = Basic
+|target = Single
+|adrenaline = +9
+|members = No
+|level = 60
+|damage = 120% (300% for targets below 50% life points)
+|cooldown = 24
+|equipment = Any
+|description = Slash at the target unexpectedly.
+* 110%-130% [[File:Ability damage.png|16px]] Melee damage.
+* Generates 1 [[File:Bloodlust (max stacks, sprite).png|16px]] Bloodlust stack.
+* Deals 2.5x damage if the target's [[File:Tooltip Life Points.png|16px]] Life Points are below 50%.
+* Generates 9% [[File:Adrenaline.png|16px]] Adrenaline.
+|buff=Bloodlust
+|anim = Punish.gif
+|animresize = 200
+|id = 14700
+|sfx=Ability-Punish.wav}}
+'''Punish''' is a [[Melee_abilities#Basic_abilities|melee basic ability]]. It requires level 60 [[Attack]] to use. When activated, the player deals 110-130% [[ability damage]] increased by 2.5x (to 275-325% ability damage, average 300%) if the target is below 50% of their maximum life points. Because Punish is functionally identical to the [[Attack_(ability)|melee basic attack]] in terms of damage dealt and adrenaline and bloodlust stacks generated but with a much longer cooldown when used on targets above half their maximum life points, it should be reserved for when its damage boost on targets below 50% health becomes applicable.
+
+==Damage calculations==
+{{obsolete|combat update 4 March 2024}}
+The average damage done by this ability against enemies over the course of a fight varies depending on how much damage is done by punish as a proportion of total damage dealt.
+This is because with punish dealing more damage when the enemy is below 50% health, the second half of the enemy's health will be depleted quicker than the first half.
+The following calculator computes the average ability damage from punish assuming similar abilities are used before and after the enemy hits 50% health, for example if [[revolution]] is activate.
+{{Calculator:Punish}}
+{| class="wikitable mw-collapsible mw-collapsed"
+|-
+!Calculations
+|-
+|
+Assume that besides Punish, damage dealt is equal and that the base damage per second is given by <math>D</math> and a proportion <math>p</math> of this damage comes from punish prior to the enemy having 50% health left.
+
+After the enemy has been reduced to 50% health, the damage from punish will increase by 50% to <math>2.5p</math>. Thus the damage per second will increase to <math>D\left(1+\frac{3}{2}p\right)</math>. If it took time <math>t</math> to reduce the enemy to 50% health, then it will take time <math>\frac{t}{1+\frac{3}{2}p}</math> to finish the kill.
+
+Over the length of the fight this means that Punish does 75% average ability damage for time <math>t</math> and 168.75% average ability damage for time <math>\frac{t}{1+\frac{3}{2}p}</math>. Thus the average ability damage for Punish is
+
+<math>
+\frac{75t+\frac{168.75t}{1+1.5p}}{t+\frac{t}{1+1.5p}} = 75\left(\frac{3.5+1.5p}{2+1.5p}\right).
+</math>
+
+(Where we multiply numerator and denominator by <math>1+1.5p</math> to obtain the right hand side of the above from the left.) 
+|}
+
+==Monsters that use Punish==
+{{Ability-using monsters|cols=3}}
+
+==Gallery==
+<gallery>
+File:Punish (two-handed sword).gif|[[Two-handed sword]] animation
+File:Punish (spear).gif|[[Spear]] animation
+File:Punish (halberd).gif|[[Halberd]]/[[Maul]] animation
+</gallery>
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Part 1 - Combat Style Modernisation|date=2 March 2026}}
+** Changed from Strength ability to Melee ability.
+** Changed from 8 Strength to 60 Attack to use.
+** Adrenaline gain: 8% → 9%
+** Average base damage: 85% → 120%
+
+* {{UL|type=update|update=Combat Update & Thok's Smashing Buffs- This Week In RuneScape|date=4 March 2024}}
+** Damage range: 50-100% → 75-95%
+
+* {{UL|type=patch|update=Update:Unwelcome Guests Slayer Content - This Week In RuneScape|date=11 April 2023}}
+** Punish damage changed from 18%-94% ability damage or 37%-188% ability damage if the target is stunned or bound to 50%-100% ability damage and 150% increase if the target is below 50% health.
+** Cooldown increased from 3 to 24 seconds.
+
+* {{UL|type=patch|update=Patch Notes (19 August 2019)|date=19 August 2019}}
+** Tweaked Punish tooltip to be more accurate.
+
+* {{UL|type=patch|update=Patch Notes (14 December 2015)|date=14 December 2015}}
+** Punish, Wrack and Piercing Shot now deal up to 188% weapon damage against stunned opponents.
+
+* {{UL|type=update|update=Evolution of Combat: Now Live!|date=20 November 2012}}
+** Added to game.
+}}
+
+{{Melee Abilities}}
+[[pt:Punição]]

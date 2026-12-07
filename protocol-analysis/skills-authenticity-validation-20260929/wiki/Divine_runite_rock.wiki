@@ -1,0 +1,88 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine runite rock
+|image = [[File:Divine runite rock.png]]
+|release = [[20 August]] [[2013]]
+|update = Divination Skill - Now Live
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 16400
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to mine runite ore. Others may use your mining rock, and have a chance to give you additional ore in noted form when they do. Mining requires a minimum Mining level of 50.
+|weight = 0.5
+|leagueRegion = No
+|id = 29299
+}}
+[[File:Divine runite rock detail.png|120px|left]]
+The '''divine runite rock''' is an item that could be created at level 50 [[Divination]], using 80 [[gleaming energy]] and 25 [[runite ore]]. It can then be mined by anyone with a [[Mining]] level of 50 for runite ore. If anyone other than the owner mines it, the owner can randomly be awarded noted runite ore. Divine runite rocks last for approximately 15 seconds after a player first interacts with it. Boosts cannot be used to mine from these rocks.
+
+Mining divine runite rocks yields up to {{NoCoins|{{GEP|Runite ore|20}}|c}} per day with a total level of at least 2500, without using [[vis wax]].
+
+Following the [[Mining and Smithing rework]], runite ore has become much more readily available and its value has dropped drastically, making divine runite rocks less attractive to many players.
+
+==Mining info==
+{{Mining info
+|name = Divine runite rock
+|level = 50
+|xp = 
+|tool = [[Pickaxes|Pickaxe]]
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 50
+|skill1boostable = 
+|skill1exp = 22
+|mat1 = Gleaming energy
+|mat1img = Gleaming energy 10.png
+|mat1qty = 80
+|mat2 = Runite ore
+|mat2qty = 25
+|output1 = Divine runite rock
+|output1cost = No
+|bucket = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineMining|name=Runite ore|level=50|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Runite ore|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 50
+|category = divination
+|calcvalue = {#expr:{{GEP|Gleaming energy|80}} + {{GEP|Runite ore|25}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=patch|update=Patch Notes (7 May 2019)|date=7 May 2019}}
+** The ore divine locations have been graphically updated.
+
+* {{UL|type=update|update=Divination Skill - Now Live|date=20 August 2013}}
+** Added to game.
+}}
+
+{{Divine locations}}
+{{Mining}}

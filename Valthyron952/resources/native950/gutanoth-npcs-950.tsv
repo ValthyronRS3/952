@@ -1,0 +1,73 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 6 of 55 rows are blocked.
+#
+# 55 source rows -> 55 placed rows over 18 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS2 ooglog-gutanoth: Grunsh 2419 removed (54 rows). RS3 wiki Grunsh: he returns to the
+# Gu'Tanoth market only after Birthright of the Dwarves; the wiki pin 19649 is a varbit-23240 wrapper
+# that is hidden at the default state (1 -> 19650). 2419 is his old Red Axe identity with no options.
+4472	2523	3057	0	0	Bogrog	gutanoth
+862	2541	3029	0	5	City guard	gutanoth
+862	2541	3034	0	5	City guard	gutanoth
+862	2543	3031	0	5	City guard	gutanoth
+16678	2540	3067	0	0	Copernicus Glyph	gutanoth
+873	2518	3037	0	0	Ogre trader	gutanoth
+870	2507	3036	0	5	Enclave guard	gutanoth
+870	2507	3040	0	5	Enclave guard	gutanoth
+856	2577	3021	0	5	Gorad	gutanoth
+3419	2568	2991	0	5	Ogre	gutanoth
+115	2574	2988	0	5	Ogre	gutanoth
+3451	2585	2977	0	5	Ogre	gutanoth
+115	2592	2965	0	5	Ogre	gutanoth
+3451	2608	2980	0	5	Ogre	gutanoth
+115	2609	2990	0	5	Ogre	gutanoth
+8658	2614	2998	0	5	Ogre	gutanoth
+3419	2561	3020	0	5	Ogre	gutanoth
+3419	2567	3046	0	5	Ogre	gutanoth
+3419	2571	3027	0	5	Ogre	gutanoth
+115	2572	3031	0	5	Ogre	gutanoth
+8658	2575	3024	0	5	Ogre	gutanoth
+3451	2578	3031	0	5	Ogre	gutanoth
+3419	2504	2965	0	5	Ogre	gutanoth
+3451	2504	2984	0	5	Ogre	gutanoth
+115	2520	2973	0	5	Ogre	gutanoth
+8658	2525	2986	0	5	Ogre	gutanoth
+3419	2533	2977	0	5	Ogre	gutanoth
+115	2536	2975	0	5	Ogre	gutanoth
+3451	2538	2985	0	5	Ogre	gutanoth
+3419	2549	2979	0	5	Ogre	gutanoth
+3419	2551	2955	0	5	Ogre	gutanoth
+8658	2552	2961	0	5	Ogre	gutanoth
+115	2510	3044	0	5	Ogre	gutanoth
+3419	2513	3026	0	5	Ogre	gutanoth
+3451	2520	3046	0	5	Ogre	gutanoth
+8658	2526	3039	0	5	Ogre	gutanoth
+3451	2529	3032	0	5	Ogre	gutanoth
+3419	2539	3018	0	5	Ogre	gutanoth
+8658	2541	3016	0	5	Ogre	gutanoth
+3419	2550	3043	0	5	Ogre	gutanoth
+115	2550	3046	0	5	Ogre	gutanoth
+3451	2553	3047	0	5	Ogre	gutanoth
+791	2563	3009	0	0	Ogre cook	gutanoth
+791	2583	2967	0	0	Ogre cook	gutanoth
+860	2501	3012	0	0	Ogre guard	gutanoth
+860	2503	3011	0	0	Ogre guard	gutanoth
+859	2505	3062	0	0	Ogre guard	gutanoth
+859	2507	3062	0	0	Ogre guard	gutanoth
+861	2526	3018	0	0	Ogre guard	gutanoth
+861	2529	3019	0	0	Ogre guard	gutanoth
+858	2549	3029	0	0	Ogre guard	gutanoth
+858	2551	3031	0	0	Ogre guard	gutanoth
+874	2528	3048	0	0	Ogre merchant	gutanoth
+855	2576	3027	0	0	Toban	gutanoth

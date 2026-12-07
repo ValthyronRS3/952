@@ -1,0 +1,11 @@
+# Current950 chat filters versus separate chat windows
+
+The live All Chat top-row icons are dynamic children of137:62. They are not the legacy137:218/223/228/233/238/243/248 controls, whose parent137:208 is hidden in the normal modern layout by20502.
+
+12431 builds the normal filter toolbar through13534 using enum12874. The actionable child index remains the enum key. Relevant entries:3Local37632,4Private37633,5Friends37634,6Clan37635,7Guest37636,8Group37637,9GroupIronman50652,10Requests52683.13534 creates the action component and installs native hook8494 with(windowKey,struct,option,enum,layoutMode).8494 calls15892, which checks onboarding VARP1295>=1000 and VARBIT3617=0, then calls373 and redraws84/10492. ExistingPublicChatUi already initializes those gates.
+
+For Clan37635 in All Chat window18,373 calls8532. That changes only18803/18811 (VARP1772 bits6/14), representing enabled/friends-only. Option1 cycles current local filter;2On,3FriendsOnly,4Off. The native script retains enabled status in a channel's own dedicated window via struct6652: users cannot disable the only category inside that category's own window. These native operations do not need an IF_BUTTON server packet. A missing137 log is expected.
+
+The legacy SocialState.channelFilters array controls server delivery globally. Redirecting per-window modern filters into that array would incorrectly hide messages from every other window. Native local filters should continue running on the client. Persistence would require a separately verified per-window settings transport or a server mirror with distinct per-window saved state; neither is implied by this audit.
+
+Root live check independently confirmed the ribbon Clan Chat pop-out displays, accepts a message and echoes it. The Filter menu item is not a pop-out command. Legacy controls are retained because the cache still contains the optional legacy chat layout. The HudPanels comment now identifies that optional branch accurately; its event masks match cache30 exceptPublic/Requests62. No routing changes were made. verify_950_hud_chat_filters.py passes22cache contracts covering modern hook chain, per-window Clan bits and legacy masks, with fingerprints merged into the existing HUD resource.

@@ -1,0 +1,87 @@
+0000 0511 push         (0, 1)
+0001 0592 istore       1
+0002 035e iload        0
+0003 0511 push         (0, 31)
+0004 00ab              1
+0005 0713 branch       9
+0006 035e iload        0
+0007 0511 push         (0, 32)
+0008 0730              0
+0009 0592 istore       0
+0010 035e iload        1
+0011 0511 push         (0, 1)
+0012 001d add          0
+0013 0592 istore       1
+0014 0713 branch       -13
+0015 035e iload        1
+0016 051a switch       0
+0017 0713 branch       64
+0018 01ca getvar       34442240
+0019 035e iload        0
+0020 0222              0
+0021 0511 push         (0, 0)
+0022 0647 branch_eq    1
+0023 0713 branch       7
+0024 01ca getvar       34442240
+0025 035e iload        0
+0026 0785              0
+0027 0195 setvar       34442240
+0028 0511 push         (0, 0)
+0029 0495 return       0
+0030 0713 branch       2
+0031 0511 push         (0, 1)
+0032 0495 return       0
+0033 0713 branch       50
+0034 01ca getvar       34442496
+0035 035e iload        0
+0036 0222              0
+0037 0511 push         (0, 0)
+0038 0647 branch_eq    1
+0039 0713 branch       7
+0040 01ca getvar       34442496
+0041 035e iload        0
+0042 0785              0
+0043 0195 setvar       34442496
+0044 0511 push         (0, 0)
+0045 0495 return       0
+0046 0713 branch       2
+0047 0511 push         (0, 1)
+0048 0495 return       0
+0049 0713 branch       34
+0050 01ca getvar       34442752
+0051 035e iload        0
+0052 0222              0
+0053 0511 push         (0, 0)
+0054 0647 branch_eq    1
+0055 0713 branch       7
+0056 01ca getvar       34442752
+0057 035e iload        0
+0058 0785              0
+0059 0195 setvar       34442752
+0060 0511 push         (0, 0)
+0061 0495 return       0
+0062 0713 branch       2
+0063 0511 push         (0, 1)
+0064 0495 return       0
+0065 0713 branch       18
+0066 01ca getvar       34443008
+0067 035e iload        0
+0068 0222              0
+0069 0511 push         (0, 0)
+0070 0647 branch_eq    1
+0071 0713 branch       7
+0072 01ca getvar       34443008
+0073 035e iload        0
+0074 0785              0
+0075 0195 setvar       34443008
+0076 0511 push         (0, 0)
+0077 0495 return       0
+0078 0713 branch       2
+0079 0511 push         (0, 1)
+0080 0495 return       0
+0081 0713 branch       2
+0082 0511 push         (0, 1)
+0083 0495 return       0
+0084 0511 push         (0, -1)
+0085 0495 return       0
+SWITCHES [{1: 1, 2: 17, 3: 33, 4: 49}]

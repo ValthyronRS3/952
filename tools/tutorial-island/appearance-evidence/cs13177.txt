@@ -1,0 +1,120 @@
+0000 0511 push         (0, -1)
+0001 0592 istore       0
+0002 0511 push         (0, -1)
+0003 0592 istore       1
+0004 0511 push         (0, -1)
+0005 0592 istore       2
+0006 0511 push         (0, -1)
+0007 0592 istore       3
+0008 0511 push         (0, -1)
+0009 0592 istore       4
+0010 0511 push         (2, '')
+0011 0717 sstore       0
+0012 0895 gosub        18191
+0013 0717 sstore       0
+0014 0592 istore       4
+0015 0592 istore       3
+0016 0592 istore       2
+0017 0592 istore       1
+0018 0592 istore       0
+0019 035e iload        0
+0020 035e iload        1
+0021 035e iload        2
+0022 035e iload        3
+0023 035e iload        4
+0024 025a sload        0
+0025 0895 gosub        18208
+0026 0592 istore       5
+0027 0511 push         (0, 0)
+0028 0592 istore       6
+0029 0030 getvarbit    8996096
+0030 051a switch       0
+0031 0713 branch       64
+0032 035e iload        5
+0033 0511 push         (0, 667680)
+0034 0511 push         (0, 1)
+0035 0511 push         (0, -1)
+0036 0511 push         (0, 0)
+0037 0229              0
+0038 0592 istore       6
+0039 035e iload        6
+0040 035e iload        0
+0041 035e iload        1
+0042 035e iload        2
+0043 035e iload        3
+0044 035e iload        4
+0045 025a sload        0
+0046 0895 gosub        18202
+0047 0713 branch       70
+0048 035e iload        5
+0049 0511 push         (0, 667680)
+0050 0511 push         (0, 0)
+0051 0511 push         (0, -1)
+0052 0511 push         (0, 0)
+0053 0229              0
+0054 0592 istore       6
+0055 035e iload        6
+0056 035e iload        0
+0057 035e iload        1
+0058 035e iload        2
+0059 035e iload        3
+0060 035e iload        4
+0061 025a sload        0
+0062 0895 gosub        18202
+0063 0713 branch       54
+0064 035e iload        5
+0065 0511 push         (0, 668016)
+0066 0511 push         (0, 0)
+0067 0511 push         (0, -1)
+0068 0511 push         (0, 0)
+0069 0229              0
+0070 0592 istore       6
+0071 035e iload        6
+0072 035e iload        0
+0073 035e iload        1
+0074 035e iload        2
+0075 035e iload        3
+0076 035e iload        4
+0077 025a sload        0
+0078 0895 gosub        18202
+0079 0713 branch       38
+0080 035e iload        5
+0081 0511 push         (0, 668016)
+0082 0511 push         (0, 1)
+0083 0511 push         (0, -1)
+0084 0511 push         (0, 0)
+0085 0229              0
+0086 0592 istore       6
+0087 035e iload        6
+0088 035e iload        0
+0089 035e iload        1
+0090 035e iload        2
+0091 035e iload        3
+0092 035e iload        4
+0093 025a sload        0
+0094 0895 gosub        18202
+0095 0713 branch       22
+0096 0511 push         (2, 'Unexpected value of %mtxmgt_store_sort_mode: ')
+0097 0030 getvarbit    8996096
+0098 0511 push         (0, 10)
+0099 02b5              0
+0100 0511 push         (2, ', defaulting to alphabetical.')
+0101 0267              3
+0102 0895 gosub        12478
+0103 035e iload        5
+0104 0511 push         (0, 667680)
+0105 0511 push         (0, 1)
+0106 0511 push         (0, -1)
+0107 0511 push         (0, 0)
+0108 0229              0
+0109 0592 istore       6
+0110 035e iload        6
+0111 035e iload        0
+0112 035e iload        1
+0113 035e iload        2
+0114 035e iload        3
+0115 035e iload        4
+0116 025a sload        0
+0117 0895 gosub        18202
+0118 0495 return       0
+SWITCHES [{0: 1, 1: 17, 2: 33, 3: 49}]

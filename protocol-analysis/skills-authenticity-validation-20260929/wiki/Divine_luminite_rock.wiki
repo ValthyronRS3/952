@@ -1,0 +1,83 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine luminite rock
+|image = [[File:Divine luminite rock.png]]
+|release = [[7 January]] [[2019]]
+|update = Mining and Smithing Rework
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 16400
+|destroy = Your item will be destroyed permanently and it may not be reclaimable.
+|kept = reclaimable
+|examine = Place this to mine luminite ore. Others may use your mining rock, and have a chance to give you additional ore in noted form when they do. Mining requires a minimum Mining level of 50.
+|weight = 0.5
+|leagueRegion = No
+|id = 44774
+}}
+[[File:Divine luminite rock detail.png|left|100px]]
+The '''divine luminite rock''' is a [[divine location]] that could be created with level 40 [[Divination]], using 80 [[sparkling energy]] and 25 [[luminite]]. It can then be mined by anyone with level 40 Mining for luminite. If anyone other than the owner mines it, the owner can randomly be awarded noted luminite.
+
+==Mining info==
+{{Mining info
+|name = Divine luminite rock
+|level = 40
+|xp = 
+|tool = [[Pickaxes|Pickaxe]]
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 40
+|skill1boostable = 
+|skill1exp = 22.0
+|mat1 = Sparkling energy
+|mat1qty = 80
+|mat2 = Luminite
+|mat2qty = 25
+|output1 = Divine luminite rock
+|output1cost = no
+|bucket = no
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineMining|name=Luminite|level=40|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Luminite|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Disassembly==
+{{Disassembly
+|level=40
+|category=divination
+|calcvalue = {#expr:{{GEP|Sparkling energy|80}} + {{GEP|Luminite|25}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=patch|update=Patch Notes (7 May 2019)|date=7 May 2019}}
+** The ore divine locations have been graphically updated.
+
+* {{UL|type=patch|update=Patch Notes (7 January 2019)|date=7 January 2019}}
+** [[Divine location#Divine rocks|Divine location rocks]] have had their [[divination]] requirements lowered to match the new mining requirements. Divine luminite has been added, but higher tier divine locations have not been added at this time.
+
+* {{UL|type=update|update=Mining and Smithing Rework|date=7 January 2019}}
+** Added to game.
+}}
+
+{{Divine locations}}
+{{Mining}}

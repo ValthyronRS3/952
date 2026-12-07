@@ -1,0 +1,32 @@
+=== script 7153: 31 instructions, footer counts [2, 0, 0, 0, 0, 0], 0 switch table(s)
+     0     1 0511 push          (0, 0)
+     1     8 0592 istore        0
+     2    14 0511 push          (0, 93)
+     3    21 0615               0
+     4    24 0592 istore        1
+     5    30 035e iload         0
+     6    36 035e iload         1
+     7    42 03f2               1
+     8    48 0713 branch        21
+     9    54 01ca getvar        2214144
+    10    60 035e iload         0
+    11    66 0222               0
+    12    69 0511 push          (0, 1)
+    13    76 0647 branch_eq     1
+    14    82 0713 branch        10
+    15    88 0511 push          (0, 12124171)
+    16    95 035e iload         0
+    17   101 0109               0
+    18   104 0511 push          (0, 1)
+    19   111 0647 branch_eq     1
+    20   117 0713 branch        4
+    21   123 0511 push          (0, 2236962)
+    22   130 008f               0
+    23   133 0511 push          (0, 153)
+    24   140 0716               0
+    25   143 035e iload         0
+    26   149 0511 push          (0, 1)
+    27   156 001d add           0
+    28   159 0592 istore        0
+    29   165 0713 branch        -25
+    30   171 0495 return        0

@@ -1,0 +1,80 @@
+SCRIPT 13100 SWITCHES []
+0 035e iload        0
+1 0511 push         (0, 2547)
+2 0540              0
+3 0511 push         (0, 1)
+4 0647 branch_eq    1
+5 0713 branch       2
+6 0511 push         (0, 0)
+7 0495 return       0
+8 035e iload        0
+9 0511 push         (0, 4419)
+10 0540              0
+11 0511 push         (0, -1)
+12 0412 branch_ne    1
+13 0713 branch       4
+14 035e iload        0
+15 0511 push         (0, 4419)
+16 0540              0
+17 0592 istore       0
+18 035e iload        0
+19 0511 push         (0, 4742)
+20 0540              0
+21 01ca getvar       788224
+22 00ab              1
+23 0713 branch       2
+24 0511 push         (0, 0)
+25 0495 return       0
+26 0511 push         (0, 0)
+27 0592 istore       2
+28 035e iload        0
+29 0895 gosub        13101
+30 0592 istore       1
+31 0592 istore       2
+32 035e iload        2
+33 0511 push         (0, 0)
+34 0647 branch_eq    1
+35 0713 branch       2
+36 0511 push         (0, 0)
+37 0495 return       0
+38 035e iload        1
+39 0511 push         (0, 0)
+40 0647 branch_eq    1
+41 0713 branch       33
+42 035e iload        0
+43 0511 push         (0, 4743)
+44 0540              0
+45 01ca getvar       788224
+46 03f2              1
+47 0713 branch       27
+48 035e iload        0
+49 0511 push         (0, 6350)
+50 0540              0
+51 035e iload        0
+52 0511 push         (0, 4743)
+53 0540              0
+54 073d              1
+55 0713 branch       3
+56 0511 push         (0, 0)
+57 0495 return       0
+58 0713 branch       8
+59 035e iload        0
+60 0511 push         (0, 6350)
+61 0540              0
+62 01ca getvar       788224
+63 00ab              1
+64 0713 branch       2
+65 0511 push         (0, 0)
+66 0495 return       0
+67 035e iload        0
+68 0511 push         (0, 6351)
+69 0540              0
+70 01ca getvar       788224
+71 03f2              1
+72 0713 branch       2
+73 0511 push         (0, 0)
+74 0495 return       0
+75 0511 push         (0, 1)
+76 0495 return       0
+77 0511 push         (0, 0)
+78 0495 return       0

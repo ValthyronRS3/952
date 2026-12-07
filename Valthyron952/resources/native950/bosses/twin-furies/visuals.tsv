@@ -1,0 +1,44 @@
+# BOSSAV av-gwd2: presentation roles (Native950BHeartVisuals). grade CACHE-PROVEN / INFERRED / UNBOUND (candidate, preview only).
+# SEQ actor = the NPC whose render skeleton the sequence must animate (verified at startup). TILE = a MAP_ANIM spot.
+role	kind	actor	id	grade	evidence
+a.spawn	SEQ	22453	28248	INFERRED	910 Avaryss spawn; skeleton 4562 = render 3690 stand 28244; archive order run(28810) < 28811 < walk(28812) = 'spawn'; priority 30
+n.spawn	SEQ	22454	28242	INFERRED	910 Nymora spawn; render 3689 set; archive order run(28818) < 28819 < walk(28820) = 'spawn'
+a.melee	SEQ	22453	28239	INFERRED	910 Avaryss auto (AvaryssCombat); priority 20; 59 cycles ~ GIF 'Twin Furies Auto Attack' 1.7 s
+n.ranged	SEQ	22454	28250	INFERRED	910 Nymora auto (NymoraCombat); priority 20; 61 cycles
+n.blade	PROJ	0	6136	INFERRED	910 Nymora blade; model 110568 of the GWD2 effect block with the looping 36-cycle 28251
+a.block	SEQ	22453	28247	INFERRED	render 3690's set (archives 28807-28812): defence, priority 10
+a.death	SEQ	22453	28249	INFERRED	render 3690's set: death, priority 45, 180 cycles (910 combatDefs 22453)
+n.block	SEQ	22454	28241	INFERRED	render 3689's set (archives 28813-28820): defence, priority 10
+n.death	SEQ	22454	28243	INFERRED	render 3689's set: death, priority 45, 180 cycles (910 combatDefs 22454)
+a.surgeLeap	SEQ	22453	28502	INFERRED	910 WallCharge first leap; priority 40; 30 cycles
+a.surgeJump	SEQ	22453	28506	INFERRED	910 WallCharge leap (legs 2-4); priority 40; 30 cycles
+cand.28503	SEQ	22453	28503	UNBOUND	910 WallCharge land/turn (priority 40, 60 cycles): its tick is the teleport's hidden NPC_INFO tick (no NPC force movement), so it could never be seen
+a.surge	SEQ	22453	28504	CACHE-PROVEN	boss-guide struct 35402 'Avaryss' Surge' p4835 = 28504 (Beasts struct 33314 p4831 enum 10933)
+a.surgeGfx	SPOT	22453	6146	CACHE-PROVEN	boss-guide struct 35402 p4836 = 28521, the sequence of spot 6146 (model 111045)
+a.surgeEnd	SEQ	22453	28505	INFERRED	910 WallCharge end after the last leg; priority 40; 30 cycles
+n.leap	SEQ	22454	28509	INFERRED	910 CeilingCollapse leap; pairs with 28510 (archives 28970 / 28967, each next to a sister's burn sequence)
+n.takeoff	SEQ	22454	28517	INFERRED	910 CeilingCollapse take-off; priority 30; 60 cycles
+n.rain	SEQ	22454	28518	CACHE-PROVEN	boss-guide struct 35454 'Rain Death' p4834 = 22454, p4835 = 28518 (600 cycles = 20 ticks, the ceiling phase)
+n.stalactite	TILE	0	6145	CACHE-PROVEN	boss-guide struct 35454 p4836 = 28520, the sequence of spot 6145 (model 111029)
+n.land	SEQ	22454	28519	INFERRED	910 CeilingCollapse landing; priority 40 (above the ceiling loop's 35)
+a.leap	SEQ	22453	28510	INFERRED	Avaryss' twin of 28509 (same 30 cycles, 13 frames, sounds 6008/6012); archive 28967 next to her burn 28968
+a.burn	SEQ	22453	28508	CACHE-PROVEN	boss-guide struct 35455 'Burn Phase' p4835 = 28508
+a.burnGfx	SPOT	22453	6141	CACHE-PROVEN	boss-guide struct 35455 p4836 = 28512, the sequence of spot 6141 (model 111024)
+n.burn	SEQ	22454	28507	INFERRED	Nymora's twin of 28508 (152 cycles, 52 frames, loop from frame 33)
+n.burnGfx	SPOT	22454	6142	INFERRED	spot 6142 (model 111025) plays 28511, the twin of 6141's 28512
+burn.ring	TILE	0	6144	INFERRED	910 ChannelledBomb ring; model 111028; seq 28516 lasts 810 cycles = 27 ticks = the ring's lifetime
+burn.bolt	PROJ	0	2729	INFERRED	910 ChannelledBomb bolt projectile (generic fire bolt model 42769)
+a.explode	SEQ	22453	28513	CACHE-PROVEN	boss-guide struct 35456 'Burn Phase (Explosion)' p4835 = 28513
+n.explode	SEQ	22454	28514	INFERRED	Nymora's twin of 28513 (priority 40, sound 7007)
+burn.explosion	TILE	0	6143	CACHE-PROVEN	boss-guide struct 35456 p4836 = 28515, the sequence of spot 6143 (model 111023)
+lava.red	PROJ	0	6151	INFERRED	910 RedFireball projectile (model 65645, seq 16200)
+lava.blue	PROJ	0	6147	INFERRED	910 BlueFireball projectile; model 111241 of the later GWD2 model block
+lava.marker	TILE	0	2789	INFERRED	910 RedFireball impact marker (model 59997) - wiki 'green arrows mark the next impact'
+lava.impact	TILE	0	6056	INFERRED	910 RedFireball impact (model 92788)
+cand.6149	TILE	0	6149	UNBOUND	Twin Furies effect model 111027 (seq 28522, 120 cycles, skeleton 4594); role not derived
+cand.6150	TILE	0	6150	UNBOUND	Twin Furies effect model 111026 (seq 28523, 120 cycles, skeleton 4594); role not derived
+hud.normal	HUD	22453	45403	CACHE-PROVEN	boss bar struct 45403: 8849 'The Twin Furies', 8850 200000 = the shared pool, 8866 = 33314, 8868 = 1
+hud.hard	HUD	28185	45406	CACHE-PROVEN	boss bar struct 45406: 8849 'The Twin Furies', 8850 300000 (hard mode pool), 8866 = 33314, 8868 = 1
+buff.prayersOff	BUFF	0	37423	CACHE-PROVEN	buff struct 37423 (protection prayers/curses disabled, timer); wiki page id 37423, sources: Avaryss' Surge (hard mode)
+player.knockback	PSEQ	0	19502	INFERRED	910 WallCharge: a player slammed by the surge plays 19502 (player skeleton 0, priority 200, 120 cycles; the frame family of Vorago's knock-back 20338)
+burn.bar	BAR	0	5	INFERRED	headbar 5 (config 2/72/5: fill sprite 11515, an orange-amber gradient, over 11514) = the 910 ChannelledBomb HitBarTimer type 5; wiki S Burn Phase "When the orange bars above the Furies' heads are completely depleted the bomb will detonate"; guide 35456 "a bar will start to degrade above the Twin Furies heads" (BOSSAUTH heart)

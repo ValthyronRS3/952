@@ -1,0 +1,307 @@
+[14 Sep 2026, 12:14:14 AM] [INFO] Modern read-only cache initiated from <project>\cache
+== A. RIFT CLICKSPOT OBJECTS AND THEIR VARBIT TRANSFORM ==
+OBJ 2571 name=null size=2x2 options=[null, null, null, null, null] varbit=52328 varp=-1 transforms=len=802 first=87306 fallback=87306 distinct={87306=801, 93489=1}
+OBJ 2572 name=null size=4x4 options=[null, null, null, null, null] varbit=52328 varp=-1 transforms=len=802 first=87307 fallback=87307 distinct={87307=801, 93490=1}
+OBJ 2573 name=null size=4x4 options=[null, null, null, null, null] varbit=52328 varp=-1 transforms=len=802 first=87308 fallback=87308 distinct={87308=801, 93491=1}
+OBJ 2574 name=null size=4x4 options=[null, null, null, null, null] varbit=52328 varp=-1 transforms=len=802 first=87309 fallback=87309 distinct={87309=801, 93492=1}
+OBJ 16535 name=null size=4x4 options=[null, null, null, null, null] varbit=52328 varp=-1 transforms=len=802 first=87310 fallback=87310 distinct={87310=801, 93493=1}
+OBJ 66522 name=null size=6x6 options=[null, null, null, null, null] varbit=52328 varp=-1 transforms=len=802 first=89975 fallback=89975 distinct={89975=801, 93495=1}
+OBJ 87306 name=Energy rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Progress] varbit=-1 varp=-1 transforms=null
+OBJ 87307 name=null size=4x4 options=[null, null, null, null, null] varbit=-1 varp=-1 transforms=null
+OBJ 89975 name=Energy rift size=6x6 options=[Convert memories, Configure, Empower, Check power, Progress] varbit=-1 varp=-1 transforms=null
+OBJ 90107 name=null size=14x14 options=[null, null, null, null, null] varbit=-1 varp=-1 transforms=null
+OBJ 93489 name=Energy Rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Enter cache] varbit=-1 varp=-1 transforms=null
+OBJ 93495 name=Energy rift size=6x6 options=[Convert memories, Configure, Empower, Check power, Enter cache] varbit=-1 varp=-1 transforms=null
+VARBIT 52328 baseVar=12688 startBit=0 endBit=13
+== B. PLACED OBJECTS AT EACH RETAIL COLONY (within 3 tiles of the wiki rift tile) ==
+-- pale(1) rift tile 3120,3215
+   PLACED 87306 at 3120,3215,0 type=10 rot=0 -> resolved 87306 name=Energy rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Progress]
+-- flickering(10) rift tile 3006,3401
+   PLACED 2571 at 3006,3401,0 type=10 rot=0 -> resolved 87306 name=Energy rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Progress]
+   PLACED 2573 at 3005,3400,0 type=10 rot=0 -> resolved 87308 name=null size=4x4 options=[null, null, null, null, null]
+-- bright(20) rift tile 3302,3395
+   PLACED 2572 at 3301,3394,0 type=10 rot=3 -> resolved 87307 name=null size=4x4 options=[null, null, null, null, null]
+   PLACED 2571 at 3302,3395,0 type=10 rot=0 -> resolved 87306 name=Energy rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Progress]
+-- glowing(30) rift tile 2734,3412
+   PLACED 2571 at 2734,3412,0 type=10 rot=0 -> resolved 87306 name=Energy rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Progress]
+   PLACED 2572 at 2733,3411,0 type=10 rot=0 -> resolved 87307 name=null size=4x4 options=[null, null, null, null, null]
+-- sparkling(40) rift tile 2768,3598
+   PLACED 2571 at 2768,3598,0 type=10 rot=0 -> resolved 87306 name=Energy rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Progress]
+   PLACED 2572 at 2767,3597,0 type=10 rot=3 -> resolved 87307 name=null size=4x4 options=[null, null, null, null, null]
+-- gleaming(50) rift tile 2889,3046
+   PLACED 2574 at 2888,3045,0 type=10 rot=0 -> resolved 87309 name=null size=4x4 options=[null, null, null, null, null]
+   PLACED 2571 at 2889,3046,0 type=10 rot=0 -> resolved 87306 name=Energy rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Progress]
+-- vibrant(60) rift tile 2421,2863
+   PLACED 2571 at 2421,2863,0 type=10 rot=0 -> resolved 87306 name=Energy rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Progress]
+   PLACED 2572 at 2420,2862,0 type=10 rot=3 -> resolved 87307 name=null size=4x4 options=[null, null, null, null, null]
+-- lustrous(70) rift tile 3467,3538
+   PLACED 2571 at 3467,3538,0 type=10 rot=0 -> resolved 87306 name=Energy rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Progress]
+   PLACED 2572 at 3466,3537,0 type=10 rot=2 -> resolved 87307 name=null size=4x4 options=[null, null, null, null, null]
+-- elder(75) rift tile 4275,6320
+   PLACED 66522 at 4273,6318,0 type=10 rot=0 -> resolved 89975 name=Energy rift size=6x6 options=[Convert memories, Configure, Empower, Check power, Progress]
+-- brilliant(80) rift tile 3404,3293
+   PLACED 2571 at 3404,3293,0 type=10 rot=0 -> resolved 87306 name=Energy rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Progress]
+   PLACED 2574 at 3403,3292,0 type=10 rot=2 -> resolved 87309 name=null size=4x4 options=[null, null, null, null, null]
+-- radiant(85) rift tile 3804,3551
+   PLACED 2573 at 3803,3550,0 type=10 rot=2 -> resolved 87308 name=null size=4x4 options=[null, null, null, null, null]
+   PLACED 2571 at 3804,3551,0 type=10 rot=0 -> resolved 87306 name=Energy rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Progress]
+-- luminous(90) rift tile 3314,2657
+   PLACED 2571 at 3314,2657,0 type=10 rot=0 -> resolved 87306 name=Energy rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Progress]
+   PLACED 16535 at 3313,2656,0 type=10 rot=2 -> resolved 87310 name=null size=4x4 options=[null, null, null, null, null]
+-- incandescent(95) rift tile 2281,3047
+   PLACED 2571 at 2281,3047,0 type=10 rot=0 -> resolved 87306 name=Energy rift size=2x2 options=[Convert memories, Configure, Empower, Check power, Progress]
+   PLACED 2573 at 2280,3046,0 type=10 rot=0 -> resolved 87308 name=null size=4x4 options=[null, null, null, null, null]
+== C. ORDINARY WISP / SPRING NPCS 18150..18195 ==
+NPC 18150 name=Pale wisp options=[Harvest, null, null, null, null] size=1 walk=3
+NPC 18151 name=Flickering wisp options=[Harvest, null, null, null, null] size=1 walk=3
+NPC 18152 name=Enriched flickering wisp options=[Harvest, null, null, null, null] size=2 walk=3
+NPC 18153 name=Bright wisp options=[Harvest, null, null, null, null] size=1 walk=3
+NPC 18154 name=Enriched bright wisp options=[Harvest, null, null, null, null] size=2 walk=3
+NPC 18155 name=Glowing wisp options=[Harvest, null, null, null, null] size=1 walk=3
+NPC 18156 name=Enriched glowing wisp options=[Harvest, null, null, null, null] size=2 walk=3
+NPC 18157 name=Sparkling wisp options=[Harvest, null, null, null, null] size=1 walk=3
+NPC 18158 name=Enriched sparkling wisp options=[Harvest, null, null, null, null] size=2 walk=3
+NPC 18159 name=Gleaming wisp options=[Harvest, null, null, null, null] size=1 walk=3
+NPC 18160 name=Enriched gleaming wisp options=[Harvest, null, null, null, null] size=2 walk=3
+NPC 18161 name=Vibrant wisp options=[Harvest, null, null, null, null] size=1 walk=3
+NPC 18162 name=Enriched vibrant wisp options=[Harvest, null, null, null, null] size=2 walk=3
+NPC 18163 name=Lustrous wisp options=[Harvest, null, null, null, null] size=1 walk=3
+NPC 18164 name=Enriched lustrous wisp options=[Harvest, null, null, null, null] size=2 walk=3
+NPC 18165 name=Brilliant wisp options=[Harvest, null, null, null, null] size=1 walk=3
+NPC 18166 name=Enriched brilliant wisp options=[Harvest, null, null, null, null] size=2 walk=3
+NPC 18167 name=Radiant wisp options=[Harvest, null, null, null, null] size=1 walk=3
+NPC 18168 name=Enriched radiant wisp options=[Harvest, null, null, null, null] size=2 walk=3
+NPC 18169 name=Luminous wisp options=[Harvest, null, null, null, null] size=1 walk=3
+NPC 18170 name=Enriched luminous wisp options=[Harvest, null, null, null, null] size=2 walk=3
+NPC 18171 name=Incandescent wisp options=[Harvest, null, null, null, null] size=1 walk=3
+NPC 18172 name=Enriched incandescent wisp options=[Harvest, null, null, null, null] size=2 walk=3
+NPC 18173 name=Pale spring options=[Harvest, null, null, null, null] size=1 walk=1
+NPC 18174 name=Flickering spring options=[Harvest, null, null, null, null] size=1 walk=1
+NPC 18175 name=Enriched flickering spring options=[Harvest, null, null, null, null] size=2 walk=1
+NPC 18176 name=Bright spring options=[Harvest, null, null, null, null] size=1 walk=1
+NPC 18177 name=Enriched bright spring options=[Harvest, null, null, null, null] size=2 walk=1
+NPC 18178 name=Glowing spring options=[Harvest, null, null, null, null] size=1 walk=1
+NPC 18179 name=Enriched glowing spring options=[Harvest, null, null, null, null] size=2 walk=1
+NPC 18180 name=Sparkling spring options=[Harvest, null, null, null, null] size=1 walk=1
+NPC 18181 name=Enriched sparkling spring options=[Harvest, null, null, null, null] size=2 walk=1
+NPC 18182 name=Gleaming spring options=[Harvest, null, null, null, null] size=1 walk=1
+NPC 18183 name=Enriched gleaming spring options=[Harvest, null, null, null, null] size=2 walk=1
+NPC 18184 name=Vibrant spring options=[Harvest, null, null, null, null] size=1 walk=1
+NPC 18185 name=Enriched vibrant spring options=[Harvest, null, null, null, null] size=2 walk=1
+NPC 18186 name=Lustrous spring options=[Harvest, null, null, null, null] size=1 walk=1
+NPC 18187 name=Enriched lustrous spring options=[Harvest, null, null, null, null] size=2 walk=1
+NPC 18188 name=Brilliant spring options=[Harvest, null, null, null, null] size=1 walk=1
+NPC 18189 name=Enriched brilliant spring options=[Harvest, null, null, null, null] size=2 walk=1
+NPC 18190 name=Radiant spring options=[Harvest, null, null, null, null] size=1 walk=1
+NPC 18191 name=Enriched radiant spring options=[Harvest, null, null, null, null] size=2 walk=1
+NPC 18192 name=Luminous spring options=[Harvest, null, null, null, null] size=1 walk=1
+NPC 18193 name=Enriched luminous spring options=[Harvest, null, null, null, null] size=2 walk=1
+NPC 18194 name=Incandescent spring options=[Harvest, null, null, null, null] size=1 walk=1
+NPC 18195 name=Enriched incandescent spring options=[Harvest, null, null, null, null] size=2 walk=1
+== D. ELDER TIER NPCS AND ITEMS ==
+NPC 13614 name=Elder wisp options=[Harvest, null, null, null, null] size=1 walk=3
+NPC 13615 name=Enriched elder wisp options=[Harvest, null, null, null, null] size=2 walk=3
+NPC 13616 name=Elder spring options=[Harvest, null, null, null, null] size=1 walk=1
+NPC 13627 name=Enriched elder spring options=[Harvest, null, null, null, null] size=2 walk=1
+ITEM 31312 name=Elder energy stack=true opts=[Weave, null, null, null, drop] level2645=-1 xp10_2697=-1 cat2640=-1 out2653=-1
+ITEM 31325 name=Boon of elder energy stack=false opts=[null, null, null, null, drop] level2645=75 xp10_2697=160 cat2640=26 out2653=-1
+ITEM 31326 name=Elder memory stack=false opts=[null, null, null, null, Destroy] level2645=-1 xp10_2697=-1 cat2640=-1 out2653=-1
+ITEM 31327 name=Enriched elder memory stack=false opts=[null, null, null, null, Destroy] level2645=-1 xp10_2697=-1 cat2640=-1 out2653=-1
+== E. CHRONICLE / OVERFLOW NPCS ==
+NPC 18196 name=Orla Fairweather options=[Talk to, null, null, null, null] size=1 walk=1
+NPC 18198 name=May Stormbrewer options=[Talk to, null, null, Offer chronicles, null] size=1 walk=1
+NPC 18204 name=Chronicle fragment options=[Capture, null, null, null, null] size=1 walk=1
+NPC 18205 name=Chronicle fragment options=[Capture, null, null, null, null] size=1 walk=1
+ITEM 29293 name=Chronicle fragment stack=true opts=[Offer-1, Offer-All, Offer-X, null, Destroy] level2645=-1 xp10_2697=-1 cat2640=-1 out2653=-1
+ITEM 51489 name=Enhanced chronicle fragment stack=true opts=[Offer-1, Offer-All, Offer-X, null, Destroy] level2645=-1 xp10_2697=-1 cat2640=-1 out2653=-1
+== F. PINS THE PLAN NEEDS ==
+PIN object.2571=0c07ba869735ab5c9dd3f4a05605d4c9f9ca2bc3fadb73f2bd1e597047468925
+PIN object.2572=f3cd370494619af41f9ad1b2af75800d3ced5db0b95ce79eb4819a011be5badf
+PIN object.2573=f46d33f7c4a3f85dc4a9758f7779575a51f3a092f0a00629a49bbdad67987761
+PIN object.2574=b1291cb4377d18833f871c80e9b6ed759cffed5247693dea9834779aba0c51e7
+PIN object.16535=3419ba7aadbf9f597efa03ae583e14ba50acef1a8e35bb23640ce322e9d001b1
+PIN object.66522=bc217227c4c61bec47e75efa8439b056f22ba3847d7559f83a7be4b3e92af187
+PIN object.87306=5c755d0169c74659afcb88be421cb4acba97e67d71c2bee6b5a910549f7f3ab7
+PIN object.89975=6e659cd1660bf7e47736e4f1417fa529ed29e8d753ca5cd2d875466e899561ea
+PIN object.93489=31afaf6c4966a0cb83871525e570564d67df0e91dfe369a3cf7f357ac16dee58
+PIN object.93495=7310d3135be0bbd806cf4c6cf05f4369e5b5ac79cfe12cefdff3cff46efb9fde
+PIN npc.13614=b938c333104b8fbf5a88a1e91d7253e164bc6b1610c3a133d9e5aaade7a71493
+PIN npc.13615=1a1340bcb02c0ebe505239b9a8976e596d81b7f3e15fd62b6c4ac2fce144c8d0
+PIN npc.13616=947228a9e9550455f352b1de09aefd5f7a7d62ebedd7ac2102242ead8dfe3cd6
+PIN npc.13627=9991c35eac84c72796a0da90ab927ec7d40ce7735d719f54d4217e2913f2b055
+PIN item.31312=fa552f8a1e7166a9509faef89c2dd5fd79e252f47b42449fd077051c2dde978d
+PIN item.31325=6e1e42b28a1fffda291cc01d0e0ad83703abef86f922ff9f2e128f1d7fd58ed9
+PIN item.31326=a1d3e3f635ee392f470885a42d544e463ada74243e3a854d38f559187ec89da2
+PIN item.31327=3d0dd0f7166cfff9ad29f0bb520028b9d621d351cc871fc8e734bc234fd77f03
+PIN item.29293=297b7b02ed7de7fd22ea0f841785d7d59a5fd175c36a8af496d41d43654bda2c
+PIN item.51489=301847173add2b4daaababa7c3dd6cc49deec2891edcfc194ba81312685be24c
+PIN item.440=aa7fefa6c10b2540a259deaf095729ca71e5bfff7f186198a214b1e698d0d145
+PIN item.442=46b3218d03dd08e6d33487888172c7c4e198cd9ea945ddf06a08011a6d7fbcbd
+PIN item.453=8b33a884a30f26bf3817bdf1f9b7b1681cca1e564c01f442a295ae094d912b50
+PIN item.447=f785ae49698e633fdb75964913de71cb8f616da9f0630ca54fe0103c578963a5
+PIN item.44820=4ebd0be72ae0f96cb499cb6be455828a9c3774b12cbf86ec09ce94eed0eb0872
+PIN item.449=6dfa094e84e28e2f88e2cf19bcd9287b5e007b60a353d858ac6e5dc11d252e2d
+PIN item.451=78085c9caa4e960e2642b8e38f7b5ada35a628e42e22178422368451131d87ed
+PIN item.44822=66c6784d77390b65009ecb9ae4fb98e4fdef5d34c2381a6e84fe33b1ba701290
+PIN item.44824=b09ec880446180c7f7981ee8192bc7ec5d0fd6338d6cf3159692ef618e2ceac1
+PIN item.44826=66a0ddd309d64ff215b8a05c749d11c91a89359657861ebcae6f6c0cf968d271
+PIN item.44828=d764ae3812e739b7089edc94f806b6430eb8fe7797c7f2597ad50466fff9519d
+PIN item.21778=e64e4b6c543e64290b044d93525622a5cd32961bd4b58dffb22117d4643dbf1c
+PIN item.44830=b67e51e711229e38ff3d25de220f1f4b67905f62c929d6d55cd4c59efda49985
+PIN item.44832=60f1c0c5d8fb904799dfc4992ad6172c0fbe88cb7d9875203601437fab923482
+PIN item.1521=9e27f0786f59e199807cd972633f33fab919823cbb7381e5e0ba7069be0f86f0
+PIN item.1519=e5c821a64fcb62f909412cb200c3ff0aae306732c8f17dc5c845d7e490854221
+PIN item.1517=56465f082745d3d93bd4a931fffa01dba0d76a7b58e992e76730ed2651260c85
+PIN item.1515=8f2848f83d72edeaa3059c4663e581aa4382e951d1100c851f616b9b71f5cb77
+PIN item.1513=88c4c84b368ba6d2d9beeccafc1b8794703780b3b5d1f307cc17df349e8ab8c7
+PIN item.1621=52fdec9db2554c5b741e165f7b405e9b7b1dd769d3a92cb4bfe16d471b6ffae1
+PIN item.1619=1303370752cd5f4b13a50674eedab7f17790762c2a356709aa80cc83b983124e
+PIN item.1617=1367c108d2b1fa92759ababba6196af5263a3c2b45ef7a586b87b9062354b00f
+PIN item.1631=271ccb55404b53394478e67e8836c9bd07459b4e0ea1e95a850f80da9a8ae566
+PIN item.6571=616668117ea58dc1164c8bd9f1cf96fc7027d0467893ab5891cf3e2da0ef9c65
+PIN item.56398=fb4e12ab23afc75918628dd0f01652af44d72cba0c1e9be230f03173f49ea5df
+PIN item.335=e095a9c71764b00c90f98d650263fb172966989655b50b631af1b641dc05e0d0
+PIN item.359=ab247df1ad2301d68d78a7eb80b9fd2dcc3ab1b9abf88b7f006ed6bb545ddd97
+PIN item.363=c0025db352c8a5da0f0c79db4deb9b86d537429f0f8c20dccd9864856fc9fec0
+PIN item.7944=3235254715ce9ca2feee37ecf3f976ce4a09312054656d0000bcf8b90d072a24
+PIN item.383=4d65135ea55295b4c2952de4a805cc1f13ee5b2168ab665ae37f94a9c6d7e43f
+PIN item.395=7ebc94bfb7b2c4529ef9bf380c12448c0cb6a8ec27e0a611ab87bce3f1a0733b
+PIN item.15264=f95e6a9ec8a3276fa564fc58a22f41bea62b24f9edd7ec643bc1dc358e6c64fc
+PIN item.389=7c254af498fa2057be670c30209999e8f6863d35afe1e97d1ae661fcdfd40861
+PIN item.15270=aa82e7416ac452664a99be2032c640a497fb76aa1d24d852c5bf36d70004d145
+PIN item.12159=709d7fb227d5c2a16eb6738853e9f71ff0168550010fe9bfc933b11bff8401a2
+PIN item.12160=f9cb23950e894f42e42d14a63720f3b90ca0dd37508326ebc74b1fba28fad638
+PIN item.12163=5404bdb0e59fa5b44d08eb7c2f4e77d5b97b0a044823faeaf5df0aa2d3b5c5ec
+PIN item.55623=5ceb1cecd447d939b736a68572dd0ab37f736937099d0fe3dfc1525e245401f4
+PIN item.55625=64b3c07765e4b5034d752cb574d7d74795278d3d18b0781322ac4fac59155906
+PIN item.55627=0ee40ed00c070b7a2c7b027e6fcf32d09f7b6aa14c315a5d45becdc17e972091
+PIN item.55629=001002c3fc79e111b7c7c69d972eef8de870684feee2dc6c98142ddf1074a1a7
+PIN item.55631=a3045a6aa0a3782e02f94612efdd90c5ad0e234086824758c8ff567a41419058
+PIN item.29239=e82b76a0262f9cd7703f677b62b7ea02d46f9e336e47d6688bf0c4d07df427d1
+PIN item.29241=80390defc70f3f1f32cbbbaf6de1e90fe0b27fba7309a40b4ddd5d35a9a0769a
+PIN item.29243=b0064870fada9962c62c55adc4d0dfed2ed06b7429b85e95699c68569a7878b5
+PIN item.29245=fd371e73e74e07d68de9727e4095d945bd9b42d333cc80cc3bec2f3cc0e5b8e8
+PIN item.29247=5ba0086d5bed0781afc75ea517c93e41e6732bd5e8fb7f7ca7b5f8199eb83496
+PIN item.29249=a9b5f31a22331a3ffdddf0f6d60862a4ba0876df787c4ebc89702737afc0cd5a
+PIN item.29251=d27cf30c1ce34b3ca7aff4d11004b6438b049468538c1822b3dd621168cf792c
+PIN item.29253=b43b225d7c486be2fe0492ef36d615dde8b1bad55bf758416aa88a7a309745e8
+PIN item.29255=ed62eac9c56f7493b751aec46ebf0dd87ace90618dccf567e0146fdada7e6a17
+PIN item.29257=f49302905024943bfda54fcdb99960c055c6f20111f6d1373d385a5fe725c5bf
+PIN item.29259=5dad1919ff60d260af7205869f2747ea43d6ab7d4be8576e25d3f5da3b31c367
+PIN item.29260=9e3996bc425892896ae4448b5ee3350780705640fcb76ce2728783b63d9a19c3
+PIN item.29261=eb20477a081ef4bdefae3ff925d6396d6ef1fb8b9051e83a74c36b3bbdc3e5a5
+PIN item.29262=7c096cf361c66670123f6976fda0a54c9d48a97e93e1439e27744dcc61e868c5
+PIN item.29263=1dd844ae354825b198be22bc296bcf6de6023586f977059f2b33d2fee6a7b865
+PIN item.29264=e9107dbfc19913ca8571dc05b2e1ab2935dca7d9dab6d9d0cb340cf9f5da7296
+PIN item.29265=13a3630e85318260ddc6cf4b2091c107bf8536dfaedb5493aac2eb76ce00cd34
+PIN item.29266=ba1d5c0344daba627bb522ca79c7e54a6339cb1c72146abde086dfd76b621bf2
+PIN item.29267=43e0800435727bedcb12cffcafbac3a6bdcc53463342785d42a7da298bd75aba
+PIN item.29268=572f68eb6b56048054d42aafb78d5d58d01083966dd62947cba3f1c3ba18ebc8
+PIN item.29269=aab233517f9cf601df1d90926a6109524e4d05b89b75cbddbb5a63c6e89b91d3
+PIN item.29271=f5b9ed817ea5bdf02eda213490beced255258ce85ed8165a7e16b22bd4d5e594
+PIN item.29273=48f70319c8070f6152424c85e6324986ce95bb6f176b7b83d717a05d5f55940c
+PIN item.29275=29405a1a3f065c032d99b7dd6ae30bdf9118a91ab360e3559f230c564c5666eb
+PIN item.29277=6778ce6c988ce6cc9d47af8ec2e381200a27cf1fd692f550aa2d263b1c9bd705
+PIN item.29279=e9aba2b705b6e302ccc5440dded263217e6964bfbbd3a3916969544b969f7e49
+PIN item.29281=14b333b8dc702cf06eb841c3dadcb30a7b03440933d975cd9b64d2415e231502
+PIN item.29283=62e0acb3eb7bd039407ca3635f043e4fca6cee0d46a2f9f0654c3ea9316cd4f0
+PIN item.29285=31be73c05827e6c1929be9c91021b5d7238da680be5de98e5e7c2618f90c5c26
+PIN item.51490=ad2e6ae9bec09830c9c82cb1e26a5867ed00c35be31e4f9d3a988d6f9e186076
+PIN item.29287=0be348289c13ca01e6c822ff9cb7fc3d58d4900da45bb8bcc27cbba1f9ade838
+PIN item.29289=59cc095665d47eb6fe93a831ed9cf97d8838d88eab346eacce81fd1033e8b028
+PIN item.29290=c4c0e031322a5974360083306b7daedcd520f3a255ff8b2ea934aca1316047c3
+PIN item.29292=7b6910cfcaf3cdeb29afe0c8425da122d943aa9722a39c288969ece0413a1873
+PIN item.31313=372b64354a66e74b3f4e327cb5e45059b42aaca04ab1976cf14bdb2b92d768bc
+PIN item.31315=2ee6695982ff0cc21ff811d4b46ef2d20f31e18e7b3752d188457b9ae7a1b526
+PIN item.31317=a076c2f24e277cec4aa4e6443170983e87e555b686787121e5b84c056234a902
+PIN item.31319=3790965f8bcdebe10a2fe0917fc69245b9baba8ba2793e7b24e6ea1d86e2926a
+PIN item.31320=feecf915363abc482265917136156e396f5db6c75b27ba39827cb54e6734e336
+PIN item.31321=d7b44339bbf0397d76bf1ad73ab4bf49c6bb724f57a6654180f10afde7952fdb
+PIN item.31322=b3d8f8cefd414d7f405a3603d721070b68c5a6ecdfb8e4bb3bf0472fc8df75c9
+PIN item.31324=f3b291c16c89107dd57aacf7f7bb577c04ab7aecdbb2a864495ea29cab76aeb9
+PIN varbit.52328=42ec177ed3e6eeb6042f3b0437387742c227fd01464f114341861fd3e758cba4
+== G. PRODUCT SANITY (level / xp / inputs already read in section F order) ==
+ITEM 440 name=Iron ore stack=false opts=[null, null, null, null, drop] level2645=15 xp10_2697=37 cat2640=26 out2653=-1
+ITEM 442 name=Silver ore stack=false opts=[null, null, null, null, drop] level2645=22 xp10_2697=52 cat2640=26 out2653=-1
+ITEM 453 name=Coal stack=false opts=[null, null, null, null, drop] level2645=24 xp10_2697=60 cat2640=26 out2653=-1
+ITEM 447 name=Mithril ore stack=false opts=[null, null, null, null, drop] level2645=37 xp10_2697=133 cat2640=26 out2653=-1
+ITEM 44820 name=Luminite stack=false opts=[null, null, null, null, drop] level2645=43 xp10_2697=157 cat2640=26 out2653=-1
+ITEM 449 name=Adamantite ore stack=false opts=[null, null, null, null, drop] level2645=48 xp10_2697=157 cat2640=26 out2653=-1
+ITEM 451 name=Runite ore stack=false opts=[null, null, null, null, drop] level2645=55 xp10_2697=232 cat2640=26 out2653=-1
+ITEM 44822 name=Orichalcite ore stack=false opts=[null, null, null, null, drop] level2645=62 xp10_2697=245 cat2640=26 out2653=-1
+ITEM 44824 name=Drakolith stack=false opts=[null, null, null, null, drop] level2645=65 xp10_2697=259 cat2640=26 out2653=-1
+ITEM 44826 name=Necrite ore stack=false opts=[null, null, null, null, drop] level2645=71 xp10_2697=277 cat2640=26 out2653=-1
+ITEM 44828 name=Phasmatite stack=false opts=[null, null, null, null, drop] level2645=77 xp10_2697=286 cat2640=26 out2653=-1
+ITEM 21778 name=Banite ore stack=false opts=[null, null, null, null, drop] level2645=86 xp10_2697=304 cat2640=26 out2653=-1
+ITEM 44830 name=Light animica stack=false opts=[null, null, null, null, drop] level2645=97 xp10_2697=326 cat2640=26 out2653=-1
+ITEM 44832 name=Dark animica stack=false opts=[null, null, null, null, drop] level2645=95 xp10_2697=326 cat2640=26 out2653=-1
+ITEM 1521 name=Oak logs stack=false opts=[Craft, Light, null, null, drop] level2645=13 xp10_2697=33 cat2640=26 out2653=-1
+ITEM 1519 name=Willow logs stack=false opts=[Craft, Light, null, null, drop] level2645=32 xp10_2697=73 cat2640=26 out2653=-1
+ITEM 1517 name=Maple logs stack=false opts=[Craft, Light, null, null, drop] level2645=49 xp10_2697=100 cat2640=26 out2653=-1
+ITEM 1515 name=Yew logs stack=false opts=[Craft, Light, null, null, drop] level2645=72 xp10_2697=152 cat2640=26 out2653=-1
+ITEM 1513 name=Magic logs stack=false opts=[Craft, Light, null, null, drop] level2645=93 xp10_2697=217 cat2640=26 out2653=-1
+ITEM 1621 name=Uncut emerald stack=false opts=[Craft, null, null, null, drop] level2645=26 xp10_2697=57 cat2640=26 out2653=-1
+ITEM 1619 name=Uncut ruby stack=false opts=[Craft, null, null, null, drop] level2645=33 xp10_2697=74 cat2640=26 out2653=-1
+ITEM 1617 name=Uncut diamond stack=false opts=[Craft, null, null, null, drop] level2645=42 xp10_2697=91 cat2640=26 out2653=-1
+ITEM 1631 name=Uncut dragonstone stack=false opts=[Craft, null, null, null, drop] level2645=58 xp10_2697=120 cat2640=26 out2653=-1
+ITEM 6571 name=Uncut onyx stack=false opts=[Craft, null, null, null, drop] level2645=97 xp10_2697=234 cat2640=26 out2653=-1
+ITEM 56398 name=Uncut moonstone stack=false opts=[Craft, null, null, null, drop] level2645=91 xp10_2697=212 cat2640=26 out2653=-1
+ITEM 335 name=Raw trout stack=false opts=[null, null, null, null, drop] level2645=16 xp10_2697=36 cat2640=26 out2653=-1
+ITEM 359 name=Raw tuna stack=false opts=[null, null, null, null, drop] level2645=36 xp10_2697=77 cat2640=26 out2653=-1
+ITEM 363 name=Raw bass stack=false opts=[null, null, null, null, drop] level2645=46 xp10_2697=96 cat2640=26 out2653=-1
+ITEM 7944 name=Raw monkfish stack=false opts=[null, null, null, null, drop] level2645=66 xp10_2697=137 cat2640=26 out2653=-1
+ITEM 383 name=Raw shark stack=false opts=[null, null, null, null, drop] level2645=76 xp10_2697=281 cat2640=26 out2653=-1
+ITEM 395 name=Raw sea turtle stack=false opts=[null, null, null, null, drop] level2645=82 xp10_2697=292 cat2640=26 out2653=-1
+ITEM 15264 name=Raw cavefish stack=false opts=[null, null, null, null, drop] level2645=87 xp10_2697=315 cat2640=26 out2653=-1
+ITEM 389 name=Raw manta ray stack=false opts=[null, null, null, null, drop] level2645=93 xp10_2697=313 cat2640=26 out2653=-1
+ITEM 15270 name=Raw rocktail stack=false opts=[null, null, null, null, drop] level2645=98 xp10_2697=338 cat2640=26 out2653=-1
+ITEM 12159 name=Green charm stack=true opts=[null, null, null, null, drop] level2645=64 xp10_2697=134 cat2640=26 out2653=10
+ITEM 12160 name=Crimson charm stack=true opts=[null, null, null, null, drop] level2645=74 xp10_2697=154 cat2640=26 out2653=10
+ITEM 12163 name=Blue charm stack=true opts=[null, null, null, null, drop] level2645=84 xp10_2697=174 cat2640=26 out2653=10
+ITEM 55623 name=Broken memento stack=false opts=[null, null, null, null, drop] level2645=5 xp10_2697=14 cat2640=26 out2653=-1
+ITEM 55625 name=Fragile memento stack=false opts=[null, null, null, null, drop] level2645=21 xp10_2697=50 cat2640=26 out2653=-1
+ITEM 55627 name=Spirit memento stack=false opts=[null, null, null, null, drop] level2645=60 xp10_2697=232 cat2640=26 out2653=-1
+ITEM 55629 name=Robust memento stack=false opts=[null, null, null, null, drop] level2645=90 xp10_2697=300 cat2640=26 out2653=-1
+ITEM 55631 name=Powerful memento stack=false opts=[null, null, null, null, drop] level2645=95 xp10_2697=326 cat2640=26 out2653=-1
+ITEM 29239 name=Portent of restoration I stack=false opts=[null, null, null, null, drop] level2645=2 xp10_2697=10 cat2640=26 out2653=-1
+ITEM 29241 name=Portent of restoration II stack=false opts=[null, null, null, null, drop] level2645=15 xp10_2697=34 cat2640=26 out2653=-1
+ITEM 29243 name=Portent of restoration III stack=false opts=[null, null, null, null, drop] level2645=25 xp10_2697=56 cat2640=26 out2653=-1
+ITEM 29245 name=Portent of restoration IV stack=false opts=[null, null, null, null, drop] level2645=35 xp10_2697=76 cat2640=26 out2653=-1
+ITEM 29247 name=Portent of restoration V stack=false opts=[null, null, null, null, drop] level2645=45 xp10_2697=94 cat2640=26 out2653=-1
+ITEM 29249 name=Portent of restoration VI stack=false opts=[null, null, null, null, drop] level2645=55 xp10_2697=115 cat2640=26 out2653=-1
+ITEM 29251 name=Portent of restoration VII stack=false opts=[null, null, null, null, drop] level2645=65 xp10_2697=136 cat2640=26 out2653=-1
+ITEM 29253 name=Portent of restoration VIII stack=false opts=[null, null, null, null, drop] level2645=75 xp10_2697=155 cat2640=26 out2653=-1
+ITEM 29255 name=Portent of restoration IX stack=false opts=[null, null, null, null, drop] level2645=86 xp10_2697=193 cat2640=26 out2653=-1
+ITEM 29257 name=Portent of restoration X stack=false opts=[null, null, null, null, drop] level2645=97 xp10_2697=234 cat2640=26 out2653=-1
+ITEM 29259 name=Attuned portent of restoration I stack=false opts=[null, null, null, null, drop] level2645=5 xp10_2697=15 cat2640=26 out2653=-1
+ITEM 29260 name=Attuned portent of restoration II stack=false opts=[null, null, null, null, drop] level2645=18 xp10_2697=39 cat2640=26 out2653=-1
+ITEM 29261 name=Attuned portent of restoration III stack=false opts=[null, null, null, null, drop] level2645=27 xp10_2697=58 cat2640=26 out2653=-1
+ITEM 29262 name=Attuned portent of restoration IV stack=false opts=[null, null, null, null, drop] level2645=37 xp10_2697=78 cat2640=26 out2653=-1
+ITEM 29263 name=Attuned portent of restoration V stack=false opts=[null, null, null, null, drop] level2645=47 xp10_2697=97 cat2640=26 out2653=-1
+ITEM 29264 name=Attuned portent of restoration VI stack=false opts=[null, null, null, null, drop] level2645=57 xp10_2697=118 cat2640=26 out2653=-1
+ITEM 29265 name=Attuned portent of restoration VII stack=false opts=[null, null, null, null, drop] level2645=67 xp10_2697=138 cat2640=26 out2653=-1
+ITEM 29266 name=Attuned portent of restoration VIII stack=false opts=[null, null, null, null, drop] level2645=77 xp10_2697=158 cat2640=26 out2653=-1
+ITEM 29267 name=Attuned portent of restoration IX stack=false opts=[null, null, null, null, drop] level2645=87 xp10_2697=197 cat2640=26 out2653=-1
+ITEM 29268 name=Attuned portent of restoration X stack=false opts=[null, null, null, null, drop] level2645=98 xp10_2697=236 cat2640=26 out2653=-1
+ITEM 29269 name=Sign of respite I stack=false opts=[null, Wear, null, null, drop] level2645=8 xp10_2697=20 cat2640=26 out2653=-1
+ITEM 29271 name=Sign of respite II stack=false opts=[null, Wear, null, null, drop] level2645=23 xp10_2697=53 cat2640=26 out2653=-1
+ITEM 29273 name=Sign of respite III stack=false opts=[null, Wear, null, null, drop] level2645=38 xp10_2697=79 cat2640=26 out2653=-1
+ITEM 29275 name=Sign of the porter I stack=false opts=[null, Wear, null, Check items, drop] level2645=6 xp10_2697=17 cat2640=26 out2653=-1
+ITEM 29277 name=Sign of the porter II stack=false opts=[null, Wear, null, Check items, drop] level2645=28 xp10_2697=59 cat2640=26 out2653=-1
+ITEM 29279 name=Sign of the porter III stack=false opts=[null, Wear, null, Check-items, drop] level2645=48 xp10_2697=99 cat2640=26 out2653=-1
+ITEM 29281 name=Sign of the porter IV stack=false opts=[null, Wear, null, Check-items, drop] level2645=68 xp10_2697=139 cat2640=26 out2653=-1
+ITEM 29283 name=Sign of the porter V stack=false opts=[null, Wear, null, Check items, drop] level2645=88 xp10_2697=200 cat2640=26 out2653=-1
+ITEM 29285 name=Sign of the porter VI stack=false opts=[null, Wear, null, Check items, drop] level2645=94 xp10_2697=240 cat2640=26 out2653=-1
+ITEM 51490 name=Sign of the porter VII stack=false opts=[null, Wear, null, Check items, drop] level2645=99 xp10_2697=300 cat2640=26 out2653=-1
+ITEM 29287 name=Sign of item protection stack=false opts=[null, Wear, null, null, drop] level2645=69 xp10_2697=140 cat2640=26 out2653=-1
+ITEM 29289 name=Portent of item protection stack=false opts=[null, null, null, null, drop] level2645=92 xp10_2697=213 cat2640=26 out2653=-1
+ITEM 29290 name=Sign of life stack=false opts=[null, Wear, Check cooldown, null, drop] level2645=78 xp10_2697=160 cat2640=26 out2653=-1
+ITEM 29292 name=Portent of life stack=false opts=[null, null, Check cooldown, null, drop] level2645=99 xp10_2697=240 cat2640=26 out2653=-1
+ITEM 31313 name=Portent of degradation I stack=false opts=[null, null, null, null, drop] level2645=75 xp10_2697=155 cat2640=26 out2653=-1
+ITEM 31315 name=Portent of degradation II stack=false opts=[null, null, null, null, drop] level2645=86 xp10_2697=193 cat2640=26 out2653=-1
+ITEM 31317 name=Portent of degradation III stack=false opts=[null, null, null, null, drop] level2645=97 xp10_2697=234 cat2640=26 out2653=-1
+ITEM 31319 name=Attuned portent of degradation I stack=false opts=[null, null, null, null, drop] level2645=77 xp10_2697=158 cat2640=26 out2653=-1
+ITEM 31320 name=Attuned portent of degradation II stack=false opts=[null, null, null, null, drop] level2645=87 xp10_2697=197 cat2640=26 out2653=-1
+ITEM 31321 name=Attuned portent of degradation III stack=false opts=[null, null, null, null, drop] level2645=98 xp10_2697=236 cat2640=26 out2653=-1
+ITEM 31322 name=Sign of death stack=false opts=[null, Wear, Check cooldown, null, drop] level2645=79 xp10_2697=160 cat2640=26 out2653=-1
+ITEM 31324 name=Portent of death stack=false opts=[null, null, Check cooldown, null, drop] level2645=99 xp10_2697=240 cat2640=26 out2653=-1

@@ -1,0 +1,15 @@
+{{Dialogue|item}}
+
+==Tooltip==
+{{Item tooltip|<poem>
+Item to craft: Masterwork bow
+Progress: [number]/85 ([number]%)
+</poem>}}
+
+==String==
+* {{Tact|(Make-X interface for masterwork crafting opens.)}}
+* {{Tcond|After successfully selecting the untightened masterwork bow:}}
+** {{Qact|The player begins or continues stringing the masterwork bow.}}
+** {{RSFont|You begin to carefully string the masterwork bow.}}
+** {{Tcond|When completing the stringing:}}
+*** {{Tact|removes=[[unstrung masterwork bow]] and [[waxed masterwork string]]}} {{Tact|receives=[[Masterwork bow (untightened)|untightened masterwork bow]]}}

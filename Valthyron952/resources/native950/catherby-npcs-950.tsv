@@ -1,0 +1,51 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 3 of 30 rows are blocked.
+#
+# 30 source rows -> 30 placed rows over 22 distinct ids (0 duplicate id+tile, 0 refused).
+563	2803	3426	0	0	Arhein	catherby
+23223	2793	3438	0	0	Banker	catherby
+23224	2793	3440	0	0	Banker	catherby
+23223	2793	3441	0	0	Banker	catherby
+562	2795	3428	0	0	Candle-maker	catherby
+2324	2784	3463	0	0	Dantaera	catherby
+14920	2794	3427	0	5	Guard	catherby
+14920	2807	3438	0	5	Guard	catherby
+576	2824	3429	0	0	Harry	catherby
+575	2825	3455	0	0	Hickton	catherby
+1	2803	3431	0	5	Man	catherby
+1	2805	3428	0	5	Man	catherby
+2234	2808	3435	0	0	Master Farmer	catherby
+23221	2804	3434	0	0	Merchant	catherby
+23222	2811	3434	0	0	Merchant	catherby
+8705	2849	3437	0	0	Musician	catherby
+# NPCSPAWNS seers-catherby (29 Sep 2026): Keep Le Faye completed to the [[Renegade Knight]] LocLines (3 on plane 0, 5 on plane 1).
+237	2766	3406	1	5	Renegade Knight	catherby
+237	2766	3397	0	5	Renegade Knight	catherby
+237	2767	3399	0	5	Renegade Knight	catherby
+237	2773	3399	0	5	Renegade Knight	catherby
+237	2770	3396	1	5	Renegade Knight	catherby
+237	2767	3400	1	5	Renegade Knight	catherby
+237	2771	3402	1	5	Renegade Knight	catherby
+237	2774	3405	1	5	Renegade Knight	catherby
+247	2769	3403	2	5	Sir Mordred	catherby
+3021	2789	3465	0	0	Tool leprechaun	catherby
+4653	2793	3407	0	0	Trader Crewmember	catherby
+4656	2794	3407	0	0	Trader Crewmember	catherby
+89	2785	3461	0	5	Unicorn	catherby
+2305	2785	3453	0	0	Vanessa	catherby
+3679	2805	3462	0	0	Vestri	catherby
+97	2834	3470	0	5	White wolf	catherby
+97	2837	3463	0	5	White wolf	catherby
+97	2840	3458	0	5	White wolf	catherby

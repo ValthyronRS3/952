@@ -1,0 +1,22 @@
+Tutorial Island canopy and fishing-facing fixes (2026-09-30)
+
+Paired-cache evidence:
+- tools/tutorial-island/canopy-pairs.json records all 84 tutorial tree placements and exact matching upper canopy.
+- Tree110927 at3810,4248,plane0,rotation3 pairs with Tree84047 at3809,4247,plane1,rotation3. Crown model140078.
+- All pairs have upper anchor(x-1,y-1,plane1), same rotation; 39 distinct crown definitions. Exact coordinates and IDs are used, not a broad nearby-object search.
+- Resource pins expanded55->97: 39 crown definitions plus three raw map loc files.
+
+Changes:
+- Successful tutorial chop replaces trunk and removes only its exact original mapped canopy. The existing14tick regrowth restores both together; cancelled work changes neither, and another replacement is not overwritten.
+- Native950ObjectsView retains ordinary same-plane filtering but admits exact authored tutorial upper canopy mutations to plane0 viewers. Existing native zone/LOC_DEL/LOC_ADD publishes disappearance and regrowth, including late viewers.
+- Tutorial fishing captures its facing target index and clears it on completion/cancel only if still owned. A later different actor-facing target survives stale cleanup.
+
+Validation uses immutable tools/tutorial-island/release2/engine.jar and dependencies, with only changed classes/resources overlaid. No live build/classes used.
+- Baseline tree failure: presentation-baseline-tree.log (Chopping hides upper canopy).
+- Baseline fishing failure: presentation-baseline-fish.log (Completed fishing releases its facing target).
+- Native950TutorialIslandPresentationAcceptance PASS28: all84 exact map pairs, unrelated-plane filtering, encrypted chop/fish inputs, upperplane native zone bytes, late viewer, regrowth, cancellation, replacement and actual walking cleanup.
+- Native950TutorialIslandLessonsAcceptance PASS94,62encrypted inputs/2388decoded frames.
+- Native950TutorialIslandDepartureAcceptance PASS35, including real save/relogin and bank merge rejection.
+- Logs: presentation-regression-presentation.log, presentation-regression-lessons.log, presentation-regression-departure.log.
+
+Existing files backed up under backups/tutorial-island/bugfixes retaining repository-relative paths. No deployment or restart performed. Root owns first-door corrections separately.

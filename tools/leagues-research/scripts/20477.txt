@@ -1,0 +1,31 @@
+// script 20477 args int=1 str=0
+0000 iload                        0
+0001 push                         -1
+0002 branch_eq                    1
+0003 branch                       2
+0004 push                         16
+0005 return                       0
+0006 iload                        0
+0007 op947_8b9                    0
+0008 sstore                       0
+0009 iload                        0
+0010 op947_87a                    0
+0011 istore                       1
+0012 iload                        0
+0013 op947_823                    0
+0014 istore                       2
+0015 sload                        0
+0016 iload                        1
+0017 iload                        2
+0018 op947_326                    0
+0019 istore                       3
+0020 iload                        2
+0021 gosub                        11432
+0022 istore                       4
+0023 iload                        3
+0024 iload                        4
+0025 multiply                     0
+0026 return                       0
+0027 push                         0
+0028 return                       0
+SWITCHES []

@@ -1,0 +1,45 @@
+# SKILLS15 agility (4-5 Oct 2026): Agility shortcuts the current wiki lists (Agility #Normal shortcuts; obstacle pages) that the
+# earlier passes did not route. Placements read from the 2721 map with tools/agility/skills15/AgFind.java; each crossing is the
+# pair tools/agility/skills15/AgCross.java (copy of AgilityShortcutRoute950Probe) accepts: both tiles free, separated by the
+# footprint, not joined by a 22-tile walk. Same columns as agility-courses-950.tsv.
+#course	stage	id	x	y	plane	type	rot	option	level	boostable	xp	ex	ey	ep	dx	dy	dp	move	render	anim	duration	fail	path
+# Climbing rocks (Yanille) 2298 @2561,3108 type 5: Agility info level 5 / xp 25; "Only accessible from south side." (one way).
+9	-1	2298	2561	3108	0	5	1	Climb-up	5	1	25	2561	3107	0	2561	3109	0	CLIMB	-1	3378	3	NONE	-
+# Crevice (Edgeville Dungeon) 127852 @3151,9905 2x3: level 51 / xp 10 (replaced the Pipe, Agility update history 4 Dec 2023).
+9	-1	127852	3151	9905	0	10	0	Squeeze-through	51	1	10	3150	9905	0	3153	9905	0	WALK	295	-1	0	NONE	-
+9	-1	127852	3151	9905	0	10	0	Squeeze-through	51	1	10	3153	9905	0	3150	9905	0	WALK	295	-1	0	NONE	-
+# Balancing ledge (Yanille Agility dungeon) 2303 @2580,9513 / 35969 @2580,9519 (one ledge): Agility #Normal shortcuts "40 ... 22.5".
+9	-1	2303	2580	9513	0	22	2	Walk-across	40	1	22.5	2580	9512	0	2580	9520	0	WALK	157	-1	0	NONE	-
+9	-1	2303	2580	9513	0	22	2	Walk-across	40	1	22.5	2580	9520	0	2580	9512	0	WALK	157	-1	0	NONE	-
+9	-1	35969	2580	9519	0	22	2	Walk-across	40	1	22.5	2580	9512	0	2580	9520	0	WALK	157	-1	0	NONE	-
+9	-1	35969	2580	9519	0	22	2	Walk-across	40	1	22.5	2580	9520	0	2580	9512	0	WALK	157	-1	0	NONE	-
+# Monkey bars (Yanille Agility dungeon) 2321 @2598/2599,9489/9494: Agility #Normal shortcuts "57 ... 20". Swing sequence 16069 (the
+# Burthorpe monkey bars' own, frame sounds 6008/6376) as an exact move: INFERRED.
+9	-1	2321	2598	9489	0	10	2	Swing across	57	1	20	2598	9495	0	2598	9488	0	CLIMB	-1	16069	4	NONE	-
+9	-1	2321	2598	9489	0	10	2	Swing across	57	1	20	2598	9488	0	2598	9495	0	CLIMB	-1	16069	4	NONE	-
+9	-1	2321	2598	9494	0	10	2	Swing across	57	1	20	2598	9495	0	2598	9488	0	CLIMB	-1	16069	4	NONE	-
+9	-1	2321	2598	9494	0	10	2	Swing across	57	1	20	2598	9488	0	2598	9495	0	CLIMB	-1	16069	4	NONE	-
+9	-1	2321	2599	9489	0	10	2	Swing across	57	1	20	2599	9495	0	2599	9488	0	CLIMB	-1	16069	4	NONE	-
+9	-1	2321	2599	9489	0	10	2	Swing across	57	1	20	2599	9488	0	2599	9495	0	CLIMB	-1	16069	4	NONE	-
+9	-1	2321	2599	9494	0	10	2	Swing across	57	1	20	2599	9495	0	2599	9488	0	CLIMB	-1	16069	4	NONE	-
+9	-1	2321	2599	9494	0	10	2	Swing across	57	1	20	2599	9488	0	2599	9495	0	CLIMB	-1	16069	4	NONE	-
+# Rocks (Cairn Isle) 2231 @2792/2794,2978-2980 (type 22): Agility info level 15 / xp 1; Transcript: "You need an agility of at least 15
+# to attempt this task." Crossing 2791,y <-> 2795,y.
+9	-1	2231	2792	2978	0	22	2	Climb	15	1	1	2791	2978	0	2795	2978	0	CLIMB	-1	3378	3	NONE	-
+9	-1	2231	2792	2978	0	22	2	Climb	15	1	1	2795	2978	0	2791	2978	0	CLIMB	-1	3378	3	NONE	-
+9	-1	2231	2792	2979	0	22	2	Climb	15	1	1	2791	2979	0	2795	2979	0	CLIMB	-1	3378	3	NONE	-
+9	-1	2231	2792	2979	0	22	2	Climb	15	1	1	2795	2979	0	2791	2979	0	CLIMB	-1	3378	3	NONE	-
+9	-1	2231	2792	2980	0	22	2	Climb	15	1	1	2791	2980	0	2795	2980	0	CLIMB	-1	3378	3	NONE	-
+9	-1	2231	2792	2980	0	22	2	Climb	15	1	1	2795	2980	0	2791	2980	0	CLIMB	-1	3378	3	NONE	-
+9	-1	2231	2794	2978	0	22	0	Climb	15	1	1	2791	2978	0	2795	2978	0	CLIMB	-1	3378	3	NONE	-
+9	-1	2231	2794	2978	0	22	0	Climb	15	1	1	2795	2978	0	2791	2978	0	CLIMB	-1	3378	3	NONE	-
+9	-1	2231	2794	2979	0	22	0	Climb	15	1	1	2791	2979	0	2795	2979	0	CLIMB	-1	3378	3	NONE	-
+9	-1	2231	2794	2979	0	22	0	Climb	15	1	1	2795	2979	0	2791	2979	0	CLIMB	-1	3378	3	NONE	-
+9	-1	2231	2794	2980	0	22	0	Climb	15	1	1	2791	2980	0	2795	2980	0	CLIMB	-1	3378	3	NONE	-
+9	-1	2231	2794	2980	0	22	0	Climb	15	1	1	2795	2980	0	2791	2980	0	CLIMB	-1	3378	3	NONE	-
+# Rocks (Death Plateau) 35391 (version "Regular (2)"): Agility info level 15 / xp 1 (third infobox). The 2900,3608 placement is
+# owned by Native950QTrollStrongholdRoute (climbing boots rule, Troll Stronghold native) and is not duplicated here.
+9	-1	35391	2833	3592	0	10	0	Climb	15	1	1	2835	3591	0	2835	3593	0	CLIMB	-1	3378	3	NONE	-
+9	-1	35391	2833	3592	0	10	0	Climb	15	1	1	2835	3593	0	2835	3591	0	CLIMB	-1	3378	3	NONE	-
+9	-1	35391	2834	3626	0	10	3	Climb	15	1	1	2833	3628	0	2835	3628	0	CLIMB	-1	3378	3	NONE	-
+9	-1	35391	2834	3626	0	10	3	Climb	15	1	1	2835	3628	0	2833	3628	0	CLIMB	-1	3378	3	NONE	-

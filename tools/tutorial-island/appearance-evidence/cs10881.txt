@@ -1,0 +1,459 @@
+0000 035e iload        0
+0001 0511 push         (0, 8684)
+0002 0540              0
+0003 0592 istore       1
+0004 035e iload        1
+0005 0511 push         (0, -1)
+0006 0412 branch_ne    1
+0007 0713 branch       4
+0008 035e iload        1
+0009 0895 gosub        2156
+0010 0895 gosub        42
+0011 0495 return       0
+0012 035e iload        0
+0013 0511 push         (0, 823)
+0014 0540              0
+0015 0592 istore       2
+0016 035e iload        2
+0017 0511 push         (0, -1)
+0018 0412 branch_ne    1
+0019 0713 branch       9
+0020 035e iload        2
+0021 0499              0
+0022 0511 push         (0, -2)
+0023 0647 branch_eq    1
+0024 0713 branch       2
+0025 0511 push         (0, 1)
+0026 0495 return       0
+0027 0511 push         (0, 0)
+0028 0495 return       0
+0029 035e iload        0
+0030 0511 push         (0, 4744)
+0031 0540              0
+0032 0592 istore       3
+0033 035e iload        3
+0034 0511 push         (0, 0)
+0035 03f2              1
+0036 0713 branch       2
+0037 0511 push         (0, 1)
+0038 0495 return       0
+0039 035e iload        3
+0040 0511 push         (0, 32)
+0041 00c2              0
+0042 0592 istore       4
+0043 035e iload        3
+0044 0511 push         (0, 32)
+0045 0585 divide       0
+0046 0592 istore       5
+0047 035e iload        5
+0048 051a switch       0
+0049 0713 branch       390
+0050 01ca getvar       1292800
+0051 035e iload        4
+0052 0222              0
+0053 0495 return       0
+0054 0713 branch       399
+0055 01ca getvar       1293056
+0056 035e iload        4
+0057 0222              0
+0058 0495 return       0
+0059 0713 branch       394
+0060 01ca getvar       1293312
+0061 035e iload        4
+0062 0222              0
+0063 0495 return       0
+0064 0713 branch       389
+0065 01ca getvar       1293568
+0066 035e iload        4
+0067 0222              0
+0068 0495 return       0
+0069 0713 branch       384
+0070 01ca getvar       1293824
+0071 035e iload        4
+0072 0222              0
+0073 0495 return       0
+0074 0713 branch       379
+0075 01ca getvar       1673472
+0076 035e iload        4
+0077 0222              0
+0078 0495 return       0
+0079 0713 branch       374
+0080 01ca getvar       1673728
+0081 035e iload        4
+0082 0222              0
+0083 0495 return       0
+0084 0713 branch       369
+0085 01ca getvar       1731072
+0086 035e iload        4
+0087 0222              0
+0088 0495 return       0
+0089 0713 branch       364
+0090 01ca getvar       1731328
+0091 035e iload        4
+0092 0222              0
+0093 0495 return       0
+0094 0713 branch       359
+0095 01ca getvar       1818880
+0096 035e iload        4
+0097 0222              0
+0098 0495 return       0
+0099 0713 branch       354
+0100 01ca getvar       1819136
+0101 035e iload        4
+0102 0222              0
+0103 0495 return       0
+0104 0713 branch       349
+0105 01ca getvar       1957120
+0106 035e iload        4
+0107 0222              0
+0108 0495 return       0
+0109 0713 branch       344
+0110 01ca getvar       1957376
+0111 035e iload        4
+0112 0222              0
+0113 0495 return       0
+0114 0713 branch       339
+0115 01ca getvar       2009344
+0116 035e iload        4
+0117 0222              0
+0118 0495 return       0
+0119 0713 branch       334
+0120 01ca getvar       2009600
+0121 035e iload        4
+0122 0222              0
+0123 0495 return       0
+0124 0713 branch       329
+0125 01ca getvar       2009856
+0126 035e iload        4
+0127 0222              0
+0128 0495 return       0
+0129 0713 branch       324
+0130 01ca getvar       2010112
+0131 035e iload        4
+0132 0222              0
+0133 0495 return       0
+0134 0713 branch       319
+0135 01ca getvar       2091520
+0136 035e iload        4
+0137 0222              0
+0138 0495 return       0
+0139 0713 branch       314
+0140 01ca getvar       2106368
+0141 035e iload        4
+0142 0222              0
+0143 0495 return       0
+0144 0713 branch       309
+0145 01ca getvar       2138368
+0146 035e iload        4
+0147 0222              0
+0148 0495 return       0
+0149 0713 branch       304
+0150 01ca getvar       2188800
+0151 035e iload        4
+0152 0222              0
+0153 0495 return       0
+0154 0713 branch       299
+0155 01ca getvar       2225152
+0156 035e iload        4
+0157 0222              0
+0158 0495 return       0
+0159 0713 branch       294
+0160 01ca getvar       2307584
+0161 035e iload        4
+0162 0222              0
+0163 0495 return       0
+0164 0713 branch       289
+0165 01ca getvar       2332416
+0166 035e iload        4
+0167 0222              0
+0168 0495 return       0
+0169 0713 branch       284
+0170 01ca getvar       2332672
+0171 035e iload        4
+0172 0222              0
+0173 0495 return       0
+0174 0713 branch       279
+0175 01ca getvar       2355712
+0176 035e iload        4
+0177 0222              0
+0178 0495 return       0
+0179 0713 branch       274
+0180 01ca getvar       2355968
+0181 035e iload        4
+0182 0222              0
+0183 0495 return       0
+0184 0713 branch       269
+0185 01ca getvar       2422016
+0186 035e iload        4
+0187 0222              0
+0188 0495 return       0
+0189 0713 branch       264
+0190 01ca getvar       2444544
+0191 035e iload        4
+0192 0222              0
+0193 0495 return       0
+0194 0713 branch       259
+0195 01ca getvar       2444800
+0196 035e iload        4
+0197 0222              0
+0198 0495 return       0
+0199 0713 branch       254
+0200 01ca getvar       2487808
+0201 035e iload        4
+0202 0222              0
+0203 0495 return       0
+0204 0713 branch       249
+0205 01ca getvar       2494208
+0206 035e iload        4
+0207 0222              0
+0208 0495 return       0
+0209 0713 branch       244
+0210 01ca getvar       2503680
+0211 035e iload        4
+0212 0222              0
+0213 0495 return       0
+0214 0713 branch       239
+0215 01ca getvar       2520576
+0216 035e iload        4
+0217 0222              0
+0218 0495 return       0
+0219 0713 branch       234
+0220 01ca getvar       2527232
+0221 035e iload        4
+0222 0222              0
+0223 0495 return       0
+0224 0713 branch       229
+0225 01ca getvar       2527488
+0226 035e iload        4
+0227 0222              0
+0228 0495 return       0
+0229 0713 branch       224
+0230 01ca getvar       2601472
+0231 035e iload        4
+0232 0222              0
+0233 0495 return       0
+0234 0713 branch       219
+0235 01ca getvar       2637056
+0236 035e iload        4
+0237 0222              0
+0238 0495 return       0
+0239 0713 branch       214
+0240 01ca getvar       2639872
+0241 035e iload        4
+0242 0222              0
+0243 0495 return       0
+0244 0713 branch       209
+0245 01ca getvar       2657024
+0246 035e iload        4
+0247 0222              0
+0248 0495 return       0
+0249 0713 branch       204
+0250 01ca getvar       2661888
+0251 035e iload        4
+0252 0222              0
+0253 0495 return       0
+0254 0713 branch       199
+0255 01ca getvar       2662144
+0256 035e iload        4
+0257 0222              0
+0258 0495 return       0
+0259 0713 branch       194
+0260 01ca getvar       2719232
+0261 035e iload        4
+0262 0222              0
+0263 0495 return       0
+0264 0713 branch       189
+0265 01ca getvar       2723584
+0266 035e iload        4
+0267 0222              0
+0268 0495 return       0
+0269 0713 branch       184
+0270 01ca getvar       2723840
+0271 035e iload        4
+0272 0222              0
+0273 0495 return       0
+0274 0713 branch       179
+0275 01ca getvar       2724096
+0276 035e iload        4
+0277 0222              0
+0278 0495 return       0
+0279 0713 branch       174
+0280 01ca getvar       2759424
+0281 035e iload        4
+0282 0222              0
+0283 0495 return       0
+0284 0713 branch       169
+0285 01ca getvar       2759680
+0286 035e iload        4
+0287 0222              0
+0288 0495 return       0
+0289 0713 branch       164
+0290 01ca getvar       2899712
+0291 035e iload        4
+0292 0222              0
+0293 0495 return       0
+0294 0713 branch       159
+0295 01ca getvar       2931968
+0296 035e iload        4
+0297 0222              0
+0298 0495 return       0
+0299 0713 branch       154
+0300 01ca getvar       2932224
+0301 035e iload        4
+0302 0222              0
+0303 0495 return       0
+0304 0713 branch       149
+0305 01ca getvar       2932480
+0306 035e iload        4
+0307 0222              0
+0308 0495 return       0
+0309 0713 branch       144
+0310 01ca getvar       2932736
+0311 035e iload        4
+0312 0222              0
+0313 0495 return       0
+0314 0713 branch       139
+0315 01ca getvar       2936576
+0316 035e iload        4
+0317 0222              0
+0318 0495 return       0
+0319 0713 branch       134
+0320 01ca getvar       2964480
+0321 035e iload        4
+0322 0222              0
+0323 0495 return       0
+0324 0713 branch       129
+0325 01ca getvar       2966016
+0326 035e iload        4
+0327 0222              0
+0328 0495 return       0
+0329 0713 branch       124
+0330 01ca getvar       2966272
+0331 035e iload        4
+0332 0222              0
+0333 0495 return       0
+0334 0713 branch       119
+0335 01ca getvar       2994176
+0336 035e iload        4
+0337 0222              0
+0338 0495 return       0
+0339 0713 branch       114
+0340 01ca getvar       2994432
+0341 035e iload        4
+0342 0222              0
+0343 0495 return       0
+0344 0713 branch       109
+0345 01ca getvar       2994688
+0346 035e iload        4
+0347 0222              0
+0348 0495 return       0
+0349 0713 branch       104
+0350 01ca getvar       2994944
+0351 035e iload        4
+0352 0222              0
+0353 0495 return       0
+0354 0713 branch       99
+0355 01ca getvar       3047680
+0356 035e iload        4
+0357 0222              0
+0358 0495 return       0
+0359 0713 branch       94
+0360 01ca getvar       3065856
+0361 035e iload        4
+0362 0222              0
+0363 0495 return       0
+0364 0713 branch       89
+0365 01ca getvar       3068928
+0366 035e iload        4
+0367 0222              0
+0368 0495 return       0
+0369 0713 branch       84
+0370 01ca getvar       3079424
+0371 035e iload        4
+0372 0222              0
+0373 0495 return       0
+0374 0713 branch       79
+0375 01ca getvar       3093760
+0376 035e iload        4
+0377 0222              0
+0378 0495 return       0
+0379 0713 branch       74
+0380 01ca getvar       3117312
+0381 035e iload        4
+0382 0222              0
+0383 0495 return       0
+0384 0713 branch       69
+0385 01ca getvar       3117568
+0386 035e iload        4
+0387 0222              0
+0388 0495 return       0
+0389 0713 branch       64
+0390 01ca getvar       3125504
+0391 035e iload        4
+0392 0222              0
+0393 0495 return       0
+0394 0713 branch       59
+0395 01ca getvar       3130368
+0396 035e iload        4
+0397 0222              0
+0398 0495 return       0
+0399 0713 branch       54
+0400 01ca getvar       3181824
+0401 035e iload        4
+0402 0222              0
+0403 0495 return       0
+0404 0713 branch       49
+0405 01ca getvar       3183616
+0406 035e iload        4
+0407 0222              0
+0408 0495 return       0
+0409 0713 branch       44
+0410 01ca getvar       3206912
+0411 035e iload        4
+0412 0222              0
+0413 0495 return       0
+0414 0713 branch       39
+0415 01ca getvar       3207168
+0416 035e iload        4
+0417 0222              0
+0418 0495 return       0
+0419 0713 branch       34
+0420 01ca getvar       3275776
+0421 035e iload        4
+0422 0222              0
+0423 0495 return       0
+0424 0713 branch       29
+0425 01ca getvar       3295232
+0426 035e iload        4
+0427 0222              0
+0428 0495 return       0
+0429 0713 branch       24
+0430 01ca getvar       3452672
+0431 035e iload        4
+0432 0222              0
+0433 0495 return       0
+0434 0713 branch       19
+0435 01ca getvar       3494912
+0436 035e iload        4
+0437 0222              0
+0438 0495 return       0
+0439 0713 branch       14
+0440 0511 push         (2, 'Unable to get unlocked parent struct ')
+0441 035e iload        0
+0442 0511 push         (0, 2533)
+0443 0540              0
+0444 0511 push         (2, ' with ID ')
+0445 035e iload        3
+0446 0511 push         (0, 10)
+0447 02b5              0
+0448 0511 push         (2, ' | Var no. ')
+0449 035e iload        5
+0450 0511 push         (0, 10)
+0451 02b5              0
+0452 0267              6
+0453 0895 gosub        12478
+0454 0511 push         (0, 1)
+0455 0495 return       0
+0456 0511 push         (0, 0)
+0457 0495 return       0
+SWITCHES [{0: 1, 1: 6, 2: 11, 3: 16, 4: 21, 5: 26, 6: 31, 7: 36, 8: 41, 9: 46, 10: 51, 11: 56, 12: 61, 13: 66, 14: 71, 15: 76, 16: 81, 17: 86, 18: 91, 19: 96, 20: 101, 21: 106, 22: 111, 23: 116, 24: 121, 25: 126, 26: 131, 27: 136, 28: 141, 29: 146, 30: 151, 31: 156, 32: 161, 33: 166, 34: 171, 35: 176, 36: 181, 37: 186, 38: 191, 39: 196, 40: 201, 41: 206, 42: 211, 43: 216, 44: 221, 45: 226, 46: 231, 47: 236, 48: 241, 49: 246, 50: 251, 51: 256, 52: 261, 53: 266, 54: 271, 55: 276, 56: 281, 57: 286, 58: 291, 59: 296, 60: 301, 61: 306, 62: 311, 63: 316, 64: 321, 65: 326, 66: 331, 67: 336, 68: 341, 69: 346, 70: 351, 71: 356, 72: 361, 73: 366, 74: 371, 75: 376, 76: 381, 77: 386}]

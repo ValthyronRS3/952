@@ -1,0 +1,82 @@
+SWITCHES []
+0 0511 push         (0, 0)
+1 0592 istore       1
+2 0511 push         (0, 10780)
+3 08ac              0
+4 0592 istore       2
+5 0511 push         (0, 0)
+6 0511 push         (0, 36)
+7 0511 push         (0, 10780)
+8 035e iload        0
+9 067c              0
+10 0717 sstore       0
+11 0511 push         (2, '')
+12 0717 sstore       1
+13 0511 push         (0, 0)
+14 0592 istore       3
+15 0511 push         (0, 0)
+16 0592 istore       4
+17 0511 push         (0, 96665641)
+18 05a2              0
+19 0511 push         (0, 1)
+20 0647 branch_eq    1
+21 0713 branch       58
+22 00d7 950:00d7     0
+23 035e iload        1
+24 035e iload        2
+25 03f2              1
+26 0713 branch       53
+27 0511 push         (0, 0)
+28 0511 push         (0, 0)
+29 0511 push         (0, 10781)
+30 035e iload        1
+31 067c              0
+32 0592 istore       3
+33 0511 push         (0, 0)
+34 0511 push         (0, 36)
+35 0511 push         (0, 6629)
+36 035e iload        3
+37 0895 gosub        19718
+38 067c              0
+39 0717 sstore       1
+40 025a sload        1
+41 025f              0
+42 0511 push         (0, 0)
+43 0647 branch_eq    1
+44 0713 branch       6
+45 0511 push         (0, 0)
+46 0511 push         (0, 36)
+47 0511 push         (0, 10780)
+48 035e iload        1
+49 067c              0
+50 0717 sstore       1
+51 025a sload        1
+52 025f              0
+53 0511 push         (0, 0)
+54 00ab              1
+55 0713 branch       19
+56 035e iload        3
+57 0511 push         (2, 'To: ')
+58 025a sload        1
+59 0267              2
+60 0511 push         (0, -1)
+61 07d8              0
+62 07ca              0
+63 035e iload        0
+64 035e iload        3
+65 0647 branch_eq    1
+66 0713 branch       4
+67 035e iload        4
+68 0511 push         (0, 1)
+69 0511 push         (0, 0)
+70 0610              0
+71 035e iload        4
+72 0511 push         (0, 1)
+73 001d add          0
+74 0592 istore       4
+75 035e iload        1
+76 0511 push         (0, 1)
+77 001d add          0
+78 0592 istore       1
+79 0713 branch       -57
+80 0495 return       0

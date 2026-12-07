@@ -1,0 +1,67 @@
+{{Dialogue|item}}
+
+==Attune==
+===Not next to the dark portal===
+* {{RSFont|Your nexus draws you toward the Dark Portal above the City of Um.}}
+* {{Tact|(Repeated in a pop-up:)}}
+** {{RSFont|Your nexus draws you toward the Dark Portal above the City of Um.|colour=#EBE0BC|shadow=no}}
+
+===Next to the dark portal===
+* {{Tact|removes=deathwarden nexus (unattuned)}} {{Tact|receives=deathwarden nexus}}
+* {{RSFont|Your nexus attunes itself to the necromantic energy of the Dark Portal, connecting it to its own pocket of extra dimensional space.}}
+* {{Tact|(Repeated in a pop-up:)}}
+** {{RSFont|Your nexus attunes itself to the necromantic energy of the Dark Portal, connecting it to its own pocket of extra dimensional space.|colour=#EBE0BC|shadow=no}}
+
+==Tooltip==
+{{Item Tooltip|
+<poem>
+Type : Necromancy
+Tier : 60
+[Potentially a listing of contents]
+</poem>
+}}
+
+==Fill==
+===Without compatible items in backpack===
+* {{RSFont|You have no valid items to add to your nexus.}}
+
+===With compatible items in backpack===
+* {{Qact|The player adds all compatible items from their backpack to the nexus.}}
+* {{RSFont|You fill your nexus from your inventory.}}
+
+==Check contents==
+===Without items stored===
+* {{RSFont|Your nexus is empty.}}
+
+===With items stored===
+* {{RSFont|Your nexus contains:}}
+* {{Tact|(If ectoplasm is stored:)}}
+** {{RSFont|- [number] x Ectoplasm}}
+** {{Tact|continue}}
+* {{Tact|(If spirit runes are stored:)}}
+** {{RSFont|- [number] x Spirit rune}}
+** {{Tact|continue}}
+* {{Tact|(If bone runes are stored:)}}
+** {{RSFont|- [number] x Bone rune}}
+** {{Tact|continue}}
+* {{Tact|(If flesh runes are stored:)}}
+** {{RSFont|- [number] x Flesh rune}}
+** {{Tact|continue}}
+* {{Tact|(If miasma runes are stored:)}}
+** {{RSFont|- [number] x Miasma rune}}
+
+==Retrieve contents==
+===In backpack===
+====Without items in the nexus====
+* {{RSFont|Your nexus is empty.}}
+
+====With items in the nexus====
+=====Without backpack space=====
+* {{RSFont|You don't have enough inventory space to retrieve the contents of your nexus.}}
+
+=====With backpack space=====
+* {{Qact|The player moves all items from the nexus to their backpack that they have space for.}}
+* {{RSFont|You retrieve the contents of your nexus.}}
+
+===In bank===
+* {{Qact|The player equips the nexus.}}

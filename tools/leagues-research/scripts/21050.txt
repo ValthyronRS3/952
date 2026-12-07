@@ -1,0 +1,58 @@
+// script 21050  args int=0 str=0 callers=
+0000 push                         1
+0001 istore                       0
+0002 push                         ""
+0003 sstore                       0
+0004 op947_33a                    0
+0005 push                         0
+0006 branch_eq                    1
+0007 branch                       41
+0008 getvarbit                    14947328 ; varbit 58388
+0009 push                         2
+0010 op947_454                    1
+0011 branch                       4
+0012 push                         0
+0013 istore                       0
+0014 push                         "You have unlocked the maximum number of free regions."
+0015 sstore                       0
+0016 getvarbit                    14948096 ; varbit 58391
+0017 gosub                        20931
+0018 push                         1
+0019 branch_eq                    1
+0020 branch                       4
+0021 push                         0
+0022 istore                       0
+0023 push                         "You must be a member to access this region."
+0024 sstore                       0
+0025 iload                        0
+0026 push                         0
+0027 branch_eq                    1
+0028 branch                       20
+0029 push                         0
+0030 push                         92340229
+0031 op947_e4                     0
+0032 sload                        0
+0033 push                         "<br>To continue your Leagues journey, please subscribe to RuneScape."
+0034 op947_267                    2
+0035 push                         92340357
+0036 op947_3c8                    0
+0037 gosub                        6431
+0038 push                         0
+0039 branch_eq                    1
+0040 branch                       4
+0041 push                         "Subscribe"
+0042 push                         92340358
+0043 op947_3c8                    0
+0044 branch                       3
+0045 push                         "Close"
+0046 push                         92340358
+0047 op947_3c8                    0
+0048 return                       0
+0049 getvarbit                    14948096 ; varbit 58391
+0050 gosub                        20133
+0051 push                         0
+0052 branch_eq                    1
+0053 branch                       1
+0054 gosub                        21048
+0055 return                       0
+SWITCHES []

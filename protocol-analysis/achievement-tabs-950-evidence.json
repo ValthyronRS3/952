@@ -1,0 +1,98 @@
+{
+  "availability": {
+    "varbit": 44754,
+    "parentVarp": 8728,
+    "bits": [
+      0,
+      2
+    ],
+    "meaning": "disabled-tab bitmask; zero enables the browsers"
+  },
+  "highlightScript": 13316,
+  "tabs": [
+    {
+      "ordinal": 0,
+      "button": 12,
+      "background": 13,
+      "lock": 15
+    },
+    {
+      "ordinal": 1,
+      "button": 17,
+      "background": 18,
+      "lock": 20
+    },
+    {
+      "ordinal": 2,
+      "button": 22,
+      "background": 30,
+      "lock": 32
+    },
+    {
+      "ordinal": 3,
+      "button": 23,
+      "background": 35,
+      "lock": 37
+    },
+    {
+      "ordinal": 4,
+      "button": 24,
+      "background": 25,
+      "lock": 27
+    }
+  ],
+  "scripts": {
+    "8949": [
+      "0030 getvarbit    11457024",
+      "035e iload        0",
+      "0222              0",
+      "0511 push         (0, 1)",
+      "0647 branch_eq    1",
+      "0713 branch       4",
+      "0511 push         (0, 0)",
+      "035e iload        1",
+      "00e4              0",
+      "0713 branch       3",
+      "0511 push         (0, 1)",
+      "035e iload        1",
+      "00e4              0",
+      "0495 return       0"
+    ],
+    "13316": [
+      "0511 push         (0, 18100)",
+      "0511 push         (0, 121241613)",
+      "033b              0",
+      "0511 push         (0, 18100)",
+      "0511 push         (0, 121241618)",
+      "033b              0",
+      "0511 push         (0, 18100)",
+      "0511 push         (0, 121241630)",
+      "033b              0",
+      "0511 push         (0, 18100)",
+      "0511 push         (0, 121241635)",
+      "033b              0",
+      "0511 push         (0, 18100)",
+      "0511 push         (0, 121241625)",
+      "033b              0",
+      "0511 push         (0, 18102)",
+      "035e iload        0",
+      "033b              0",
+      "035e iload        0",
+      "0511 push         (0, 121241618)",
+      "0412 branch_ne    1",
+      "0713 branch       1",
+      "0895 gosub        7944",
+      "0495 return       0"
+    ],
+    "7944": [
+      "0511 push         (0, -1)",
+      "0195 setvar       2459392",
+      "0495 return       0"
+    ]
+  },
+  "pins": {
+    "pin.12/8949/0": "ef04b6fc5dabec135b2228c7e33a8b247686aa91daa2cdca43b72abfeacff56e",
+    "pin.12/13316/0": "1e5665a1737c5f870f6d749af5a4b763a829583264689b9a3c0aadd1ef5243a4",
+    "pin.12/7944/0": "e2f3e101500cb94aee79106f9e0c924019befa72d38122aa038907b155582aaf"
+  }
+}

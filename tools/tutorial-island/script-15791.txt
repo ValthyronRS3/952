@@ -1,0 +1,41 @@
+SCRIPT 15791 SWITCHES [{10: 1, 15: 17}]
+0 0030 getvarbit    12555264
+1 051a switch       0
+2 0713 branch       31
+3 0895 gosub        6431
+4 0511 push         (0, 1)
+5 0647 branch_eq    1
+6 0713 branch       6
+7 0511 push         (2, 'Pinch to<br>zoom your camera')
+8 0511 push         (0, 55377929)
+9 03c8              0
+10 0511 push         (0, 15496)
+11 0895 gosub        15792
+12 0713 branch       5
+13 0511 push         (2, 'Use Scroll-wheel to<br>zoom your camera')
+14 0511 push         (0, 55377929)
+15 03c8              0
+16 0511 push         (0, 16207)
+17 0895 gosub        15792
+18 0713 branch       15
+19 0895 gosub        6431
+20 0511 push         (0, 1)
+21 0647 branch_eq    1
+22 0713 branch       6
+23 0511 push         (2, 'Touch and Drag to<br>rotate your camera')
+24 0511 push         (0, 55377929)
+25 03c8              0
+26 0511 push         (0, 16208)
+27 0895 gosub        15792
+28 0713 branch       5
+29 0511 push         (2, 'Press Scroll-wheel and Drag to<br>rotate your camera')
+30 0511 push         (0, 55377929)
+31 03c8              0
+32 0511 push         (0, 16209)
+33 0895 gosub        15792
+34 0511 push         (0, 55377928)
+35 0511 push         (0, -1)
+36 0511 push         (0, 28554)
+37 0511 push         (2, 'Continue')
+38 0895 gosub        13969
+39 0495 return       0

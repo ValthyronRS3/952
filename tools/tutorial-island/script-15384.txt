@@ -1,0 +1,105 @@
+SCRIPT 15384 SWITCHES [{6: 1}]
+0 0895 gosub        15381
+1 0511 push         (0, 0)
+2 0195 setvar       35309824
+3 0511 push         (0, 1)
+4 0592 istore       1
+5 0511 push         (0, 2)
+6 0592 istore       2
+7 0511 push         (0, 0)
+8 0592 istore       3
+9 0511 push         (0, 37945368)
+10 0511 push         (0, 37945346)
+11 035e iload        1
+12 0511 push         (0, 37945372)
+13 0511 push         (0, 37945347)
+14 035e iload        2
+15 0511 push         (0, 37945376)
+16 0511 push         (0, 37945348)
+17 035e iload        3
+18 0895 gosub        15786
+19 0511 push         (0, 0)
+20 0592 istore       4
+21 0511 push         (0, 0)
+22 0592 istore       5
+23 0511 push         (0, 0)
+24 0592 istore       6
+25 0511 push         (0, 0)
+26 0592 istore       7
+27 0511 push         (0, 0)
+28 0592 istore       8
+29 0511 push         (0, 0)
+30 0592 istore       9
+31 0895 gosub        15536
+32 051a switch       0
+33 0713 branch       10
+34 0511 push         (0, 3)
+35 0592 istore       4
+36 0511 push         (0, 6)
+37 0592 istore       5
+38 0030 getvarbit    10218752
+39 0511 push         (0, 14)
+40 00ab              1
+41 0713 branch       2
+42 0511 push         (0, 7)
+43 0592 istore       6
+44 0511 push         (0, 37945356)
+45 0511 push         (0, 37945351)
+46 035e iload        4
+47 0511 push         (0, 37945360)
+48 0511 push         (0, 37945352)
+49 035e iload        5
+50 0511 push         (0, 37945364)
+51 0511 push         (0, 37945353)
+52 035e iload        6
+53 0895 gosub        15786
+54 0511 push         (0, 37945381)
+55 0511 push         (0, 37945379)
+56 035e iload        7
+57 0511 push         (0, 37945386)
+58 0511 push         (0, 37945384)
+59 035e iload        8
+60 0511 push         (0, 37945391)
+61 0511 push         (0, 37945389)
+62 035e iload        9
+63 0895 gosub        15786
+64 0511 push         (0, 1)
+65 0592 istore       10
+66 035e iload        10
+67 01ca getvar       35309824
+68 073d              1
+69 0713 branch       19
+70 035e iload        10
+71 0511 push         (0, 1)
+72 0647 branch_eq    1
+73 0713 branch       3
+74 01ca getvar       35309824
+75 0511 push         (0, 1)
+76 00ab              4
+77 035e iload        10
+78 0511 push         (0, 1)
+79 00ab              1
+80 0713 branch       3
+81 0511 push         (0, 0)
+82 035e iload        10
+83 0895 gosub        15386
+84 035e iload        10
+85 0511 push         (0, 1)
+86 001d add          0
+87 0592 istore       10
+88 0713 branch       -23
+89 035e iload        0
+90 01ca getvar       35309824
+91 00ab              1
+92 0713 branch       2
+93 0511 push         (0, 1)
+94 0592 istore       0
+95 035e iload        0
+96 0511 push         (0, 0)
+97 073d              1
+98 0713 branch       2
+99 0511 push         (0, 1)
+100 0592 istore       0
+101 035e iload        0
+102 0195 setvar       35309568
+103 0495 return       0

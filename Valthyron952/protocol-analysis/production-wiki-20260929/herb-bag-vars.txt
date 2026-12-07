@@ -1,0 +1,36 @@
+=== script 6645: 32 instructions, footer counts [2, 0, 0, 1, 0, 0], 0 switch table(s)
+     0     1 0511 push          (0, 0)
+     1     8 0592 istore        1
+     2    14 0511 push          (0, 33)
+     3    21 0511 push          (0, 15290)
+     4    28 035e iload         0
+     5    34 0207               0
+     6    37 0511 push          (0, 1)
+     7    44 0647 branch_eq     1
+     8    50 0713 branch        19
+     9    56 0511 push          (0, 33)
+    10    63 0511 push          (0, 0)
+    11    70 0511 push          (0, 15290)
+    12    77 035e iload         0
+    13    83 0511 push          (0, 0)
+    14    90 0382               0
+    15    93 0592 istore        1
+    16    99 035e iload         1
+    17   105 0511 push          (0, -1)
+    18   112 00ab               1
+    19   118 0713 branch        8
+    20   124 035e iload         1
+    21   130 0511 push          (0, 19)
+    22   137 03f2               1
+    23   143 0713 branch        4
+    24   149 0511 push          (0, 866)
+    25   156 035e iload         1
+    26   162 0325               0
+    27   165 0495 return        0
+    28   168 0511 push          (0, 0)
+    29   175 0495 return        0
+    30   178 0511 push          (0, 0)
+    31   185 0495 return        0
+=== script 7152: 2 instructions, footer counts [0, 0, 0, 0, 0, 0], 0 switch table(s)
+     0     1 0895 gosub         7153
+     1     7 0495 return        0

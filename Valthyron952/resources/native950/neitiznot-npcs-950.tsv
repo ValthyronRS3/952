@@ -1,0 +1,49 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 2 of 31 rows are blocked.
+#
+# 31 source rows -> 31 placed rows over 16 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS2 lunar-fremennikisles: Mawnis Burowgar re-id 3642 (cutscene version, no Talk option) -> 5503, the varbit 13183
+#  default child of the wiki pin's wrapper 5530 (infobox version 'Helm of Neitiznot').
+5512	2320	3798	0	0	Anne Isaakson	neitiznot
+5509	2335	3806	0	0	Jofridr Mordstatter	neitiznot
+5505	2334	3800	0	0	Fridleif Shieldson	neitiznot
+5511	2325	3794	0	0	Gunnar Holdstrom	neitiznot
+5515	2316	3815	0	0	Honour guard	neitiznot
+5516	2316	3833	0	0	Honour guard	neitiznot
+5516	2318	3833	0	0	Honour guard	neitiznot
+5516	2320	3834	0	0	Honour guard	neitiznot
+5515	2325	3813	0	0	Honour guard	neitiznot
+5514	2330	3803	0	0	Honour guard	neitiznot
+5514	2330	3806	0	0	Honour guard	neitiznot
+5515	2340	3819	0	0	Honour guard	neitiznot
+5516	2345	3830	0	0	Honour guard	neitiznot
+5516	2353	3829	0	0	Honour guard	neitiznot
+5516	2354	3836	0	0	Honour guard	neitiznot
+5516	2330	3799	0	0	Honour guard	neitiznot
+5516	2335	3811	0	0	Honour guard	neitiznot
+5518	2338	3798	0	0	Kjedelig Uppsen	neitiznot
+5513	2350	3802	0	0	Lisse Isaakson	neitiznot
+5507	2311	3781	0	0	Maria Gunnars	neitiznot
+5503	2335	3799	0	0	Mawnis Burowgar	neitiznot
+5510	2332	3803	0	0	Morten Holdstrom	neitiznot
+5520	2336	3811	0	0	Slug Hemligssen	neitiznot
+5506	2334	3798	0	0	Thakkrad Sigmundson	neitiznot
+5519	2338	3800	0	0	Trogen Konungarde	neitiznot
+5529	2318	3794	0	5	Yak	neitiznot
+5529	2321	3793	0	5	Yak	neitiznot
+5529	2321	3797	0	5	Yak	neitiznot
+5529	2322	3789	0	5	Yak	neitiznot
+5529	2325	3791	0	5	Yak	neitiznot
+5529	2325	3796	0	5	Yak	neitiznot

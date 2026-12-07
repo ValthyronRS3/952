@@ -1,0 +1,26 @@
+SCRIPT 16101 SWITCHES [{1: 1, 2: 4, 3: 7, 4: 10, 5: 13, 6: 16}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       18
+3 0030 getvarbit    12502784
+4 0495 return       0
+5 0713 branch       17
+6 0030 getvarbit    12503040
+7 0495 return       0
+8 0713 branch       14
+9 0030 getvarbit    12503296
+10 0495 return       0
+11 0713 branch       11
+12 0030 getvarbit    12503552
+13 0495 return       0
+14 0713 branch       8
+15 0030 getvarbit    12503808
+16 0495 return       0
+17 0713 branch       5
+18 0030 getvarbit    12504064
+19 0495 return       0
+20 0713 branch       2
+21 0511 push         (0, -1)
+22 0495 return       0
+23 0511 push         (0, 0)
+24 0495 return       0

@@ -1,0 +1,140 @@
+{
+  "total": 19,
+  "passed": 19,
+  "failed": 0,
+  "results": [
+    {
+      "probe": "Native950AbilitiesAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS ability UI: 1997 checks, 26 encrypted inputs, 620 decoded encrypted frames; Anticipation, exact9% gain, cooldown, immunity, ownership and legacy refill isolation",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950AbilitiesAcceptance.log"
+    },
+    {
+      "probe": "Native950OffensiveAbilitiesAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS Punish: 2063 checks, 22 encrypted inputs, 540 decoded encrypted frames; current damage, execute, cooldown, queue ownership, ordinary equipment and encrypted native hit/animation frames",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950OffensiveAbilitiesAcceptance.log"
+    },
+    {
+      "probe": "Native950AbilityBarAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS ability bar: 32064 checks, 277 encrypted inputs, 9279 decoded encrypted frames; registry, 1430 slot varps, IF_BUTTON1 slots, opcode12 drags, ;;nxt bar, feature tag 18 relogin, Punish/Backhand/Barge/Fury/Rend/Adaptive Strike/Dismember/Hurricane/Overpower/Anticipation from book and bar, Piercing Shot/Binding Shot/Ricochet from the Ranged page and bar, Impact/Combust/Dragon Breath with the spell tier and no rune cost, combat mode from 1430:256, Revolution, cooldown overlays, stun/bind/bleed/burn/area/chain/cone across real ticks, adrenaline basic/enhanced/ultimate accounting and drain; the buff and debuff bars mounted in the slots enum 7716 names with a seven-frame login footprint, Anticipation's and Berserk's entries and countdowns on the wire, Bloodlust as a published stack count with Berserk's doubled generation, Berserk's multipliers and Overpower cooldown, and Flurry/Assault channelling across real ticks with the swing held",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950AbilityBarAcceptance.log"
+    },
+    {
+      "probe": "Native950AbilityCoverageAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS exhaustive coverage: 81 current-cache melee, ranged, magic and necromancy rows; shared unlock/animation/resource pins verified.",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950AbilityCoverageAcceptance.log"
+    },
+    {
+      "probe": "Native950MeleeExpansionAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS melee expansion: 4780 checks, 245 actual combat ticks, 1433 native packets; cache pins, codex UI, charge admission, all three recasts, stacked DoTs, Chaos bleed multiplier, Greater Fury next-hit critical, Meteor50 payments, Pulverise reduction/expiry. No live rendering claim.",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950MeleeExpansionAcceptance.log"
+    },
+    {
+      "probe": "Native950RangedMagicAbilityAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS Ranged/Magic abilities: 414 checks; 78 encrypted action-bar casts, all 37 native rows, greater variants, damage sequencing, channel movement, Magma placement and quiver persistence.",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950RangedMagicAbilityAcceptance.log"
+    },
+    {
+      "probe": "Native950AbilityPresentationAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS Native950AbilityPresentationAcceptance: 4370 cache, audio, encrypted cast and effect checks",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950AbilityPresentationAcceptance.log"
+    },
+    {
+      "probe": "Native950NecromancyAbilityAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS Necromancy abilities: 155 checks, all 26 cache rows activated from encrypted action-bar input, all four conjures/commands, resource gates, persistent shield, sourced poison and teleport collision.",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950NecromancyAbilityAcceptance.log"
+    },
+    {
+      "probe": "Native950CombatMathAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS combat math: 3419 checks, 13 encrypted inputs, 973 decoded encrypted frames; the 3-tick basic attack at 110-130% of ability damage in Full manual, Revolution and Classic (no adrenaline in Classic), unarmed punches that land, the RS3 NPC hit chance with life-point landings, the unarmed ability refusal and the widened melee gear gate",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950CombatMathAcceptance.log"
+    },
+    {
+      "probe": "Native950CombatPresentationAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS combat presentation: 56 native/cache/save checks",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950CombatPresentationAcceptance.log"
+    },
+    {
+      "probe": "Native950MeleeAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS: 444 deterministic owner-thread melee ticks; 1504 parsed encrypted950 frames; no disconnected transport",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950MeleeAcceptance.log"
+    },
+    {
+      "probe": "Native950MeleeFourthPassAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS melee fourth pass: 145 actual-cache checks.",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950MeleeFourthPassAcceptance.log"
+    },
+    {
+      "probe": "Native950RangedAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS ranged fourth pass: 192 actual-cache checks.",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950RangedAcceptance.log"
+    },
+    {
+      "probe": "Native950MagicSkills11P2Acceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS magic skills11p2: 100 checks (HUD spell targeting on NPC/object/item/ground item/player, hex effects + master cape, Telekinetic Grab, Superheat reheat, Lunar Other spells, Dark Form).",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950MagicSkills11P2Acceptance.log"
+    },
+    {
+      "probe": "Native950BossApproachAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS Native950BossApproachAcceptance: 137 scenarios, 55581 checks, 2688 real movement/combat ticks, 15639 encrypted native packets; 1/3/5-tile melee contact remains stable, pursuit/ordinary retaliation/script movement preserved.",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950BossApproachAcceptance.log"
+    },
+    {
+      "probe": "Native950BossSeamAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS Native950BossSeamAcceptance: 229 checks, 33 encrypted inputs, 178 production ticks. Two test modules (one throwing at every hook) reached through encrypted input at every router hook: object options 1-5 claimed and dispatched, a module approach tile, object examine, a multiloc form, item-on-object mode 61, NPC Talk-to, NPC examine, item-on-NPC, per-viewer visibility, backpack option, item-on-item, interface buttons incl. during a quest scene, string input, a lodestone teleport refused, an attack refused, a walk-refusing status holding an Attack approach and a walk; grave/respawn/safe-death answers honoured on both lethal paths with onPlayerDeath once per death; SUPPRESS of a legacy and a Cities table row with live spawn flags, ADOPT rows adopted after placement, the module's own population, the Slayer placement index skipping the suppressed rows; the Exit UI logout refused then allowed, onLogout before the instance evacuation, worldCleared on every module at the last session's release, a relog whose onLogin sees the restored tile; the throwing module isolated and counted with both sessions healthy; and in a child JVM whose Native950BossStanding and Native950BossPresentation throw at class initialisation, the session stays open and population and the Slayer index stay complete.",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950BossSeamAcceptance.log"
+    },
+    {
+      "probe": "Native950BossWorldAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS Native950BossWorldAcceptance: 23 cache/state checks: verified standing identities, order-independent remapped placements, registry-generation invalidation, pinned arena replacement/expiry/close/deferred cancellation, region-loaded footprint and quest identities.",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950BossWorldAcceptance.log"
+    },
+    {
+      "probe": "Native950ChaosSpawnAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS Native950ChaosSpawnAcceptance: 100 checks; real city-before-boss population, repeat loads and two world-clear cycles",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950ChaosSpawnAcceptance.log"
+    },
+    {
+      "probe": "Native950BossCorpChaosAcceptance",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence": "PASS native Corp/Chaos: 26 checks; encrypted entrances, attack/death, authored profiles and special effects",
+      "log": "protocol-analysis\\ability-pass-validation-2026-09-29\\Native950BossCorpChaosAcceptance.log"
+    }
+  ]
+}

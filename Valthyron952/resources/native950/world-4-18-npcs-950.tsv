@@ -1,0 +1,171 @@
+# world-4-18: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 2048..2559, y 9216..9727.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 145 rows over 45 distinct ids and 8 regions; 9 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 2205..2491, y 9226..9725.
+# Wiki pages this block draws from, most pins first:
+#   [[Rat]] x27; [[Blessed spider]] x21; [[Seeker]] x20; [[Goblin]] x12; [[Giant bat]] x11; [[Slave (Underground Pass)]] x10
+#   [[Soulgazer]] x10; [[Zombie]] x8; [[Skeleton]] x5; [[Blessed giant rat]] x4
+978	2370	9642	0	5	Blessed giant rat	world-4-18
+4941	2372	9640	0	5	Blessed giant rat	world-4-18
+978	2391	9618	0	5	Blessed giant rat	world-4-18
+978	2397	9619	0	5	Blessed giant rat	world-4-18
+977	2395	9683	0	5	Blessed spider	world-4-18
+977	2397	9684	0	5	Blessed spider	world-4-18
+977	2400	9682	0	5	Blessed spider	world-4-18
+977	2402	9680	0	5	Blessed spider	world-4-18
+977	2432	9723	0	5	Blessed spider	world-4-18
+977	2433	9686	0	5	Blessed spider	world-4-18
+977	2433	9692	0	5	Blessed spider	world-4-18
+977	2433	9720	0	5	Blessed spider	world-4-18
+977	2434	9688	0	5	Blessed spider	world-4-18
+977	2434	9693	0	5	Blessed spider	world-4-18
+977	2434	9722	0	5	Blessed spider	world-4-18
+977	2434	9725	0	5	Blessed spider	world-4-18
+977	2435	9690	0	5	Blessed spider	world-4-18
+977	2435	9724	0	5	Blessed spider	world-4-18
+977	2436	9722	0	5	Blessed spider	world-4-18
+977	2436	9724	0	5	Blessed spider	world-4-18
+977	2437	9692	0	5	Blessed spider	world-4-18
+977	2438	9687	0	5	Blessed spider	world-4-18
+977	2438	9722	0	5	Blessed spider	world-4-18
+977	2439	9689	0	5	Blessed spider	world-4-18
+977	2440	9690	0	5	Blessed spider	world-4-18
+78	2372	9637	0	5	Giant bat	world-4-18
+78	2373	9630	0	5	Giant bat	world-4-18
+78	2419	9636	0	5	Giant bat	world-4-18
+78	2421	9634	0	5	Giant bat	world-4-18
+78	2422	9631	0	5	Giant bat	world-4-18
+78	2468	9696	0	5	Giant bat	world-4-18
+78	2471	9693	0	5	Giant bat	world-4-18
+78	2485	9704	0	5	Giant bat	world-4-18
+78	2488	9703	0	5	Giant bat	world-4-18
+78	2490	9698	0	5	Giant bat	world-4-18
+78	2491	9705	0	5	Giant bat	world-4-18
+13095	2377	9657	0	5	Goblin	world-4-18
+13095	2381	9655	0	5	Goblin	world-4-18
+13095	2384	9655	0	5	Goblin	world-4-18
+13097	2391	9655	0	5	Goblin	world-4-18
+13095	2392	9656	0	5	Goblin	world-4-18
+13095	2396	9658	0	5	Goblin	world-4-18
+13095	2397	9655	0	5	Goblin	world-4-18
+13095	2438	9695	0	5	Goblin	world-4-18
+4499	2438	9698	0	5	Goblin	world-4-18
+13095	2438	9699	0	5	Goblin	world-4-18
+13095	2440	9697	0	5	Goblin	world-4-18
+13095	2441	9698	0	5	Goblin	world-4-18
+976	2443	9607	0	0	Koftik	world-4-18
+973	2449	9716	0	0	Koftik	world-4-18
+974	2479	9679	0	0	Koftik	world-4-18
+21550	2209	9685	1	0	Morvran	world-4-18
+3419	2387	9685	0	5	Ogre	world-4-18
+8658	2389	9683	0	5	Ogre	world-4-18
+47	2370	9640	0	5	Rat	world-4-18
+47	2370	9641	0	5	Rat	world-4-18
+47	2372	9642	0	5	Rat	world-4-18
+47	2372	9643	0	5	Rat	world-4-18
+47	2379	9630	0	5	Rat	world-4-18
+47	2379	9638	0	5	Rat	world-4-18
+47	2381	9619	0	5	Rat	world-4-18
+47	2383	9619	0	5	Rat	world-4-18
+47	2384	9619	0	5	Rat	world-4-18
+47	2384	9640	0	5	Rat	world-4-18
+47	2385	9624	0	5	Rat	world-4-18
+47	2386	9619	0	5	Rat	world-4-18
+47	2390	9620	0	5	Rat	world-4-18
+47	2393	9618	0	5	Rat	world-4-18
+47	2394	9639	0	5	Rat	world-4-18
+47	2395	9619	0	5	Rat	world-4-18
+47	2396	9620	0	5	Rat	world-4-18
+47	2400	9620	0	5	Rat	world-4-18
+47	2402	9628	0	5	Rat	world-4-18
+47	2405	9620	0	5	Rat	world-4-18
+47	2406	9628	0	5	Rat	world-4-18
+47	2407	9620	0	5	Rat	world-4-18
+47	2409	9629	0	5	Rat	world-4-18
+47	2412	9619	0	5	Rat	world-4-18
+47	2412	9640	0	5	Rat	world-4-18
+47	2421	9632	0	5	Rat	world-4-18
+47	2422	9622	0	5	Rat	world-4-18
+25124	2251	9232	0	5	Seeker	world-4-18
+25124	2252	9239	0	5	Seeker	world-4-18
+25124	2254	9235	0	5	Seeker	world-4-18
+25124	2254	9244	0	5	Seeker	world-4-18
+25124	2255	9228	0	5	Seeker	world-4-18
+25124	2259	9229	0	5	Seeker	world-4-18
+25124	2259	9237	0	5	Seeker	world-4-18
+25124	2263	9233	0	5	Seeker	world-4-18
+25124	2264	9226	0	5	Seeker	world-4-18
+25124	2269	9230	0	5	Seeker	world-4-18
+25124	2275	9226	0	5	Seeker	world-4-18
+25124	2276	9229	0	5	Seeker	world-4-18
+25124	2278	9235	0	5	Seeker	world-4-18
+25124	2280	9231	0	5	Seeker	world-4-18
+25124	2282	9241	0	5	Seeker	world-4-18
+25124	2284	9237	0	5	Seeker	world-4-18
+25124	2285	9232	0	5	Seeker	world-4-18
+25124	2287	9228	0	5	Seeker	world-4-18
+25124	2287	9244	0	5	Seeker	world-4-18
+25124	2289	9235	0	5	Seeker	world-4-18
+25128	2270	9246	0	0	Seeker sentinel	world-4-18
+989	2422	9718	0	5	Sir Carl	world-4-18
+990	2426	9718	0	5	Sir Harry	world-4-18
+988	2424	9721	0	5	Sir Jerro	world-4-18
+90	2371	9611	0	5	Skeleton	world-4-18
+5337	2372	9607	0	5	Skeleton	world-4-18
+5332	2375	9609	0	5	Skeleton	world-4-18
+92	2380	9609	0	5	Skeleton	world-4-18
+5339	2383	9605	0	5	Skeleton	world-4-18
+985	2380	9659	0	0	Slave	world-4-18
+984	2381	9654	0	0	Slave	world-4-18
+984	2382	9653	0	0	Slave	world-4-18
+983	2384	9659	0	0	Slave	world-4-18
+983	2385	9657	0	0	Slave	world-4-18
+982	2387	9653	0	0	Slave	world-4-18
+981	2389	9658	0	0	Slave	world-4-18
+979	2392	9653	0	0	Slave	world-4-18
+980	2392	9659	0	0	Slave	world-4-18
+980	2394	9658	0	0	Slave	world-4-18
+31073	2205	9251	1	0	Smuggler	world-4-18
+25125	2253	9260	0	5	Soulgazer	world-4-18
+25125	2256	9254	0	5	Soulgazer	world-4-18
+25125	2258	9264	0	5	Soulgazer	world-4-18
+25125	2261	9259	0	5	Soulgazer	world-4-18
+25125	2267	9256	0	5	Soulgazer	world-4-18
+25125	2274	9255	0	5	Soulgazer	world-4-18
+25125	2280	9258	0	5	Soulgazer	world-4-18
+25125	2281	9265	0	5	Soulgazer	world-4-18
+25125	2286	9255	0	5	Soulgazer	world-4-18
+25125	2288	9262	0	5	Soulgazer	world-4-18
+987	2397	9603	0	0	Unicorn	world-4-18
+31075	2208	9249	1	0	Zamorak hawk	world-4-18
+2046	2449	9429	0	5	Zogre	world-4-18
+2047	2449	9434	0	5	Zogre	world-4-18
+2049	2452	9440	0	5	Zogre	world-4-18
+2048	2455	9435	0	5	Zogre	world-4-18
+5293	2394	9707	0	5	Zombie	world-4-18
+5295	2398	9704	0	5	Zombie	world-4-18
+5297	2400	9701	0	5	Zombie	world-4-18
+73	2405	9713	0	5	Zombie	world-4-18
+5294	2410	9707	0	5	Zombie	world-4-18
+73	2452	9684	0	5	Zombie	world-4-18
+5294	2453	9680	0	5	Zombie	world-4-18
+5296	2455	9677	0	5	Zombie	world-4-18

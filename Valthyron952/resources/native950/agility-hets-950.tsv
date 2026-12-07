@@ -1,0 +1,27 @@
+# Het's Oasis Agility Course (level 65). Sixteen obstacles, 1,015 obstacle experience and a 1,030 lap
+# bonus for 2,045 per lap (Het's Oasis Agility Course, Het's Oasis Agility Course/Obstacles). The second
+# fallen palm tree pays nothing on retail ("does not reward experience ... used to access the statue of
+# Het") and has two placements, so it carries two rows of the same lap stage.
+# Every obstacle can be failed: the player still traverses it, earns 1 experience and adds one stack that
+# takes 1% (10.3) off the lap bonus; no failures from level 94 (Native950AgilityFailure ramp).
+# The four "fallen masonry" obstacles are varbit children (50890..50893 state 1) of the objects the map
+# holds; column 'child' names the id the client shows and whose option the row is matched against.
+# Ids/coordinates/shapes: tools/agility/AgilityScenery950Probe.java HETS; endpoints: AgilityMap950Probe.
+#course	stage	id	x	y	plane	type	rot	option	level	boostable	xp	ex	ey	ep	dx	dy	dp	move	render	anim	duration	fail	path	child
+8	0	122443	3339	3242	0	10	0	Run across	65	1	75.0	3338	3242	0	3343	3242	0	WALK	155	-1	0	PASS_ONE_XP	-	122444
+8	1	122450	3364	3241	0	10	0	Run across	65	1	0.0	3364	3242	0	3364	3236	0	WALK	155	-1	0	PASS_ONE_XP	-	-
+8	1	122451	3364	3237	0	10	0	Run across	65	1	0.0	3364	3242	0	3364	3236	0	WALK	155	-1	0	PASS_ONE_XP	-	-
+8	2	122452	3367	3236	0	10	0	Climb up	65	1	75.0	3366	3236	0	3367	3236	1	CLIMB	-1	828	2	PASS_ONE_XP	-	122453
+8	3	122454	3368	3236	1	10	0	Jump over	65	1	65.0	3367	3236	1	3370	3236	1	CLIMB	-1	2586	2	PASS_ONE_XP	-	-
+8	4	122456	3376	3236	1	10	0	Climb down	65	1	70.0	3375	3236	1	3376	3236	0	CLIMB	-1	828	2	PASS_ONE_XP	-	-
+8	5	122457	3385	3242	0	10	0	Walk across	65	1	90.0	3384	3242	0	3390	3242	0	WALK	155	-1	0	PASS_ONE_XP	-	-
+8	6	122458	3391	3239	0	10	0	Run across	65	1	75.0	3391	3241	0	3391	3233	0	WALK	155	-1	0	PASS_ONE_XP	-	-
+8	7	122459	3390	3226	0	10	0	Hop over	65	1	50.0	3390	3227	0	3390	3225	0	CLIMB	-1	2586	2	PASS_ONE_XP	-	122460
+8	8	122461	3381	3223	0	10	0	Leap over	65	1	60.0	3383	3223	0	3379	3223	0	CLIMB	-1	2586	2	PASS_ONE_XP	-	-
+8	9	122462	3369	3223	0	10	0	Run across	65	1	75.0	3375	3223	0	3368	3223	0	WALK	155	-1	0	PASS_ONE_XP	-	-
+8	10	122463	3349	3223	0	10	0	Jump across	65	1	70.0	3349	3225	0	3349	3221	0	CLIMB	-1	2586	2	PASS_ONE_XP	-	122464
+8	11	122465	3329	3223	0	10	0	Climb up	65	1	60.0	3329	3222	0	3329	3225	0	CLIMB	-1	4853	2	PASS_ONE_XP	-	-
+8	12	122466	3329	3226	0	10	0	Climb up	65	1	65.0	3329	3225	0	3329	3227	0	CLIMB	-1	4853	2	PASS_ONE_XP	-	-
+8	13	122467	3327	3232	0	10	0	Jump over	65	1	90.0	3327	3231	0	3327	3234	0	CLIMB	-1	2586	2	PASS_ONE_XP	-	-
+8	14	122468	3329	3240	0	10	0	Climb down	65	1	65.0	3329	3239	0	3329	3241	0	CLIMB	-1	828	2	PASS_ONE_XP	-	-
+8	15	122469	3330	3242	0	10	0	Climb down	65	1	30.0	3330	3241	0	3330	3243	0	CLIMB	-1	828	2	PASS_ONE_XP	-	-

@@ -1,0 +1,298 @@
+0000 0511 push         (0, 0)
+0001 0592 istore       0
+0002 0511 push         (0, 0)
+0003 0592 istore       1
+0004 0511 push         (0, 0)
+0005 0592 istore       2
+0006 0511 push         (0, 0)
+0007 0592 istore       3
+0008 0511 push         (0, 0)
+0009 0592 istore       4
+0010 0511 push         (0, 0)
+0011 0592 istore       5
+0012 0511 push         (0, 0)
+0013 0592 istore       6
+0014 0511 push         (0, 0)
+0015 0592 istore       7
+0016 0895 gosub        6518
+0017 0895 gosub        6430
+0018 0592 istore       8
+0019 0895 gosub        6519
+0020 0895 gosub        6430
+0021 0592 istore       9
+0022 0511 push         (2, '')
+0023 0717 sstore       0
+0024 0511 push         (2, '')
+0025 0717 sstore       1
+0026 0511 push         (2, '')
+0027 0717 sstore       2
+0028 0895 gosub        6518
+0029 0511 push         (0, 0)
+0030 0647 branch_eq    1
+0031 0713 branch       2
+0032 0511 push         (0, 1)
+0033 0592 istore       8
+0034 0895 gosub        6519
+0035 0511 push         (0, 0)
+0036 0647 branch_eq    1
+0037 0713 branch       2
+0038 0511 push         (0, 1)
+0039 0592 istore       9
+0040 0511 push         (0, 0)
+0041 0443              0
+0042 0511 push         (0, 1)
+0043 0647 branch_eq    1
+0044 0713 branch       250
+0045 0511 push         (0, 71827552)
+0046 0895 gosub        4329
+0047 058b              0
+0048 0511 push         (0, -1)
+0049 0647 branch_eq    1
+0050 0713 branch       2
+0051 0511 push         (0, 1)
+0052 0592 istore       1
+0053 021b              0
+0054 0511 push         (0, 1)
+0055 0647 branch_eq    1
+0056 0713 branch       2
+0057 0511 push         (0, 1)
+0058 0592 istore       2
+0059 0030 getvarbit    11262208
+0060 0511 push         (0, 1)
+0061 0647 branch_eq    1
+0062 0713 branch       2
+0063 0511 push         (0, 1)
+0064 0592 istore       3
+0065 0030 getvarbit    11262720
+0066 0511 push         (0, 1)
+0067 0647 branch_eq    1
+0068 0713 branch       2
+0069 0511 push         (0, 1)
+0070 0592 istore       4
+0071 0030 getvarbit    11263232
+0072 0511 push         (0, 1)
+0073 0647 branch_eq    1
+0074 0713 branch       2
+0075 0511 push         (0, 1)
+0076 0592 istore       5
+0077 01ca getvar       117440512
+0078 0511 push         (0, 10)
+0079 0585 divide       0
+0080 0511 push         (0, 72)
+0081 001d add          0
+0082 0592 istore       0
+0083 0030 getvarbit    2254080
+0084 0511 push         (0, 0)
+0085 0647 branch_eq    1
+0086 0713 branch       2
+0087 0511 push         (2, 'Not Set')
+0088 0717 sstore       1
+0089 0690              0
+0090 0511 push         (0, 1)
+0091 0647 branch_eq    1
+0092 0713 branch       5
+0093 01ca getvar       101382912
+0094 0592 istore       6
+0095 0030 getvarbit    1622784
+0096 0592 istore       7
+0097 0713 branch       2
+0098 0511 push         (2, 'N/A')
+0099 0717 sstore       2
+0100 0511 push         (2, 'Check this box to use the timezone offset to display event timings on the noticeboard. Uncheck to use standard game time (UTC).')
+0101 0717 sstore       0
+0102 0511 push         (0, 71827532)
+0103 0511 push         (0, 71827533)
+0104 0511 push         (2, 'Clan Time')
+0105 025a sload        0
+0106 025a sload        0
+0107 0030 getvarbit    2253824
+0108 035e iload        9
+0109 0895 gosub        14139
+0110 0511 push         (2, 'Check to allow guests into your clan chat channel.')
+0111 0717 sstore       0
+0112 0511 push         (0, 71827535)
+0113 0511 push         (0, 71827536)
+0114 0511 push         (2, 'Guests can enter chat')
+0115 025a sload        0
+0116 025a sload        0
+0117 035e iload        2
+0118 035e iload        9
+0119 0895 gosub        14139
+0120 0511 push         (2, 'Check to allow guests (and all ranks) to talk in your clan chat channel.')
+0121 0717 sstore       0
+0122 0511 push         (0, 71827538)
+0123 0511 push         (0, 71827539)
+0124 0511 push         (2, 'Guests can talk in chat')
+0125 025a sload        0
+0126 025a sload        0
+0127 035e iload        1
+0128 035e iload        8
+0129 0895 gosub        14139
+0130 035e iload        3
+0131 0511 push         (0, 1)
+0132 0647 branch_eq    1
+0133 0713 branch       7
+0134 0511 push         (2, 'Current guest PIN: ')
+0135 0030 getvarbit    11261952
+0136 0511 push         (0, 10)
+0137 02b5              0
+0138 0267              2
+0139 0717 sstore       0
+0140 0713 branch       2
+0141 0511 push         (2, 'Check to force guests to enter a PIN to join your clan chat channel (if checked you will be prompted to set a PIN).')
+0142 0717 sstore       0
+0143 0511 push         (0, 71828081)
+0144 0511 push         (0, 71828082)
+0145 0511 push         (2, 'Guest pin')
+0146 025a sload        0
+0147 025a sload        0
+0148 035e iload        3
+0149 035e iload        9
+0150 0895 gosub        14139
+0151 0511 push         (2, 'Check this box to indicate that your clan is recruiting. This will display on your clan information interface when a player clicks your vexillum and on your clan website.')
+0152 0717 sstore       0
+0153 0511 push         (0, 71827543)
+0154 0511 push         (0, 71827544)
+0155 0511 push         (2, 'Clan recruiting')
+0156 025a sload        0
+0157 025a sload        0
+0158 0030 getvarbit    2253568
+0159 035e iload        9
+0160 0895 gosub        14139
+0161 035e iload        4
+0162 0511 push         (0, 1)
+0163 0647 branch_eq    1
+0164 0713 branch       7
+0165 0511 push         (2, 'Total level required to join Clan Chat as a guest: ')
+0166 0030 getvarbit    11262464
+0167 0511 push         (0, 1)
+0168 06a4              0
+0169 0267              2
+0170 0717 sstore       0
+0171 0713 branch       2
+0172 0511 push         (2, 'Check to force a clan guest to have reached a certain total level to be able to join your Clan Chat as a guest.')
+0173 0717 sstore       0
+0174 0511 push         (0, 71828083)
+0175 0511 push         (0, 71828084)
+0176 0511 push         (2, 'Total level for guests to join chat')
+0177 025a sload        0
+0178 025a sload        0
+0179 035e iload        4
+0180 035e iload        9
+0181 0895 gosub        14139
+0182 035e iload        5
+0183 0511 push         (0, 1)
+0184 0647 branch_eq    1
+0185 0713 branch       7
+0186 0511 push         (2, 'Total level required for someone to join your Clan: ')
+0187 0030 getvarbit    11262976
+0188 0511 push         (0, 1)
+0189 06a4              0
+0190 0267              2
+0191 0717 sstore       0
+0192 0713 branch       2
+0193 0511 push         (2, 'Check to force clan members to have reached a certain total level to join your clan.')
+0194 0717 sstore       0
+0195 0511 push         (0, 71828085)
+0196 0511 push         (0, 71828086)
+0197 0511 push         (2, 'Total level to join clan')
+0198 025a sload        0
+0199 025a sload        0
+0200 035e iload        5
+0201 035e iload        9
+0202 0895 gosub        14139
+0203 0511 push         (0, 71827473)
+0204 0511 push         (0, 71827474)
+0205 0511 push         (0, 3797)
+0206 0511 push         (0, 127)
+0207 0511 push         (2, 'Select the ranks to display.')
+0208 01ca getvar       33942528
+0209 0511 push         (0, 0)
+0210 0511 push         (0, 0)
+0211 0895 gosub        14140
+0212 0511 push         (0, 71827559)
+0213 0511 push         (0, 71827560)
+0214 0511 push         (0, 3700)
+0215 0511 push         (0, 261)
+0216 0511 push         (0, 1)
+0217 0730              0
+0218 0511 push         (2, 'Select a world to designate as your home (optional). This will appear on your clan information interface when a player clicks on your vexillum.')
+0219 0030 getvarbit    2254080
+0220 0511 push         (0, 0)
+0221 035e iload        9
+0222 025a sload        1
+0223 0895 gosub        14141
+0224 0511 push         (0, 71827563)
+0225 0511 push         (0, 71827564)
+0226 0511 push         (0, 3711)
+0227 0511 push         (0, 156)
+0228 0511 push         (2, 'Specify a time offset for your clan. Standard game time is UTC.')
+0229 035e iload        0
+0230 0511 push         (0, 0)
+0231 035e iload        9
+0232 0895 gosub        14140
+0233 0511 push         (0, 71827567)
+0234 0511 push         (0, 71827568)
+0235 0511 push         (0, 4514)
+0236 0511 push         (0, -1)
+0237 0511 push         (2, 'Select who can view the relationships set on your clan signpost.')
+0238 035e iload        6
+0239 0511 push         (0, 0)
+0240 035e iload        9
+0241 025a sload        2
+0242 0895 gosub        14141
+0243 0511 push         (0, 71827571)
+0244 0511 push         (0, 71827572)
+0245 0511 push         (0, 4255)
+0246 0511 push         (0, -1)
+0247 0511 push         (2, 'Select where guests can go in your citadel. You must be in your citadel to change this.')
+0248 035e iload        7
+0249 0511 push         (0, 0)
+0250 035e iload        9
+0251 025a sload        2
+0252 0895 gosub        14141
+0253 0511 push         (0, 71827576)
+0254 0511 push         (0, 71827577)
+0255 0511 push         (0, 28554)
+0256 0511 push         (2, 'Motto Editor')
+0257 035e iload        8
+0258 0895 gosub        13971
+0259 0511 push         (0, 71827579)
+0260 0511 push         (0, 71827580)
+0261 0511 push         (0, 28554)
+0262 0511 push         (2, 'Motif Editor')
+0263 035e iload        8
+0264 0895 gosub        13971
+0265 0511 push         (0, 71827582)
+0266 0511 push         (0, 71827583)
+0267 0511 push         (0, 28554)
+0268 0511 push         (2, 'Keyword Editor')
+0269 035e iload        8
+0270 0895 gosub        13971
+0271 0511 push         (0, 71827588)
+0272 0511 push         (0, 71827589)
+0273 0511 push         (0, 28554)
+0274 0511 push         (2, 'Broadcast Settings')
+0275 035e iload        8
+0276 0895 gosub        13971
+0277 0511 push         (0, 71827585)
+0278 0511 push         (0, 71827586)
+0279 0511 push         (0, 28554)
+0280 0511 push         (2, 'Chat Broadcast Settings')
+0281 035e iload        8
+0282 0895 gosub        13971
+0283 0511 push         (0, 71827554)
+0284 0511 push         (0, 71827555)
+0285 0511 push         (0, 28556)
+0286 0511 push         (2, 'Edit Thread ID')
+0287 035e iload        8
+0288 0895 gosub        13994
+0289 0511 push         (0, 71827595)
+0290 0511 push         (0, 71827596)
+0291 0511 push         (0, 28556)
+0292 035e iload        8
+0293 0895 gosub        13991
+0294 0895 gosub        4301
+0295 0895 gosub        4310
+0296 0495 return       0
+SWITCHES []

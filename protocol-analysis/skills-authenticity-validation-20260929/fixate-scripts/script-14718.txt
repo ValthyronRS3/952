@@ -1,0 +1,26 @@
+SCRIPT 14718 SWITCHES [{1: 1, 2: 4, 17: 7, 22: 10, 23: 13, 25: 16}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       18
+3 0511 push         (2, "Archaeologist's Workbench")
+4 0495 return       0
+5 0713 branch       17
+6 0511 push         (2, 'Screening Station')
+7 0495 return       0
+8 0713 branch       14
+9 0511 push         (2, 'Sawmill')
+10 0495 return       0
+11 0713 branch       11
+12 0511 push         (2, "Botanist's Workbench")
+13 0495 return       0
+14 0713 branch       8
+15 0511 push         (2, "Granny Rowan's Services")
+16 0495 return       0
+17 0713 branch       5
+18 0511 push         (2, 'Fletching Workbench')
+19 0495 return       0
+20 0713 branch       2
+21 0511 push         (2, 'No requirement')
+22 0495 return       0
+23 0511 push         (2, '')
+24 0495 return       0

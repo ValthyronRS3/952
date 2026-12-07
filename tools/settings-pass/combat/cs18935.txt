@@ -1,0 +1,31 @@
+0511 push         (0, 0)
+0511 push         (0, 74)
+0511 push         (0, 14569)
+035e iload        0
+067c              0
+0592 istore       3
+035e iload        3
+0511 push         (0, -1)
+0647 branch_eq    6
+035e iload        1
+035e iload        3
+0511 push         (0, 127008)
+072a              0
+00ab              1
+0713 branch       1
+0495 return       0
+035e iload        3
+0511 push         (0, 127008)
+035e iload        1
+07a3              0
+0592 istore       4
+035e iload        4
+051a switch       0
+0713 branch       5
+035e iload        2
+0895 gosub        13686
+0713 branch       2
+035e iload        2
+0895 gosub        3084
+0495 return       0
+FOOTER 0000001e0005000000000003000000000100020000a306000000010000a2bf000000040013

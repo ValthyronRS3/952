@@ -1,0 +1,185 @@
+SCRIPT 20794 SWITCHES []
+0 0511 push         (0, 99221507)
+1 0592 istore       1
+2 0511 push         (0, 0)
+3 0592 istore       2
+4 0511 push         (0, 1)
+5 0592 istore       3
+6 01ca getvar       35711744
+7 0511 push         (0, 99483656)
+8 0647 branch_eq    1
+9 0713 branch       2
+10 0511 push         (0, 0)
+11 0592 istore       3
+12 035e iload        1
+13 0511 push         (0, 0)
+14 0511 push         (0, 0)
+15 035e iload        2
+16 0511 push         (0, 0)
+17 0511 push         (0, 0)
+18 0511 push         (0, 0)
+19 0511 push         (0, 24)
+20 0511 push         (0, 1)
+21 0511 push         (0, 0)
+22 0511 push         (0, 4487)
+23 0511 push         (0, 1)
+24 0511 push         (0, 12625)
+25 0511 push         (0, -1)
+26 0030 getvarbit    15676160
+27 0895 gosub        7896
+28 0511 push         (0, 20796)
+29 0511 push         (0, -2147483643)
+30 0511 push         (0, -2147483647)
+31 0511 push         (0, -2147483646)
+32 0511 push         (2, 'iii')
+33 08a8              0
+34 035e iload        2
+35 0511 push         (0, 24)
+36 001d add          0
+37 0511 push         (0, 4)
+38 001d add          0
+39 0592 istore       2
+40 035e iload        1
+41 0511 push         (0, 1)
+42 0511 push         (0, 0)
+43 035e iload        2
+44 0511 push         (0, 0)
+45 0511 push         (0, 0)
+46 0511 push         (0, 0)
+47 0511 push         (0, 24)
+48 0511 push         (0, 1)
+49 0511 push         (0, 0)
+50 0511 push         (0, 4487)
+51 035e iload        3
+52 0511 push         (0, 12626)
+53 0511 push         (0, -1)
+54 0030 getvarbit    15676416
+55 0895 gosub        7896
+56 0511 push         (0, 20796)
+57 0511 push         (0, -2147483643)
+58 0511 push         (0, -2147483647)
+59 0511 push         (0, -2147483646)
+60 0511 push         (2, 'iii')
+61 08a8              0
+62 035e iload        2
+63 0511 push         (0, 24)
+64 001d add          0
+65 0511 push         (0, 4)
+66 001d add          0
+67 0592 istore       2
+68 035e iload        0
+69 0511 push         (0, 22)
+70 0730              0
+71 0592 istore       0
+72 035e iload        1
+73 0511 push         (0, 2)
+74 035e iload        2
+75 035e iload        0
+76 0511 push         (2, 'Can be unlocked from recipes')
+77 0030 getvarbit    15676672
+78 035e iload        3
+79 0895 gosub        20795
+80 0592 istore       2
+81 035e iload        1
+82 0511 push         (0, 3)
+83 035e iload        2
+84 035e iload        0
+85 0511 push         (2, 'Construction level requirement met')
+86 0030 getvarbit    15676928
+87 0511 push         (0, 1)
+88 0895 gosub        20795
+89 0592 istore       2
+90 035e iload        1
+91 0511 push         (0, 4)
+92 035e iload        2
+93 035e iload        0
+94 0511 push         (2, 'Holiday furniture')
+95 0030 getvarbit    15677440
+96 0511 push         (0, 1)
+97 0895 gosub        20795
+98 0592 istore       2
+99 035e iload        1
+100 0511 push         (0, 5)
+101 035e iload        2
+102 035e iload        0
+103 0511 push         (2, 'Stored')
+104 0030 getvarbit    15677184
+105 035e iload        3
+106 0895 gosub        20795
+107 0592 istore       2
+108 035e iload        1
+109 0511 push         (0, 6)
+110 0511 push         (0, 0)
+111 035e iload        2
+112 0511 push         (0, 0)
+113 0511 push         (0, 0)
+114 0511 push         (0, 28)
+115 0511 push         (0, 24)
+116 0511 push         (0, 1)
+117 0511 push         (0, 0)
+118 0511 push         (0, 4487)
+119 0511 push         (0, 1)
+120 0511 push         (0, 12627)
+121 0511 push         (0, -1)
+122 0030 getvarbit    15675648
+123 0895 gosub        7896
+124 0511 push         (0, 20796)
+125 0511 push         (0, -2147483643)
+126 0511 push         (0, -2147483647)
+127 0511 push         (0, -2147483646)
+128 0511 push         (2, 'iii')
+129 08a8              0
+130 035e iload        1
+131 0511 push         (0, 7)
+132 0511 push         (0, 0)
+133 035e iload        2
+134 0511 push         (0, 2)
+135 0511 push         (0, 0)
+136 0511 push         (0, 24)
+137 0511 push         (0, 24)
+138 0511 push         (0, 0)
+139 0511 push         (0, 0)
+140 0511 push         (0, 4476)
+141 0511 push         (2, '')
+142 0895 gosub        7852
+143 0511 push         (0, 1)
+144 0511 push         (2, 'Toggle')
+145 083c              0
+146 0511 push         (0, 20797)
+147 0511 push         (0, -2147483643)
+148 0511 push         (2, 'i')
+149 006a              0
+150 0511 push         (0, 23788)
+151 0592 istore       4
+152 0030 getvarbit    15675904
+153 0511 push         (0, 1)
+154 0647 branch_eq    1
+155 0713 branch       2
+156 0511 push         (0, 23783)
+157 0592 istore       4
+158 035e iload        1
+159 0511 push         (0, 8)
+160 0511 push         (0, 4)
+161 035e iload        2
+162 0511 push         (0, 4)
+163 001d add          0
+164 0511 push         (0, 2)
+165 0511 push         (0, 0)
+166 0511 push         (0, 15)
+167 0511 push         (0, 15)
+168 0511 push         (0, 0)
+169 0511 push         (0, 0)
+170 035e iload        4
+171 0895 gosub        2994
+172 035e iload        2
+173 0511 push         (0, 24)
+174 001d add          0
+175 0511 push         (0, 4)
+176 0511 push         (0, 2)
+177 051e multiply     0
+178 001d add          0
+179 0592 istore       2
+180 035e iload        2
+181 0495 return       0
+182 0511 push         (0, 0)
+183 0495 return       0

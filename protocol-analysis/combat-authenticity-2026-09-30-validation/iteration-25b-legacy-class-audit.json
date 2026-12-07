@@ -1,0 +1,301 @@
+{
+  "utc": "2026-10-01T04:29:03.203436-05:00",
+  "scope": "Legacy player-combat package and shared Player/Entity/Hit/NPC class byte comparison; not a live PvP gameplay certification",
+  "classes": [
+    {
+      "class": "com/rs/game/Entity.class",
+      "unchanged": false,
+      "baseline_sha256": "807a86154d27f740c254a3f5d9eda84a700e4776bdf52b5ec2dc1f866976c793",
+      "final_sha256": "7e7b8d0327645ca05f243cd6af7f3b5ddea6fc0b9c384b1c8b358c26470ccbf8"
+    },
+    {
+      "class": "com/rs/game/Hit.class",
+      "unchanged": true,
+      "baseline_sha256": "886a732189172b167ae17c8cf387451bd583525ba9a6ca53293cb63dd8a67944",
+      "final_sha256": "886a732189172b167ae17c8cf387451bd583525ba9a6ca53293cb63dd8a67944"
+    },
+    {
+      "class": "com/rs/game/npc/NPC.class",
+      "unchanged": true,
+      "baseline_sha256": "08a35b43e89830e2114aad57eccc3b0780cdcc0d860e46874ec90a744a645023",
+      "final_sha256": "08a35b43e89830e2114aad57eccc3b0780cdcc0d860e46874ec90a744a645023"
+    },
+    {
+      "class": "com/rs/game/player/Player.class",
+      "unchanged": false,
+      "baseline_sha256": "360e3167cd395c194ee0b179c8e55fc36eddf623e52343eecc7ac527e0c722e5",
+      "final_sha256": "a444a321ee90131cfa900872957dd51b694fc41c99cc0041d90f9d6df09ca4b5"
+    },
+    {
+      "class": "com/rs/game/player/combat/CombatUtils$VoidCombatType.class",
+      "unchanged": true,
+      "baseline_sha256": "81f71f3d505f5aba4d9633fb5e8b6864f9dfd66f189b14016885b7413b1eaf50",
+      "final_sha256": "81f71f3d505f5aba4d9633fb5e8b6864f9dfd66f189b14016885b7413b1eaf50"
+    },
+    {
+      "class": "com/rs/game/player/combat/CombatUtils$VoidType.class",
+      "unchanged": true,
+      "baseline_sha256": "a111aadd180a04e276d2ea4deb2bd37bdb42206919c7fd0bc6ea5f434d1d91ac",
+      "final_sha256": "a111aadd180a04e276d2ea4deb2bd37bdb42206919c7fd0bc6ea5f434d1d91ac"
+    },
+    {
+      "class": "com/rs/game/player/combat/CombatUtils.class",
+      "unchanged": true,
+      "baseline_sha256": "33934e9255cb95a7333f0ff9d1038cef065e22e1db7b48a125ed2e17a13c1dc6",
+      "final_sha256": "33934e9255cb95a7333f0ff9d1038cef065e22e1db7b48a125ed2e17a13c1dc6"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$1.class",
+      "unchanged": true,
+      "baseline_sha256": "557d41026e87260f9662449a6b01223c5e1178a3aef3c38ab0cc9bb53453a46d",
+      "final_sha256": "557d41026e87260f9662449a6b01223c5e1178a3aef3c38ab0cc9bb53453a46d"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$10.class",
+      "unchanged": true,
+      "baseline_sha256": "d63590f9be1c715f9b7f4e69478d75cf32ac6a5c4ee48568f3cbf3fb7013397b",
+      "final_sha256": "d63590f9be1c715f9b7f4e69478d75cf32ac6a5c4ee48568f3cbf3fb7013397b"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$11.class",
+      "unchanged": true,
+      "baseline_sha256": "5fab4947606de3124bef46c65017c09244231fcb7a377041ff81740abc39df13",
+      "final_sha256": "5fab4947606de3124bef46c65017c09244231fcb7a377041ff81740abc39df13"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$12.class",
+      "unchanged": true,
+      "baseline_sha256": "6d2892c74a766d952bba917c7addf63dc624f61d61dc077bee0631b634d11b84",
+      "final_sha256": "6d2892c74a766d952bba917c7addf63dc624f61d61dc077bee0631b634d11b84"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$13$1.class",
+      "unchanged": true,
+      "baseline_sha256": "40c7f3e01f05fd9e0ec391742b9272daeb99b1865eb9adf2ab1e602e398a6e31",
+      "final_sha256": "40c7f3e01f05fd9e0ec391742b9272daeb99b1865eb9adf2ab1e602e398a6e31"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$13$2.class",
+      "unchanged": true,
+      "baseline_sha256": "775189777e41f66e0386bb4f3100fd07ba596770b9b856adfd5e7000fb1944e5",
+      "final_sha256": "775189777e41f66e0386bb4f3100fd07ba596770b9b856adfd5e7000fb1944e5"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$13.class",
+      "unchanged": true,
+      "baseline_sha256": "3ac3370b993d8bae51c9309d43f0da7afb9bf339641560f342aeed3fcabab621",
+      "final_sha256": "3ac3370b993d8bae51c9309d43f0da7afb9bf339641560f342aeed3fcabab621"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$14.class",
+      "unchanged": true,
+      "baseline_sha256": "3cb05fe3447cf6f522da8097d9eb606047cd8daea57f7f066f974ca16b4569af",
+      "final_sha256": "3cb05fe3447cf6f522da8097d9eb606047cd8daea57f7f066f974ca16b4569af"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$15.class",
+      "unchanged": true,
+      "baseline_sha256": "cf40dd04761c4fe5521f3f9ffc610b1158a81b340a7241ce7495cb27c87b2bd3",
+      "final_sha256": "cf40dd04761c4fe5521f3f9ffc610b1158a81b340a7241ce7495cb27c87b2bd3"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$16.class",
+      "unchanged": true,
+      "baseline_sha256": "62b4839eacbb710eafdfdc411874b28c8dc114dfdd87bc958d455f43c3bc9758",
+      "final_sha256": "62b4839eacbb710eafdfdc411874b28c8dc114dfdd87bc958d455f43c3bc9758"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$17.class",
+      "unchanged": true,
+      "baseline_sha256": "b76c039b52d6a390d123e10efeab8c90dd6cf88e21dc46dac5b242673125e81c",
+      "final_sha256": "b76c039b52d6a390d123e10efeab8c90dd6cf88e21dc46dac5b242673125e81c"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$18.class",
+      "unchanged": true,
+      "baseline_sha256": "75b84fdfab37bd94edf8e396efa96a61243cf57efd39532638c6af6a6f9c34ec",
+      "final_sha256": "75b84fdfab37bd94edf8e396efa96a61243cf57efd39532638c6af6a6f9c34ec"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$2.class",
+      "unchanged": true,
+      "baseline_sha256": "41a21d428cedeba39cc924a9a718cc9d0f1cfabad9d335988d9109ef3ae19b03",
+      "final_sha256": "41a21d428cedeba39cc924a9a718cc9d0f1cfabad9d335988d9109ef3ae19b03"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$3.class",
+      "unchanged": true,
+      "baseline_sha256": "9412e58a979647a7d5ba9d9bb14d66057bea0361443cb11cfb2ad3ade0ae3e27",
+      "final_sha256": "9412e58a979647a7d5ba9d9bb14d66057bea0361443cb11cfb2ad3ade0ae3e27"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$4.class",
+      "unchanged": true,
+      "baseline_sha256": "4fbe8adfc6431899ce4b754a6f4b0dc677a652ce39d91ab89ce45fb334b518db",
+      "final_sha256": "4fbe8adfc6431899ce4b754a6f4b0dc677a652ce39d91ab89ce45fb334b518db"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$5.class",
+      "unchanged": true,
+      "baseline_sha256": "38073d5cb44f5d72434f24e68d9c743e56e8a7eb93fd2c96a7c79861efa413f6",
+      "final_sha256": "38073d5cb44f5d72434f24e68d9c743e56e8a7eb93fd2c96a7c79861efa413f6"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$6.class",
+      "unchanged": true,
+      "baseline_sha256": "a3c6062458838f5a5b722032e151d43cc7ebcd37a98c655e120315eb17264e01",
+      "final_sha256": "a3c6062458838f5a5b722032e151d43cc7ebcd37a98c655e120315eb17264e01"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$7.class",
+      "unchanged": true,
+      "baseline_sha256": "dfc338197fe6a4181099442070368d98c5b1491e3a6eb6fca93e230677a93c6a",
+      "final_sha256": "dfc338197fe6a4181099442070368d98c5b1491e3a6eb6fca93e230677a93c6a"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$8.class",
+      "unchanged": true,
+      "baseline_sha256": "785342e51d4056cd4b6da7745c8638dde025196307258a9cbb50e2f133bd38cf",
+      "final_sha256": "785342e51d4056cd4b6da7745c8638dde025196307258a9cbb50e2f133bd38cf"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$9.class",
+      "unchanged": true,
+      "baseline_sha256": "b2e1056cf4ce14694ead87b347cb7f1515371167f83a17f6f289d4d38d4db34a",
+      "final_sha256": "b2e1056cf4ce14694ead87b347cb7f1515371167f83a17f6f289d4d38d4db34a"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat$MultiAttack.class",
+      "unchanged": true,
+      "baseline_sha256": "6d9ad15fcf147301f52d6c5f579f58e01cec6a754705f2e771717c81f397820d",
+      "final_sha256": "6d9ad15fcf147301f52d6c5f579f58e01cec6a754705f2e771717c81f397820d"
+    },
+    {
+      "class": "com/rs/game/player/combat/PlayerCombat.class",
+      "unchanged": true,
+      "baseline_sha256": "7ce902352b903caf27676d50e26ac303eaab7809f895dafa5efdb144b6103c39",
+      "final_sha256": "7ce902352b903caf27676d50e26ac303eaab7809f895dafa5efdb144b6103c39"
+    },
+    {
+      "class": "com/rs/game/player/combat/SimpleNPCRouteEvent.class",
+      "unchanged": true,
+      "baseline_sha256": "5dcf939456aab02ea7ab0edc016b657569b72e0f1b26e860caa51b7a068ef154",
+      "final_sha256": "5dcf939456aab02ea7ab0edc016b657569b72e0f1b26e860caa51b7a068ef154"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/ClassicBonuses.class",
+      "unchanged": true,
+      "baseline_sha256": "dd443ed06ed7d48fd45a2f78ab01a8aa62befe84fe23329b6879715f69e2bb3f",
+      "final_sha256": "dd443ed06ed7d48fd45a2f78ab01a8aa62befe84fe23329b6879715f69e2bb3f"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/ClassicItemBonusResolver$SlotShape.class",
+      "unchanged": true,
+      "baseline_sha256": "aab56e7a1451a7b0e75a2698d521fd1a7799238df4adba07b40e05232b0aea99",
+      "final_sha256": "aab56e7a1451a7b0e75a2698d521fd1a7799238df4adba07b40e05232b0aea99"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/ClassicItemBonusResolver.class",
+      "unchanged": true,
+      "baseline_sha256": "606c75fba04905932f3650b1144976d61b178ae72ec68d8f34a4df4ee896de52",
+      "final_sha256": "606c75fba04905932f3650b1144976d61b178ae72ec68d8f34a4df4ee896de52"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/OsrsboxDataDownloader.class",
+      "unchanged": true,
+      "baseline_sha256": "3b627c8ef2b40d3fe76bdd374b28e6a9224a01d5afcae5ea9896af2cd250c471",
+      "final_sha256": "3b627c8ef2b40d3fe76bdd374b28e6a9224a01d5afcae5ea9896af2cd250c471"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/RS2BonusDatabase$1.class",
+      "unchanged": true,
+      "baseline_sha256": "bb22f51840e308918ae739b28cb9f18dad855532e6ded02c3b1b76ded9574776",
+      "final_sha256": "bb22f51840e308918ae739b28cb9f18dad855532e6ded02c3b1b76ded9574776"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/RS2BonusDatabase$2.class",
+      "unchanged": true,
+      "baseline_sha256": "f15b15213e925ffb02b5d0b30e5ac5b16a5463c64ee33e305602ee66f7059d52",
+      "final_sha256": "f15b15213e925ffb02b5d0b30e5ac5b16a5463c64ee33e305602ee66f7059d52"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/RS2BonusDatabase.class",
+      "unchanged": true,
+      "baseline_sha256": "e7b059c8cadc7466c21a15679a5d7845f768026157906253e89faf8f3b757cea",
+      "final_sha256": "e7b059c8cadc7466c21a15679a5d7845f768026157906253e89faf8f3b757cea"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/Rs2ValthyronCacheBonuses.class",
+      "unchanged": true,
+      "baseline_sha256": "e5fccb43fa61b83e7772b88ccacbf7eedf600e9618349fdb16b3beaeaf48521d",
+      "final_sha256": "e5fccb43fa61b83e7772b88ccacbf7eedf600e9618349fdb16b3beaeaf48521d"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/Rs2ValthyronNumerics$1.class",
+      "unchanged": true,
+      "baseline_sha256": "f8cbd8fce7feec3bbeaf42563e8324172324c75661492871743f73c01d3e3f7a",
+      "final_sha256": "f8cbd8fce7feec3bbeaf42563e8324172324c75661492871743f73c01d3e3f7a"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/Rs2ValthyronNumerics$PlayerDamageContext.class",
+      "unchanged": true,
+      "baseline_sha256": "02759a4617f45aaf0ee61aae8b9667d06db988cdd1b14c26791e3a87bcb214e3",
+      "final_sha256": "02759a4617f45aaf0ee61aae8b9667d06db988cdd1b14c26791e3a87bcb214e3"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/Rs2ValthyronNumerics$Stance.class",
+      "unchanged": true,
+      "baseline_sha256": "49468a6caf7f3bc591a07d217ea846d722cdae897f9ad37fd736494fe50cc030",
+      "final_sha256": "49468a6caf7f3bc591a07d217ea846d722cdae897f9ad37fd736494fe50cc030"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/Rs2ValthyronNumerics.class",
+      "unchanged": true,
+      "baseline_sha256": "472a580cf8d0e3c60339bdb265a905de67373d2b154313e69b36e57e6abc0bbf",
+      "final_sha256": "472a580cf8d0e3c60339bdb265a905de67373d2b154313e69b36e57e6abc0bbf"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/Rs2CombatFormula.class",
+      "unchanged": true,
+      "baseline_sha256": "9c8cd09bc7caf09097bf1bd3ecc74e1b4ab494069014301195e0b3bc64f6574b",
+      "final_sha256": "9c8cd09bc7caf09097bf1bd3ecc74e1b4ab494069014301195e0b3bc64f6574b"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/Rs2SpellMaxHits$SpellMaxFunction.class",
+      "unchanged": true,
+      "baseline_sha256": "e9a2b4a287d2480c8b9225d0b54436408cc67aa001d0c32935ada19d94e55ae6",
+      "final_sha256": "e9a2b4a287d2480c8b9225d0b54436408cc67aa001d0c32935ada19d94e55ae6"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/Rs2SpellMaxHits.class",
+      "unchanged": true,
+      "baseline_sha256": "ccf10a6e156aef773ddb43488bd374a20735df7be723e1e02a342946dcca5256",
+      "final_sha256": "ccf10a6e156aef773ddb43488bd374a20735df7be723e1e02a342946dcca5256"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/Rs2SpellOverride$SpellData.class",
+      "unchanged": true,
+      "baseline_sha256": "c5a266d40850a2ed34c9102cd36a89bea0443706b1cfe0a9775a87017875ff86",
+      "final_sha256": "c5a266d40850a2ed34c9102cd36a89bea0443706b1cfe0a9775a87017875ff86"
+    },
+    {
+      "class": "com/rs/game/player/combat/rs2/Rs2SpellOverride.class",
+      "unchanged": true,
+      "baseline_sha256": "0545b8e3f5e1f4d8a88a2fd436cb27ef7fe7b859a85a2e61b9d13f5eb4babc48",
+      "final_sha256": "0545b8e3f5e1f4d8a88a2fd436cb27ef7fe7b859a85a2e61b9d13f5eb4babc48"
+    }
+  ],
+  "count": 47,
+  "changed": 2,
+  "legacy_combat_classes": 43,
+  "legacy_combat_classes_changed": 0,
+  "shared_review": [
+    "Entity.isFreezeImmune adds Transfigure immunity through a native950-only live-state guard.",
+    "Entity.resetMasks removes only marks in the native graphics ownership registry; inherited graphics reset remains.",
+    "Entity prayer-debuff Flanking change is explicitly restricted to a native950 Player attacking an NPC; legacy player targets retain their path.",
+    "Player.getMaxHitpoints adds Fortitude.maxHitpointsBonus; helper returns0 for non-native950 characters.",
+    "Hit and NPC class bytes are unchanged.",
+    "Additional Prayer/Equipment normalized disassembly reviewed: NativeFortitude/NativeEclipsedSoul refresh, NativeZealots damage, native leech pruning/stat publication, and equipment-change observers retain native-only guards.",
+    "Shared Skills and Item class bytes are unchanged; additional outside-client census is retained separately."
+  ]
+}

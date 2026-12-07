@@ -1,0 +1,471 @@
+# world-6-7: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 3072..3583, y 3584..4095.
+#
+# NPCSPAWNS2 ferox-forinthry (29 Sep 2026), hand-edited:
+# - Demon hunter 29562 removed: a Wilderness Flash Events (Butterfly Swarm) NPC, not a standing spawn.
+# - Fetid zombie: 4 of the RS3 wiki's stale-id-49 LocLine pins north-west of Fort Forinthry added as 30017
+#   (see world-6-6's note; 3277,3593 carries both a 30017 and a 49 pin and stays one zombie).
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 418 rows over 98 distinct ids and 33 regions; 47 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 3072..3501, y 3587..3961.
+# Wiki pages this block draws from, most pins first:
+#   [[Hellhound]] x37; [[Abyssal savage]] x28; [[Will o' the wisp]] x20; [[Ripper Demon]] x19; [[Abyssal demon]] x17
+#   [[Spider]] x16; [[Black unicorn]] x15; [[Skeleton]] x15; [[Abyssal beast]] x14; [[Greater demon]] x14
+28781	3086	3808	0	5	Abyssal beast	world-6-7
+28781	3087	3801	0	5	Abyssal beast	world-6-7
+28781	3088	3810	0	5	Abyssal beast	world-6-7
+28781	3093	3815	0	5	Abyssal beast	world-6-7
+28781	3094	3819	0	5	Abyssal beast	world-6-7
+28781	3095	3810	0	5	Abyssal beast	world-6-7
+28781	3101	3805	0	5	Abyssal beast	world-6-7
+28781	3102	3823	0	5	Abyssal beast	world-6-7
+28781	3103	3816	0	5	Abyssal beast	world-6-7
+28781	3107	3811	0	5	Abyssal beast	world-6-7
+28781	3114	3809	0	5	Abyssal beast	world-6-7
+28781	3117	3801	0	5	Abyssal beast	world-6-7
+28781	3123	3807	0	5	Abyssal beast	world-6-7
+28781	3130	3810	0	5	Abyssal beast	world-6-7
+1615	3212	3662	0	5	Abyssal demon	world-6-7
+1615	3213	3652	0	5	Abyssal demon	world-6-7
+1615	3215	3657	0	5	Abyssal demon	world-6-7
+1615	3216	3649	0	5	Abyssal demon	world-6-7
+1615	3217	3651	0	5	Abyssal demon	world-6-7
+1615	3218	3663	0	5	Abyssal demon	world-6-7
+1615	3220	3649	0	5	Abyssal demon	world-6-7
+1615	3222	3651	0	5	Abyssal demon	world-6-7
+1615	3222	3661	0	5	Abyssal demon	world-6-7
+1615	3224	3655	0	5	Abyssal demon	world-6-7
+1615	3225	3663	0	5	Abyssal demon	world-6-7
+1615	3226	3650	0	5	Abyssal demon	world-6-7
+1615	3226	3658	0	5	Abyssal demon	world-6-7
+1615	3229	3653	0	5	Abyssal demon	world-6-7
+1615	3229	3660	0	5	Abyssal demon	world-6-7
+1615	3231	3651	0	5	Abyssal demon	world-6-7
+1615	3232	3656	0	5	Abyssal demon	world-6-7
+28783	3127	3883	0	5	Abyssal lord	world-6-7
+28783	3132	3894	0	5	Abyssal lord	world-6-7
+28783	3139	3879	0	5	Abyssal lord	world-6-7
+28783	3141	3894	0	5	Abyssal lord	world-6-7
+28783	3148	3883	0	5	Abyssal lord	world-6-7
+28783	3173	3888	0	5	Abyssal lord	world-6-7
+28782	3204	3910	0	5	Abyssal savage	world-6-7
+28782	3204	3928	0	5	Abyssal savage	world-6-7
+28782	3205	3919	0	5	Abyssal savage	world-6-7
+28782	3207	3907	0	5	Abyssal savage	world-6-7
+28782	3209	3914	0	5	Abyssal savage	world-6-7
+28782	3209	3923	0	5	Abyssal savage	world-6-7
+28782	3209	3930	0	5	Abyssal savage	world-6-7
+28782	3212	3918	0	5	Abyssal savage	world-6-7
+28782	3214	3909	0	5	Abyssal savage	world-6-7
+28782	3214	3930	0	5	Abyssal savage	world-6-7
+28782	3216	3907	0	5	Abyssal savage	world-6-7
+28782	3216	3924	0	5	Abyssal savage	world-6-7
+28782	3217	3916	0	5	Abyssal savage	world-6-7
+28782	3220	3908	0	5	Abyssal savage	world-6-7
+28782	3221	3912	0	5	Abyssal savage	world-6-7
+28782	3221	3921	0	5	Abyssal savage	world-6-7
+28782	3222	3929	0	5	Abyssal savage	world-6-7
+28782	3224	3917	0	5	Abyssal savage	world-6-7
+28782	3224	3925	0	5	Abyssal savage	world-6-7
+28782	3227	3910	0	5	Abyssal savage	world-6-7
+28782	3228	3921	0	5	Abyssal savage	world-6-7
+28782	3230	3926	0	5	Abyssal savage	world-6-7
+28782	3231	3907	0	5	Abyssal savage	world-6-7
+28782	3231	3916	0	5	Abyssal savage	world-6-7
+28782	3235	3928	0	5	Abyssal savage	world-6-7
+28782	3236	3911	0	5	Abyssal savage	world-6-7
+28782	3236	3922	0	5	Abyssal savage	world-6-7
+28782	3239	3907	0	5	Abyssal savage	world-6-7
+4382	3139	3747	0	5	Ankou	world-6-7
+4382	3141	3737	0	5	Ankou	world-6-7
+4382	3157	3735	0	5	Ankou	world-6-7
+4382	3164	3727	0	5	Ankou	world-6-7
+4382	3165	3746	0	5	Ankou	world-6-7
+4382	3172	3713	0	5	Ankou	world-6-7
+4382	3177	3724	0	5	Ankou	world-6-7
+26914	3413	3657	0	0	Archaeologist	world-6-7
+913	3098	3926	0	5	Battle mage	world-6-7
+914	3098	3943	0	5	Battle mage	world-6-7
+912	3100	3928	0	5	Battle mage	world-6-7
+913	3100	3941	0	5	Battle mage	world-6-7
+914	3102	3930	0	5	Battle mage	world-6-7
+912	3102	3939	0	5	Battle mage	world-6-7
+913	3110	3935	0	5	Battle mage	world-6-7
+914	3113	3935	0	5	Battle mage	world-6-7
+912	3116	3935	0	5	Battle mage	world-6-7
+84	3288	3829	0	5	Black demon	world-6-7
+84	3299	3826	0	5	Black demon	world-6-7
+84	3301	3818	0	5	Black demon	world-6-7
+84	3306	3836	0	5	Black demon	world-6-7
+84	3313	3824	0	5	Black demon	world-6-7
+84	3314	3814	0	5	Black demon	world-6-7
+84	3320	3823	0	5	Black demon	world-6-7
+5116	3294	3676	0	0	Black salamander	world-6-7
+5116	3296	3678	0	0	Black salamander	world-6-7
+5116	3298	3665	0	0	Black salamander	world-6-7
+5116	3298	3669	0	0	Black salamander	world-6-7
+5116	3299	3684	0	0	Black salamander	world-6-7
+5116	3300	3666	0	0	Black salamander	world-6-7
+5116	3300	3682	0	0	Black salamander	world-6-7
+5116	3305	3661	0	0	Black salamander	world-6-7
+5116	3307	3662	0	0	Black salamander	world-6-7
+133	3072	3625	0	5	Black unicorn	world-6-7
+133	3079	3627	0	5	Black unicorn	world-6-7
+133	3079	3637	0	5	Black unicorn	world-6-7
+133	3082	3643	0	5	Black unicorn	world-6-7
+133	3083	3632	0	5	Black unicorn	world-6-7
+133	3086	3636	0	5	Black unicorn	world-6-7
+133	3096	3641	0	5	Black unicorn	world-6-7
+133	3112	3614	0	5	Black unicorn	world-6-7
+133	3115	3644	0	5	Black unicorn	world-6-7
+133	3119	3638	0	5	Black unicorn	world-6-7
+133	3120	3627	0	5	Black unicorn	world-6-7
+133	3122	3616	0	5	Black unicorn	world-6-7
+133	3122	3634	0	5	Black unicorn	world-6-7
+133	3124	3600	0	5	Black unicorn	world-6-7
+133	3132	3597	0	5	Black unicorn	world-6-7
+25685	3367	3888	0	0	Bryll Thoksdottir	world-6-7
+25632	3441	3696	0	0	Bryll Thoksdottir	world-6-7
+3200	3261	3927	0	5	Chaos Elemental	world-6-7
+9718	3453	3791	0	0	Cormorant	world-6-7
+9718	3456	3638	0	0	Cormorant	world-6-7
+9718	3462	3587	0	0	Cormorant	world-6-7
+63	3211	3734	0	5	Deadly red spider	world-6-7
+63	3213	3728	0	5	Deadly red spider	world-6-7
+63	3214	3738	0	5	Deadly red spider	world-6-7
+63	3215	3748	0	5	Deadly red spider	world-6-7
+63	3218	3746	0	5	Deadly red spider	world-6-7
+63	3226	3750	0	5	Deadly red spider	world-6-7
+63	3239	3749	0	5	Deadly red spider	world-6-7
+63	3244	3743	0	5	Deadly red spider	world-6-7
+63	3245	3737	0	5	Deadly red spider	world-6-7
+63	3247	3748	0	5	Deadly red spider	world-6-7
+63	3248	3746	0	5	Deadly red spider	world-6-7
+1785	3092	3798	0	0	Edmond	world-6-7
+1782	3354	3884	0	0	Edward	world-6-7
+30017	3271	3599	0	5	Fetid zombie	world-6-7
+30017	3277	3593	0	5	Fetid zombie	world-6-7
+30017	3270	3589	0	5	Fetid zombie	world-6-7
+30017	3267	3594	0	5	Fetid zombie	world-6-7
+30017	3272	3597	0	5	Fetid zombie	world-6-7
+30017	3276	3595	0	5	Fetid zombie	world-6-7
+1329	3085	3640	0	5	Foal	world-6-7
+1610	3209	3729	0	5	Gargoyle	world-6-7
+1610	3211	3737	0	5	Gargoyle	world-6-7
+1610	3217	3727	0	5	Gargoyle	world-6-7
+1610	3217	3748	0	5	Gargoyle	world-6-7
+1610	3223	3732	0	5	Gargoyle	world-6-7
+1610	3225	3738	0	5	Gargoyle	world-6-7
+1610	3230	3727	0	5	Gargoyle	world-6-7
+1610	3238	3728	0	5	Gargoyle	world-6-7
+1610	3240	3736	0	5	Gargoyle	world-6-7
+1610	3240	3745	0	5	Gargoyle	world-6-7
+1610	3245	3746	0	5	Gargoyle	world-6-7
+103	3272	3664	0	5	Ghost	world-6-7
+5342	3276	3659	0	5	Ghost	world-6-7
+5346	3279	3654	0	5	Ghost	world-6-7
+5343	3282	3662	0	5	Ghost	world-6-7
+5347	3288	3650	0	5	Ghost	world-6-7
+5348	3290	3653	0	5	Ghost	world-6-7
+8713	3246	3842	0	0	Ghostly piper	world-6-7
+8712	3142	3642	0	0	Goblin musician	world-6-7
+20289	3436	3699	0	0	Gorajo hoardstalker	world-6-7
+8000	3145	3824	0	0	Goth leprechaun	world-6-7
+4700	3138	3679	0	5	Greater demon	world-6-7
+4699	3149	3675	0	5	Greater demon	world-6-7
+4701	3152	3682	0	5	Greater demon	world-6-7
+4698	3160	3686	0	5	Greater demon	world-6-7
+4699	3161	3678	0	5	Greater demon	world-6-7
+4699	3166	3697	0	5	Greater demon	world-6-7
+83	3172	3709	0	5	Greater demon	world-6-7
+4699	3174	3690	0	5	Greater demon	world-6-7
+4699	3177	3697	0	5	Greater demon	world-6-7
+4701	3286	3875	0	5	Greater demon	world-6-7
+83	3286	3882	0	5	Greater demon	world-6-7
+4698	3288	3888	0	5	Greater demon	world-6-7
+4699	3289	3897	0	5	Greater demon	world-6-7
+4700	3299	3886	0	5	Greater demon	world-6-7
+29360	3314	3875	0	5	Greater demon ash lord	world-6-7
+29360	3331	3844	0	5	Greater demon ash lord	world-6-7
+29360	3335	3815	0	5	Greater demon ash lord	world-6-7
+29360	3338	3834	0	5	Greater demon ash lord	world-6-7
+29360	3340	3849	0	5	Greater demon ash lord	world-6-7
+29363	3307	3895	0	5	Greater demon berserker	world-6-7
+29363	3323	3869	0	5	Greater demon berserker	world-6-7
+29363	3329	3859	0	5	Greater demon berserker	world-6-7
+29363	3330	3830	0	5	Greater demon berserker	world-6-7
+4680	3331	3672	0	5	Green dragon	world-6-7
+941	3338	3676	0	5	Green dragon	world-6-7
+941	3339	3694	0	5	Green dragon	world-6-7
+941	3346	3707	0	5	Green dragon	world-6-7
+4680	3347	3694	0	5	Green dragon	world-6-7
+105	3099	3602	0	5	Grizzly bear	world-6-7
+105	3100	3594	0	5	Grizzly bear	world-6-7
+105	3107	3608	0	5	Grizzly bear	world-6-7
+9717	3348	3612	0	0	Gull	world-6-7
+9717	3351	3631	0	0	Gull	world-6-7
+9717	3380	3629	0	0	Gull	world-6-7
+9717	3381	3756	0	0	Gull	world-6-7
+9717	3392	3603	0	0	Gull	world-6-7
+9717	3392	3638	0	0	Gull	world-6-7
+9717	3416	3608	0	0	Gull	world-6-7
+9717	3431	3624	0	0	Gull	world-6-7
+9717	3477	3643	0	0	Gull	world-6-7
+23138	3242	3608	0	0	Harrison	world-6-7
+29357	3075	3848	0	5	Hellhound	world-6-7
+29357	3090	3841	0	5	Hellhound	world-6-7
+29357	3094	3849	0	5	Hellhound	world-6-7
+49	3103	3704	0	5	Hellhound	world-6-7
+49	3104	3678	0	5	Hellhound	world-6-7
+29357	3104	3875	0	5	Hellhound	world-6-7
+49	3110	3687	0	5	Hellhound	world-6-7
+29357	3110	3854	0	5	Hellhound	world-6-7
+49	3116	3688	0	5	Hellhound	world-6-7
+29357	3116	3858	0	5	Hellhound	world-6-7
+49	3117	3674	0	5	Hellhound	world-6-7
+49	3121	3679	0	5	Hellhound	world-6-7
+49	3127	3667	0	5	Hellhound	world-6-7
+49	3127	3677	0	5	Hellhound	world-6-7
+49	3133	3678	0	5	Hellhound	world-6-7
+29357	3178	3929	0	5	Hellhound	world-6-7
+29357	3179	3914	0	5	Hellhound	world-6-7
+29357	3179	3923	0	5	Hellhound	world-6-7
+29357	3181	3918	0	5	Hellhound	world-6-7
+29357	3182	3907	0	5	Hellhound	world-6-7
+29357	3185	3932	0	5	Hellhound	world-6-7
+29357	3186	3906	0	5	Hellhound	world-6-7
+29357	3186	3913	0	5	Hellhound	world-6-7
+29357	3186	3925	0	5	Hellhound	world-6-7
+29357	3187	3920	0	5	Hellhound	world-6-7
+29357	3192	3919	0	5	Hellhound	world-6-7
+29357	3193	3910	0	5	Hellhound	world-6-7
+29357	3193	3926	0	5	Hellhound	world-6-7
+29357	3195	3915	0	5	Hellhound	world-6-7
+29357	3270	3772	0	5	Hellhound	world-6-7
+29357	3271	3756	0	5	Hellhound	world-6-7
+29357	3285	3752	0	5	Hellhound	world-6-7
+29357	3286	3770	0	5	Hellhound	world-6-7
+29357	3332	3771	0	5	Hellhound	world-6-7
+29357	3335	3786	0	5	Hellhound	world-6-7
+29357	3341	3780	0	5	Hellhound	world-6-7
+29357	3347	3796	0	5	Hellhound	world-6-7
+13464	3386	3618	0	0	Hilda	world-6-7
+117	3300	3649	0	5	Hill giant	world-6-7
+4690	3308	3661	0	5	Hill giant	world-6-7
+14976	3266	3877	0	5	Kal'gerion demon	world-6-7
+14974	3268	3895	0	5	Kal'gerion demon	world-6-7
+14977	3270	3883	0	5	Kal'gerion demon	world-6-7
+14975	3277	3875	0	5	Kal'gerion demon	world-6-7
+14973	3281	3891	0	5	Kal'gerion demon	world-6-7
+14976	3294	3879	0	5	Kal'gerion demon	world-6-7
+14974	3297	3891	0	5	Kal'gerion demon	world-6-7
+14977	3301	3874	0	5	Kal'gerion demon	world-6-7
+14973	3305	3896	0	5	Kal'gerion demon	world-6-7
+14975	3311	3884	0	5	Kal'gerion demon	world-6-7
+4696	3096	3691	0	5	Lesser demon	world-6-7
+82	3096	3703	0	5	Lesser demon	world-6-7
+4695	3098	3699	0	5	Lesser demon	world-6-7
+4694	3103	3709	0	5	Lesser demon	world-6-7
+4697	3105	3695	0	5	Lesser demon	world-6-7
+4697	3324	3856	0	5	Lesser demon	world-6-7
+9723	3407	3635	0	0	Listless dead	world-6-7
+9722	3444	3647	0	0	Listless dead	world-6-7
+9720	3386	3627	0	0	Lobster	world-6-7
+9720	3388	3608	0	0	Lobster	world-6-7
+9720	3403	3614	0	0	Lobster	world-6-7
+9720	3411	3625	0	0	Lobster	world-6-7
+9720	3439	3633	0	0	Lobster	world-6-7
+30220	3450	3698	0	0	Lord Yudura	world-6-7
+127	3188	3961	0	5	Magic axe	world-6-7
+127	3189	3960	0	5	Magic axe	world-6-7
+127	3190	3959	0	5	Magic axe	world-6-7
+127	3191	3959	0	5	Magic axe	world-6-7
+127	3191	3961	0	5	Magic axe	world-6-7
+127	3192	3960	0	5	Magic axe	world-6-7
+127	3193	3958	0	5	Magic axe	world-6-7
+127	3194	3960	0	5	Magic axe	world-6-7
+24171	3219	3806	0	5	Onyx dragon	world-6-7
+24171	3236	3780	0	5	Onyx dragon	world-6-7
+24171	3253	3824	0	5	Onyx dragon	world-6-7
+24171	3257	3778	0	5	Onyx dragon	world-6-7
+24171	3260	3816	0	5	Onyx dragon	world-6-7
+24171	3261	3835	0	5	Onyx dragon	world-6-7
+24171	3264	3785	0	5	Onyx dragon	world-6-7
+24171	3264	3803	0	5	Onyx dragon	world-6-7
+29669	3111	3921	0	0	Quoth the Raven	world-6-7
+47	3156	3634	0	5	Rat	world-6-7
+47	3159	3635	0	5	Rat	world-6-7
+47	3160	3639	0	5	Rat	world-6-7
+47	3247	3730	0	5	Rat	world-6-7
+47	3248	3728	0	5	Rat	world-6-7
+47	3250	3729	0	5	Rat	world-6-7
+47	3251	3677	0	5	Rat	world-6-7
+47	3252	3673	0	5	Rat	world-6-7
+47	3252	3676	0	5	Rat	world-6-7
+47	3257	3668	0	5	Rat	world-6-7
+47	3260	3670	0	5	Rat	world-6-7
+47	3261	3673	0	5	Rat	world-6-7
+4670	3181	3850	0	5	Red dragon	world-6-7
+4672	3190	3834	0	5	Red dragon	world-6-7
+53	3212	3820	0	5	Red dragon	world-6-7
+53	3222	3829	0	5	Red dragon	world-6-7
+21994	3075	3864	0	5	Ripper Demon	world-6-7
+21994	3082	3860	0	5	Ripper Demon	world-6-7
+21994	3092	3865	0	5	Ripper Demon	world-6-7
+21994	3106	3906	0	5	Ripper Demon	world-6-7
+21994	3223	3867	0	5	Ripper Demon	world-6-7
+21994	3225	3859	0	5	Ripper Demon	world-6-7
+21994	3232	3898	0	5	Ripper Demon	world-6-7
+21994	3233	3871	0	5	Ripper Demon	world-6-7
+21994	3235	3862	0	5	Ripper Demon	world-6-7
+21994	3237	3888	0	5	Ripper Demon	world-6-7
+21994	3239	3863	0	5	Ripper Demon	world-6-7
+21994	3243	3899	0	5	Ripper Demon	world-6-7
+21994	3245	3873	0	5	Ripper Demon	world-6-7
+21994	3247	3893	0	5	Ripper Demon	world-6-7
+21994	3248	3869	0	5	Ripper Demon	world-6-7
+21994	3248	3884	0	5	Ripper Demon	world-6-7
+21994	3249	3857	0	5	Ripper Demon	world-6-7
+21994	3253	3868	0	5	Ripper Demon	world-6-7
+21994	3257	3860	0	5	Ripper Demon	world-6-7
+9719	3382	3617	0	0	Rook	world-6-7
+9719	3396	3614	0	0	Rook	world-6-7
+9719	3406	3631	0	0	Rook	world-6-7
+9719	3417	3644	0	0	Rook	world-6-7
+107	3225	3943	0	5	Scorpion	world-6-7
+107	3231	3940	0	5	Scorpion	world-6-7
+107	3235	3946	0	5	Scorpion	world-6-7
+107	3239	3942	0	5	Scorpion	world-6-7
+107	3246	3945	0	5	Scorpion	world-6-7
+107	3249	3949	0	5	Scorpion	world-6-7
+107	3256	3954	0	5	Scorpion	world-6-7
+25652	3358	3872	0	0	Sif	world-6-7
+1786	3236	3600	0	0	Simon	world-6-7
+5367	3092	3717	0	5	Skeleton	world-6-7
+5368	3096	3738	0	5	Skeleton	world-6-7
+4386	3097	3728	0	5	Skeleton	world-6-7
+5368	3102	3716	0	5	Skeleton	world-6-7
+5367	3105	3721	0	5	Skeleton	world-6-7
+5367	3113	3740	0	5	Skeleton	world-6-7
+5368	3118	3733	0	5	Skeleton	world-6-7
+4386	3128	3719	0	5	Skeleton	world-6-7
+5368	3128	3741	0	5	Skeleton	world-6-7
+4386	3130	3754	0	5	Skeleton	world-6-7
+92	3268	3688	0	5	Skeleton	world-6-7
+5340	3269	3672	0	5	Skeleton	world-6-7
+5338	3270	3681	0	5	Skeleton	world-6-7
+5339	3275	3676	0	5	Skeleton	world-6-7
+5337	3275	3686	0	5	Skeleton	world-6-7
+26222	3501	3696	0	0	Sonje	world-6-7
+25125	3303	3743	0	5	Soulgazer	world-6-7
+25125	3309	3745	0	5	Soulgazer	world-6-7
+25125	3312	3718	0	5	Soulgazer	world-6-7
+25125	3317	3715	0	5	Soulgazer	world-6-7
+25125	3323	3713	0	5	Soulgazer	world-6-7
+25125	3323	3733	0	5	Soulgazer	world-6-7
+25125	3327	3717	0	5	Soulgazer	world-6-7
+25125	3327	3731	0	5	Soulgazer	world-6-7
+25125	3332	3722	0	5	Soulgazer	world-6-7
+25125	3332	3750	0	5	Soulgazer	world-6-7
+61	3161	3885	0	5	Spider	world-6-7
+61	3163	3879	0	5	Spider	world-6-7
+61	3164	3881	0	5	Spider	world-6-7
+61	3164	3887	0	5	Spider	world-6-7
+61	3167	3889	0	5	Spider	world-6-7
+61	3168	3886	0	5	Spider	world-6-7
+61	3168	3893	0	5	Spider	world-6-7
+61	3169	3883	0	5	Spider	world-6-7
+61	3171	3881	0	5	Spider	world-6-7
+61	3171	3889	0	5	Spider	world-6-7
+61	3173	3882	0	5	Spider	world-6-7
+61	3173	3885	0	5	Spider	world-6-7
+61	3174	3878	0	5	Spider	world-6-7
+61	3176	3887	0	5	Spider	world-6-7
+61	3177	3883	0	5	Spider	world-6-7
+61	3178	3885	0	5	Spider	world-6-7
+16827	3430	3692	0	0	Talsar	world-6-7
+13955	3464	3700	0	0	The Raptor	world-6-7
+19108	3468	3698	0	0	Therragorn	world-6-7
+13463	3387	3619	0	0	Torsteg	world-6-7
+5361	3362	3642	0	5	Waterfiend	world-6-7
+5361	3363	3647	0	5	Waterfiend	world-6-7
+5361	3365	3639	0	5	Waterfiend	world-6-7
+5361	3365	3643	0	5	Waterfiend	world-6-7
+5361	3366	3649	0	5	Waterfiend	world-6-7
+5361	3368	3639	0	5	Waterfiend	world-6-7
+5361	3368	3645	0	5	Waterfiend	world-6-7
+5361	3372	3649	0	5	Waterfiend	world-6-7
+5361	3375	3642	0	5	Waterfiend	world-6-7
+5361	3376	3646	0	5	Waterfiend	world-6-7
+5361	3380	3651	0	5	Waterfiend	world-6-7
+5361	3382	3649	0	5	Waterfiend	world-6-7
+5361	3383	3645	0	5	Waterfiend	world-6-7
+9716	3431	3697	0	0	Wiglaf	world-6-7
+2266	3126	3709	0	0	Will o' the wisp	world-6-7
+2266	3129	3714	0	0	Will o' the wisp	world-6-7
+2266	3130	3704	0	0	Will o' the wisp	world-6-7
+2266	3130	3708	0	0	Will o' the wisp	world-6-7
+2266	3134	3718	0	0	Will o' the wisp	world-6-7
+2266	3135	3705	0	0	Will o' the wisp	world-6-7
+2266	3210	3704	0	0	Will o' the wisp	world-6-7
+2266	3214	3707	0	0	Will o' the wisp	world-6-7
+2266	3252	3652	0	0	Will o' the wisp	world-6-7
+2266	3255	3650	0	0	Will o' the wisp	world-6-7
+2266	3294	3612	0	0	Will o' the wisp	world-6-7
+2266	3298	3607	0	0	Will o' the wisp	world-6-7
+2266	3300	3617	0	0	Will o' the wisp	world-6-7
+2266	3305	3627	0	0	Will o' the wisp	world-6-7
+2266	3308	3588	0	0	Will o' the wisp	world-6-7
+2266	3311	3633	0	0	Will o' the wisp	world-6-7
+2266	3312	3621	0	0	Will o' the wisp	world-6-7
+2266	3313	3607	0	0	Will o' the wisp	world-6-7
+2266	3314	3630	0	0	Will o' the wisp	world-6-7
+2266	3318	3614	0	0	Will o' the wisp	world-6-7
+1778	3218	3879	0	0	William	world-6-7
+5312	3214	3668	0	5	Zombie	world-6-7
+5312	3218	3691	0	5	Zombie	world-6-7
+5311	3219	3686	0	5	Zombie	world-6-7
+5313	3226	3688	0	5	Zombie	world-6-7
+5311	3227	3673	0	5	Zombie	world-6-7
+5311	3237	3687	0	5	Zombie	world-6-7
+5311	3238	3696	0	5	Zombie	world-6-7
+5311	3240	3690	0	5	Zombie	world-6-7
+5313	3242	3685	0	5	Zombie	world-6-7
+5313	3243	3692	0	5	Zombie	world-6-7
+# NPCSPAWNS3 wilderness (29 Sep 2026): Rogues' Castle. The [[Rogue]] LocLine pins 15 rogues on floors 1-4 (planes
+# 0-3) with multi-NPC ids 23145/23148/23151/23154 (varbits 33449-33452: 0 -> 187, infobox id 187). Rogue (Varrock) 8122
+# (pin 8123, varbit 11434: 0 -> 8122) is the trapped rogue in the cell (Summer's End / Rogue Down).
+187	3276	3930	0	5	Rogue	world-6-7
+187	3276	3933	0	5	Rogue	world-6-7
+187	3278	3927	0	5	Rogue	world-6-7
+187	3281	3934	0	5	Rogue	world-6-7
+187	3284	3929	0	5	Rogue	world-6-7
+187	3285	3933	0	5	Rogue	world-6-7
+187	3287	3930	0	5	Rogue	world-6-7
+187	3291	3932	0	5	Rogue	world-6-7
+187	3292	3924	0	5	Rogue	world-6-7
+187	3286	3926	1	5	Rogue	world-6-7
+187	3287	3936	1	5	Rogue	world-6-7
+187	3288	3931	1	5	Rogue	world-6-7
+187	3289	3930	1	5	Rogue	world-6-7
+187	3280	3939	2	5	Rogue	world-6-7
+187	3282	3935	3	5	Rogue	world-6-7
+8122	3285	3940	0	0	Rogue	world-6-7

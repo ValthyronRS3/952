@@ -1,0 +1,22 @@
+0000 035e iload        0
+0001 0895 gosub        18842
+0002 0592 istore       1
+0003 035e iload        1
+0004 0511 push         (0, -1)
+0005 0647 branch_eq    1
+0006 0713 branch       9
+0007 0511 push         (2, 'Quest #')
+0008 035e iload        0
+0009 0511 push         (0, 10)
+0010 02b5              0
+0011 0511 push         (2, ' missing from [ql4_quests]. enum.')
+0012 0267              3
+0013 0895 gosub        12478
+0014 0511 push         (0, 0)
+0015 0495 return       0
+0016 035e iload        1
+0017 0895 gosub        2193
+0018 0495 return       0
+0019 0511 push         (0, 0)
+0020 0495 return       0
+SWITCHES []

@@ -1,0 +1,46 @@
+SCRIPT 3412 SWITCHES []
+0 0511 push         (0, 6)
+1 0511 push         (0, 2)
+2 0585 divide       0
+3 0511 push         (0, 113)
+4 035e iload        6
+5 035e iload        5
+6 00c2              0
+7 051e multiply     0
+8 001d add          0
+9 035e iload        6
+10 035e iload        5
+11 00c2              0
+12 0511 push         (0, 6)
+13 051e multiply     0
+14 001d add          0
+15 0592 istore       7
+16 0511 push         (0, 6)
+17 0511 push         (0, 2)
+18 0585 divide       0
+19 0511 push         (0, 113)
+20 035e iload        6
+21 035e iload        5
+22 0585 divide       0
+23 051e multiply     0
+24 001d add          0
+25 035e iload        6
+26 035e iload        5
+27 0585 divide       0
+28 0511 push         (0, 6)
+29 051e multiply     0
+30 001d add          0
+31 0592 istore       8
+32 035e iload        0
+33 035e iload        1
+34 035e iload        2
+35 035e iload        3
+36 035e iload        4
+37 0511 push         (0, 2839)
+38 035e iload        7
+39 035e iload        8
+40 0511 push         (0, 113)
+41 0511 push         (0, 113)
+42 035e iload        6
+43 0895 gosub        583
+44 0495 return       0

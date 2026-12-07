@@ -1,0 +1,47 @@
+SCRIPT 13674 SWITCHES []
+0 035e iload        0
+1 0511 push         (0, 5)
+2 035e iload        1
+3 0691              0
+4 035e iload        5
+5 035e iload        5
+6 0511 push         (0, 4)
+7 0730              0
+8 0511 push         (0, 0)
+9 0511 push         (0, 0)
+10 08c3              0
+11 035e iload        2
+12 0511 push         (0, -1)
+13 0647 branch_eq    1
+14 0713 branch       7
+15 035e iload        3
+16 0511 push         (0, -1)
+17 0412 branch_ne    1
+18 0713 branch       3
+19 035e iload        3
+20 0834              0
+21 0713 branch       3
+22 035e iload        2
+23 035e iload        4
+24 0550              0
+25 0511 push         (0, 1)
+26 035e iload        6
+27 0511 push         (0, 1)
+28 001d add          0
+29 0511 push         (0, 1)
+30 0511 push         (0, 1)
+31 0828              0
+32 035e iload        7
+33 0511 push         (0, 1)
+34 0647 branch_eq    1
+35 0713 branch       9
+36 0511 push         (0, 1)
+37 0511 push         (2, 'Withdraw All')
+38 083c              0
+39 0511 push         (0, 2)
+40 0511 push         (2, 'Withdraw 1')
+41 083c              0
+42 0511 push         (0, 3)
+43 0511 push         (2, 'Withdraw X')
+44 083c              0
+45 0495 return       0

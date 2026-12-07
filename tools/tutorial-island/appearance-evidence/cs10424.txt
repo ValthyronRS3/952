@@ -1,0 +1,479 @@
+0000 035e iload        3
+0001 0511 push         (0, 7251)
+0002 0540              0
+0003 0592 istore       16
+0004 035e iload        3
+0005 0511 push         (0, 7252)
+0006 0540              0
+0007 0592 istore       17
+0008 035e iload        3
+0009 0511 push         (0, 7253)
+0010 0540              0
+0011 0592 istore       18
+0012 035e iload        3
+0013 0511 push         (0, 7254)
+0014 0540              0
+0015 0592 istore       19
+0016 035e iload        3
+0017 0511 push         (0, 7255)
+0018 0540              0
+0019 0592 istore       20
+0020 035e iload        3
+0021 0511 push         (0, 4403)
+0022 0540              0
+0023 0592 istore       21
+0024 035e iload        3
+0025 0511 push         (0, 7256)
+0026 0540              0
+0027 0592 istore       22
+0028 035e iload        8
+0029 035e iload        10
+0030 0511 push         (0, 2)
+0031 0585 divide       0
+0032 001d add          0
+0033 0592 istore       23
+0034 0511 push         (0, 0)
+0035 0592 istore       24
+0036 035e iload        9
+0037 0592 istore       25
+0038 035e iload        10
+0039 0592 istore       26
+0040 0511 push         (0, 0)
+0041 0592 istore       27
+0042 0511 push         (0, 0)
+0043 0592 istore       28
+0044 0511 push         (0, 0)
+0045 0592 istore       29
+0046 0511 push         (0, 0)
+0047 0592 istore       30
+0048 035e iload        0
+0049 07b2              0
+0050 0592 istore       31
+0051 035e iload        1
+0052 0511 push         (0, -1)
+0053 0412 branch_ne    1
+0054 0713 branch       8
+0055 035e iload        1
+0056 05a2              0
+0057 0511 push         (0, 1)
+0058 0647 branch_eq    1
+0059 0713 branch       3
+0060 0511 push         (0, 7250)
+0061 0511 push         (0, -1)
+0062 03c6              0
+0063 01ca getvar       35212544
+0064 0511 push         (0, 1)
+0065 0647 branch_eq    1
+0066 0713 branch       3
+0067 02a1              0
+0068 0511 push         (0, 0)
+0069 0195 setvar       35212544
+0070 035e iload        6
+0071 035e iload        4
+0072 0730              0
+0073 0592 istore       6
+0074 035e iload        19
+0075 0511 push         (0, -1)
+0076 0412 branch_ne    1
+0077 0713 branch       53
+0078 035e iload        19
+0079 0895 gosub        10426
+0080 0592 istore       27
+0081 0592 istore       28
+0082 035e iload        28
+0083 0511 push         (0, 5)
+0084 001d add          0
+0085 0592 istore       24
+0086 035e iload        25
+0087 035e iload        24
+0088 0730              0
+0089 0592 istore       25
+0090 035e iload        0
+0091 035e iload        19
+0092 035e iload        7
+0093 035e iload        23
+0094 035e iload        27
+0095 0511 push         (0, 2)
+0096 0585 divide       0
+0097 0730              0
+0098 035e iload        13
+0099 0895 gosub        9796
+0100 07ca              0
+0101 035e iload        0
+0102 035e iload        31
+0103 0511 push         (0, 0)
+0104 001d add          0
+0105 0109              0
+0106 0511 push         (0, 1)
+0107 0647 branch_eq    1
+0108 0713 branch       21
+0109 035e iload        13
+0110 0511 push         (0, 0)
+0111 0647 branch_eq    1
+0112 0713 branch       17
+0113 0511 push         (0, 1)
+0114 0511 push         (2, 'Decrease')
+0115 083c              0
+0116 0511 push         (0, 10447)
+0117 035e iload        0
+0118 035e iload        1
+0119 035e iload        2
+0120 035e iload        31
+0121 035e iload        11
+0122 035e iload        12
+0123 0511 push         (0, -1)
+0124 035e iload        4
+0125 035e iload        5
+0126 035e iload        14
+0127 035e iload        15
+0128 0511 push         (2, 'iiiiiiiiiii')
+0129 006a              0
+0130 0713 branch       6
+0131 035e iload        0
+0132 0511 push         (0, 4)
+0133 035e iload        31
+0134 0511 push         (0, 0)
+0135 001d add          0
+0136 0691              0
+0137 035e iload        20
+0138 0511 push         (0, -1)
+0139 0412 branch_ne    1
+0140 0713 branch       40
+0141 035e iload        20
+0142 0895 gosub        10426
+0143 0592 istore       27
+0144 0592 istore       28
+0145 035e iload        3
+0146 0511 push         (0, 7257)
+0147 0540              0
+0148 0592 istore       29
+0149 035e iload        0
+0150 035e iload        20
+0151 035e iload        7
+0152 035e iload        9
+0153 035e iload        29
+0154 0730              0
+0155 001d add          0
+0156 035e iload        23
+0157 035e iload        27
+0158 0511 push         (0, 2)
+0159 0585 divide       0
+0160 0730              0
+0161 035e iload        29
+0162 0511 push         (2, '    ')
+0163 035e iload        13
+0164 0895 gosub        9799
+0165 07ca              0
+0166 035e iload        29
+0167 0511 push         (0, 5)
+0168 001d add          0
+0169 0592 istore       29
+0170 035e iload        25
+0171 035e iload        29
+0172 0730              0
+0173 0592 istore       25
+0174 035e iload        0
+0175 0511 push         (0, 5)
+0176 035e iload        31
+0177 0511 push         (0, 6)
+0178 001d add          0
+0179 0691              0
+0180 0713 branch       36
+0181 035e iload        0
+0182 0511 push         (0, 4)
+0183 035e iload        31
+0184 0511 push         (0, 1)
+0185 001d add          0
+0186 0691              0
+0187 035e iload        0
+0188 0511 push         (0, 4)
+0189 035e iload        31
+0190 0511 push         (0, 2)
+0191 001d add          0
+0192 0691              0
+0193 035e iload        0
+0194 0511 push         (0, 4)
+0195 035e iload        31
+0196 0511 push         (0, 3)
+0197 001d add          0
+0198 0691              0
+0199 035e iload        0
+0200 0511 push         (0, 4)
+0201 035e iload        31
+0202 0511 push         (0, 4)
+0203 001d add          0
+0204 0691              0
+0205 035e iload        0
+0206 0511 push         (0, 4)
+0207 035e iload        31
+0208 0511 push         (0, 5)
+0209 001d add          0
+0210 0691              0
+0211 035e iload        0
+0212 0511 push         (0, 4)
+0213 035e iload        31
+0214 0511 push         (0, 6)
+0215 001d add          0
+0216 0691              0
+0217 035e iload        18
+0218 0511 push         (0, -1)
+0219 0412 branch_ne    1
+0220 0713 branch       57
+0221 035e iload        18
+0222 0895 gosub        10426
+0223 0592 istore       27
+0224 0592 istore       28
+0225 035e iload        25
+0226 035e iload        28
+0227 0511 push         (0, 5)
+0228 001d add          0
+0229 0730              0
+0230 0592 istore       25
+0231 035e iload        0
+0232 035e iload        18
+0233 035e iload        7
+0234 035e iload        9
+0235 035e iload        29
+0236 0730              0
+0237 035e iload        28
+0238 0730              0
+0239 001d add          0
+0240 035e iload        23
+0241 035e iload        27
+0242 0511 push         (0, 2)
+0243 0585 divide       0
+0244 0730              0
+0245 035e iload        13
+0246 0895 gosub        9796
+0247 07ca              0
+0248 035e iload        0
+0249 035e iload        31
+0250 0511 push         (0, 7)
+0251 001d add          0
+0252 0109              0
+0253 0511 push         (0, 1)
+0254 0647 branch_eq    1
+0255 0713 branch       21
+0256 035e iload        13
+0257 0511 push         (0, 0)
+0258 0647 branch_eq    1
+0259 0713 branch       17
+0260 0511 push         (0, 1)
+0261 0511 push         (2, 'Increase')
+0262 083c              0
+0263 0511 push         (0, 10447)
+0264 035e iload        0
+0265 035e iload        1
+0266 035e iload        2
+0267 035e iload        31
+0268 035e iload        11
+0269 035e iload        12
+0270 0511 push         (0, 1)
+0271 035e iload        4
+0272 035e iload        5
+0273 035e iload        14
+0274 035e iload        15
+0275 0511 push         (2, 'iiiiiiiiiii')
+0276 006a              0
+0277 0713 branch       6
+0278 035e iload        0
+0279 0511 push         (0, 4)
+0280 035e iload        31
+0281 0511 push         (0, 7)
+0282 001d add          0
+0283 0691              0
+0284 035e iload        16
+0285 0895 gosub        10426
+0286 0592 istore       27
+0287 0592 istore       28
+0288 035e iload        0
+0289 035e iload        16
+0290 035e iload        7
+0291 035e iload        24
+0292 001d add          0
+0293 035e iload        23
+0294 035e iload        27
+0295 0511 push         (0, 2)
+0296 0585 divide       0
+0297 0730              0
+0298 035e iload        25
+0299 0511 push         (2, '')
+0300 035e iload        13
+0301 0895 gosub        9799
+0302 07ca              0
+0303 035e iload        17
+0304 0895 gosub        10426
+0305 0592 istore       27
+0306 0592 istore       28
+0307 035e iload        0
+0308 035e iload        17
+0309 035e iload        7
+0310 035e iload        24
+0311 001d add          0
+0312 035e iload        23
+0313 035e iload        27
+0314 0511 push         (0, 2)
+0315 0585 divide       0
+0316 0730              0
+0317 035e iload        25
+0318 0511 push         (0, 2)
+0319 0585 divide       0
+0320 0511 push         (2, '')
+0321 035e iload        13
+0322 0895 gosub        9799
+0323 07ca              0
+0324 035e iload        22
+0325 0895 gosub        10426
+0326 0592 istore       27
+0327 0592 istore       28
+0328 035e iload        0
+0329 07b2              0
+0330 0592 istore       30
+0331 035e iload        0
+0332 0511 push         (0, 4)
+0333 035e iload        30
+0334 0691              0
+0335 035e iload        25
+0336 035e iload        27
+0337 0511 push         (0, 0)
+0338 0511 push         (0, 0)
+0339 08c3              0
+0340 035e iload        7
+0341 035e iload        24
+0342 001d add          0
+0343 035e iload        23
+0344 035e iload        27
+0345 0511 push         (0, 2)
+0346 0585 divide       0
+0347 0730              0
+0348 0511 push         (0, 0)
+0349 0511 push         (0, 0)
+0350 0828              0
+0351 035e iload        13
+0352 0511 push         (0, 0)
+0353 0647 branch_eq    1
+0354 0713 branch       15
+0355 0511 push         (0, 10448)
+0356 035e iload        0
+0357 035e iload        1
+0358 035e iload        2
+0359 035e iload        31
+0360 035e iload        11
+0361 035e iload        12
+0362 0511 push         (0, -2147483647)
+0363 035e iload        25
+0364 035e iload        4
+0365 035e iload        5
+0366 035e iload        14
+0367 035e iload        15
+0368 0511 push         (2, 'iiiiiiiiiiii')
+0369 01aa              0
+0370 035e iload        0
+0371 035e iload        22
+0372 035e iload        7
+0373 035e iload        24
+0374 035e iload        25
+0375 0511 push         (0, 2)
+0376 0585 divide       0
+0377 001d add          0
+0378 001d add          0
+0379 035e iload        23
+0380 035e iload        27
+0381 0511 push         (0, 2)
+0382 0585 divide       0
+0383 0730              0
+0384 035e iload        13
+0385 0895 gosub        9796
+0386 07ca              0
+0387 035e iload        13
+0388 0511 push         (0, 0)
+0389 0647 branch_eq    1
+0390 0713 branch       52
+0391 035e iload        0
+0392 035e iload        31
+0393 0511 push         (0, 19)
+0394 001d add          0
+0395 0109              0
+0396 0511 push         (0, 1)
+0397 0647 branch_eq    1
+0398 0713 branch       44
+0399 0511 push         (0, 7249)
+0400 035e iload        6
+0401 03c6              0
+0402 0511 push         (0, 1)
+0403 00da              0
+0404 035e iload        0
+0405 035e iload        30
+0406 0094              0
+0407 0511 push         (0, 1)
+0408 045f              0
+0409 0511 push         (0, 10445)
+0410 035e iload        0
+0411 035e iload        1
+0412 035e iload        2
+0413 035e iload        31
+0414 035e iload        11
+0415 035e iload        12
+0416 0511 push         (0, -2147483647)
+0417 035e iload        25
+0418 035e iload        28
+0419 0730              0
+0420 035e iload        4
+0421 035e iload        5
+0422 035e iload        14
+0423 035e iload        15
+0424 0511 push         (2, 'iiiiiiiiiiii')
+0425 05af              0
+0426 0511 push         (0, 10446)
+0427 035e iload        0
+0428 035e iload        1
+0429 035e iload        2
+0430 035e iload        31
+0431 035e iload        11
+0432 035e iload        12
+0433 0511 push         (0, -2147483647)
+0434 035e iload        25
+0435 035e iload        28
+0436 0730              0
+0437 035e iload        4
+0438 035e iload        5
+0439 035e iload        14
+0440 035e iload        15
+0441 0511 push         (2, 'iiiiiiiiiiii')
+0442 041a              0
+0443 035e iload        1
+0444 0511 push         (0, -1)
+0445 0412 branch_ne    1
+0446 0713 branch       22
+0447 0511 push         (0, 4)
+0448 035e iload        11
+0449 035e iload        12
+0450 035e iload        1
+0451 02b3              0
+0452 0511 push         (0, 1)
+0453 0511 push         (0, 1)
+0454 0511 push         (0, 0)
+0455 0511 push         (0, 0)
+0456 08c3              0
+0457 0511 push         (0, -1)
+0458 0511 push         (0, -1)
+0459 0511 push         (0, 0)
+0460 0511 push         (0, 0)
+0461 0828              0
+0462 035e iload        13
+0463 0511 push         (0, 0)
+0464 0647 branch_eq    1
+0465 0713 branch       3
+0466 0511 push         (0, 1)
+0467 0511 push         (2, 'Select')
+0468 083c              0
+0469 035e iload        0
+0470 0511 push         (0, -1)
+0471 035e iload        31
+0472 035e iload        4
+0473 035e iload        5
+0474 035e iload        6
+0475 035e iload        15
+0476 0895 gosub        10602
+0477 0495 return       0
+SWITCHES []

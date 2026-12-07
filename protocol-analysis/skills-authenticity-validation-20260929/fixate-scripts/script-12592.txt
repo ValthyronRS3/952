@@ -1,0 +1,37 @@
+SCRIPT 12592 SWITCHES []
+0 035e iload        0
+1 0511 push         (0, 1515792)
+2 0511 push         (0, 0)
+3 07a3              0
+4 0592 istore       1
+5 035e iload        0
+6 0511 push         (0, 1515808)
+7 0511 push         (0, 0)
+8 07a3              0
+9 0592 istore       2
+10 035e iload        1
+11 0511 push         (0, -1)
+12 0647 branch_eq    1
+13 0713 branch       9
+14 0511 push         (2, 'No unlock var defined on ')
+15 035e iload        0
+16 0511 push         (0, 1515536)
+17 0511 push         (0, 0)
+18 07a3              0
+19 0267              2
+20 0895 gosub        12478
+21 0511 push         (0, 0)
+22 0495 return       0
+23 035e iload        1
+24 0891              0
+25 0592 istore       3
+26 035e iload        3
+27 035e iload        2
+28 0454              1
+29 0713 branch       2
+30 0511 push         (0, 1)
+31 0495 return       0
+32 0511 push         (0, 0)
+33 0495 return       0
+34 0511 push         (0, -1)
+35 0495 return       0

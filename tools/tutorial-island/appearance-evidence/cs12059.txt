@@ -1,0 +1,67 @@
+0000 035e iload        0
+0001 0511 push         (0, 0)
+0002 03f2              1
+0003 0713 branch       2
+0004 0511 push         (0, 1)
+0005 0495 return       0
+0006 035e iload        0
+0007 0511 push         (0, 32)
+0008 0585 divide       0
+0009 051a switch       0
+0010 0713 branch       42
+0011 01ca getvar       1531136
+0012 035e iload        0
+0013 0511 push         (0, 32)
+0014 00c2              0
+0015 0222              0
+0016 0495 return       0
+0017 0713 branch       46
+0018 01ca getvar       1531392
+0019 035e iload        0
+0020 0511 push         (0, 32)
+0021 00c2              0
+0022 0222              0
+0023 0495 return       0
+0024 0713 branch       39
+0025 01ca getvar       1531648
+0026 035e iload        0
+0027 0511 push         (0, 32)
+0028 00c2              0
+0029 0222              0
+0030 0495 return       0
+0031 0713 branch       32
+0032 01ca getvar       1698048
+0033 035e iload        0
+0034 0511 push         (0, 32)
+0035 00c2              0
+0036 0222              0
+0037 0495 return       0
+0038 0713 branch       25
+0039 01ca getvar       1855744
+0040 035e iload        0
+0041 0511 push         (0, 32)
+0042 00c2              0
+0043 0222              0
+0044 0495 return       0
+0045 0713 branch       18
+0046 01ca getvar       3126272
+0047 035e iload        0
+0048 0511 push         (0, 32)
+0049 00c2              0
+0050 0222              0
+0051 0495 return       0
+0052 0713 branch       11
+0053 0511 push         (2, 'Blueprint ID: ')
+0054 035e iload        0
+0055 0511 push         (0, 32)
+0056 0585 divide       0
+0057 0511 push         (0, 10)
+0058 02b5              0
+0059 0511 push         (2, ' is out of bounds - need to add new %invent_blueprint_unlocked_X var')
+0060 0267              3
+0061 0895 gosub        12478
+0062 0511 push         (0, 0)
+0063 0495 return       0
+0064 0511 push         (0, 0)
+0065 0495 return       0
+SWITCHES [{0: 1, 1: 8, 2: 15, 3: 22, 4: 29, 5: 36}]

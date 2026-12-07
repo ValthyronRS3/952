@@ -1,0 +1,219 @@
+# world-5-19: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 2560..3071, y 9728..10239.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 192 rows over 37 distinct ids and 12 regions; 2 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 2690..3065, y 9747..10225.
+# NPCSPAWNS2 keldagrim-barbarian: the Customer 2167 at 2862,10225,1 moved to the Keldagrim takeover
+# table (keldagrim-npcs-950.tsv) - 191 rows.
+# Wiki pages this block draws from, most pins first:
+#   [[Elemental rock]] x47; [[Dwarf]] x36; [[Scorpion]] x13; [[Elite Black Knight]] x11; [[Elite Dark Warrior]] x11
+#   [[Earth elemental]] x10; [[Elite Dark Mage]] x8; [[Fire elemental]] x8; [[Air elemental]] x7; [[Water elemental]] x7
+1021	2733	9887	0	5	Air elemental	world-5-19
+1021	2733	9894	0	5	Air elemental	world-5-19
+1021	2734	9891	0	5	Air elemental	world-5-19
+1021	2735	9893	0	5	Air elemental	world-5-19
+1021	2736	9891	0	5	Air elemental	world-5-19
+1021	2738	9889	0	5	Air elemental	world-5-19
+1021	2738	9894	0	5	Air elemental	world-5-19
+665	2985	9812	0	0	Boot	world-5-19
+2186	2995	9837	0	0	Cart conductor	world-5-19
+1136	2840	10054	1	0	Cook	world-5-19
+1135	2842	10056	1	0	Cook	world-5-19
+1137	2846	10055	1	0	Cook	world-5-19
+579	3036	9846	0	0	Drogo dwarf	world-5-19
+118	2984	9807	0	5	Dwarf	world-5-19
+118	2992	9844	0	5	Dwarf	world-5-19
+582	2993	9828	0	0	Dwarf	world-5-19
+118	2994	9826	0	5	Dwarf	world-5-19
+118	2995	9805	0	5	Dwarf	world-5-19
+118	2998	9841	0	5	Dwarf	world-5-19
+118	2999	9817	0	5	Dwarf	world-5-19
+118	3000	9809	0	5	Dwarf	world-5-19
+118	3000	9826	0	5	Dwarf	world-5-19
+118	3001	9796	0	5	Dwarf	world-5-19
+118	3001	9844	0	5	Dwarf	world-5-19
+118	3002	9829	0	5	Dwarf	world-5-19
+118	3005	9799	0	5	Dwarf	world-5-19
+118	3010	9813	0	5	Dwarf	world-5-19
+118	3013	9811	0	5	Dwarf	world-5-19
+118	3014	9814	0	5	Dwarf	world-5-19
+118	3017	9819	0	5	Dwarf	world-5-19
+118	3017	9851	0	5	Dwarf	world-5-19
+118	3018	9809	0	5	Dwarf	world-5-19
+118	3018	9814	0	5	Dwarf	world-5-19
+118	3018	9835	0	5	Dwarf	world-5-19
+118	3019	9845	0	5	Dwarf	world-5-19
+118	3020	9849	0	5	Dwarf	world-5-19
+118	3022	9851	0	5	Dwarf	world-5-19
+118	3023	9820	0	5	Dwarf	world-5-19
+118	3025	9828	0	5	Dwarf	world-5-19
+118	3026	9833	0	5	Dwarf	world-5-19
+118	3028	9816	0	5	Dwarf	world-5-19
+118	3034	9848	0	5	Dwarf	world-5-19
+118	3037	9844	0	5	Dwarf	world-5-19
+118	3044	9830	0	5	Dwarf	world-5-19
+118	3048	9823	0	5	Dwarf	world-5-19
+118	3050	9813	0	5	Dwarf	world-5-19
+118	3050	9827	0	5	Dwarf	world-5-19
+118	3051	9817	0	5	Dwarf	world-5-19
+118	3053	9826	0	5	Dwarf	world-5-19
+118	3054	9821	0	5	Dwarf	world-5-19
+1795	2966	9813	0	5	Dwarf gang member	world-5-19
+1796	2967	9813	0	5	Dwarf gang member	world-5-19
+2211	2945	10182	0	0	Dwarven Miner	world-5-19
+880	2890	10086	2	0	Eadgar	world-5-19
+1020	2693	9879	0	5	Earth elemental	world-5-19
+1020	2693	9904	0	5	Earth elemental	world-5-19
+1020	2694	9872	0	5	Earth elemental	world-5-19
+1020	2695	9867	0	5	Earth elemental	world-5-19
+1020	2696	9908	0	5	Earth elemental	world-5-19
+1020	2699	9868	0	5	Earth elemental	world-5-19
+1020	2699	9911	0	5	Earth elemental	world-5-19
+1020	2700	9875	0	5	Earth elemental	world-5-19
+1020	2701	9901	0	5	Earth elemental	world-5-19
+1020	2701	9905	0	5	Earth elemental	world-5-19
+4911	2690	9880	0	0	Elemental rock	world-5-19
+4911	2690	9903	0	0	Elemental rock	world-5-19
+4911	2691	9899	0	0	Elemental rock	world-5-19
+4911	2692	9874	0	0	Elemental rock	world-5-19
+4911	2692	9876	0	0	Elemental rock	world-5-19
+4911	2692	9885	0	0	Elemental rock	world-5-19
+4911	2692	9895	0	0	Elemental rock	world-5-19
+4911	2692	9900	0	0	Elemental rock	world-5-19
+4911	2692	9902	0	0	Elemental rock	world-5-19
+4911	2692	9914	0	0	Elemental rock	world-5-19
+4911	2693	9881	0	0	Elemental rock	world-5-19
+4911	2693	9891	0	0	Elemental rock	world-5-19
+4911	2693	9900	0	0	Elemental rock	world-5-19
+4911	2693	9906	0	0	Elemental rock	world-5-19
+4911	2694	9878	0	0	Elemental rock	world-5-19
+4911	2694	9908	0	0	Elemental rock	world-5-19
+4911	2694	9915	0	0	Elemental rock	world-5-19
+4911	2695	9869	0	0	Elemental rock	world-5-19
+4911	2695	9870	0	0	Elemental rock	world-5-19
+4911	2695	9877	0	0	Elemental rock	world-5-19
+4911	2695	9881	0	0	Elemental rock	world-5-19
+4911	2695	9889	0	0	Elemental rock	world-5-19
+4911	2696	9880	0	0	Elemental rock	world-5-19
+4911	2696	9900	0	0	Elemental rock	world-5-19
+4911	2696	9906	0	0	Elemental rock	world-5-19
+4911	2696	9910	0	0	Elemental rock	world-5-19
+4911	2697	9866	0	0	Elemental rock	world-5-19
+4911	2697	9915	0	0	Elemental rock	world-5-19
+4911	2698	9871	0	0	Elemental rock	world-5-19
+4911	2698	9900	0	0	Elemental rock	world-5-19
+4911	2698	9901	0	0	Elemental rock	world-5-19
+4911	2699	9865	0	0	Elemental rock	world-5-19
+4911	2699	9872	0	0	Elemental rock	world-5-19
+4911	2699	9876	0	0	Elemental rock	world-5-19
+4911	2699	9882	0	0	Elemental rock	world-5-19
+4911	2699	9915	0	0	Elemental rock	world-5-19
+4911	2700	9879	0	0	Elemental rock	world-5-19
+4911	2701	9867	0	0	Elemental rock	world-5-19
+4911	2701	9870	0	0	Elemental rock	world-5-19
+4911	2702	9868	0	0	Elemental rock	world-5-19
+4911	2703	9894	0	0	Elemental rock	world-5-19
+4911	2703	9911	0	0	Elemental rock	world-5-19
+4911	2704	9906	0	0	Elemental rock	world-5-19
+4911	2705	9897	0	0	Elemental rock	world-5-19
+4911	2706	9904	0	0	Elemental rock	world-5-19
+4911	2706	9910	0	0	Elemental rock	world-5-19
+4911	2707	9906	0	0	Elemental rock	world-5-19
+8324	3016	10022	2	5	Elite Black Knight	world-5-19
+8324	3017	10039	2	5	Elite Black Knight	world-5-19
+8324	3027	10028	2	5	Elite Black Knight	world-5-19
+8324	3029	10013	2	5	Elite Black Knight	world-5-19
+8324	3036	10038	2	5	Elite Black Knight	world-5-19
+8324	3037	10006	2	5	Elite Black Knight	world-5-19
+8324	3041	10024	2	5	Elite Black Knight	world-5-19
+8324	3043	10032	2	5	Elite Black Knight	world-5-19
+8328	3055	10103	1	0	Elite Black Knight	world-5-19
+8324	3057	10002	2	5	Elite Black Knight	world-5-19
+8324	3058	10021	2	5	Elite Black Knight	world-5-19
+8324	3065	10006	2	5	Elite Black Knight	world-5-19
+8320	3016	10023	2	5	Elite Dark Mage	world-5-19
+8320	3029	10014	2	5	Elite Dark Mage	world-5-19
+8320	3029	10030	2	5	Elite Dark Mage	world-5-19
+8320	3036	10005	2	5	Elite Dark Mage	world-5-19
+8320	3042	9994	2	5	Elite Dark Mage	world-5-19
+8320	3047	10005	2	5	Elite Dark Mage	world-5-19
+8320	3049	10002	2	5	Elite Dark Mage	world-5-19
+8320	3053	9998	2	5	Elite Dark Mage	world-5-19
+8316	3027	10029	2	5	Elite Dark Ranger	world-5-19
+8316	3051	10006	2	5	Elite Dark Ranger	world-5-19
+8316	3052	10002	2	5	Elite Dark Ranger	world-5-19
+8316	3054	10005	2	5	Elite Dark Ranger	world-5-19
+8312	3016	10021	2	5	Elite Dark Warrior	world-5-19
+8312	3028	10013	2	5	Elite Dark Warrior	world-5-19
+8312	3029	10028	2	5	Elite Dark Warrior	world-5-19
+8312	3038	10005	2	5	Elite Dark Warrior	world-5-19
+8312	3044	10001	2	5	Elite Dark Warrior	world-5-19
+8312	3045	9993	2	5	Elite Dark Warrior	world-5-19
+8312	3045	9999	2	5	Elite Dark Warrior	world-5-19
+8312	3047	10000	2	5	Elite Dark Warrior	world-5-19
+8312	3052	10009	2	5	Elite Dark Warrior	world-5-19
+8312	3054	10001	2	5	Elite Dark Warrior	world-5-19
+8312	3056	10006	2	5	Elite Dark Warrior	world-5-19
+1019	2711	9877	0	5	Fire elemental	world-5-19
+1019	2714	9875	0	5	Fire elemental	world-5-19
+1019	2716	9878	0	5	Fire elemental	world-5-19
+1019	2717	9874	0	5	Fire elemental	world-5-19
+1019	2719	9878	0	5	Fire elemental	world-5-19
+1019	2720	9875	0	5	Fire elemental	world-5-19
+1019	2723	9877	0	5	Fire elemental	world-5-19
+1019	2724	9879	0	5	Fire elemental	world-5-19
+8177	3030	9896	0	0	Fish	world-5-19
+4700	2861	9747	0	5	Greater demon	world-5-19
+4698	2862	9751	0	5	Greater demon	world-5-19
+1794	2965	9811	0	0	Hammerspike Stoutbeard	world-5-19
+4563	3003	9800	0	0	Hura	world-5-19
+144	3040	9775	0	5	King Scorpion	world-5-19
+144	3048	9770	0	5	King Scorpion	world-5-19
+594	2996	9844	0	0	Nurmof	world-5-19
+47	3026	9837	0	5	Rat	world-5-19
+47	3033	9827	0	5	Rat	world-5-19
+47	3042	9818	0	5	Rat	world-5-19
+47	3043	9815	0	5	Rat	world-5-19
+107	3038	9771	0	5	Scorpion	world-5-19
+107	3039	9790	0	5	Scorpion	world-5-19
+107	3039	9802	0	5	Scorpion	world-5-19
+107	3041	9781	0	5	Scorpion	world-5-19
+107	3042	9793	0	5	Scorpion	world-5-19
+107	3042	9800	0	5	Scorpion	world-5-19
+107	3044	9787	0	5	Scorpion	world-5-19
+107	3045	9777	0	5	Scorpion	world-5-19
+107	3046	9767	0	5	Scorpion	world-5-19
+107	3047	9784	0	5	Scorpion	world-5-19
+107	3049	9777	0	5	Scorpion	world-5-19
+107	3054	9773	0	5	Scorpion	world-5-19
+107	3056	9778	0	5	Scorpion	world-5-19
+1022	2713	9904	0	5	Water elemental	world-5-19
+1022	2715	9906	0	5	Water elemental	world-5-19
+1022	2718	9902	0	5	Water elemental	world-5-19
+1022	2718	9904	0	5	Water elemental	world-5-19
+1022	2722	9903	0	5	Water elemental	world-5-19
+1022	2726	9904	0	5	Water elemental	world-5-19
+1022	2729	9904	0	5	Water elemental	world-5-19
+76	2842	9766	0	5	Zombie	world-5-19
+5328	2843	9761	0	5	Zombie	world-5-19
+5330	2846	9756	0	5	Zombie	world-5-19
+5331	2846	9760	0	5	Zombie	world-5-19
+5329	2849	9763	0	5	Zombie	world-5-19

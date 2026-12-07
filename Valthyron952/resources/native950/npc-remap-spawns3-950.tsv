@@ -1,0 +1,33 @@
+# 910 -> 950 NPC identity remap SUPPLEMENT (stream spawns3, round 3).
+# legacyId	targetId	legacyName	cacheName	wikiPage	verdictWas	evidence
+#
+# Loaded beside npc-remap-950.tsv by Native950NpcRemap and held to exactly the same rules; this
+# file exists so the round-2 table stays byte-for-byte what tools/npcwiki/RemapTableGenerator.java
+# produces. Selection and refusals: reports/r3-spawns3-2026-09-21.md.
+#
+# The class this pass closes is "the 950 definition kept the 910 name and only a menu option was
+# re-worded". Across the whole refused corpus that is 56 ids / 75 placements; 47 of them are
+# already refused because a wiki overlay stands the same character (the farming gardeners, the
+# tool leprechauns, Hans), and of the nine that remain, six are placed on or beside their legacy
+# tile by an authored table already shipped - Rooster 2312 by falador-npcs-950.tsv at 3018,3287,
+# Estate agent 20105 and Tiwlip 20111 by prifddinas-npcs-950.tsv, Karambwan spots 1176/1177 by
+# fishing-spawns-950.tsv at 2899,3119 and 2912,3119 - so rescuing them would stand a second copy
+# of the same character. Only the three Prifddinas Waterfall urchin spots are placed by nothing.
+#
+# Evidence for each row below, all five:
+#   1. the 910 definition's name, from resources/native950/id-validity-950.json, is "Fishing spot";
+#   2. the 950 cache decodes the SAME id to the SAME name, "Fishing spot" (dumps/npcs.txt);
+#   3. the only difference the gate recorded is menu option 1 re-worded "Lure" -> "Catch" - not a
+#      name change and not a repurpose, which is why this is an identity row (legacyId == targetId);
+#   4. the wiki INFOBOX of [[Fishing spot (Prifddinas Waterfall)]] - never a map pin - publishes
+#      name = Fishing spot with npcid1 = 21778, npcid2 = 21779, npcid3 = 21780, and the page has no
+#      removal date;
+#   5. the Fishing skill's own pinned table resources/native950/fishing-spots-950.tsv independently
+#      holds all three ids as Prifddinas Waterfall urchin spots whose slot-1 option is "Catch", and
+#      no authored table places them anywhere, so nothing is duplicated.
+#
+# The raw index-18 definition of each target is SHA-256 pinned in npc-remap-spawns3-950.properties.
+#
+21778	21778	Fishing spot	Fishing spot	Fishing spot (Prifddinas Waterfall)	repurposed	menu option 1 re-worded "Lure" -> "Catch"; same id, same 950 name; wiki infobox npcid1=21778 under name=Fishing spot; fishing-spots-950.tsv holds it as a small-urchin Prifddinas Waterfall spot with slot 1 "Catch"; no authored table places it
+21779	21779	Fishing spot	Fishing spot	Fishing spot (Prifddinas Waterfall)	repurposed	menu option 1 re-worded "Lure" -> "Catch"; same id, same 950 name; wiki infobox npcid2=21779 under name=Fishing spot; fishing-spots-950.tsv holds it as a medium-urchin Prifddinas Waterfall spot with slot 1 "Catch"; no authored table places it
+21780	21780	Fishing spot	Fishing spot	Fishing spot (Prifddinas Waterfall)	repurposed	menu option 1 re-worded "Lure" -> "Catch"; same id, same 950 name; wiki infobox npcid3=21780 under name=Fishing spot; fishing-spots-950.tsv holds it as a large-urchin Prifddinas Waterfall spot with slot 1 "Catch"; no authored table places it

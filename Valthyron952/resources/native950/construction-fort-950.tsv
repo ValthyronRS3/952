@@ -1,0 +1,85 @@
+# SKILLS11 construction: Fort Forinthry blueprints (RS3 wiki "Fort Forinthry", the per-building "Template:<Building> tiers",
+# "Fort Forinthry/Walls and gates", "Eternal reinforcement", "Side gate", "Fort Forinthry lodestone"; fetched 28 Sep 2026).
+# Every value is re-checked against the 950.1 cache at load by Native950ConstructionFort.verifyCacheBindings():
+#   level = item param 2645, xp x10 = 2697, progress = 8760, materials = 2655/2665 (+2656/2666) or alt structs 2675/2676.
+# 54834 Eastern border wall: level 50 (wiki page "Eastern border wall" infobox; the Fort page's table still says 1 - the page
+# itself records 'increased from 1 to 50'), hotspots 3339,3565 and 3345,3565 (wiki comment) = 125576/125577.
+#
+# site <key> <name> <varbit (tier multiloc)> <hotspot base object ids>
+#   The varbit and every hotspot object id come from the 950 map (tools/skills11/ConstructionFortMapProbe.java):
+#   each hotspot base loc is a multiloc on its own varbit: 0 hidden, 1 = 125060 Construction hotspot, 2 = 125061 optimal.
+#   Wall hotspots are grouped to their nearest wall section (APPROX: the cache names no wall -> hotspot link).
+site	workshop	Workshop	52502	125062,125063,125064,125065,125066,125067
+# SKILLS11P2: Town Hall six hotspots / Kitchen three (wiki "Town Hall (Fort Forinthry)": "This adds six Construction hotspots";
+# "Kitchen": "three Construction hotspots (3313,3564), (3315,3564), (3319,3567)"). Pass 1 grouped 125084 (3311,3571) and
+# 125085 (3311,3566) with the Kitchen; both stand inside the Town Hall area (x 3294-3312).
+site	townhall	Town Hall	52505	125080,125081,125082,125083,125084,125085
+site	chapel	Chapel	52503	125068,125069,125070,125071,125072,125073
+site	command	Command Centre	52504	125074,125075,125076,125077,125078,125079
+site	kitchen	Kitchen	33400	125241,125242,125243
+site	guardhouse	Guardhouse	52822	125362,125363,125364,125365,125366
+site	grove	Grove cabin	52991	125572,125573,125574,125575
+site	ranger	Ranger's Workroom	53028	125730,125731,125732,125733
+site	botanist	Botanist's Workbench	54486	127676,127677
+site	frontgate	Front gate	52506	125105,125106,125113
+site	reargate	Rear gate	52507	125110
+site	westwall	West wall	52508	125086,125107
+site	nwwall	North-west wall	52509	125087,125088,125089
+site	nwall1	North wall section 1	52510	125090,125091,125111
+site	nwall2	North wall section 2	52511	125092,125093,125094
+site	newall	North-east wall	52512	125095,125096,125097,125098
+site	eastwall	East wall	52513	125099,125100
+site	sewall	South-east wall	52514	125101,125102
+site	swall1	South wall section 1	52515	125103,125104,125112
+site	swall2	South wall section 2	52516	125109
+site	swwall	South-west wall	52517	125108
+site	lodestone	Lodestone	52518	125114
+site	sidegate	Eastern side gate	52993	125571
+site	borderwall	Eastern border wall	52996	125576,125577
+#
+# plan <item> <kind> <site> <tier> <name> <level> <xp> <progress units> <materials unnoted/notedxqty;...> <requires>
+#   kind: building (tiers 1-3, repeatable), wall (one-off, hidden once built), misc (one-off), eternal (repeatable, any tier-3 site).
+#   requires: comma list of "site>=n" (built), "tier3" (any building at tier 3), "quest:<name>" (coded gate, ungated: quest not native).
+plan	54419	building	workshop	1	Workshop (Tier 1)	1	2304	800	54452/54453x8;54460/54461x6	-
+plan	54420	building	workshop	2	Workshop (Tier 2)	35	17280	1800	54456/54457x20;54460/54461x6	quest:New Foundations
+plan	54421	building	workshop	3	Workshop (Tier 3)	75	110592	3840	54854/54855x48;54460/54461x6	quest:New Foundations
+plan	54422	building	townhall	1	Town Hall (Tier 1)	10	4320	1000	54454/54455x10;54460/54461x6	workshop>=1,quest:New Foundations
+plan	54423	building	townhall	2	Town Hall (Tier 2)	45	25344	1980	54850/54851x22;54460/54461x6	quest:New Foundations
+plan	54424	building	townhall	3	Town Hall (Tier 3)	80	167040	4200	54856/54857x60;54460/54461x6	quest:New Foundations
+plan	54425	building	chapel	1	Chapel (Tier 1)	15	4320	1000	54454/54455x10;54460/54461x6	workshop>=1,quest:New Foundations
+plan	54426	building	chapel	2	Chapel (Tier 2)	55	35712	2160	54852/54853x24;54460/54461x6	quest:New Foundations
+plan	54427	building	chapel	3	Chapel (Tier 3)	90	165600	3000	54858/54859x50;54460/54461x6	quest:New Foundations
+plan	54428	building	command	1	Command Centre (Tier 1)	25	7488	1200	54848/54849x12;54460/54461x6	workshop>=1,quest:New Foundations
+plan	54429	building	command	2	Command Centre (Tier 2)	70	59904	2080	54854/54855x26;54460/54461x6	quest:New Foundations
+plan	54430	building	command	3	Command Centre (Tier 3)	99	264960	4800	54858/54859x80;54460/54461x6	quest:New Foundations
+plan	54541	building	kitchen	1	Kitchen (Tier 1)	25	7488	1200	54848/54849x12;54460/54461x6	workshop>=1,quest:Murder on the Border
+plan	54542	building	kitchen	2	Kitchen (Tier 2)	50	32736	1980	54852/54853x22;54460/54461x6	quest:Murder on the Border
+plan	54543	building	kitchen	3	Kitchen (Tier 3)	85	139200	3500	54856/54857x50;54460/54461x6	quest:Murder on the Border
+plan	54722	building	guardhouse	1	Guardhouse (Tier 1)	40	16128	1260	54850/54851x14;54460/54461x6	workshop>=1,quest:Unwelcome Guests
+plan	54723	building	guardhouse	2	Guardhouse (Tier 2)	65	48672	2080	54458/54459x26;54460/54461x6	quest:Unwelcome Guests
+plan	54724	building	guardhouse	3	Guardhouse (Tier 3)	95	231840	4200	54858/54859x70;54460/54461x6	quest:Unwelcome Guests
+plan	54831	building	grove	1	Grove cabin (Tier 1)	50	2304	800	54452/54453x8;54460/54461x6	borderwall>=1,quest:Unwelcome Guests
+plan	54832	building	grove	2	Grove cabin (Tier 2)	50	17280	1800	54456/54457x20;54460/54461x6	quest:Unwelcome Guests
+plan	54833	building	grove	3	Grove cabin (Tier 3)	60	89856	3840	54458/54459x48;54460/54461x6	quest:Unwelcome Guests
+plan	55159	building	ranger	1	Ranger's Workroom (Tier 1)	50	20832	1260	54852/54853x14;54460/54461x6	workshop>=1,quest:Dead and Buried
+plan	55160	building	ranger	2	Ranger's Workroom (Tier 2)	65	44928	1920	54458/54459x24;54460/54461x6	quest:Dead and Buried
+plan	55161	building	ranger	3	Ranger's Workroom (Tier 3)	80	116928	2940	54856/54857x42;54460/54461x6	quest:Dead and Buried
+plan	55933	building	botanist	1	Botanist's Workbench (Tier 1)	54	5952	360	54852/54853x4;54460/54461x6	workshop>=1,quest:Ancient Awakening
+plan	55934	building	botanist	2	Botanist's Workbench (Tier 2)	78	18432	640	54854/54855x8;54460/54461x6	quest:Ancient Awakening
+plan	55935	building	botanist	3	Botanist's Workbench (Tier 3)	92	39744	720	54858/54859x12;54460/54461x6	quest:Ancient Awakening
+plan	54431	wall	frontgate	1	Front gate	1	3360	800	54460/54461x6;960/961x10	workshop>=1,quest:New Foundations
+plan	54432	wall	reargate	1	Rear gate	1	3360	800	54460/54461x6;960/961x10	workshop>=1,quest:New Foundations
+plan	54433	wall	westwall	1	West wall	1	3360	800	54460/54461x10	workshop>=1,quest:New Foundations
+plan	54434	wall	nwwall	1	North-west wall	1	3360	800	54460/54461x5	workshop>=1,quest:New Foundations
+plan	54435	wall	nwall1	1	North wall section 1	1	3360	800	54460/54461x10	workshop>=1,quest:New Foundations
+plan	54436	wall	nwall2	1	North wall section 2	1	3360	800	54460/54461x10	workshop>=1,quest:New Foundations
+plan	54437	wall	newall	1	North-east wall	1	3360	800	54460/54461x5	workshop>=1,quest:New Foundations
+plan	54438	wall	eastwall	1	East wall	1	3360	800	54460/54461x10	workshop>=1,quest:New Foundations
+plan	54439	wall	sewall	1	South-east wall	1	3360	800	54460/54461x5	workshop>=1,quest:New Foundations
+plan	54440	wall	swall1	1	South wall section 1	1	3360	800	54460/54461x5	workshop>=1,quest:New Foundations
+plan	54441	wall	swall2	1	South wall section 2	1	3360	800	54460/54461x5	workshop>=1,quest:New Foundations
+plan	54442	wall	swwall	1	South-west wall	1	3360	800	54460/54461x5	workshop>=1,quest:New Foundations
+plan	54834	wall	borderwall	1	Eastern border wall	50	3360	800	54460/54461x6;1511/1512x6	workshop>=1,quest:Unwelcome Guests
+plan	54443	misc	lodestone	1	Lodestone	1	1100	250	3420/3421x10	workshop>=1,quest:New Foundations
+plan	54835	misc	sidegate	1	Eastern side gate	50	1100	800	54460/54461x5	grove>=1
+plan	63411	eternal	-	0	Eternal reinforcement	105	499200	5600	63439/63440x65;54460/54461x6	tier3

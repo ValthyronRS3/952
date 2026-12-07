@@ -1,0 +1,724 @@
+=== script 17114 (29 instructions)
+      1 01ca getvar        33763072
+      7 0511 push          (0, 50)
+     14 0585 divide        0
+     17 0592 istore        0
+     23 035e iload         0
+     29 0511 push          (0, 60)
+     36 0585 divide        0
+     39 0592 istore        1
+     45 035e iload         0
+     51 035e iload         1
+     57 0511 push          (0, 60)
+     64 051e multiply      0
+     67 0730               0
+     70 0592 istore        0
+     76 0511 push          (0, -1)
+     83 0511 push          (0, -1)
+     90 035e iload         1
+     96 035e iload         0
+    102 0511 push          (0, 5)
+    109 0511 push          (0, 0)
+    116 0895 gosub         3382
+    122 0717 sstore        0
+    128 0511 push          (0, 0)
+    135 0511 push          (0, 1)
+    142 0511 push          (0, 24190)
+    149 025a sload         0
+    155 0511 push          (2, 'Time until gravestone collapses')
+    190 0895 gosub         17116
+    196 0495 return        0
+=== script 17116 (35 instructions)
+      1 0511 push          (0, 0)
+      8 0511 push          (0, 97189889)
+     15 00e4               0
+     18 035e iload         0
+     24 0511 push          (0, 97189892)
+     31 00e4               0
+     34 035e iload         1
+     40 0511 push          (0, 97189893)
+     47 00e4               0
+     50 035e iload         1
+     56 0511 push          (0, 97189898)
+     63 00e4               0
+     66 035e iload         2
+     72 0511 push          (0, 97189897)
+     79 033b               0
+     82 035e iload         1
+     88 0511 push          (0, 0)
+     95 0647 branch_eq     1
+    101 0713 branch        4
+    107 0511 push          (0, 16711680)
+    114 0511 push          (0, 97189894)
+    121 0047               0
+    124 0713 branch        3
+    130 0511 push          (0, 16777215)
+    137 0511 push          (0, 97189894)
+    144 0047               0
+    147 025a sload         0
+    153 0511 push          (0, 97189894)
+    160 03c8               0
+    163 0511 push          (0, 97189889)
+    170 0511 push          (0, -1)
+    177 0511 push          (0, 2)
+    184 025a sload         1
+    190 0895 gosub         16930
+    196 0495 return        0
+=== script 17088 (164 instructions)
+      1 0511 push          (0, 0)
+      8 0511 push          (0, 106561555)
+     15 0723               0
+     18 0511 push          (0, 0)
+     25 0511 push          (0, 106561616)
+     32 0723               0
+     35 0511 push          (0, 0)
+     42 0511 push          (0, 106561618)
+     49 0723               0
+     52 0511 push          (0, 0)
+     59 0511 push          (0, 106561620)
+     66 0723               0
+     69 0511 push          (2, 'Death')
+     78 0717 sstore        0
+     84 0511 push          (2, 'Death')
+     93 0717 sstore        1
+     99 0030 getvarbit     13415936
+    105 051a switch        0
+    111 0713 branch        58
+    117 0511 push          (0, 1)
+    124 0511 push          (0, 106561555)
+    131 0723               0
+    134 0511 push          (2, 'Death Cost Overview')
+    157 0717 sstore        0
+    163 0511 push          (2, 'What happens when you die?')
+    193 0717 sstore        1
+    199 0713 branch        50
+    205 0511 push          (0, 1)
+    212 0511 push          (0, 106561616)
+    219 0723               0
+    222 0030 getvarbit     7198208
+    228 0511 push          (0, 1)
+    235 0647 branch_eq     1
+    241 0713 branch        5
+    247 0511 push          (2, 'Death Reclaim')
+    264 0717 sstore        0
+    270 0511 push          (2, 'Pay to reclaim these items.')
+    301 0717 sstore        1
+    307 0713 branch        22
+    313 035e iload         0
+    319 0511 push          (0, 3)
+    326 0647 branch_eq     1
+    332 0713 branch        5
+    338 0511 push          (2, 'Death Preview (Dangerous PvP)')
+    371 0717 sstore        0
+    377 0511 push          (2, 'Items will not be stored with death.')
+    417 0717 sstore        1
+    423 0713 branch        13
+    429 035e iload         0
+    435 0511 push          (0, 2)
+    442 0647 branch_eq     1
+    448 0713 branch        5
+    454 0511 push          (2, 'Death Preview (Safe Area)')
+    483 0717 sstore        0
+    489 0511 push          (2, 'You are in a safe death area.')
+    522 0717 sstore        1
+    528 0713 branch        4
+    534 0511 push          (2, 'Death Preview')
+    551 0717 sstore        0
+    557 0511 push          (2, 'Reclaim costs if you died.')
+    587 0717 sstore        1
+    593 0713 branch        15
+    599 0511 push          (0, 1)
+    606 0511 push          (0, 106561618)
+    613 0723               0
+    616 0511 push          (2, 'Overflow Storage')
+    636 0717 sstore        0
+    642 0511 push          (2, 'Reclaim items from overflow.')
+    674 0717 sstore        1
+    680 0713 branch        7
+    686 0511 push          (0, 1)
+    693 0511 push          (0, 106561620)
+    700 0723               0
+    703 0511 push          (2, 'Death Preview')
+    720 0717 sstore        0
+    726 0511 push          (2, 'If you died in dangerous PvP.')
+    759 0717 sstore        1
+    765 0511 push          (0, 106561555)
+    772 0511 push          (0, -1)
+    779 0511 push          (0, 2)
+    786 0511 push          (2, 'View information about the death system.')
+    830 0895 gosub         16930
+    836 0030 getvarbit     7198208
+    842 0511 push          (0, 1)
+    849 0647 branch_eq     1
+    855 0713 branch        9
+    861 0511 push          (0, 106561616)
+    868 0511 push          (0, -1)
+    875 0511 push          (0, 2)
+    882 0511 push          (2, 'View items you can reclaim from death.')
+    924 0895 gosub         16930
+    930 0511 push          (2, 'Item Reclaim')
+    946 0511 push          (0, 106561616)
+    953 0637               0
+    956 0713 branch        8
+    962 0511 push          (0, 106561616)
+    969 0511 push          (0, -1)
+    976 0511 push          (0, 2)
+    983 0511 push          (2, 'View how much you would pay to reclaim items if you were to die where you are now.')
+   1069 0895 gosub         16930
+   1075 0511 push          (2, 'Death Preview')
+   1092 0511 push          (0, 106561616)
+   1099 0637               0
+   1102 0511 push          (0, 106561618)
+   1109 0511 push          (0, -1)
+   1116 0511 push          (0, 2)
+   1123 0511 push          (2, 'View your overflow storage.')
+   1154 0895 gosub         16930
+   1160 0511 push          (0, 106561620)
+   1167 0511 push          (0, -1)
+   1174 0511 push          (0, 2)
+   1181 0511 push          (2, 'View which items you would lose if you died in dangerous PvP.')
+   1246 0895 gosub         16930
+   1252 0511 push          (0, 106561594)
+   1259 0511 push          (0, 106561601)
+   1266 0511 push          (0, 106561595)
+   1273 025a sload         0
+   1279 0511 push          (0, 21218)
+   1286 0895 gosub         9554
+   1292 0030 getvarbit     7197952
+   1298 0511 push          (0, 1)
+   1305 0647 branch_eq     1
+   1311 0713 branch        2
+   1317 0511 push          (2, 'Loading...')
+   1331 0717 sstore        1
+   1337 025a sload         1
+   1343 0511 push          (0, 106561561)
+   1350 03c8               0
+   1353 0511 push          (0, 1)
+   1360 0511 push          (0, 106561555)
+   1367 0419               0
+   1370 0511 push          (0, 1)
+   1377 0511 push          (0, 106561616)
+   1384 0419               0
+   1387 0511 push          (0, 1)
+   1394 0511 push          (0, 106561618)
+   1401 0419               0
+   1404 0030 getvarbit     7198208
+   1410 0511 push          (0, 1)
+   1417 0647 branch_eq     7
+   1423 035e iload         0
+   1429 0511 push          (0, 2)
+   1436 0647 branch_eq     4
+   1442 035e iload         0
+   1448 0511 push          (0, 3)
+   1455 0647 branch_eq     1
+   1461 0713 branch        7
+   1467 0511 push          (0, 0)
+   1474 0511 push          (0, 106561620)
+   1481 0419               0
+   1484 0511 push          (0, 24203)
+   1491 0511 push          (0, 106561621)
+   1498 033b               0
+   1501 0713 branch        6
+   1507 0511 push          (0, 1)
+   1514 0511 push          (0, 106561620)
+   1521 0419               0
+   1524 0511 push          (0, 24202)
+   1531 0511 push          (0, 106561621)
+   1538 033b               0
+   1541 01ca getvar        2750720
+   1547 0895 gosub         17087
+   1553 0511 push          (2, '')
+   1557 0495 return        0
+=== script 687 (300 instructions)
+      1 035e iload         3
+      7 0005               0
+     10 035e iload         4
+     16 0005               0
+     19 0511 push          (0, 0)
+     26 0592 istore        9
+     32 035e iload         9
+     38 0511 push          (0, 27)
+     45 073d               1
+     51 0713 branch        15
+     57 035e iload         1
+     63 035e iload         9
+     69 0511 push          (0, 2)
+     76 051e multiply      0
+     79 0109               0
+     82 0511 push          (0, 1)
+     89 0647 branch_eq     1
+     95 0713 branch        2
+    101 0511 push          (0, 200)
+    108 0716               0
+    111 035e iload         9
+    117 0511 push          (0, 1)
+    124 001d add           0
+    127 0592 istore        9
+    133 0713 branch        -19
+    139 035e iload         1
+    145 035e iload         2
+    151 0109               0
+    154 0511 push          (0, 1)
+    161 0647 branch_eq     1
+    167 0713 branch        2
+    173 0511 push          (0, 150)
+    180 0716               0
+    183 0511 push          (0, 0)
+    190 0511 push          (0, 36)
+    197 0511 push          (0, 1099)
+    204 035e iload         0
+    210 067c               0
+    213 035e iload         7
+    219 03c8               0
+    222 0511 push          (0, 0)
+    229 0511 push          (0, 32)
+    236 0511 push          (0, 1098)
+    243 035e iload         0
+    249 067c               0
+    252 0592 istore        10
+    258 0511 push          (0, 0)
+    265 0592 istore        11
+    271 0511 push          (0, 0)
+    278 0592 istore        12
+    284 0511 push          (0, 0)
+    291 0511 push          (0, 36)
+    298 0511 push          (0, 1100)
+    305 035e iload         0
+    311 067c               0
+    314 0717 sstore        0
+    320 0511 push          (2, '')
+    324 0717 sstore        1
+    330 035e iload         10
+    336 0511 push          (0, -1)
+    343 0412 branch_ne     1
+    349 0713 branch        70
+    355 035e iload         10
+    361 0511 push          (0, 356)
+    368 07cc               0
+    371 0592 istore        9
+    377 035e iload         9
+    383 0511 push          (0, 100)
+    390 0585 divide        0
+    393 0592 istore        11
+    399 035e iload         9
+    405 0511 push          (0, 100)
+    412 00c2               0
+    415 0511 push          (0, 100)
+    422 0511 push          (0, 60)
+    429 059d scale         0
+    432 0592 istore        12
+    438 035e iload         12
+    444 0511 push          (0, 10)
+    451 03f2               1
+    457 0713 branch        12
+    463 025a sload         0
+    469 0511 push          (2, '<br><br>Initial duration: ')
+    499 035e iload         11
+    505 0511 push          (0, 10)
+    512 02b5               0
+    515 0511 push          (2, ':0')
+    521 035e iload         12
+    527 0511 push          (0, 10)
+    534 02b5               0
+    537 0267               5
+    543 0717 sstore        0
+    549 0713 branch        11
+    555 025a sload         0
+    561 0511 push          (2, '<br><br>Initial duration: ')
+    591 035e iload         11
+    597 0511 push          (0, 10)
+    604 02b5               0
+    607 0511 push          (2, ':')
+    612 035e iload         12
+    618 0511 push          (0, 10)
+    625 02b5               0
+    628 0267               5
+    634 0717 sstore        0
+    640 035e iload         0
+    646 051a switch        0
+    652 0713 branch        25
+    658 0713 branch        24
+    664 025a sload         0
+    670 0511 push          (2, '<br>Reduces reclaim costs by 1%')
+    705 0267               2
+    711 0717 sstore        0
+    717 0713 branch        19
+    723 025a sload         0
+    729 0511 push          (2, '<br>Reduces reclaim costs by 2%')
+    764 0267               2
+    770 0717 sstore        0
+    776 0713 branch        14
+    782 025a sload         0
+    788 0511 push          (2, '<br>Reduces reclaim costs by 3%')
+    823 0267               2
+    829 0717 sstore        0
+    835 0713 branch        9
+    841 025a sload         0
+    847 0511 push          (2, '<br>Reduces reclaim costs by 4%')
+    882 0267               2
+    888 0717 sstore        0
+    894 0713 branch        4
+    900 025a sload         0
+    906 0511 push          (2, '<br>Reduces reclaim costs by 5%')
+    941 0267               2
+    947 0717 sstore        0
+    953 025a sload         0
+    959 035e iload         8
+    965 03c8               0
+    968 0895 gosub         17401
+    974 0592 istore        13
+    980 0511 push          (0, 0)
+    987 0511 push          (0, 0)
+    994 0511 push          (0, 1101)
+   1001 035e iload         0
+   1007 067c               0
+   1010 0592 istore        9
+   1016 035e iload         9
+   1022 0511 push          (0, 0)
+   1029 03f2               1
+   1035 0713 branch        4
+   1041 0511 push          (2, '<col=ff0000>Unavailable</col>')
+   1074 035e iload         5
+   1080 03c8               0
+   1083 0495 return        0
+   1086 035e iload         9
+   1092 0511 push          (0, 0)
+   1099 0647 branch_eq     1
+   1105 0713 branch        5
+   1111 0511 push          (2, '(No charge)')
+   1126 0717 sstore        0
+   1132 025a sload         0
+   1138 0717 sstore        1
+   1144 0713 branch        42
+   1150 035e iload         9
+   1156 0511 push          (0, 1)
+   1163 0647 branch_eq     1
+   1169 0713 branch        14
+   1175 035e iload         13
+   1181 0511 push          (0, 0)
+   1188 00ab               1
+   1194 0713 branch        5
+   1200 0511 push          (2, '1 coin')
+   1210 0717 sstore        0
+   1216 025a sload         0
+   1222 0717 sstore        1
+   1228 0713 branch        4
+   1234 0511 push          (2, '<col=ff0000>1 coin</col>')
+   1262 0717 sstore        0
+   1268 025a sload         0
+   1274 0717 sstore        1
+   1280 0713 branch        24
+   1286 035e iload         9
+   1292 0511 push          (0, 1)
+   1299 06a4               0
+   1302 0717 sstore        0
+   1308 025a sload         0
+   1314 0717 sstore        1
+   1320 035e iload         13
+   1326 035e iload         9
+   1332 03f2               1
+   1338 0713 branch        4
+   1344 0511 push          (2, '<col=ff0000>')
+   1360 025a sload         0
+   1366 0267               2
+   1372 0717 sstore        0
+   1378 035e iload         13
+   1384 035e iload         9
+   1390 0511 push          (0, 2)
+   1397 0585 divide        0
+   1400 03f2               1
+   1406 0713 branch        4
+   1412 0511 push          (2, '<col=ff0000>')
+   1428 025a sload         1
+   1434 0267               2
+   1440 0717 sstore        1
+   1446 025a sload         0
+   1452 035e iload         5
+   1458 03c8               0
+   1461 025a sload         1
+   1467 035e iload         6
+   1473 03c8               0
+   1476 0511 push          (0, 0)
+   1483 0592 istore        9
+   1489 0511 push          (0, -1)
+   1496 0592 istore        14
+   1502 035e iload         0
+   1508 0511 push          (0, 0)
+   1515 0454               1
+   1521 0713 branch        4
+   1527 035e iload         3
+   1533 0105               0
+   1536 035e iload         4
+   1542 0105               0
+   1545 035e iload         9
+   1551 0511 push          (0, 27)
+   1558 073d               1
+   1564 0713 branch        75
+   1570 035e iload         3
+   1576 0511 push          (0, 5)
+   1583 035e iload         9
+   1589 0691               0
+   1592 0511 push          (0, 0)
+   1599 0511 push          (0, 0)
+   1606 0511 push          (0, 0)
+   1613 0511 push          (0, 0)
+   1620 0828               0
+   1623 035e iload         3
+   1629 087a               0
+   1632 035e iload         3
+   1638 054e               0
+   1641 0511 push          (0, 0)
+   1648 0511 push          (0, 0)
+   1655 08c3               0
+   1658 035e iload         9
+   1664 035e iload         0
+   1670 0647 branch_eq     1
+   1676 0713 branch        13
+   1682 0511 push          (0, 1)
+   1689 0511 push          (2, 'Confirm:')
+   1701 083c               0
+   1704 0511 push          (2, '<col=ff9040>')
+   1720 0511 push          (0, 0)
+   1727 0511 push          (0, 36)
+   1734 0511 push          (0, 1099)
+   1741 035e iload         0
+   1747 067c               0
+   1750 0511 push          (2, '</col>')
+   1760 0267               3
+   1766 06e3               0
+   1769 0713 branch        2
+   1775 0511 push          (0, 1)
+   1782 04a9               0
+   1785 035e iload         4
+   1791 0511 push          (0, 5)
+   1798 035e iload         9
+   1804 0691               0
+   1807 0511 push          (0, 0)
+   1814 0511 push          (0, 0)
+   1821 0511 push          (0, 0)
+   1828 0511 push          (0, 0)
+   1835 0828               0
+   1838 035e iload         3
+   1844 087a               0
+   1847 035e iload         3
+   1853 054e               0
+   1856 0511 push          (0, 0)
+   1863 0511 push          (0, 0)
+   1870 08c3               0
+   1873 035e iload         9
+   1879 035e iload         0
+   1885 0647 branch_eq     1
+   1891 0713 branch        13
+   1897 0511 push          (0, 1)
+   1904 0511 push          (2, 'Confirm:')
+   1916 083c               0
+   1919 0511 push          (2, '<col=ff9040>')
+   1935 0511 push          (0, 0)
+   1942 0511 push          (0, 36)
+   1949 0511 push          (0, 1099)
+   1956 035e iload         0
+   1962 067c               0
+   1965 0511 push          (2, '</col>')
+   1975 0267               3
+   1981 06e3               0
+   1984 0713 branch        2
+   1990 0511 push          (0, 1)
+   1997 04a9               0
+   2000 035e iload         9
+   2006 0511 push          (0, 1)
+   2013 001d add           0
+   2016 0592 istore        9
+   2022 0713 branch        -79
+   2028 0495 return        0
+
+=== interface 1626 components (tabs, buttons, transmits)
+interface 1626 components 97
+    17 {"contentType": 0, "h": 70, "hidden": false, "invTransmit": [930], "onInvTransmit": [17082], "onVarpTransmit": [17082], "opBase": null, "ops": null, "optionMask": 0, "parent": 14, "pauseText": null, "targetVerb": null, "type": 0, "varpTransmit": [5433], "w": 53, "x": 0, "y": 150}
+    19 {"contentType": 0, "h": 0, "hidden": false, "opBase": "Overview", "ops": ["Select"], "optionMask": 2, "parent": 15, "pauseText": null, "targetVerb": null, "text": "", "type": 10, "w": 0, "x": 0, "y": 0}
+    25 {"contentType": 0, "h": 15, "hidden": false, "onLoad": [10496, -2147483645, -2147483643, 0], "opBase": null, "ops": null, "optionMask": 0, "parent": 24, "pauseText": null, "targetVerb": null, "text": "Death Reclaim", "type": 4, "w": 0, "x": 0, "y": 0}
+    38 {"contentType": 0, "h": 20, "hidden": false, "onLoad": [17106, -2147483645, 17467], "opBase": null, "ops": null, "optionMask": 0, "parent": 30, "pauseText": null, "targetVerb": null, "text": "You have no items to display.", "type": 4, "w": 0, "x": 0, "y": 0}
+    47 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [10642, -2147483645], "opBase": null, "ops": ["Confirm"], "optionMask": 2, "parent": 46, "pauseText": null, "targetVerb": null, "text": "", "type": 10, "w": 0, "x": 0, "y": 0}
+    49 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [10496, -2147483645, -2147483643, 22], "opBase": null, "ops": null, "optionMask": 0, "parent": 46, "pauseText": null, "targetVerb": null, "text": "Reclaim All Items", "type": 4, "w": 100, "x": 30, "y": 0}
+    51 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [10496, -2147483645, -2147483643, 22], "opBase": null, "ops": null, "optionMask": 0, "parent": 46, "pauseText": null, "targetVerb": null, "text": "1,234,567", "type": 4, "w": 86, "x": 8, "y": 0}
+    57 {"contentType": 0, "h": 450, "hidden": false, "onLoad": [8420, 106561594, 106561601, 106561595, 106561602, "Death item reclaiming", 21218, -1], "opBase": null, "ops": null, "optionMask": 0, "parent": -1, "pauseText": null, "targetVerb": null, "type": 0, "w": 800, "x": 0, "y": 0}
+    66 {"contentType": 0, "h": 0, "hidden": false, "onOp": [29], "opBase": null, "ops": ["Close"], "optionMask": 2, "parent": 57, "pauseText": null, "targetVerb": null, "type": 0, "w": 0, "x": 0, "y": 0}
+    76 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [17085], "onVarpTransmit": [17085], "opBase": null, "ops": null, "optionMask": 0, "parent": 32, "pauseText": null, "targetVerb": null, "type": 0, "varpTransmit": [10745], "w": 0, "x": 0, "y": 0}
+    80 {"contentType": 0, "h": 0, "hidden": false, "opBase": "Death Preview", "ops": ["Select"], "optionMask": 2, "parent": 16, "pauseText": null, "targetVerb": null, "text": "", "type": 10, "w": 0, "x": 0, "y": 0}
+    82 {"contentType": 0, "h": 0, "hidden": false, "opBase": "Overflow", "ops": ["Select"], "optionMask": 2, "parent": 17, "pauseText": null, "targetVerb": null, "text": "", "type": 10, "w": 0, "x": 0, "y": 0}
+    84 {"contentType": 0, "h": 0, "hidden": false, "opBase": "Dangerous PvP", "ops": ["Select"], "optionMask": 2, "parent": 18, "pauseText": null, "targetVerb": null, "text": "", "type": 10, "w": 0, "x": 0, "y": 0}
+    88 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [10642, -2147483645], "opBase": null, "ops": ["Reclaim"], "optionMask": 2, "parent": 45, "pauseText": null, "targetVerb": null, "text": "", "type": 10, "w": 0, "x": 0, "y": 0}
+    91 {"contentType": 0, "h": 0, "hidden": false, "onLoad": [10642, -2147483645], "opBase": null, "ops": ["Destroy"], "optionMask": 2, "parent": 44, "pauseText": null, "targetVerb": null, "text": "", "type": 10, "w": 0, "x": 0, "y": 0}
+
+================================================================================
+ROUND 2 VERIFY FOLLOW-UP (2026-09-21): switch tables, the timer HUD's varbit and
+the derived "Death Status" slot. Decoder: tools/death2/cs2_switch_950.py, which
+adds the CS2 footer's switch tables to last round's instruction decode.
+================================================================================
+
+---- script 687 (the gravestone shop entry renderer): the per-tier CLAIM REDUCTION
+---- is now proven from the cache's own switch keys, not mapped from the wiki.
+=== script 687: 300 instructions, footer counts [15, 2, 0, 9, 0, 0], 1 switch table(s)
+  switch 0 (instruction 105, 14 case(s)):
+      case 0      -> +1    (instruction 107)
+      case 1      -> +2    (instruction 108)
+      case 2      -> +2    (instruction 108)
+      case 3      -> +7    (instruction 113)
+      case 4      -> +12   (instruction 118)
+      case 5      -> +12   (instruction 118)
+      case 6      -> +12   (instruction 118)
+      case 7      -> +12   (instruction 118)
+      case 8      -> +12   (instruction 118)
+      case 9      -> +12   (instruction 118)
+      case 10     -> +12   (instruction 118)
+      case 11     -> +12   (instruction 118)
+      case 12     -> +17   (instruction 123)
+      case 13     -> +22   (instruction 128)
+     (targets: instruction 107 -> branch past every string = no reduction; 108 -> "1%";
+      113 -> "2%"; 118 -> "3%"; 123 -> "4%"; 128 -> "5%"; the default at 106 also
+      prints nothing, which is what keys 14/15 take. iload 0 is the tier key: the same
+      local indexes enum 1101 at instruction 139-141.)
+   102   628 0267               5
+   103   634 0717 sstore        0
+   104   640 035e iload         0
+   105   646 051a switch        0
+   106   652 0713 branch        25
+   107   658 0713 branch        24
+   108   664 025a sload         0
+   109   670 0511 push          (2, '<br>Reduces reclaim costs by 1%')
+   110   705 0267               2
+   111   711 0717 sstore        0
+   112   717 0713 branch        19
+   113   723 025a sload         0
+   114   729 0511 push          (2, '<br>Reduces reclaim costs by 2%')
+   115   764 0267               2
+   116   770 0717 sstore        0
+   117   776 0713 branch        14
+   118   782 025a sload         0
+   119   788 0511 push          (2, '<br>Reduces reclaim costs by 3%')
+   120   823 0267               2
+   121   829 0717 sstore        0
+   122   835 0713 branch        9
+   123   841 025a sload         0
+   124   847 0511 push          (2, '<br>Reduces reclaim costs by 4%')
+   125   882 0267               2
+   126   888 0717 sstore        0
+   127   894 0713 branch        4
+   128   900 025a sload         0
+   129   906 0511 push          (2, '<br>Reduces reclaim costs by 5%')
+   130   941 0267               2
+
+---- script 17088 (interface 1626's title/tab builder): varbit 52406 SELECTS THE TAB.
+=== script 17088: 164 instructions, footer counts [1, 2, 0, 1, 0, 0], 1 switch table(s)
+  switch 0 (instruction 17, 4 case(s)):
+      case 0      -> +1    (instruction 19)
+      case 1      -> +9    (instruction 27)
+      case 2      -> +44   (instruction 62)
+      case 3      -> +52   (instruction 70)
+     0     1 0511 push          (0, 0)
+     1     8 0511 push          (0, 106561555)
+     (instruction 16 is getvarbit 13415936 = varbit 52406; case 0 -> selects component
+      106561555 = 1626:19 "Overview" and titles it "Death Cost Overview"; case 1 ->
+      1626:80; case 2 -> 1626:82 "Overflow Storage"; case 3 -> 1626:84 "Death Preview
+      (dangerous PvP)". So the tab-to-varbit mapping the last report called unknown is
+      varbit 52406 = the tab index, in component order.)
+
+---- script 17112 (interface 1483 component 0's onVarpTransmit, varpTransmit [10748]):
+---- the client DERIVES the timer's client var from varbit 52412. No varc is needed.
+=== script 17112: 14 instructions, footer counts [0, 0, 0, 0, 0, 0], 0 switch table(s)
+     0     1 0030 getvarbit     13417472
+     1     7 0511 push          (0, 0)
+     2    14 00ab               1
+     3    20 0713 branch        8
+     4    26 0030 getvarbit     13417472
+     5    32 0511 push          (0, 30)
+     6    39 051e multiply      0
+     7    42 0195 setvar        33763072
+     8    48 0511 push          (0, 2435)
+     9    55 0511 push          (2, '')
+    10    59 0511 push          (0, 97189888)
+    11    66 056b               0
+    12    69 0895 gosub         17113
+    13    75 0495 return        0
+
+---- script 17113 (the client's own countdown) and 17114 (m:ss + draw via 17116)
+=== script 17113: 34 instructions, footer counts [0, 0, 0, 0, 0, 0], 0 switch table(s)
+     0     1 0030 getvarbit     13417472
+     1     7 0511 push          (0, 0)
+     2    14 00ab               1
+     3    20 0713 branch        10
+     4    26 01ca getvar        33763072
+     5    32 0511 push          (0, 0)
+     6    39 00ab               1
+     7    45 0713 branch        6
+     8    51 01ca getvar        33763072
+     9    57 0511 push          (0, 1)
+    10    64 0730               0
+    11    67 0195 setvar        33763072
+    12    73 0895 gosub         17114
+    13    79 0713 branch        19
+    14    85 0030 getvarbit     13416704
+    15    91 0511 push          (0, 0)
+    16    98 00ab               7
+    17   104 0030 getvarbit     13416960
+    18   110 0511 push          (0, 0)
+    19   117 00ab               4
+    20   123 0030 getvarbit     13417216
+    21   129 0511 push          (0, 0)
+    22   136 00ab               1
+    23   142 0713 branch        4
+    24   148 0511 push          (0, 0)
+    25   155 0895 gosub         2436
+    26   161 0895 gosub         17115
+    27   167 0713 branch        5
+    28   173 0511 push          (0, 1)
+    29   180 0511 push          (0, 97189889)
+    30   187 00e4               0
+    31   190 0511 push          (0, 1)
+    32   197 0895 gosub         2436
+    33   203 0495 return        0
+=== script 17114: 29 instructions, footer counts [2, 1, 0, 0, 0, 0], 0 switch table(s)
+     0     1 01ca getvar        33763072
+     1     7 0511 push          (0, 50)
+     2    14 0585 divide        0
+     3    17 0592 istore        0
+     4    23 035e iload         0
+     5    29 0511 push          (0, 60)
+     6    36 0585 divide        0
+     7    39 0592 istore        1
+     8    45 035e iload         0
+     9    51 035e iload         1
+    10    57 0511 push          (0, 60)
+    11    64 051e multiply      0
+    12    67 0730               0
+    13    70 0592 istore        0
+    14    76 0511 push          (0, -1)
+    15    83 0511 push          (0, -1)
+    16    90 035e iload         1
+    17    96 035e iload         0
+    18   102 0511 push          (0, 5)
+    19   109 0511 push          (0, 0)
+    20   116 0895 gosub         3382
+    21   122 0717 sstore        0
+    22   128 0511 push          (0, 0)
+    23   135 0511 push          (0, 1)
+    24   142 0511 push          (0, 24190)
+    25   149 025a sload         0
+    26   155 0511 push          (2, 'Time until gravestone collapses')
+    27   190 0895 gosub         17116
+    28   196 0495 return        0
+
+---- container 930 (interface 1626's only invTransmit) is a FIFTY-slot container:
+     ItemsContainerDefinitions(930).length == 50, which is the wiki's overflow cap
+     ("The overflow storage can hold up to 50 items"). Calibration from the same probe:
+     93 = 28 (backpack), 797 = 35 (bank tab), 929 = 30, 931 = 1, 932 = 5.
+     So 1626's item list is the OVERFLOW list, not a kept/lost preview.
+
+---- the HUD slot, derived exactly like every other slot in ui-bindings-950.json:
+     enum 7716 key 1010 -> struct 21312
+       param 3493 (name)    = "Death Status"
+       param 3505 (attach)  = 96797293 = 1477:621
+       param 3503 (wrapper) = 96797291 = 1477:619
+     interface 1483 component 1 onLoad = [8420, 97189890, 97189895, 97189891, -1, "", 21259, 1010]
+       -> the interface declares slot key 1010 itself.
+     varbit 52412 -> varp 10748, bits 21..31 (11 bits, max 2047); varbit 52406 -> varp 5433,
+     bits 19..22 (4 bits, max 15), which is the 1626 tab selector above.

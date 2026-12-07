@@ -1,0 +1,110 @@
+{{Infobox Item
+|version1 = new
+|version2 = used
+|version3 = broken
+|name1 = Fungal poncho
+|name2 = Fungal poncho (degraded)
+|name3 = Fungal poncho (degraded)
+|image1 = [[File:Fungal poncho.png]]
+|image2 = [[File:Fungal poncho (degraded).png]]
+|image3 = [[File:Fungal poncho (degraded) (broken).png]]
+|release = [[28 November]] [[2011]]
+|update = Polypore Dungeon
+|members = Yes
+|quest = No
+|tradeable = No
+|tradeable1 = Yes
+|stacksinbank = No
+|stacksinbank1 = 
+|equipable = Yes
+|disassembly = Yes
+|stackable = No
+|noteable1 = Yes
+|options = Wear, Check, Clean
+|options_equipped = Check	
+|value1 = 3000
+|value2 = 2000
+|value3 = 100
+|destroy = Drop
+|kept = reclaimable
+|ikod = {{GEP|Fungal poncho}}
+|exchange1 = gemw
+|examine = A poncho encrusted with fungal flakes.
+|weight = 2.7
+|id1 = 22466
+|id2 = 22468
+|id3 = 22469
+}}
+{{Synced switch
+|version1 = [[File:Fungal poncho detail.png|left|100px]]
+|version2 = [[File:Fungal poncho (degraded) detail.png|left|100px]]
+|version3 = [[File:Fungal poncho (degraded) (broken) detail.png|left|100px]]
+}}
+The '''fungal poncho''' is degrading low-level magic body armour that requires 25 [[Defence]] to wear. It is part of the [[fungal armour]] set. It can be made at level 25 [[Crafting]] by sewing 2,500 [[fungal flake]]s onto a [[mycelium poncho web]], granting 125 Crafting experience. Creation (and repair) can be [[Assist System|assisted]].
+
+The fungal poncho degrades over [[Equipment degradation|30,000 charges of combat]], and will revert into a mycelium poncho web when fully degraded. A partially degraded poncho can be repaired using fungal flakes - 25 per 1% - which also requires 25 Crafting and some thread, granting a scaled amount of Crafting experience. If it fully degrades, it will need to be re-created from the poncho web.
+
+The poncho can be cleaned at any point to return the mycelium poncho web, and half of the remaining charges in fungal flakes, rounded up - e.g. an 80% charged poncho will return {{#expr:ceil(2500*0.8*0.5)}} flakes. Additionally, [[alchemy]] performed on the poncho returns a scaling amount of coins based on the remaining charges.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = {{sc|defence|25}}
+|class = magic
+|slot = body
+|tier = 25
+|type = tank
+|degrades = 30000
+|armour = 87.6
+|life = 375
+|image = Fungal armour equipped (male).png
+|altimage = Fungal armour equipped (female).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = yes
+|ticks = 5
+|skill1 = Crafting
+|skill1lvl = 25
+|skill1boostable = 
+|skill1exp = 125
+|mat1 = Mycelium poncho web
+|mat2 = Fungal flake
+|mat2qty = 2500
+|mat3 = Thread
+|output1 = Fungal poncho
+}}
+
+==Usage cost==
+{{Usage Cost Combat Charge
+|charges = 30000
+|method1desc = [[Needle]] and [[thread]]
+|method1item1 = Fungal flake
+|method1qty1 = 2500
+}}
+
+==Disassembly==
+{{Disassembly
+|level = 25
+|category = magic body
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=110 Crafting Launches Today! - This Week In RuneScape|date=16 June 2025}}
+** Crafting level of fungal/grifolic/ganodermic visor/leggings/poncho now match their Defence level.
+*** This item's Crafting requirement was raised from 21 to 25.
+
+* {{UL|type=patch|update=November PostJam Patch Week - This Week In RuneScape|date=25 November 2024}}
+** Given a 375 [[life points]] bonus.
+
+* {{UL|type=ninja|update=Patch Notes (17 December 2013)|date=17 December 2013}}
+** Armours no longer degrades from players taking damage from the desert heat or bugs in dark areas.
+
+* {{UL|type=update|update=Polypore Dungeon|date=28 November 2011}}
+** Added to game.
+}}
+
+{{Polypore equipment}}
+{{Magic body}}

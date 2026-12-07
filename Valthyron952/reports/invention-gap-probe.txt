@@ -1,0 +1,386 @@
+[14 Sep 2026, 5:20:29 AM] [INFO] Modern read-only cache initiated from <project>\cache
+=== TABLE vs wiki (trunc-to-1-decimal)
+rows=10844 batched(req>1)=439 junkLinear=8731 junkCurve75to89=1150 junkZero=962 junkAmmoCurve=0 junkUnmatched=1 xpGoodG10=4622 xpNormalG1=5896 xpUnmatched=325 weightsSumTo1=7684
+level histogram (implied item level -> rows)
+=== PRODUCTS accepted by the current decode() contract (2640==27 && 2696==27)
+D MISSING OK | 31612 | Spring cleaner | lvl=43 qty=1 invXp=500.0 bpRow=113(bp#122) stack=false mat=true
+D MISSING OK | 36090 | Tight spring | lvl=43 qty=20 invXp=5.0 bpRow=113(bp#122) stack=true mat=true
+D MISSING REJECT[xp=-0.1] | 36365 | Invention material | lvl=1 qty=1 invXp=-0.1 bpRow=-1 stack=true mat=true
+D MISSING OK | 36375 | Refined components | lvl=5 qty=1 invXp=10.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 36376 | Mining accumulator | lvl=50 qty=1 invXp=660.0 bpRow=4(bp#13) stack=false mat=true
+D MISSING OK | 36377 | Mining accumulator | lvl=50 qty=1 invXp=660.0 bpRow=4(bp#13) stack=true mat=true
+D MISSING OK | 36380 | Fishing accumulator | lvl=60 qty=1 invXp=660.0 bpRow=5(bp#14) stack=false mat=true
+D MISSING OK | 36381 | Fishing accumulator | lvl=60 qty=1 invXp=660.0 bpRow=5(bp#14) stack=true mat=true
+D MISSING OK | 36384 | Woodcutting accumulator | lvl=50 qty=1 invXp=660.0 bpRow=6(bp#15) stack=false mat=true
+D MISSING OK | 36385 | Woodcutting accumulator | lvl=50 qty=1 invXp=660.0 bpRow=6(bp#15) stack=true mat=true
+D MISSING REJECT[xpskill14] | 36388 | Junk refiner | lvl=22 qty=1 invXp=500.0 bpRow=14(bp#18) stack=false mat=true
+D SHIPPED OK | 36389 | Charge pack | lvl=1 qty=1 invXp=420.0 bpRow=3(bp#0) stack=false mat=true
+D SHIPPED OK | 36390 | Divine charge | lvl=4 qty=1 invXp=220.0 bpRow=2(bp#1) stack=true mat=true
+D MISSING OK | 36391 | Mechanised chinchompa | lvl=50 qty=50 invXp=143.0 bpRow=7(bp#16) stack=true mat=true
+D MISSING REJECT[xpskill14] | 36392 | Pogo stick | lvl=91 qty=1 invXp=11000.0 bpRow=13(bp#17) stack=false mat=true
+D MISSING OK | 36519 | Augmented malevolent cuirass | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 36521 | Augmented malevolent greaves | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 36523 | Augmented tectonic robe top | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 36525 | Augmented tectonic robe bottom | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 36527 | Augmented sirenic hauberk | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 36529 | Augmented sirenic chaps | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D SHIPPED OK | 36719 | Weapon gizmo shell | lvl=3 qty=1 invXp=550.0 bpRow=0 stack=true mat=true
+D SHIPPED OK | 36721 | Armour gizmo shell | lvl=16 qty=1 invXp=550.0 bpRow=70(bp#8) stack=true mat=true
+D SHIPPED OK | 36723 | Tool gizmo shell | lvl=22 qty=1 invXp=550.0 bpRow=8(bp#4) stack=true mat=true
+D SHIPPED OK | 36725 | Augmentor | lvl=2 qty=1 invXp=495.0 bpRow=1(bp#2) stack=true mat=true
+D MISSING OK | 36726 | Gizmo dissolver | lvl=8 qty=1 invXp=770.0 bpRow=9(bp#5) stack=false mat=true
+D MISSING OK | 36727 | Gizmo dissolver | lvl=8 qty=1 invXp=770.0 bpRow=9(bp#5) stack=true mat=true
+D MISSING OK | 36728 | Equipment dissolver | lvl=16 qty=1 invXp=770.0 bpRow=10(bp#6) stack=false mat=true
+D MISSING OK | 36729 | Equipment dissolver | lvl=16 qty=1 invXp=770.0 bpRow=10(bp#6) stack=true mat=true
+D SHIPPED OK | 36730 | Equipment siphon | lvl=27 qty=1 invXp=300.0 bpRow=69(bp#72) stack=true mat=true
+D MISSING REJECT[xpskill4] | 36794 | Book switcher | lvl=60 qty=1 invXp=71.5 bpRow=71(bp#76) stack=true mat=true
+D MISSING OK | 36795 | Lightbulb hat | lvl=87 qty=1 invXp=693.0 bpRow=72(bp#73) stack=false mat=true
+D MISSING OK | 36796 | Lab coat legs | lvl=69 qty=1 invXp=451.0 bpRow=73(bp#74) stack=false mat=true
+D MISSING OK | 36797 | Lab coat top | lvl=69 qty=1 invXp=451.0 bpRow=73(bp#74) stack=false mat=true
+D MISSING REJECT[xpskill14] | 36836 | Soul-in-a-box | lvl=24 qty=1 invXp=550.0 bpRow=75(bp#77) stack=false mat=true
+D MISSING REJECT[xpskill14] | 36837 | Urn enhancer | lvl=24 qty=1 invXp=550.0 bpRow=76(bp#78) stack=false mat=true
+D MISSING OK | 36961 | Augmentation dissolver | lvl=16 qty=1 invXp=99.0 bpRow=78(bp#7) stack=false mat=true
+D MISSING OK | 36962 | Augmentation dissolver | lvl=16 qty=1 invXp=99.0 bpRow=78(bp#7) stack=true mat=true
+D MISSING REJECT[xpskill14] | 37399 | Sprinkler MK1 | lvl=50 qty=1 invXp=1880.0 bpRow=84(bp#86) stack=false mat=true
+D MISSING REJECT[xpskill14] | 37400 | Kinetic cyclone | lvl=70 qty=1 invXp=2760.0 bpRow=85(bp#87) stack=false mat=true
+D MISSING REJECT[xpskill14] | 37401 | Calorie bomb (empty) | lvl=60 qty=1 invXp=770.0 bpRow=86(bp#88) stack=true mat=true
+D MISSING REJECT[xpskill14] | 37408 | Oldak coil | lvl=70 qty=1 invXp=2760.0 bpRow=92(bp#93) stack=false mat=true
+D MISSING OK | 37409 | Monkey mind-control helmet | lvl=60 qty=1 invXp=6050.0 bpRow=89(bp#91) stack=false mat=true
+D MISSING OK | 37410 | Dungeoneering lock melter | lvl=70 qty=1 invXp=1320.0 bpRow=87(bp#89) stack=true mat=true
+D MISSING OK | 37546 | Fishing rod-o-matic (new) | lvl=22 qty=1 invXp=1430.0 bpRow=77(bp#11) stack=false mat=true
+D MISSING OK | 37547 | Augmented refined anima core body of Zaros | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 37549 | Augmented refined anima core legs of Zaros | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 37551 | Augmented refined anima core body of Zamorak | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 37553 | Augmented refined anima core legs of Zamorak | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 37555 | Augmented refined anima core body of Seren | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 37557 | Augmented refined anima core legs of Seren | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 37559 | Augmented refined anima core body of Sliske | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 37561 | Augmented refined anima core legs of Sliske | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING REJECT[xpskill7] | 37704 | Auto-sanctifier | lvl=70 qty=1 invXp=1760.0 bpRow=83(bp#85) stack=false mat=true
+D MISSING OK | 37705 | B.A.N.K. Stander | lvl=60 qty=1 invXp=1110.0 bpRow=88(bp#90) stack=false mat=true
+D MISSING OK | 37706 | Electrified trap | lvl=70 qty=1 invXp=550.0 bpRow=91(bp#92) stack=false mat=true
+D MISSING OK | 38204 | Augmented malevolent cuirass (Barrows) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38206 | Augmented malevolent greaves (Barrows) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38208 | Augmented malevolent cuirass (shadow) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38210 | Augmented malevolent greaves (shadow) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38212 | Augmented malevolent cuirass (Third Age) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38214 | Augmented malevolent greaves (Third Age) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38216 | Augmented tectonic robe top (Barrows) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38218 | Augmented tectonic robe bottom (Barrows) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38220 | Augmented tectonic robe top (shadow) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38222 | Augmented tectonic robe bottom (shadow) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38224 | Augmented tectonic robe top (Third Age) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38226 | Augmented tectonic robe bottom (Third Age) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38228 | Augmented sirenic chaps (Barrows) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38230 | Augmented sirenic hauberk (Barrows) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38232 | Augmented sirenic hauberk (shadow) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38234 | Augmented sirenic chaps (shadow) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38236 | Augmented sirenic hauberk (Third Age) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38238 | Augmented sirenic chaps (Third Age) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38240 | Augmented malevolent cuirass (blood) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38242 | Augmented malevolent greaves (blood) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38244 | Augmented tectonic robe top (blood) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38246 | Augmented tectonic robe bottom (blood) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38248 | Augmented sirenic hauberk (blood) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38250 | Augmented sirenic chaps (blood) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 38872 | Crystal tool siphon | lvl=54 qty=1 invXp=650.0 bpRow=95(bp#94) stack=true mat=true
+D MISSING OK | 39087 | Augmented superior Zuriel's robe top | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39091 | Augmented superior Zuriel's robe bottom | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39097 | Augmented superior Zuriel's staff | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39101 | Augmented superior Statius's platebody | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39105 | Augmented superior Vesta's chainbody | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39109 | Augmented superior Statius's platelegs | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39113 | Augmented superior Vesta's plateskirt | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39119 | Augmented superior Statius's warhammer | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39123 | Augmented superior Vesta's longsword | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39127 | Augmented superior Vesta's spear | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39131 | Augmented superior Morrigan's leather body | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39135 | Augmented superior Morrigan's leather chaps | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39141 | Augmented superior Morrigan's javelin | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39145 | Augmented superior Morrigan's throwing axe | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 39165 | Gemstone golem outfit piece | lvl=20 qty=1 invXp=1.0 bpRow=96(bp#95) stack=false mat=true
+D MISSING OK | 39166 | Rune ethereal outfit piece | lvl=20 qty=1 invXp=1.0 bpRow=97(bp#96) stack=false mat=true
+D MISSING OK | 39402 | Protean cog | lvl=1 qty=1 invXp=108.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 39403 | Protean cog | lvl=21 qty=1 invXp=180.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 39404 | Protean cog | lvl=41 qty=1 invXp=234.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 39405 | Protean cog | lvl=61 qty=1 invXp=288.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 39406 | Protean cog | lvl=81 qty=1 invXp=360.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 39407 | Protean cog | lvl=101 qty=1 invXp=432.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 39648 | Pyro-matic (new) | lvl=22 qty=1 invXp=1430.0 bpRow=98(bp#104) stack=false mat=true
+D MISSING OK | 39652 | Hammer-tron (new) | lvl=22 qty=1 invXp=1430.0 bpRow=99(bp#105) stack=false mat=true
+D MISSING REJECT[xpskill14] | 39659 | Junk refiner | lvl=22 qty=1 invXp=500.0 bpRow=14(bp#18) stack=true mat=true
+D MISSING OK | 39751 | Shark outfit piece | lvl=20 qty=1 invXp=1.0 bpRow=100(bp#97) stack=false mat=true
+D MISSING OK | 39822 | Alchemical onyx | lvl=107 qty=1 invXp=10000.0 bpRow=101(bp#106) stack=false mat=true
+D MISSING OK | 39823 | Alchemical onyx | lvl=107 qty=1 invXp=10000.0 bpRow=101(bp#106) stack=true mat=true
+D MISSING OK | 40356 | Camouflage outfit piece | lvl=20 qty=1 invXp=1.0 bpRow=102(bp#98) stack=false mat=true
+D MISSING OK | 40998 | Chop apples | lvl=1 qty=1 invXp=0.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 41000 | Protean cogs | lvl=1 qty=1 invXp=0.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 41001 | Protean cog | lvl=1 qty=1 invXp=0.1 bpRow=-1 stack=false mat=true
+D MISSING OK | 41002 | Protean cog | lvl=21 qty=1 invXp=0.1 bpRow=-1 stack=false mat=true
+D MISSING OK | 41003 | Protean cog | lvl=41 qty=1 invXp=0.1 bpRow=-1 stack=false mat=true
+D MISSING OK | 41004 | Protean cog | lvl=61 qty=1 invXp=0.1 bpRow=-1 stack=false mat=true
+D MISSING OK | 41005 | Protean cog | lvl=81 qty=1 invXp=0.1 bpRow=-1 stack=false mat=true
+D MISSING OK | 41006 | Protean cog | lvl=101 qty=1 invXp=0.1 bpRow=-1 stack=false mat=true
+D SHIPPED OK | 41073 | Divine charge (empty) | lvl=101 qty=1 invXp=120.0 bpRow=109(bp#117) stack=true mat=true
+D MISSING OK | 41074 | Teleportation compactor | lvl=110 qty=1 invXp=600.0 bpRow=106(bp#112) stack=true mat=true
+D MISSING OK | 41075 | Portable fairy ring (inactive) | lvl=94 qty=1 invXp=250.0 bpRow=103(bp#113) stack=true mat=true
+D MISSING OK | 41077 | Spirit tree re-rooter (inactive) | lvl=92 qty=1 invXp=250.0 bpRow=104(bp#114) stack=true mat=true
+D MISSING OK | 41079 | Equipment separator | lvl=115 qty=1 invXp=9000.0 bpRow=105(bp#115) stack=true mat=true
+D MISSING OK | 41080 | Potion reservoir (inactive) | lvl=112 qty=1 invXp=150.0 bpRow=108(bp#116) stack=true mat=true
+D MISSING OK | 41082 | Energy barrel | lvl=98 qty=1 invXp=780.0 bpRow=120(bp#118) stack=false mat=true
+D MISSING OK | 41083 | Divine-o-matic vacuum | lvl=101 qty=1 invXp=5000.0 bpRow=109(bp#117) stack=false mat=true
+D MISSING OK | 41084 | Furniture depacker (inactive) | lvl=109 qty=1 invXp=2300.0 bpRow=110(bp#119) stack=true mat=true
+D MISSING OK | 41086 | Herb protector | lvl=96 qty=1 invXp=250.0 bpRow=111(bp#120) stack=true mat=true
+D MISSING OK | 41087 | Liquid patch bomb | lvl=104 qty=1 invXp=350.0 bpRow=112(bp#121) stack=true mat=true
+D MISSING OK | 41088 | Whetstone | lvl=100 qty=1 invXp=300.0 bpRow=114(bp#123) stack=true mat=true
+D MISSING OK | 41089 | Small gizmo bag | lvl=75 qty=1 invXp=600.0 bpRow=115(bp#124) stack=false mat=true
+D MISSING OK | 41090 | Medium gizmo bag | lvl=95 qty=1 invXp=1800.0 bpRow=116(bp#125) stack=false mat=true
+D MISSING OK | 41091 | Large gizmo bag | lvl=118 qty=1 invXp=3600.0 bpRow=117(bp#126) stack=false mat=true
+D MISSING OK | 41092 | Mechanised siphon | lvl=77 qty=1 invXp=4500.0 bpRow=118(bp#127) stack=false mat=true
+D MISSING OK | 41093 | Combat dummy MKII | lvl=113 qty=1 invXp=600.0 bpRow=119(bp#128) stack=false mat=true
+D MISSING OK | 41712 | Divination outfit piece | lvl=20 qty=1 invXp=1.0 bpRow=136(bp#99) stack=false mat=true
+D MISSING OK | 42134 | Augmented malevolent cuirass (ice) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 42136 | Augmented malevolent greaves (ice) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 42138 | Augmented sirenic hauberk (ice) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 42140 | Augmented sirenic chaps (ice) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 42142 | Augmented tectonic robe top (ice) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 42144 | Augmented tectonic robe bottom (ice) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING REJECT[xpskill4] | 43045 | Enchanted notepaper | lvl=97 qty=20 invXp=10.0 bpRow=137(bp#129) stack=true mat=true
+D MISSING OK | 43115 | Augmented elite tectonic robe top (Barrows) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43117 | Augmented elite tectonic robe bottom (Barrows) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43119 | Augmented elite tectonic robe top (shadow) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43121 | Augmented elite tectonic robe bottom (shadow) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43123 | Augmented elite tectonic robe top (Third Age) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43125 | Augmented elite tectonic robe bottom (Third Age) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43127 | Augmented elite sirenic chaps (Barrows) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43129 | Augmented elite sirenic hauberk (Barrows) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43131 | Augmented elite sirenic hauberk (shadow) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43133 | Augmented elite sirenic chaps (shadow) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43135 | Augmented elite sirenic hauberk (Third Age) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43137 | Augmented elite sirenic chaps (Third Age) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43139 | Augmented elite tectonic robe top (blood) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43141 | Augmented elite tectonic robe bottom (blood) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43143 | Augmented elite sirenic hauberk (blood) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43145 | Augmented elite sirenic chaps (blood) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43147 | Augmented elite sirenic hauberk (ice) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43149 | Augmented elite sirenic chaps (ice) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43151 | Augmented elite tectonic robe top (ice) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43153 | Augmented elite tectonic robe bottom (ice) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43181 | Augmented elite sirenic hauberk | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43183 | Augmented elite sirenic chaps | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43185 | Augmented elite tectonic robe top | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43187 | Augmented elite tectonic robe bottom | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 43370 | Dungeoneering outfit piece | lvl=20 qty=1 invXp=1.0 bpRow=138(bp#100) stack=false mat=true
+D MISSING OK | 44001 | Master farmer outfit piece | lvl=20 qty=1 invXp=1.0 bpRow=139(bp#101) stack=false mat=true
+D MISSING OK | 44540 | Passage of the abyss (unattuned) | lvl=118 qty=1 invXp=10000.0 bpRow=140(bp#107) stack=false mat=true
+D MISSING OK | 44541 | Passage of the abyss (unattuned) | lvl=118 qty=1 invXp=10000.0 bpRow=140(bp#107) stack=true mat=true
+D MISSING OK | 46063 | Augmented trimmed masterwork melee platebody | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 46065 | Augmented trimmed masterwork melee platelegs | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 46092 | Augmented custom-fit trimmed masterwork melee platebody | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 46094 | Augmented custom-fit trimmed masterwork melee platelegs | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 47867 | Augmented custom-fit trimmed spiked masterwork melee platebody | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 47869 | Augmented custom-fit trimmed spiked masterwork melee platelegs | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 47916 | Woodcutting outfit piece | lvl=20 qty=1 invXp=1.0 bpRow=145(bp#102) stack=false mat=true
+D MISSING OK | 48140 | Trapper outfit piece | lvl=20 qty=1 invXp=1.0 bpRow=146(bp#103) stack=false mat=true
+D MISSING OK | 48341 | Ingenuity of the Humans ability codex | lvl=114 qty=1 invXp=10000.0 bpRow=141(bp#108) stack=false mat=true
+D MISSING OK | 48342 | Ingenuity of the Humans ability codex | lvl=114 qty=1 invXp=10000.0 bpRow=141(bp#108) stack=true mat=true
+D MISSING OK | 48343 | Demon Slayer ability codex | lvl=88 qty=1 invXp=10000.0 bpRow=143(bp#110) stack=false mat=true
+D MISSING OK | 48344 | Demon Slayer ability codex | lvl=88 qty=1 invXp=10000.0 bpRow=143(bp#110) stack=true mat=true
+D MISSING OK | 48345 | Dragon Slayer ability codex | lvl=88 qty=1 invXp=10000.0 bpRow=144(bp#111) stack=false mat=true
+D MISSING OK | 48346 | Dragon Slayer ability codex | lvl=88 qty=1 invXp=10000.0 bpRow=144(bp#111) stack=true mat=true
+D MISSING OK | 48347 | Undead Slayer ability codex | lvl=88 qty=1 invXp=10000.0 bpRow=142(bp#109) stack=false mat=true
+D MISSING OK | 48348 | Undead Slayer ability codex | lvl=88 qty=1 invXp=10000.0 bpRow=142(bp#109) stack=true mat=true
+D MISSING REJECT[xpskill28] | 49594 | Experimental Aether Reactor | lvl=108 qty=1 invXp=50000.0 bpRow=-1 stack=false mat=true
+D MISSING REJECT[xpskill28] | 49595 | The Subtle Blade | lvl=111 qty=1 invXp=40000.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 49629 | Golem framework | lvl=86 qty=1 invXp=10000.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 49977 | XP Capacitor 5000 (inactive) | lvl=106 qty=1 invXp=900.0 bpRow=155(bp#151) stack=false mat=true
+D MISSING OK | 50152 | Enhanced fishing rod-o-matic (new) | lvl=93 qty=1 invXp=2860.0 bpRow=154(bp#150) stack=false mat=true
+D MISSING OK | 50155 | Enhanced pyro-matic (new) | lvl=93 qty=1 invXp=2860.0 bpRow=154(bp#150) stack=false mat=true
+D MISSING OK | 50158 | Enhanced hammer-tron (new) | lvl=93 qty=1 invXp=2860.0 bpRow=154(bp#150) stack=false mat=true
+D MISSING OK | 50161 | Auto-screener v1.080 | lvl=67 qty=1 invXp=2000.0 bpRow=152(bp#148) stack=false mat=true
+D MISSING OK | 50162 | Small crate (historic components) | lvl=20 qty=1 invXp=100.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 50163 | Large crate (historic components) | lvl=20 qty=1 invXp=250.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 50164 | Small crate (classic components) | lvl=20 qty=1 invXp=100.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 50165 | Large crate (classic components) | lvl=20 qty=1 invXp=250.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 50166 | Small crate (timeworn components) | lvl=20 qty=1 invXp=100.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 50167 | Large crate (timeworn components) | lvl=20 qty=1 invXp=250.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 50168 | Small crate (vintage components) | lvl=20 qty=1 invXp=100.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 50169 | Large crate (vintage components) | lvl=20 qty=1 invXp=250.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 50176 | Ancient weapon gizmo shell | lvl=85 qty=1 invXp=700.0 bpRow=153(bp#149) stack=true mat=true
+D MISSING OK | 50178 | Ancient armour gizmo shell | lvl=85 qty=1 invXp=700.0 bpRow=153(bp#149) stack=true mat=true
+D MISSING OK | 50180 | Ancient tool gizmo shell | lvl=85 qty=1 invXp=700.0 bpRow=153(bp#149) stack=true mat=true
+D MISSING OK | 50457 | Alchemical hydrix | lvl=117 qty=1 invXp=15000.0 bpRow=156(bp#152) stack=false mat=true
+D MISSING OK | 50458 | Alchemical hydrix | lvl=117 qty=1 invXp=15000.0 bpRow=156(bp#152) stack=true mat=true
+D MISSING OK | 50507 | Unstable effigy (uncharged) | lvl=85 qty=1 invXp=2500.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 53363 | Enchantment of flames | lvl=80 qty=1 invXp=2000.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 53364 | Enchantment of flames | lvl=80 qty=1 invXp=2000.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 53365 | Enchantment of agony | lvl=80 qty=1 invXp=2000.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 53366 | Enchantment of agony | lvl=80 qty=1 invXp=2000.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 53367 | Enchantment of dread | lvl=80 qty=1 invXp=2000.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 53368 | Enchantment of dread | lvl=80 qty=1 invXp=2000.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 53446 | Greater Death's Swiftness ability codex | lvl=85 qty=1 invXp=10000.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 53447 | Greater Death's Swiftness ability codex | lvl=85 qty=1 invXp=10000.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 53448 | Greater Sunshine ability codex | lvl=85 qty=1 invXp=10000.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 53449 | Greater Sunshine ability codex | lvl=85 qty=1 invXp=10000.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 53450 | Greater Death's Swiftness ability codex (untradeable) | lvl=85 qty=1 invXp=10000.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 53451 | Greater Sunshine ability codex (untradeable) | lvl=85 qty=1 invXp=10000.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 53921 | Dark Facet of Grace | lvl=85 qty=1 invXp=2000.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 53922 | Dark Facet of Grace | lvl=85 qty=1 invXp=2000.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 53923 | Dark Facet of Luck | lvl=85 qty=1 invXp=2000.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 53924 | Dark Facet of Luck | lvl=85 qty=1 invXp=2000.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 53925 | Dark Facet of Passage | lvl=85 qty=1 invXp=2000.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 53926 | Dark Facet of Passage | lvl=85 qty=1 invXp=2000.0 bpRow=-1 stack=true mat=true
+D MISSING OK | 54146 | Augmented tectonic robe top (Aurora) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54151 | Augmented tectonic robe bottom (Aurora) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54159 | Augmented sirenic hauberk (Aurora) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54164 | Augmented sirenic chaps (Aurora) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54172 | Augmented malevolent cuirass (Aurora) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54177 | Augmented malevolent greaves (Aurora) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54250 | Augmented elite sirenic hauberk (Aurora) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54255 | Augmented elite sirenic chaps (Aurora) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54263 | Augmented elite tectonic robe top (Aurora) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54268 | Augmented elite tectonic robe bottom (Aurora) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54947 | Augmented tectonic robe top (Soul) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54952 | Augmented tectonic robe bottom (Soul) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54960 | Augmented sirenic hauberk (Soul) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54965 | Augmented sirenic chaps (Soul) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54973 | Augmented malevolent cuirass (Soul) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 54978 | Augmented malevolent greaves (Soul) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 55051 | Augmented elite sirenic hauberk (Soul) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 55056 | Augmented elite sirenic chaps (Soul) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 55064 | Augmented elite tectonic robe top (Soul) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 55069 | Augmented elite tectonic robe bottom (Soul) | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 56730 | Unstable protean cog | lvl=1 qty=1 invXp=118.8 bpRow=-1 stack=false mat=true
+D MISSING OK | 56731 | Unstable protean cog | lvl=21 qty=1 invXp=198.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 56732 | Unstable protean cog | lvl=41 qty=1 invXp=257.4 bpRow=-1 stack=false mat=true
+D MISSING OK | 56733 | Unstable protean cog | lvl=61 qty=1 invXp=316.8 bpRow=-1 stack=false mat=true
+D MISSING OK | 56734 | Unstable protean cog | lvl=81 qty=1 invXp=396.0 bpRow=-1 stack=false mat=true
+D MISSING OK | 56735 | Unstable protean cog | lvl=101 qty=1 invXp=475.2 bpRow=-1 stack=false mat=true
+D MISSING OK | 58895 | Binding rod (new) | lvl=22 qty=1 invXp=1430.0 bpRow=158(bp#154) stack=false mat=true
+D MISSING OK | 58898 | Crystal binding rod (new) | lvl=82 qty=1 invXp=2910.0 bpRow=159(bp#155) stack=false mat=true
+D MISSING OK | 58901 | Pickpocketing bag (new) | lvl=22 qty=1 invXp=1430.0 bpRow=160(bp#156) stack=false mat=true
+D MISSING OK | 58904 | Mushroomy pickpocketing bag (new) | lvl=82 qty=1 invXp=2910.0 bpRow=161(bp#157) stack=false mat=true
+D MISSING OK | 59112 | Augmented masterwork magic robe bottom | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 59118 | Augmented masterwork magic robe top | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 59402 | Augmented custom-fit masterwork magic robe bottom | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 59407 | Augmented custom-fit masterwork magic robe top | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 60576 | Augmented masterwork ranged chaps | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 60581 | Augmented custom-fit masterwork ranged chaps | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 60587 | Augmented masterwork ranged body | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+D MISSING OK | 60594 | Augmented custom-fit masterwork ranged body | lvl=16 qty=1 invXp=100.0 bpRow=1(bp#2) stack=false mat=true
+acceptedByContract=250 rejected=15 shippedToday=8
+=== DB row columns 0..31 for selected blueprint rows (hunting a stored discovery XP)
+DB 205 | c0=3 c1=Charge pack c2=Charge packs c3=Added to your tool belt, provides power to all equipped Invention devices. c5=26245 c7=2 c9=1 c16=2000
+DB 206 | c0=1 c1=Augmentor c2=Augmentors c3=Allows you to convert some equipment into augmented versions. c5=26247 c7=0 c9=2 c12=3 c16=2500
+DB 207 | c0=0 c1=Gizmo c2=Gizmos c3=A device that can give unique effects to augmented weapons and (via additional research) armour. c5=26253 c7=2 c9=3 c12=3 c16=4000
+DB 208 | c0=2 c1=Divine charge c2=Divine charges c3=Allows you to convert divine energy into power for your augmented equipment. c5=26246 c7=0 c9=4
+DB 209 | c0=8 c1=Tool gizmo c2=Tool gizmos c3=A device that can give unique effects to augmented tools. c5=26254 c7=2 c9=22
+DB 210 | c0=9 c1=Gizmo dissolver c2=Gizmo dissolvers c3=Allows you to destroy a gizmo attached to augmented equipment. c5=26255 c7=2 c9=8
+DB 211 | c0=10 c1=Equipment dissolver c2=Equipment dissolvers c3=Allows you to destroy a piece of augmented equipment, retrieving the gizmos that were installed. c5=26256 c7=2 c9=16
+DB 219 | c0=14 c1=Junk refiner c2=Junk refiners c3=Converts junk into refined components. c5=26308 c7=2 c9=22
+DB 262 | c0=56 c1=Junk chance reduction 1 c3=Reduces the chance that you will get junk from disassembling an item. c5=26306 c7=0 c9=34
+DB 270 | c0=64 c1=Junk chance reduction 9 c3=Reduces the chance that you will get junk from disassembling an item. c5=26306 c7=0 c9=105 c12=63
+DB 275 | c0=69 c1=Equipment siphon c2=Equipment siphons c3=Resets an augmented item's XP to 0 and gives you Invention experience. c5=26275 c7=2 c9=27 c12=10
+DB 3421 | c0=153 c1=Ancient gizmos c2=Ancient gizmos c3=Ancient devices that can give unique effects to augmented weapons, armour and tools. c5=10673 c6=10552 c7=2 c9=85 c16=425000
+DB 3423 | c0=155 c1=XP capacitor c2=XP capacitors c3=Ancient devices that can store item XP for later use. c5=10756 c6=10552 c7=2 c9=106 c16=425000
+DB 969 | c0=113 c1=Spring cleaner and Tight springs c2=Spring cleaner and Tight springs c3=A device that breaks down objects dropped by monsters into their constituent materials. c5=31749 c7=2 c9=43
+=== enum sizes
+E 10742 size=83
+E 10743 size=159
+E 10744 size=31
+   0=24254 1=24255 2=25056 3=25059 4=25060 5=25062 6=25063 7=25065 8=25068 9=25069 10=25071 11=25073 12=25074 13=25076 14=25077 15=25078 16=25079 17=25080 18=25081 19=25082 20=25084 21=25085 22=26156 23=26157 24=26158 25=26208 26=26210 27=26213 28=26214 29=26217 30=26218 
+E 11269 size=15
+   0=2242 1=2243 2=2244 3=2245 4=2246 5=2247 6=2248 7=2249 8=2250 9=2251 10=4858 11=2252 12=2253 13=2254 14=2255 
+E 10866 size=1
+   0=716 
+E 10699 size=150
+L 1 4094
+L 2 14
+L 3 25
+L 4 19
+L 5 84
+L 6 12
+L 7 34
+L 8 27
+L 9 36
+L 10 206
+L 11 9
+L 12 25
+L 13 21
+L 14 27
+L 15 56
+L 16 23
+L 17 16
+L 18 30
+L 19 15
+L 20 323
+L 21 14
+L 22 47
+L 23 12
+L 24 23
+L 25 332
+L 26 21
+L 27 39
+L 28 16
+L 29 21
+L 30 306
+L 31 41
+L 32 9
+L 33 12
+L 34 41
+L 35 82
+L 36 23
+L 37 10
+L 38 30
+L 39 17
+L 40 380
+L 41 7
+L 42 64
+L 43 36
+L 44 24
+L 45 78
+L 46 13
+L 47 20
+L 48 30
+L 49 7
+L 50 449
+L 51 9
+L 52 26
+L 53 28
+L 54 44
+L 55 97
+L 56 17
+L 57 38
+L 58 26
+L 59 14
+L 60 337
+L 61 5
+L 62 11
+L 63 13
+L 64 20
+L 65 55
+L 66 19
+L 67 21
+L 68 24
+L 69 13
+L 70 542
+L 71 5
+L 72 38
+L 73 16
+L 74 13
+L 75 120
+L 76 25
+L 77 51
+L 78 65
+L 79 35
+L 80 399
+L 81 23
+L 82 64
+L 83 9
+L 84 16
+L 85 162
+L 86 10
+L 87 75
+L 88 34
+L 89 62
+L 90 962

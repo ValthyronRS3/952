@@ -1,0 +1,60 @@
+# RuneScape Wiki life points and Defence level for the creatures the melee training
+# guides name, taken from the December 2024 revisions of each monster page (the era of
+# this cache). Every row was matched to its cache identity by NPC param 2865, which
+# equals the wiki "armour" field one for one; the runtime only applies a row when the
+# live definition still reports that armour value. lifepoints are display life points;
+# the engine stores one tenth of them. Combat experience for the kill is lifepoints/20.
+# MERGE ROUND 2: an optional seventh column, `experience`, overrides the derived lifepoints/20.
+# The parser sweep compared the wiki's published `experience` field with lifepoints/20 for every
+# row here and found exactly ONE disagreement: the giant spider (NPC 60) publishes 225 where
+# 3900/20 is 195. Every other row agrees exactly, so the column is present on that row alone.
+id	name	lifepoints	defence	armour2865	wikiVersion	experience
+41	Chicken	250	1	110	single version
+1017	Chicken	250	1	110	single version
+81	Cow	1000	1	110	single version
+12353	Goblin	550	2	120	version1 Level 2
+12354	Goblin	550	2	120	version1 Level 2
+12355	Goblin	550	2	120	version1 Level 2
+12357	Goblin	550	2	120	version1 Level 2
+86	Giant rat	1450	5	150	version1 Level 7
+87	Giant rat	1450	5	150	version1 Level 7
+446	Giant rat	1450	5	150	version1 Level 7
+1	Man	150	3	130	version1 Blue
+117	Hill giant	4500	22	341	single version
+4689	Hill giant	4500	22	341	single version
+4690	Hill giant	4500	22	341	single version
+4691	Hill giant	4500	22	341	single version
+4692	Hill giant	4500	22	341	single version
+4693	Hill giant	4500	22	341	single version
+90	Skeleton	550	11	213	version1 Level 15
+4404	Minotaur	1750	8	181	version1 Level 12
+4406	Minotaur	2000	10	202	version2 Level 15
+2685	Hobgoblin	2000	10	202	version1 Level 15
+6275	Hobgoblin	9750	65	1299	version3 Level 91
+60	Giant spider	3900	24	368	version2 Level 33	225
+4400	Giant spider	3150	19	304	version3 Level 29
+112	Moss giant	6400	32	486	single version
+1587	Moss giant	6400	32	486	single version
+1588	Moss giant	6400	32	486	single version
+4688	Moss giant	6400	32	486	single version
+125	Ice warrior	4200	26	395	single version
+111	Ice giant	7450	37	571	single version
+1265	Rock crab	8400	50	850	single version
+1218	Ghoul	6500	40	628	single version
+4381	Ankou	6150	38	590	single version
+4382	Ankou	6150	38	590	single version
+4383	Ankou	6150	38	590	single version
+4291	Cyclops	4100	41	648	version1 Level 57
+110	Fire giant	6700	62	1197	single version
+1582	Fire giant	6700	62	1197	single version
+1583	Fire giant	6700	62	1197	single version
+1584	Fire giant	6700	62	1197	single version
+1585	Fire giant	6700	62	1197	single version
+1586	Fire giant	6700	62	1197	single version
+49	Hellhound	3300	66	1335	version1 Level 92
+1615	Abyssal demon	8500	70	1608	single version
+2605	TzHaar-Xil	3100	62	1197	single version
+2606	TzHaar-Xil	3100	62	1197	single version
+2607	TzHaar-Xil	3100	62	1197	single version
+2608	TzHaar-Xil	3100	62	1197	single version
+2609	TzHaar-Xil	3100	62	1197	single version

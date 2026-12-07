@@ -1,0 +1,12 @@
+{
+  "source": "https://runescape.wiki/w/Transcript%3AModified_diviner's_headwear",
+  "fetchedAt": "2026-09-30T05:17:47.317Z",
+  "parse": {
+    "title": "Transcript:Modified diviner's headwear",
+    "pageid": 760726,
+    "revid": 36802173,
+    "wikitext": {
+      "*": "{{dialogue|item}}\n\n==Teleport==\n===With charges remaining===\n====Before completing The World Wakes====\n<!-- this was here before and presumably this is where the teleport goes before you unlock access to Guthix's shrine -->\n* {{tselect|Teleport to the divination camp?}}\n** {{topt|Yes, teleport. ([1-3] remaining)}}\n*** {{Qact|The player is teleported to [[May Stormbrewer]] by the divination camp west of the [[Lumbridge Crater]].}}\n*** {{RSFont|You have [0-2] teleport[s] left to use today.}}\n** {{topt|No thanks.}}\n*** {{tact|end}}\n====After completing The World Wakes====\n* {{tselect|Teleport to Guthix's Shrine?}}\n** {{topt|Yes, teleport ([1-3] remaining)}}\n*** {{qact|The player is teleported to [[Guthixian ruins|Guthix's Shrine]].}}\n** {{topt|No thanks.}}\n*** {{tact|end}}\n===With no charges remaining===\n* {{RSFont|You have used up all your teleports with this item for today. They will automatically recharge tomorrow.}}\n\n==Receive items==\n===Before having claimed on a given day===\n====Before the Memorial to Guthix tutorial and with more than 27 chronicles====\n* {{RSFont|You have too many chronicles to do this. Hand some in and try again.}}\n====Otherwise====\n* {{tact|receives=1 or 3 [[chronicle fragment]]s}}\n* {{RSFont|Your items have been placed in your inventory.}}\n===After having claimed on a given day===\n* {{RSFont|You have already been granted as many items as you can for today.}}"
+    }
+  }
+}

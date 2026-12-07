@@ -1,0 +1,342 @@
+{{Dialogue|tutorial}}
+{{Transcript NPC|Doc}}
+
+==Introduction==
+* '''Doc:''' Hello there, young [fella/lass].<br>Name's Doc. I'm apprentice to Drorkar, a master smith and crafter.
+* '''Doc:''' I've learned a lot from my master, but he's of the old guard - tradition, refinement...nothing more.
+* '''Doc:''' My head's full of ideas that'll give those stuffy longbeards a kick up the mineshaft...but there's one thing I don't have.
+* '''Player:''' What are you missing?
+* '''Doc:''' Power, [laddie/lassie].<br>We need a new source of fuel - something the world's never seen before - if we're to take a leap into a new era of technology.
+* '''Player:''' What if we could harness divine energy as a power source?
+* '''Doc:''' What's divine energy?
+* '''Player:''' It's the remnants of Guthix's godly power.<br>I sucked it out of wisps and dumped it in the ground. A lot.
+* '''Player:''' Trust me. It's powerful stuff. If we could discover a device to store and channel divine energy...<br>It'd give you all the juice you could ever need.
+* '''Doc:''' Using the goo from a dead god as a power source, eh? That's crazy...but it just might work.<br>Here, use my workbench.
+* {{Tact|(The following is seen in the tutorial interface titled "INVENTION: DISCOVERY, pointing at the Inventor's workbench:)}}
+** {{Tbox|pic=|{{RSFont|Discover new inventions at an inventor's workbench.}}}}
+** {{Tbox|pic=|{{RSFont|Experiment to optimise the amount of experience you will gain when discovering an invention.}}}}
+
+==Research==
+''Building the charge pack prototype messages:''
+* [You narrowly avoid the parts that fly off your prototype.]
+* [The prototype doesn't seem to do anything at all.]
+* [Your prototype flies off the workbench and smashes on the floor.]
+* [Something didn't work correctly in your prototype.]
+* [Your prototype exploded!]
+
+''When the player finds the correct combination of parts:''
+* [Success! Looks like you're on the right track.]
+
+''After researching the Charge pack:''
+* {{RSFont|You earned 200 Invention XP, and discovered a new invention: Charge pack}}
+* '''Player:''' I did it! I discovered a blueprint for the charge pack. Now I can manufacture this device.
+* '''Doc:''' Not yet laddie. You'll need some raw components to try and create a charge pack.
+* '''Player:''' How do I obtain those? Smithing? Crafting? Divination?
+* '''Doc:''' By dissassembly{{sic}}! I like to take things apart to figure out how they work, then stash the materials for later use. Here, take my tools and a material pouch.
+
+==Disassembly==
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: TOOLBELT", pointing at the toolbelt icon:)}}
+** {{Tbox|pic=inventor's tools.png|{{RSFont|You've added the Inventor's tools to your tool belt.|colour=#00FF00}}<br>{{RSFont|You can now disassemble items into materials.}}}}
+*** {{Topt|Continue}}
+* '''Player:''' To manufacture my inventions, I'll need materials. I can get those by disassembling items.
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: DISASSEMBLY", pointing at the Parts bin:)}}
+** {{RSFont|To get you started, grab some bits and pieces from Doc's parts bin to disassemble.}}
+
+===Searching the parts bin before getting to this step===
+* '''Doc:''' Please don't touch my junk without permission.
+
+===Searching the parts bin===
+* {{Tcond|Without one free backpack space:}}
+** {{Tbox|pic=doc's rotten timber detail.png|You find something, but need a free space in your backpack to pick it up.}}
+* {{Tcond|With one free backpack space:}}
+** {{tact|receives=[[Doc's rotten timber]]}}
+** {{Tbox|pic=doc's rotten timber detail.png|You found something to disassemble.}}
+* {{Tcond|Without one free backpack space:}}
+** {{Tbox|pic=doc's old clothes detail.png|You find something else, but need a free space in your backpack to pick it up.}}
+* {{Tcond|With one free backpack space:}}
+** {{tact|receives=[[Doc's old clothes]]}}
+** {{Tbox|pic=doc's old clothes detail.png|You found something else to disassemble.}}
+* {{Qact|The player's Magic abilities interface opens to the Skilling abilities tab.}}
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: DISASSEMBLY & ANALYSIS", pointing at the Disassemble ability:)}}
+* {{RSFont|To disassemble an item, activate the Disassemble ability in your spellbook's skilling tab, and click the item you want to disassemble.}}
+* {{RSFont|Or you can drag an item onto the lightbulb at the bottom of your Backpack.}}
+* {{RSFont|To analysis an item, activate the Analyse ability in your spellbook's Skilling tab, and click the item you want to analyse.<br><br>Analysing items will help you predict what materials you will get if you disassemble the item.}}
+* {{Qact|An arrow points to the Invention Materials icon in the player's inventory interface.}}
+
+===If the player attempts to destroy Doc's rotten timber or Doc's old clothes===
+* {{RSFont|color=red|shadow=no|You cannot destroy this item until you complete the Invention tutorial.}}
+
+===Talking to Doc, discover or manufacture inventor's workbench===
+* '''Doc:''' Good. You've got something to disassemble.
+* {{Qact|The player's Magic abilities interface opens to the Skilling abilities tab.}}
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: DISASSEMBLY & ANALYSIS", pointing at the Disassemble ability:)}}
+* {{RSFont|To disassemble an item, activate the Disassemble ability in your spellbook's skilling tab, and click the item you want to disassemble.}}
+* {{RSFont|Or you can drag an item onto the lightbulb at the bottom of your Backpack.}}
+* {{RSFont|To analysis an item, activate the Analyse ability in your spellbook's Skilling tab, and click the item you want to analyse.<br><br>Analysing items will help you predict what materials you will get if you disassemble the item.}}
+
+===After disassembling one of Doc's items===
+* {{RSFont|Disassembled Doc's junk: 1/2}}
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: MATERIAL POUCH", pointing at the Disassemble ability:)}}
+** {{RSFont|color=#00FF00|You've added the materials to your tool belt.}}<br>{{RSFont|To view the materials you've collected, click the lightbulb at the bottom of your backpack, or open the bag of materials on your Tool Belt.}}
+*** {{Topt|Continue}}
+**** {{Tact|end}}
+
+===Talking to Doc, discover or manufacture inventor's workbench===
+* '''Doc:''' You've disassembled one of the items I gave you. Try disassembling the other one.
+* '''Doc:''' Good. You've got something to disassemble.
+* {{Qact|The player's Magic abilities interface opens to the Skilling abilities tab.}}
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: DISASSEMBLY & ANALYSIS", pointing at the Disassemble ability:)}}
+* {{RSFont|To disassemble an item, activate the Disassemble ability in your spellbook's skilling tab, and click the item you want to disassemble.}}
+* {{RSFont|Or you can drag an item onto the lightbulb at the bottom of your Backpack.}}
+* {{RSFont|To analysis an item, activate the Analyse ability in your spellbook's Skilling tab, and click the item you want to analyse.<br><br>Analysing items will help you predict what materials you will get if you disassemble the item.}}
+
+===After disassembling Doc's other item===
+* {{RSFont|Disassembled Doc's junk: 1/2}}
+
+===Searching the parts bin again===
+* '''Doc:''' Now, now. Don't be greedy.<br>If you need more materials, you'll have to disassemble your own items.
+
+==Manufacture==
+===Talking to Doc===
+* '''Doc:''' Use the right half of the workbench to manufacture a charge pack.
+* [After you have discovered the blueprint for a device, you can manufacture the device at an inventor's workbench.]
+
+===After manufacturing the charge pack===
+* [{{RSFont|color=#00ff00|You invented the charge pack!}} Add the charge pack to your tool belt.]
+
+===After adding the charge pack to the tool belt===
+* {{RSFont|You add the charge pack to your tool belt.}}
+* '''Doc:''' You've done it. You've invented a charge pack! Equipment that requires charges to power them will drain energy from this central resource on your tool belt.
+* '''Doc:''' Imagine what your discovery could lead to...<br>What if you could use the power from this divine energy to augment your equipment? Even upgrade and diversify your weapons and armour...
+* [Congratulations! You just advanced an Invention level. Your Invention level is now 2. When you gain a level in Invention, you'll be able to discover new blueprints and create more devices!]
+* '''Player:''' You've inspired me.<br>I've got an idea for a device that'll augment my equipment - and improve it as I use it!
+* '''Doc:''' That's the spirit.<br>Discover all the blueprints you can at the inventor's workbench!
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: DISCOVERY", pointing at the Discover inventor's workbench:)}}
+** {{Tbox|pic=|{{RSFont|Discover new inventions at an inventor's workbench.}}}}
+** {{Tbox|pic=|{{RSFont|Experiment to optimise the amount of experience you will gain when discovering an invention.}}}}
+
+==Augmentation==
+===Talking to Doc===
+* '''Doc:''' I got a bit lost in the excitement, but I think you were going to discover augmented equipment at the inventor's workbench.
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: DISCOVERY", pointing at the Discover inventor's workbench:)}}
+** {{Tbox|pic=|{{RSFont|Discover new inventions at an inventor's workbench.}}}}
+** {{Tbox|pic=|{{RSFont|Experiment to optimise the amount of experience you will gain when discovering an invention.}}}}
+
+
+''When the player successfully invents the augmentor:''
+* {{RSFont|You earned 250 Invention XP, and discovered a new invention: Augmentor}}
+* [You earned 250 Invention XP, and discovered a new invention: Augmentor<br /><br />You can manufacture an augmentor on an inventor's workbench, and then use the augmentor on high-level weapons to augment them. With further research you will be able to augment armour.]
+
+''Upon closing the window:''
+* '''Player:''' ...And that's how you make an augmentor!<br>It needs to be imbued with divine energy during the manufacturing process.
+* '''Doc:''' Divine energy, eh? My master got some of that in trade, but we've not been able to do a thing with it. Here, maybe it'll help you manufacture your first augmentor.
+* {{Tcond|Without one free backpack space:}}
+** {{Tbox|pic=pale energy detail.png|You need more space in your backpack before Doc can give you divine energy.}}
+* {{Tcond|With one free backpack space:}}
+** {{Tact|receives=2000 [[pale energy]]}}
+** {{Tbox|pic=pale energy detail.png|Doc gives you enough divine energy to manufacture an augmentor.}}
+** '''Doc:''' An elegant design, that's for sure. When you've manufactured an augmentor, may I...take a look?
+** '''Doc:''' You can disassemble some more parts from my parts bin for materials.
+** {{Tact|(The following is shown in a tutorial interface titled "INVENTION: DISASSEMBLY", pointing at the Parts bin:)}}
+*** {{RSFont|Collect some more junk from Doc's parts bin to disassemble.}}
+
+===Talking to Doc===
+* '''Doc:''' An elegant design, that's for sure. When you've manufactured an augmentor, may I...take a look?
+* {{Tcond|Without pale energy:}}
+** '''Player:''' I seem to have lost the divine energy you gave me to manufacture the augmentor.<br>Can I have some more?
+** '''Doc:''' Sorry, I gave you all I have. You'll have to supply your own.
+** {{Tact|continue}}
+* '''Doc:''' You can disassemble some more parts from my parts bin for materials.
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: DISASSEMBLY", pointing at the Parts bin:)}}
+** {{RSFont|Collect some more junk from Doc's parts bin to disassemble.}}
+
+===Search parts bin===
+* {{Tcond|Without one free backpack space:}}
+** {{Tbox|pic=doc's broken dagger detail.png|You find something, but need a free space in your backpack to pick it up.}}
+* {{Tcond|With one free backpack space:}}
+** {{Tact|receives=[[Doc's broken dagger]]}}
+** {{Tbox|pic=doc's broken dagger detail.png|You found something new to disassemble.}}
+** {{Tact|continue}}
+* {{Tcond|Without one free backpack space:}}
+** {{Tbox|pic=doc's cracked orb detail.png|You find something else, but need a free space in your backpack to pick it up.}}
+* {{Tcond|With one free backpack space:}}
+** {{Tact|receives=[[Doc's cracked orb]]}}
+** {{Tbox|pic=doc's cracked orb detail.png|You found something else to disassemble.}}
+** {{Tact|continue}}
+* {{Tcond|Without one free backpack space:}}
+** {{Tbox|pic=doc's broken longbow detail.png|You find something else, but need a free space in your backpack to pick it up.}}
+* {{Tcond|With one free backpack space:}}
+** {{Tact|receives=[[Doc's broken longbow]]}}
+** {{Tbox|pic=doc's broken longbow detail.png|You found one last thing to disassemble.}}
+
+===Talking to Doc===
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: DEVICES", pointing at the Manufacture inventor's workbench:)}}
+** {{RSFont|After you have discovered the blueprint for a device, you can manufacture the device at an inventor's workbench.}}
+* '''Doc:''' An elegant design, that's for sure. When you've manufactured an augmentor, may I...take a look?
+* '''Doc:''' I see you've already looted my parts bin again. That's all the parts I can spare. You'll have to disassemble your own items from here.
+
+===Disassembling Doc's parts===
+* {{RSFont|Disassembled Doc's junk: [number]/3}}
+
+===Manufacture inventor's workbench===
+====Without one free backpack space====
+* You need to have at least one free inventory space before you can manufacture anything.
+
+====Talking to Doc without the augmentor====
+* {{Tbox|pic=augmentor detail.png|You need the augmentor you manufactured to continue.}}
+
+====After manufacturing the augmentor====
+* {{Tact|receives=[[augmentor]]}}
+* {{Tbox|pic=augmentor detail.png|You show Doc the augmentor you invented.}}
+* '''Player:''' Behold! My latest invention. The augmentor. How about we test it out by augmenting a weapon?
+* '''Doc:''' Great idea, boss, but let's not waste one of your valuable weapons on an early test, eh?<br>Here's something I have to hand.
+* {{Tcond|Without one free backpack space:}}
+** {{Tbox|pic=purple flowers detail.png|You need to free one space in your backpack before Doc can give you a bunch of flowers.}}
+* {{Tcond|With one free backpack space:}}
+** {{Tact|receives=[[purple flowers]]}}
+** {{Tbox|pic=purple flowers detail.png|Doc gives you a bunch of purple flowers.}}
+** '''Doc:''' Don't look at me like that. It's a weapon, ain't it?<br>Technically.<br>If we can augment flowers, we can augment anything. Try attaching your new augmentor to the flowers.
+** {{Tact|(The following is shown in a tutorial interface titled "INVENTION: AUGMENTATION", pointing at the highlighted Augmentor and Purple flowers:)}}
+*** {{RSFont|Use an augmentor on equipment|color=#02F292|shadow=no}} to augment it.<br><br>Augmented equipment is untradeable and draws power from your charge pack when in use.]
+
+===Trying to wield the flowers===
+* {{RSFont|You cannot equip this item at the current stage of the Invention tutorial.|colour=#EB2F2F}}
+* {{Tact|pop-up}}
+** {{Pop-up|You cannot equip this item at the current stage of the Invention tutorial.|warning=yes}}
+
+===Use augmentor===
+====Armour or weapon====
+* {{RSFont|You must progress to the augmentation stage of the Invention tutorial before you can augment equipment.|colour=#EB2F2F}}
+* {{Tact|pop-up}}
+** {{Pop-up|You must progress to the augmentation stage of the Invention tutorial before you can augment equipment.|warning=yes}}
+
+====Unaugmentable item====
+* {{RSFont|You can't seem to work out how to augment that item.|colour=#EB2F2F}}
+* {{Tact|pop-up}}
+** {{Pop-up|You can't seem to work out how to augment that item.|warning=yes}}
+
+====Purple flowers====
+* [This will convert Purple flowers into an augmented version which requires divine charges to use. It will also become untradeable. This process cannot be undone without using an augmentation dissolver. Do you wish to continue?]
+** {{Topt|Cancel}}
+*** {{Tact|end}}
+** {{Topt|OK}}
+*** {{Tact|removes=[[augmentor]] and [[purple flowers]]}} {{Tact|receives=[[augmented flowers]]}}
+*** {{RSFont|You attach the augmentor, upgrading the item to an augmented version: Augmented flowers}}
+*** {{Tact|continue}}
+* '''Player:''' Look! I've attached the augmentor to the flowers. Now these flowers will become ever more lethal as I beat people to death with them.
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: ITEM LEVELLING", pointing at the highlighted Augmented flowers:)}}
+** {{Tbox|pic=augmented flowers detail.png|Augmented equipment levels up as you use it.<br><br>For example, augmented weapons and armour you've equipped will gain experience when you defeat enemies.<br><br>{{RSFont|Right-click|colour=#02F292|shadow=no}} and choose {{RSFont|Check|colour=#02F292|shadow=no}} to determine its current level and statistics.}}
+
+===Attempting to disassemble the flowers===
+* {{RSFont|color=red|Until you complete the Invention tutorial, you can only disassemble items provided by Doc.}}
+
+===Checking flowers===
+* ''(Opens Check Invention interface)''
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: ITEM LEVELLING", pointing at the gizmo section:)}}
+** {{RSFont|Your augmented equipment has a space to add a gizmo. (Items wielded with both hands have two gizmo slots.)<br><br>Gizmos let you add new qualities to your equipment, called perks.}}
+*** {{Topt|Continue}}
+**** {{Tact|end}}
+* {{Qact|The player reaches level 3 Invention.}}
+
+==Gizmo Shell==
+* '''Player:''' I have a new idea! My augmented equipment has space to install upgrades.<br>What we need is a gizmo shell, to which I can add perks for my equipment.
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: DISCOVERY", pointing at the Discover inventor's workbench:)}}
+** {{Tbox|pic=|{{RSFont|Discover new inventions at an inventor's workbench.}}}}
+** {{Tbox|pic=|{{RSFont|Experiment to optimise the amount of experience you will gain when discovering an invention.}}}}
+
+===After inventing the gizmo shell===
+* {{RSFont|You earned 400 Invention XP, and discovered a new invention: Gizmo}}
+* [You earned 400 Invention XP, and discovered a new invention: Gizmo. You can manufacture a weapon or armour gizmo using an inventor's workbench.]
+
+===Upon closing the window===
+* '''Player:''' I've discovered the gizmo shell!
+* '''Doc:''' You're a genius!<br>Please show me your gizmo shell after you manufacture it at the inventor's workbench.
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: DEVICES", pointing at the Manufacture inventor's workbench:)}}
+** {{RSFont|After you have discovered the blueprint for a device, you can manufacture the device at an inventor's workbench.}}
+
+===Talking to DOc without the gizmo shell===
+* '''Doc:''' You've got a gizmo shell to show me, but it's not in your backpack. Maybe it's in your bank.
+
+===After manufacturing the gizmo shell===
+* {{Tact|receives=[[weapon gizmo shell]]}}
+* {{Tbox|pic=weapon gizmo shell detail.png|You show Doc the gizmo shell you invented.}}
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: GIZMOS", pointing at the highlighted weapon gizmo shell:)}}
+** {{Tbox|pic=weapon gizmo shell detail.png|Not only can you level your augmented equipment, you can also add perks to it.<br><br>A gizmo shell is an empty container with space for up to 2 perks.}}
+*** {{Topt|Continue}}
+**** {{Tbox|pic=weapon gizmo shell detail.png|To choose the perks for a gizmo, {{RSFont|add materials|colour=#02F292|shadow=no}} to a gizmo shell.}}
+
+===After configuring the gizmo===
+* {{qact|The player reaches level 4 Invention.}}
+* {{Tact|(The following is shown in a tutorial interface titled "INVENTION: GIZMOS":)}}
+** {{Tbox|pic=weapon gizmo shell detail.png|{{RSFont|Use a gizmo on augmented equipment|colour=#02F292|shadow=no}} to install the perk(s) you selected.<br><br>You may skip this step if you wish to keep your weapon gizmo.}}
+*** {{Topt|Continue}}
+* '''Player:''' Now that I understand the fundamentals of Invention, I'll find the wider world to be an inspiring place.
+* '''Player:''' Useful materials can come from many sources, and inspiration could strike whenever I improve my skills.
+* {{Tcond|Without one free backpack space:}}
+** {{Tbox|pic=|You need to make more space in your backpack before Doc can give you his parting gift.}}
+* {{Tcond|With one free backpack space:}}
+** {{Tact|receives=3 [[doc's spare parts]]}}
+** {{Qact|Congratulations! Invention tutorial complete.}}
+
+==Machine tutorial==
+''(The following dialogue requires level 60 Invention.)''
+===Talking to Doc===
+* '''Doc:''' I've opened up the back room of the guild! We've got some machine parts in there now. Would you like a quick run-down of machines? (Highly recommended)
+* {{Tact|continue|start-machine-tutorial}}
+
+===Attempting to build at a machine hotspot or the incomplete generator before starting or skipping the machine tutorial===
+* '''Doc:''' Ahh, I see you've discovered a machine hotspot! Would you like a quick run-down of machines?
+* {{Anchor|start-machine-tutorial}}{{Tselect|Partake in the machine tutorial?}}
+** {{Topt|Yes (Recommended)}}
+*** If you'd like to skip the tutorial at any point, just speak to Doc{{Sic}}
+*** '''Doc:''' I've managed to set up the back room to cater for your machine needs! Machines are incredible devices that'll do your bidding even while you aren't present in Gielinor!
+*** Machines process items once every hour including when you're offline. The amount they process per hour is determined by the tier of the machine, higher tiers have a higher throughput.
+*** '''Doc:''' So you'll see lots of sections around the room with sheets over them! I've called them hotspots and you'll be able to build your machines on them once you've discovered them with a blueprint.
+*** '''Doc:''' However you'll need to set up a power supply to these machines, try building a generator in the middle of the north wall.
+** {{Topt|No (Skip)}}
+*** {{Tact|(Continues with normal dialogue.)}}
+
+===Attempting to build at a machine hotspot after starting the machine tutorial===
+* '''Doc:''' You should try and build a generator before touching those. You'll have to discover it with a blueprint and have the correct components too!
+
+===Talking to Doc after starting the machine tutorial===
+* '''Doc:''' Go off and build a generator before building any other machines. You'll have to discover it with a blueprint and have the correct components too!
+
+===Checking the tutorials with Doc after starting the machine tutorial===
+* {{Tselect|Would you like to skip the machine tutorial?}}
+** {{Topt|Yes}}
+*** {{Tact|(Tutorials interface opens.)}}
+** {{Topt|No}}
+*** {{Tact|(Tutorials interface opens.)}}
+
+===Building a simple generator===
+* '''Doc:''' Ah that generator looks fantastic! Can you feel the energy it's emitting?
+* '''Doc:''' Now you've built the generator you'll want a machine to start using that lovely power up!
+* '''Doc:''' Pick one of the other hotspots and get building that machine! Ensure you've discovered a machine blueprint too!
+
+===Interacting with the simple generator or talking to Doc===
+* '''Doc:''' Now you've built a generator you'll want to build a machine to start using that lovely power up!
+* '''Doc:''' Lower tier machines require less power than higher tier ones, so you'll want a mix of low and high tiers. We don't want to be overloading the generator.
+* '''Doc:''' Pick one of the other hotspots and get building that machine!
+
+===Building a machine===
+* '''Doc:''' Woah, look at that beauty! Now to get it started we'll just need to...
+* '''Doc:''' Darn! No machine charge, Player! We've forgotten the machine charge!
+* '''Doc:''' Pour some of that divine charge into your generator, it'll convert it to machine charge!
+
+===Interacting with the simple generator (aside from "Add charges"), a machine hotspot, or a machine or talking to Doc after building a machine===
+* '''Doc:''' Pour some of that divine charge into your generator, it'll convert it to machine charge!
+
+===Adding charge to the simple generator===
+* {{RSFont|You add [X] machine charge to the generator. You now have [X] machine charge stored.|colour=#00FF00}}
+* {{Tact|(Repeated in a pop-up:)}}
+** {{RSFont|You add [X] machine charge to the generator. You now have [X] machine charge stored.|colour=#00FF00|shadow=no}}
+* '''Doc:''' Ahh, can you hear the hum! I think the generator is working!
+* '''Doc:''' One more quick thing, some machines require secondaries to function. For example, a machine might require nature and fire runes. Another might only require vials of water.
+* '''Doc:''' These should be obvious on the machines though, if you click 'Manage' on one of your machines, I'll give you a run down of that control panel too.
+
+===Interacting with the simple generator or a machine (aside from "Manage") or talking to Doc after adding charge to the simple generator===
+* '''Doc:''' Why don't you click 'Manage' on your machine to access a quick run-down of that control panel? After that you'll be all set for machines!
+
+===Managing a machine===
+* {{Tact|(Machine interface is shown with overlays explaining each component.)}}

@@ -1,0 +1,95 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 1 of 75 rows are blocked.
+#
+# 75 source rows -> 75 placed rows over 41 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS3 morytania (29 Sep 2026): Veliaf Hurtz 1569 (the Burgh de Rott hideout version) removed from the sundial
+# north of the lodestone: the wiki puts him there only after The Lord of Vampyrium; pin 22543 is hidden at varbit 0.
+# NPCSPAWNS canifis-portphasmatys (29 Sep 2026): Stranger 1576 removed - it stood on the same tile as
+# Vanstrom Klause 1577. Both are forms of one wiki NPC (morph 2020, varbit 13384: 0 -> 1577, 1 -> 1576);
+# the default (unstarted In Search of the Myreque) world shows Vanstrom Klause (wiki: Stranger page).
+#
+8465	3511	3509	0	0	Achtryn	canifis
+6036	3499	3474	1	5	Alexis	canifis
+1036	3514	3479	0	0	Banker	canifis
+1036	3514	3481	0	0	Banker	canifis
+1039	3499	3506	0	0	Barker	canifis
+6026	3489	3490	0	5	Boris	canifis
+16678	3526	3510	0	0	Copernicus Glyph	canifis
+6031	3511	3482	0	5	Eduard	canifis
+1040	3475	3497	0	0	Fidelio	canifis
+6038	3490	3472	1	5	Galina	canifis
+6033	3483	3478	0	5	Georgy	canifis
+1218	3483	3533	0	5	Ghoul	canifis
+22531	3484	3530	0	5	Ghoul	canifis
+1218	3484	3537	0	5	Ghoul	canifis
+22531	3484	3542	0	5	Ghoul	canifis
+1218	3484	3545	0	5	Ghoul	canifis
+1218	3485	3528	0	5	Ghoul	canifis
+1218	3486	3540	0	5	Ghoul	canifis
+22531	3487	3548	0	5	Ghoul	canifis
+1218	3488	3531	0	5	Ghoul	canifis
+1218	3489	3535	0	5	Ghoul	canifis
+1218	3490	3529	0	5	Ghoul	canifis
+22531	3490	3540	0	5	Ghoul	canifis
+1218	3490	3549	0	5	Ghoul	canifis
+1218	3492	3533	0	5	Ghoul	canifis
+22531	3494	3528	0	5	Ghoul	canifis
+1218	3494	3540	0	5	Ghoul	canifis
+22531	3494	3548	0	5	Ghoul	canifis
+1218	3495	3537	0	5	Ghoul	canifis
+1218	3496	3535	0	5	Ghoul	canifis
+22531	3496	3542	0	5	Ghoul	canifis
+1218	3496	3546	0	5	Ghoul	canifis
+1218	3497	3530	0	5	Ghoul	canifis
+22531	3497	3533	0	5	Ghoul	canifis
+22531	3500	3527	0	5	Ghoul	canifis
+5117	3537	3451	0	0	Green salamander	canifis
+6027	3490	3474	0	5	Imre	canifis
+6035	3485	3489	0	5	Irina	canifis
+21130	3506	3508	0	5	Jeroen	canifis
+6029	3474	3474	0	5	Joseph	canifis
+6040	3498	3472	1	5	Ksenia	canifis
+1219	3537	3496	0	5	Leech	canifis
+6032	3502	3487	0	5	Lev	canifis
+22541	3488	3476	0	0	Lex	canifis
+6045	3479	3498	1	5	Liliya	canifis
+18163	3462	3537	0	0	Lustrous wisp	canifis
+18163	3471	3527	0	0	Lustrous wisp	canifis
+18163	3458	3544	0	0	Lustrous wisp	canifis
+18163	3460	3529	0	0	Lustrous wisp	canifis
+18163	3470	3525	0	0	Lustrous wisp	canifis
+18163	3474	3532	0	0	Lustrous wisp	canifis
+18163	3464	3530	0	0	Lustrous wisp	canifis
+18163	3471	3533	0	0	Lustrous wisp	canifis
+18163	3470	3532	0	0	Lustrous wisp	canifis
+18163	3469	3532	0	0	Lustrous wisp	canifis
+18163	3468	3530	0	0	Lustrous wisp	canifis
+18163	3465	3536	0	0	Lustrous wisp	canifis
+1920	3497	3478	0	0	Malak	canifis
+8464	3512	3509	0	0	Mazchna	canifis
+6037	3497	3475	0	5	Milla	canifis
+6042	3479	3498	0	5	Nikita	canifis
+6030	3496	3476	0	5	Nikolai	canifis
+1042	3493	3471	0	0	Roavar	canifis
+1038	3507	3496	0	0	Rufus	canifis
+1041	3490	3503	0	0	Sbott	canifis
+6039	3483	3495	0	5	Sofiya	canifis
+6034	3501	3493	0	5	Svetlana	canifis
+4246	3480	3484	0	0	Taxidermist	canifis
+1577	3503	3477	0	0	Vanstrom Klause	canifis
+6043	3490	3473	0	5	Vera	canifis
+6041	3479	3492	0	5	Yadviga	canifis
+6028	3497	3497	0	5	Yuri	canifis
+6044	3505	3491	0	5	Zoja	canifis

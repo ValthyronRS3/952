@@ -1,0 +1,74 @@
+0000 0030 getvarbit    14197760
+0001 0511 push         (0, 0)
+0002 0647 branch_eq    1
+0003 0713 branch       34
+0004 035e iload        0
+0005 051a switch       0
+0006 0713 branch       24
+0007 0030 getvarbit    14198272
+0008 0495 return       0
+0009 0713 branch       27
+0010 0030 getvarbit    14198528
+0011 0495 return       0
+0012 0713 branch       24
+0013 0030 getvarbit    14198528
+0014 0495 return       0
+0015 0713 branch       21
+0016 0030 getvarbit    14198784
+0017 0495 return       0
+0018 0713 branch       18
+0019 0030 getvarbit    14199040
+0020 0495 return       0
+0021 0713 branch       15
+0022 0030 getvarbit    14199296
+0023 0495 return       0
+0024 0713 branch       12
+0025 0030 getvarbit    14199552
+0026 0495 return       0
+0027 0713 branch       9
+0028 0030 getvarbit    14199552
+0029 0495 return       0
+0030 0713 branch       6
+0031 0511 push         (2, 'Invalid highlight ID received when getting highlight colour: ')
+0032 035e iload        0
+0033 0511 push         (0, 10)
+0034 02b5              0
+0035 0267              2
+0036 0895 gosub        12478
+0037 0713 branch       33
+0038 035e iload        0
+0039 051a switch       1
+0040 0713 branch       24
+0041 0030 getvarbit    14207488
+0042 0495 return       0
+0043 0713 branch       27
+0044 0030 getvarbit    14207744
+0045 0495 return       0
+0046 0713 branch       24
+0047 0030 getvarbit    14207744
+0048 0495 return       0
+0049 0713 branch       21
+0050 0030 getvarbit    14208000
+0051 0495 return       0
+0052 0713 branch       18
+0053 0030 getvarbit    14208256
+0054 0495 return       0
+0055 0713 branch       15
+0056 0030 getvarbit    14208512
+0057 0495 return       0
+0058 0713 branch       12
+0059 0030 getvarbit    14208768
+0060 0495 return       0
+0061 0713 branch       9
+0062 0030 getvarbit    14208768
+0063 0495 return       0
+0064 0713 branch       6
+0065 0511 push         (2, 'Invalid highlight ID received when getting highlight colour: ')
+0066 035e iload        0
+0067 0511 push         (0, 10)
+0068 02b5              0
+0069 0267              2
+0070 0895 gosub        12478
+0071 0511 push         (0, 0)
+0072 0495 return       0
+SWITCHES [{0: 1, 1: 4, 2: 7, 3: 10, 4: 13, 5: 16, 6: 19, 7: 22}, {0: 1, 1: 4, 2: 7, 3: 10, 4: 13, 5: 16, 6: 19, 7: 22}]

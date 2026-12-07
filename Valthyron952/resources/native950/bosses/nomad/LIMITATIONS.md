@@ -1,0 +1,20 @@
+# Nomad's Requiem final encounter limits
+
+Authority: current [Nomad](https://runescape.wiki/w/Nomad?oldid=37122169), [Strategies](https://runescape.wiki/w/Nomad/Strategies?oldid=37033543), [Nomad's Requiem](https://runescape.wiki/w/Nomad%27s_Requiem?oldid=37168583). The first two revision IDs were rechecked through public API on26 September2026. Main infobox wins over older strategy prose:45,000LP,1694 accuracy/armour,1378 maximum ordinary hits (decimal1378.1 rounded down); deflect vulnerability follows current mainpage, despite older strategy immunity language.
+
+## Scope and entry
+
+This module implements the final Requiem fight, including safe death, from an explicit native Zimberfizz conversation at1888,3178. It copies the real throne room (418,730,5x5chunks), preserves actual pillars/arcane doorway/throne, and uses real Talk-to actor8531 followed by8528. Zimberfizz's direct final-scene entry is a disclosed shortcut. The preceding temple power-cable puzzles, Decaying Avatar fight, introductory cinematics and full quest completion/rewards remain unimplemented. The current map's visible tent variants belong to later Nomad quests; this module does not change their quest varbits to fabricate a Requiem entrance. Published Construction60/Hunter65/Magic75/Mining66/Prayer70 requirements and any implemented prerequisite quests are checked.
+
+Victory persists separately in boss-state slot0 and cannot be farmed in the quest scene. It grants no fabricated Beasts record, Soul Wars cape/zeal or full-quest XP. Dominion replay and Nomad's Elegy/Memory of Nomad are separate encounters and are not represented by the Requiem profile.
+
+## Mechanics and numerical limits
+
+- Six ordinary attacks between specials, initial5ticks, vortex deployment8ticks, Soul Blast charge17ticks, Disintegrate charge23ticks, Face-me grace10ticks and clone first attacks6/7ticks are inferred from the paired910 ordering/timing and Wiki qualitative windows. They are approximations, not asserted retail measurements. The clone100tick timeout and vortex100tick lifetime implement Wiki's approximately one minute.
+- The twelve-vortex pattern and south gap follow the paired910 geometry. Placement omits blocked/out-of-arena tiles. Vortices trigger on both native running steps, deal4000LP and disappear individually. They expire without remote damage; current Wiki does not publish explosion adjacency rules. Mobility is disabled while active; no unsupported movement ability is fabricated.
+- Soul Blast is7500 hard typeless and tests actual copied pillar projectile collision. Mirror Image makes three equally current-health copies; a real combat hit against a copy removes that copy, a hit against Nomad removes all. Clone and real actor attack timing differs by one tick.
+- Disintegrate clears active defensives (including Anticipation), holds walking while permitting food/basic attacks, locks all abilities for30ticks repeatedly while charging, and prevents escape. The existing server stores health in units of10LP, so the exact Wiki maxLP-minus1 result cannot survive its rounding safely. This attack leaves the smallest representable health,10LP, on a full-health player; it remains lethal when below that required health. No claim of exact1LP precision is made.
+- At the first25% threshold Nomad returns to50%; after the next25% crossing he uses two-tick melee. A would-be first lethal triggers the same one-time heal. Berserk maximum uses the current main infobox1378 instead of older strategy2000+ prose.
+- Retained animation roles12693-12701/12720/12722 are matched to current BAS1685/1686 and paired910 roles and SHA-pinned. There is no verified actualclient visual run, voice packet, camera sequence or cinematics.
+
+Further acceptance worth extending: prolonged Mirror Image hiding/timeout, Face-me full reset and re-engagement, natural complete repeated special cycles, simultaneous player-and-boss death, native run-through two-tile mine crossing and login/serialization of quest-scene victory. This module's current acceptance does not claim those paths were proven.

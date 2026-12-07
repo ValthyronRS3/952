@@ -1,0 +1,46 @@
+0000 0511 push         (2, '00 : 00 : 00')
+0001 0717 sstore       0
+0002 01ca getvar       35276544
+0003 01ca getvar       35433216
+0004 001d add          0
+0005 0592 istore       0
+0006 01ca getvar       35276800
+0007 01ca getvar       35433472
+0008 001d add          0
+0009 0592 istore       1
+0010 035e iload        1
+0011 0511 push         (0, 59)
+0012 00ab              1
+0013 0713 branch       8
+0014 035e iload        0
+0015 0511 push         (0, 1)
+0016 001d add          0
+0017 0592 istore       0
+0018 035e iload        1
+0019 0511 push         (0, 60)
+0020 0730              0
+0021 0592 istore       1
+0022 035e iload        0
+0023 0511 push         (0, 1)
+0024 001d add          0
+0025 0511 push         (0, 0)
+0026 00ab              1
+0027 0713 branch       13
+0028 0511 push         (2, '<col=CDE1FF>')
+0029 035e iload        0
+0030 0511 push         (0, 60)
+0031 0585 divide       0
+0032 035e iload        0
+0033 0511 push         (0, 60)
+0034 00c2              0
+0035 035e iload        1
+0036 0511 push         (0, 1)
+0037 0511 push         (0, 1)
+0038 0895 gosub        5729
+0039 0267              2
+0040 0495 return       0
+0041 025a sload        0
+0042 0495 return       0
+0043 0511 push         (2, '')
+0044 0495 return       0
+SWITCHES []

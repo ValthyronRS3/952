@@ -1,0 +1,52 @@
+# world-3-8: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 1536..2047, y 4096..4607.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 26 rows over 16 distinct ids and 7 regions; 3 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 1550..2038, y 4254..4578.
+# Wiki pages this block draws from, most pins first:
+#   [[Butterfly]] x14; [[Queen of Snow]] x2; [[Cait]] x1; [[Cloud spirit]] x1; [[Dwarf (Corridor of Light)]] x1
+#   [[Guard no. 21]] x1; [[Guard no. 72]] x1; [[Jack Frost]] x1; [[River spirit]] x1; [[Sir Pelleas]] x1
+157	1596	4521	0	0	Butterfly	world-3-8
+156	1596	4529	0	0	Butterfly	world-3-8
+157	1597	4525	0	0	Butterfly	world-3-8
+156	1601	4524	0	0	Butterfly	world-3-8
+155	1601	4531	0	0	Butterfly	world-3-8
+157	1603	4529	0	0	Butterfly	world-3-8
+156	1615	4525	0	0	Butterfly	world-3-8
+155	1619	4507	0	0	Butterfly	world-3-8
+155	1620	4532	0	0	Butterfly	world-3-8
+157	1622	4516	0	0	Butterfly	world-3-8
+156	1628	4498	0	0	Butterfly	world-3-8
+157	1628	4528	0	0	Butterfly	world-3-8
+153	1632	4522	0	0	Butterfly	world-3-8
+153	1634	4505	0	0	Butterfly	world-3-8
+3084	2029	4441	1	0	Cait	world-3-8
+13649	1550	4533	2	0	Cloud spirit	world-3-8
+19566	1951	4549	0	0	Dwarf	world-3-8
+6314	2038	4254	1	0	Guard no. 21	world-3-8
+6315	2035	4255	1	0	Guard no. 72	world-3-8
+13650	1606	4510	0	0	Jack Frost	world-3-8
+13642	1605	4512	0	0	Queen of Snow	world-3-8
+13645	1754	4578	0	0	Queen of Snow	world-3-8
+13648	1640	4499	0	0	River spirit	world-3-8
+6163	1692	4258	1	0	Sir Pelleas	world-3-8
+13656	1606	4514	0	0	Snow imp	world-3-8
+3083	2000	4448	1	0	Sorcha	world-3-8

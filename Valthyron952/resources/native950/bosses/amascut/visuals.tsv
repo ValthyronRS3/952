@@ -1,0 +1,49 @@
+# BOSSES10-VIS amascut: presentation roles of the fight (VISUALS pass, 27 Sep 2026). Read by Native950BAmascutVisuals.
+# grade: CACHE-PROVEN (a typed cache reference names the id for this NPC/role), INFERRED (render/skeleton compatible, inside
+# Amascut's allocation block, timing/structure match; the role is reasoning and needs the live check in the preview column),
+# UNBOUND (not wired; id -1). Every wired id is also a presentation.tsv row. A role correction after a live check is a one-line
+# edit here (and a presentation.tsv row for a new id).
+# Skeleton facts (index 56 keyframe sets): render 4807 stand 36857 -> skeleton 5286; the 24 sequences on 5286 are 36857-36880.
+# Sound ids are the sequence's own opcode-13 sound table (id = value >> 8); 58605-58665 is Amascut's sound block.
+# Preview: ;;npcanim <seq> Amascut (sequence on the nearest Amascut) or ;;nxt boss amascutfx <role> inside an Amascut instance.
+role	kind	id	grade	evidence	preview
+boss.auto.magic	SEQ	36862	INFERRED	skeleton 5286; 3.0 t (90 cycles); paired with 36863 right after the stand; release sound 58629 at cycle 54 - the same sound the pet mirrors in 36886 - "throws out green orbs with her left hand"	;;npcanim 36862 Amascut
+boss.auto.magic.proj	PROJ	8576	INFERRED	Amascut effect block (model 137033 between Tumeken's light 137004 and the tear 137058); projectile rig (skeleton 5073, 1-tick loop 36175); one of three variants sharing impact 8579	;;nxt boss amascutfx boss.auto.magic.proj
+boss.auto.magic.impact	SPOT	8579	INFERRED	impact rig (skeleton 5257, 2-tick 36172), model 137032 allocated with 8576-8578	;;nxt boss amascutfx boss.auto.magic.impact
+boss.auto.melee	SEQ	36863	INFERRED	skeleton 5286; 3.0 t; impact sound 58622 at cycle 36 - "swipes with her right hand"	;;npcanim 36863 Amascut
+boss.ricochet.proj	PROJ	8585	INFERRED	Amascut effect block (model 137029); projectile rig 36173 (skeleton 5073) with no impact partner - "indicated by a green spike"	;;nxt boss amascutfx boss.ricochet.proj
+boss.swipes	SEQ	36864	INFERRED	skeleton 5286; 5.0 t; hit sounds 58616@24, 58617@52 then 58617@102 = two slashes, then the second set "Both of these hit at the same time"	;;npcanim 36864 Amascut
+boss.tri	SEQ	36865	INFERRED	skeleton 5286; 10 t; three DIFFERENT hit sounds 58650/58653/58656 at cycles 134/196/256 (2-tick gaps) = three styles "with ... a two-tick gap in between each orb"; the pet's 36887 mirrors the same three sounds	;;npcanim 36865 Amascut
+boss.tri.proj.magic	PROJ	8561	INFERRED	G1: the only projectile rig with an Amascut-block sound (36838, sound 58665); three projectile/impact pairs = three coloured orbs; colour-to-style order unverified	;;nxt boss amascutfx boss.tri.proj.magic
+boss.tri.impact.magic	SPOT	8562	INFERRED	G1 impact (36839, sound 58661), model 136988 next to 8561's 136989	;;nxt boss amascutfx boss.tri.impact.magic
+boss.tri.proj.melee	PROJ	8563	INFERRED	G1 second pair (model 136992)	;;nxt boss amascutfx boss.tri.proj.melee
+boss.tri.impact.melee	SPOT	8564	INFERRED	G1 second impact (model 136991)	;;nxt boss amascutfx boss.tri.impact.melee
+boss.tri.proj.ranged	PROJ	8566	INFERRED	G1 third pair (model 136993)	;;nxt boss amascutfx boss.tri.proj.ranged
+boss.tri.impact.ranged	SPOT	8565	INFERRED	G1 third impact (model 136990)	;;nxt boss amascutfx boss.tri.impact.ranged
+boss.scarab	SEQ	36868	INFERRED	skeleton 5286; one of the four 10-tick specials (36865-36868); cry sound 58620 at cycle 22 then body sounds - "Tear them apart" and the cracks	;;npcanim 36868 Amascut
+boss.crush	SEQ	36866	INFERRED	skeleton 5286; 10 t; start sound 58628 at cycle 5 ("Bend the knee"), first impact 58647 at cycle 130 = the 4-tick crushing soul	;;npcanim 36866 Amascut
+boss.crush.proj	PROJ	8581	INFERRED	Amascut effect block (model 137038); projectile rig 36174 (skeleton 5073); "launch a green ... projectile down onto her main target"	;;nxt boss amascutfx boss.crush.proj
+boss.crush.impact	SPOT	8584	INFERRED	impact rig 36171 (skeleton 5257), model 137037 allocated with 8581-8583	;;nxt boss amascutfx boss.crush.impact
+boss.triple	SEQ	36867	INFERRED	skeleton 5286; 10 t; three IDENTICAL hit sounds 58648 at cycles 133/194/256 = one style three times ("The attack will hit three times")	;;npcanim 36867 Amascut
+boss.drag	SEQ	36880	INFERRED	skeleton 5286; 5 t; three body sounds at cycles 48/81/107 = "dealing rapid typeless damage"	;;npcanim 36880 Amascut
+boss.channel	SEQ	36860	INFERRED	skeleton 5286; 4 t with a loop start at cycle 60 (opcode 2) = a held pose; "become immune to damage and begin channelling"	;;npcanim 36860 Amascut
+boss.stagger	SEQ	36873	INFERRED	skeleton 5286; 7 t; vocal sound 58643 at cycle 4 (58643-58645 family) - "EURGH"	;;npcanim 36873 Amascut
+boss.recover	SEQ	36869	INFERRED	skeleton 5286; 3 t; vocal sound 58644 at cycle 8 (same family) - "Ugh..."	;;npcanim 36869 Amascut
+boss.snuff	SEQ	36876	INFERRED	skeleton 5286; 2 t; the orb release sound 58629 at cycle 17 - "launch a powerful projectile"	;;npcanim 36876 Amascut
+boss.assault	SEQ	36875	INFERRED	skeleton 5286; 8 t; wind-up sound 58615 at cycle 87, release 58629 at cycle 214 (7.1 t) - the charge at Tumeken (lands 6 ticks after the call)	;;npcanim 36875 Amascut
+boss.death	SEQ	36878	INFERRED	skeleton 5286; shares keyframe set 2240 with 36879, the stand of render 4808 = the defeated Amascut 17206 (Talk to/Leave); 15.3 t	;;npcanim 36878 Amascut
+boss.defeated	SEQ	36879	CACHE-PROVEN	render 4808 standAnimation of NPC 17206 (played by the client from the definition; nothing to send)	-
+shadow.leap	SEQ	36845	INFERRED	Shadow of Amascut render 4805 stand 36850 -> skeleton 5285 (36845-36856); 4 t, first of the block	;;npcanim 36845 Shadow
+shadow.melee	SEQ	36856	INFERRED	skeleton 5285; 3 t pair 36855/36856 mirrors Amascut's auto pair; second = melee	;;npcanim 36856 Shadow
+shadow.down	SEQ	36853	INFERRED	skeleton 5285; 5 t with loop start 90 = held pose while its green bar charges	;;npcanim 36853 Shadow
+feline.attack	SEQ	27636	INFERRED	Feline guard akh 22680 render 3625 + model 119435 = 910 Feline akh 24600, whose authored 910 row attacks with 27636 (910=950 identical definition)	;;npcanim 27636 Feline guard
+feline.death	SEQ	27637	INFERRED	the same 910 row's death sequence (identical definition)	;;npcanim 27637 Feline guard
+scarab.flip	SEQ	30699	INFERRED	scarab akhs 22682/22683 render 4042 + models 119187/119184 = 910 Scarab akh 24601, death 30699 (identical definition); played when the explosive scarab "flips over"	;;npcanim 30699 Explosive scarab
+crocodile.melee	SEQ	29367	INFERRED	Modest crocodile demon 22684 render 3825 + model 114232 = Dagannoth Rex 2883 (models 114231/114232), whose 910 melee attack is 29367	;;npcanim 29367 crocodile
+crocodile.death	SEQ	29368	INFERRED	Dagannoth Rex death 29368 (identical definition, same render)	;;npcanim 29368 crocodile
+devoured.ranger.attack	SEQ	37462	CACHE-PROVEN	Devoured ranger 22690 param 2816 (STRUCT) = 14940, struct param 2914 (ANIMATION) = 37462; compatibleWithRender(2691) true	;;npcanim 37462 Devoured ranger
+gorilla.attack	SEQ	-1	UNBOUND	render 3134 (stand 23269) is shared only with gorillas that have no 910 combat row; no typed param	-
+chainwarden.attack	SEQ	-1	UNBOUND	2816=14937 -> 18321 is a legacy-frame cast on an animaya stand (render 2689): the render gate refuses it	-
+salawa.attack	SEQ	-1	UNBOUND	render 4035 = 910 Salawa akh 24599, whose row carries no animation	-
+scarab.cracks	SPOT	-1	UNBOUND	no crack graphic identified (candidates: the 15 impact spots 8580-8605 on seq 36932, locs 133424-133426)	-
+p5.green.lines	SPOT	-1	UNBOUND	candidates: the four 50-tick loops 8588/8593/8595/8597 (seq 36169); role unproven	-

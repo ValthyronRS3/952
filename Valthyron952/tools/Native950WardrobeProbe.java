@@ -1,0 +1,3 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.ItemDefinitions;import java.nio.file.Paths;
+public class Native950WardrobeProbe { public static void main(String[] x)throws Exception {Cache.initFlatReadOnly(Paths.get(x[0]));int total=0;for(int id=0;id<65000;id++){try{ItemDefinitions d=Native950CacheItems.definition(id);int link=d.getCSOpcode(4414,-1);if(link>=0){total++;if(total<9||link==11582||link==1576)System.out.println(id+" "+d.name+" slot="+d.equipSlot+" male="+d.maleEquip1+" female="+d.femaleEquip1+" params="+d.clientScriptData);}}catch(RuntimeException e){}}System.out.println("linked="+total);}}

@@ -1,0 +1,42 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Necromancy	30165	NECROMANCY	-	0	2300	0.5	ALWAYS	LANDING	1	3	-	-	-	Rasial, the First Necromancer	Infobox Monster	37182383	max_necromancy = 2,300; speed = 3	APX-rasial-auto-flight
+Touch of Death	30165	NECROMANCY	-	0	2300	0.5	ALWAYS	LANDING	1	3	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Auto-attacks	37145543	Adds two Necrosis stacks and dealing moderate damage.	APX-rasial-touch-damage
+Soul Sap	30165	NECROMANCY	-	0	2300	0.5	ALWAYS	LANDING	1	3	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Auto-attacks	37145543	Grants him one stack of Residual Soul.	APX-rasial-sap-damage
+Death Spark	30165	NECROMANCY	-	0	4600	0.5	ALWAYS	LANDING	1	3	-	-	-	Rasial, the First Necromancer/Strategies	Phases/Phase 1	37145543	his next auto-attack will deal double damage and disable overhead prayers/curses for 1 second if they are not stun immune (2 x 2,300)	-
+Finger of Death	30165	NECROMANCY	-	0	6900	0.5	ALWAYS	LANDING	2	3	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Finger of Death	37145543	he will yell Suffer at my hand! as an indicator and perform Finger of Death	APX-rasial-finger-damage
+Volley of Souls	30165	NECROMANCY	-	0	2300	0.5	ALWAYS	LANDING	2	3	-	-	-	Rasial, the First Necromancer	Infobox Monster	37182383	max_spec = 11,500 (five souls; Strategies: Each hit will deal up to 2,200 damage)	-
+Spectral Scythe	30165	NECROMANCY	-	0	1840	0.5	ALWAYS	LANDING	1	3	near:1	-	-	Rasial, the First Necromancer/Strategies	Attacks/Spectral Scythe	37145543	He will yell I shall reap your soul! and use the level 1 Spectral Scythe ability. This is less commonly used	APX-rasial-scythe
+Dive	30165	TYPELESS	SOFT	0	0	0	ALWAYS	LANDING	0	3	near:3	-	-	Rasial, the First Necromancer/Strategies	Attacks/Spectral Scythe	37145543	Rasial will usually dive away rather than use the scythe	APX-rasial-dive-weight
+Shadow Step	30165	NECROMANCY	-	0	2300	0.5	ALWAYS	LANDING	3	3	-	-	stun:5;bind:5	Rasial, the First Necromancer/Strategies	Attacks/Shadow Step	37145543	This attack inflicts a 3 second stun and bind if the player is not stun immune.	APX-rasial-shadow-damage
+Ghost wall	30165	TYPELESS	SOFT	0	4000	0	ALWAYS	LANDING	0	3	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Ghost wall	37145543	Touching them will deal up to 4,000 soft typeless damage every few ticks.	APX-rasial-ghost-interval
+Necrotic explosion	30165	NECROMANCY	-	0	4500	0.5	ALWAYS	LANDING	3	3	-	-	-	Connection lost. Please wait - attempting to reestablish	Strategy	36774850	These will deal up to 4,500 necromancy damage, but can be mitigated with defensive abilities and prayers/curses	APX-rasial-explosion-delay
+Skeleton warrior	30166	MELEE	-	0	1008	0.5	ROLL	LANDING	0	4	-	-	-	Skeleton warrior (Rasial)	Infobox Monster	37148856	max_melee = 1008; speed = 4	-
+Putrid zombie	30167	MELEE	-	0	857	0.5	ROLL	LANDING	0	5	-	-	poison:100	Putrid zombie (Rasial)	Infobox Monster	37148861	max_melee = 857.5; speed = 5; periodically inflicts poison damage	APX-rasial-zombie-poison
+const:phase2	30165	-	-	700000	700000	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Phases/Phase 2	37145543	Upon reaching 700,000 health	-
+const:phase3	30165	-	-	400000	400000	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Phases/Phase 3	37145543	Upon reaching 400,000 health	-
+const:phase4	30165	-	-	200000	200000	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Phases/Phase 4	37145543	Upon reaching 200,000 health	-
+const:sparkStacks	30165	-	-	6	6	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Auto-attacks	37145543	Upon reaching 6 stacks	-
+const:sparkPrayerTicks	30165	-	-	4	4	-	-	-	0	0	-	-	-	Death Spark (Rasial)	Status effect info	36995411	deals increased damage and disables protection prayers/curses for 2.4 seconds if the player is not stun immune (2.4 s = 4 ticks; Strategies Phase 1 says 1 second - the buff and debuff pages win)	-
+const:necrosisPerTouch	30165	-	-	2	2	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Auto-attacks	37145543	Adds two Necrosis stacks	-
+const:volleySouls	30165	-	-	5	5	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Volley of Souls	37145543	upon reaching five stacks of Residual Soul	-
+const:volleyHits	30165	-	-	5	5	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Volley of Souls	37145543	launching all 5 souls at once	-
+const:scytheRange	30165	-	-	2	2	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Spectral Scythe	37145543	If the player walks within two tiles of Rasial	-
+const:conjureFirstTicks	30165	-	-	43	43	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Phases/Phase 1	37145543	Conjure two skeleton warriors, at the 26 second mark	-
+const:conjurePeriodTicks	30165	-	-	130	130	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Minions	37145543	With sufficient gear and no dives, only one set of minions should appear every kill, usually around the 30 second mark	APX-rasial-conjure-period
+const:skeletons	30165	-	-	2	2	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Minions	37145543	summoning two skeleton warriors	-
+const:zombies	30165	-	-	1	1	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Minions	37145543	During phase 3, he will also add a Putrid zombie	-
+const:shadowStepTicks	30165	-	-	130	130	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Shadow Step	37145543	Around 1 minute and ~18 seconds (if not stunned)	-
+const:shadowStepSafeTiles	30165	-	-	3	3	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Shadow Step	37145543	If the player is not at least three tiles away from their previous position	-
+const:shadowStepPrayerTicks	30165	-	-	4	4	-	-	-	0	0	-	-	-	Protection prayers and deflection curses disabled	Monsters	36991144	Shadow Step | 2.4 seconds | Rasial will barge towards the player's position (2.4 s = 4 ticks; Strategies says 3 seconds - the debuff's own page wins)	-
+const:obelisks	30165	-	-	2	2	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Soul obelisk	37145543	summons two soul obelisks to the sides of the arena	-
+const:obeliskChargeTicks	30165	-	-	50	50	-	-	-	0	0	-	-	-	Soul obelisk (Rasial)	Description	37144003	must be defeated before the blue bar above them fills completely	APX-rasial-obelisk-charge
+const:obeliskReturnTicks	30165	-	-	25	25	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Soul obelisk	37145543	Destroying them will temporarily remove them, but they will return shortly after.	APX-rasial-obelisk-return
+const:ghosts	30165	-	-	7	7	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Ghost wall	37145543	summoning a wall of seven ghosts behind the player	-
+const:ghostOffset	30165	-	-	2	2	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Phases/Phase 3	37145543	summoning a wall of seven spirits two tiles behind the player	-
+const:ghostLifetimeTicks	30165	-	-	12	12	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Attacks/Ghost wall	37145543	who will advance in the direction they're facing	APX-rasial-ghost-travel
+const:ghostWallPeriodTicks	30165	-	-	24	24	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Phases/Phase 3	37145543	Rasial will add his Ghost wall ability to his rotation	APX-rasial-ghost-period
+const:explosions	30165	-	-	4	4	-	-	-	0	0	-	-	-	Rasial, the First Necromancer/Strategies	Phases/Phase 4	37145543	various shadows will begin to appear on the floor ... One of these will always target the player's current tile	APX-rasial-explosion-count
+const:respawnStandard	30165	-	-	120	120	-	-	-	0	0	-	-	-	Instance	Instance settings	37158127	Standard: 72 seconds	-
+const:respawnFast	30165	-	-	83	83	-	-	-	0	0	-	-	-	Instance	Instance settings	37158127	Fast: 50 seconds	-
+const:respawnFastest	30165	-	-	45	45	-	-	-	0	0	-	-	-	Instance	Instance settings	37158127	Fastest: 27 seconds	-
+const:musicTrack	30165	-	-	1571	1571	-	-	-	0	0	-	-	-	The First Necromancer (music track)	Infobox Music	37195433	|id = 1571 / |location = [[Rasial's Citadel]] / unlocked during the [[Alpha vs Omega]] quest after having defeated [[Hermod, the Spirit of War]] and [[Rasial, the First Necromancer]] attacks you (music-ui-950.tsv row 1571 = archive 81964)	-

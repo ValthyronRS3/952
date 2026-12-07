@@ -1,0 +1,3 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.ItemDefinitions;import java.nio.file.Paths;
+public class SettingsItemProbe{public static void main(String[] a)throws Exception{Cache.initFlatReadOnly(Paths.get(a[0]));for(int id:new int[]{554,555,556,557,558,559,560,561,562,563,564,565,566,21880,526,532,536,1511,1513,440,444,1751,1739,1623,1621,12158,12159,12160,12163,5300,5315,199,249,225,227,229,1923,1925,1931,1980,2313,1355,45543,882,9144,385,2434,3565,42006,42007,42008,42009,42010}){ItemDefinitions d=Native950CacheItems.definition(id);System.out.println(id+" "+d.name+" cat="+d.itemCategory+" equip="+d.equipSlot+" params="+d.clientScriptData);}}}

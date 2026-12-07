@@ -1,0 +1,88 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine maple tree
+|image = [[File:Divine maple tree.png]]
+|release = [[20 August]] [[2013]]
+|update = Divination Skill - Now Live
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 1460
+|convert = 7500
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to chop maple logs. Others may use your tree, and have a chance to give you additional maple logs in noted form when they do. Chopping requires a minimum Woodcutting level of 40.
+|weight = 0.5
+|leagueRegion = no
+|id = 29307
+|calcvalue = {GETotalqty¦name1=Sparkling energy¦qty1=25¦name2=Maple logs¦qty2=20}
+}}
+[[File:Divine maple tree detail.png|left|150px]]
+The '''divine maple tree''' is a [[maple tree]] that could be created at level 44 [[Divination]], using 25 [[sparkling energy]] and 20 [[maple log]]s. It can then be chopped by anyone with a [[Woodcutting]] level of 40 for maple logs. If anyone other than the owner cuts it, the owner can randomly be awarded noted maple logs.
+
+==Woodcutting info==
+{{Woodcutting info
+|name = Divine maple tree
+|level = 40
+|xp = 
+|tool = [[Hatchets|Hatchet]]
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 44
+|skill1boostable = 
+|skill1exp = 10.3
+|mat1 = Sparkling energy
+|mat1img = Sparkling energy 1.png
+|mat1qty = 25
+|mat2 = Maple logs
+|mat2qty = 20
+|output1 = Divine maple tree
+|output1cost = No
+|bucket = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineWC|name=Maple logs|level=40|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 44
+|category = divination
+|special = 
+|calcvalue = {#expr:{{GEP|Sparkling energy|25}} + {{GEP|Maple logs|20}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Beneath Scabaras' Sands Quest Launch - This Week In RuneScape|date=13 January 2025}}
+** The Divination experience awarded for making this item has been increased from 9.3 to 10.3.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=patch|update=Patch Notes (25 January 2016)|date=25 January 2016}}
+** Divine maple tree “cash out” values on [[Treasure Hunter]] have been lowered.
+
+* {{UL|type=update|update=Divination Skill - Now Live|date=20 August 2013}}
+** Added to game.
+}}
+
+{{Divine locations}}

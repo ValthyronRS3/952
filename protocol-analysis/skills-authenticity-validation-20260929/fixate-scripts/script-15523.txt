@@ -1,0 +1,13 @@
+SCRIPT 15523 SWITCHES []
+0 035e iload        0
+1 035e iload        1
+2 0511 push         (0, 10912)
+3 0511 push         (0, 10912)
+4 08ac              0
+5 0511 push         (2, '')
+6 0030 getvarbit    3091712
+7 0511 push         (0, 0)
+8 0511 push         (0, 0)
+9 0511 push         (2, '')
+10 0895 gosub        14141
+11 0495 return       0

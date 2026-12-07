@@ -1,0 +1,19 @@
+SCRIPT 16104 SWITCHES []
+0 0511 push         (0, 0)
+1 0511 push         (0, 26)
+2 0511 push         (0, 16518)
+3 035e iload        1
+4 067c              0
+5 0592 istore       2
+6 0511 push         (0, 0)
+7 0511 push         (0, 26)
+8 035e iload        2
+9 035e iload        0
+10 035e iload        1
+11 0895 gosub        16106
+12 067c              0
+13 0592 istore       3
+14 035e iload        3
+15 0495 return       0
+16 0511 push         (0, -1)
+17 0495 return       0

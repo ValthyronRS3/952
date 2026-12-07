@@ -1,0 +1,23 @@
+{{Dialogue|item}}
+
+==Creating a bucket of vis wax==
+* {{Tact|removes=a [[bucket of wax]] and 50 [[vis wax]]}} {{tact|receives=a [[bucket of vis wax]]}}
+* {{Tbox|pic=Bucket of wax detail.png|pic2=Vis wax detail.png|You peacefully grease the wax with vis, then cease.}}
+
+==Tooltip==
+{{Item tooltip|<poem>
+Item to craft: Waxed masterwork string
+Current progress: [number]/125 ([number]%)
+</poem>}}
+
+==Wax==
+* {{Tact|(Make-X interface for masterwork crafting opens.)}}
+* {{Tcond|After successfully selecting waxed masterwork string:}}
+** {{Qact|The player begins or continues waxing the magic string.}}
+** {{RSFont|You begin coating the magic string with liquid vis wax.}}
+** {{Tcond|When completing the waxing:}}
+*** {{Tact|removes=[[bucket of vis wax]] and [[magic string]]}} {{Tact|receives=[[waxed masterwork string]]}}
+
+==Empty==
+* {{Tact|removes=the bucket of vis wax}} {{Tact|receives=an empty [[bucket]]}}
+* {{RSFont|You empty the contents of the container on the floor.}}

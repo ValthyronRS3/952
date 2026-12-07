@@ -1,0 +1,33 @@
+# Fourth-pass Woodcutting bird's nests.
+# 'type' weights are per 1000 and are a documented approximation: the RS3 wiki renders the nest
+# split as a client-side DataTable that neither the raw wikitext nor the parse API exposes
+# (seeds ~63.5%, ring ~32.5%, egg ~4%). The red/green/blue egg split is not documented at all and
+# is assumed even here. 'reward' is the fixed Search result for the egg nests, -1 for the nests
+# whose contents come from the tables below.
+# The 'seeds' (per 1000) and 'ring' (per 100) tables are verified from the wiki drop rows of
+# Bird's nest (seeds) and Bird's nest (ring).
+# kind	itemId	weight	reward	name
+type	5073	635	-1	Bird's nest (seeds)
+type	5074	325	-1	Bird's nest (ring)
+type	5070	13	5076	Bird's nest (red egg)
+type	5071	13	5077	Bird's nest (green egg)
+type	5072	14	5078	Bird's nest (blue egg)
+seeds	5312	214	-1	Acorn
+seeds	5283	170	-1	Apple tree seed
+seeds	5313	135	-1	Willow seed
+seeds	5284	108	-1	Banana tree seed
+seeds	5285	85	-1	Orange tree seed
+seeds	5286	68	-1	Curry tree seed
+seeds	5314	54	-1	Maple seed
+seeds	5287	42	-1	Pineapple seed
+seeds	5288	34	-1	Papaya tree seed
+seeds	5315	27	-1	Yew seed
+seeds	5289	22	-1	Palm tree seed
+seeds	5290	17	-1	Calquat tree seed
+seeds	5316	13	-1	Magic seed
+seeds	5317	11	-1	Spirit seed
+ring	1635	35	-1	Gold ring
+ring	1637	40	-1	Sapphire ring
+ring	1639	15	-1	Emerald ring
+ring	1641	9	-1	Ruby ring
+ring	1643	1	-1	Diamond ring

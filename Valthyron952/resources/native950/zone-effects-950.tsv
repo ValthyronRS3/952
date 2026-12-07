@@ -1,0 +1,11 @@
+# SKILLS15: spot animations and loc sequences admitted on the legacy zone-effect route (World.sendGraphics / World.sendObjectAnimation)
+# for native 950 players, beyond the 910/950 identity table (Native950PlayerEffects) and a loc's own objectAnimation.
+# Every row needs cache evidence (the 950 definition was inspected: model/sequence, or the wiki/cache names it). Append rows at the end.
+# kind	id	owner	evidence
+SPOT	7164	mining	SKILLS15 mining: rockertunity cloud, 1x1 rock. model 74210 (205-byte emitter carrier, 1x1 offsets) -> particle emitter 3885 (index 27/0, colour ffff99 pale yellow, dense), seq 32534 (6 frames 1250 ms); wiki File:Rockertunity.gif shows a dense pale-yellow particle cloud. INFERRED
+SPOT	7165	mining	SKILLS15 mining: rockertunity cloud, 2x2 rock. model 74211 (2x2 offsets) -> emitter 3886 (ffff99), seq 32534; wiki File:Rockertunity.gif. INFERRED
+SPOT	7166	mining	SKILLS15 mining: swing sparks at partial stamina, 1x1 rock. model 74199 -> emitter 3887 (99ffff/ccffff near-white), seq 32537 (7 frames 300 ms); wiki File:1 - 99 percent stamina.gif shows white sparks. INFERRED
+SPOT	7167	mining	SKILLS15 mining: swing sparks at partial stamina, 2x2 rock. model 74202 -> emitter 3887, seq 32537. INFERRED
+SPOT	7168	mining	SKILLS15 mining: swing sparks at full stamina, 1x1 rock. model 74206 -> emitter 3888 (00cc33/00ff00 green), seq 32537; wiki File:Full stamina.gif shows green sparks; legacy 910 Mining sent 7168/7169. INFERRED
+SPOT	7169	mining	SKILLS15 mining: swing sparks at full stamina, 2x2 rock. model 74208 -> emitter 3888 (green), seq 32537. INFERRED
+SPOT	8439	woodcutting	INFERRED falling leaves of Lumberjack's Intuition (wiki: "a stream of falling leaves might appear on a side that the player isn't currently using"): 950 spot 8439 model 135303 seq 36561, one of six spots (8439-8442, 8447, 8448; models 135301-135306) modelled with the 110 Woodcutting update beside the eternal magic tree's own models 135354-135357 (tools/Native950WoodcuttingSkills15FxScan.java)

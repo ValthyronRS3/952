@@ -1,0 +1,31 @@
+0000 035e iload        0
+0001 0511 push         (0, 16)
+0002 0730              0
+0003 0592 istore       6
+0004 035e iload        2
+0005 0511 push         (0, 2)
+0006 0511 push         (0, 16)
+0007 051e multiply     0
+0008 001d add          0
+0009 0592 istore       7
+0010 035e iload        1
+0011 0511 push         (0, 16)
+0012 0730              0
+0013 0592 istore       8
+0014 035e iload        3
+0015 0511 push         (0, 2)
+0016 0511 push         (0, 16)
+0017 051e multiply     0
+0018 001d add          0
+0019 0592 istore       9
+0020 035e iload        6
+0021 035e iload        8
+0022 035e iload        7
+0023 035e iload        9
+0024 0495 return       0
+0025 0511 push         (0, 0)
+0026 0511 push         (0, 0)
+0027 0511 push         (0, 0)
+0028 0511 push         (0, 0)
+0029 0495 return       0
+SWITCHES []

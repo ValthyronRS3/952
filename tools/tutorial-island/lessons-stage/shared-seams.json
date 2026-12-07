@@ -1,0 +1,26 @@
+[
+  {
+    "path": "game/com/rs/game/player/Skills.java",
+    "beforeSha256": "198520e8a33c95a2d10ec74dfbd37c4706e3a7301afcc02695cd45ccdebfe2b1",
+    "old": "        int oldLevel = getLevelForXp(skill);\n        int oldXP = (int) xp[skill];\n        if (nativeClient) {",
+    "new": "        if (nativeClient) {\n            exp = com.rs.game.player.client.Native950TutorialIslandLessons.capXp(player,skill,exp);\n            if (exp <= 0) return 0;\n        }\n        int oldLevel = getLevelForXp(skill);\n        int oldXP = (int) xp[skill];\n        if (nativeClient) {"
+  },
+  {
+    "path": "content/com/rs/game/player/actions/mining/Mining.java",
+    "beforeSha256": "9a00b5f5b44678fcb6b52f6a39ff88f91f8cdeaed793c41b0b57691c978f5856",
+    "old": "        com.rs.game.player.client.Native950Tutorial.mined(player,oreId);",
+    "new": "        com.rs.game.player.client.Native950Tutorial.mined(player,oreId);\n        com.rs.game.player.client.Native950TutorialIslandLessons.mined(player,oreId);"
+  },
+  {
+    "path": "game/com/rs/game/player/client/Native950Production.java",
+    "beforeSha256": "e75b753fa65be93da9fbc9f55f294886fef0a542b1ffc9c1da88fd8818996998",
+    "old": "            Native950Tutorial.produced(player,skill,inputs,produced);",
+    "new": "            Native950Tutorial.produced(player,skill,inputs,produced);\n            Native950TutorialIslandLessons.produced(player,skill,inputs,produced);"
+  },
+  {
+    "path": "game/com/rs/game/player/client/Native950SmithingAction.java",
+    "beforeSha256": "848bd4fb2ffaf035dd62f8d271675e376a686c606c9e2d4c12d0289bf35dc766",
+    "old": "        Native950FletchingMasterwork.completed(p,row.id);",
+    "new": "        Native950FletchingMasterwork.completed(p,row.id);\n        Native950TutorialIslandLessons.smithed(p,row.id);"
+  }
+]

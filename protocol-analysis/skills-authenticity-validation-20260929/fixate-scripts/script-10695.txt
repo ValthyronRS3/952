@@ -1,0 +1,35 @@
+SCRIPT 10695 SWITCHES []
+0 035e iload        0
+1 0511 push         (0, 101253138)
+2 0647 branch_eq    1
+3 0713 branch       7
+4 0511 push         (2, 'Memories converted: ')
+5 0030 getvarbit    6541056
+6 0511 push         (0, 10)
+7 02b5              0
+8 0129              0
+9 035e iload        0
+10 03c8              0
+11 035e iload        0
+12 0511 push         (0, 101253139)
+13 0647 branch_eq    1
+14 0713 branch       7
+15 0511 push         (2, 'Automatons subdued: ')
+16 0030 getvarbit    6541312
+17 0511 push         (0, 10)
+18 02b5              0
+19 0129              0
+20 035e iload        0
+21 03c8              0
+22 035e iload        0
+23 0511 push         (0, 101253135)
+24 0647 branch_eq    1
+25 0713 branch       7
+26 0511 push         (2, 'Cres currently active: ')
+27 0030 getvarbit    6953728
+28 0511 push         (0, 10)
+29 02b5              0
+30 0129              0
+31 035e iload        0
+32 03c8              0
+33 0495 return       0

@@ -1,0 +1,26 @@
+// script 20387 args int=0 str=0
+0000 push                         9
+0001 push                         6
+0002 gosub                        8292
+0003 push                         1
+0004 branch_eq                    1
+0005 branch                       17
+0006 getvarbit                    15375872 ; varbit 60062
+0007 push                         0
+0008 branch_eq                    4
+0009 getvarbit                    15375616 ; varbit 60061
+0010 push                         0
+0011 branch_eq                    1
+0012 branch                       10
+0013 push                         17256
+0014 gosub                        2513
+0015 setvarbit                    15375872 ; varbit 60062
+0016 push                         74
+0017 push                         0
+0018 push                         14569
+0019 push                         17256
+0020 push                         0
+0021 enum_getreverseindex         0
+0022 setvarbit                    15375616 ; varbit 60061
+0023 return                       0
+SWITCHES []

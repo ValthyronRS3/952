@@ -1,0 +1,5 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.ItemDefinitions;import com.rs.cache.loaders.VarBitDefinitions;import java.nio.file.Paths;
+public final class Native950HerbicideProbe{
+ public static void main(String[]args)throws Exception{Cache.initFlatReadOnly(Paths.get(args[0]));int id=19675;ItemDefinitions d=ItemDefinitions.getItemDefinitions(id);System.out.println(id+" "+d.name+" inv="+java.util.Arrays.toString(d.inventoryOptions)+" worn="+java.util.Arrays.toString(d.getEquipmentOptions())+" params="+d.clientScriptData);Native950HerbloreBagProbe.pin("item",19,8,id);for(int en:new int[]{6511,6512}){System.out.println("enum "+en+"="+new java.util.TreeMap<>(com.rs.cache.loaders.ClientScriptMap.getMap(en).getValues()));Native950HerbloreBagProbe.pin("enum",17,8,en);}for(int vb:new int[]{41612,41614}){VarBitDefinitions v=VarBitDefinitions.getClientVarpBitDefinitions(vb);System.out.println("varbit "+vb+" base="+v.baseVar+" start="+v.startBit+" end="+v.endBit);}}
+}

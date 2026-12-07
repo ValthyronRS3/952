@@ -1,0 +1,27 @@
+// script 20143 args int=2 str=0
+0000 push                         0
+0001 istore                       2
+0002 iload                        2
+0003 iload                        1
+0004 op947_3f2                    1
+0005 branch                       15
+0006 iload                        0
+0007 push                         1343504
+0008 iload                        2
+0009 db_getfield                  0
+0010 gosub                        20144
+0011 push                         1
+0012 branch_eq                    1
+0013 branch                       2
+0014 push                         1
+0015 return                       0
+0016 iload                        2
+0017 push                         1
+0018 add                          0
+0019 istore                       2
+0020 branch                       -19
+0021 push                         0
+0022 return                       0
+0023 push                         -1
+0024 return                       0
+SWITCHES []

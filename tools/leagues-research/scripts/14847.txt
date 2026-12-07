@@ -1,0 +1,49 @@
+// script 14847  args int=0 str=0 callers=
+0000 getvar                       3094016 ; varp 12086
+0001 setvar                       35674368 ; varp 139353
+0002 getvar                       2378752 ; varp 9292
+0003 setvar                       35284992 ; varp 137832
+0004 getvar                       2379008 ; varp 9293
+0005 setvar                       35285248 ; varp 137833
+0006 getvar                       3094016 ; varp 12086
+0007 gosub                        19819
+0008 getvar                       2378752 ; varp 9292
+0009 gosub                        14852
+0010 getvar                       2379008 ; varp 9293
+0011 gosub                        14856
+0012 gosub                        19820
+0013 getvarbit                    11896320 ; varbit 46470
+0014 gosub                        14860
+0015 push                         "Monolith energy required to harness relic power."
+0016 push                         45285469
+0017 push                         -1
+0018 gosub                        3536
+0019 push                         "Chronotes required to harness relic power."
+0020 push                         45285470
+0021 push                         -1
+0022 gosub                        3536
+0023 push                         "Chronotes required to harness relic power."
+0024 push                         45285470
+0025 push                         -1
+0026 gosub                        3536
+0027 push                         "The calculated cost to change to this set of relic powers."
+0028 push                         45285397
+0029 push                         -1
+0030 gosub                        3536
+0031 push                         "Pay the activation cost and change to this set of relic powers."
+0032 push                         45285400
+0033 push                         -1
+0034 gosub                        3536
+0035 push                         45285567
+0036 push                         45285568
+0037 push                         14089
+0038 push                         14089
+0039 op947_8ac                    0
+0040 push                         1
+0041 op947_730                    0
+0042 push                         ""
+0043 getvar                       2378496 ; varp 9291
+0044 push                         0
+0045 gosub                        10428
+0046 return                       0
+SWITCHES []

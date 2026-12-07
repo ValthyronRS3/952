@@ -1,0 +1,91 @@
+// script 14862  args int=3 str=0 callers=14861,14863
+0000 push                         0
+0001 push                         74
+0002 push                         14090
+0003 iload                        2
+0004 op947_67c                    0
+0005 istore                       3
+0006 iload                        3
+0007 push                         -1
+0008 branch_eq                    1
+0009 branch                       1
+0010 return                       0
+0011 getvar                       3094016 ; varp 12086
+0012 iload                        1
+0013 gosub                        19772
+0014 istore                       4
+0015 iload                        0
+0016 switch                       0
+0017 branch                       70
+0018 push                         "Harnessing relic power: "
+0019 iload                        3
+0020 push                         385040
+0021 push                         0
+0022 db_getfield                  0
+0023 push                         "."
+0024 op947_267                    3
+0025 push                         45285516
+0026 op947_3c8                    0
+0027 iload                        1
+0028 push                         0
+0029 branch_eq                    1
+0030 branch                       4
+0031 push                         "Select a relic slot to harness this power into."
+0032 push                         45285532
+0033 op947_3c8                    0
+0034 branch                       29
+0035 push                         "Chronote cost: "
+0036 iload                        3
+0037 gosub                        14611
+0038 push                         1
+0039 op947_6a4                    0
+0040 push                         "<br>Monolith energy: "
+0041 iload                        3
+0042 gosub                        14612
+0043 push                         1
+0044 op947_6a4                    0
+0045 push                         "<br>Are you sure you wish to continue?"
+0046 op947_267                    5
+0047 push                         45285532
+0048 op947_3c8                    0
+0049 iload                        4
+0050 push                         -1
+0051 branch_ne                    1
+0052 branch                       11
+0053 push                         45285516
+0054 op947_8b9                    0
+0055 push                         "<br>Unharnessing relic power: "
+0056 iload                        4
+0057 push                         385040
+0058 push                         0
+0059 db_getfield                  0
+0060 push                         "."
+0061 op947_267                    4
+0062 push                         45285516
+0063 op947_3c8                    0
+0064 branch                       23
+0065 push                         "Unharnessing relic power: "
+0066 iload                        3
+0067 push                         385040
+0068 push                         0
+0069 db_getfield                  0
+0070 push                         "."
+0071 op947_267                    3
+0072 push                         45285516
+0073 op947_3c8                    0
+0074 push                         "Harnessing this relic power again will require the following:<br>Chronote cost: "
+0075 iload                        3
+0076 gosub                        14611
+0077 push                         1
+0078 op947_6a4                    0
+0079 push                         "<br>Monolith energy: "
+0080 iload                        3
+0081 gosub                        14612
+0082 push                         1
+0083 op947_6a4                    0
+0084 push                         "<br>Are you sure you wish to continue?"
+0085 op947_267                    5
+0086 push                         45285532
+0087 op947_3c8                    0
+0088 return                       0
+SWITCHES [{"1":1,"2":48}]

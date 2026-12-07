@@ -1,0 +1,81 @@
+{{Dialogue|npc}}
+{{Transcript npc|Myfi|noplayer}}
+
+==Sell Animals==
+* '''Myfi (rabbit buyer):''' I have a special request for [breed]. Especially if it has the [Trait] trait!
+* '''Myfi (rabbit buyer):''' I'll buy up to [number] more rabbits today.
+* {{Tact|(Repeated for each rabbit in backpack:)}}
+** Would you like to sell [name] for [number] beans?
+** {{Tselect|Sell [name] for [number] beans?}}
+*** {{Topt|Yes.}}
+**** {{Tact|(If the player has a million beans:)}}
+***** {{RSFont|Your currency pouch is full of beans! You need to spend some beans before you can earn any more.|color=#FF0000}}
+***** '''Myfi (rabbit buyer):''' You can't hold anymore beans, I can't purchase this animal off you.
+***** {{Tact|continue}}
+**** {{Tact|(If transaction would take the player over a million beans:)}}
+***** This transaction would take you over the cap of one million beans. In doing so, you would lose out on [number] beans.
+***** {{Tselect|Complete transaction anyway?}}
+****** {{Topt|Yes.}}
+******* {{Qact|The animal is sold.}}
+******* {{RSFont|[number] beans added to your currency pouch.}}
+******* {{RSFont|Your currency pouch is full of beans! You need to spend some beans before you can earn any more.|color=#FF0000}}
+****** {{Topt|No.}}
+******* '''Myfi (rabbit buyer):''' You can't hold anymore beans, I can't purchase this animal off you.
+**** {{Tact|(Otherwise:)}}
+***** {{Qact|The animal is sold.}}
+***** {{RSFont|[number] beans added to your currency pouch.}}
+***** {{Tact|continue}}
+*** {{Topt|No.}}
+**** {{Tact|end}}
+* {{Tact|(If animals were not sold:)}}
+** '''Player:''' Let me check what animals I have which match your request.
+* {{Tact|(If animals were sold:)}}
+** {{Tact|(If Myfi can still buy more:)}}
+*** {{Tact|end}}
+** {{Tact|(If Myfi can't buy more:)}}
+*** '''Myfi (rabbit buyer):''' I've bought enough animals for today!
+*** {{Qact|Myfi teleports away.}}
+
+==Quick-sell animals==
+* '''Myfi (rabbit buyer):''' Are you sure you want me to take all the Rabbits you're holding? I won't take any of your favourites.
+* {{Tselect|Sell all of your rabbits?}}
+** {{Topt|Yes}}
+*** {{Tact|(With rabbits in backpack:)}}
+**** {{Tact|(If the player has a million beans:)}}
+***** {{Tact|(Repeated for each remaining animal, then continues below:)}}
+****** {{RSFont|Your currency pouch is full of beans! You need to spend some beans before you can earn any more.|color=#FF0000}}
+****** '''Myfi (rabbit buyer):''' You can't hold anymore beans, I can't purchase this animal off you.
+***** {{RSFont|You don't have any animals to sell. Zero animals, Zero beans!}}
+**** {{Tact|(If transaction would take the player over a million beans:)}}
+***** {{Tact|(Repeated for each animal not surpassing the cap, then continues below:)}}
+****** {{Qact|The animal is sold.}}
+****** {{RSFont|[number] beans added to your currency pouch.}}
+***** {{Tact|(Repeated for each animal left to sell, then continues below:)}}
+****** This transaction would take you over the cap of one million beans. In doing so, you would lose out on [number] beans.
+****** {{Tselect|Complete transaction anyway?}}
+******* {{Topt|Yes.}}
+******** {{Qact|The animal is sold.}}
+******** {{RSFont|[number] beans added to your currency pouch.}}
+******** {{RSFont|Your currency pouch is full of beans! You need to spend some beans before you can earn any more.|color=#FF0000}}
+******** {{Tact|(Repeated for each remaining animal, then continues below:)}}
+********* {{RSFont|Your currency pouch is full of beans! You need to spend some beans before you can earn any more.|color=#FF0000}}
+********* '''Myfi (rabbit buyer):''' You can't hold anymore beans, I can't purchase this animal off you.
+******** {{Tact|(If multiple animals were sold:)}}
+********* {{RSFont|You've sold [number] animals for [number] total beans.}}
+******* {{Topt|No.}}
+******** '''Myfi (rabbit buyer):''' You can't hold anymore beans, I can't purchase this animal off you.
+******** {{Tact|continue}}
+***** {{Tact|(If no animals were sold:)}}
+****** {{RSFont|You don't have any animals to sell. Zero animals, Zero beans!}}
+***** {{Tact|(If multiple animals were sold:)}}
+****** {{RSFont|You've sold [number] animals for [number] total beans.}}
+**** {{Tact|(Otherwise:)}}
+***** {{Tact|(Repeated for each animal not surpassing the cap, then continues below:)}}
+****** {{Qact|The animal is sold.}}
+****** {{RSFont|[number] beans added to your currency pouch.}}
+***** {{Tact|(If multiple animals were sold:)}}
+****** {{RSFont|You've sold [number] animals for [number] total beans.}}
+*** {{Tact|(Without rabbits in backpack:)}}
+**** {{RSFont|You don't have any animals to sell. Zero animals, Zero beans!}}
+** {{Topt|No}}
+*** {{Tact|end}}

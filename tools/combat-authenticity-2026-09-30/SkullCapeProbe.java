@@ -1,0 +1,3 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.ItemDefinitions;import java.nio.file.Paths;import java.util.TreeMap;
+public final class SkullCapeProbe {public static void main(String[] args)throws Exception{Cache.initFlatReadOnly(Paths.get(args[0]));for(int id:new int[]{52504,55189,55194,55262}){ItemDefinitions d=Native950CacheItems.definition(id);System.out.println(id+"\t"+d.getName()+"\tloaded="+d.loaded+" slot="+d.equipSlot+" cert="+d.certTemplateId+" lend="+d.lendTemplateId+" bind="+d.bindTemplateId+" params="+new TreeMap<Integer,Object>(d.clientScriptData));}System.exit(0);}}

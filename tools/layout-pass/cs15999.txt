@@ -1,0 +1,58 @@
+SWITCHES [{6: 1, 7: 10, 12: 19, 13: 28, 8: 37, 9: 46, 10: 46, 19: 46}, {1003: 1}, {1003: 1}, {1003: 1}, {1003: 1}, {1003: 1}, {1003: 1}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       53
+3 0687              0
+4 0195 setvar       35671808
+5 0195 setvar       35671552
+6 035e iload        1
+7 051a switch       1
+8 0713 branch       2
+9 0030 getvarbit    8722944
+10 00a2 setvarbit    12796416
+11 0713 branch       44
+12 0687              0
+13 0195 setvar       35672576
+14 0195 setvar       35672320
+15 035e iload        1
+16 051a switch       2
+17 0713 branch       2
+18 0030 getvarbit    8722944
+19 00a2 setvarbit    12797696
+20 0713 branch       35
+21 0687              0
+22 0195 setvar       35673344
+23 0195 setvar       35673088
+24 035e iload        1
+25 051a switch       3
+26 0713 branch       2
+27 0030 getvarbit    8722944
+28 00a2 setvarbit    12798976
+29 0713 branch       26
+30 0687              0
+31 0195 setvar       35674112
+32 0195 setvar       35673856
+33 035e iload        1
+34 051a switch       4
+35 0713 branch       2
+36 0030 getvarbit    8722944
+37 00a2 setvarbit    12800256
+38 0713 branch       17
+39 0687              0
+40 0195 setvar       35671040
+41 0195 setvar       35670784
+42 035e iload        1
+43 051a switch       5
+44 0713 branch       2
+45 0030 getvarbit    8722944
+46 00a2 setvarbit    12796160
+47 0713 branch       8
+48 0687              0
+49 0195 setvar       35671040
+50 0195 setvar       35670784
+51 035e iload        1
+52 051a switch       6
+53 0713 branch       2
+54 0030 getvarbit    8722944
+55 0195 setvar       35337728
+56 0495 return       0

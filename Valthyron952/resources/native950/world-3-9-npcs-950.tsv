@@ -1,0 +1,130 @@
+# world-3-9: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 1536..2047, y 4608..5119.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 103 rows over 28 distinct ids and 12 regions; 30 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 1605..2024, y 4678..5079.
+# Wiki pages this block draws from, most pins first:
+#   [[Gull]] x30; [[Farmer (Vinesweeper)]] x24; [[Schoolboy]] x13; [[Schoolgirl]] x10; [[Natural historian]] x8
+#   [[Rabbit (Vinesweeper)]] x8; [[Shark (NPC)]] x5; [[Ethereal Expert]] x1; [[Farmer Blinkin]] x1
+#   [[Koftik]] x1
+4504	1787	5079	2	0	Ethereal Expert	world-3-9
+7128	1608	4695	0	0	Farmer	world-3-9
+7128	1608	4717	0	0	Farmer	world-3-9
+7129	1611	4684	0	0	Farmer	world-3-9
+7128	1611	4706	0	0	Farmer	world-3-9
+7130	1611	4728	0	0	Farmer	world-3-9
+7129	1619	4695	0	0	Farmer	world-3-9
+7129	1619	4717	0	0	Farmer	world-3-9
+7130	1621	4706	0	0	Farmer	world-3-9
+7128	1622	4684	0	0	Farmer	world-3-9
+7128	1622	4728	0	0	Farmer	world-3-9
+7130	1630	4695	0	0	Farmer	world-3-9
+7130	1630	4717	0	0	Farmer	world-3-9
+7130	1633	4684	0	0	Farmer	world-3-9
+7130	1633	4728	0	0	Farmer	world-3-9
+7128	1641	4695	0	0	Farmer	world-3-9
+7128	1641	4717	0	0	Farmer	world-3-9
+7129	1644	4684	0	0	Farmer	world-3-9
+7129	1644	4706	0	0	Farmer	world-3-9
+7129	1644	4728	0	0	Farmer	world-3-9
+7129	1652	4695	0	0	Farmer	world-3-9
+7129	1652	4717	0	0	Farmer	world-3-9
+7128	1654	4728	0	0	Farmer	world-3-9
+7128	1655	4684	0	0	Farmer	world-3-9
+7128	1655	4706	0	0	Farmer	world-3-9
+7131	1631	4701	0	0	Farmer Blinkin	world-3-9
+7860	1617	5021	1	5	Gull	world-3-9
+7860	1623	5030	1	5	Gull	world-3-9
+7860	1630	5033	1	5	Gull	world-3-9
+7860	1638	5033	1	5	Gull	world-3-9
+7860	1646	5026	1	5	Gull	world-3-9
+3197	1807	4836	1	0	Gull	world-3-9
+3197	1809	4839	1	0	Gull	world-3-9
+3197	1818	4819	1	0	Gull	world-3-9
+3197	1819	4844	1	0	Gull	world-3-9
+3197	1830	4817	1	0	Gull	world-3-9
+3197	1831	4820	1	0	Gull	world-3-9
+149	1884	4815	0	0	Gull	world-3-9
+150	1888	4831	0	0	Gull	world-3-9
+150	1889	4818	0	0	Gull	world-3-9
+149	1893	4832	0	0	Gull	world-3-9
+149	1896	4819	0	0	Gull	world-3-9
+149	1940	4831	0	0	Gull	world-3-9
+149	1944	4814	0	0	Gull	world-3-9
+150	1948	4833	0	0	Gull	world-3-9
+150	1965	4816	0	0	Gull	world-3-9
+149	2012	4879	0	0	Gull	world-3-9
+150	2013	4818	0	0	Gull	world-3-9
+149	2013	4832	0	0	Gull	world-3-9
+150	2016	4895	0	0	Gull	world-3-9
+150	2017	4882	0	0	Gull	world-3-9
+150	2018	4831	0	0	Gull	world-3-9
+149	2020	4816	0	0	Gull	world-3-9
+149	2021	4896	0	0	Gull	world-3-9
+150	2023	4820	0	0	Gull	world-3-9
+149	2024	4883	0	0	Gull	world-3-9
+1209	2012	4713	1	0	Koftik	world-3-9
+7132	1631	4706	0	0	Mrs. Winkin	world-3-9
+2329	1702	4821	0	0	Muncher	world-3-9
+5969	1737	4950	0	0	Natural historian	world-3-9
+5969	1749	4961	0	0	Natural historian	world-3-9
+5967	1754	4947	0	0	Natural historian	world-3-9
+5966	1758	4973	0	0	Natural historian	world-3-9
+5967	1759	4939	0	0	Natural historian	world-3-9
+5968	1771	4961	0	0	Natural historian	world-3-9
+5966	1772	4980	0	0	Natural historian	world-3-9
+5968	1775	4950	0	0	Natural historian	world-3-9
+7127	1605	4720	0	0	Rabbit	world-3-9
+7126	1606	4702	0	0	Rabbit	world-3-9
+7125	1615	4678	0	0	Rabbit	world-3-9
+7125	1631	4730	0	0	Rabbit	world-3-9
+7126	1633	4678	0	0	Rabbit	world-3-9
+7126	1649	4730	0	0	Rabbit	world-3-9
+7127	1658	4687	0	0	Rabbit	world-3-9
+7125	1658	4705	0	0	Rabbit	world-3-9
+5945	1736	4960	0	0	Schoolboy	world-3-9
+5945	1741	4970	0	0	Schoolboy	world-3-9
+5946	1742	4959	0	0	Schoolboy	world-3-9
+5946	1747	4981	0	0	Schoolboy	world-3-9
+5945	1749	4943	0	0	Schoolboy	world-3-9
+5945	1753	4970	0	0	Schoolboy	world-3-9
+5946	1757	4936	0	0	Schoolboy	world-3-9
+5946	1759	4943	0	0	Schoolboy	world-3-9
+5945	1759	4980	0	0	Schoolboy	world-3-9
+5946	1764	4973	0	0	Schoolboy	world-3-9
+5945	1772	4970	0	0	Schoolboy	world-3-9
+5946	1782	4961	0	0	Schoolboy	world-3-9
+5946	1785	4970	0	0	Schoolboy	world-3-9
+10	1733	4970	0	0	Schoolgirl	world-3-9
+5984	1745	4950	0	0	Schoolgirl	world-3-9
+10	1752	4977	0	0	Schoolgirl	world-3-9
+10	1755	4951	0	0	Schoolgirl	world-3-9
+5984	1763	4975	0	0	Schoolgirl	world-3-9
+5984	1766	4964	0	0	Schoolgirl	world-3-9
+5984	1771	4939	0	0	Schoolgirl	world-3-9
+10	1771	4985	0	0	Schoolgirl	world-3-9
+5984	1773	4959	0	0	Schoolgirl	world-3-9
+10	1783	4951	0	0	Schoolgirl	world-3-9
+5067	1803	4895	0	0	Shark	world-3-9
+5068	1804	4895	0	0	Shark	world-3-9
+5069	1805	4895	0	0	Shark	world-3-9
+468	1950	4819	0	0	Shark	world-3-9
+467	1955	4833	0	0	Shark	world-3-9

@@ -1,0 +1,161 @@
+{{JSCalculator}}
+{{Calc use|Calculator:Template/Farming/Herbs}}
+This calculator determines the expected yield, cost, and profit (or lack thereof) of planting and picking herbs on a ''per patch'' basis. It assumes:
+* [[Skilling success chance]] is scaled to level 99 [[Farming]] only, but practically it may be scaled to level 120 Farming.
+* All prices are based on the [[RuneScape:Grand Exchange Market Watch|Grand Exchange Market Watch]], including seeds, herbs, composts, and potions.
+* The cost of a [[juju farming potion]] is based on the  ''cheapest per dose'' item available. It does not take into account visiting more than one [[herb patch]] per dose; costs can be reduced this way.
+* If any of the [[master farmer outfit]]s are chosen, ''cleaned'' herbs are harvested and taken into account for profit calculations.
+* [[Gout tuber]] and all other quest seeds are excluded from this calculator.
+* Expected yield based on {{Wp|negative binomial distribution}} of <math>\frac{\text{Harvest lives}}{(1-\text{Chance to save})}</math>
+* The combination of patch bomb, Speedy Growth, and Rapid Growth is allowed, and they do not conflict with each other.
+* The rune cost of Rapid Growth is always {{NoCoins|{{GETotalqty|name1=Nature rune|qty1=3|name2=Soul rune|qty2=3}}|c}}, which is the cost of three [[nature rune]]s and three [[soul rune]]s.
+* The number of actions is determined by the harvest lives and [[farming cape]] perk, but not any other items like [[patch bomb]] or [[liquid patch bomb]], as their effects are obvious.
+* Rounding down is used on all base chances as is expected with [[RuneScript]] and as described by Jagex Moderators{{CiteTwitter|author=Mod Kieren|url=https://twitter.com/JagexKieren/status/906202229677359104|date=8 September 2017|quote=The division is always rounded down.|archive=https://archive.is/Mn5cf|archivedate=28 May 2020}}.
+
+==Herbs==
+{{Form calculator
+|page = Calculator:Farming/Herbs
+|cat = Farming
+|template=Calculator:Template/Farming/Herbs
+|form=FarmingHerbForm
+|result=FarmingHerbResult
+|outputtype = basic
+
+|field1={{Form calculator field
+|param = name
+|label = Name
+|default =
+|type = hs
+|range = farming_level,20,1
+}}
+
+|field2={{Form calculator field
+|param = farming_level
+|label = Farming level:
+|default = 1
+|type = int
+|range = 0-120
+}}
+
+|field3={{Form calculator field
+|param = compost_used
+|label = {{plink|Compost|size=x25}}:
+|default = None
+|type = buttonselect
+|range = None,Compost,Supercompost,Ultracompost,Farming master cape
+}}
+
+|field4={{Form calculator field
+|param = auto_compost
+|label = {{plink|Tool leprechaun|pic=Leprechaun 5|size=x25}} auto-compost:
+|default = false
+|type = check
+}}
+
+|field5={{Form calculator field
+|param = plant_power_used
+|label = {{plink|Garden of Kharid#Plant Power|txt=Plant Power seeds|pic=Guam seed 4|size=x25}}:
+|default = 1
+|type = buttonselect
+|range = 1,2,4,7,10
+}}
+
+|field6={{Form calculator field
+|param = magic_secateurs
+|label = {{plink|Magic secateurs|size=x25}}:
+|default = false
+|type = check
+}}
+
+|field7={{Form calculator field
+|param = ring_of_whispers
+|label = {{plink|Ring of Whispers|size=x25}}:
+|default = false
+|type = check
+}}
+
+|field8={{Form calculator field
+|param = potion_used
+|label = {{plink|Juju farming potion|size=x25}}:
+|default = false
+|type = check
+}}
+
+|field9={{Form calculator field
+|param = bountiful_harvest_2
+|label = {{plink|Sydekix's Shop of Balance|pic=Grimy guam|txt=Bountiful Harvest 2 (+7%)}}:
+|default = false
+|type = check
+}}
+
+|field10={{Form calculator field
+|param = boon_of_crondis
+|label = [[Boon of Crondis]]:
+|default = false
+|type = check
+}}
+
+|field11={{Form calculator field
+|param = dwarven_harvester
+|label = {{plink|Dwarven harvester|txt=Dwarven harvester (resource mode)|size=x25}}:
+|default = false
+|type = check
+}}
+
+|field12={{Form calculator field
+|param = outfit_used
+|label = {{plink|Master farming outfit|txt=Elite farming outfit|pic=Master farmer jacket|size=x25}}:
+|default = None
+|type = buttonselect
+|range = None,Crop,Master
+}}
+
+|field13={{Form calculator field
+|param = cape_used
+|label = {{plink|Farming cape|size=x25}} perk:
+|default = false
+|type = check
+|help = A 5% chance per action to instantly harvest all remaining resources from a crop.
+}}
+
+|field14={{Form calculator field
+|param = addon_used
+|label = {{plink|Modified farmer's hat|size=x25}}:
+|default = false
+|type = check
+}}
+
+|field15={{Form calculator field
+|param = scroll_used
+|label = {{plink|Scroll of life|size=x25}}:
+|default = false
+|type = check
+}}
+
+|field16={{Form calculator field
+|param = disease_free
+|label = {{plinkp|Pharm Ecology|size=x25}} Disease-free patch:
+|default = false
+|type = check
+}}
+
+|field17={{Form calculator field
+|param = speedy_growth_used
+|label = {{plink|Sydekix's Shop of Balance#Upgrades|txt=Speedy Growth|pic=Green herb|size=x25}}:
+|default = false
+|type = check
+}}
+
+|field18={{Form calculator field
+|param = rapid_growth_used
+|label = {{plink|Rapid Growth|pic=Rapid Growth icon|size=x25}}:
+|default = false
+|type = check
+}}
+
+}}
+
+==References==
+{{Reflist}}
+
+[[Category:Skill calculators]]

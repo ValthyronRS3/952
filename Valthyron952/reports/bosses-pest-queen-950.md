@@ -1,0 +1,17 @@
+# Pest Queen native950 final encounter
+
+Current-source Pest Queen and supporting creatures are active in the shared port checkout. The real Tiffy conversation leads to the headquarters portal; entering creates the copied final chamber, where Korasi lends her quest sword and Valluta begins the fight. All published skill requirements and implemented preceding quests are checked. Preceding infiltration/Conquest/sacrifice-story content remains separate from this final encounter.
+
+Queen6358 uses51200LP, size5, current1286LP typed maxima, and5000LP incoming cap. She alternates melee/magic based on range, charges a5500LP area attack, and heals after successful charge. Actual native adrenaline-meter input1430:57 performs Korasi's Disrupt:60%adrenaline,230-270%Strength/melee-based Magic damage, proper Magic XP style, melee accuracy, global cooldown and adjacent hostile targets. During a charge it interrupts the queen. The paired cache explicitly redirects quest19780 and Dominion22401 special metadata to reward19784, whose cost is600 native units.
+
+Four drone waves contain4,3,2,1 actors at1000LP each. Only actual archer-sourced NPC damage can kill them. Drones heal the queen. Up to8Void archers accumulate and switch from drones to the queen when none remain. Up to2elite defilers attack archers unless a player diverts them; queen footprint and scenery allow trapping. The charge kills exposed archers, and new ones can arrive. Resonance heals from the actual charge, Reflect/Debilitate reduce it, and Barricade blocks it. No artificial all-drones-dead victory gate is imposed.
+
+Loan custody, exit, teleport out of headquarters, death, retry, final victory and automatic return are implemented. Unsafe death places a grave at4526,5649 outside the portal and destroys the loan sword. Victory is persisted separately from quest174; this scene does not award permanent swords, elite Void armour, whole-quest XP or BeastsKC.
+
+`Native950PestQueenEncounter` accepts caller home, helper actor IDs, required sword, a Dominion context flag and a victory callback. It uses caller-owned battle profiles. Dominion mode removes the quest-specific queen-line trap and requires supplied22401 for charge interruption. No callback writes quest state or quest rewards.
+
+## Verification
+
+`Native950PestQueenAcceptance`:69 native checks pass in `out/combat-prayer-lock` before promotion. Coverage includes encrypted Tiffy/portal/Korasi/Wield/Valluta inputs; current actor health/size/cap; forbidden drone Attack; drone healing; real sword restrictions and damage;60%meter cost, charge interrupt and cooldown; actual Resonance healing/Reflect/Barricade; NPC defiler damage to archers and max2cap; all four drone waves; archer attack on queen; player diversion and queen-line trap; real chamber exit and loan removal; fresh retry; actual charge death with real grave/escrow and destroyed loan; death retry; actual final lethal during first drone wave; saved victory, automatic return and replay refusal. No boss hook failures. A full changed-source compile and native regression run follows promotion in `out/combat-pest-landed`.
+
+All unpublished cadence/damage/support-stat choices, current-versus-old source disagreements, unbound queen/support visuals, missing melee knight allies, familiar-area-damage and broader story/reward limits are explicitly listed in `resources/native950/bosses/pest-queen/LIMITATIONS.md`. No primary server or live player was changed.

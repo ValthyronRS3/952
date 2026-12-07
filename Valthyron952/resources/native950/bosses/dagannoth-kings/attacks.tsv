@@ -1,0 +1,12 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Dagannoth Supreme	2881	RANGED	-	0	1788	0.5	ROLL	LANDING	1	4	-	-	-	Dagannoth Supreme	infobox	37174152	max_ranged = 1788	APX-dk-legacy-flight
+Dagannoth Prime	2882	MAGIC	-	0	1788	0.5	ROLL	LANDING	1	4	-	-	-	Dagannoth Prime	infobox	37156405	max_magic = 1788	APX-dk-legacy-flight
+Dagannoth Rex	2883	MELEE	-	0	1788	0.5	ROLL	LANDING	0	4	-	-	-	Dagannoth Rex	infobox	37156403	max_melee = 1788	-
+Spinolyp magic	2892	MAGIC	-	0	100	0.5	ROLL	LANDING	1	4	spinolyp:1	-	prayerDrain:10	Spinolyp	Infobox Monster; Description	37143989	max_magic = 100; Their magic attacks can drain prayer by 10 if they hit	APX-dk-spinolyp-1
+Spinolyp ranged	2892	RANGED	-	0	100	0.5	ROLL	LANDING	1	4	spinolyp:1	-	poison:68	Spinolyp	Description	37143989	Their ranged attacks can also cause poison, which starts at 68 life points (ranged max unpublished: the magic 100)	APX-dk-spinolyp-2
+const:spinolypRange	2892	-	-	7	7	-	-	-	0	0	-	-	-	Dagannoth Kings/Strategies	Strategy	37112626	numerous spinolyps near the water in the chamber. These can attack the player with weak magic and poisoned ranged attacks (range unpublished)	APX-dk-spinolyp-3
+const:spinolypDivePercent	2892	-	-	50	50	-	-	-	0	0	-	-	-	Spinolyp	Description	37143989	Spinolyps will turn into level 15 suspicious water when dealt enough damage (threshold unpublished)	APX-dk-spinolyp-4
+const:spinolypDiveMinTicks	2892	-	-	8	8	-	-	-	0	0	-	-	-	Spinolyp	Description	37143989	Spinyolps can also dive and disappear into the water for a short time before re-emerging (guide struct 30627; duration unpublished)	APX-dk-spinolyp-5
+const:spinolypDiveMaxTicks	2892	-	-	16	16	-	-	-	0	0	-	-	-	Spinolyp	Description	37143989	dive and disappear into the water for a short time before re-emerging (duration unpublished)	APX-dk-spinolyp-5
+const:spinolypDespawnMinTicks	2892	-	-	500	500	-	-	-	0	0	-	-	-	Dagannoth Kings/Strategies	Strategy	37112626	In an instance, spinolyps appear as normal but tend to completely despawn after 5-10 minutes have passed in the instance without leaving.	-
+const:spinolypDespawnMaxTicks	2892	-	-	1000	1000	-	-	-	0	0	-	-	-	Dagannoth Kings/Strategies	Strategy	37112626	tend to completely despawn after 5-10 minutes have passed in the instance without leaving.	-

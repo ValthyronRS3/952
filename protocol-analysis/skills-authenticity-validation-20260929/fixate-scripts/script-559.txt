@@ -1,0 +1,44 @@
+SCRIPT 559 SWITCHES []
+0 0511 push         (0, -1)
+1 0592 istore       6
+2 035e iload        6
+3 0511 push         (0, 1)
+4 001d add          0
+5 0592 istore       6
+6 035e iload        6
+7 0511 push         (0, 4)
+8 03f2              1
+9 0713 branch       25
+10 0511 push         (0, 0)
+11 0511 push         (0, 9)
+12 0511 push         (0, 5704)
+13 035e iload        6
+14 0511 push         (0, 1)
+15 001d add          0
+16 067c              0
+17 0005              0
+18 0511 push         (0, 0)
+19 0511 push         (0, 9)
+20 0511 push         (0, 7933)
+21 035e iload        6
+22 0511 push         (0, 1)
+23 001d add          0
+24 067c              0
+25 0005              0
+26 0511 push         (0, 0)
+27 0511 push         (0, 9)
+28 0511 push         (0, 7934)
+29 035e iload        6
+30 0511 push         (0, 1)
+31 001d add          0
+32 067c              0
+33 0005              0
+34 0713 branch       -33
+35 035e iload        0
+36 035e iload        1
+37 035e iload        2
+38 035e iload        3
+39 035e iload        4
+40 035e iload        5
+41 0895 gosub        562
+42 0495 return       0

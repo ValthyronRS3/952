@@ -1,0 +1,3 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.*;import java.nio.file.Paths;import java.util.*;
+public final class ExcaliburAvProbe{public static void main(String[]args)throws Exception{Cache.initFlatReadOnly(Paths.get(args[0]));for(int id:new int[]{1168,18069}){AnimationDefinitions d=AnimationDefinitions.getAnimationDefinitions(id);System.out.println("SEQ "+id+" error="+d.decodeFailure+" frames="+Arrays.toString(d.anIntArray2139)+" clip="+d.modernInt25+" sounds="+Arrays.deepToString(d.handledSounds)+" params="+d.clientScriptData);}GraphicDefinitions g=GraphicDefinitions.getGraphicDefinitions(247);System.out.println("SPOT247 model="+g.modelId+" sequence="+g.emoteId);System.exit(0);}}

@@ -1,0 +1,8 @@
+0000 0030 getvarbit    8372480
+0001 0511 push         (0, 1)
+0002 0647 branch_eq    1
+0003 0713 branch       2
+0004 0511 push         (0, 0)
+0005 00a2 setvarbit    8372480
+0006 0495 return       0
+SWITCHES []

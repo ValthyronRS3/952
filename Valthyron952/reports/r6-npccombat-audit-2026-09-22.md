@@ -1,0 +1,171 @@
+# Round 6 stream `npccombat` - audit (22 September 2026)
+
+Scope (prompt `temp/top50/prompts/r6/npccombat.md`, survey `temp/top50/r6/survey/SYNTHESIS.md` section 6,
+bands `combat.md`, `live.md`, `world.md`, `census.md`): goals #11, #8, #29; live defects D5 and the data half
+of D3. Baseline `029136b`, worktree `wt/r6-npccombat`, branch `r6/npccombat`.
+
+Every number below was re-read for this audit, not copied from the survey:
+
+- cache facts: `tools/npccombat/NpcFactsProbe.java` against the read-only 950 cache
+  (outputs `temp/top50/out/r6-npccombat-facts1.txt`, `-facts2.txt`);
+- wiki: pages fetched with `t5_wiki r6-npccombat` into `temp/top50/wiki/r6-npccombat/`, infoboxes expanded
+  per version with `tools/npccombat/wiki_infobox.py`; page ownership of pin ids via the Bucket API
+  (`bucket('npc_id')`, cached as `bucket_npcid_<id>.json` in the same folder);
+- code: file:line references are to `029136b`.
+
+## (a) Defects
+
+### A1. The 910 identity gate refuses 950 identities that a pinned wiki table places (D5)
+
+`Native950NpcCombatCatalog.inspectRunningCache` (`Native950NpcCombatCatalog.java:28-29`) refuses every id
+that `Native950IdValidity` does not call `same`/`restyled`, before any native row is consulted. That table
+compares the 910 dump with the 950 cache; it cannot say anything about an id the 910 data never had. The
+eleven overlay tables (`Native950CityPopulations.AREAS`, `Native950ModernAreas`) already establish each
+placed identity on their own terms: every row carries the cache name, `spawns()` refuses a row whose
+definition no longer hashes to its `npc.<id>=` pin or whose cache name drifted. The catalogue ignores that.
+
+Refused attackable placements that the Lumbridge/Varrock/Falador tables place (verdict from the probe):
+
+| id | cache name, level | verdict | placed by |
+|---|---|---|---|
+| 20499 | Giant spider 4 | REPURPOSED | lumbridge (14) |
+| 20500 / 20501 | Giant rat 4 | REPURPOSED | lumbridge (12 + 7), world-6-6 |
+| 27733 | Swamp frog 4 | UNVERIFIABLE | lumbridge (15) |
+| 14999 | Cow 2 | REPURPOSED | world-5-6 (2) |
+| 9234 | Guard 25 | REPURPOSED | varrock (2) |
+| 9213 | Lumbridge guardsman 9 | REPURPOSED | lumbridge (2) |
+| 2310 | Calf 1 | RENAMED | lumbridge (6), falador |
+| 6112 / 6114 | Duckling / Drake 1 | RENAMED / REPURPOSED | lumbridge, falador |
+| 27566 | Squiggles 1 | UNVERIFIABLE | lumbridge (1) |
+| 30877 | Ram 2 | UNVERIFIABLE | lumbridge (3), falador |
+| 27734 | Jacquelyn (Slayer master) | UNVERIFIABLE | lumbridge (1) - refused by `Native950Slayer` too |
+
+Important consequence for the fix: a 910 JSON row keyed by an unsafe id (for example `combatDefs.json`
+2310 "hp=69 max=11") describes whatever the 910 cache called that number, not the 950 creature. Admitting
+the identity must therefore never admit the 910 rows keyed by it; only a native row may give such a
+creature its numbers.
+
+### A2. Safe identities with no combat row, or an invalid one (D5)
+
+| id | name, level | why refused today |
+|---|---|---|
+| 8638, 11232-11241 | Goblin 2 | no `combatDefs.json` row ("missing authored combat row") |
+| 13247-13250 | Goblin 5 | same |
+| 708 | Imp 5 | same |
+| 2694 | Duckling 1 | same |
+| 16208 | Spellwisp 18 | same (Draynor, Wizards' Tower) |
+| 8339 | Shady stranger 56 | same (Draynor) |
+| 16207 | Lesser demon 70 | same (Wizards' Tower basement) |
+| 61 | Spider 1 | "invalid authored combat stats": `npcstats.json` attack 0 |
+
+Their 910 stat rows are also wrong where they exist (goblins 8/8 against the wiki's 2/2).
+
+### A3. Legacy-unit max hits (data half of D3)
+
+`Native950NpcCombatCatalog.java:194-196` keeps the authored 910 figure with `exactMaxHit=false`, which the
+roll at `Native950MeleeCombat.java:526` turns into multiples of 100 life points. The profile publishes no
+life-point maximum, so the round-6 LP-resolution roll (`combatmath`) has nothing to read. Wiki maxima
+(infobox `max_melee`) against the cache store (param 641 = LP x10) for the placed rows:
+
+| ids | wiki page#version | wiki max LP | cache 641 | today |
+|---|---|---|---|---|
+| 7873-7879 | Man#Lumbridge (1-7) | 8 | 80 | 0 or 100 LP |
+| 7880-7884 | Woman#Lumbridge (1-5) | 8 | 80 | 0 or 100 LP |
+| 41, 1017, 2313-2315 | Chicken (Brown/White) | 15 | 150 | 0 or 100 LP |
+| 47, 2682 | Rat#Common / #Stronghold of Security | 4 | 40 | 0 or 100 LP |
+| 6088-6090 | Zombie rat 1-3 | 8 | 80 | 0 or 100 LP |
+| 2674 | Thief#Port Sarim | 40 | 400 | 0, 100 or 200 LP |
+| 5926 | Thief#Varrock (1) | 40 | **432** (disagrees) | 0, 100 or 200 LP |
+| 3264-3267 | Goblin#1-4 (level 11) | 160 | 1600 | 0 or 100 LP |
+| 8874 | Dark wizard#Varrock stone circle (10) | Necromancy (see C5) | 8881=2000 | 0, 100 or 200 LP |
+| 12345-12347 | no infobox names these ids | - | 120 | 0 or 100 LP |
+| 182 | no infobox names this id | - | 760 | 0, 100 or 200 LP |
+
+The Lumbridge Men and Women also fight with the 910 Attack/Defence 3/3 (wiki 2/2).
+
+### A4. Slayer
+
+1. `resources/native950/slayer-monsters-950.tsv` was generated by `tools/build_slayer_tables.py:124`, which
+   keeps a creature only when `profile == "true"` in the fourth-pass sweep
+   (`reports/slayer-audit-evidence/slayer-categories.tsv`: 905 of 3,265 rows). Ranged and magic creatures
+   were added to the catalogue afterwards (#10) and the table was never regenerated.
+2. `Native950Slayer.populatedCategories` (`Native950Slayer.java:109-120`) reads `World.getNPCs()`, which only
+   holds the regions loaded since boot, so the task pool depends on where players have walked.
+3. Abyssal demons (see C6 for the cache evidence): every master's "Abyssal demons" row is category 180,
+   but the abyssal demon NPCs carry category 42, so an abyssal demon kill can never credit the task.
+4. Jacquelyn 27734 is carried `enabled=0` (`slayer-masters-950.tsv`) and refused by
+   `Native950Slayer.verifyCacheBindings`/`liveMaster` (`:50`, `:82`) on the same identity gate as A1.
+5. A development Turael (legacy `data/npcs/spawns.json` row 2: 8461 at 3219,3258) stands in Lumbridge; the
+   hybrid takeover (`Native950CityPopulations.suppresses`) keeps it because no table re-places 8461 there.
+   Retail Turael is only in Burthorpe (the master table's own spawn, 2890,3548).
+
+## (b) Missing content the framework supports
+
+- `Profile.maxHitLifePoints()` (wiki LP, -1 when unknown) for `combatmath`.
+- A startup report of refused attackable placements per town with a reason each.
+- A static placed-and-admitted index (for Slayer, and for the report).
+
+## (c) Out of reach or not this stream's, and why
+
+- **Attack animations for the new rows.** None of the ids in A1-A2 carries NPC param 2816 (the struct the
+  round-4 chain starts from); the probe prints every parameter each definition carries. They swing
+  silently, as every creature without that chain does. Guessing a sequence is forbidden.
+- **Woman, Warrior, Archer, Monk and Wizard 32424-32436** (named in the survey plan): the 950 definitions
+  carry no Attack option (`Talk to|Pickpocket` or `Talk to`; 32428/32432 have no options at all), so they
+  are not attackable placements and need no combat row. The survey's "unverified legacy NPC identity" log
+  line for them is printed before the Attack check, which is why they looked refused.
+- **Ram 30877**: the wiki page is "Ram (Blooming Burrow)", an `{{Infobox NPC}}` for an unreleased NPC
+  with no combat statistics, so no row can be authored; it stays refused with that reason.
+- **Drops** for creatures admitted through A1 (`Native950NpcDrops.roll` and `Native950SummoningCharms.roll`
+  refuse unsafe identities, correctly: `drops.json` is keyed by 910 ids). Owned by `drops`.
+- **The NPC hit roll** (RS2 accuracy, the 10-LP unit) is `combatmath`'s; this stream only publishes data.
+- **Necromancy-typed NPC damage** (Dark wizard 8874 carries combat class 17): the engine has three damage
+  types; see C5.
+- Special attackers needing encounter scripts, White Knights, Barbarians, Hobgoblins and the rest of
+  Falador/Varrock: breadth after Lumbridge and Draynor, as far as time allows; anything left is listed.
+
+## C. Evidence notes
+
+C1. Goblin (Lumbridge) - the wiki page `Goblin (Lumbridge)` (Bucket: ids 11232/11234/11236/11238/11240 are
+its versions 1-5, 12353/12355/12357 versions 6-8) publishes level 2, 550 LP, max_melee 40, speed 4,
+attack 2, defence 2, acc_melee 20, armour 120. `Goblin` box 2 publishes the same line for 8638 and
+11233-11241 (odd) and level 5 (1,300 LP, max 80, 4/4, acc 40, armour 140) for 13247-13250. Cache: 641=400,
+29=20, 2865=120, 14=4 (level 2); 641=800, 29=40, 2865=140 (level 5). All agree.
+
+C2. Giant rat 20500/20501 (wiki `Giant rat` Level 4 grey/brown): 1,100 LP, max 40, speed 4, attack 4,
+defence 2, armour 110, **acc_melee 50 where cache param 29 is 40**. The cache is retail for this revision;
+both are recorded and the cache value is what the catalogue reads.
+
+C3. Giant spider 20499 and Spider 61: primary style ranged on the wiki, cache combat class 26=2, both
+641 and 643 carry the maximum. They keep a one-tile reach (nothing publishes a creature reach) and deal
+ranged-typed damage, the contract `Native950CombatRowCorrections` already uses for promoted creatures.
+
+C4. Lumbridge guardsman 9213 is the wiki page `Lumbridge guardsman (Lumbridge Market)` (level 9, 350 LP,
+max 28, 7/7, acc 171, armour 171); the page `Lumbridge guardsman` is the non-combat 14936/14938. Guard 9234
+is `Guard (Varrock)#Female` (level 25, 900 LP, max 72, 18/18, 292/292).
+
+C5. Dark wizard 8874: the 950 definition carries combat class 26=17 (Necromancy), 8879=102 and 8881=2000,
+matching the wiki's version 10 `acc_necromancy10 = 102`; the wiki notes "One variant also now uses
+necromancy instead of magic". The engine has no Necromancy damage type for creatures.
+
+C6. Abyssal demons: cache enum 1563 has both 42 "Abyssal Demons" and 180 "Abyssal demons". Param 50 is 42
+on every abyssal demon (1615, 21502, 22496, 29342) and 180 on the Abyss variants (beast 28781/29351, savage
+28782/29352, lord 28783/29353); no NPC carries 181-183. A scan of every cache enum for a 42/180 relation
+(`SlayerCategoryEnumProbe`) found none. The wiki `Abyssal demon` page: the Abyss variants "may be fought
+instead when assigned abyssal demons as a slayer task"; `Abyssal beast` lists slayercat "Abyssal beasts,
+Abyssal demons, Demons". So task 180 is the assignment and category 42 is the creature family it names.
+
+C7. Jacquelyn: wiki infobox id 27734, options "Talk to, Get task, Trade, Rewards", 1 point per task with
+Smoking Kills; `Module:Slayer assignments/Jacquelyn` rows are already in `slayer-assignments-950.tsv`.
+
+## Plan (priority order)
+
+1. Identity gate: a `Native950PlacedIdentities` index of ids a pinned overlay table places; the catalogue and
+   Slayer admit them, and an admitted-but-unsafe id may only fight with a native row.
+2. `Native950NativeCombatRows` (table + SHA-256 pins, cache re-check at startup): the goblins, giant
+   rats/spider, swamp frog, spider, imp, cow, guards, then Lumbridge/Draynor by count; the legacy-unit rows
+   of A3 with their wiki LP maxima; `Native950NpcCombatProfile.maxHitLifePoints()`.
+3. Startup report per town, before/after, measured.
+4. Slayer: regenerate the monster table without the profile filter, static index, 42/180 alias,
+   Jacquelyn enabled, dev Turael suppressed.
+5. Regressions that fail on 029136b through real encrypted NPC clicks; report with LIVE TEST STEPS.

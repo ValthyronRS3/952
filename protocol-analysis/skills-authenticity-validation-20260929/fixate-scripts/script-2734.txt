@@ -1,0 +1,58 @@
+SCRIPT 2734 SWITCHES [{2351: 1, 53065: 30, 53055: 30, 53050: 30, 53043: 30, 53060: 30}, {51806: 1, 51808: 1, 51810: 1, 51804: 1}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       41
+3 0511 push         (0, 94)
+4 0511 push         (0, 12)
+5 0064              0
+6 0511 push         (0, 2568)
+7 0647 branch_eq    1
+8 0713 branch       22
+9 035e iload        1
+10 0511 push         (0, 440)
+11 0647 branch_eq    15
+12 035e iload        1
+13 0511 push         (0, 47066)
+14 0647 branch_eq    1
+15 0713 branch       3
+16 035e iload        2
+17 0511 push         (0, 3)
+18 0647 branch_eq    8
+19 035e iload        1
+20 0511 push         (0, 47067)
+21 0647 branch_eq    1
+22 0713 branch       8
+23 035e iload        2
+24 0511 push         (0, 3)
+25 0647 branch_eq    1
+26 0713 branch       4
+27 035e iload        3
+28 0511 push         (0, 1)
+29 0730              0
+30 0592 istore       3
+31 0713 branch       12
+32 035e iload        1
+33 051a switch       1
+34 0713 branch       9
+35 035e iload        0
+36 0895 gosub        17423
+37 0511 push         (0, 1)
+38 0647 branch_eq    1
+39 0713 branch       4
+40 035e iload        1
+41 035e iload        2
+42 0511 push         (0, 1)
+43 0495 return       0
+44 035e iload        0
+45 035e iload        1
+46 035e iload        3
+47 0895 gosub        20150
+48 0592 istore       3
+49 035e iload        1
+50 035e iload        2
+51 035e iload        3
+52 0495 return       0
+53 0511 push         (0, -1)
+54 0511 push         (0, 0)
+55 0511 push         (0, 0)
+56 0495 return       0

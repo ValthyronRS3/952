@@ -1,0 +1,35 @@
+SCRIPT 12119 SWITCHES []
+0 0511 push         (2, '')
+1 0717 sstore       0
+2 0511 push         (0, -1)
+3 0592 istore       2
+4 0511 push         (0, -1)
+5 0592 istore       3
+6 0511 push         (0, -1)
+7 0592 istore       4
+8 0511 push         (0, -1)
+9 0592 istore       5
+10 0511 push         (0, -1)
+11 0592 istore       6
+12 0511 push         (0, 0)
+13 0592 istore       7
+14 035e iload        0
+15 035e iload        1
+16 0895 gosub        11776
+17 0592 istore       7
+18 0592 istore       6
+19 0592 istore       5
+20 0592 istore       4
+21 0592 istore       3
+22 0592 istore       2
+23 0717 sstore       0
+24 035e iload        3
+25 035e iload        4
+26 035e iload        5
+27 035e iload        6
+28 0495 return       0
+29 0511 push         (0, -1)
+30 0511 push         (0, -1)
+31 0511 push         (0, -1)
+32 0511 push         (0, -1)
+33 0495 return       0

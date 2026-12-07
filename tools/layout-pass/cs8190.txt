@@ -1,0 +1,107 @@
+SWITCHES [{0: 1, 1: 14, 2: 27, 3: 40, 4: 53, 5: 66}]
+0 0511 push         (0, -1)
+1 0592 istore       1
+2 0511 push         (0, -1)
+3 0592 istore       2
+4 0511 push         (0, -1)
+5 0592 istore       3
+6 0511 push         (0, -1)
+7 0592 istore       4
+8 0511 push         (0, -1)
+9 0592 istore       5
+10 0511 push         (0, -1)
+11 0592 istore       6
+12 035e iload        0
+13 051a switch       0
+14 0713 branch       77
+15 0511 push         (0, 0)
+16 0592 istore       1
+17 0511 push         (0, 1)
+18 0592 istore       2
+19 0511 push         (0, 2)
+20 0592 istore       3
+21 0511 push         (0, 3)
+22 0592 istore       4
+23 0511 push         (0, 28)
+24 0592 istore       5
+25 0511 push         (0, 34)
+26 0592 istore       6
+27 0713 branch       64
+28 0511 push         (0, 4)
+29 0592 istore       1
+30 0511 push         (0, 5)
+31 0592 istore       2
+32 0511 push         (0, 6)
+33 0592 istore       3
+34 0511 push         (0, 7)
+35 0592 istore       4
+36 0511 push         (0, 29)
+37 0592 istore       5
+38 0511 push         (0, 35)
+39 0592 istore       6
+40 0713 branch       51
+41 0511 push         (0, 8)
+42 0592 istore       1
+43 0511 push         (0, 9)
+44 0592 istore       2
+45 0511 push         (0, 10)
+46 0592 istore       3
+47 0511 push         (0, 11)
+48 0592 istore       4
+49 0511 push         (0, 30)
+50 0592 istore       5
+51 0511 push         (0, 36)
+52 0592 istore       6
+53 0713 branch       38
+54 0511 push         (0, 12)
+55 0592 istore       1
+56 0511 push         (0, 13)
+57 0592 istore       2
+58 0511 push         (0, 14)
+59 0592 istore       3
+60 0511 push         (0, 15)
+61 0592 istore       4
+62 0511 push         (0, 31)
+63 0592 istore       5
+64 0511 push         (0, 37)
+65 0592 istore       6
+66 0713 branch       25
+67 0511 push         (0, 16)
+68 0592 istore       1
+69 0511 push         (0, 17)
+70 0592 istore       2
+71 0511 push         (0, 18)
+72 0592 istore       3
+73 0511 push         (0, 19)
+74 0592 istore       4
+75 0511 push         (0, 32)
+76 0592 istore       5
+77 0511 push         (0, 38)
+78 0592 istore       6
+79 0713 branch       12
+80 0511 push         (0, 20)
+81 0592 istore       1
+82 0511 push         (0, 21)
+83 0592 istore       2
+84 0511 push         (0, 22)
+85 0592 istore       3
+86 0511 push         (0, 23)
+87 0592 istore       4
+88 0511 push         (0, 33)
+89 0592 istore       5
+90 0511 push         (0, 39)
+91 0592 istore       6
+92 035e iload        1
+93 035e iload        2
+94 035e iload        3
+95 035e iload        4
+96 035e iload        5
+97 035e iload        6
+98 0495 return       0
+99 0511 push         (0, 0)
+100 0511 push         (0, 0)
+101 0511 push         (0, 0)
+102 0511 push         (0, 0)
+103 0511 push         (0, 0)
+104 0511 push         (0, 0)
+105 0495 return       0

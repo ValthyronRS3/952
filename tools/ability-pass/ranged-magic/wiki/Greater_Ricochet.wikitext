@@ -1,0 +1,111 @@
+{{Infobox Ability
+|name = Greater Ricochet
+|image = Greater Ricochet.png
+|release = [[7 December]] [[2020]]
+|update = TWIR: Raksha!
+|skill = Ranged
+|type = Basic
+|target = Multi
+|adrenaline = +9
+|members = Yes
+|level = 67
+|damage = 135%
+|cooldown = 10.2
+|equipment = Any
+|description = Fire a shot which ricochets off the target.
+* 75-85% [[File:Ability damage.png|16px]] Ranged damage to the target and up to 6 enemies within 5 tiles of the target.
+* The target will be hit for an additional 15-20% [[File:Ability damage.png|16px]] Ranged damage (4-6% [[File:Ability damage.png|16px]] Ranged damage after 2 hits) for each enemy that cannot be found.
+* Generates 9% [[File:Adrenaline.png|16px]] Adrenaline.
+
+
+{{Tcond|With [[Caroming]] perk}}<br>
+Invention perk: Caroming (rank [number]).
+|anim = Greater Ricochet.gif
+|animresize = 200
+|id = 45048
+|sfx=Ability-Ricochet.wav}}
+'''Greater Ricochet''' is an upgraded version of the [[Ricochet]] ability, requiring level 67 [[Ranged]] to use. It is unlocked by reading a [[Greater Ricochet ability codex]], replacing the former ability. On [[free-to-play]] worlds, the ability will temporarily revert back to Ricochet.
+
+Like the ricochet ability, the ability hits a primary target for 75-85% [[ability damage]], and will also strike nearby targets within a 5 square radius of the primary target, with the arrows returning to the primary target if not enough secondary targets are found for 15-20% ability damage. Greater Ricochet increases the number of secondary targets from 2 to 6, however these last 4 arrows have severely reduced damage if they return to the primary target, only dealing 4-6% ability damage.
+
+Ricochet is a multi-hit ability, so it has synergy with [[Searing Winds]] for increased damage and [[Imbue: Shadows]] for generating adrenaline, as well as special ammo that has on-hit effects, such as [[Hydrix bakriminel bolts (e)]] or [[Bik arrow]]s.
+
+The [[Caroming]] perk increases each hit of Ricochet by a flat +4% ability damage per rank. Both Searing Winds and Caroming add flat damage to the secondary arrows, so even though arrows 4 to 7 only have a base of 5% ability damage if they return to the primary target, with Caroming 4 and searing winds these arrows are increased to 41% ability damage each.
+
+==Mechanics==
+Any secondary shots that land on the primary target appear as '''separate''' hitsplats and appear 1 [[game tick]] later than the initial shot. The separate hitsplats ensure that these hits are not subjected to the [[damage cap]] that a larger, single hitsplat would be affected by. The section below indicates how the ability works with flat damage increases.
+
+The table below lists the damage ranges of the '''combined''' hits without any other damage modifiers for the sake of simple comparison to other abilities. However, as stated above, because the hits are separate, the average damage from Greater Ricochet is notably better than the abilities to which it is being compared.
+
+{| class="wikitable" style="text-align:center;"
+|+ Table of Greater Ricochet damage ranges on primary target
+! Number of Greater Ricochet arrows<br/>unable to find secondary targets
+! Average damage
+! with [[Caroming]] 4
+! with [[Searing Winds]]
+! with [[Caroming]] 4 and [[Searing Winds]]
+|-
+| 0 || {{#expr:80+0*17.5}}%  || {{#expr:80+0*17.5+1*16}}% || {{#expr:80+0*17.5+1*20}}% || {{#expr:80+0*17.5+1*36}}%
+|-
+| 1 || {{#expr:80+1*17.5}}%  || {{#expr:80+1*17.5+2*16}}% || {{#expr:80+1*17.5+2*20}}%  || {{#expr:80+1*17.5+2*36}}%
+|-
+| 2 || {{#expr:80+2*17.5}}%  || {{#expr:80+2*17.5+3*16}}% || {{#expr:80+2*17.5+3*20}}%  || {{#expr:80+2*17.5+3*36}}%
+|-
+| 3 || {{#expr:80+2*17.5+1*5}}%  || {{#expr:80+2*17.5+1*5+4*16}}% || {{#expr:80+2*17.5+1*5+4*20}}% || {{#expr:80+2*17.5+1*5+4*36}}%
+|-
+| 4 || {{#expr:80+2*17.5+2*5}}%  || {{#expr:80+2*17.5+2*5+5*16}}% || {{#expr:80+2*17.5+2*5+5*20}}% || {{#expr:80+2*17.5+2*5+5*36}}%
+|-
+| 5 || {{#expr:80+2*17.5+3*5}}%  || {{#expr:80+2*17.5+3*5+6*16}}% || {{#expr:80+2*17.5+3*5+6*20}}% || {{#expr:80+2*17.5+3*5+6*36}}%
+|-
+| 6 || {{#expr:80+2*17.5+4*5}}%  || {{#expr:80+2*17.5+4*5+7*16}}% || {{#expr:80+2*17.5+4*5+7*20}}% || {{#expr:80+2*17.5+4*5+7*36}}%
+|}
+
+==Notable interactions==
+The equipment and abilities below affect the potential of Greater Ricochet and take into account the use of Caroming 4 perk.
+* [[Searing Winds]] adds a flat 20% ability damage to each hit, so up to 140% ability damage if all 7 arrows hit the primary target.
+* [[Caroming]] adds a flat 4% ability damage per rank to each hit, so up to 112% ability damage at rank 4 if all 7 arrows hit the primary target.
+* [[Imbue: Shadows]] causes Ranged attacks to generate 5% adrenaline for each hit; therefore, Greater Ricochet will generate 35% adrenaline regardless of how many additional targets the shots hit.
+* Greater Ricochet applies in [[Player killing|PvP]] whilst in [[Multicombat area]]s. Otherwise, the ability will hit only once.
+* Greater Ricochet is particularly useful against [[Damage cap#Monsters with damage caps|monsters with damage caps]].
+* When paired with [[Eldritch crossbow]]'s [[Weapon Special attack|special attack]], ''Split Soul'', the hitsplats do not suffer as much from the diminishing returns that an equivalent damage total from a large single hit would deal while under the effect of ''Split Soul''.
+* Up to seven stacks of [[black stone arrows]] can be applied to the primary target.
+* [[Enchanted bolts]] have a chance to activate on every hitsplat of Greater Ricochet, effectively increasing the likelihood that enchanted bolts activate up to seven times. Most bolt types, like [[dragon bolts (e)]]/[[dragonstone bakriminel bolts (e)]] and [[onyx bolts (e)]]/[[onyx bakriminel bolts (e)]], do not do a lot of damage with the later hits.
+** [[Ruby bolts (e)]]/[[Ruby bakriminel bolts (e)]] damage is not dependent on the damage of the attack, making them particularly strong with the later, weaker hits.
+** The player can utilise the effect of [[ascendri bolts (e)]]/[[hydrix bakriminel bolts (e)]], ''Deathmark'', with Greater Ricochet for further adrenaline gain.
+*** [[Natural Instinct]] may be used prior to Greater Ricochet as its 100% adrenaline gain affects ''Deathmark''. This can lead a player to obtain 100% adrenaline with one Greater Ricochet if lucky enough.
+
+==Achievements==
+* {{Achievement|Unlocking Expertise}}
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Part 1 - Combat Style Modernisation|date=2 March 2026}}
+** Ranged level: 45 → 67
+** Adrenaline gain: 8% → 9%
+** Now includes the previous Caroming 4 effect by default: hits 4 additional times beyond Ricochet.
+** Initial hit average damage: 70% → 80%.
+** Average damage of additional hits to main target: 35% → 17.5%
+** Average damage of additional hits to main target after 2 hits: 12.5% → 5%
+
+* {{UL|type=update|update=Update:Combat Update & Thok's Smashing Buffs- This Week In RuneScape|date=4 March 2024}}
+** Damage range:
+*** Initial hit: 20-100% → 65-75%
+*** First 2 additional hits: 10-50% → 30-40%
+*** Further additional hits (Caroming): 5-15% → 10-15%
+** Damage rolls are now unlinked.
+
+* {{UL|type=patch|update=This Week in RuneScape: Ninja Strike 25 & Senntisten Archaeology|date=16 August 2021}}
+** With Greater Ricochet we felt that the amount of damage it did was too strong given the short cooldown and the fact it is classified as a Greater basic ability.
+*** Rather than target synergies with on-hit effects, we have chosen to tone down the upfront damage to a point where we feel it sits comfortably alongside our other Greater abilities.
+*** This means in order to get the most out of Greater Ricochet you want to focus on utilising on-hit effects (e.g Split Soul or bolt effects). Furthermore to this we have changed the interaction with the Enchanted Ruby bolts to no longer downscale the damage they do with the latter hits. The first three hits remain unchanged at 20-100%, 10-50%, 10-50% ability damage respectively.
+**** Any additional hits, as a result of the Caroming perk have been toned to 5-15% ability damage, down from 10-50%.
+**** Enchanted Ruby bolts will no longer scale their damage down when triggered as part of Greater Ricochet.
+
+* {{UL|type=update|update=TWIR: Raksha!|date=7 December 2020}}
+** Added to game.
+}}
+
+{{Ranged Abilities}}

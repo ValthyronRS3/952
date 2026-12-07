@@ -1,0 +1,29 @@
+// script 20491 args int=1 str=0
+0000 iload                        0
+0001 push                         -1
+0002 branch_eq                    5
+0003 iload                        0
+0004 op947_79a                    0
+0005 push                         344
+0006 branch_ne                    1
+0007 branch                       2
+0008 push                         206
+0009 return                       0
+0010 getvarbit                    5856000 ; varbit 22875
+0011 istore                       1
+0012 iload                        0
+0013 push                         1409024
+0014 op947_72a                    0
+0015 iload                        1
+0016 op947_73d                    1
+0017 branch                       2
+0018 push                         0
+0019 istore                       1
+0020 iload                        0
+0021 push                         1409025
+0022 iload                        1
+0023 db_getfield                  0
+0024 return                       0
+0025 push                         -1
+0026 return                       0
+SWITCHES []

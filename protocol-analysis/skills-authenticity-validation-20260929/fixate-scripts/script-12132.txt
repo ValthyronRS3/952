@@ -1,0 +1,57 @@
+SCRIPT 12132 SWITCHES []
+0 0030 getvarbit    7741952
+1 035e iload        0
+2 0222              0
+3 0511 push         (0, 1)
+4 0647 branch_eq    1
+5 0713 branch       3
+6 0895 gosub        12125
+7 0895 gosub        12128
+8 0495 return       0
+9 035e iload        0
+10 0511 push         (0, 1)
+11 001d add          0
+12 0592 istore       1
+13 0030 getvarbit    7746304
+14 0511 push         (0, 0)
+15 0647 branch_eq    1
+16 0713 branch       3
+17 035e iload        1
+18 00a2 setvarbit    7746304
+19 0713 branch       27
+20 0030 getvarbit    7746560
+21 0511 push         (0, 0)
+22 0647 branch_eq    1
+23 0713 branch       3
+24 035e iload        1
+25 00a2 setvarbit    7746560
+26 0713 branch       20
+27 0030 getvarbit    7746816
+28 0511 push         (0, 0)
+29 0647 branch_eq    1
+30 0713 branch       3
+31 035e iload        1
+32 00a2 setvarbit    7746816
+33 0713 branch       13
+34 0030 getvarbit    7747072
+35 0511 push         (0, 0)
+36 0647 branch_eq    1
+37 0713 branch       3
+38 035e iload        1
+39 00a2 setvarbit    7747072
+40 0713 branch       6
+41 0030 getvarbit    7747328
+42 0511 push         (0, 0)
+43 0647 branch_eq    1
+44 0713 branch       2
+45 035e iload        1
+46 00a2 setvarbit    7747328
+47 0511 push         (0, 40090)
+48 0511 push         (0, 1)
+49 0511 push         (0, 0)
+50 0511 push         (0, 120)
+51 0511 push         (0, 350)
+52 05e9              0
+53 0895 gosub        12125
+54 0895 gosub        12128
+55 0495 return       0

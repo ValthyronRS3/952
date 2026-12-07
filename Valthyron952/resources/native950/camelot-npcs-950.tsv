@@ -1,0 +1,26 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 0 of 7 rows are blocked.
+#
+# 7 source rows -> 7 placed rows over 7 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS seers-catherby (29 Sep 2026): Merlin added from [[Merlin]] map1 pin (2767,3499,1); the pin's id 213 is
+# unnamed in this cache, the infobox id1 249 is the named Merlin.
+251	2764	3515	0	0	King Arthur	camelot
+242	2766	3511	1	0	Sir Bedivere	camelot
+239	2759	3515	1	0	Sir Lancelot	camelot
+245	2754	3515	0	0	Sir Lucan	camelot
+3787	2754	3509	0	0	Sir Palomedes	camelot
+243	2755	3512	1	0	Sir Tristram	camelot
+6169	2751	3506	2	0	Squire	camelot
+249	2767	3499	1	0	Merlin	camelot

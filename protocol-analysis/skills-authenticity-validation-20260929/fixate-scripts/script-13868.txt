@@ -1,0 +1,14 @@
+SCRIPT 13868 SWITCHES []
+0 01ca getvar       33598720
+1 0511 push         (0, 1)
+2 0647 branch_eq    4
+3 0030 getvarbit    775168
+4 0511 push         (0, 1)
+5 0647 branch_eq    1
+6 0713 branch       1
+7 0495 return       0
+8 0511 push         (0, 1983)
+9 035e iload        0
+10 01ca getvar       34059008
+11 0895 gosub        185
+12 0495 return       0

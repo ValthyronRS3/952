@@ -1,0 +1,16 @@
+package com.rs.game.player.client;
+import com.rs.game.*;import com.rs.game.npc.NPC;import com.rs.game.player.Player;import java.util.*;
+final class Native950ShadowReefRooms {
+ final Native950ShadowReefRun run;final Map<Integer,NPC> actors=new LinkedHashMap<>();final List<Gate> gates=new ArrayList<>();final Native950BossObjects.Handle[] artefacts=new Native950BossObjects.Handle[2];
+ static final WorldTile[] ARTEFACTS={new WorldTile(5295,8992,1),new WorldTile(5339,9003,1)};
+ Native950ShadowReefRooms(Native950ShadowReefRun r){run=r;if(run.progress.minibosses==0){List<Integer> choices=new ArrayList<>();for(int i=0;i<16;i++)choices.add(i);Native950BossRandom random=Native950BossRandom.seeded(run.progress.seed);for(int i=15;i>0;i--)Collections.swap(choices,i,random.between(0,i));for(int i=0;i<(Native950EliteDungeonSpotlight.active(3)?5:4);i++)run.progress.minibosses|=1<<choices.get(i);}
+ for(Map<String,String> row:Native950BossDataTable.load(run.KEY,"rooms.tsv")){int index=n(row,"index");if(run.progress.done(index)||index>=280&&(run.progress.minibosses&(1<<(index-280)))==0)continue;spawn(index,n(row,"npcId"),new WorldTile(n(row,"x"),n(row,"y"),n(row,"plane")),index>=280,n(row,"floor"));}
+ for(Map<String,String> row:Native950BossDataTable.load(run.KEY,"barriers.tsv"))gates.add(new Gate(row));for(int i=0;i<2;i++)if(!run.progress.done(318+i))artefacts[i]=run.battle.placeObject(14913,10,i==0?1:3,ARTEFACTS[i],0);update();}
+ NPC spawn(int index,int id,WorldTile at,boolean mini,int floor){run.battle.setAddRewards(id,index<0?Native950BossBattle.AddRewards.NONE:Native950BossBattle.AddRewards.TASKS_ONLY);NPC n=run.battle.spawn(id,at,run.profile(id),new Native950ShadowReefMob(this,index,mini,floor));if(index>=0)actors.put(index,n);return n;}
+ void defeated(int index,NPC npc,boolean mini,int floor){if(index<0||run.progress.done(index))return;run.progress.mark(index);update();run.save();for(Player p:Native950BossLoot.ranking(run.battle,npc).keySet()){Native950AchievementEliteDungeonKills.reef(run,p,npc,index,mini);if(mini)Native950BSysEliteDungeons.tokens(p,run.progress.story?500:5000);Native950ShadowReefLoot.mob(run,npc,p,mini,floor);}}
+ boolean accepts(WorldObject o,int op){if(op!=1||o.getId()!=14913)return false;for(int i=0;i<2;i++)if(!run.progress.done(318+i)&&o.matches(run.tile(ARTEFACTS[i])))return true;return false;}
+ void activate(WorldObject o){for(int i=0;i<2;i++)if(!run.progress.done(318+i)&&o.matches(run.tile(ARTEFACTS[i]))){run.progress.mark(318+i);if(artefacts[i]!=null)artefacts[i].replace(14914);update();run.save();}}
+ void update(){for(Gate g:gates)g.update();}
+ static int n(Map<String,String> r,String key){return Integer.parseInt(r.get(key));}
+ final class Gate{final int[] links;final int needed;Native950BossObjects.Handle handle;boolean opened;Gate(Map<String,String> r){String[] raw=r.get("links").split(",");links=new int[raw.length];for(int i=0;i<raw.length;i++)links[i]=Integer.parseInt(raw[i]);needed=n(r,"needed");if(!cleared())handle=run.battle.placeObject(n(r,"id"),n(r,"type"),n(r,"rotation"),new WorldTile(n(r,"x"),n(r,"y"),n(r,"plane")),0);else opened=true;}boolean cleared(){int count=0;for(int i:links)if(i>=277&&i<=279?(run.progress.bosses&(1<<(i-277)))!=0:run.progress.done(i))count++;return count>=needed;}void update(){if(!opened&&cleared()){opened=true;if(handle!=null)handle.remove();}}}
+}

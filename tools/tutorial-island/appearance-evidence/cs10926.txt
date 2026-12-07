@@ -1,0 +1,27 @@
+0000 035e iload        1
+0001 0511 push         (0, 0)
+0002 0647 branch_eq    1
+0003 0713 branch       18
+0004 035e iload        2
+0005 0511 push         (0, 1)
+0006 0647 branch_eq    1
+0007 0713 branch       14
+0008 0511 push         (2, 'You cannot use this to increase your ')
+0009 0511 push         (0, 17)
+0010 0511 push         (0, 36)
+0011 0511 push         (0, 680)
+0012 035e iload        0
+0013 067c              0
+0014 0511 push         (2, ' skill.')
+0015 0267              3
+0016 062c              0
+0017 0511 push         (0, 10046)
+0018 0511 push         (0, 1)
+0019 0511 push         (0, 0)
+0020 0511 push         (0, 150)
+0021 0547              0
+0022 035e iload        1
+0023 0495 return       0
+0024 0511 push         (0, 0)
+0025 0495 return       0
+SWITCHES []

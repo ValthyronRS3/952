@@ -1,0 +1,24 @@
+{{Dialogue|scenery}}
+
+==Pay respects==
+* {{transcript missing}}
+
+==Offer chronicle fragments==
+===Without any chronicle fragments===
+* {{tbox|You don't have any chronicles to offer at the moment.|pic=Chronicle fragment detail.png|pic2=Elder chronicle (Freneskae) detail.png}}
+* {{tact|continue|Review elder chronicles}}
+===With some chronicle fragments===
+* {{tact|removes=all carried chronicle fragments}}{{fact|What happens when carrying multiple types of chronicles?}} {{tact|receives=divination experience}}
+====Every 10th elder chronicle handed in====
+* {{transcript missing}} <!-- elder chronicle lore shows. Not sure if in chat or dialogue box -->
+=====Handing in the 100th elder chronicle=====
+* {{RSFontAchievement|You're Not My Real Mah}}
+====Handing in the 100th regular chronicle fragment====
+* {{transcript missing}} <!-- unlocks 'of Guthix' title -->
+
+==Review elder chronicles==
+* {{tselect|Review unlocked elder chronicles?}}
+** {{topt|Yes.}}
+*** {{tact|All unlocked elder chronicle entries are shown in order, one per dialogue box. See the transcript for [[Transcript:Elder chronicle (item)|Elder chronicle (item)]].}}
+** {{topt|No.}}
+*** {{tact|end}}

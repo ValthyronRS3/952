@@ -1,0 +1,120 @@
+SCRIPT 11327 SWITCHES []
+0 035e iload        0
+1 0511 push         (0, 1)
+2 0647 branch_eq    1
+3 0713 branch       4
+4 0511 push         (0, 34769)
+5 086b              0
+6 0495 return       0
+7 0713 branch       31
+8 035e iload        0
+9 0511 push         (0, 2)
+10 0647 branch_eq    1
+11 0713 branch       4
+12 0511 push         (0, 34770)
+13 086b              0
+14 0495 return       0
+15 0713 branch       23
+16 035e iload        0
+17 0511 push         (0, 3)
+18 0647 branch_eq    1
+19 0713 branch       4
+20 0511 push         (0, 34771)
+21 086b              0
+22 0495 return       0
+23 0713 branch       15
+24 035e iload        0
+25 0511 push         (0, 4)
+26 0647 branch_eq    1
+27 0713 branch       4
+28 0511 push         (0, 34772)
+29 086b              0
+30 0495 return       0
+31 0713 branch       7
+32 035e iload        0
+33 0511 push         (0, 5)
+34 0647 branch_eq    1
+35 0713 branch       3
+36 0511 push         (0, 34773)
+37 086b              0
+38 0495 return       0
+39 0511 push         (2, 'Spring Cleaner')
+40 0495 return       0
+41 0511 push         (2, '')
+42 0495 return       0
+SCRIPT 11330 SWITCHES [{0: 1, 1: 8, 2: 15, 3: 22, 4: 29, 5: 36}]
+0 01ca getvar       34779648
+1 0592 istore       0
+2 035e iload        0
+3 0511 push         (0, 0)
+4 03f2              1
+5 0713 branch       2
+6 0030 getvarbit    7096064
+7 0592 istore       0
+8 035e iload        0
+9 051a switch       0
+10 0713 branch       42
+11 0511 push         (2, 'Current Version: Spring Cleaner')
+12 0511 push         (0, 105840974)
+13 03c8              0
+14 0511 push         (0, 0)
+15 0511 push         (0, 3)
+16 0895 gosub        11331
+17 0713 branch       41
+18 0511 push         (2, 'Current Version: Spring Cleaner 2000')
+19 0511 push         (0, 105840974)
+20 03c8              0
+21 0511 push         (0, 3)
+22 0511 push         (0, 6)
+23 0895 gosub        11331
+24 0713 branch       34
+25 0511 push         (2, 'Current Version: Spring Cleaner 3000')
+26 0511 push         (0, 105840974)
+27 03c8              0
+28 0511 push         (0, 6)
+29 0511 push         (0, 8)
+30 0895 gosub        11331
+31 0713 branch       27
+32 0511 push         (2, 'Current Version: Spring Cleaner 5000')
+33 0511 push         (0, 105840974)
+34 03c8              0
+35 0511 push         (0, 8)
+36 0511 push         (0, 10)
+37 0895 gosub        11331
+38 0713 branch       20
+39 0511 push         (2, 'Current Version: Spring Cleaner 9000')
+40 0511 push         (0, 105840974)
+41 03c8              0
+42 0511 push         (0, 10)
+43 0511 push         (0, 11)
+44 0895 gosub        11331
+45 0713 branch       13
+46 0511 push         (2, 'Current Version: Spring Cleaner 9001')
+47 0511 push         (0, 105840974)
+48 03c8              0
+49 0511 push         (0, 11)
+50 0511 push         (0, 11)
+51 0895 gosub        11331
+52 0713 branch       6
+53 0511 push         (2, 'Current Version: Spring Cleaner')
+54 0511 push         (0, 105840974)
+55 03c8              0
+56 0511 push         (0, 0)
+57 0511 push         (0, 2)
+58 0895 gosub        11331
+59 0495 return       0
+60 0495 return       0
+SCRIPT 11335: 205 lines saved
+SCRIPT 11336 SWITCHES []
+0 0511 push         (0, -1)
+1 0511 push         (2, '')
+2 0511 push         (0, 105840949)
+3 056b              0
+4 035e iload        0
+5 0511 push         (0, 0)
+6 0895 gosub        2573
+7 0495 return       0
+SCRIPT 2561 SWITCHES []
+0 0030 getvarbit    11027968
+1 0895 gosub        2562
+2 0495 return       0

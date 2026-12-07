@@ -1,0 +1,28 @@
+# itemId	itemName	evidence - every 950 item a shipped guard names (carry=/lack=/equip=/unequip=).
+# A condition's item NAME is resolved against dumps/items.txt and accepted only when EXACTLY ONE
+# 950 item carries that name; 13,908 of the cache's item names are shared by several ids, and
+# nothing on a wiki page says which one is meant, so an ambiguous name compiles to nothing.
+# Native950Transcripts.verifyCacheBindings re-checks every name against the running 950 cache,
+# and each id is SHA-256 pinned as item.<id> in dialogue-950.properties.
+596	Unlit torch	dumps/items.txt: the only un-noted 950 item named 'Unlit torch' (handed over by a transcript purchase)
+950	Silk	dumps/items.txt: the only un-noted 950 item named 'Silk' (handed over by a transcript purchase)
+954	Rope	dumps/items.txt: the only un-noted 950 item named 'Rope' (Ned's coin sale and wool trade)
+1759	Ball of wool	dumps/items.txt: the only un-noted 950 item named 'Ball of wool' (Ned's wool-for-rope trade)
+1971	Kebab	dumps/items.txt: the only un-noted 950 item named 'Kebab' (handed over by a transcript purchase)
+4021	Monkeyspeak amulet	dumps/items.txt: the only 950 item named 'monkeyspeak amulet'
+4202	Ring of charos	dumps/items.txt: the only 950 item named 'ring of charos'
+4600	Willow-blackjack	dumps/items.txt: the only un-noted 950 item named 'Willow-blackjack' (handed over by a transcript purchase)
+5520	Abyssal book	dumps/items.txt: the only 950 item named 'abyssal book'
+6465	Ring of charos (a)	dumps/items.txt: the only 950 item named 'ring of charos (a)'
+7140	Lucky cutlass	dumps/items.txt: the only un-noted 950 item named 'Lucky cutlass' (handed over by a transcript purchase)
+7141	Harry's cutlass	dumps/items.txt: the only un-noted 950 item named 'Harry's cutlass' (handed over by a transcript purchase)
+7142	Rapier	dumps/items.txt: the only un-noted 950 item named 'Rapier' (handed over by a transcript purchase)
+8923	Witchwood icon	dumps/items.txt: the only 950 item named 'witchwood icon'
+20057	Chimp ice	dumps/items.txt: the only 950 item named 'chimp ice'
+36918	Anima crystal	dumps/items.txt: the only 950 item named 'anima crystal'
+39687	Crocspeak amulet	dumps/items.txt: the only 950 item named 'crocspeak amulet'
+40244	Purrn of previous postcat	dumps/items.txt: the only 950 item named 'purrn of previous postcat'
+44765	Granite	dumps/items.txt: the only 950 item named 'granite'
+1905	Asgarnian ale	Transcript:Emily/Kaylee/Tina actual 3-coin Rising Sun purchase, cache950 item identity
+1907	Wizard's mind bomb	Transcript:Emily/Kaylee/Tina actual 3-coin Rising Sun purchase, cache950 item identity
+1913	Dwarven stout	Transcript:Emily/Kaylee/Tina actual 3-coin Rising Sun purchase, cache950 item identity

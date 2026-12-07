@@ -1,0 +1,99 @@
+SCRIPT 7119 SWITCHES []
+0 0511 push         (0, 89849878)
+1 0005              0
+2 01ca getvar       299264
+3 0511 push         (0, -1)
+4 0647 branch_eq    4
+5 01ca getvar       299520
+6 0511 push         (0, -1)
+7 0647 branch_eq    1
+8 0713 branch       1
+9 0495 return       0
+10 0511 push         (0, 0)
+11 0592 istore       0
+12 0511 push         (0, 0)
+13 0592 istore       1
+14 01ca getvar       299264
+15 08ac              0
+16 0592 istore       0
+17 035e iload        0
+18 0895 gosub        7120
+19 0592 istore       1
+20 0511 push         (0, 0)
+21 0592 istore       2
+22 01ca getvar       299520
+23 0511 push         (0, -1)
+24 0412 branch_ne    1
+25 0713 branch       20
+26 01ca getvar       299520
+27 0511 push         (0, 49384)
+28 0412 branch_ne    1
+29 0713 branch       16
+30 0511 push         (0, 33)
+31 01ca getvar       299264
+32 01ca getvar       299520
+33 0207              0
+34 0511 push         (0, 1)
+35 0647 branch_eq    1
+36 0713 branch       9
+37 0511 push         (0, 33)
+38 0511 push         (0, 0)
+39 01ca getvar       299264
+40 01ca getvar       299520
+41 0511 push         (0, 0)
+42 0382              0
+43 0511 push         (0, 4)
+44 0585 divide       0
+45 0592 istore       2
+46 035e iload        2
+47 0511 push         (0, 10)
+48 051e multiply     0
+49 035e iload        2
+50 0511 push         (0, 1)
+51 0730              0
+52 0511 push         (0, 46)
+53 0511 push         (0, 6)
+54 0730              0
+55 051e multiply     0
+56 001d add          0
+57 0592 istore       3
+58 0511 push         (0, 89849878)
+59 054e              0
+60 035e iload        1
+61 03f2              1
+62 0713 branch       17
+63 0511 push         (0, 89849878)
+64 087a              0
+65 035e iload        1
+66 0511 push         (0, 89849878)
+67 00a0              0
+68 0511 push         (0, 0)
+69 0511 push         (0, 0)
+70 035e iload        3
+71 035e iload        1
+72 0511 push         (0, 89849878)
+73 054e              0
+74 0730              0
+75 04d3 min          0
+76 01f9 max          0
+77 0511 push         (0, 89849878)
+78 01a2              0
+79 0713 branch       8
+80 0511 push         (0, 0)
+81 0511 push         (0, 0)
+82 0511 push         (0, 89849878)
+83 00a0              0
+84 0511 push         (0, 0)
+85 0511 push         (0, 0)
+86 0511 push         (0, 89849878)
+87 01a2              0
+88 0511 push         (0, 89849880)
+89 0511 push         (0, 89849878)
+90 0511 push         (0, 4343)
+91 0511 push         (0, 4340)
+92 0511 push         (0, 4341)
+93 0511 push         (0, 4342)
+94 0511 push         (0, 4337)
+95 0511 push         (0, 4336)
+96 0895 gosub        31
+97 0495 return       0

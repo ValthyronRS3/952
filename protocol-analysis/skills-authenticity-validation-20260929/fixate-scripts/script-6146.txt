@@ -1,0 +1,30 @@
+SCRIPT 6146 SWITCHES [{0: 1, 4: 14}]
+0 0511 push         (0, 1)
+1 0592 istore       1
+2 0511 push         (0, 2)
+3 0278              0
+4 0511 push         (0, 0)
+5 0647 branch_eq    1
+6 0713 branch       4
+7 0511 push         (0, 0)
+8 035e iload        1
+9 0730              0
+10 0592 istore       1
+11 01ca getvar       34041600
+12 051a switch       0
+13 0713 branch       14
+14 01ca getvar       34042880
+15 01ca getvar       34042624
+16 05f1              0
+17 035e iload        0
+18 0511 push         (0, 8)
+19 0278              0
+20 0511 push         (0, 400)
+21 01ca getvar       34042368
+22 001d add          0
+23 0511 push         (0, -1)
+24 035e iload        1
+25 0895 gosub        6147
+26 0713 branch       1
+27 04c9              0
+28 0495 return       0

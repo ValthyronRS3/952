@@ -1,0 +1,522 @@
+# world-7-6: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 3584..4095, y 3072..3583.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 456 rows over 148 distinct ids and 19 regions; 46 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 3584..3819, y 3138..3568.
+# Wiki pages this block draws from, most pins first:
+#   [[Meiyerditch citizen]] x92; [[Vyrewatch]] x59; [[Vyrewatch (Darkmeyer)]] x34; [[A Meiyerditch child]] x22
+#   [[Leech]] x18; [[Feral vampyre]] x17; [[Archaeologist (excavation sites)]] x15; [[Viridian skillchompa (Hunter)]] x14
+#   [[Radiant wisp]] x13; [[Ghost villager]] x12
+4751	3597	3189	0	0	A Meiyerditch child	world-7-6
+4752	3598	3200	0	0	A Meiyerditch child	world-7-6
+4749	3613	3211	0	0	A Meiyerditch child	world-7-6
+4753	3614	3196	0	0	A Meiyerditch child	world-7-6
+4754	3614	3224	0	0	A Meiyerditch child	world-7-6
+4747	3615	3217	0	0	A Meiyerditch child	world-7-6
+4753	3618	3217	0	0	A Meiyerditch child	world-7-6
+4746	3620	3203	0	0	A Meiyerditch child	world-7-6
+4750	3622	3228	0	0	A Meiyerditch child	world-7-6
+4754	3623	3184	0	0	A Meiyerditch child	world-7-6
+4747	3623	3200	0	0	A Meiyerditch child	world-7-6
+4755	3623	3213	0	0	A Meiyerditch child	world-7-6
+4748	3626	3222	0	0	A Meiyerditch child	world-7-6
+4751	3627	3217	0	0	A Meiyerditch child	world-7-6
+4749	3631	3208	0	0	A Meiyerditch child	world-7-6
+4754	3631	3272	0	0	A Meiyerditch child	world-7-6
+4749	3631	3299	0	0	A Meiyerditch child	world-7-6
+4750	3632	3313	0	0	A Meiyerditch child	world-7-6
+4746	3639	3267	0	0	A Meiyerditch child	world-7-6
+4751	3639	3287	0	0	A Meiyerditch child	world-7-6
+4749	3641	3279	0	0	A Meiyerditch child	world-7-6
+4750	3642	3287	0	0	A Meiyerditch child	world-7-6
+2307	3627	3526	0	0	Alice	world-7-6
+14118	3617	3363	0	0	Arboretum guard	world-7-6
+14117	3617	3366	0	0	Arboretum guard	world-7-6
+26918	3693	3215	0	0	Archaeologist	world-7-6
+26915	3717	3153	0	0	Archaeologist	world-7-6
+26917	3721	3169	0	0	Archaeologist	world-7-6
+26917	3727	3180	0	0	Archaeologist	world-7-6
+26909	3729	3184	0	0	Archaeologist	world-7-6
+26915	3729	3274	0	0	Archaeologist	world-7-6
+26913	3730	3183	0	0	Archaeologist	world-7-6
+26909	3736	3138	0	0	Archaeologist	world-7-6
+26907	3742	3243	0	0	Archaeologist	world-7-6
+26908	3748	3206	0	0	Archaeologist	world-7-6
+26912	3750	3146	0	0	Archaeologist	world-7-6
+26913	3764	3204	0	0	Archaeologist	world-7-6
+26911	3765	3144	0	0	Archaeologist	world-7-6
+26912	3773	3216	0	0	Archaeologist	world-7-6
+26907	3819	3175	0	0	Archaeologist	world-7-6
+412	3588	3472	0	5	Bat	world-7-6
+412	3598	3509	0	5	Bat	world-7-6
+412	3599	3486	0	5	Bat	world-7-6
+412	3607	3462	0	5	Bat	world-7-6
+412	3611	3499	0	5	Bat	world-7-6
+412	3613	3482	0	5	Bat	world-7-6
+412	3627	3511	0	5	Bat	world-7-6
+412	3628	3473	0	5	Bat	world-7-6
+412	3636	3466	0	5	Bat	world-7-6
+412	3639	3510	0	5	Bat	world-7-6
+3611	3637	3390	0	0	Boris Barrington	world-7-6
+14166	3647	3336	0	0	Canifis settler	world-7-6
+14167	3658	3357	0	0	Canifis settler	world-7-6
+4769	3593	3207	0	0	Cat	world-7-6
+4769	3621	3207	0	0	Cat	world-7-6
+4768	3629	3309	0	0	Cat	world-7-6
+4769	3631	3315	0	0	Cat	world-7-6
+4768	3633	3240	0	0	Cat	world-7-6
+4769	3634	3294	0	0	Cat	world-7-6
+4768	3635	3296	0	0	Cat	world-7-6
+4768	3636	3195	0	0	Cat	world-7-6
+14165	3603	3345	0	0	Darkmeyer blood trader	world-7-6
+14164	3647	3387	0	0	Darkmeyer trader	world-7-6
+18168	3812	3553	0	0	Enriched radiant wisp	world-7-6
+1223	3585	3478	0	5	Feral vampyre	world-7-6
+1223	3586	3480	0	5	Feral vampyre	world-7-6
+1223	3586	3496	0	5	Feral vampyre	world-7-6
+1223	3592	3477	0	5	Feral vampyre	world-7-6
+1223	3593	3458	0	5	Feral vampyre	world-7-6
+1223	3593	3508	0	5	Feral vampyre	world-7-6
+1223	3595	3491	0	5	Feral vampyre	world-7-6
+1223	3597	3479	0	5	Feral vampyre	world-7-6
+1223	3607	3466	0	5	Feral vampyre	world-7-6
+1223	3617	3477	0	5	Feral vampyre	world-7-6
+1223	3618	3514	0	5	Feral vampyre	world-7-6
+1223	3631	3471	0	5	Feral vampyre	world-7-6
+1223	3631	3499	0	5	Feral vampyre	world-7-6
+1223	3632	3459	0	5	Feral vampyre	world-7-6
+1223	3632	3475	0	5	Feral vampyre	world-7-6
+1223	3638	3472	0	5	Feral vampyre	world-7-6
+1223	3646	3467	0	5	Feral vampyre	world-7-6
+1702	3687	3464	0	0	Ghost banker	world-7-6
+1702	3688	3464	0	0	Ghost banker	world-7-6
+1702	3690	3464	0	0	Ghost banker	world-7-6
+1702	3691	3464	0	0	Ghost banker	world-7-6
+1705	3691	3513	0	0	Ghost captain	world-7-6
+1704	3703	3487	0	0	Ghost captain	world-7-6
+1686	3653	3518	1	0	Ghost disciple	world-7-6
+1686	3655	3516	0	0	Ghost disciple	world-7-6
+1686	3662	3516	0	0	Ghost disciple	world-7-6
+1706	3652	3484	0	0	Ghost guard	world-7-6
+1706	3652	3487	0	0	Ghost guard	world-7-6
+1706	3658	3508	0	0	Ghost guard	world-7-6
+1706	3661	3508	0	0	Ghost guard	world-7-6
+1700	3681	3496	0	0	Ghost innkeeper	world-7-6
+1703	3686	3503	0	0	Ghost sailor	world-7-6
+1703	3689	3508	0	0	Ghost sailor	world-7-6
+1703	3690	3514	0	0	Ghost sailor	world-7-6
+1703	3691	3512	0	0	Ghost sailor	world-7-6
+1703	3694	3518	1	0	Ghost sailor	world-7-6
+1703	3698	3497	0	0	Ghost sailor	world-7-6
+1703	3698	3514	1	0	Ghost sailor	world-7-6
+1703	3704	3496	0	0	Ghost sailor	world-7-6
+1699	3658	3477	0	0	Ghost shopkeeper	world-7-6
+1697	3658	3465	0	0	Ghost villager	world-7-6
+1697	3661	3494	0	0	Ghost villager	world-7-6
+1697	3661	3497	0	0	Ghost villager	world-7-6
+1697	3662	3463	0	0	Ghost villager	world-7-6
+1697	3662	3502	0	0	Ghost villager	world-7-6
+1697	3665	3493	0	0	Ghost villager	world-7-6
+1697	3668	3474	0	0	Ghost villager	world-7-6
+1697	3672	3503	0	0	Ghost villager	world-7-6
+1697	3673	3479	0	0	Ghost villager	world-7-6
+1697	3675	3496	0	0	Ghost villager	world-7-6
+1697	3679	3474	0	0	Ghost villager	world-7-6
+1697	3684	3485	0	0	Ghost villager	world-7-6
+1685	3660	3499	0	0	Gravingas	world-7-6
+14079	3637	3379	0	0	Grigan Kaninus	world-7-6
+1219	3588	3461	0	5	Leech	world-7-6
+1219	3589	3493	0	5	Leech	world-7-6
+1219	3590	3509	0	5	Leech	world-7-6
+1219	3596	3476	0	5	Leech	world-7-6
+1219	3599	3483	0	5	Leech	world-7-6
+1219	3607	3460	0	5	Leech	world-7-6
+1219	3613	3499	0	5	Leech	world-7-6
+1219	3614	3515	0	5	Leech	world-7-6
+1219	3620	3472	0	5	Leech	world-7-6
+1219	3623	3504	0	5	Leech	world-7-6
+1219	3626	3475	0	5	Leech	world-7-6
+1219	3626	3491	0	5	Leech	world-7-6
+1219	3629	3511	0	5	Leech	world-7-6
+1219	3633	3463	0	5	Leech	world-7-6
+1219	3644	3498	0	5	Leech	world-7-6
+1219	3683	3451	0	5	Leech	world-7-6
+1219	3692	3422	0	5	Leech	world-7-6
+1219	3694	3407	0	5	Leech	world-7-6
+2326	3601	3527	0	0	Lyra	world-7-6
+4729	3592	3222	0	0	Meiyerditch citizen	world-7-6
+4744	3592	3227	0	0	Meiyerditch citizen	world-7-6
+4727	3593	3187	0	0	Meiyerditch citizen	world-7-6
+4744	3593	3200	0	0	Meiyerditch citizen	world-7-6
+14189	3594	3215	0	0	Meiyerditch citizen	world-7-6
+4717	3595	3212	0	0	Meiyerditch citizen	world-7-6
+4745	3595	3264	0	0	Meiyerditch citizen	world-7-6
+4738	3596	3184	0	0	Meiyerditch citizen	world-7-6
+4741	3596	3265	0	0	Meiyerditch citizen	world-7-6
+4728	3598	3207	0	0	Meiyerditch citizen	world-7-6
+4725	3599	3190	0	0	Meiyerditch citizen	world-7-6
+4734	3599	3285	0	0	Meiyerditch citizen	world-7-6
+4724	3600	3280	0	0	Meiyerditch citizen	world-7-6
+4735	3601	3284	0	0	Meiyerditch citizen	world-7-6
+4739	3602	3275	0	0	Meiyerditch citizen	world-7-6
+4726	3603	3195	0	0	Meiyerditch citizen	world-7-6
+4726	3603	3215	0	0	Meiyerditch citizen	world-7-6
+4742	3603	3266	0	0	Meiyerditch citizen	world-7-6
+4736	3603	3285	0	0	Meiyerditch citizen	world-7-6
+4723	3604	3222	0	0	Meiyerditch citizen	world-7-6
+4722	3605	3218	0	0	Meiyerditch citizen	world-7-6
+4725	3605	3268	0	0	Meiyerditch citizen	world-7-6
+4737	3605	3284	0	0	Meiyerditch citizen	world-7-6
+4734	3606	3209	0	0	Meiyerditch citizen	world-7-6
+4736	3607	3213	1	0	Meiyerditch citizen	world-7-6
+4738	3607	3285	0	0	Meiyerditch citizen	world-7-6
+4736	3608	3189	0	0	Meiyerditch citizen	world-7-6
+4726	3608	3201	0	0	Meiyerditch citizen	world-7-6
+4725	3609	3207	0	0	Meiyerditch citizen	world-7-6
+4727	3610	3217	0	0	Meiyerditch citizen	world-7-6
+4720	3610	3272	0	0	Meiyerditch citizen	world-7-6
+4740	3611	3285	0	0	Meiyerditch citizen	world-7-6
+4718	3612	3211	0	0	Meiyerditch citizen	world-7-6
+4740	3613	3222	0	0	Meiyerditch citizen	world-7-6
+4721	3615	3207	0	0	Meiyerditch citizen	world-7-6
+4721	3615	3222	1	0	Meiyerditch citizen	world-7-6
+4719	3615	3283	0	0	Meiyerditch citizen	world-7-6
+14187	3616	3256	0	0	Meiyerditch citizen	world-7-6
+4722	3616	3273	0	0	Meiyerditch citizen	world-7-6
+4737	3617	3215	0	0	Meiyerditch citizen	world-7-6
+4724	3617	3230	1	0	Meiyerditch citizen	world-7-6
+14188	3618	3225	0	0	Meiyerditch citizen	world-7-6
+4738	3619	3207	0	0	Meiyerditch citizen	world-7-6
+4730	3619	3230	0	0	Meiyerditch citizen	world-7-6
+4736	3620	3200	0	0	Meiyerditch citizen	world-7-6
+4745	3620	3214	0	0	Meiyerditch citizen	world-7-6
+4730	3620	3219	0	0	Meiyerditch citizen	world-7-6
+14188	3620	3301	0	0	Meiyerditch citizen	world-7-6
+4745	3620	3321	0	0	Meiyerditch citizen	world-7-6
+4743	3621	3201	0	0	Meiyerditch citizen	world-7-6
+4722	3621	3284	0	0	Meiyerditch citizen	world-7-6
+4741	3621	3319	0	0	Meiyerditch citizen	world-7-6
+4729	3621	3325	0	0	Meiyerditch citizen	world-7-6
+4730	3622	3325	0	0	Meiyerditch citizen	world-7-6
+4741	3623	3189	0	0	Meiyerditch citizen	world-7-6
+4739	3623	3212	0	0	Meiyerditch citizen	world-7-6
+4738	3623	3219	1	0	Meiyerditch citizen	world-7-6
+4725	3623	3228	0	0	Meiyerditch citizen	world-7-6
+4723	3623	3283	0	0	Meiyerditch citizen	world-7-6
+4740	3624	3196	0	0	Meiyerditch citizen	world-7-6
+4723	3624	3205	0	0	Meiyerditch citizen	world-7-6
+4737	3624	3271	0	0	Meiyerditch citizen	world-7-6
+4724	3624	3281	0	0	Meiyerditch citizen	world-7-6
+4724	3625	3214	0	0	Meiyerditch citizen	world-7-6
+4735	3627	3204	0	0	Meiyerditch citizen	world-7-6
+4742	3627	3231	0	0	Meiyerditch citizen	world-7-6
+4725	3627	3281	0	0	Meiyerditch citizen	world-7-6
+14187	3627	3292	0	0	Meiyerditch citizen	world-7-6
+4721	3628	3283	0	0	Meiyerditch citizen	world-7-6
+4726	3629	3280	0	0	Meiyerditch citizen	world-7-6
+4735	3630	3308	0	0	Meiyerditch citizen	world-7-6
+4729	3631	3235	1	0	Meiyerditch citizen	world-7-6
+4720	3631	3300	0	0	Meiyerditch citizen	world-7-6
+4725	3631	3325	0	0	Meiyerditch citizen	world-7-6
+4730	3632	3196	0	0	Meiyerditch citizen	world-7-6
+4736	3632	3265	0	0	Meiyerditch citizen	world-7-6
+4719	3632	3286	0	0	Meiyerditch citizen	world-7-6
+4722	3632	3299	0	0	Meiyerditch citizen	world-7-6
+4737	3633	3233	0	0	Meiyerditch citizen	world-7-6
+4743	3634	3269	0	0	Meiyerditch citizen	world-7-6
+4736	3634	3310	0	0	Meiyerditch citizen	world-7-6
+4742	3635	3271	0	0	Meiyerditch citizen	world-7-6
+4735	3636	3280	0	0	Meiyerditch citizen	world-7-6
+4745	3637	3232	0	0	Meiyerditch citizen	world-7-6
+4717	3637	3275	0	0	Meiyerditch citizen	world-7-6
+4742	3638	3296	0	0	Meiyerditch citizen	world-7-6
+4723	3638	3317	0	0	Meiyerditch citizen	world-7-6
+4743	3638	3319	0	0	Meiyerditch citizen	world-7-6
+14189	3639	3290	0	0	Meiyerditch citizen	world-7-6
+4742	3640	3286	0	0	Meiyerditch citizen	world-7-6
+4744	3641	3278	0	0	Meiyerditch citizen	world-7-6
+4721	3642	3282	0	0	Meiyerditch citizen	world-7-6
+14119	3605	3367	0	0	Misdrievus Vakan	world-7-6
+1684	3660	3516	0	0	Necrovarus	world-7-6
+4708	3602	3209	0	0	Old Man Ral	world-7-6
+1696	3617	3544	1	0	Old man	world-7-6
+2825	3680	3537	0	0	Pirate Pete	world-7-6
+18167	3806	3551	0	0	Radiant wisp	world-7-6
+18167	3808	3559	0	0	Radiant wisp	world-7-6
+18167	3809	3553	0	0	Radiant wisp	world-7-6
+18167	3810	3568	0	0	Radiant wisp	world-7-6
+18167	3811	3552	0	0	Radiant wisp	world-7-6
+18167	3811	3557	0	0	Radiant wisp	world-7-6
+18167	3811	3558	0	0	Radiant wisp	world-7-6
+18167	3812	3555	0	0	Radiant wisp	world-7-6
+18167	3813	3559	0	0	Radiant wisp	world-7-6
+18167	3814	3559	0	0	Radiant wisp	world-7-6
+18167	3816	3556	0	0	Radiant wisp	world-7-6
+18167	3816	3559	0	0	Radiant wisp	world-7-6
+18167	3817	3554	0	0	Radiant wisp	world-7-6
+47	3713	3492	0	5	Rat	world-7-6
+47	3714	3498	0	5	Rat	world-7-6
+47	3715	3502	0	5	Rat	world-7-6
+1694	3672	3491	0	0	Robin	world-7-6
+14078	3667	3380	0	0	Sanguinus Varnis	world-7-6
+4861	3590	3337	0	0	Sarius Guile	world-7-6
+21768	3675	3167	0	5	Seagull	world-7-6
+14114	3599	3340	0	0	Sentinel Bloodmortis	world-7-6
+14082	3621	3401	0	0	Sentinel Draemus	world-7-6
+14083	3603	3384	0	0	Sentinel Gorthaur	world-7-6
+14081	3660	3378	0	0	Sentinel Mortshade	world-7-6
+14112	3603	3374	0	0	Sentinel Noctantine	world-7-6
+14113	3587	3358	0	0	Sentinel Plaguemanst	world-7-6
+24131	3666	3523	0	0	Shady ghost	world-7-6
+1221	3597	3489	0	0	Spider	world-7-6
+1221	3611	3462	0	0	Spider	world-7-6
+1221	3620	3500	0	0	Spider	world-7-6
+1221	3636	3484	0	0	Spider	world-7-6
+4766	3602	3205	0	0	Stray dog	world-7-6
+4766	3605	3282	0	0	Stray dog	world-7-6
+4767	3609	3186	0	0	Stray dog	world-7-6
+4766	3621	3213	0	0	Stray dog	world-7-6
+4767	3622	3219	0	0	Stray dog	world-7-6
+4767	3625	3200	0	0	Stray dog	world-7-6
+4767	3630	3261	0	0	Stray dog	world-7-6
+4767	3636	3284	0	0	Stray dog	world-7-6
+4766	3637	3313	0	0	Stray dog	world-7-6
+4767	3641	3301	0	0	Stray dog	world-7-6
+3634	3590	3365	0	0	Tithe master	world-7-6
+7569	3604	3528	0	0	Tool leprechaun	world-7-6
+1698	3648	3472	0	5	Tortured soul	world-7-6
+1698	3649	3503	0	5	Tortured soul	world-7-6
+1698	3654	3536	0	5	Tortured soul	world-7-6
+1698	3657	3534	0	5	Tortured soul	world-7-6
+1698	3666	3529	0	5	Tortured soul	world-7-6
+1698	3668	3537	0	5	Tortured soul	world-7-6
+1698	3672	3520	0	5	Tortured soul	world-7-6
+1698	3673	3528	0	5	Tortured soul	world-7-6
+4655	3701	3502	0	0	Trader Crewmember	world-7-6
+4652	3701	3503	0	0	Trader Crewmember	world-7-6
+4716	3603	3201	0	0	Trader Sven	world-7-6
+1226	3586	3482	0	0	Tree	world-7-6
+1226	3596	3477	0	0	Tree	world-7-6
+1226	3600	3506	0	0	Tree	world-7-6
+1226	3607	3497	0	0	Tree	world-7-6
+1226	3610	3465	0	0	Tree	world-7-6
+1226	3613	3491	0	0	Tree	world-7-6
+1226	3617	3514	0	0	Tree	world-7-6
+1226	3619	3502	0	0	Tree	world-7-6
+1226	3628	3476	0	0	Tree	world-7-6
+1226	3629	3509	0	0	Tree	world-7-6
+1226	3630	3489	0	0	Tree	world-7-6
+1692	3627	3531	0	5	Undead chicken	world-7-6
+1692	3629	3530	0	5	Undead chicken	world-7-6
+1692	3631	3529	0	5	Undead chicken	world-7-6
+1692	3631	3531	0	5	Undead chicken	world-7-6
+1692	3632	3526	0	5	Undead chicken	world-7-6
+1692	3633	3525	0	5	Undead chicken	world-7-6
+1691	3611	3527	0	5	Undead cow	world-7-6
+1691	3616	3525	0	5	Undead cow	world-7-6
+1691	3620	3524	0	5	Undead cow	world-7-6
+1691	3622	3527	0	5	Undead cow	world-7-6
+14080	3629	3387	0	0	Valentina Kaust	world-7-6
+4774	3603	3189	0	5	Vampyre Juvenile	world-7-6
+4775	3618	3187	0	5	Vampyre Juvenile	world-7-6
+4774	3638	3196	0	5	Vampyre Juvenile	world-7-6
+4775	3639	3193	0	5	Vampyre Juvenile	world-7-6
+7622	3634	3344	0	5	Vampyre Juvinate	world-7-6
+7622	3648	3338	0	5	Vampyre Juvinate	world-7-6
+7622	3654	3337	0	5	Vampyre Juvinate	world-7-6
+7622	3654	3370	0	5	Vampyre Juvinate	world-7-6
+7622	3663	3354	0	5	Vampyre Juvinate	world-7-6
+7622	3664	3362	0	5	Vampyre Juvinate	world-7-6
+7622	3665	3345	0	5	Vampyre Juvinate	world-7-6
+1683	3678	3510	0	0	Velorina	world-7-6
+19441	3662	3418	0	5	Viridian skillchompa	world-7-6
+19441	3662	3430	0	5	Viridian skillchompa	world-7-6
+19441	3663	3425	0	5	Viridian skillchompa	world-7-6
+19441	3666	3414	0	5	Viridian skillchompa	world-7-6
+19441	3667	3423	0	5	Viridian skillchompa	world-7-6
+19441	3667	3432	0	5	Viridian skillchompa	world-7-6
+19441	3668	3411	0	5	Viridian skillchompa	world-7-6
+19441	3668	3427	0	5	Viridian skillchompa	world-7-6
+19441	3672	3415	0	5	Viridian skillchompa	world-7-6
+19441	3672	3429	0	5	Viridian skillchompa	world-7-6
+19441	3673	3418	0	5	Viridian skillchompa	world-7-6
+19441	3673	3424	0	5	Viridian skillchompa	world-7-6
+19441	3674	3412	0	5	Viridian skillchompa	world-7-6
+19441	3678	3416	0	5	Viridian skillchompa	world-7-6
+14126	3596	3347	0	5	Vyrelady	world-7-6
+14137	3599	3370	0	5	Vyrelady	world-7-6
+14126	3600	3335	0	5	Vyrelady	world-7-6
+14124	3600	3366	0	5	Vyrelady	world-7-6
+14139	3603	3332	0	5	Vyrelady	world-7-6
+14120	3604	3359	0	5	Vyrelady	world-7-6
+14139	3607	3354	0	5	Vyrelady	world-7-6
+14122	3614	3356	0	5	Vyrelady	world-7-6
+14128	3595	3358	0	5	Vyrelord	world-7-6
+14132	3597	3348	0	5	Vyrelord	world-7-6
+14136	3598	3370	0	5	Vyrelord	world-7-6
+14134	3601	3350	0	5	Vyrelord	world-7-6
+14132	3603	3325	0	5	Vyrelord	world-7-6
+14138	3603	3333	0	5	Vyrelord	world-7-6
+14136	3606	3355	0	5	Vyrelord	world-7-6
+14138	3607	3356	0	5	Vyrelord	world-7-6
+14128	3611	3317	0	5	Vyrelord	world-7-6
+14130	3611	3364	0	5	Vyrelord	world-7-6
+14130	3612	3356	0	5	Vyrelord	world-7-6
+22568	3589	3169	1	5	Vyrewatch	world-7-6
+22557	3589	3212	1	5	Vyrewatch	world-7-6
+22567	3589	3229	1	5	Vyrewatch	world-7-6
+22558	3589	3253	1	5	Vyrewatch	world-7-6
+22560	3591	3197	1	5	Vyrewatch	world-7-6
+22566	3591	3275	1	5	Vyrewatch	world-7-6
+22568	3592	3244	1	5	Vyrewatch	world-7-6
+22559	3593	3208	0	5	Vyrewatch	world-7-6
+22558	3593	3281	1	5	Vyrewatch	world-7-6
+22557	3595	3207	1	5	Vyrewatch	world-7-6
+22566	3595	3215	1	5	Vyrewatch	world-7-6
+22559	3596	3307	1	5	Vyrewatch	world-7-6
+22557	3597	3193	0	5	Vyrewatch	world-7-6
+22566	3598	3172	1	5	Vyrewatch	world-7-6
+22566	3598	3293	2	5	Vyrewatch	world-7-6
+22557	3600	3245	0	5	Vyrewatch	world-7-6
+22566	3601	3183	0	5	Vyrewatch	world-7-6
+22558	3601	3225	1	5	Vyrewatch	world-7-6
+22567	3601	3297	1	5	Vyrewatch	world-7-6
+22558	3602	3233	1	5	Vyrewatch	world-7-6
+22559	3603	3305	1	5	Vyrewatch	world-7-6
+22567	3606	3217	0	5	Vyrewatch	world-7-6
+22566	3606	3280	1	5	Vyrewatch	world-7-6
+22565	3607	3225	0	5	Vyrewatch	world-7-6
+22560	3607	3239	1	5	Vyrewatch	world-7-6
+22568	3610	3208	3	5	Vyrewatch	world-7-6
+22565	3611	3205	0	5	Vyrewatch	world-7-6
+14092	3611	3389	0	5	Vyrewatch	world-7-6
+22567	3613	3290	2	5	Vyrewatch	world-7-6
+14094	3613	3385	0	5	Vyrewatch	world-7-6
+22565	3614	3189	0	5	Vyrewatch	world-7-6
+22565	3614	3287	1	5	Vyrewatch	world-7-6
+22559	3615	3248	0	5	Vyrewatch	world-7-6
+14092	3615	3395	0	5	Vyrewatch	world-7-6
+22558	3617	3307	1	5	Vyrewatch	world-7-6
+14098	3617	3379	0	5	Vyrewatch	world-7-6
+22559	3618	3204	1	5	Vyrewatch	world-7-6
+14086	3618	3381	0	5	Vyrewatch	world-7-6
+22566	3619	3209	2	5	Vyrewatch	world-7-6
+22567	3620	3269	1	5	Vyrewatch	world-7-6
+22558	3621	3182	0	5	Vyrewatch	world-7-6
+22559	3621	3280	1	5	Vyrewatch	world-7-6
+14096	3621	3390	0	5	Vyrewatch	world-7-6
+14098	3621	3394	0	5	Vyrewatch	world-7-6
+22559	3622	3212	3	5	Vyrewatch	world-7-6
+14094	3623	3380	0	5	Vyrewatch	world-7-6
+14084	3625	3385	0	5	Vyrewatch	world-7-6
+22558	3626	3224	0	5	Vyrewatch	world-7-6
+22566	3626	3245	0	5	Vyrewatch	world-7-6
+22558	3628	3324	2	5	Vyrewatch	world-7-6
+22559	3629	3190	0	5	Vyrewatch	world-7-6
+22567	3629	3219	1	5	Vyrewatch	world-7-6
+22559	3629	3252	0	5	Vyrewatch	world-7-6
+22566	3629	3310	1	5	Vyrewatch	world-7-6
+14090	3629	3381	0	5	Vyrewatch	world-7-6
+22557	3630	3279	0	5	Vyrewatch	world-7-6
+22559	3630	3298	1	5	Vyrewatch	world-7-6
+14090	3630	3401	0	5	Vyrewatch	world-7-6
+22567	3631	3305	0	5	Vyrewatch	world-7-6
+14088	3631	3394	0	5	Vyrewatch	world-7-6
+14096	3631	3402	0	5	Vyrewatch	world-7-6
+22558	3634	3200	0	5	Vyrewatch	world-7-6
+22566	3635	3267	1	5	Vyrewatch	world-7-6
+22559	3636	3270	0	5	Vyrewatch	world-7-6
+22559	3636	3286	1	5	Vyrewatch	world-7-6
+14084	3636	3396	0	5	Vyrewatch	world-7-6
+22566	3637	3237	1	5	Vyrewatch	world-7-6
+14084	3640	3394	0	5	Vyrewatch	world-7-6
+22558	3641	3315	1	5	Vyrewatch	world-7-6
+7610	3641	3344	0	5	Vyrewatch	world-7-6
+22568	3642	3190	0	5	Vyrewatch	world-7-6
+22559	3642	3323	2	5	Vyrewatch	world-7-6
+22566	3643	3300	1	5	Vyrewatch	world-7-6
+14088	3643	3390	0	5	Vyrewatch	world-7-6
+22558	3644	3275	1	5	Vyrewatch	world-7-6
+22566	3645	3285	1	5	Vyrewatch	world-7-6
+14084	3645	3380	0	5	Vyrewatch	world-7-6
+14094	3645	3389	0	5	Vyrewatch	world-7-6
+14094	3645	3398	0	5	Vyrewatch	world-7-6
+14088	3650	3385	0	5	Vyrewatch	world-7-6
+14096	3651	3399	0	5	Vyrewatch	world-7-6
+14088	3652	3394	0	5	Vyrewatch	world-7-6
+14086	3654	3399	0	5	Vyrewatch	world-7-6
+7611	3655	3342	0	5	Vyrewatch	world-7-6
+14090	3657	3389	0	5	Vyrewatch	world-7-6
+14094	3658	3384	0	5	Vyrewatch	world-7-6
+14094	3659	3394	0	5	Vyrewatch	world-7-6
+7612	3662	3350	0	5	Vyrewatch	world-7-6
+14084	3669	3394	0	5	Vyrewatch	world-7-6
+14084	3672	3385	0	5	Vyrewatch	world-7-6
+14096	3673	3391	0	5	Vyrewatch	world-7-6
+14086	3676	3379	0	5	Vyrewatch	world-7-6
+14092	3676	3390	0	5	Vyrewatch	world-7-6
+14115	3601	3322	0	0	Vyrewatch guard	world-7-6
+14116	3603	3322	0	0	Vyrewatch guard	world-7-6
+14100	3672	3398	0	5	Vyrewatch guard	world-7-6
+17498	3616	3392	0	0	Vyrewatch tither	world-7-6
+17500	3622	3390	0	0	Vyrewatch tither	world-7-6
+17499	3622	3392	0	0	Vyrewatch tither	world-7-6
+681	3584	3455	0	0	Will o' the wisp	world-7-6
+681	3600	3452	0	0	Will o' the wisp	world-7-6
+# NPCSPAWNS canifis-portphasmatys (29 Sep 2026), hand-added - Port Phasmatys NPCs the harvest refused
+# because the wiki pin names a morph parent whose own definition is unnamed. Tile from the pin, identity
+# from the page infobox, and the child the cache's morph table shows at varbit 0 (the default world):
+#   Droalak  pin 2936 (varbit 9669: 0 -> 2938)   Melina pin 2933 (varbit 9668: 0 -> 2935)
+#   Bill Teach, Adventurous deck: pin 3157 (varbit 40006: 0 -> 3156); The Green Ghost: pin 25306
+#   (varbit 39992: 0 -> 3155) - both listed on the wiki's Bill Teach "Locations" table.
+# Ak-Haranu (pin 1687, varbit 13497: 0 -> hidden) stays out: the wiki says he is not visible until
+# mid-Ghosts Ahoy. 456 -> 460 rows.
+2938	3657	3469	0	0	Droalak	world-7-6
+2935	3674	3484	0	0	Melina	world-7-6
+3156	3713	3497	1	0	Bill Teach	world-7-6
+3155	3679	3495	0	0	Bill Teach	world-7-6
+# NPCSPAWNS3 morytania (29 Sep 2026), hand-added - Darkmeyer pins the harvest dropped: Vampyre Juvinate LocLine rows
+# 7613 x8, 14072, 7623, 7624, 7625 (all named 'Vampyre Juvinate'); varbit-0 children of wrapper pins: Captured Meiyerditch
+# citizen 14152->14153, 14146->14147, 14140->14141, 14149->14150 (varbit 11033), Blood tither 14155->14156 (varbit 11032),
+# Maria Gadderanks 14102->14104 (varbit 11030), Vyrewatch mine guard 22545->22637 (varbit 31173, every value).
+# Not placed (varbit 0 -> hidden = quest-only): Ranis Drakan, Harold, Vanstrom Klause, Safalaan's Myreque group,
+# Vyrewatch (The Lord of Vampyrium).
+14156	3606	3365	0	0	Blood tither	world-7-6
+14153	3597	3321	0	0	Captured Meiyerditch citizen	world-7-6
+14147	3598	3323	0	0	Captured Meiyerditch citizen	world-7-6
+14141	3599	3321	0	0	Captured Meiyerditch citizen	world-7-6
+14153	3599	3324	0	0	Captured Meiyerditch citizen	world-7-6
+14150	3601	3321	0	0	Captured Meiyerditch citizen	world-7-6
+14147	3603	3321	0	0	Captured Meiyerditch citizen	world-7-6
+14104	3669	3401	0	0	Maria Gadderanks	world-7-6
+7613	3636	3349	0	5	Vampyre Juvinate	world-7-6
+7613	3646	3351	0	5	Vampyre Juvinate	world-7-6
+7613	3649	3345	0	5	Vampyre Juvinate	world-7-6
+7613	3655	3364	0	5	Vampyre Juvinate	world-7-6
+7613	3656	3350	0	5	Vampyre Juvinate	world-7-6
+14072	3661	3370	0	5	Vampyre Juvinate	world-7-6
+7623	3661	3371	0	5	Vampyre Juvinate	world-7-6
+7624	3662	3371	0	5	Vampyre Juvinate	world-7-6
+7625	3662	3370	0	5	Vampyre Juvinate	world-7-6
+7613	3664	3343	0	5	Vampyre Juvinate	world-7-6
+7613	3666	3364	0	5	Vampyre Juvinate	world-7-6
+7613	3670	3352	0	5	Vampyre Juvinate	world-7-6
+22637	3622	3323	0	0	Vyrewatch mine guard	world-7-6

@@ -1,0 +1,312 @@
+{{HasCalculator|Calculator:Disassembly by category}}
+{{Infobox Spell
+|name = Disassemble
+|image = [[File:Disassemble.png|25px]]
+|release = [[25 January]] [[2016]]
+|update = New Skill - Invention
+|members = Yes
+|level = 0
+|skill1 = Invention
+|skill1lvl = 1
+|skill2 = Crafting
+|skill2lvl = 80
+|skill3 = Divination
+|skill3lvl = 80
+|skill4 = Smithing
+|skill4lvl = 80
+|rune = None
+|spellbook = All
+|type = Skilling
+|exp = 0
+|description = Disassemble the targeted item into Invention materials.
+|unlock = Unlocked by completing the Invention tutorial.
+|cooldown = 0
+|anim = Disassemble.gif
+|animresize = 150
+|sfx = Disassemble.ogg
+|id = 32943
+}}
+'''Disassemble''' is an [[Invention]] ability unlocked during the [[Invention tutorial]], located under skilling spells. When used on an item, the item will be disassembled into [[materials]] which can be used in Invention. It requires 1 [[Invention]] (which in turn requires 80 [[Divination]], [[Crafting]], and [[Smithing]]) and the [[inventor's tools]] (which are automatically added to the [[tool belt]] during the tutorial) to use, but has no cost. Disassemble can also be used by dragging the item over the Invention icon on the [[backpack]] interface; additionally, [[Tool gizmo|tool]], [[Weapon gizmo|weapon]], and [[armour gizmo]]s can be disassembled using their right-click option.
+
+Both noted and unnoted items can be disassembled. Some items disassemble in batches - for example, most ammunition disassembles in batches of 50. Up to 60 batches (normally 60 items, or 3,000 ammunition, etc) will be automatically disassembled per use of disassemble.
+
+[[Analyse]] can be used to know what materials the item can be disassembled into, but using it is not a requirement to disassemble the item.
+
+Disassembly takes {{Ticks|2}} per batch, giving an absolute maximum of 3,000 sets per hour.
+
+Disassemble can be used while in combat, without interrupting the attacks; however auto attacks or casting an ability will interrupt disassemble. When disassembling in combat, it is best to wait until immediately after an ability has been used. Alternatively players can disassemble multiple items freely during channelled abilities without any interruption to either combat or disassembly. 
+
+An [[auto disassembler]] may also be used to disassemble items.
+
+==Materials==
+Certain items can be disassembled to gain materials. For example, disassembling [[Rune platebody|Rune platebodies]] will always grant some common materials like [[plated parts]] and will occasionally grant uncommon materials like [[protective components]]. When players require a specific material, they may use the [[Calculator:Disassembly by material|disassembly calculator]] to verify which item can be disassembled in the most cost-effective manner to obtain the component they need.
+
+In general:
+* Items that can be [[alchemy|alchemised]] can also be disassembled (though there are many counterexamples)
+* Items that cannot be alchemised also cannot be disassembled (again, counterexamples exist)
+* [[Augmentation|Augmented items]] can always be disassembled, even if their non-augmented versions cannot be
+
+===Salvage===
+Salvage was introduced with the [[Mining and Smithing rework]] to replace most smithable equipment on drop tables. The only purpose of [[salvage]] drops is for disassembly or [[High Level Alchemy]]. For example, [[large plated rune salvage]] has a chance to grant [[protective components]], [[heavy components]], and [[strong components]]. [[Large plated adamant salvage]] will grant the same components less frequently, making it less time efficient but more cost effective.
+
+The table below shows some uncommon, infrequently-obtained materials obtained by disassembling salvage.
+
+{| class="wikitable"
+! rowspan="2" | Type
+! colspan="2" | Components granted
+|-
+! Common
+! Uncommon
+|-
+| {{plink|Large bladed rune salvage|txt=Bladed salvage}}
+| {{plink|Base parts|txt=Base}}<br />{{plink|Blade parts|txt=Blade}}<br />{{plink|Metallic parts|txt=Metallic}}
+| {{plink|Sharp components|txt=Sharp}}<br />{{plink|Subtle components|txt=Subtle}}<br />{{plink|Dextrous components|txt=Dextrous}}
+|-
+| {{plink|Large spiky rune salvage|txt=Spiky salvage}}
+| {{plink|Connector parts|txt=Connector}}<br />{{plink|Spiked parts|txt=Spiked}}<br />{{plink|Crafted parts|txt=Crafted}}
+| {{plink|Swift components|txt=Swift}}<br />{{plink|Precise components|txt=Precise}}<br />{{plink|Light components|txt=Light}}
+|-
+| {{plink|Large blunt rune salvage|txt=Blunt salvage}}
+| {{plink|Stave parts|txt=Stave}}<br />{{plink|Head parts|txt=Head}}<br />{{plink|Smooth parts|txt=Smooth}}
+| {{plink|Stunning components|txt=Stunning}}<br />{{plink|Direct components|txt=Direct}}<br />{{plink|Strong components|txt=Strong}}
+|-
+| {{plink|Large plated rune salvage|txt=Plated salvage}}
+| {{plink|Cover parts|txt=Cover}}<br />{{plink|Plated parts|txt=Plated}}<br />{{plink|Deflecting parts|txt=Deflecting}}
+| {{plink|Protective components|txt=Protective}}<br />{{plink|Heavy components|txt=Heavy}}<br />{{plink|Strong components|txt=Strong}}
+|}
+
+===Invention master cape===
+{{main|Invention master cape#Disassembly chances}}
+The invention master cape has a perk that increases the chance of receiving uncommon and rare materials by 20%. This is accomplished by multiplying the weights of the uncommon/rare materials by 1.2 - whether the weights are rejuggled to be out of the original total or are rolled out of the new total is currently unknown (and makes a very minor difference, so a very large amount of data is required to check).
+
+==Augmented items==
+[[File:Augmented disassemble.png|thumb|400px|Prompt for disassembling a tier 90, level 20 item]]
+Some of the components used for most effective [[perks]] (such as [[ilujankan components]] which grant the [[Aftershock]] perk) can only be obtained from expensive gear like the [[Dragon Rider lance]]. Directly disassembling most such expensive gear will only grant a single component at a time. Thus, in order to save costs, players usually augment these items, and then use it in combat (such as [[abyssal demon]]s or [[dark beasts]]) until the item reaches the [[equipment level]] 9. This process allows 4 times the regular number materials to be granted, saving costs.
+
+Disassembling an augmented item at level 9 or higher will grant 4x the number of materials and will return all the perk gizmos.
+
+Disassembling augmented items also destroys the [[augmentor]]. Level 1 augmented items will give the exact same materials and experience as the unaugmented version. Level 2 and higher will grant more materials and most experience. 
+
+===Equipment level===
+{{Main|Equipment level}}
+An item's equipment level (not to be confused with [[equipment tier]] or any other use of 'level') determines the materials and experience granted upon disassembly. It also determines whether or not any installed [[gizmo]]s will be returned upon disassembly. Only augmented weapons and gear have an equipment level. When such gear is used in combat, it gains item XP that is used to advance progress towards the next equipment level.
+
+===Experience===
+In addition to the [[experience]] given from disassembling the base [[Items|item]], disassembling an [[Augmentation|augmented]] item gives different experience based on its tier, with the normal value being for tier 80.
+* Tier 70 items give 15% less experience
+* Tier 75 items give 7.5% less experience
+* Tier 85 items give 7.5% more experience
+* Tier 90 items give 15% more experience
+
+The table below shows the additional experience granted for disassembling a tier-80 augmented item, such as [[Nex armour]] or [[chaotic weaponry]]. For other tiers, see [[Calculator:Equipment experience by tier]].
+{{Equipment level}}
+To calculate the amount of additional Invention experience gained by disassembling an augmented item:
+:<math>\text{XP} = \text{Base XP} \times \left (1 + 1.5 \times \frac{\text{Tier}-80}{100} \right)</math>
+
+==Mechanics==
+===Analyse ability===
+Almost all the necessary information for disassembly is provided by the [[Analyse]] ability. There are essentially two steps to the mechanics of disassembly: how the analysis information is generated, and how that list, over many disassemblies, is turned into a distribution of those materials.
+
+Within analysis, several key points of information are given:
+* The number of items disassembled per action
+* The [[junk]] chance of the item
+* The number of materials obtained per disassemble (''"chances for materials"''), excluding special components
+* The list of possible materials to be obtained from disassembling the item, with special components at the top, then listed in decreasing probability order
+
+Additionally, upon disassembly, Invention experience is gained. Repeated disassembly of the same item will give a distribution of the possible materials (and junk).
+
+===Item level===
+All items that can be disassembled have a hidden level used to determine the base junk chance. Frequently, this level matches the skill level required to create, gather, or wield the item.
+
+===Disassembly categories===
+Almost every item falls into a group of items which disassemble into the same list of possible materials; for example, [[rune helm]]s, [[rune platebody|rune platebodies]], and [[mithril helm]]s all disassemble into the same list of possible materials, just with varying material and junk chances. This means that they are in the same disassembly category. Disassembly categories don't have visible in-game names, so we have given them our own, logical names on the wiki - e.g. the category for the above items is ''[[:Category:Disassemble category/melee armour|melee armour]]''.
+
+Within each category there are essentially subcategories which vary the material number. For example, within the ''melee armour'' category there are several subcategories, including: ''melee helm'', which give 6 materials; ''melee body'', which gives 8 materials; and ''melee boots'', which give 4 materials. Subcategories are mainly the intersection of an item's main category and an item's slot and/or use.
+
+The key point is that if the list of possible materials is different (excluding special materials), it is a different category.
+
+====Determining an item's category====
+An item is given a category by the game the following points (in loose order of precedence):
+
+* Manual category specification
+* If the item is equipable:
+** Assign category based on offensive and defensive stats, assign material number based on slot/hand (e.g. armour, weapons)
+** If it has no class nor stats, assign [[:Category:Disassemble category/clothing|clothing]] category (e.g. [[pink skirt]])
+* If it is a craftable item, use the primary required skill to determine category (e.g. food, potions)
+* If it is a gatherable material, use the primary gathering skill to determine category (e.g. logs, ore)
+* If it is a crafting material with no gathering skill, use the crafting skill to determine category (e.g. leather)
+* If all else fails, assign [[:Category:Disassemble category/default|default]] category
+
+On the player's end, the easiest way to find an item's category is to analyse it, then look that up in the [[Calculator:Disassembly categories|known categories]].
+
+====Special materials====
+Whether an item gives special materials are essentially all manually defined. Special materials are given in addition to the normal number of materials. Special materials are almost always ''rare'' materials which require additional research to utilise in a gizmo.
+
+Depending on the source item, special materials may always be given, or may only be given sometimes. In general, if more than one special material is awarded at once (e.g. [[dragonfire shield]] gives 3 [[dragonfire components]]), it will always give that number (and never none or another number); however, some items that only give 1 special material will always give it (e.g. [[dragon Rider lance]]), and some items will have a chance of awarding it (e.g. [[cabbage]]). Put another way, if the material has only a chance of being awarded, the maximum special materials per disassembly is 1 (excluding levelled augmented items, as the material multiplier applies later).
+
+Unfortunately, the Analyse ability does not provide information on the quantity or chance of special materials, so the only way to know how many special materials are given and the chance of receiving them is to disassemble one or more of the item.
+
+Some items can give one of a selection of special materials, most notably non-attuned [[crystal equipment]]. Crystal equipment will always give one special material, but the material can be either [[crystal parts]], [[Seren components]], or [[faceted components]] with the distribution being heavily weighted toward crystal parts.
+
+Special material chance is unaffected by [[junk]] chance; for example, [[black dagger]] has a high junk chance but would still yield [[Knightly components]] 100% of the time.
+
+====Junk chance====
+{{main|Junk#Calculation}}
+An item's junk chance depends on its item disassembly level and your current junk chance reduction. Junk chance is split into three sections: levels 1 to 74 follow a linear formula, levels 75 to 89 roughly follow a quadratic formula (though it is easier to use a lookup table), and levels 90 and higher never give junk.
+
+Augmented items level 4 and higher never give junk when disassembled.
+
+===Material distribution===
+The process by which the resulting materials are given upon disassembly is as follows:
+:''Here, the term "roll" is used to mean randomly generate a number and compare against the relevant chance''
+
+* For each of the number of materials:
+*# Roll against junk chance
+*# If not junk, roll against the material distribution and give 1 of the relevant material
+* If the item gives special components always, give them; if it gives them sometimes, roll against special chance
+
+Thus, there are two steps to determining the chance of getting a specific material from an item: the junk chance, which is clearly stated in analysis, and the material distribution, which is obfuscated.
+
+However, with large sample sizes of non-junk materials, a material distribution can be found. For example, [[:Category:Disassemble category/shortbows|shortbows]] have distribution:
+
+{| class="wikitable align-right-3"
+! Material
+! Stated chance
+! Chance
+|-
+| {{plink|Stave parts}}
+| "Often"
+| 35%
+|-
+| {{plink|Tensile parts}}
+| "Often"
+| 30%
+|-
+| {{plink|Flexible parts}}
+| "Often"
+| 30%
+|-
+| {{plink|Precise components}}
+| "Rarely"
+| 3%
+|-
+| {{plink|Dextrous components}}
+| "Rarely"
+| 2%
+|}
+
+The chances given in analysis ("often", "sometimes", and "rarely") do correspond to a range of chances. Rarely is under 5%, sometimes is between 5% and 20%, and often is more than 20%.
+
+In a more strict sense, materials within a category have a 'weight' applied, and the total weight of the category is what is rolled against. So the above example is weighted 35, 30, 30, 3, 2, respectively, which totals 100. Many categories are intentionally weighted to total 100, but there are many counterexamples - for example, [[huge bladed rune salvage|salvage]] is weighted 35, 30, 30, 1, 1, 1, which totals 98, and [[weapon gizmo|gizmos]] have a total weight of 245, which do not make for simple fractions.
+
+In the case of specials, if multiple specials could be given, it does a similar roll for them (in the case of crystal equipment, crystal is weight 85, Seren 15, and faceted 15, total 115).
+
+All other disassembly-related rolls (junk chance, special chance) are rolled out of 1,000,000 - e.g. a 50.5% junk chance is really a roll against 505,000 out of 1,000,000; this maximises the precision of the rolls.
+
+===Item goodness===
+The experience <math>x</math> given by a normal item is a function of its item disassembly level <math>l</math>, and a "goodness" variable <math>g</math>:
+:<math>x = \max(\left \lfloor 0.03 \times l \times g \right \rfloor,0.1 )</math>
+:<math>g = \begin{cases}
+10 & \text{if good} \\
+1 & \text{otherwise}
+\end{cases}
+</math>
+
+The level is directly related to how the category is determined - the equip requirement, the crafting/gathering level, etc. It is an integer with minimum 1 and (current) maximum of 100. Items that are defined as good are most equipable items, with some exceptions (e.g. signs, ammunition), and some non-equipable items (e.g. unstrung amulets). Goodness (generally) applies to categories as a whole.
+
+For example, a [[rune platebody]] requires level 50 [[Defence]] to equip, so its level is 50. As it is an equipable item, it is considered "good".
+:<math>\max(\left \lfloor 0.03 \times 50 \times 10 \right \rfloor,0.1 ) = 1.5 \times 10 = 15</math>
+
+All items give at least 0.1 experience. Level 1 items, for example, are calculated to give 0.03 experience, which rounds down to 0. The <math>\max</math> function corrects this, giving it 0.1 for disassemble. Augmented items give this experience in addition to experience based on its item level.
+
+==Limitations==
+{{See also|Category:Items that cannot be disassembled}}
+
+* Disassemble cannot be used at the following locations; attempting to do so will prompt the message: ''"You can't disassemble items here."''
+** Inside [[Daemonheim]], during [[Dungeoneering]]
+** The [[Wilderness]] when opt-in [[Player killing|PvP]] is turned on
+** Underwater
+** [[The Barrows Brothers]] crypt
+** [[Barbarian Assault]]
+** [[Castle Wars]]
+** [[Clan Wars]]
+** [[Soul Wars]]
+** [[Flash Powder Factory]]
+** [[Stealing Creation]] and Tutorial
+** [[Great Orb Project]]
+** [[New Varrock]] area
+** While standing on [[Serenity posts]]
+** [[Rune Essence mine]]
+* Trying to disassemble items while being [[transmogrification|transmogrified]] prompts the message: ''"You aren't ready to disassemble items at the moment."'' This also appears if attempting to disassemble items immediately after changing equipped items.
+* Disassemble cannot be used on equipped items, nor items on the ground, present in the [[Loot]] tab, or in a [[Beast of Burden]]'s inventory – they must be moved to the player's [[backpack]] first.
+
+Not all items can be disassembled:
+* Attempting to disassemble most restricted items will prompt the message: ''"That item cannot be disassembled."''
+* Attempting to disassemble crystal seeds prompt the message: ''"You cannot disassemble crystal seeds."'' This does not apply to charged [[crystal teleport seed]]s.
+* Attempting to disassemble living items such as [[dreadnip]]s and [[red chinchompa]]s will prompt the message: ''"You monster! You can't disassemble a living thing."''
+* Attempting to disassemble [[Tokkul]] will prompt the message: ''"The TzHaar would not approve if you disassembled TokKul."''
+* Attempting to disassemble certain rare items (e.g. [[off-hand rubber chicken]] or [[blue marionette]]) or high-valued items (e.g. [[blue partyhat]]) will prompt the message: {{RSFont|You could not bring yourself to destroy this rare item.|color=#FF0000}}
+* Attempting to disassemble certain items ([[amulet of ranging]], [[cat antipoison]], [[Stalker's charm]]) will prompt the message: ''"You could not disassemble that item."''
+* Attempting to disassemble certain [[bolt tips]] used to prompt the message: ''"You cannot disassemble bolt tips."'' Similarly, some [[arrowheads]] prompted the message: ''"You cannot disassemble arrowheads."'' This is no longer the case as both of these item categories can now be disassembled as of [[8 February]] [[2016]].
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=The Week Ahead: GE Improvements, Capes and the HCIM Leaderboards|date=27 July 2026}}
+** We fixed a bug related to Shortbows, Longbows and Crossbows not providing the correct amount of components. The junk component chance has been lowered as a result of the retiering.
+
+* {{UL|type=patch|update=Summer Break - This Week In RuneScape|date=22 August 2022}}
+** Fixed disassembling from stopping once another item was placed in the first slot.
+
+* {{UL|type=hidden|update=This Week In RuneScape: Scattershot Ninja Strike|date=17 January 2022}}
+** Updated the icon for the Disassemble.
+
+* {{UL|type=patch|update=This Week In RuneScape - 28/09/20#Patch Notes|date=28 September 2020}}
+** Fixed numerous visual issues with the Disassembly window for Tier 92 armours.
+
+* {{UL|type=patch|update=Patch Notes (3 February 2020)|date=3 February 2020}}
+** All smithable items now disassemble into 4 [[Invention]] parts or components per bar used in their creation.
+*** ''For example, a 2h sword with no upgrades, which requires 4 bars to create, breaks down into 16 parts or components. An elder rune platebody + 5, which requires 160 bars to create from scratch, breaks into 640 parts or components.''
+** [[Elder rune equipment]] now has a higher chance of breaking into components rather than parts, compared to other tiers of equipment. Component 1 increased from 3% to 9% per roll. Component 2 increased from 2% to 6% per roll.
+** [[Breakdown]] Perk Activation Chance from 0.8% per rank per bar, down to a flat 0.8% per rank.
+
+* {{UL|type=patch|update=Patch Notes (6 March 2017)|date=6 March 2017}}
+** Players can no longer disassemble items worth over 1m in combat.
+
+* {{UL|type=patch|update=Patch Notes (16 January 2017)|date=16 January 2017}}
+** Players can no longer disassemble and equip the same item.
+
+* {{UL|type=patch|update=Patch Notes (17 October 2016)|date=17 October 2016}}
+** The disassembly confirm window hotkey has been changed to Y instead of 1.
+
+* {{UL|type=ninja|update=Patch Notes (5 September 2016)|date=5 September 2016}}
+** Disassembling and siphoning items will now count towards Invention harmony pillars, capping at 50k XP per action.
+
+* {{UL|type=ninja|update=Patch Notes (22 August 2016)|date=22 August 2016}}
+** Made the order of [[Analyse]] and Disassemble consistent across all spellbooks.
+
+* {{UL|type=ninja|update=Patch Notes (13 June 2016)|date=13 June 2016}}
+** Removed the warning when disassembling items when the player has maximum materials.
+** Players can now disassemble individual items in combat.
+
+* {{UL|type=patch|update=Patch Notes (13 June 2016)|date=13 June 2016}}
+** Players will no longer disconnect when disassembling items if there are fewer items than originally specified.
+
+* {{UL|type=patch|update=Patch Notes (14 March 2016)|date=14 March 2016}}
+** Shields now identify correctly as shields rather than as armour when being disassembled.
+
+* {{UL|type=patch|update=Patch Notes (22 February 2016)|date=22 February 2016}}
+** There is now an extra warning before disassembling an item when you don't have the inventory space to recover all of your gizmos.
+
+* {{UL|type=update|update=New Skill - Invention|date=25 January 2016}}
+** Added to game.
+}}
+
+==Trivia==
+* [[Pet]]s such as [[raven]]s will only yield the default 'That item cannot be disassembled.' message despite being a living thing. On the other hand, [[salamanders]], [[seeds]], and [[sapling]]s can be disassembled.
+* Disassemble, together with [[Analyse]] and [[Fixate]], are the only spells whose left-click option is 'Activate' and the only skilling spells to appear in all [[spellbook]]s.
+
+{{Invention}}
+[[pt:Desmontar]]

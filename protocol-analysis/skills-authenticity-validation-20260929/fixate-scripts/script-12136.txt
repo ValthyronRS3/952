@@ -1,0 +1,85 @@
+SCRIPT 12136 SWITCHES [{1: 1, 2: 5, 3: 9, 4: 13, 5: 17, 6: 21, 7: 25, 8: 29, 9: 33, 10: 37}]
+0 0511 push         (0, -1)
+1 0592 istore       3
+2 035e iload        0
+3 051a switch       0
+4 0713 branch       39
+5 0511 push         (0, 111935531)
+6 04c1              0
+7 0592 istore       3
+8 0713 branch       35
+9 0511 push         (0, 111935532)
+10 04c1              0
+11 0592 istore       3
+12 0713 branch       31
+13 0511 push         (0, 111935533)
+14 04c1              0
+15 0592 istore       3
+16 0713 branch       27
+17 0511 push         (0, 111935534)
+18 04c1              0
+19 0592 istore       3
+20 0713 branch       23
+21 0511 push         (0, 111935535)
+22 04c1              0
+23 0592 istore       3
+24 0713 branch       19
+25 0511 push         (0, 111935536)
+26 04c1              0
+27 0592 istore       3
+28 0713 branch       15
+29 0511 push         (0, 111935537)
+30 04c1              0
+31 0592 istore       3
+32 0713 branch       11
+33 0511 push         (0, 111935538)
+34 04c1              0
+35 0592 istore       3
+36 0713 branch       7
+37 0511 push         (0, 111935539)
+38 04c1              0
+39 0592 istore       3
+40 0713 branch       3
+41 0511 push         (0, 111935540)
+42 04c1              0
+43 0592 istore       3
+44 035e iload        3
+45 0511 push         (0, -1)
+46 0412 branch_ne    1
+47 0713 branch       15
+48 035e iload        3
+49 035e iload        1
+50 033b              0
+51 0511 push         (0, 0)
+52 035e iload        1
+53 00e4              0
+54 0511 push         (0, 0)
+55 035e iload        2
+56 00e4              0
+57 0511 push         (0, 24231)
+58 035e iload        2
+59 033b              0
+60 0511 push         (0, 1)
+61 0495 return       0
+62 0713 branch       19
+63 0511 push         (0, 1)
+64 035e iload        1
+65 00e4              0
+66 0511 push         (0, 24230)
+67 035e iload        2
+68 033b              0
+69 0030 getvarbit    7744000
+70 0511 push         (0, 2)
+71 0647 branch_eq    1
+72 0713 branch       4
+73 0511 push         (0, 1)
+74 035e iload        2
+75 00e4              0
+76 0713 branch       3
+77 0511 push         (0, 0)
+78 035e iload        2
+79 00e4              0
+80 0511 push         (0, 0)
+81 0495 return       0
+82 0511 push         (0, 0)
+83 0495 return       0

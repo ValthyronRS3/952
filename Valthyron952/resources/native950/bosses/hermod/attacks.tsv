@@ -1,0 +1,16 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Necromancy	30163	NECROMANCY	-	0	1750	0.5	ROLL	LANDING	2	5	-	-	-	Hermod, the Spirit of War	infobox	37182384	max_necromancy = 1,750; speed = 5; style = necromancy	APX-hermod-1
+Obliterate	30163	NECROMANCY	-	0	2250	0	ALWAYS	LANDING	3	5	-	-	-	Hermod, the Spirit of War/Strategies	Mechanics	37163991	Hermod will slowly draw back his sword and then smash it down on the player's former location, inflicting up to 2,250 damage in a 3x3 area and disabling any protection or deflect prayers	APX-hermod-2
+Phantom melee	30164	MELEE	-	0	1102	0.5	ROLL	LANDING	0	5	-	-	-	Armoured phantom (Hermod)	infobox	37141374	max_melee = 1102.5; speed = 5; style = Melee	-
+const:openingBasics	30163	NECROMANCY	-	4	4	0.5	ALWAYS	LANDING	0	5	-	-	-	Hermod, the Spirit of War/Strategies	Mechanics	37163991	He starts the fight with four basic attacks	-
+const:lifePointsPerPlayer	30163	NECROMANCY	-	200000	200000	0.5	ALWAYS	LANDING	0	5	-	-	-	Hermod, the Spirit of War	lead	37182384	Hermod will have 200,000 life points for each player present in the instance when he spawns, up to a maximum of 1,000,000	-
+const:maximumLifePoints	30163	NECROMANCY	-	1000000	1000000	0.5	ALWAYS	LANDING	0	5	-	-	-	Hermod, the Spirit of War	lead	37182384	Hermod will have 200,000 life points for each player present in the instance when he spawns, up to a maximum of 1,000,000	-
+const:phantomsPerSummon	30163	NECROMANCY	-	2	2	0.5	ALWAYS	LANDING	0	5	-	-	-	Hermod, the Spirit of War/Strategies	Mechanics	37163991	Hermod will summon two armoured phantoms and become immune to damage until the phantoms are killed	-
+const:obliterateRadius	30163	NECROMANCY	-	1	1	0.5	ALWAYS	LANDING	0	5	-	-	-	Hermod, the Spirit of War/Strategies	Mechanics	37163991	inflicting up to 2,250 damage in a 3x3 area	-
+const:phantomSpawnOffset	30164	MELEE	-	2	2	0.5	ALWAYS	LANDING	0	5	-	-	-	Hermod, the Spirit of War/Strategies	Mechanics	37163991	Spectral Scythe and Soul Strike are helpful as long as the phantoms are within one tile of each other (spawn tiles unpublished)	APX-hermod-3
+const:respawnStandard	30163	NECROMANCY	-	120	120	0.5	ALWAYS	LANDING	0	5	-	-	-	Instance	Instance settings	37158127	Standard: 72 seconds	-
+const:respawnFast	30163	NECROMANCY	-	83	83	0.5	ALWAYS	LANDING	0	5	-	-	-	Instance	Instance settings	37158127	Fast: 50 seconds	-
+const:respawnFastest	30163	NECROMANCY	-	45	45	0.5	ALWAYS	LANDING	0	5	-	-	-	Instance	Instance settings	37158127	Fastest: 27 seconds	-
+const:drumsticksGuarantee	30163	NECROMANCY	-	64	64	0.5	ALWAYS	LANDING	0	5	-	-	-	Hermod, the Spirit of War	Tertiary	37182384	The denominator decreases by 1 for every kill until the drop is guaranteed at 64 kills.	-
+const:obliterateLineTicks	30163	NECROMANCY	-	1	1	0.5	ALWAYS	LANDING	0	5	-	-	-	Transcript:Hermod, the Spirit of War	dialogue	36235842	Grrr.. / ..arrrh! (two-part overhead line; spacing between the parts unpublished)	APX-hermod-4
+const:musicTrack	30163	NECROMANCY	-	1572	1572	0.5	ALWAYS	LANDING	0	5	-	-	-	The Spirit of War (music track)	Infobox Music	36628624	|id = 1572 / |location = [[Rasial's Citadel]] / unlocked during [[The Spirit of War]] quest when fighting [[Hermod, the Spirit of War]] (music-ui-950.tsv row 1572 = archive 81806)	-

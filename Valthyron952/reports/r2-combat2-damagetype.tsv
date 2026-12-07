@@ -1,0 +1,231 @@
+# combat2 round 2: every melee-reach row whose damage type the wiki AND the cache's
+# own combat class (param 26) both type ranged or magic. The reach is unchanged.
+# typedParam is the cache max-hit store for that damage type (643 ranged, 965
+# magic) and typedWikiMaxHit the wiki's figure for it; maxHitBefore/exactBefore are
+# what the creature carried before this stream's corrections.
+id	name	wikiPage	damageType	param26	typedParam	typedWikiMaxHit	corroboration	maxHitBefore	exactBefore
+52	Baby blue dragon	Baby blue dragon	MAGE	3	1280	128	both sources say 128 life points	60	false
+58	Shadow spider	Shadow spider	RANGE	2	1320	132	both sources say 132 life points	56	false
+59	Giant spider	Giant spider#Level 2	RANGE	2	400	40	both sources say 40 life points	15	false
+60	Giant spider	Giant spider#Level 33	RANGE	2	4800	480	both sources say 480 life points	15	false
+62	Jungle spider	Jungle spider#Common	RANGE	2	12400	1240	both sources say 1240 life points	50	false
+63	Deadly red spider	Deadly red spider	RANGE	2	13600	1360	both sources say 1360 life points	40	false
+64	Ice spider	Ice spider	RANGE	2	6000	600	both sources say 600 life points	60	false
+79	Death wing	Death wing	MAGE	3	2200	220	both sources say 220 life points	80	false
+82	Lesser demon	Lesser demon#1	MAGE	3	4800	480	both sources say 480 life points	85	false
+83	Greater demon	Greater demon#1	MAGE	3	5664	566	both sources say 566 life points	97	false
+103	Ghost	Ghost#1	MAGE	3	720	72	both sources say 72 life points	27	false
+104	Ghost	Ghost#2	MAGE	3	720	72	both sources say 72 life points	27	false
+107	Scorpion	Scorpion#Level 14	RANGE	2	2000	200	both sources say 200 life points	30	false
+108	Poison Scorpion	Poison Scorpion	RANGE	2	7000	700	both sources say 700 life points	30	false
+109	Pit Scorpion	Pit Scorpion	RANGE	2	8000	800	both sources say 800 life points	30	false
+126	Otherworldly being	Otherworldly being	MAGE	3	9000	900	both sources say 900 life points	70	false
+134	Poison spider	Poison spider#Common	RANGE	2	6000	600	both sources say 600 life points	72	false
+173	Invrigar the Necromancer	Invrigar the Necromancer	MAGE	3	1200	120	both sources say 120 life points	30	false
+181	Chaos druid	Chaos druid#Bald	MAGE	3	920	92	both sources say 92 life points	30	false
+202	Black Heather	Black Heather	MAGE	3	14256	1425	both sources say 1425 life points	100	false
+204	Speedy Keith	Speedy Keith	RANGE	2	14256	1425	both sources say 1425 life points	40	false
+491	Ghost	Ghost (Ourania Runecrafting Altar)	MAGE	3	800	80	both sources say 80 life points	27	false
+493	Grave scorpion	Grave scorpion	RANGE	2	2000	200	both sources say 200 life points	50	false
+667	Chronozon	Chronozon#Family Crest	MAGE	3	4800	480	both sources say 480 life points	180	false
+795	Ice Queen	Ice Queen	MAGE	3	4400	440	both sources say 440 life points	100	false
+894	Hazeel Cultist	Hazeel Cultist	MAGE	3	800	80	both sources say 80 life points	20	false
+1002	Disciple of Iban	Disciple of Iban	MAGE	3	1280	128	both sources say 128 life points	20	false
+1009	Poison spider	Poison spider#Observatory	RANGE	2	440	44	both sources say 44 life points	72	false
+1019	Fire elemental	Fire elemental	MAGE	3	1920	192	both sources say 192 life points	60	false
+1021	Air elemental	Air elemental	RANGE	2	1920	192	both sources say 192 life points	30	false
+1183	Elf warrior	Elf warrior#Range	RANGE	2	80	256	cache 8 life points vs wiki 256; the cache is retail for this revision	90	false
+1264	Saradomin wizard	Saradomin wizard	MAGE	3	6125	612	both sources say 612 life points	200	false
+1478	Jungle spider	Jungle spider#Ape Atoll	RANGE	2	2520	252	both sources say 252 life points	50	false
+1589	Baby red dragon	Baby red dragon	MAGE	3	1360	136	both sources say 136 life points	54	false
+1600	Cave crawler	Cave crawler	RANGE	2	4000	400	both sources say 400 life points	32	false
+1601	Cave crawler	Cave crawler	RANGE	2	4000	400	both sources say 400 life points	32	false
+1602	Cave crawler	Cave crawler	RANGE	2	4000	400	both sources say 400 life points	32	false
+1603	Cave crawler	Cave crawler	RANGE	2	4000	400	both sources say 400 life points	32	false
+1612	Banshee	Banshee	MAGE	3	4400	440	both sources say 440 life points	29	false
+1613	Nechryael	Nechryael	RANGE	2		0	the cache publishes no max-hit store for this damage type	119	false
+1614	Death spawn	Death spawn#Normal	MAGE	3	3840	384	both sources say 384 life points	50	false
+1620	Cockatrice	Cockatrice	RANGE	2	4000	400	both sources say 400 life points	51	false
+1624	Dust devil	Dust devil	RANGE	2	2440	244	both sources say 244 life points	90	false
+1633	Pyrefiend	Pyrefiend	MAGE	3	6000	600	both sources say 600 life points	44	false
+1634	Pyrefiend	Pyrefiend	MAGE	3	6000	600	both sources say 600 life points	44	false
+1635	Pyrefiend	Pyrefiend	MAGE	3	6000	600	both sources say 600 life points	44	false
+1636	Pyrefiend	Pyrefiend	MAGE	3	6000	600	both sources say 600 life points	44	false
+1637	Jelly	Jelly#1	RANGE	2	7600	760	both sources say 760 life points	60	false
+1638	Jelly	Jelly#2	RANGE	2	7600	760	both sources say 760 life points	60	false
+1639	Jelly	Jelly#3	RANGE	2	7600	760	both sources say 760 life points	60	false
+1640	Jelly	Jelly#4	RANGE	2	7600	760	both sources say 760 life points	60	false
+1641	Jelly	Jelly#5	RANGE	2	7600	760	both sources say 760 life points	60	false
+1642	Jelly	Jelly#6	RANGE	2	7600	760	both sources say 760 life points	60	false
+1698	Tortured soul	Tortured soul (Port Phasmatys)	MAGE	3	1520	152	both sources say 152 life points	74	false
+1828	Giant frog	Giant frog	RANGE	2	3000	300	both sources say 300 life points	94	false
+1829	Big frog	Big frog	RANGE	2	1200	120	both sources say 120 life points	20	false
+1831	Cave slime	Cave slime	RANGE	2	2400	240	both sources say 240 life points	27	false
+1832	Cave bug	Cave bug#Level 6	RANGE	2	1200	120	both sources say 120 life points	10	false
+1874	Desert snake	Desert snake	RANGE	2	240	24	both sources say 24 life points	10	false
+1991	Possessed Priest	Possessed Priest	RANGE	2	1600	160	both sources say 160 life points	16	true
+2263	Abyssal leech	Abyssal leech	RANGE	2	2080	208	both sources say 208 life points	21	false
+2264	Abyssal guardian	Abyssal guardian	MAGE	3	2280	228	both sources say 228 life points	111	false
+2489	Bush snake	Bush snake	RANGE	2	2440	244	both sources say 244 life points	38	false
+2490	Bush snake	Bush snake	RANGE	2	2440	244	both sources say 244 life points	38	false
+2491	Jungle spider	Jungle spider#Tai Bwo Wannai Cleanup	RANGE	2	12400	1240	both sources say 1240 life points	50	false
+2492	Jungle spider	Jungle spider#Tai Bwo Wannai Cleanup	RANGE	2	12400	1240	both sources say 1240 life points	50	false
+2547	Chaos druid	Chaos druid#Shaved	MAGE	3	920	92	both sources say 92 life points	30	false
+2850	Fever spider	Fever spider	RANGE	2	8400	840	both sources say 840 life points	50	false
+3064	Lesser Demon Champion	Lesser Demon Champion	MAGE	3	14700	1470	both sources say 1470 life points	150	false
+3153	Harpie Bug Swarm	Harpie Bug Swarm	RANGE	2	1800	180	both sources say 180 life points	60	false
+3201	Killerwatt	Killerwatt	RANGE	2	5100	510	both sources say 510 life points	64	false
+3202	Killerwatt	Killerwatt	RANGE	2	5100	510	both sources say 510 life points	64	false
+3229	Guard	Guard (Falador)#Crossbow	RANGE	2	520	52	both sources say 52 life points	34	false
+3231	Guard	Guard (Falador)#Bow (1)	RANGE	2	520	52	both sources say 52 life points	34	false
+3232	Guard	Guard (Falador)#Bow (2)	RANGE	2	520	52	both sources say 52 life points	34	false
+3233	Guard	Guard (Falador)#Bow (3)	RANGE	2	520	52	both sources say 52 life points	34	false
+3313	Tanglefoot	Tanglefoot	RANGE	2	1960	196	both sources say 196 life points	110	false
+3346	Mutated zygomite	Mutated zygomite#Level 58	RANGE	2	8400	840	both sources say 840 life points	88	false
+3347	Mutated zygomite	Mutated zygomite#Level 65	RANGE	2	9400	940	both sources say 940 life points	88	false
+3493	Agrith-Na-Na	Agrith-Na-Na#Recipe for Disaster	MAGE	3	3840	384	both sources say 384 life points	170	false
+3496	Dessourt	Dessourt	MAGE	3	3960	396	both sources say 396 life points	190	false
+3497	Gelatinnoth Mother	Gelatinnoth Mother#Air spells	MAGE	3	3900	390	both sources say 390 life points	200	false
+3498	Gelatinnoth Mother	Gelatinnoth Mother#Water spells	MAGE	3	3900	390	both sources say 390 life points	200	false
+3499	Gelatinnoth Mother	Gelatinnoth Mother#Melee	MAGE	3	3900	390	both sources say 390 life points	200	false
+3500	Gelatinnoth Mother	Gelatinnoth Mother#Earth spells	MAGE	3	3900	390	both sources say 390 life points	200	false
+3501	Gelatinnoth Mother	Gelatinnoth Mother#Fire spells	MAGE	3	3900	390	both sources say 390 life points	200	false
+3502	Gelatinnoth Mother	Gelatinnoth Mother#Ranged	MAGE	3	3900	390	both sources say 390 life points	200	false
+3939	Sea Snake Young	Sea Snake Young	RANGE	2	2250	225	both sources say 225 life points	80	false
+3940	Sea Snake Hatchling	Sea Snake Hatchling	RANGE	2	2250	225	both sources say 225 life points	60	false
+3943	Giant Sea Snake	Giant Sea Snake	RANGE	2	6750	675	both sources say 675 life points	140	false
+4387	Ghost	Ghost (Stronghold of Security)#1	MAGE	3	8250	825	both sources say 825 life points	27	false
+4388	Ghost	Ghost (Stronghold of Security)#2	MAGE	3	8250	825	both sources say 825 life points	27	false
+4389	Flesh Crawler	Flesh Crawler	RANGE	2	3200	320	both sources say 320 life points	16	false
+4390	Flesh Crawler	Flesh Crawler	RANGE	2	3200	320	both sources say 320 life points	16	false
+4391	Flesh Crawler	Flesh Crawler	RANGE	2	3200	320	both sources say 320 life points	16	false
+4400	Giant spider	Giant spider#Level 29	RANGE	2	4800	480	both sources say 480 life points	15	false
+4402	Scorpion	Scorpion#Level 26 (Stronghold of Security, 1)	RANGE	2	4750	475	both sources say 475 life points	30	false
+4403	Scorpion	Scorpion#Level 26 (Stronghold of Security, 2)	RANGE	2	4750	475	both sources say 475 life points	30	false
+4665	Baby blue dragon	Baby blue dragon	MAGE	3	1280	128	both sources say 128 life points	60	false
+4666	Baby blue dragon	Baby blue dragon	MAGE	3	1280	128	both sources say 128 life points	60	false
+4667	Baby red dragon	Baby red dragon	MAGE	3	1360	136	both sources say 136 life points	54	false
+4668	Baby red dragon	Baby red dragon	MAGE	3	1360	136	both sources say 136 life points	54	false
+4694	Lesser demon	Lesser demon#2	MAGE	3	4800	480	both sources say 480 life points	85	false
+4695	Lesser demon	Lesser demon#3	MAGE	3	4800	480	both sources say 480 life points	85	false
+4696	Lesser demon	Lesser demon#4	MAGE	3	4800	480	both sources say 480 life points	85	false
+4697	Lesser demon	Lesser demon#5	MAGE	3	4800	480	both sources say 480 life points	85	false
+4698	Greater demon	Greater demon#2	MAGE	3	5664	566	both sources say 566 life points	97	false
+4699	Greater demon	Greater demon#3	MAGE	3	5664	566	both sources say 566 life points	97	false
+4700	Greater demon	Greater demon#4	MAGE	3	5664	566	both sources say 566 life points	97	false
+4701	Greater demon	Greater demon#5	MAGE	3	5664	566	both sources say 566 life points	97	false
+5188	Nial Swiftfling	Nial Swiftfling#Glorious Memories	RANGE	2	4640	464	both sources say 464 life points	170	false
+5342	Ghost	Ghost#3	MAGE	3	720	72	both sources say 72 life points	27	false
+5343	Ghost	Ghost#3	MAGE	3	720	72	both sources say 72 life points	27	false
+5344	Ghost	Ghost#3	MAGE	3	720	72	both sources say 72 life points	27	false
+5345	Ghost	Ghost#3	MAGE	3	720	72	both sources say 72 life points	27	false
+5346	Ghost	Ghost#3	MAGE	3	720	72	both sources say 72 life points	27	false
+5347	Ghost	Ghost#3	MAGE	3	720	72	both sources say 72 life points	27	false
+5348	Ghost	Ghost#3	MAGE	3	720	72	both sources say 72 life points	27	false
+5349	Ghost	Ghost#4	MAGE	3	720	72	both sources say 72 life points	27	false
+5350	Ghost	Ghost#5	MAGE	3	720	72	both sources say 72 life points	27	false
+5351	Ghost	Ghost#6	MAGE	3	720	72	both sources say 72 life points	27	false
+5352	Ghost	Ghost#7	MAGE	3	720	72	both sources say 72 life points	27	false
+5361	Waterfiend	Waterfiend	MAGE	3	8000	800	both sources say 800 life points	80	true
+5369	Ghost	Ghost (Stronghold of Security)#3	MAGE	3	8250	825	both sources say 825 life points	27	false
+5370	Ghost	Ghost (Stronghold of Security)#4	MAGE	3	8250	825	both sources say 825 life points	27	false
+5371	Ghost	Ghost (Stronghold of Security)#5	MAGE	3	8250	825	both sources say 825 life points	27	false
+5417	Terror dog	Terror dog#Level 65	RANGE	2		0	the cache publishes no max-hit store for this damage type	110	false
+5418	Terror dog	Terror dog#Level 61	RANGE	2		0	the cache publishes no max-hit store for this damage type	110	false
+5420	Tarn	Tarn#Tarn	MAGE	3	9120	912	both sources say 912 life points	190	false
+5452	Icelord	Icelord#Ranged	RANGE	2	1200	120	both sources say 120 life points	50	false
+5593	Frogeel	Frogeel	RANGE	2	9800	980	both sources say 980 life points	100	false
+5594	Spidine	Spidine	RANGE	2	1800	180	both sources say 180 life points	50	false
+5603	Unicow	Unicow	MAGE	3	1640	164	both sources say 164 life points	40	false
+5750	Cave bug	Cave bug#Level 11	RANGE	2	1800	180	both sources say 180 life points	10	false
+5751	Molanisk	Molanisk	RANGE	2	5000	500	both sources say 500 life points	53	false
+5902	The Inadequacy	The Inadequacy#Dream Mentor	MAGE	3	15645	1564	both sources say 1564 life points	200	false
+5903	The Everlasting	The Everlasting#Dream Mentor	MAGE	3	9648	964	both sources say 964 life points	300	false
+5904	The Untouchable	The Untouchable#Dream Mentor	MAGE	3	8640	864	both sources say 864 life points	280	false
+5905	The Illusive	The Illusive#Dream Mentor	MAGE	3	9072	907	both sources say 907 life points	210	false
+6101	Lesser demon	Lesser demon (Melzar's Maze)	MAGE	3	1600	160	both sources say 160 life points	85	false
+6276	Spiritual ranger	Spiritual ranger#Bandos	RANGE	2	3500	350	both sources say 350 life points	73	false
+6296	Warped tortoise	Warped tortoise#Immune	MAGE	3	2080	208	both sources say 208 life points	106	false
+6297	Warped tortoise	Warped tortoise#Vulnerable	MAGE	3	2080	208	both sources say 208 life points	106	false
+6358	Pest Queen	Pest Queen#The Void Stares Back	RANGE	2	12863	1286	both sources say 1286 life points	520	false
+6369	Cave lizard	Cave lizard	RANGE	2	1880	188	both sources say 188 life points	50	false
+6376	Jungle spider	Jungle spider#Jade Vine (level 49)	RANGE	2	1400	140	both sources say 140 life points	50	false
+6377	Jungle spider	Jungle spider#Jade Vine (level 42)	RANGE	2	1200	120	both sources say 120 life points	50	false
+6470	Snailfeet	Snailfeet	RANGE	2	720	72	both sources say 72 life points	60	false
+6473	Strongbones	Strongbones	MAGE	3	1040	104	both sources say 104 life points	170	false
+7105	Chaos druid	Chaos druid#Long hair	MAGE	3	920	92	both sources say 92 life points	30	false
+7459	Jelly	Jelly#7	RANGE	2	7600	760	both sources say 760 life points	60	false
+7460	Jelly	Jelly#8	RANGE	2	7600	760	both sources say 760 life points	60	false
+7786	Mighty banshee	Mighty banshee	MAGE	3	10200	1020	both sources say 1020 life points	90	false
+7787	Cave crawler	Cave crawler (Pollnivneach Slayer Dungeon)	RANGE	2	9000	900	both sources say 900 life points	32	false
+7793	Banshee mistress	Banshee mistress	MAGE	3	2680	268	both sources say 268 life points	140	false
+7913	Warped cockroach	Warped cockroach	RANGE	2	200	20	both sources say 20 life points	15	false
+7914	Corpse spider	Corpse spider	RANGE	2	600	60	both sources say 60 life points	400	false
+7915	Warped fly	Warped fly	RANGE	2	1000	100	both sources say 100 life points	19	false
+7916	Crawling corpse torso	Crawling corpse torso	MAGE	3	1400	140	both sources say 140 life points	21	false
+7917	Crawling corpse torso	Crawling corpse torso	MAGE	3	1400	140	both sources say 140 life points	21	false
+7918	Crawling corpse torso	Crawling corpse torso	MAGE	3	1400	140	both sources say 140 life points	21	false
+7919	Crawling corpse torso	Crawling corpse torso	MAGE	3	1400	140	both sources say 140 life points	21	false
+7922	Warped bat	Warped bat	MAGE	3	2400	240	both sources say 240 life points	20	false
+7966	Chaos druid	Chaos druid (Learning the Ropes)	MAGE	3	160	16	both sources say 16 life points	30	false
+7998	Ghost	Ghost (Spirit of Summer)#1	MAGE	3	1440	144	both sources say 144 life points	27	false
+7999	Ghost	Ghost (Spirit of Summer)#2	MAGE	3	1440	144	both sources say 144 life points	27	false
+8125	Tormented wraith	Tormented wraith	MAGE	3	1200	120	both sources say 120 life points	220	false
+8281	Balance Elemental	Balance Elemental#Magic	MAGE	3	12096	1209	both sources say 1209 life points	300	false
+8598	Pyrefiend	Pyrefiend (Soul Wars)	MAGE	3	3600	360	both sources say 360 life points	44	false
+8599	Jelly	Jelly (Soul Wars)	RANGE	2	3600	360	both sources say 360 life points	60	false
+8771	Chaos dwogre	Chaos dwogre#Standard	RANGE	2	2640	264	both sources say 264 life points	121	false
+8799	Chaos dwarf hand cannoneer	Chaos dwarf hand cannoneer (Hilda)	RANGE	2	3500	350	both sources say 350 life points	110	false
+9054	Waterfiend	Waterfiend (Ghorrock)#Level 102	MAGE	3	7392	739	both sources say 739 life points	73	true
+9056	Waterfiend	Waterfiend (Ghorrock)#Level 102	MAGE	3	7392	739	both sources say 739 life points	73	true
+9057	Waterfiend	Waterfiend (Ghorrock)#Level 102	MAGE	3	7392	739	both sources say 739 life points	73	true
+9058	Waterfiend	Waterfiend (Ghorrock)#Level 102	MAGE	3	7392	739	both sources say 739 life points	73	true
+9059	Waterfiend	Waterfiend (Ghorrock)#Level 102	MAGE	3	7392	739	both sources say 739 life points	73	true
+9077	Waterfiend	Waterfiend (Ghorrock)#Level 107	MAGE	3	7200	720	both sources say 720 life points	119	false
+9089	Dagannoth sentinel	Dagannoth sentinel	RANGE	2	10368	1036	both sources say 1036 life points	150	false
+9622	Dragith Nurn	Dragith Nurn	MAGE	3	3800	380	both sources say 380 life points	30	false
+9641	Dragith Nurn	Dragith Nurn	MAGE	3	3800	380	both sources say 380 life points	30	false
+10188	Hellhound	Hellhound (Dungeoneering)#70	RANGE	2		0	the cache publishes no max-hit store for this damage type	1	false
+10378	Zombie	Zombie (Dungeoneering, ranged)#42	RANGE	2	1500	150	both sources say 150 life points	0	false
+10465	Ice elemental	Ice elemental#89	RANGE	2	2560	256	both sources say 256 life points	190	false
+10680	Skeleton	Skeleton (Dungeoneering, ranged)#138	RANGE	2	3960	0	the wiki publishes no maximum for this damage type	1	false
+10705	Soulgazer	Soulgazer (Dungeoneering)#Dungeoneering	MAGE	3	3680	368	both sources say 368 life points	1	false
+10823	Ghost	Ghost (Dungeoneering, monster)#32 (occult)	MAGE	3	920	92	both sources say 92 life points	27	false
+10826	Ghost	Ghost (Dungeoneering, monster)#77 (occult)	MAGE	3	2200	220	both sources say 220 life points	27	false
+10831	Mysterious shade	Mysterious shade#1	RANGE	2	100	10	both sources say 10 life points	1	true
+11266	Ravenous snail	Ravenous snail	RANGE	2	2800	280	both sources say 280 life points	41	false
+12352	Giant spider	Giant spider#Level 2	RANGE	2	400	40	both sources say 40 life points	15	false
+13820	Mutated jadinko baby	Mutated jadinko baby	RANGE	2		0	the cache publishes no max-hit store for this damage type	170	false
+13821	Mutated jadinko guard	Mutated jadinko guard	RANGE	2	5000	500	both sources say 500 life points	279	false
+13822	Mutated jadinko male	Mutated jadinko male	RANGE	2	6000	600	both sources say 600 life points	385	false
+14023	Swamp snake	Swamp snake#Easy route	MAGE	3	1500	150	both sources say 150 life points	50	false
+14120	Vyrelady	Vyrelady#1	MAGE	3	6720	672	both sources say 672 life points	264	false
+14122	Vyrelady	Vyrelady#2	MAGE	3	6720	672	both sources say 672 life points	264	false
+14124	Vyrelady	Vyrelady#3	MAGE	3	6720	672	both sources say 672 life points	264	false
+14126	Vyrelady	Vyrelady#4	MAGE	3	6720	672	both sources say 672 life points	264	false
+14137	Vyrelady	Vyrelady#5	MAGE	3	6720	672	both sources say 672 life points	264	false
+14139	Vyrelady	Vyrelady#6	MAGE	3	6720	672	both sources say 672 life points	264	false
+14297	Akrisae the Doomed	Akrisae the Doomed#Barrows	MAGE	3	21672	2167	both sources say 2167 life points	340	false
+14298	Akrisae the Doomed	Akrisae the Doomed#Barrows	MAGE	3	21672	2167	both sources say 2167 life points	340	false
+14299	Akrisae the Doomed	Akrisae the Doomed#Barrows	MAGE	3	21672	2167	both sources say 2167 life points	340	false
+14300	Akrisae the Doomed	Akrisae the Doomed#Barrows	MAGE	3	21672	2167	both sources say 2167 life points	340	false
+14688	Grifolapine	Grifolapine#Normal	MAGE	3	2960	296	both sources say 296 life points	80	false
+14689	Grifolapine	Grifolapine#Neem oil	MAGE	3	1480	148	both sources say 148 life points	80	false
+14692	Fungal rodent	Fungal rodent#Normal	MAGE	3	760	76	both sources say 76 life points	50	false
+14693	Fungal rodent	Fungal rodent#Neem oil	MAGE	3	380	38	both sources say 38 life points	50	false
+14696	Ganodermic beast	Ganodermic beast#Normal	MAGE	3	3320	332	both sources say 332 life points	280	false
+14697	Ganodermic beast	Ganodermic beast#Neem oil	MAGE	3	1660	166	both sources say 166 life points	280	false
+14698	Ganodermic runt	Ganodermic runt#Normal	MAGE	3	3320	332	both sources say 332 life points	180	false
+14699	Ganodermic runt	Ganodermic runt#Neem oil	MAGE	3	1660	166	both sources say 166 life points	180	false
+14700	Grifolaroo	Grifolaroo#Normal	MAGE	3	3080	308	both sources say 308 life points	180	false
+14701	Grifolaroo	Grifolaroo#Neem oil	MAGE	3	1540	154	both sources say 154 life points	180	false
+19459	Imbued spider	Imbued spider	MAGE	3	7680	768	both sources say 768 life points	76	true
+19468	Mirrorback spider	Mirrorback spider	MAGE	3	7680	768	both sources say 768 life points	1	false
+19469	Pulsing spider	Pulsing spider	MAGE	3	7680	768	both sources say 768 life points	76	true
+21496	Greater demon	Greater demon (elite)	MAGE	3	10656	1065	both sources say 1065 life points	150	false
+21501	Nechryael	Nechryael (elite)	RANGE	2		0	the cache publishes no max-hit store for this damage type	200	false
+21503	Dust devil	Dust devil (elite)	RANGE	2	7320	732	both sources say 732 life points	150	false
+21505	Harpie Bug Swarm	Harpie Bug Swarm (elite)	RANGE	2	5400	540	both sources say 540 life points	150	false
+22918	Anima-golem	Anima-golem	MAGE	3	14700	1470	both sources say 1470 life points	72	false
+24830	Vinecrawler	Vinecrawler	MAGE	3	21233	4000	cache 2123 life points vs wiki 4000; the cache is retail for this revision	180	false
+24831	Bulbous crawler	Bulbous crawler	RANGE	2	21233	2123	both sources say 2123 life points	220	false

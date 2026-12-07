@@ -1,0 +1,42 @@
+package com.rs.game.player.client;
+import com.rs.game.*;import com.rs.game.item.Item;import com.rs.game.npc.NPC;import com.rs.game.player.*;import java.util.*;import java.nio.ByteBuffer;
+/** Current Dream Mentor final battles, with their own victory custody until the full quest is implemented. */
+final class Native950BDreamMentorBosses implements Native950BossModule {
+ static final String KEY="dream-mentor-bosses";
+ // NPCSPAWNS2 lunar-fremennikisles: ONEIRO is the wiki Oneiromancer tile 2151,3868 (was 2159,3867); the Lunar Isle city table no longer places a second 4511.
+ static final WorldTile GUIDE=new WorldTile(2075,3911,0),ONEIRO=new WorldTile(2151,3868,0),OUTSIDE=new WorldTile(2075,3910,0),BRAZIER=new WorldTile(2073,3911,0),ANVIL=new WorldTile(2090,3891,0),HOME=new WorldTile(1820,5148,2),ARRIVAL=new WorldTile(1824,5162,2),BOOK=new WorldTile(1824,5166,2);
+ static final Native950BossAreas.Area AREA=Native950BossAreas.rect(1809,5136,1840,5167,2);
+ final Map<Integer,NPC> guides=new HashMap<Integer,NPC>();
+ Native950BDreamMentorBosses(){Native950BossLairState.register(KEY,17025,10273,v->v==0?38438:v==1?38439:-1,false,0);}
+ final Native950BossInstanceSpec spec=Native950BossInstanceSpec.builder(KEY).localSolo().timerMaxPlayers(0)
+  .template(Native950Instances.Template.local(KEY,new WorldTile(24,34,2),new Native950Instances.Copy(225,641,6,6,2,0,0,2,0)))
+  .arrival(ARRIVAL).exit(OUTSIDE).grave(OUTSIDE).entryRefusal(Native950BDreamMentorBosses::refusal)
+  .onBuilt(s->{Native950BossBattle b=s.open(AREA,Native950BossRandom.live());b.setManualCredit(true);for(int id=5902;id<=5907;id++)b.setAddRewards(id,Native950BossBattle.AddRewards.TASKS_ONLY);b.place(432,new WorldTile(1822,5165,2));b.spawn(5902,HOME,new Native950DreamMentorEncounter(s,0));})
+  .onEntered(p->{Native950BossLairState.set(p,10273,0);Native950BossPlayer.disablePrayers(p,2);Native950BossInstances.Session s=session(p);for(NPC n:s.battle().npcs()){Native950BossFight f=s.battle().fight(n);if(f!=null)f.setTarget(p);}}).build();
+ public String key(){return KEY;}public int[] npcIds(){return new int[]{432,4511,5895,5902,5903,5904,5905,5906,5907};}public int[] objectIds(){return new int[]{17025,11398,113258};}public int[] itemIds(){return new int[]{9075,11153,11154,11155,11156,233};}
+ static boolean defeated(Player p){return Native950BossState.getInt(p,KEY,0,0)!=0;}static boolean prepared(Player p){return Native950BossState.getInt(p,KEY,0,1)!=0;}
+ static Native950BossInstances.Session session(Player p){Native950BossInstances.Session s=Native950BossInstances.of(p);return s!=null&&KEY.equals(s.key())?s:null;}
+ static String refusal(Player p){if(defeated(p))return "You have already helped Cyrisus overcome these fears.";if(Native950Familiars.active(p)!=null)return "You cannot bring a familiar into the Dream World.";for(int id:Native950QuestCatalog.get(124).prerequisites){Native950QuestCatalog.Quest q=Native950QuestCatalog.byDefinition(id);if(q!=null&&Native950QuestRegistry.implemented(q.key)&&Native950QuestRegistry.status(p,q.key)!=2)return "You must complete "+q.name+" first.";}if(!prepared(p))return "Give Cyrisus the dream potion before entering his dream.";if(Native950BossLairState.value(p,10273)!=1)return "Light the ceremonial brazier before speaking to Cyrisus.";return null;}
+ public boolean handlesNpc(Player p,NPC n,int option){return option==1&&n!=null&&n==guides.get(n.getId());}
+ public void interactNpc(Player p,NPC n,int option){if(handlesNpc(p,n,option))p.getDialogueManager().startDialogue(new Native950DreamMentorDialogue(this,n));}
+ void vial(Player p){if(defeated(p)||prepared(p)){p.sendMessage("Cyrisus already has the potion he needs.");return;}if(p.getInventory().containsItem(11153,1)||p.getInventory().containsItem(11154,1)){p.sendMessage("You already have a dream vial or potion.");return;}if(Native950Skilling.giveItem(p,11153,1))p.sendMessage("The Oneiromancer gives you a dream vial containing the herb. Break an astral rune on an anvil, grind its shards, and add them to the vial.");}
+ public boolean acceptsItemOnNpc(Player p,NPC n,int item){return item==11154&&n!=null&&n==guides.get(5895);}
+ public void useItemOnNpc(Player p,NPC n,int slot,int item){if(!acceptsItemOnNpc(p,n,item)||!p.withinDistance(n,3)||prepared(p)||defeated(p))return;Native950BossState.Prepared ready=Native950BossState.prepare(p,KEY,0,ByteBuffer.allocate(8).putInt(0).putInt(1).array());if(Native950Skilling.exchangeSlot(p,slot,item,1,new Item[0])){ready.next.commit(p);p.sendMessage("Cyrisus prepares the Potion of Shared Dreaming. Light the brazier, then speak to him when you are ready.");}}
+ public boolean handlesItem(Player p,int id,String option){return id==11156&&"Grind".equalsIgnoreCase(option);}
+ public void useInventory(Player p,int slot,int id,String option){if(!handlesItem(p,id,option))return;if(!tool(p,233)){p.sendMessage("You need a pestle and mortar to grind the shards.");return;}if(Native950Skilling.exchangeSlot(p,slot,id,1,new Item[]{new Item(11155)}))p.sendMessage("You grind the astral rune shards to a fine powder.");}
+ public boolean handlesPair(Player p,int a,int b){return a==11153&&b==11155||b==11153&&a==11155||a==11156&&b==233||b==11156&&a==233;}
+ public boolean combine(Player p,int sa,int a,int sb,int b){if(!handlesPair(p,a,b))return false;if(a==11156||b==11156){useInventory(p,a==11156?sa:sb,11156,"Grind");return true;}if(Native950Skilling.exchange(p,new Item[]{new Item(11153),new Item(11155)},new Item[]{new Item(11154)}))p.sendMessage("You make the Potion of Shared Dreaming.");return true;}
+ static boolean tool(Player p,int id){return Native950Toolbelt.has(p,id)||p.getInventory().containsItem(id,1);}
+ public boolean acceptsItemOnObject(Player p,WorldObject o,int id){return id==9075&&o!=null&&o.getId()==113258&&Native950BBarrelchest.same(o,ANVIL);}
+ public void useItemOnObject(Player p,WorldObject o,int slot,int id){if(!acceptsItemOnObject(p,o,id)||!Native950Mining.inReach(p,o))return;if(!tool(p,2347)){p.sendMessage("You need a hammer to break the astral rune.");return;}if(Native950Skilling.exchangeSlot(p,slot,id,1,new Item[]{new Item(11156)}))p.sendMessage("You break the astral rune into shards on the anvil.");}
+ public boolean acceptsObject(Player p,WorldObject o,int option){if(o==null)return false;if(o.getId()==17025)return option==1&&Native950BBarrelchest.same(o,BRAZIER);Native950BossInstances.Session s=session(p);return s!=null&&o.getId()==11398&&(option==1||option==2)&&Native950BBarrelchest.same(o,s.instance().tileOf(BOOK));}
+ public WorldTile approach(Player p,WorldObject o,int option){return acceptsObject(p,o,option)?o.getId()==17025?new WorldTile(2073,3910,0):session(p).instance().tileOf(new WorldTile(1823,5166,2)):null;}
+ public void useObject(Player p,WorldObject o,int option){if(!acceptsObject(p,o,option))return;if(o.getId()==11398){Native950BossInstances.leave(p);return;}if(!prepared(p)){p.sendMessage("Give Cyrisus the dream potion first.");return;}if(!tool(p,590)){p.sendMessage("You need a tinderbox to light the brazier.");return;}Native950BossLairState.set(p,10273,1);p.sendMessage("You light the ceremonial brazier. Speak to Cyrisus to enter the dream.");}
+ public void playerTick(Player p){if(session(p)!=null&&p.getPrayer().hasPrayersOn())p.getPrayer().closeAllPrayers();}
+ public String teleportRefusal(Player p,WorldTile to){return session(p)==null?null:"You can only leave the Dream World by reading the lectern.";}
+ public WorldTile graveTile(Player p){return session(p)==null?null:new WorldTile(OUTSIDE);}
+ public int populateRegion(int region){int count=0;for(int id:new int[]{5895,4511}){WorldTile at=id==5895?GUIDE:ONEIRO;if(at.getRegionId()==region&&!guides.containsKey(id)){NPC n=NPC.createNative950Diagnostic(id,at);Native950World.getInstance().addAuthoredNpc(n,null,0);guides.put(id,n);count++;}}return count;}
+ public boolean isAuthoredRow(int id,int x,int y,int z){WorldTile at=id==5895?GUIDE:id==4511?ONEIRO:null;return at!=null&&at.getX()==x&&at.getY()==y&&z==0;}public void worldCleared(){guides.clear();}
+ public WorldTile devTile(){return new WorldTile(OUTSIDE);}
+ public void verifyCacheBindings(){Native950QuestPinFile.verify("/native950/bosses/dream-mentor-bosses/pins.properties");Native950BossProfiles.verify(KEY);Native950BossPresentation.verify(KEY);if(!Native950BossAreas.floorFree(HOME,5)||!Native950BossAreas.floorFree(ARRIVAL,1)||!Native950BossAreas.floorFree(GUIDE,1)||!Native950BossAreas.floorFree(ONEIRO,1))throw new IllegalStateException("Dream Mentor map changed");}
+}

@@ -1,0 +1,802 @@
+# Base ranged weapon rows of the 950 cache (cert/lent/bound/shard copies excluded).
+# hand: main|off|two. family from the weapon struct (param 686): arrow 14939 (needs
+# arrows), charge 14940 (supplies its own), bolt 14941/14942 (needs bolts), thrown
+# 14943-14946 stackable (is its own ammunition), powered 14943-14946 non-stackable and
+# 31925 (no ammunition), chinchompa 14947. accuracy = param 4, damage = param 643
+# (tenths of a life point), tier = param 23 else the Ranged requirement.
+id	name	hand	struct	family	speed	range	tier	accuracy	damage643	projectile2940	attackAnim	blockAnim	requirements
+732	Holy water	main	14944	thrown	4	5	50	850	4800	192	37463	18292	4:50
+767	Phoenix crossbow	main	14941	bolt	4	7	1	110	0	-1	37467	18292	-
+800	Bronze throwing axe	main	14945	thrown	6	4	1	150	745	36	37463	18292	4:1
+801	Iron throwing axe	main	14945	thrown	6	4	10	202	1490	35	37463	18292	4:10
+802	Steel throwing axe	main	14945	thrown	6	4	20	316	2980	35	37463	18292	4:20
+803	Mithril throwing axe	main	14945	thrown	6	4	30	454	4470	38	37463	18292	4:30
+804	Adamant throwing axe	main	14945	thrown	6	4	40	628	5960	39	37463	18292	4:40
+805	Rune throwing axe	main	14945	thrown	6	4	50	850	7450	41	37463	18292	4:50
+806	Bronze dart	main	14943	thrown	4	4	1	150	480	226	37463	18292	4:1
+807	Iron dart	main	14943	thrown	4	4	10	202	960	227	37463	18292	4:10
+808	Steel dart	main	14943	thrown	4	4	20	316	1920	228	37463	18292	4:20
+809	Mithril dart	main	14943	thrown	4	4	30	454	2880	229	37463	18292	4:30
+810	Adamant dart	main	14943	thrown	4	4	40	628	3840	230	37463	18292	4:40
+811	Rune dart	main	14943	thrown	4	4	50	850	4800	231	37463	18292	4:50
+825	Bronze javelin	main	14946	thrown	6	5	1	150	745	200	37465	18292	4:1
+826	Iron javelin	main	14946	thrown	6	5	10	202	1490	201	37465	18292	4:10
+827	Steel javelin	main	14946	thrown	6	5	20	316	2980	202	37465	18292	4:20
+828	Mithril javelin	main	14946	thrown	6	5	30	454	4470	201	37465	18292	4:30
+829	Adamant javelin	main	14946	thrown	6	5	40	628	5960	204	37465	18292	4:40
+830	Rune javelin	main	14946	thrown	6	5	50	850	7450	205	37465	18292	4:50
+837	Crossbow	main	14941	bolt	4	7	5	150	0	-1	37467	18292	-
+839	Longbow	two	14939	arrow	6	9	5	150	638	-1	37462	18295	4:1
+841	Shortbow	two	14939	arrow	5	7	5	150	439	-1	37462	18295	4:1
+843	Oak shortbow	two	14939	arrow	5	7	10	202	878	-1	37462	18295	4:10
+845	Oak longbow	two	14939	arrow	6	9	10	202	1275	-1	37462	18295	4:10
+847	Willow longbow	two	14939	arrow	6	9	20	316	2550	-1	37462	18295	4:20
+849	Willow shortbow	two	14939	arrow	5	7	20	316	1755	-1	37462	18295	4:20
+851	Maple longbow	two	14939	arrow	6	9	40	628	5100	-1	37462	18295	4:40
+853	Maple shortbow	two	14939	arrow	5	7	40	628	3510	-1	37462	18295	4:40
+855	Yew longbow	two	14939	arrow	6	9	70	1486	8925	-1	37462	18295	4:70
+857	Yew shortbow	two	14939	arrow	5	7	70	1486	6143	-1	37462	18295	4:70
+859	Magic longbow	two	14939	arrow	6	9	75	1694	9563	-1	37462	18295	4:80
+861	Magic shortbow	two	14939	arrow	5	7	75	1694	6581	-1	37462	18295	4:80
+863	Iron knife	main	14944	thrown	4	5	10	202	960	213	37463	18292	4:10
+864	Bronze knife	main	14944	thrown	4	5	1	150	480	212	37463	18292	4:1
+865	Steel knife	main	14944	thrown	4	5	5	316	1920	214	37463	18292	4:20
+866	Mithril knife	main	14944	thrown	4	5	30	454	2880	216	37463	18292	4:30
+867	Adamant knife	main	14944	thrown	4	5	40	628	3840	217	37463	18292	4:40
+868	Rune knife	main	14944	thrown	4	5	50	850	4800	218	37463	18292	4:50
+869	Black knife	main	14944	thrown	4	5	25	381	2400	215	37463	18292	4:25
+2883	Ogre bow	two	14939	arrow	6	9	30	454	3825	-1	37462	18295	4:30
+3093	Black dart	main	14943	thrown	4	4	25	381	2400	34	37463	18292	4:25
+4236	Signed oak longbow	two	14939	arrow	6	9	10	202	1275	-1	37462	18295	4:10
+4734	Karil's crossbow	two	14942	bolt	6	9	70	1486	8925	-1	37469	18297	4:70
+4827	Ogre composite bow	two	14939	arrow	6	7	30	454	3825	-1	37462	18295	4:30
+4934	Karil's crossbow 100	two	14942	bolt	6	9	70	1486	8925	-1	37469	18297	4:70
+4935	Karil's crossbow 75	two	14942	bolt	6	9	70	1486	8925	-1	37469	18297	4:70
+4936	Karil's crossbow 50	two	14942	bolt	6	9	70	1486	8925	-1	37469	18297	4:70
+4937	Karil's crossbow 25	two	14942	bolt	6	9	70	1486	8925	-1	37469	18297	4:70
+6522	Toktz-xil-ul	main	14945	thrown	6	4	50	1132	8940	2985	37463	18292	4:60
+6724	Seercull	two	14939	arrow	4	7	52	901	2496	-1	37462	18295	4:50
+8880	Dorgeshuun crossbow	main	14941	bolt	4	7	28	424	0	-1	37467	18292	4:28
+9174	Bronze crossbow	main	14941	bolt	4	7	5	150	0	-1	37467	18292	4:1
+9176	Blurite crossbow	main	14941	bolt	4	7	16	268	0	-1	37467	18292	4:16
+9177	Iron crossbow	main	14941	bolt	4	7	10	202	0	-1	37467	18292	4:10
+9179	Steel crossbow	main	14941	bolt	4	7	20	316	0	-1	37467	18292	4:20
+9181	Mithril crossbow	main	14941	bolt	4	7	30	454	0	-1	37467	18292	4:30
+9183	Adamant crossbow	main	14941	bolt	4	7	40	628	0	-1	37467	18292	4:40
+9185	Rune crossbow	main	14941	bolt	4	7	50	850	0	-1	37467	18292	4:50
+9705	Training bow	two	14939	arrow	4	7	1	110	48	-1	37462	18295	-
+10033	Chinchompa	main	14947	chinchompa	5	9	50	732	5513	908	37463	18292	4:45
+10034	Red chinchompa	main	14947	chinchompa	5	9	50	983	6738	909	37463	18292	4:55
+10146	Orange salamander	two	14942	bolt	6	7	50	850	6375	952	37469	18297	4:50
+10147	Red salamander	two	14942	bolt	6	7	60	1132	7650	952	37469	18297	4:60
+10148	Black salamander	two	14942	bolt	6	7	70	1486	8925	952	37469	18297	4:70
+10149	Green salamander	two	14942	bolt	6	7	30	454	3825	953	37469	18297	4:30
+10156	Hunters' crossbow	main	14941	bolt	4	7	50	850	0	-1	37467	18292	4:50
+10280	Willow composite bow	two	14939	arrow	6	9	20	316	2550	-1	37462	18295	4:20
+10282	Yew composite bow	two	14939	arrow	6	9	70	1486	8925	-1	37462	18295	4:70
+10284	Magic composite bow	two	14939	arrow	6	9	75	1694	9563	-1	37462	18295	4:80
+11230	Dragon dart	main	14943	thrown	4	4	60	1132	5760	1122	37463	18292	4:60
+11235	Dark bow	two	14939	arrow	12	9	70	1486	8925	-1	37462	18295	4:70
+13081	Black crossbow	main	14941	bolt	4	7	25	502	0	-1	37467	18292	4:25
+13719	Performance shortbow	two	14939	arrow	5	7	1	150	439	-1	37462	18295	-
+13720	Performance knife	main	14943	thrown	4	5	1	150	480	212	37463	18292	-
+13879	Morrigan's javelin	main	14946	thrown	6	7	78	1829	11622	1837	37465	18292	4:78
+13883	Morrigan's throwing axe	main	14945	thrown	5	4	78	1829	9555	1839	37463	18292	4:78
+13953	Corrupt Morrigan's javelin	main	14946	thrown	6	5	20	316	2450	1837	37465	18292	4:20
+13957	Corrupt Morrigan's throwing axe	main	14945	thrown	6	5	20	316	2450	1839	37463	18292	4:20
+14121	Sacred clay bow	two	14939	arrow	5	9	50	850	4388	-1	37462	18295	4:50
+14192	Bow (class 1)	two	14939	arrow	5	9	1	150	439	-1	37462	18295	-
+14194	Bow (class 2)	two	14939	arrow	5	9	20	316	1755	-1	37462	18295	-
+14196	Bow (class 3)	two	14939	arrow	5	9	40	628	3510	-1	37462	18295	-
+14198	Bow (class 4)	two	14939	arrow	5	9	60	1132	5265	-1	37462	18295	-
+14200	Bow (class 5)	two	14939	arrow	5	9	80	1924	7020	-1	37462	18295	-
+14684	Zanik's crossbow	main	14941	bolt	4	7	48	801	0	-1	37467	18292	4:48
+15241	Hand cannon	two	14942	bolt	6	9	75	1694	9563	-1	37469	18297	4:75,11:61
+15597	Kayle's chargebow	two	14940	charge	5	7	1	160	1103	249	37462	18295	4:1
+15701	Dark bow	two	14939	arrow	12	9	70	1486	8925	-1	37462	18295	4:70
+15702	Dark bow	two	14939	arrow	12	9	70	1486	8925	-1	37462	18295	4:70
+15703	Dark bow	two	14939	arrow	12	9	70	1486	8925	-1	37462	18295	4:70
+15704	Dark bow	two	14939	arrow	12	9	70	1486	8925	-1	37462	18295	4:70
+15775	Tangle gum shortbow (b)	two	14939	arrow	5	7	1	150	439	-1	37462	18295	4:1
+15776	Seeping elm shortbow (b)	two	14939	arrow	5	7	10	202	878	-1	37462	18295	4:10
+15777	Blood spindle shortbow (b)	two	14939	arrow	5	7	20	316	1755	-1	37462	18295	4:20
+15778	Utuku shortbow (b)	two	14939	arrow	5	7	30	454	2633	-1	37462	18295	4:30
+15779	Spinebeam shortbow (b)	two	14939	arrow	5	7	40	628	3510	-1	37462	18295	4:40
+15780	Bovistrangler shortbow (b)	two	14939	arrow	5	7	50	850	4388	-1	37462	18295	4:50
+15781	Thigat shortbow (b)	two	14939	arrow	5	7	60	1132	5265	-1	37462	18295	4:60
+15782	Corpsethorn shortbow (b)	two	14939	arrow	5	7	70	1486	6143	-1	37462	18295	4:70
+15783	Entgallow shortbow (b)	two	14939	arrow	5	7	80	1924	7020	-1	37462	18295	4:80
+15784	Grave creeper shortbow (b)	two	14939	arrow	5	7	90	2458	7898	-1	37462	18295	4:90
+15785	Sagittarian shortbow (b)	two	14939	arrow	5	7	99	3031	8687	-1	37462	18295	4:99
+15836	Hexhunter bow (b)	two	14939	arrow	4	7	98	2962	4704	-1	37462	18295	4:98
+15903	Tangle gum longbow (b)	two	14939	arrow	6	9	5	150	638	-1	37462	18295	4:1
+15904	Seeping elm longbow (b)	two	14939	arrow	6	9	10	202	1275	-1	37462	18295	4:10
+15905	Blood spindle longbow (b)	two	14939	arrow	6	9	20	316	2550	-1	37462	18295	4:20
+15906	Utuku longbow (b)	two	14939	arrow	6	9	30	454	3825	-1	37462	18295	4:30
+15907	Spinebeam longbow (b)	two	14939	arrow	6	9	40	628	5100	-1	37462	18295	4:40
+15908	Bovistrangler longbow (b)	two	14939	arrow	6	9	50	850	6375	-1	37462	18295	4:50
+15909	Thigat longbow (b)	two	14939	arrow	6	9	60	1132	7650	-1	37462	18295	4:60
+15910	Corpsethorn longbow (b)	two	14939	arrow	6	9	70	1486	8925	-1	37462	18295	4:70
+15911	Entgallow longbow (b)	two	14939	arrow	6	9	80	1924	10200	-1	37462	18295	4:80
+15912	Grave creeper longbow (b)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+15913	Sagittarian longbow (b)	two	14939	arrow	6	9	99	3031	12623	-1	37462	18295	4:99
+16317	Tangle gum longbow	two	14939	arrow	6	9	5	150	638	-1	37462	18295	4:1
+16319	Seeping elm longbow	two	14939	arrow	6	9	10	202	1275	-1	37462	18295	4:10
+16321	Blood spindle longbow	two	14939	arrow	6	9	20	316	2550	-1	37462	18295	4:20
+16323	Utuku longbow	two	14939	arrow	6	9	30	454	3825	-1	37462	18295	4:30
+16325	Spinebeam longbow	two	14939	arrow	6	9	40	628	5100	-1	37462	18295	4:40
+16327	Bovistrangler longbow	two	14939	arrow	6	9	50	850	6375	-1	37462	18295	4:50
+16329	Thigat longbow	two	14939	arrow	6	9	60	1132	7650	-1	37462	18295	4:60
+16331	Corpsethorn longbow	two	14939	arrow	6	9	70	1486	8925	-1	37462	18295	4:70
+16333	Entgallow longbow	two	14939	arrow	6	9	80	1924	10200	-1	37462	18295	4:80
+16335	Grave creeper longbow	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+16337	Sagittarian longbow	two	14939	arrow	6	9	99	3031	12623	-1	37462	18295	4:99
+16867	Tangle gum shortbow	two	14939	arrow	5	7	1	150	439	-1	37462	18295	4:1
+16869	Seeping elm shortbow	two	14939	arrow	5	7	10	202	878	-1	37462	18295	4:10
+16871	Blood spindle shortbow	two	14939	arrow	5	7	20	316	1755	-1	37462	18295	4:20
+16873	Utuku shortbow	two	14939	arrow	5	7	30	454	2633	-1	37462	18295	4:30
+16875	Spinebeam shortbow	two	14939	arrow	5	7	40	628	3510	-1	37462	18295	4:40
+16877	Bovistrangler shortbow	two	14939	arrow	5	7	50	850	4388	-1	37462	18295	4:50
+16879	Thigat shortbow	two	14939	arrow	5	7	60	1132	5265	-1	37462	18295	4:60
+16881	Corpsethorn shortbow	two	14939	arrow	5	7	70	1486	6143	-1	37462	18295	4:70
+16883	Entgallow shortbow	two	14939	arrow	5	7	80	1924	7020	-1	37462	18295	4:80
+16885	Grave creeper shortbow	two	14939	arrow	5	7	90	2458	7898	-1	37462	18295	4:90
+16887	Sagittarian shortbow	two	14939	arrow	5	7	99	3031	8687	-1	37462	18295	4:99
+17295	Hexhunter bow	two	14939	arrow	4	7	98	2962	4704	-1	37462	18295	4:98
+18331	Maple longbow (sighted)	two	14939	arrow	6	9	40	732	5100	-1	37462	18295	4:45
+18332	Magic longbow (sighted)	two	14939	arrow	6	9	75	1924	9563	-1	37462	18295	4:85
+18357	Chaotic crossbow	main	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80
+18358	Chaotic crossbow (broken)	main	14941	bolt	4	7	80	0	0	-1	37467	18292	4:80
+18373	Gravite chargebow	two	14940	charge	5	7	55	983	10106	-1	37462	18295	4:55
+19143	Saradomin bow	two	14939	arrow	6	9	55	983	7013	-1	37462	18295	4:55
+19146	Guthix bow	two	14939	arrow	6	9	55	983	7013	-1	37462	18295	4:55
+19149	Zamorak bow	two	14939	arrow	6	9	55	983	7013	-1	37462	18295	4:55
+19830	Chargebow	two	14940	charge	5	7	1	150	919	249	37462	18295	4:1
+20171	Zaryte bow	two	14940	charge	5	7	80	1924	14700	1066	37462	18295	4:80
+20173	Zaryte bow	two	14940	charge	5	7	80	1924	14700	1066	37462	18295	4:80
+20859	Ozan's longbow	two	14939	arrow	5	9	30	850	2633	-1	37462	18295	-
+21364	Sagaie	main	14946	thrown	6	9	72	1566	10728	466	37465	18292	4:72
+21365	Bolas	main	14945	thrown	6	7	76	1738	0	468	37463	18292	4:76
+21581	Blisterwood stake	main	14943	thrown	4	5	70	1486	6720	732	37463	18292	4:70
+22348	Dominion crossbow	two	14942	bolt	6	7	90	2458	11475	-1	37469	18297	4:90
+23043	Quickbow	two	14940	charge	5	7	1	202	1838	10	37462	18295	4:5
+23818	Barbed bow	two	14939	arrow	5	7	1	150	439	-1	37462	18295	-
+24146	Eggsterminator	two	14942	bolt	6	8	1	110	128	-1	37469	18297	-
+24303	Coral crossbow	main	14941	bolt	4	7	1	160	0	-1	37467	18292	4:1
+24338	Royal crossbow	two	14942	bolt	6	9	80	1924	10200	-1	37469	18297	4:80
+24339	Royal crossbow (degraded)	two	14942	bolt	6	9	80	150	638	-1	37469	18297	4:80
+24474	Boogie bow	two	14940	charge	6	7	1	150	1118	3196	37462	18295	4:1
+25037	Armadyl crossbow	main	14941	bolt	4	7	75	1694	0	-1	37467	18292	4:75
+25881	Off-hand bronze crossbow	off	14941	bolt	4	7	5	150	0	-1	37467	18292	4:1
+25883	Off-hand iron crossbow	off	14941	bolt	4	7	10	202	0	-1	37467	18292	4:10
+25885	Off-hand steel crossbow	off	14941	bolt	4	7	20	316	0	-1	37467	18292	4:20
+25887	Off-hand mithril crossbow	off	14941	bolt	4	7	30	454	0	-1	37467	18292	4:30
+25889	Off-hand adamant crossbow	off	14941	bolt	4	7	40	628	0	-1	37467	18292	4:40
+25891	Off-hand rune crossbow	off	14941	bolt	4	7	50	850	0	-1	37467	18292	4:50
+25894	Off-hand dragon crossbow	off	14941	bolt	4	7	60	1132	0	-1	37467	18292	4:60
+25895	Karil's off-hand pistol crossbow	off	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+25896	Off-hand iron knife	off	14944	thrown	4	5	10	202	960	213	37463	18292	4:10
+25897	Off-hand bronze knife	off	14944	thrown	4	5	1	150	480	212	37463	18292	4:1
+25898	Off-hand steel knife	off	14944	thrown	4	5	5	316	1920	214	37463	18292	4:20
+25899	Off-hand mithril knife	off	14944	thrown	4	5	30	454	2880	216	37463	18292	4:30
+25900	Off-hand adamant knife	off	14944	thrown	4	5	40	628	3840	217	37463	18292	4:40
+25901	Off-hand rune knife	off	14944	thrown	4	5	50	850	4800	218	37463	18292	4:50
+25902	Off-hand black knife	off	14944	thrown	4	5	25	381	2400	215	37463	18292	4:25
+25903	Off-hand bronze throwing axe	off	14945	thrown	6	4	1	150	745	36	37463	18292	4:1
+25904	Off-hand iron throwing axe	off	14945	thrown	6	4	10	202	1490	35	37463	18292	4:10
+25905	Off-hand steel throwing axe	off	14945	thrown	6	4	20	316	2980	37	37463	18292	4:20
+25906	Off-hand mithril throwing axe	off	14945	thrown	6	4	30	454	4470	38	37463	18292	4:30
+25907	Off-hand adamant throwing axe	off	14945	thrown	6	4	40	628	5960	39	37463	18292	4:40
+25908	Off-hand rune throwing axe	off	14945	thrown	6	4	50	850	7450	41	37463	18292	4:50
+25909	Off-hand bronze dart	off	14943	thrown	4	4	1	110	480	226	37463	18292	4:1
+25910	Off-hand iron dart	off	14943	thrown	4	4	10	202	960	227	37463	18292	4:10
+25911	Off-hand steel dart	off	14943	thrown	4	4	20	316	1920	228	37463	18292	4:20
+25912	Off-hand black dart	off	14943	thrown	4	4	10	381	2400	34	37463	18292	4:25
+25913	Off-hand mithril dart	off	14943	thrown	4	4	30	454	2880	229	37463	18292	4:30
+25914	Off-hand adamant dart	off	14943	thrown	4	4	40	628	3840	230	37463	18292	4:40
+25915	Off-hand rune dart	off	14943	thrown	4	4	50	850	4800	231	37463	18292	4:50
+25916	Off-hand dragon dart	off	14943	thrown	4	4	60	1132	5760	1122	37463	18292	4:60
+25917	Dragon crossbow	main	14941	bolt	4	7	60	1132	0	-1	37467	18292	4:60
+25918	Karil's pistol crossbow	main	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+25919	Bronze 2h crossbow	two	14942	bolt	6	7	5	150	638	-1	37469	18297	4:1
+25921	Iron 2h crossbow	two	14942	bolt	6	7	10	202	1275	-1	37469	18297	4:10
+25923	Steel 2h crossbow	two	14942	bolt	6	7	20	316	2550	-1	37469	18297	4:20
+25925	Mithril 2h crossbow	two	14942	bolt	6	7	30	454	3825	-1	37469	18297	4:30
+25927	Adamant 2h crossbow	two	14942	bolt	6	7	40	628	5100	-1	37469	18297	4:40
+25929	Rune 2h crossbow	two	14942	bolt	6	7	50	850	6375	-1	37469	18297	4:50
+25932	Dragon 2h crossbow	two	14942	bolt	6	7	60	1132	7650	-1	37469	18297	4:60
+25967	Academy shortbow	two	14939	arrow	5	7	1	150	439	-1	37462	18295	-
+25969	Academy crossbow	main	14941	bolt	4	7	1	150	0	-1	37467	18292	-
+25971	Academy knife	main	14944	thrown	4	5	1	150	480	212	37463	18292	-
+25995	Off-hand chaotic crossbow	off	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80
+25996	Off-hand chaotic crossbow (broken)	off	14941	bolt	4	7	80	0	0	-1	37467	18292	4:80
+27168	Demon slayer crossbow	main	14941	bolt	4	7	60	1040	0	-1	37467	18292	4:60
+27170	Off-hand demon slayer crossbow	off	14941	bolt	4	7	60	1040	0	-1	37467	18292	4:60
+27331	Hoardstalker longbow	two	14940	charge	6	9	1	150	1118	249	37462	18295	4:1
+27332	Hoardstalker longbow	two	14940	charge	6	9	30	454	6705	249	37462	18295	4:30
+27333	Hoardstalker longbow	two	14940	charge	6	9	60	1132	13410	249	37462	18295	4:60
+27368	Cupid bow	two	14939	arrow	5	7	1	140	417	-1	37462	18295	4:1
+27369	Cupid bow	two	14939	arrow	5	7	10	191	835	-1	37462	18295	4:10
+27370	Cupid bow	two	14939	arrow	5	7	20	292	1669	-1	37462	18295	4:20
+27371	Cupid bow	two	14939	arrow	5	7	30	424	2504	-1	37462	18295	4:30
+27372	Cupid bow	two	14939	arrow	5	7	40	590	3339	-1	37462	18295	4:40
+27373	Cupid bow	two	14939	arrow	5	7	50	801	4174	-1	37462	18295	4:50
+27713	Off-hand novite knife	off	14944	thrown	4	4	1	150	480	212	37463	18292	4:1
+27714	Off-hand bathus knife	off	14944	thrown	4	4	10	202	960	212	37463	18292	4:10
+27715	Off-hand marmaros knife	off	14944	thrown	4	4	20	316	1920	212	37463	18292	4:20
+27716	Off-hand kratonite knife	off	14944	thrown	4	4	30	454	2880	212	37463	18292	4:30
+27717	Off-hand fractite knife	off	14944	thrown	4	4	40	628	3840	212	37463	18292	4:40
+27718	Off-hand zephyrium knife	off	14944	thrown	4	4	50	850	4800	212	37463	18292	4:50
+27719	Off-hand argonite knife	off	14944	thrown	4	4	60	1132	5760	212	37463	18292	4:60
+27720	Off-hand katagon knife	off	14944	thrown	4	4	70	1486	6720	212	37463	18292	4:70
+27721	Off-hand gorgonite knife	off	14944	thrown	4	4	80	1924	7680	212	37463	18292	4:80
+27722	Off-hand promethium knife	off	14944	thrown	4	4	90	2458	8640	212	37463	18292	4:90
+27723	Off-hand primal knife	off	14944	thrown	4	4	99	3031	9504	212	37463	18292	4:99
+27781	Off-hand novite knife (b)	off	14944	thrown	4	4	1	150	480	212	37463	18292	4:1
+27782	Off-hand bathus knife (b)	off	14944	thrown	4	4	10	202	960	212	37463	18292	4:10
+27783	Off-hand marmaros knife (b)	off	14944	thrown	4	4	20	316	1920	212	37463	18292	4:20
+27784	Off-hand kratonite knife (b)	off	14944	thrown	4	4	30	454	2880	212	37463	18292	4:30
+27785	Off-hand fractite knife (b)	off	14944	thrown	4	4	40	628	3840	212	37463	18292	4:40
+27786	Off-hand zephyrium knife (b)	off	14944	thrown	4	4	50	850	4800	212	37463	18292	4:50
+27787	Off-hand argonite knife (b)	off	14944	thrown	4	4	60	1132	5760	212	37463	18292	4:60
+27788	Off-hand katagon knife (b)	off	14944	thrown	4	4	70	1486	6720	212	37463	18292	4:70
+27789	Off-hand gorgonite knife (b)	off	14944	thrown	4	4	80	1924	7680	212	37463	18292	4:80
+27790	Off-hand promethium knife (b)	off	14944	thrown	4	4	90	2458	8640	212	37463	18292	4:90
+27791	Off-hand primal knife (b)	off	14944	thrown	4	4	99	3031	9504	212	37463	18292	4:99
+27860	Novite knife (b)	main	14944	thrown	4	4	1	150	480	212	37463	18292	4:1
+27861	Bathus knife (b)	main	14944	thrown	4	4	10	202	960	212	37463	18292	4:10
+27862	Marmaros knife (b)	main	14944	thrown	4	4	20	316	1920	212	37463	18292	4:20
+27863	Kratonite knife (b)	main	14944	thrown	4	4	30	454	2880	212	37463	18292	4:30
+27864	Fractite knife (b)	main	14944	thrown	4	4	40	628	3840	212	37463	18292	4:40
+27865	Zephyrium knife (b)	main	14944	thrown	4	4	50	850	4800	212	37463	18292	4:50
+27866	Argonite knife (b)	main	14944	thrown	4	4	60	1132	5760	212	37463	18292	4:60
+27867	Katagon knife (b)	main	14944	thrown	4	4	70	1486	6720	212	37463	18292	4:70
+27868	Gorgonite knife (b)	main	14944	thrown	4	4	80	1924	7680	212	37463	18292	4:80
+27869	Promethium knife (b)	main	14944	thrown	4	4	90	2458	8640	212	37463	18292	4:90
+27870	Primal knife (b)	main	14944	thrown	4	4	99	3031	9504	212	37463	18292	4:99
+27963	Novite knife	main	14944	thrown	4	4	1	150	480	212	37463	18292	4:1
+27964	Bathus knife	main	14944	thrown	4	4	10	202	960	212	37463	18292	4:10
+27965	Marmaros knife	main	14944	thrown	4	4	20	316	1920	212	37463	18292	4:20
+27966	Kratonite knife	main	14944	thrown	4	4	30	454	2880	212	37463	18292	4:30
+27967	Fractite knife	main	14944	thrown	4	4	40	628	3840	212	37463	18292	4:40
+27968	Zephyrium knife	main	14944	thrown	4	4	50	850	4800	212	37463	18292	4:50
+27969	Argonite knife	main	14944	thrown	4	4	60	1132	5760	212	37463	18292	4:60
+27970	Katagon knife	main	14944	thrown	4	4	70	1486	6720	212	37463	18292	4:70
+27971	Gorgonite knife	main	14944	thrown	4	4	80	1924	7680	212	37463	18292	4:80
+27972	Promethium knife	main	14944	thrown	4	4	90	2458	8640	212	37463	18292	4:90
+27973	Primal knife	main	14944	thrown	4	4	99	3031	9504	212	37463	18292	4:99
+28028	Slayer Tower shortbow	two	14939	arrow	5	7	1	150	439	-1	37462	18295	-
+28099	Starfire bow	two	14939	arrow	5	7	1	140	351	-1	37462	18295	-
+28100	Starfire bow	two	14939	arrow	5	7	10	181	702	-1	37462	18295	4:10
+28101	Starfire bow	two	14939	arrow	5	7	20	292	1580	-1	37462	18295	4:20
+28102	Starfire bow	two	14939	arrow	5	7	30	424	2457	-1	37462	18295	4:30
+28111	Starfury bow	two	14939	arrow	5	7	1	140	351	-1	37462	18295	-
+28112	Starfury bow	two	14939	arrow	5	7	20	292	1580	-1	37462	18295	4:20
+28113	Starfury bow	two	14939	arrow	5	7	40	590	3335	-1	37462	18295	4:40
+28114	Starfury bow	two	14939	arrow	5	7	60	1070	5090	-1	37462	18295	4:60
+28414	Exquisite shortbow	two	14939	arrow	5	7	10	191	239	-1	37462	18295	4:10
+28415	Exquisite shortbow	two	14939	arrow	5	7	40	553	954	-1	37462	18295	4:40
+28416	Exquisite crossbow	main	14941	bolt	4	7	10	191	0	-1	37467	18292	4:10
+28417	Exquisite crossbow	main	14941	bolt	4	7	40	553	0	-1	37467	18292	4:40
+28418	Off-hand exquisite crossbow	off	14941	bolt	4	7	10	191	0	-1	37467	18292	4:10
+28419	Off-hand exquisite crossbow	off	14941	bolt	4	7	40	553	0	-1	37467	18292	4:40
+28437	Ascension crossbow	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+28439	Ascension crossbow	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+28441	Off-hand ascension crossbow	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+28443	Off-hand ascension crossbow	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+28508	White stag bow	two	14939	arrow	5	7	20	292	1580	-1	37462	18295	4:20
+28509	White stag bow	two	14939	arrow	5	7	30	409	2369	-1	37462	18295	4:30
+28510	White stag bow	two	14939	arrow	5	7	40	553	3159	-1	37462	18295	4:40
+28511	White stag bow	two	14939	arrow	5	7	50	755	4037	-1	37462	18295	4:50
+28512	White stag bow	two	14939	arrow	5	7	50	1011	4914	-1	37462	18295	4:60
+28575	Off-hand blisterwood stake	off	14943	thrown	4	5	70	1486	6720	732	37463	18292	4:70
+29543	Dragon throwing axe	main	14945	thrown	6	4	50	1132	8940	4288	37463	18292	4:60
+29544	Off-hand dragon throwing axe	off	14945	thrown	6	4	50	1132	8940	41	37463	18292	4:60
+29611	Elder longbow	two	14939	arrow	6	9	80	1924	10200	-1	37462	18295	4:90
+29614	Elder shortbow	two	14939	arrow	5	7	80	1924	7020	-1	37462	18295	4:90
+29634	Elder longbow (sighted)	two	14939	arrow	6	9	80	2178	10200	-1	37462	18295	4:95
+29676	Sacred clay bow	two	14939	arrow	5	9	50	850	4388	-1	37462	18295	4:50
+30574	Death Lotus dart	main	14943	thrown	4	6	85	2178	8160	4556	37463	18292	4:85
+30575	Off-hand Death Lotus dart	off	14943	thrown	4	6	85	2178	8160	4556	37463	18292	4:85
+30755	Serpentine 2h crossbow	two	14942	bolt	6	7	1	150	638	-1	37469	18297	4:1
+30756	Serpentine 2h crossbow	two	14942	bolt	6	7	20	316	2550	-1	37469	18297	4:20
+30757	Serpentine 2h crossbow	two	14942	bolt	6	7	40	628	5100	-1	37469	18297	4:40
+30758	Serpentine 2h crossbow	two	14942	bolt	6	7	60	1132	7650	-1	37469	18297	4:60
+30759	Serpentine 2h crossbow	two	14942	bolt	6	7	70	1486	8925	-1	37469	18297	4:70
+30818	Lucky Armadyl crossbow	main	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+30823	Lucky Armadyl crossbow	main	14941	bolt	4	7	75	1694	0	-1	37467	18292	4:75
+31375	Dragon knife	main	14944	thrown	4	5	60	1132	5760	4832	37463	18292	4:60
+31376	Off-hand dragon knife	off	14944	thrown	4	5	60	1132	5760	4832	37463	18292	4:60
+31733	Noxious longbow	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+31735	Noxious longbow	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+32228	Crystal bow	two	14940	charge	5	9	70	1486	12863	249	37462	18295	4:70,16:50
+32230	Crystal bow	two	14940	charge	5	9	70	1486	12863	249	37462	18295	4:70,16:50
+32231	Crystal chakram	main	14945	powered	5	7	70	1486	8575	5146	37463	18292	4:70,16:50
+32233	Crystal chakram	main	14945	powered	5	7	70	1486	8575	5146	37463	18292	4:70,16:50
+32234	Off-hand crystal chakram	off	14945	powered	5	7	70	1486	8575	5146	37463	18292	4:70,16:50
+32236	Off-hand crystal chakram	off	14945	powered	5	7	70	1486	8575	5146	37463	18292	4:70,16:50
+32653	Attuned crystal bow	two	14940	charge	5	9	80	1924	14700	249	37462	18295	4:80,16:50
+32654	Attuned crystal bow	two	14940	charge	5	9	80	1924	14700	249	37462	18295	4:80,16:50
+32655	Attuned crystal chakram	main	14945	powered	5	7	80	1924	9800	5253	37463	18292	4:80,16:50
+32656	Attuned crystal chakram	main	14945	powered	5	7	80	1924	9800	5253	37463	18292	4:80,16:50
+32657	Off-hand attuned crystal chakram	off	14945	powered	5	7	80	1924	9800	5253	37463	18292	4:80,16:50
+32658	Off-hand attuned crystal chakram	off	14945	powered	5	7	80	1924	9800	5253	37463	18292	4:80,16:50
+33318	Ascension crossbow (Barrows)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+33319	Ascension crossbow (Barrows)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+33321	Off-hand ascension crossbow (Barrows)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+33322	Off-hand ascension crossbow (Barrows)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+33336	Noxious longbow (Barrows)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+33337	Noxious longbow (Barrows)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+33384	Ascension crossbow (shadow)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+33385	Ascension crossbow (shadow)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+33387	Off-hand ascension crossbow (shadow)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+33388	Off-hand ascension crossbow (shadow)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+33402	Noxious longbow (shadow)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+33403	Noxious longbow (shadow)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+33450	Ascension crossbow (Third Age)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+33451	Ascension crossbow (Third Age)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+33453	Off-hand ascension crossbow (Third Age)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+33454	Off-hand ascension crossbow (Third Age)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+33468	Noxious longbow (Third Age)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+33469	Noxious longbow (Third Age)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+33498	Off-hand black crossbow	off	14941	bolt	4	7	25	502	0	-1	37467	18292	4:25
+33500	Black 2h crossbow	two	14942	bolt	6	7	25	381	3188	-1	37469	18297	4:25
+33534	Chargebow	two	14940	charge	5	7	1	150	919	249	37462	18295	4:1
+33590	Snowball	main	14943	thrown	4	7	1	454	1	2208	37463	18292	-
+33667	Blisterwood stake	main	14943	thrown	4	5	70	1486	6720	732	37463	18292	4:70
+33668	Off-hand blisterwood stake	off	14943	thrown	4	5	70	1486	6720	732	37463	18292	4:70
+33993	Heartseeker crossbow	main	14941	bolt	4	7	1	150	0	-1	37467	18292	4:1
+33994	Heartseeker crossbow	main	14941	bolt	4	7	10	202	0	-1	37467	18292	4:10
+33995	Heartseeker crossbow	main	14941	bolt	4	7	20	316	0	-1	37467	18292	4:20
+33996	Heartseeker crossbow	main	14941	bolt	4	7	30	454	0	-1	37467	18292	4:30
+33997	Heartseeker crossbow	main	14941	bolt	4	7	40	628	0	-1	37467	18292	4:40
+33998	Heartseeker crossbow	main	14941	bolt	4	7	50	850	0	-1	37467	18292	4:50
+33999	Off-hand heartseeker crossbow	off	14941	bolt	4	7	1	150	0	-1	37467	18292	4:1
+34000	Off-hand heartseeker crossbow	off	14941	bolt	4	7	10	202	0	-1	37467	18292	4:10
+34001	Off-hand heartseeker crossbow	off	14941	bolt	4	7	20	316	0	-1	37467	18292	4:20
+34002	Off-hand heartseeker crossbow	off	14941	bolt	4	7	30	454	0	-1	37467	18292	4:30
+34003	Off-hand heartseeker crossbow	off	14941	bolt	4	7	40	628	0	-1	37467	18292	4:40
+34004	Off-hand heartseeker crossbow	off	14941	bolt	4	7	50	850	0	-1	37467	18292	4:50
+34039	Imcando pistol	main	14941	bolt	4	7	1	150	0	-1	37467	18292	-
+34040	Imcando pistol	main	14941	bolt	4	7	20	316	0	-1	37467	18292	4:20
+34041	Imcando pistol	main	14941	bolt	4	7	40	628	0	-1	37467	18292	4:40
+34042	Imcando pistol	main	14941	bolt	4	7	60	1132	0	-1	37467	18292	4:60
+34043	Imcando pistol	main	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+34044	Off-hand imcando pistol	off	14941	bolt	4	7	1	150	0	-1	37467	18292	-
+34045	Off-hand imcando pistol	off	14941	bolt	4	7	20	316	0	-1	37467	18292	4:20
+34046	Off-hand imcando pistol	off	14941	bolt	4	7	40	628	0	-1	37467	18292	4:40
+34047	Off-hand imcando pistol	off	14941	bolt	4	7	60	1132	0	-1	37467	18292	4:60
+34048	Off-hand imcando pistol	off	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+34087	Lucky chaotic crossbow	main	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80,24:80
+34089	Lucky off-hand chaotic crossbow	off	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80,24:80
+34158	Strykebow	two	14939	arrow	6	9	85	2178	4505	-1	37462	18295	1:85,4:85
+34367	Mithril crossbow	main	14941	bolt	4	7	30	454	0	-1	37467	18292	4:30
+34855	Off-hand Armadyl crossbow	off	14941	bolt	4	7	75	1694	0	-1	37467	18292	4:75
+34859	Off-hand Lucky Armadyl crossbow	off	14941	bolt	4	7	75	1694	0	-1	37467	18292	4:75
+35115	Dragon javelin	main	14946	thrown	6	5	60	1132	8940	5635	37465	18292	4:60
+35116	Off-hand dragon javelin	off	14946	thrown	6	5	60	1132	8940	5635	37465	18292	4:60
+35500	Golden Karil's crossbow	two	14942	bolt	6	9	70	1486	8925	-1	37469	18297	4:70
+35501	Golden Karil's crossbow	two	14942	bolt	6	9	70	1486	8925	-1	37469	18297	4:70
+35564	Karil's crossbow	two	14942	bolt	6	9	70	1486	8925	-1	37469	18297	4:70
+35703	Blisterwood stake-thrower crossbow	two	14942	bolt	6	8	50	1486	8925	-1	37469	18297	4:70
+35985	Wyvern crossbow	two	14942	bolt	6	9	85	2178	10838	-1	37469	18297	4:85
+35987	Wyvern crossbow	two	14942	bolt	6	9	85	2178	10838	-1	37469	18297	4:85
+36176	Tainted repriser	off	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70,1:70
+36177	Tainted repriser	off	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70,1:70
+36179	Ancient repriser	off	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80,1:80
+36181	Kalphite repriser	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90,1:90
+36182	Kalphite repriser	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90,1:90
+36321	Ascension crossbow (blood)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+36322	Ascension crossbow (blood)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+36324	Off-hand ascension crossbow (blood)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+36325	Off-hand ascension crossbow (blood)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+36339	Noxious longbow (blood)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+36340	Noxious longbow (blood)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+36391	Mechanised chinchompa	main	14947	chinchompa	5	9	75	1694	9433	6004	37463	18292	4:75
+36559	Augmented Karil's crossbow	two	14942	bolt	6	9	70	1486	8925	-1	37469	18297	4:70
+36560	Augmented Karil's crossbow (uncharged)	two	14942	bolt	6	9	70	110	0	-1	37469	18297	4:70
+36561	Augmented Karil's pistol crossbow	main	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+36562	Augmented Karil's pistol crossbow (uncharged)	main	14941	bolt	4	7	70	110	0	-1	37467	18292	4:70
+36563	Augmented Karil's off-hand pistol crossbow	off	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+36564	Augmented Karil's off-hand pistol crossbow (uncharged)	off	14941	bolt	4	7	70	110	0	-1	37467	18292	4:70
+36571	Augmented crystal bow	two	14940	charge	5	9	70	1486	12863	249	37462	18295	4:70,16:50
+36572	Augmented crystal bow (uncharged)	two	14940	charge	5	9	70	110	0	249	37462	18295	4:70,16:50
+36573	Augmented attuned crystal bow	two	14940	charge	5	9	80	1924	14700	249	37462	18295	4:80,16:50
+36574	Augmented attuned crystal bow (uncharged)	two	14940	charge	5	9	80	110	0	249	37462	18295	4:80,16:50
+36609	Augmented dark bow	two	14939	arrow	12	9	70	1486	8925	-1	37462	18295	4:70
+36610	Augmented dark bow (uncharged)	two	14939	arrow	12	9	70	110	128	-1	37462	18295	4:70
+36611	Augmented black salamander	two	14942	bolt	6	7	70	1486	8925	952	37469	18297	4:70
+36612	Augmented black salamander (uncharged)	two	14942	bolt	6	7	70	110	0	952	37469	18297	4:70
+36613	Augmented hand cannon	two	14942	bolt	6	9	75	1694	9563	-1	37469	18297	4:75,11:61
+36614	Augmented hand cannon (uncharged)	two	14942	bolt	6	9	75	110	0	-1	37469	18297	4:75,11:61
+36631	Augmented strykebow	two	14939	arrow	6	9	85	2178	4505	-1	37462	18295	1:85,4:85
+36632	Augmented strykebow (uncharged)	two	14939	arrow	6	9	85	110	0	-1	37462	18295	1:85,4:85
+36633	Augmented royal crossbow	two	14942	bolt	6	9	80	1924	10200	-1	37469	18297	4:80
+36634	Augmented royal crossbow (uncharged)	two	14942	bolt	6	9	80	110	0	-1	37469	18297	4:80
+36649	Augmented Armadyl crossbow	main	14941	bolt	4	7	75	1694	0	-1	37467	18292	4:75
+36650	Augmented Armadyl crossbow (uncharged)	main	14941	bolt	4	7	75	110	0	-1	37467	18292	4:75
+36651	Augmented off-hand Armadyl crossbow	off	14941	bolt	4	7	75	1694	0	-1	37467	18292	4:75
+36652	Augmented off-hand Armadyl crossbow (uncharged)	off	14941	bolt	4	7	75	110	0	-1	37467	18292	4:75
+36657	Augmented Zaryte bow	two	14940	charge	5	7	80	1924	14700	1066	37462	18295	4:80
+36658	Augmented Zaryte bow (uncharged)	two	14940	charge	5	7	80	110	0	1066	37462	18295	4:80
+36689	Augmented chaotic crossbow	main	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80
+36690	Augmented chaotic crossbow (uncharged)	main	14941	bolt	4	7	80	110	0	-1	37467	18292	4:80
+36691	Augmented off-hand chaotic crossbow	off	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80
+36692	Augmented off-hand chaotic crossbow (uncharged)	off	14941	bolt	4	7	80	110	0	-1	37467	18292	4:80
+36705	Augmented ascension crossbow	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+36706	Augmented ascension crossbow (uncharged)	main	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+36707	Augmented off-hand ascension crossbow	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+36708	Augmented off-hand ascension crossbow (uncharged)	off	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+36717	Augmented noxious longbow	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+36718	Augmented noxious longbow (uncharged)	two	14939	arrow	6	9	90	110	0	-1	37462	18295	4:90
+36801	Karil's pistol crossbow	main	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+36804	Karil's off-hand pistol crossbow	off	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+36933	Energised arm cannon	main	14941	bolt	4	7	65	1299	0	-1	37467	18292	4:65
+36934	Energised arm cannon	main	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+36937	Energised arm cannon	main	14941	bolt	4	7	75	1694	0	-1	37467	18292	4:75
+36938	Off-hand energised arm cannon	off	14941	bolt	4	7	65	1299	0	-1	37467	18292	4:65
+36939	Off-hand energised arm cannon	off	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+36940	Off-hand energised arm cannon	off	14941	bolt	4	7	75	1694	0	-1	37467	18292	4:75
+37075	Shadow glaive	main	14945	powered	5	7	85	2458	9800	6130	37463	18292	4:85
+37078	Shadow glaive	main	14945	powered	5	7	85	2458	9800	6130	37463	18292	4:85
+37080	Off-hand shadow glaive	off	14945	powered	5	7	85	2458	9800	6130	37463	18292	4:85
+37083	Off-hand shadow glaive	off	14945	powered	5	7	85	2458	9800	6130	37463	18292	4:85
+37127	Twang crossbow	main	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+37128	Off-hand twang crossbow	off	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+37164	Augmented Shadow glaive	main	14945	powered	5	7	85	2458	9800	6130	37463	18292	4:85
+37165	Augmented Shadow glaive (uncharged)	main	14945	powered	5	7	85	110	0	6130	37463	18292	4:85
+37166	Augmented Off-hand Shadow glaive	off	14945	powered	5	7	85	2458	9800	6130	37463	18292	4:85
+37167	Augmented Off-hand Shadow glaive (uncharged)	off	14945	powered	5	7	85	110	0	6130	37463	18292	4:85
+37265	Sunspear (ranged)	two	14946	powered	6	7	78	1829	17433	6185	37465	18292	4:78
+37284	Augmented Sunspear (ranged)	two	14946	powered	6	7	78	1829	17433	6184	37465	18292	4:78
+37285	Augmented Sunspear (ranged, uncharged)	two	14946	powered	6	7	78	110	224	6184	37465	18292	4:78
+37575	Augmented tainted repriser	off	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70,1:70
+37576	Augmented tainted repriser (uncharged)	off	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70,1:70
+37577	Augmented ancient repriser	off	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80,1:80
+37578	Augmented ancient repriser (uncharged)	off	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80,1:80
+37579	Augmented kalphite repriser	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90,1:90
+37580	Augmented kalphite repriser (uncharged)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90,1:90
+37632	Seren godbow	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+37634	Seren godbow	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+37673	Augmented Seren godbow	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+37674	Augmented Seren godbow (uncharged)	two	14940	charge	6	9	92	110	0	1066	37462	18295	4:92
+37912	Hellfire bow	two	14940	charge	5	9	90	3031	18191	-1	37462	18295	4:90
+38180	Winds of Waiko	two	14939	arrow	6	8	70	1486	8925	-1	37462	18295	4:70
+38185	Augmented Winds of Waiko	two	14939	arrow	6	8	70	1486	8925	-1	37462	18295	4:70
+38190	Augmented Winds of Waiko (uncharged)	two	14939	arrow	6	8	70	110	128	-1	37462	18295	4:70
+38264	Augmented ascension crossbow (Barrows)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+38265	Augmented ascension crossbow (Barrows)(uncharged)	main	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+38266	Augmented off-hand ascension crossbow (Barrows)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+38267	Augmented off-hand ascension crossbow (Barrows)(uncharged)	off	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+38276	Augmented noxious longbow (Barrows)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+38277	Augmented noxious longbow (Barrows)(uncharged)	two	14939	arrow	6	9	90	110	0	-1	37462	18295	4:90
+38290	Augmented ascension crossbow (shadow)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+38291	Augmented ascension crossbow (shadow)(uncharged)	main	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+38292	Augmented off-hand ascension crossbow (shadow)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+38293	Augmented off-hand ascension crossbow (shadow)(uncharged)	off	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+38302	Augmented noxious longbow (shadow)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+38303	Augmented noxious longbow (shadow)(uncharged)	two	14939	arrow	6	9	90	110	0	-1	37462	18295	4:90
+38316	Augmented ascension crossbow (Third Age)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+38317	Augmented ascension crossbow (Third Age)(uncharged)	main	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+38318	Augmented off-hand ascension crossbow (Third Age)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+38319	Augmented off-hand ascension crossbow (Third Age)(uncharged)	off	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+38328	Augmented noxious longbow (Third Age)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+38329	Augmented noxious longbow (Third Age)(uncharged)	two	14939	arrow	6	9	90	110	0	-1	37462	18295	4:90
+38342	Augmented ascension crossbow (blood)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+38343	Augmented ascension crossbow (blood)(uncharged)	main	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+38344	Augmented off-hand ascension crossbow (blood)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+38345	Augmented off-hand ascension crossbow (blood)(uncharged)	off	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+38354	Augmented noxious longbow (blood)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+38355	Augmented noxious longbow (blood)(uncharged)	two	14939	arrow	6	9	90	110	0	-1	37462	18295	4:90
+39053	Decimation	two	14940	charge	5	9	87	2287	15986	249	37462	18295	4:87
+39055	Decimation	two	14940	charge	5	9	87	2287	15986	249	37462	18295	4:87
+39139	Superior Morrigan's javelin	main	14946	powered	6	7	88	2343	13112	1837	37465	18292	4:88
+39140	Superior Morrigan's javelin	main	14946	powered	6	7	88	2343	13112	1837	37465	18292	4:88
+39141	Augmented superior Morrigan's javelin	main	14946	powered	6	7	88	2343	13112	1837	37465	18292	4:88
+39143	Superior Morrigan's throwing axe	main	14945	powered	5	4	88	2343	10780	1839	37463	18292	4:88
+39144	Superior Morrigan's throwing axe	main	14945	powered	5	4	88	2343	10780	1839	37463	18292	4:88
+39145	Augmented superior Morrigan's throwing axe	main	14945	powered	5	4	88	2343	10780	1839	37463	18292	4:88
+39234	Augmented Decimation	two	14940	charge	5	9	87	2287	15986	249	37462	18295	4:87
+39235	Augmented Decimation (uncharged)	two	14940	charge	5	9	87	110	0	249	37462	18295	4:87
+39545	Augmented wyvern crossbow	two	14942	bolt	6	9	85	2178	10838	-1	37469	18297	4:85
+39546	Augmented wyvern crossbow (uncharged)	two	14942	bolt	6	9	85	110	0	-1	37469	18297	4:85
+40119	Abyssal bronze crossbow	main	14941	bolt	4	7	1	150	480	27	37467	18292	-
+40120	Off-hand abyssal bronze crossbow	off	14941	bolt	4	7	1	150	480	27	37467	18292	-
+40121	Abyssal iron crossbow	main	14941	bolt	4	7	10	202	960	27	37467	18292	-
+40122	Off-hand abyssal iron crossbow	off	14941	bolt	4	7	10	202	960	27	37467	18292	-
+40123	Abyssal steel crossbow	main	14941	bolt	4	7	20	316	1920	27	37467	18292	-
+40124	Off-hand abyssal steel crossbow	off	14941	bolt	4	7	20	316	1920	27	37467	18292	-
+40125	Abyssal mithril crossbow	main	14941	bolt	4	7	30	454	2880	27	37467	18292	-
+40126	Off-hand abyssal mithril crossbow	off	14941	bolt	4	7	30	454	2880	27	37467	18292	-
+40127	Abyssal adamant crossbow	main	14941	bolt	4	7	40	628	3840	27	37467	18292	-
+40128	Off-hand abyssal adamant crossbow	off	14941	bolt	4	7	40	628	3840	27	37467	18292	-
+40129	Abyssal rune crossbow	main	14941	bolt	4	7	50	850	4800	27	37467	18292	-
+40130	Off-hand abyssal rune crossbow	off	14941	bolt	4	7	50	850	4800	27	37467	18292	-
+40131	Abyssal dragon crossbow	main	14941	bolt	4	7	60	1132	5760	27	37467	18292	-
+40132	Off-hand abyssal dragon crossbow	off	14941	bolt	4	7	60	1132	5760	27	37467	18292	-
+40566	Lucky Karil's crossbow	two	14942	bolt	6	9	70	1486	8925	-1	37469	18297	4:70
+40567	Lucky Karil's crossbow	two	14942	bolt	6	9	70	1486	8925	-1	37469	18297	4:70
+40710	Seren godbow (blood)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+40711	Seren godbow (blood)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+40713	Seren godbow (Barrows)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+40714	Seren godbow (Barrows)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+40716	Seren godbow (shadow)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+40717	Seren godbow (shadow)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+40719	Seren godbow (Third Age)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+40720	Seren godbow (Third Age)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+40756	Augmented Seren godbow (blood)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+40757	Augmented Seren godbow (blood)(uncharged)	two	14940	charge	6	9	92	0	0	1066	37462	18295	4:92
+40758	Augmented Seren godbow (Barrows)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+40759	Augmented Seren godbow (Barrows)(uncharged)	two	14940	charge	6	9	92	0	0	1066	37462	18295	4:92
+40760	Augmented Seren godbow (shadow)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+40761	Augmented Seren godbow (shadow)(uncharged)	two	14940	charge	6	9	92	0	0	1066	37462	18295	4:92
+40762	Augmented Seren godbow (Third Age)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+40763	Augmented Seren godbow (Third Age)(uncharged)	two	14940	charge	6	9	92	0	0	1066	37462	18295	4:92
+41582	Hexhunter bow	two	14939	arrow	4	7	80	1924	3840	-1	37462	18295	4:80
+41584	Hexhunter bow	two	14939	arrow	4	7	80	1924	3840	-1	37462	18295	4:80
+41586	Augmented hexhunter bow	two	14939	arrow	4	7	80	1924	3840	-1	37462	18295	4:80
+41587	Augmented hexhunter bow (uncharged)	two	14939	arrow	4	7	80	110	0	-1	37462	18295	4:80
+41883	Second-Age bow	two	14939	arrow	6	7	80	1924	10200	-1	37462	18295	4:80
+42016	Ascension crossbow (ice)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+42017	Ascension crossbow (ice)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+42019	Off-hand ascension crossbow (ice)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+42020	Off-hand ascension crossbow (ice)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+42055	Noxious longbow (ice)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+42056	Noxious longbow (ice)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+42070	Seren godbow (ice)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+42071	Seren godbow (ice)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+42162	Augmented ascension crossbow (ice)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+42163	Augmented ascension crossbow (ice)(uncharged)	main	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+42164	Augmented off-hand ascension crossbow (ice)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+42165	Augmented off-hand ascension crossbow (ice)(uncharged)	off	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+42182	Augmented noxious longbow (ice)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+42183	Augmented noxious longbow (ice)(uncharged)	two	14939	arrow	6	9	90	110	0	-1	37462	18295	4:90
+42192	Augmented Seren godbow (ice)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+42193	Augmented Seren godbow (ice)(uncharged)	two	14940	charge	6	9	92	110	0	1066	37462	18295	4:92
+42220	Augmented Second-Age bow	two	14939	arrow	6	7	80	1924	10200	-1	37462	18295	4:80
+42221	Augmented Second-Age bow (uncharged)	two	14939	arrow	6	7	80	110	0	-1	37462	18295	4:80
+42770	Blightbound crossbow	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42772	Blightbound crossbow	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42774	Off-hand Blightbound crossbow	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42776	Off-hand Blightbound crossbow	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42788	Blightbound crossbow (Barrows)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42789	Blightbound crossbow (Barrows)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42791	Off-hand blightbound crossbow (Barrows)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42792	Off-hand blightbound crossbow (Barrows)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42794	Blightbound crossbow (shadow)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42795	Blightbound crossbow (shadow)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42797	Off-hand blightbound crossbow (shadow)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42798	Off-hand blightbound crossbow (shadow)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42800	Blightbound crossbow (blood)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42801	Blightbound crossbow (blood)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42803	Off-hand blightbound crossbow (blood)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42804	Off-hand blightbound crossbow (blood)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42806	Blightbound crossbow (ice)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42807	Blightbound crossbow (ice)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42809	Off-hand blightbound crossbow (ice)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42810	Off-hand blightbound crossbow (ice)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42812	Blightbound crossbow (Third Age)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42813	Blightbound crossbow (Third Age)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42815	Off-hand blightbound crossbow (Third Age)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42816	Off-hand blightbound crossbow  (Third Age)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42819	Augmented Blightbound crossbow	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42820	Augmented Blightbound crossbow (uncharged)	main	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+42821	Augmented Off-hand Blightbound crossbow	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42822	Augmented Off-hand Blightbound crossbow (uncharged)	off	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+42823	Augmented blightbound crossbow (Barrows)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42824	Augmented blightbound crossbow (Barrows)(uncharged)	main	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+42825	Augmented off-hand blightbound crossbow (Barrows)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42826	Augmented off-hand blightbound crossbow (Barrows)(uncharged)	off	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+42827	Augmented blightbound crossbow (shadow)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42828	Augmented blightbound crossbow (shadow)(uncharged)	main	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+42829	Augmented off-hand blightbound crossbow (shadow)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42830	Augmented off-hand blightbound crossbow (shadow)(uncharged)	off	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+42831	Augmented blightbound crossbow (blood)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42832	Augmented blightbound crossbow (blood)(uncharged)	main	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+42833	Augmented off-hand blightbound crossbow (blood)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42834	Augmented off-hand blightbound crossbow (blood)(uncharged)	off	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+42835	Augmented blightbound crossbow (ice)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42836	Augmented blightbound crossbow (ice)(uncharged)	main	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+42837	Augmented off-hand blightbound crossbow (ice)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42838	Augmented off-hand blightbound crossbow (ice)(uncharged)	off	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+42839	Augmented blightbound crossbow (Third Age)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42840	Augmented blightbound crossbow (Third Age)(uncharged)	main	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+42841	Augmented off-hand blightbound crossbow (Third Age)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+42842	Augmented off-hand blightbound crossbow (Third Age)(uncharged)	off	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+43068	Elite Death Lotus dart	main	14943	thrown	4	6	88	2343	8448	4556	37463	18292	4:88
+43069	Off-hand Elite Death Lotus dart	off	14943	thrown	4	6	88	2343	8448	4556	37463	18292	4:88
+43434	Golden chaotic crossbow	main	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80,24:80
+43435	Golden chaotic crossbow (broken)	main	14941	bolt	4	7	80	0	0	-1	37467	18292	4:80,24:80
+43436	Golden off-hand chaotic crossbow	off	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80,24:80
+43437	Golden off-hand chaotic crossbow (broken)	off	14941	bolt	4	7	80	0	0	-1	37467	18292	4:80,24:80
+44178	Vanquish (ranged)	two	14946	powered	6	7	75	1694	16763	7039	37465	18292	4:75
+44365	Blurite 2h crossbow	two	14942	bolt	6	7	16	268	2040	-1	37469	18297	4:16
+44366	Off-hand blurite crossbow	off	14941	bolt	4	7	16	268	0	-1	37467	18292	4:16
+47470	Eldritch crossbow	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47472	Eldritch crossbow	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47475	Eldritch crossbow (barrows)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47476	Eldritch crossbow (barrows)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47478	Eldritch crossbow (blood)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47479	Eldritch crossbow (blood)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47481	Eldritch crossbow (Third Age)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47482	Eldritch crossbow (Third Age)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47484	Eldritch crossbow (ice)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47485	Eldritch crossbow (ice)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47487	Eldritch crossbow (shadow)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47488	Eldritch crossbow (shadow)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47559	Augmented eldritch crossbow (blood)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47560	Augmented eldritch crossbow (blood)(uncharged)	two	14942	bolt	6	9	92	110	0	-1	37469	18297	4:92
+47561	Augmented eldritch crossbow (shadow)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47562	Augmented eldritch crossbow (shadow)(uncharged)	two	14942	bolt	6	9	92	110	0	-1	37469	18297	4:92
+47563	Augmented eldritch crossbow (Third Age)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47564	Augmented eldritch crossbow (Third Age)(uncharged)	two	14942	bolt	6	9	92	110	0	-1	37469	18297	4:92
+47565	Augmented eldritch crossbow (Barrows)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47566	Augmented eldritch crossbow (Barrows)(uncharged)	two	14942	bolt	6	9	92	110	0	-1	37469	18297	4:92
+47567	Augmented eldritch crossbow (ice)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47568	Augmented eldritch crossbow (ice)(uncharged)	two	14942	bolt	6	9	92	110	0	-1	37469	18297	4:92
+47569	Augmented Eldritch crossbow	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+47570	Augmented eldritch crossbow (uncharged)	two	14942	bolt	6	9	92	110	0	-1	37469	18297	4:92
+48095	Bone blowpipe	two	31925	powered	4	6	50	850	7200	-1	32836	18292	4:50
+48097	Upgraded bone blowpipe	two	31925	powered	4	6	87	2458	12240	-1	32836	18292	4:87
+48099	Upgraded bone blowpipe	two	31925	powered	4	6	87	2458	12240	-1	32836	18292	4:87
+48101	Augmented upgraded bone blowpipe	two	31925	powered	4	6	87	2458	12240	-1	32836	18292	4:87
+48102	Augmented upgraded bone blowpipe (uncharged)	two	31925	powered	4	6	87	2458	12240	-1	32836	18292	4:87
+53338	Bow of the Last Guardian	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53340	Bow of the Last Guardian	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53342	Bow of the last guardian (blood)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53343	Bow of the last guardian (blood)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53345	Bow of the Last Guardian (Barrows)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53346	Bow of the Last Guardian (Barrows)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53348	Bow of the last guardian (shadow)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53349	Bow of the last guardian (shadow)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53351	Bow of the Last Guardian (Third Age)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53352	Bow of the Last Guardian (Third Age)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53354	Bow of the last guardian (ice)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53355	Bow of the last guardian (ice)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53422	Augmented Bow of the Last Guardian	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53423	Augmented Bow of the Last Guardian (uncharged)	two	14939	arrow	6	9	95	110	0	1066	37462	18295	4:95
+53424	Augmented Bow of the Last Guardian (Barrows)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53425	Augmented Bow of the Last Guardian (Barrows)(uncharged)	two	14939	arrow	6	9	95	0	0	1066	37462	18295	4:95
+53426	Augmented Bow of the Last Guardian (shadow)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53427	Augmented Bow of the Last Guardian (shadow)(uncharged)	two	14939	arrow	6	9	95	0	0	1066	37462	18295	4:95
+53428	Augmented Bow of the Last Guardian (Third Age)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53429	Augmented Bow of the Last Guardian (Third Age)(uncharged)	two	14939	arrow	6	9	95	0	0	1066	37462	18295	4:95
+53430	Augmented Bow of the Last Guardian (ice)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53431	Augmented Bow of the Last Guardian (ice)(uncharged)	two	14939	arrow	6	9	95	110	0	1066	37462	18295	4:95
+53432	Augmented Bow of the Last Guardian (blood)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+53433	Augmented Bow of the Last Guardian (blood)(uncharged)	two	14939	arrow	6	9	95	0	0	1066	37462	18295	4:95
+53764	Challenger javelin 1	two	14946	powered	6	7	20	316	4470	7776	37465	18292	4:20
+53765	Challenger javelin 2	two	14946	powered	6	7	40	628	8940	7777	37465	18292	4:40
+53766	Challenger javelin 3	two	14946	powered	6	7	60	1132	13410	7778	37465	18292	4:60
+53767	Challenger javelin 4	two	14946	powered	6	7	80	1924	17880	7779	37465	18292	4:80
+54209	Ascension crossbow (Aurora)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+54210	Ascension crossbow (Aurora)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+54212	Augmented ascension crossbow (Aurora)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+54213	Augmented ascension crossbow (Aurora)(uncharged)	main	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+54214	Off-hand ascension crossbow (Aurora)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+54215	Off-hand ascension crossbow (Aurora)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+54217	Augmented off-hand ascension crossbow (Aurora)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+54218	Augmented off-hand ascension crossbow (Aurora)(uncharged)	off	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+54239	Noxious longbow (Aurora)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+54240	Noxious longbow (Aurora)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+54242	Augmented noxious longbow (Aurora)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+54243	Augmented noxious longbow (Aurora)(uncharged)	two	14939	arrow	6	9	90	110	0	-1	37462	18295	4:90
+54300	Seren godbow (Aurora)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+54301	Seren godbow (Aurora)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+54303	Augmented Seren godbow (Aurora)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+54304	Augmented Seren godbow (Aurora)(uncharged)	two	14940	charge	6	9	92	0	0	1066	37462	18295	4:92
+54305	Blightbound crossbow (Aurora)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+54306	Blightbound crossbow (Aurora)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+54308	Augmented blightbound crossbow (Aurora)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+54309	Augmented blightbound crossbow (Aurora)(uncharged)	main	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+54310	Off-hand blightbound crossbow (Aurora)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+54311	Off-hand blightbound crossbow (Aurora)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+54313	Augmented off-hand blightbound crossbow (Aurora)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+54314	Augmented off-hand blightbound crossbow (Aurora)(uncharged)	off	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+54315	Eldritch crossbow (Aurora)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+54316	Eldritch crossbow (Aurora)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+54318	Augmented eldritch crossbow (Aurora)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+54319	Augmented eldritch crossbow (Aurora)(uncharged)	two	14942	bolt	6	9	92	110	0	-1	37469	18297	4:92
+54341	Bow of the Last Guardian (Aurora)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+54342	Bow of the Last Guardian (Aurora)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+54344	Augmented Bow of the Last Guardian (Aurora)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+54345	Augmented Bow of the Last Guardian (Aurora)(uncharged)	two	14939	arrow	6	9	95	0	0	1066	37462	18295	4:95
+55010	Ascension crossbow (Soul)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+55011	Ascension crossbow (Soul)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+55013	Augmented ascension crossbow (Soul)	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+55014	Augmented ascension crossbow (Soul)(uncharged)	main	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+55015	Off-hand ascension crossbow (Soul)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+55016	Off-hand ascension crossbow (Soul)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+55018	Augmented off-hand ascension crossbow (Soul)	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:90
+55019	Augmented off-hand ascension crossbow (Soul)(uncharged)	off	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+55040	Noxious longbow (Soul)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+55041	Noxious longbow (Soul)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+55043	Augmented noxious longbow (Soul)	two	14939	arrow	6	9	90	2458	11475	-1	37462	18295	4:90
+55044	Augmented noxious longbow (Soul)(uncharged)	two	14939	arrow	6	9	90	110	0	-1	37462	18295	4:90
+55101	Seren godbow (Soul)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+55102	Seren godbow (Soul)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+55104	Augmented Seren godbow (Soul)	two	14940	charge	6	9	92	2577	20562	1066	37462	18295	4:92
+55105	Augmented Seren godbow (Soul)(uncharged)	two	14940	charge	6	9	92	0	0	1066	37462	18295	4:92
+55106	Blightbound crossbow (Soul)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+55107	Blightbound crossbow (Soul)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+55109	Augmented blightbound crossbow (Soul)	main	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+55110	Augmented blightbound crossbow (Soul)(uncharged)	main	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+55111	Off-hand blightbound crossbow (Soul)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+55112	Off-hand blightbound crossbow (Soul)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+55114	Augmented off-hand blightbound crossbow (Soul)	off	14941	bolt	4	7	92	2577	0	-1	37467	18292	4:92
+55115	Augmented off-hand blightbound crossbow (Soul)(uncharged)	off	14941	bolt	4	7	92	110	0	-1	37467	18292	4:92
+55116	Eldritch crossbow (Soul)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+55117	Eldritch crossbow (Soul)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+55119	Augmented eldritch crossbow (Soul)	two	14942	bolt	6	9	92	2577	11730	-1	37469	18297	4:92
+55120	Augmented eldritch crossbow (Soul)(uncharged)	two	14942	bolt	6	9	92	110	0	-1	37469	18297	4:92
+55142	Bow of the Last Guardian (Soul)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+55143	Bow of the Last Guardian (Soul)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+55145	Augmented Bow of the Last Guardian (Soul)	two	14939	arrow	6	9	95	2765	12113	1066	37462	18295	4:95
+55146	Augmented Bow of the Last Guardian (Soul)(uncharged)	two	14939	arrow	6	9	95	0	0	1066	37462	18295	4:95
+55744	Bow dummy	two	14940	charge	5	7	1	150	439	-1	37462	18295	-
+55747	Crossbow dummy	main	14941	bolt	4	7	1	150	0	-1	37467	18292	-
+55749	Off-hand crossbow dummy	off	14941	bolt	4	7	1	150	0	-1	37467	18292	-
+55751	Two-handed crossbow dummy	two	14942	bolt	6	7	1	150	638	-1	37469	18297	4:1
+58046	Primal crossbow	main	14941	bolt	4	7	85	2178	0	-1	37467	18292	4:99
+58052	Primal crossbow Mk. 5	main	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:99
+58055	Off-hand primal crossbow	off	14941	bolt	4	7	85	2178	0	-1	37467	18292	4:99
+58061	Off-hand primal crossbow Mk. 5	off	14941	bolt	4	7	90	2458	0	-1	37467	18292	4:99
+58064	Eternal magic shortbow	two	14939	arrow	5	7	85	2178	7459	-1	37462	18295	4:99
+58070	Eternal magic shortbow Mk. 5	two	14939	arrow	5	7	90	2458	7898	-1	37462	18295	4:99
+58223	Masterwork bow	two	14939	arrow	6	9	100	3100	12750	-1	37462	18295	4:99
+58225	Masterwork bow	two	14939	arrow	6	9	100	3100	12750	-1	37462	18295	4:99
+58226	Broken Masterwork bow	two	14939	arrow	6	9	100	0	0	-1	37462	18295	4:99
+58227	Augmented Masterwork bow	two	14939	arrow	6	9	100	3100	12750	-1	37462	18295	4:99
+58228	Augmented Masterwork bow (uncharged)	two	14939	arrow	6	9	100	3100	12750	-1	37462	18295	4:99
+58885	Augmented crystal chakram	main	14945	powered	5	7	70	1486	8575	5146	37463	18292	4:70,16:50
+58886	Augmented crystal chakram (uncharged)	main	14945	powered	5	7	70	110	123	5146	37463	18292	4:70,16:50
+58887	Augmented attuned crystal chakram	main	14945	powered	5	7	80	1924	9800	5253	37463	18292	4:80,16:50
+58888	Augmented attuned crystal chakram (uncharged)	main	14945	powered	5	7	80	110	123	5253	37463	18292	4:80,16:50
+58889	Augmented off-hand crystal chakram	off	14945	powered	5	7	70	1486	8575	5146	37463	18292	4:70,16:50
+58890	Augmented off-hand crystal chakram (uncharged)	off	14945	powered	5	7	70	110	123	5146	37463	18292	4:70,16:50
+58891	Augmented off-hand attuned crystal chakram	off	14945	powered	5	7	80	1924	9800	5253	37463	18292	4:80,16:50
+58892	Augmented off-hand attuned crystal chakram (uncharged)	off	14945	powered	5	7	80	110	123	5253	37463	18292	4:80,16:50
+59692	Chaotic crossbow (warped)	main	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80
+59693	Chaotic crossbow (warped) (broken)	main	14941	bolt	4	7	80	0	0	-1	37467	18292	4:80
+59694	Off-hand chaotic crossbow (warped)	off	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80
+59695	Off-hand chaotic crossbow (warped) (broken)	off	14941	bolt	4	7	80	0	0	-1	37467	18292	4:80
+59708	Chaotic crossbow (frozen)	main	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80
+59709	Chaotic crossbow (frozen) (broken)	main	14941	bolt	4	7	80	0	0	-1	37467	18292	4:80
+59710	Off-hand chaotic crossbow (frozen)	off	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80
+59711	Off-hand chaotic crossbow (frozen) (broken)	off	14941	bolt	4	7	80	0	0	-1	37467	18292	4:80
+59718	Augmented chaotic crossbow (warped)	main	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80
+59719	Augmented chaotic crossbow (warped) (uncharged)	main	14941	bolt	4	7	80	110	0	-1	37467	18292	4:80
+59720	Augmented off-hand chaotic crossbow (warped)	off	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80
+59721	Augmented off-hand chaotic crossbow (warped) (uncharged)	off	14941	bolt	4	7	80	110	0	-1	37467	18292	4:80
+59728	Augmented chaotic crossbow (frozen)	main	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80
+59729	Augmented chaotic crossbow (frozen) (uncharged)	main	14941	bolt	4	7	80	110	0	-1	37467	18292	4:80
+59730	Augmented off-hand chaotic crossbow (frozen)	off	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:80
+59731	Augmented off-hand chaotic crossbow (frozen) (uncharged)	off	14941	bolt	4	7	80	110	0	-1	37467	18292	4:80
+59943	Gloomfire bow	two	14939	arrow	12	9	90	2458	11475	-1	37462	18295	4:90
+59945	Augmented Gloomfire bow	two	14939	arrow	12	9	90	2458	11475	-1	37462	18295	4:90
+59946	Augmented Gloomfire bow (uncharged)	two	14939	arrow	12	9	90	0	0	-1	37462	18295	4:90
+60791	Black chinchompa	main	14947	chinchompa	5	9	50	1299	8698	9068	37463	18292	4:65
+61460	Ruinous crossbow	main	14941	bolt	4	7	90	3100	0	-1	37467	18292	4:90
+61461	Ruinous crossbow (broken)	main	14941	bolt	4	7	90	0	0	-1	37467	18292	4:90
+61462	Off-hand ruinous crossbow	off	14941	bolt	4	7	90	3100	0	-1	37467	18292	4:90
+61463	Off-hand ruinous crossbow (broken)	off	14941	bolt	4	7	90	0	0	-1	37467	18292	4:90
+61480	Augmented ruinous crossbow	main	14941	bolt	4	7	90	3100	0	-1	37467	18292	4:90
+61481	Augmented ruinous crossbow (uncharged)	main	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+61482	Augmented off-hand ruinous crossbow	off	14941	bolt	4	7	90	3100	0	-1	37467	18292	4:90
+61483	Augmented off-hand ruinous crossbow (uncharged)	off	14941	bolt	4	7	90	110	0	-1	37467	18292	4:90
+63309	Orikalkum crossbow	main	14941	bolt	4	7	60	1132	0	-1	37467	18292	4:60
+63311	Necronium crossbow	main	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+63313	Bane crossbow	main	14941	bolt	4	7	75	1694	0	-1	37467	18292	4:80
+63315	Elder crossbow	main	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:90
+63317	Orikalkum 2h crossbow	two	14942	bolt	6	7	60	1132	7650	-1	37469	18297	4:60
+63319	Necronium 2h crossbow	two	14942	bolt	6	7	70	1486	8925	-1	37469	18297	4:70
+63321	Bane 2h crossbow	two	14942	bolt	6	7	75	1694	9563	-1	37469	18297	4:80
+63323	Elder 2h crossbow	two	14942	bolt	6	7	80	1924	10200	-1	37469	18297	4:90
+63325	Primal 2h crossbow	two	14942	bolt	6	7	85	2178	10838	-1	37469	18297	4:99
+63327	Acadia longbow	two	14939	arrow	6	9	50	850	6375	-1	37462	18295	4:50
+63329	Eternal magic longbow	two	14939	arrow	6	9	85	2178	10838	-1	37462	18295	4:99
+63331	Off-hand orikalkum crossbow	off	14941	bolt	4	7	60	1132	0	-1	37467	18292	4:60
+63333	Off-hand necronium crossbow	off	14941	bolt	4	7	70	1486	0	-1	37467	18292	4:70
+63335	Off-hand bane crossbow	off	14941	bolt	4	7	75	1694	0	-1	37467	18292	4:80
+63337	Off-hand elder crossbow	off	14941	bolt	4	7	80	1924	0	-1	37467	18292	4:90
+63339	Acadia shortbow	two	14939	arrow	5	7	50	850	4388	-1	37462	18295	4:50

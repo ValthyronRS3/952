@@ -1,0 +1,10 @@
+# Necromancy-owned combat profiles for the City of Um trolls, revision 950.
+# npcId	name	lifePoints	attackLevel	defenceLevel	maxHitLifePoints	speed	armour	deathTicks	respawnTicks
+# The shared combat catalogue refuses these ids: they are 950-only content, so the 910 id-validity
+# table marks them UNVERIFIABLE and there is no authored combatDefs.json / npcstats.json row.
+# Every number below is the wiki's (Ghostly troll bruiser, Ghostly troll thrower) and each one that
+# the cache also stores is verified against it at load: speed = param 14, armour = param 2865,
+# max hit = param 641 (melee) or 643 (ranged), accuracy = param 29 or 4, affinities = 2849..2852.
+# deathTicks / respawnTicks are engine pacing, not wiki data (reports/necromancy.md).
+30426	Ghostly troll bruiser	1800	5	5	100	4	150	4	50
+30425	Ghostly troll thrower	1800	5	5	100	4	150	4	50

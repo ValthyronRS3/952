@@ -1,0 +1,55 @@
+0000 0511 push         (0, 0)
+0001 0592 istore       1
+0002 035e iload        0
+0003 051a switch       0
+0004 0713 branch       41
+0005 0030 getvarbit    4862720
+0006 0592 istore       1
+0007 0713 branch       38
+0008 0030 getvarbit    7579392
+0009 0592 istore       1
+0010 0713 branch       35
+0011 0030 getvarbit    4863232
+0012 0592 istore       1
+0013 0713 branch       32
+0014 0030 getvarbit    4863488
+0015 0592 istore       1
+0016 0713 branch       29
+0017 0030 getvarbit    4863744
+0018 0592 istore       1
+0019 0713 branch       26
+0020 0030 getvarbit    4864000
+0021 0592 istore       1
+0022 0713 branch       23
+0023 0030 getvarbit    4864512
+0024 0592 istore       1
+0025 0713 branch       20
+0026 0030 getvarbit    7835904
+0027 0592 istore       1
+0028 0713 branch       17
+0029 0030 getvarbit    4864768
+0030 0592 istore       1
+0031 0713 branch       14
+0032 0030 getvarbit    4864256
+0033 0592 istore       1
+0034 0713 branch       11
+0035 0030 getvarbit    9239552
+0036 0592 istore       1
+0037 0713 branch       8
+0038 0030 getvarbit    9239808
+0039 0592 istore       1
+0040 0713 branch       5
+0041 0030 getvarbit    14941952
+0042 0592 istore       1
+0043 0713 branch       2
+0044 01ca getvar       34647552
+0045 0592 istore       1
+0046 0511 push         (0, 1)
+0047 035e iload        1
+0048 0511 push         (0, 6)
+0049 04d3 min          0
+0050 01f9 max          0
+0051 0495 return       0
+0052 0511 push         (0, 0)
+0053 0495 return       0
+SWITCHES [{0: 1, 1: 4, 2: 7, 3: 10, 4: 13, 5: 16, 7: 19, 8: 22, 6: 25, 9: 28, 10: 31, 11: 34, 12: 37, 100: 40}]

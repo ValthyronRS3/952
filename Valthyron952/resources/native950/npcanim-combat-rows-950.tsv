@@ -1,0 +1,43 @@
+# Stream npcanim (TOP50 round 4): combat and stat rows for PLACED creatures that have NEITHER in
+# the inherited data/npcs/*.json, so they stand inert where a player expects a fight.
+# Native950NpcCombatCatalog refuses such a creature with "missing authored combat row"; the live
+# log the user saw named Desert wolf 6050 / 6051 / 839.
+#
+# The rows live here rather than in data/npcs/combatDefs.json so that eleven branches merging at
+# once do not each rewrite a 2,700-entry JSON file.
+#
+# Every number is the RS3 wiki Infobox Monster field. Every COLUMN of this table that the 950 cache
+# also stores is re-CHECKED against the cache before the row is used
+# (Native950PlacedCombatRows.verifyCacheBindings), together with the creature's name and level:
+#   speed      = cache parameter 14        maxHitLp*10 = cache parameter 641 (melee max hit x10)
+#   affinities = cache parameters 2849 (weakness) 2850 (magic) 2851 (melee) 2852 (ranged)
+# so a wiki figure that disagrees with the revision cannot ship silently.
+# The wiki's accuracy and armour (Desert wolf: acc_melee 113, armour 171) were compared by hand with
+# cache parameters 29 and 2865 when the row was authored and agree, but they are NOT columns here and
+# are NOT re-checked at runtime: the catalogue reads both straight from the cache, so no authored
+# figure exists that could drift away from it.
+#
+# lifePoints and maxHitLp are DISPLAYED life points; the engine stores a tenth of each. The engine
+# max hit comes from the cache's own store (641/100) exactly as a Native950CombatDataRows row does,
+# and the profile is marked exactMaxHit, so the creature rolls 0..max engine HP directly.
+#
+# deathTicks and respawnTicks are not published by the wiki. They are the inherited table's own
+# values for an ordinary small creature - White wolf (97) and Jackal (1994) both use 1 and 60 -
+# and are declared here rather than defaulted silently.
+#
+# The stat row (attack/defence/ranged/magic and the affinities) is only supplied when the inherited
+# data/npcs/npcstats.json has none either. The Desert wolf ALREADY has one - attack 11, defence 11 -
+# so only its combat row was missing and the inherited stat row is what the creature fights with.
+# Recorded disagreement (brief rule: record both): the wiki gives the Desert wolf defence 7 while
+# the inherited stat row says 11. This table never overrides an inherited row, so 11 is in use; the
+# wiki figure is carried here so a later pass that owns npcstats.json can correct it deliberately.
+#
+# Recorded disagreement (brief rule: record both): the Desert wolf infobox field "aggressive = No"
+# contradicts the same page's prose, "They are aggressive to players level 55 and below." The prose
+# is the specific statement and matches its neighbours White wolf and Jackal, both AGGRESSIVE in
+# the inherited table, so the row ships AGGRESSIVE and the infobox field is recorded here.
+#
+# npcId	name	style	level	lifePoints	attack	defence	ranged	magic	maxHitLp	param641	speed	aggressive	affWeakness	affMagic	affMelee	affRanged	wikiPage
+839	Desert wolf	MELEE	12	1650	11	7	1	1	220	2200	4	yes	90	70	60	50	Desert wolf
+6050	Desert wolf	MELEE	12	1650	11	7	1	1	220	2200	4	yes	90	70	60	50	Desert wolf
+6051	Desert wolf	MELEE	12	1650	11	7	1	1	220	2200	4	yes	90	70	60	50	Desert wolf

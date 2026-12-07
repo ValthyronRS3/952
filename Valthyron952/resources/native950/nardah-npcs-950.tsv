@@ -1,0 +1,46 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 0 of 30 rows are blocked.
+#
+# 30 source rows -> 30 placed rows over 26 distinct ids (0 duplicate id+tile, 0 refused).
+5109	3443	2902	0	0	Artimeus	nardah
+3040	3442	2912	0	0	Awusah the Mayor	nardah
+4935	3397	2932	0	5	Billy Goat	nardah
+4932	3413	2888	0	5	Billy Goat	nardah
+3033	3436	2901	0	0	Garai	nardah
+3029	3441	2933	0	0	Ghaslor the Elder	nardah
+4933	3395	2932	0	5	Goat	nardah
+4934	3396	2934	0	5	Goat	nardah
+4930	3409	2889	0	5	Goat	nardah
+4931	3411	2885	0	5	Goat	nardah
+4931	3415	2885	0	5	Goat	nardah
+3034	3410	2929	1	0	Habibah	nardah
+3039	3414	2906	0	0	Kazemde	nardah
+26837	3421	2914	0	0	Malik the Carter	nardah
+3035	3427	2900	0	0	Meskhenet	nardah
+3046	3425	2889	0	0	Nardah Banker	nardah
+3046	3425	2891	0	0	Nardah Banker	nardah
+3046	3425	2893	0	0	Nardah Banker	nardah
+3046	3425	2894	0	0	Nardah Banker	nardah
+3032	3415	2938	0	0	Nkuku	nardah
+3042	3438	2914	0	5	Poltenip	nardah
+3043	3442	2920	0	5	Radat	nardah
+3045	3434	2908	0	0	Rokuh	nardah
+3038	3407	2926	0	0	Seddu	nardah
+3044	3424	2929	0	0	Shiratti the Custodian	nardah
+3041	3438	2917	0	5	Tarik	nardah
+7447	3420	2938	0	0	Ali the Wise	nardah
+3031	3428	2908	0	0	Usi	nardah
+3036	3448	2898	0	0	Zahra	nardah
+3037	3442	2886	0	0	Zahur	nardah

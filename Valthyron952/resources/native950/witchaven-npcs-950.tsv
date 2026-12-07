@@ -1,0 +1,41 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 0 of 24 rows are blocked.
+#
+# 24 source rows -> 24 placed rows over 11 distinct ids (0 duplicate id+tile, 0 refused).
+#
+# NPCSPAWNS2 khazard-witchaven (29 Sep 2026): hand-amended against the current RS3 wiki. The wiki pins are
+# morph parents (varbit 12626 = The Slug Menace, 11334 = Kennith's Concerns); each row is the child the
+# cache shows at varbit 0, the default (unstarted) world:
+#   villagers 4857 -> 4883 (x2), 4858 -> 4885 (x3), 4859 -> 4887 (x2); their paired pins 4880/4881/4882
+#   are post-Slug-Menace villagers (slot 0 = hidden) and were removed (13 -> 7 villagers).
+#   Caroline upstairs (pin 7181, 2710,3282,1: slot 0 hidden) removed - she stands on the pier (7163 -> 696).
+#   Kent (pin 7195, slot 0 hidden; 701 is his Unknown-island version) removed.
+#   Ezekial 13736 ('Armed', Salt in the Wound) removed from Ezekial Lovecraft's tile (7190 -> 4856).
+# 24 -> 15 rows. See temp/npcspawns2/status/khazard-witchaven-report.md.
+4878	2722	3283	0	0	Brother Maledict	witchaven
+696	2716	3302	0	0	Caroline	witchaven
+4872	2740	3310	0	0	Col. O'Niall	witchaven
+4856	2732	3290	0	0	Ezekial Lovecraft	witchaven
+700	2720	3306	0	0	Holgart	witchaven
+4895	2719	3304	0	0	Jeb	witchaven
+7168	2714	3308	0	0	Kimberly	witchaven
+4874	2711	3292	0	0	Mayor Hobb	witchaven
+4885	2706	3287	0	0	Witchaven villager	witchaven
+4883	2715	3278	0	0	Witchaven villager	witchaven
+4885	2716	3289	0	0	Witchaven villager	witchaven
+4883	2721	3292	0	0	Witchaven villager	witchaven
+4887	2728	3274	0	0	Witchaven villager	witchaven
+4885	2733	3284	0	0	Witchaven villager	witchaven
+4887	2737	3300	0	0	Witchaven villager	witchaven

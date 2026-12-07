@@ -1,0 +1,74 @@
+{{Dialogue|npc}}
+{{Transcript NPC|Spirit tree}}
+
+==Before unlocking the spirit tree==
+===Talking to it===
+* The tree doesn't feel like talking.
+
+===Attempting to teleport outside the Tree Gnome Stronghold===
+* You must have completed Tree Gnome Village to do this.
+
+==After unlocking the spirit tree==
+* '''Spirit tree:''' If you are a friend of the gnome people, you are a friend of mine. Do you wish to travel, or are you here to ask about the evil tree?
+* {{tselect|What would you like to ask about?}}
+** {{topt|Travel.}}
+*** '''Spirit tree:''' You can travel to the trees related to me. Where do you wish to travel, whisperer?
+*** {{tact|opens=Spirit tree}}
+**** ''(Upon selecting a valid spirit tree:)''
+***** {{RSFont|You feel at one with the spirit tree.}}
+***** {{Qact|The player is teleported to the selected spirit tree.}}
+** {{topt|Evil tree.}}
+*** {{tcond|If there is currently an active Evil Tree which was recently killed:}}
+**** '''Spirit tree:''' The taint of the evil tree is not currently on the land. There won't be an evil tree for a long time.
+**** {{tact|continue}}
+*** {{tcond|Otherwise:}}
+**** '''Spirit tree:''' The taint of the evil tree is not currently on the land. There will be an evil tree in approximately [number] hour [number] minutes.
+**** {{tact|continue}}
+*** '''Spirit tree:''' I can help you find the where{{sic}} it will spawn, but my knowledge outside of the anima mundi is limited.
+*** '''Spirit tree:''' It can be found close to a [location] ''(See [[Evil Tree#Locations with hints]] for list of locations)''.
+*** {{tselect|Select an option}}
+**** {{topt|What is this 'evil tree'?}}
+***** '''Spirit tree:''' It is an abomination of nature that must be destroyed as quickly as possible. We do not know where it will appear, but, when it does, you should go to it immediately and help out!
+**** {{topt|Goodbye.}}
+***** '''Spirit tree:''' Goodbye.
+** {{topt|Nothing.}}
+*** '''Player:''' Nothing, thanks.
+
+===If there is a strange sapling===
+* '''Spirit tree:''' If you are a friend of the gnome people, you are a friend of mine. Do you wish to travel, or are you interested in the strange sapling?
+* {{tselect|What would you like to ask about?}}
+** {{topt|Travel.}}
+*** '''Spirit tree:''' You can travel to the trees related to me. Where do you wish to travel, whisperer?
+*** {{tact|opens=Spirit tree}}
+**** ''(Upon selecting a valid spirit tree:)''
+***** {{RSFont|You feel at one with the spirit tree.}}
+***** {{Qact|The player is teleported to the selected spirit tree.}}
+** {{topt|Strange sapling.}}
+*** '''Spirit tree:''' I can help you to find the strange sapling, but my knowledge outside of the anima mundi is limited.
+*** '''Spirit tree:''' It can be found at [location] ''(See [[Evil Tree#Locations with hints]] for list of locations)''.
+** {{topt|Nothing.}}
+*** '''Player:''' Nothing, thanks.
+
+===If there is an active Evil Tree===
+* '''Spirit tree:''' If you are a friend of the gnome people, you are a friend of mine. Do you wish to travel, or are you here to help dispatch the evil tree?
+* {{tselect|What would you like to ask about?}}
+** {{topt|Travel.}}
+*** '''Spirit tree:''' You can travel to the trees related to me. Where do you wish to travel, whisperer?
+*** {{tact|opens=Spirit tree}}
+**** ''(Upon selecting a valid spirit tree:)''
+***** {{RSFont|You feel at one with the spirit tree.}}
+***** {{Qact|The player is teleported to the selected spirit tree.}}
+** {{topt|Evil tree.}}
+*** '''Spirit tree:{{anchor|evil-tree-teleport}}''' Would you like me to teleport you directly there?
+*** {{tselect|Select an option}}
+**** {{topt|Yes, please.}}
+***** {{qact|The player is teleported to the location of the Evil Tree.}}
+**** {{topt|What is this 'evil tree'?}}
+***** '''Spirit tree:''' It is an abomination of nature, which has appeared at [location]''(See [[Evil Tree#Locations with hints]] for list of locations)''. You should go there immediately to help out!
+***** {{tact|continuea|evil-tree-teleport}}
+**** {{topt|I've changed my mind, I want to stay here.}}
+***** '''Spirit tree:''' Suit yourself.
+** {{topt|Nothing.}}
+*** '''Player:''' Nothing, thanks.
+
+[[Category:Scenery transcripts]]

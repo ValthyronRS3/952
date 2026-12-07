@@ -1,0 +1,14 @@
+0000 0030 getvarbit    7027712
+0001 0511 push         (0, 0)
+0002 0647 branch_eq    1
+0003 0713 branch       2
+0004 0511 push         (2, '')
+0005 0495 return       0
+0006 0511 push         (2, '<col=ffffff>[<col=7fa9ff>')
+0007 025a sload        0
+0008 0511 push         (2, '<col=ffffff>]</col> ')
+0009 0267              3
+0010 0495 return       0
+0011 0511 push         (2, '')
+0012 0495 return       0
+SWITCHES []

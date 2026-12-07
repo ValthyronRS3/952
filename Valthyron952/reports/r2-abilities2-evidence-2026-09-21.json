@@ -1,0 +1,448 @@
+{
+ "contract": "Style dimension: book type code 1 melee / 5 ranged (enum 6738) / 6 magic (enum 6740) selects the requirement skill, the loadout, the Ability-damage form (Strength / Ranged+ammunition tier / Magic+spell tier) and the animation enum key (item param 686). Powers pages: Melee 1450:3, Ranged 1456:1, Magic 1459:1, Defensive 1880:1 (script 8423 switch on the page root 8422 call). Combat mode: 1430:256 ops 7/8/9 with no onOp hook, so each arrives as IF_BUTTON; Classic is varbit 27168 (varp 3680 bit 20), named by script 9953 and acted on by 8111. Cooldown overlay: run 9524(1430:71+13(k-1), 2, progress) where progress is -1 for none and 1..100 while recharging; 9525 stores it in varc 3996 and 9526 walks varc 3995 up to it, going fully transparent at 100.",
+ "limits": "Revolution has no client-side state at all, so nothing verifies the server's Full-manual vs Revolution choice on the wire; only Classic does. The Combat Settings sub-interface (op 6 of 1430:256) that chooses Revolution's slot count and ability kinds is unbound, so those two numbers are server defaults. The cooldown overlay was verified on the wire and from the client scripts, never visually. Whether the sweep fills or empties is fixed by 9526 going transparent at 100; the floor of 1 while recharging is a display-only bound because 9525 draws nothing at 0.",
+ "sources": [
+  "https://runescape.wiki/w/Ability_damage",
+  "https://runescape.wiki/w/Revolution",
+  "https://runescape.wiki/w/Piercing_Shot",
+  "https://runescape.wiki/w/Binding_Shot",
+  "https://runescape.wiki/w/Ricochet",
+  "https://runescape.wiki/w/Impact",
+  "https://runescape.wiki/w/Combust",
+  "https://runescape.wiki/w/Dragon_Breath",
+  "https://runescape.wiki/w/Combat_Style_Modernisation"
+ ],
+ "ranged": {
+  "1": [
+   14663,
+   "Piercing Shot",
+   13,
+   5,
+   1,
+   0,
+   90,
+   10112,
+   1
+  ],
+  "2": [
+   14664,
+   "Binding Shot",
+   31,
+   25,
+   1,
+   0,
+   90,
+   6714,
+   1
+  ],
+  "5": [
+   14668,
+   "Ricochet",
+   67,
+   17,
+   1,
+   0,
+   90,
+   10113,
+   2
+  ]
+ },
+ "magic": {
+  "3": [
+   14727,
+   "Impact",
+   31,
+   25,
+   1,
+   0,
+   90,
+   10089,
+   1
+  ],
+  "5": [
+   14729,
+   "Combust",
+   38,
+   30,
+   1,
+   0,
+   90,
+   10085,
+   1
+  ],
+  "6": [
+   14730,
+   "Dragon Breath",
+   19,
+   12,
+   1,
+   0,
+   90,
+   6735,
+   4
+  ]
+ },
+ "rows": {
+  "ranged": {
+   "1": {
+    "2793": 1,
+    "2794": "Piercing Shot",
+    "2806": 3,
+    "2807": 13,
+    "2795": "Fire two piercing shots.",
+    "2802": 23727,
+    "8120": 35572,
+    "2809": 0,
+    "2796": 5,
+    "2799": 1,
+    "2800": 90,
+    "2915": 10112,
+    "9410": 6713,
+    "5542": 6,
+    "8170": 1
+   },
+   "2": {
+    "2793": 2,
+    "2794": "Binding Shot",
+    "2806": 3,
+    "2807": 31,
+    "2795": "Fire a binding shot.",
+    "2802": 14244,
+    "8120": 3255,
+    "2809": 0,
+    "2796": 25,
+    "2799": 1,
+    "2800": 90,
+    "2915": 6714,
+    "2933": 3488,
+    "539": 1,
+    "5542": 6,
+    "8170": 1
+   },
+   "5": {
+    "2793": 5,
+    "2794": "Ricochet",
+    "2806": 3,
+    "2807": 67,
+    "2795": "Fire a shot which ricochets off the target.",
+    "2802": 23868,
+    "8120": 35571,
+    "2809": 0,
+    "2796": 17,
+    "2799": 1,
+    "2800": 90,
+    "2915": 10113,
+    "9410": 6713,
+    "5542": 6,
+    "8170": 2,
+    "6527": 1
+   }
+  },
+  "magic": {
+   "3": {
+    "2793": 3,
+    "2794": "Impact",
+    "2806": 4,
+    "2807": 31,
+    "2795": "Smash the target with a burst of earth energy.",
+    "2802": 14234,
+    "8120": 3217,
+    "2809": 0,
+    "2796": 25,
+    "2799": 1,
+    "2800": 90,
+    "2871": 3,
+    "2880": 5,
+    "2915": 10089,
+    "9410": 6709,
+    "2872": 1,
+    "539": 1,
+    "5542": 7,
+    "8170": 1
+   },
+   "5": {
+    "2793": 5,
+    "2794": "Combust",
+    "2806": 4,
+    "2807": 38,
+    "2795": "Explode the target, causing them to <col=ffffff>Burn</col>.",
+    "2802": 23401,
+    "8120": 35563,
+    "2809": 0,
+    "2796": 30,
+    "2799": 1,
+    "2800": 90,
+    "2871": 3,
+    "2880": 5,
+    "2915": 10085,
+    "9410": 6707,
+    "2933": 8170,
+    "2872": 1,
+    "5335": 1,
+    "8565": 1,
+    "5542": 7,
+    "8109": 1,
+    "8114": 1,
+    "8115": 100,
+    "8170": 1
+   },
+   "6": {
+    "2793": 6,
+    "2794": "Dragon Breath",
+    "2806": 4,
+    "2807": 19,
+    "2795": "Breathe a mighty cloud of fire.",
+    "2802": 14236,
+    "8120": 3219,
+    "2809": 0,
+    "2796": 12,
+    "2799": 1,
+    "2800": 90,
+    "2871": 3,
+    "2880": 5,
+    "2842": 1,
+    "2915": 6735,
+    "9410": 6710,
+    "2872": 1,
+    "5542": 7,
+    "8170": 4
+   }
+  }
+ },
+ "animations": {
+  "10112": {
+   "name": "Piercing Shot",
+   "rows": 9,
+   "default": 37473,
+   "sequences": [
+    32827,
+    37470,
+    37471,
+    37472,
+    37473,
+    37474
+   ]
+  },
+  "6714": {
+   "name": "Binding Shot",
+   "rows": 9,
+   "default": 18461,
+   "sequences": [
+    18459,
+    18460,
+    18461,
+    18462,
+    18463,
+    32824
+   ]
+  },
+  "10113": {
+   "name": "Ricochet",
+   "rows": 9,
+   "default": 37478,
+   "sequences": [
+    32827,
+    37475,
+    37476,
+    37477,
+    37478,
+    37479
+   ]
+  },
+  "10089": {
+   "name": "Impact",
+   "rows": 1,
+   "default": 37358,
+   "sequences": [
+    37357,
+    37358
+   ]
+  },
+  "10085": {
+   "name": "Combust",
+   "rows": 1,
+   "default": 37350,
+   "sequences": [
+    37349,
+    37350
+   ]
+  },
+  "6735": {
+   "name": "Dragon Breath",
+   "rows": 1,
+   "default": 36640,
+   "sequences": [
+    36639,
+    36640
+   ]
+  }
+ },
+ "absent": {
+  "Fragmentation Shot": 6738,
+  "Wrack": 6740
+ },
+ "basicAttack": {
+  "10147": {
+   "struct": 49531,
+   "params": {
+    "2793": 100,
+    "2794": "Basic<nbsp>Attack",
+    "2806": 1,
+    "2802": 21235,
+    "8120": 35555,
+    "2799": 0,
+    "5542": 9,
+    "8170": 1
+   }
+  },
+  "6738": {
+   "struct": 52795,
+   "params": {
+    "2793": 100,
+    "2794": "Basic<nbsp>Attack",
+    "2806": 3,
+    "2802": 23726,
+    "8120": 35567,
+    "2799": 0,
+    "5542": 6,
+    "8170": 1
+   }
+  }
+ },
+ "powers": {
+  "1": {
+   "face": 1450,
+   "root": 0,
+   "grid": 3
+  },
+  "2": {
+   "face": 1456,
+   "root": 7,
+   "grid": 1
+  },
+  "3": {
+   "face": 1459,
+   "root": 7,
+   "grid": 1
+  },
+  "5": {
+   "face": 1880,
+   "root": 7,
+   "grid": 1
+  }
+ },
+ "settingsOps": [
+  "Action Bar Settings",
+  "Auto-setup Action Bar",
+  "Clear Action Bar",
+  "Share Action Bar",
+  "---",
+  "Combat Settings",
+  "Combat Mode: Full manual",
+  "Combat Mode: Revolution",
+  "Combat Mode: Classic"
+ ],
+ "classicCombatVarbit": {
+  "id": 27168,
+  "domain": 0,
+  "varp": 3680,
+  "lsb": 20,
+  "msb": 20
+ },
+ "classicInterfaceVarbit": {
+  "id": 27169,
+  "domain": 0,
+  "varp": 3680,
+  "lsb": 21,
+  "msb": 21
+ },
+ "overlayComponents": [
+  71,
+  84,
+  97,
+  110,
+  123,
+  136,
+  149,
+  162,
+  175,
+  188,
+  201,
+  214,
+  227,
+  240
+ ],
+ "pins": {
+  "17.26.82": "770ab829d7707b353ce7e8bb596fd920c9688dfdab114dd088583ecd5aee9b55",
+  "22.458.7": "580c8328dfb783da0b31c11745d9e1829d2ac0170930e3b437742a2d626748c5",
+  "17.39.128": "6ab873436e8379b389ce2a03003ee6d581223f1ca03c7a0c56f50e971fc93971",
+  "20.256.59": "a78972ce6621f8f59473903e0701331dede1ac2c987c154213f1f85f16aa844c",
+  "20.292.94": "95d03f8192512a40d4e603f5d16f9db929e7b6eb698ce9d3dbf60671fd6747c9",
+  "20.292.95": "76944d019e2aa7a575e6cbabd5ac5fde07e9be8ee4c832a5c42077aec147fd94",
+  "20.292.96": "6b33b078846c1aa4f69655c19366384d9e0091b7c24af333fa46d762256abe40",
+  "20.292.97": "b5cb83f2cda17db411724822e2ed25992b9789710704b44bf14a4e33ebf1b4a6",
+  "20.292.98": "b162a534aa2d87210a75b4afcdb41779521a1d9db450449ad510473560865007",
+  "22.458.8": "017a8d3468ce1694932d0c7945e163d5b0a93ab056f477b071b67c8303a7f72f",
+  "17.26.58": "7bc72056d30fb5a981390a6901b2c6de0061d53d7ac3d26c1643d27c2fd1f089",
+  "20.144.27": "b53002b7d69c473a539a440e1ddbf49ce13006af425df3e9bc59335412323a73",
+  "20.144.28": "fb4eb9240cb045ad9eea07eacf69396722164538c79fa7812e5e04059c6f5f44",
+  "20.144.29": "46ad8b256e3be7e99ac1e75b7c7695d7a58e1134392c5f9bbeda55b288f9941d",
+  "20.144.30": "26fcff04581ff9a67df79b1f7d7e87fa9750e80d432dc25ea7aa62b2abe53f5e",
+  "20.144.31": "ddaa72cd97b95e1711360c09188c31f66a9fdab3cfb904f0646e7b5c505043ee",
+  "20.256.56": "514d1d6b4e092ebd146f2cb209f0a569bfe4b0f8b2802642f6dde88989b75d43",
+  "22.458.12": "94436a14bea19f6974f1c40ae0fbc8eb928402a8ca6a6c3bbf18010654cc67cc",
+  "17.39.129": "1225baa8e86318cd34b77c14305d89d06e8bf050c374c97e55112b55c7225bed",
+  "20.292.99": "14564b2534b593fb2bd148f13b694581b04a5158697e463c5f02e55f69627542",
+  "20.292.100": "1e053f4e8f5599d1c4c63438b61f40c7bfac0865c5a59f35bb81492d94dea320",
+  "20.292.101": "721c8999b4b5c7592105f6fae4f4ddd364e0309a5ce206c8dd15e88beec273b7",
+  "20.292.102": "e73d16adcf3987c5f0bea7b734e3e965fe368d9cf6e0a044cd7c1b3a628dabe3",
+  "20.292.103": "543dc9ee50dca32a084ce5e2c455362c69fb08eb53cef004a2884bf13f2721df",
+  "17.26.84": "72926682822aac66097fcc64db49d4ea8bd8711f8c1b482e2f0ffbe6e1ce2b79",
+  "22.460.7": "84bbfc70e05e9131ce65e9d32e8f062dcad5b81c3d2fa70657fce8fe5892adfe",
+  "17.39.105": "babddfa587eb718a883d444d912a83fa0bb662bf904ff5f5fe4741aba82b1113",
+  "20.291.109": "3f616f04582230f1ed97dd4fe76f6f48a93ad530cda74613ce7a22ab690829f2",
+  "20.291.110": "cbb8f6a3917391cbb684a67197a18405b5c82ec75772cb349f9b1d49883a7fb1",
+  "22.460.9": "10243873cc68451f1ef3bbbdc566349952706cf17d8f96d5c920631140a57c3e",
+  "17.39.101": "acf61e21aaaf529b2815305fcaf2c6d25038656e7837c907c61ae0dac89b93a8",
+  "20.291.101": "61d185042ab7ffcdf4053559a0ba18822aeaff590816d456dec465606cd0f81c",
+  "20.291.102": "0cf2e63c53109444ad33cdb34200a60db3bc5f9f7c3225c13071e94f11deb418",
+  "22.460.10": "8b434f99724db7f834fefea73e440fa9af3b4b0b6b115fdd6cafa114968a0652",
+  "17.26.79": "04e436e6443710c3ffd5beff5204c6de0cbaf8818dbe30a75502c18b22108eb3",
+  "20.286.31": "e48477aa9ab9bb67d52bad5277569d2d0d2f0d2b137ee4ac275d5d1c907b83e2",
+  "20.286.32": "d7e343689c503580b03ffeb359bdfdf91214fa777323e0c214568962144a3083",
+  "22.1547.27": "a1f4c714ac10db5569d1f9c82491ac8ac0399a218f541e09b2055b491eed61f5",
+  "22.1649.27": "8d977d3fa5e76e0ce2cb15a015977ec0a32016980e44451d537940d7db465080",
+  "12.8423.0": "ed0a1019f231ad562b7419fc735f9aa74dc4a6a013efe625acab6cf7bc9ab9b3",
+  "12.8422.0": "5d2dd92b8f54291c92b79bf6973a80bb2905ec10c415c9ba40bd7e27263a3da6",
+  "3.1450.11": "fcb75040f37f7b5d1af92198ce319d5f90141e236d932fa8c8605dada15afff4",
+  "3.1450.3": "f66a5fe23f006765892a7e497b3301a873be6c27fa16bebc1708ebe02c47dbb9",
+  "3.1456.6": "96cac41209f745d6cae32bc12fc387e3d002cc7538bde5dfe2a6e45a4d195312",
+  "3.1456.1": "0aa935608b34ed54f64dee2ad9ca96067eb8cbe4c86faf0e46a15dc91e433a44",
+  "3.1459.6": "dd22b171a842f1524c8fd2d0ebbccd78dc4f99a74b427577f347d7f13f2b95da",
+  "3.1459.1": "0aa935608b34ed54f64dee2ad9ca96067eb8cbe4c86faf0e46a15dc91e433a44",
+  "3.1880.6": "a193f2ad8ffe4ac566294092972048bf2a086ae3f03ba6936ccfefb92f90f22a",
+  "3.1880.1": "0aa935608b34ed54f64dee2ad9ca96067eb8cbe4c86faf0e46a15dc91e433a44",
+  "3.1430.256": "ddc7b648d893068816de220a01295fdb2595ba9fa91d840481ab8f0780f64eed",
+  "2.69.27168": "736a664c00e894e67d201a9a79e3c6a9db4e099f515dc648afbceb43acac3f68",
+  "2.69.27169": "f800f1c4dcb2ad5a6a7d19f13a44443474ad344048688ecf77e4df208ffed58d",
+  "12.9953.0": "4d6a84c1e28beff1fe2b24dbd01fcabb1ad0283db116f655dd9a1727fa8188d4",
+  "12.8111.0": "fd2c546c7d0360cfaca20100fb890cdb70821a17152236c07058bf9586cacc13",
+  "3.1430.71": "61e20322458ab6d2950e1dee4a5c5d0cae8fa07814c0a183fa1866e80f499fe2",
+  "3.1430.84": "9146e75f1460781b681d692775d4d816ec4aa315450a2eebe81ec3a49ba130f3",
+  "3.1430.97": "40d2394af5157212258a7b7153f3fb9b6a3af053f178eaf94389e96b18d9e009",
+  "3.1430.110": "32934e077a4a9db2c0396c9ced57f21dac218e3e1111ca106081ab23125d10de",
+  "3.1430.123": "bff7869967e4a772db8b4726da5098752b0888ab4fa5b5dde047e549a4fff6b7",
+  "3.1430.136": "8a4342dd9dc16a8f3e232e1863eaf7396b1ba8de41b92eab815e8ffa491de42d",
+  "3.1430.149": "68877d47e745b983eadea860feb068f1fba9d65a6ca387d52a0f79a6ee2999b4",
+  "3.1430.162": "709dcd6365506cfacd11079d8cfa00344cb2d932c36da65dc3695d1aa541984f",
+  "3.1430.175": "0ee281f0c10404eda50b43bf256331b6d22d2035d92a0406a3b1075c00881946",
+  "3.1430.188": "131cdca02f7310e6bcaad5ab5b92de430a755a9fb10d89b8e51507d254e31519",
+  "3.1430.201": "457353cba84ee9b023545bc7771f3ced53d0cce1df60326e1fb2897a70d10cf9",
+  "3.1430.214": "ec208b4a4daacebe1b0056d492f7d77c73d405e356d521d61a64e325d7d753ed",
+  "3.1430.227": "37aa8c0e9ec896c284c3a0824a556c98babfcccf109c0ac1005ba92723960b36",
+  "3.1430.240": "7655c8a21a2a35f6cca6ee573fb6c0de3ce6e44a95b75f15fb452a683f27659b",
+  "12.9524.0": "fecd5497d4e5c008be53058d3dc960e3205912162805715708da203ff3903be0",
+  "12.9525.0": "062f8111340c55c81a1f9a8cb9d6167e5a0438885e22e5f5e18c6d90efb0ef11",
+  "12.9526.0": "37f6bae7c4f5ffbe27d10cb782fa9c393b616aa00417d01da8fc4b26815b36fc"
+ }
+}

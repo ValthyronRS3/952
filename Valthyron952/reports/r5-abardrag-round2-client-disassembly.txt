@@ -1,0 +1,148 @@
+abardrag round 2: my own re-disassembly of rs2client.exe (tools/dis950.py, 950 WIN64 original)
+
+== IF_SETEVENTS parser 0x140107970 - the wire order Native950Packets.interfaceEvents writes ==
+140107970  mov      qword ptr [rsp + 8], rbx
+140107975  push     rdi
+140107976  sub      rsp, 0x40
+14010797a  mov      r8, qword ptr [rdx + 0x18]
+14010797e  mov      r11, rdx
+140107981  add      r8, 4
+140107985  mov      rdi, rcx
+140107988  mov      qword ptr [rdx + 0x18], r8
+14010798c  mov      rbx, qword ptr [rdx + 0x10]
+140107990  lea      rdx, [r8 + 2]
+140107994  movzx    eax, byte ptr [rbx + r8 - 1]
+14010799a  movzx    r10d, byte ptr [rbx + r8 - 2]
+1401079a0  shl      r10d, 8
+1401079a4  add      r10d, eax
+1401079a7  movzx    eax, byte ptr [rbx + r8 - 4]
+1401079ad  shl      r10d, 8
+1401079b1  add      r10d, eax
+1401079b4  movzx    eax, byte ptr [rbx + r8 - 3]
+1401079ba  shl      r10d, 8
+1401079be  add      r10d, eax
+1401079c1  mov      qword ptr [r11 + 0x18], rdx
+1401079c5  cmp      dword ptr [rip + 0xa0368d], 0x3020100
+1401079cf  movzx    eax, word ptr [rbx + r8]
+1401079d4  jne      0x1401079da
+1401079d6  rol      ax, 8
+1401079da  add      rdx, 2
+1401079de  movzx    r9d, ax
+1401079e2  mov      qword ptr [r11 + 0x18], rdx
+1401079e6  mov      byte ptr [rsp + 0x30], 0
+1401079eb  movzx    eax, byte ptr [rdx + rbx - 1]
+1401079f0  add      eax, -0x80
+1401079f3  movzx    r8d, al
+1401079f7  movzx    eax, byte ptr [rdx + rbx - 2]
+1401079fc  shl      eax, 8
+1401079ff  add      r8d, eax
+140107a02  lea      rax, [rdx + 4]
+140107a06  mov      qword ptr [r11 + 0x18], rax
+140107a0a  lea      rcx, [rax + rbx]
+140107a0e  movzx    eax, byte ptr [rax + rbx - 2]
+140107a13  mov      r11d, 0xffffffff
+140107a19  movzx    edx, byte ptr [rcx - 1]
+140107a1d  shl      edx, 8
+140107a20  add      edx, eax
+140107a22  mov      dword ptr [rsp + 0x28], r11d
+140107a27  movzx    eax, byte ptr [rcx - 3]
+...
+140107a3c  add      edx, eax
+140107a3e  mov      rax, qword ptr [rdi + 8]
+140107a42  cmp      r8d, 0xffff
+140107a49  cmove    r8d, r11d
+140107a4d  cmp      r9d, 0xffff
+140107a54  mov      rcx, qword ptr [rax + 0x198c8]
+140107a5b  cmove    r9d, r11d
+140107a5f  inc      dword ptr [rcx + 0x10]
+140107a62  mov      byte ptr [rcx + 0x14], 1
+140107a66  mov      rcx, qword ptr [rdi + 8]
+140107a6a  mov      rcx, qword ptr [rcx + 0x19900]
+140107a71  call     0x1401a0d90
+
+== begin-drag gate 0x1401aa780 (bits 18..20 OR bit 23; bit 21 never read) ==
+1401aa780  call     0x1401a1070
+1401aa785  mov      ecx, dword ptr [rax]
+1401aa787  test     ecx, 0x1c0000
+1401aa78d  jne      0x1401aa7e4
+1401aa78f  shr      ecx, 0x17
+1401aa792  test     cl, 1
+1401aa795  jne      0x1401aa7e4
+1401aa797  mov      r8, qword ptr [r15 + 8]
+
+== rootless flag: only a rootless drag sets [state+0x2f8] ==
+1401aa9c5  cmp      byte ptr [rsp + 0x78], 0
+1401aa9ca  je       0x1401aaa07
+1401aa9cc  mov      rcx, qword ptr [rbx + 0x2a8]
+1401aa9d3  mov      qword ptr [rbx + 0x2a8], 0
+1401aa9de  mov      qword ptr [rbx + 0x2b0], 0
+1401aa9e9  test     rcx, rcx
+1401aa9ec  je       0x1401aaa00
+1401aa9ee  mov      eax, edi
+1401aa9f0  lock xadd dword ptr [rcx + 0xc], eax
+1401aa9f5  cmp      eax, 1
+1401aa9f8  jne      0x1401aaa00
+1401aa9fa  mov      rax, qword ptr [rcx]
+
+== the resolver reports rootless for bit 23, else walks (mask>>18)&7 parents ==
+1401ab8fe  call     0x1401a1070
+1401ab903  mov      edx, dword ptr [rax]
+1401ab905  mov      eax, edx
+1401ab907  shr      eax, 0x17
+1401ab90a  test     al, 1
+1401ab90c  je       0x1401ab935
+1401ab90e  xor      r14d, r14d
+1401ab911  mov      byte ptr [rbx], 1
+1401ab914  lea      edi, [r14 - 1]
+1401ab918  jmp      0x1401abaf4
+1401ab91d  mov      rax, qword ptr [r15 + 0x288]
+1401ab924  mov      qword ptr [rbp - 0x30], rax
+1401ab928  mov      rax, qword ptr [r15 + 0x290]
+1401ab92f  mov      qword ptr [rbp - 0x28], rax
+1401ab933  jmp      0x1401ab8e0
+1401ab935  shr      edx, 0x12
+1401ab938  and      edx, 7
+1401ab93b  mov      dword ptr [rbp + 0x40], edx
+1401ab93e  jne      0x1401ab961
+1401ab940  mov      rcx, qword ptr [rbp - 0x30]
+
+== and reports rootless (and sets 0x2f8 itself) when the walk finds nothing ==
+1401abaed  mov      rax, qword ptr [rbp + 0x38]
+1401abaf1  mov      byte ptr [rax], 1
+1401abaf4  mov      rcx, qword ptr [r15 + 0x2a8]
+1401abafb  mov      qword ptr [r15 + 0x2b0], r14
+1401abb02  mov      qword ptr [r15 + 0x2a8], r14
+1401abb09  test     rcx, rcx
+1401abb0c  je       0x1401abb20
+1401abb0e  mov      eax, edi
+1401abb10  lock xadd dword ptr [rcx + 0xc], eax
+1401abb15  cmp      eax, 1
+1401abb18  jne      0x1401abb20
+1401abb1a  mov      rax, qword ptr [rcx]
+
+== release handler 0x1401aaac0 requires [0x2ed] and [0x2ee]; 0x2ee tracks 0x2f8 ==
+1401aab04  cmp      byte ptr [rcx + 0x2ed], 0
+1401aab0b  je       0x1401ab6a9
+1401aab11  cmp      byte ptr [rcx + 0x2ee], 0
+1401aab18  je       0x1401ab6a9
+1401a32f7  cmp      byte ptr [rdi + 0x2f8], r13b
+1401a32fe  mov      byte ptr [rdi + 0x2ed], r13b
+1401a3305  setne    al
+1401a3308  mov      byte ptr [rdi + 0x2ee], al
+1401a330e  cmp      byte ptr [rdi + 0x650], r13b
+1401a5070  mov      edx, dword ptr [rsp + 0x6c]
+1401a5074  mov      eax, dword ptr [rbp - 0x48]
+1401a5077  mov      ecx, dword ptr [rbp - 0x44]
+1401a507a  sub      eax, r15d
+1401a507d  mov      byte ptr [r14 + 0x2ee], 1
+
+== send site 0x1401ab2e8: opcode 12 writer, same condition that let the drag begin ==
+1401ab2c0  lea      r8, [rbp + 0x360]
+1401ab2c7  mov      rcx, rsi
+1401ab2ca  lea      rdx, [rsp + 0x50]
+1401ab2cf  call     0x1401ab880
+1401ab2d4  cmp      qword ptr [rsp + 0x58], 0
+1401ab2da  jne      0x1401ab2e5
+1401ab2dc  cmp      byte ptr [rbp + 0x360], 0
+1401ab2e3  je       0x1401ab2ed
+1401ab2e5  mov      rcx, rsi

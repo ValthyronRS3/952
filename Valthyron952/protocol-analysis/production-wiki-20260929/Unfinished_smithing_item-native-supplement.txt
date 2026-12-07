@@ -1,0 +1,73 @@
+{{Infobox Item
+|name = Unfinished smithing item
+|image = [[File:Unfinished smithing item.png]]
+|release = [[7 January]] [[2019]]
+|update = Mining and Smithing Rework
+|members = No
+|quest = No
+|tradeable = No
+|stacksinbank = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|actions = Destroy
+|value = 1
+|alchable = No
+|destroy = Your item will be destroyed permanently and it may not be reclaimable.
+|kept = never
+|examine = An unfinished [item name].<br>Heat: [number]/[number] ([number]%).<br>Progress: [number]/[number] ([number]%)<br>XP remaining: [number]
+|weight = 0.05
+|id = 47068
+}}
+[[File:In progress smithing object detail.png|left]]
+An '''unfinished smithing item''' is a work-in-progress [[Items|item]] used in [[Smithing]]. When a Smithing project is begun, the materials are consumed to create an unfinished smithing item, which is added to the [[backpack]]. This is what is worked on at an [[anvil]] to complete the project. One unfinished smithing item is created per output. Upon completion, it is replaced with the item being created.
+
+Hovering over, or [[Examine|examining]], the object will list what item is being made, how much [[heat]] it currently contains, how much progress has been made on it, and how much experience is remaining in the project. The [[tooltip]] will be updated every [[tick]] as it is being worked on.
+
+If multiple unfinished smithing items are carried, the one that is first in the backpack will be worked on (or reheated at a [[forge]]); a different item can be worked on by swapping its position in the backpack. When an unfinished item is completed, the next unfinished item in the backpack will be worked on, until all unfinished items are completed.
+
+In addition to a forge, [[Superheat Item]] can be used to re-heat an unfinished smithing item by 33% heat.
+
+Once created, the unfinished item cannot be turned back into the materials that were used to create it.
+
+If players die with an unfinished smithing item, it will be destroyed and cannot be reclaimed.
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=New Necromancy Conjure - This Week In RuneScape|date=2 September 2024}}
+** Prevented heating of members' unfinished smithing items on free-to-play worlds.
+
+* {{UL|type=patch|update=Patch Notes (9 September 2019)|date=9 September 2019}}
+** Players can no longer work on members smithing objects in free to play worlds.
+
+* {{UL|type=update|update=Smithing Quality of Life|date=10 June 2019}}
+** You can now have multiple unfinished items at once, without banking.
+** Once you finish an item, you start working on an other unfinished item straight away.
+** The amount of progress gained per swing when smithing on various heat levels has been improved.
+
+* {{UL|type=patch|update=Patch Notes (28 May 2019)|date=28 May 2019}}
+** Fixed an issue that could have disconnected a player when beginning a new unfinished smithing item.
+
+* {{UL|type=patch|update=Patch Notes (18 March 2019)|date=18 March 2019}}
+** Attempting to cast an alchemy spell on an unfinished smithing item will now return the correct message rather than the prior message which was inaccurate.
+
+* {{UL|type=patch|update=Patch Notes (18 February 2019)|date=18 February 2019}}
+** In-progress Smithing items can now be used on forges to heat them up instead of displaying the "nothing interesting happens" message.
+
+* {{UL|type=update|update=Mining and Smithing Rework|date=7 January 2019}}
+** Added to live game.
+
+* {{UL|type=update|update=Mining and Smithing Beta|date=13 November 2018}}
+** Available during the [[Mining and Smithing beta#Second beta|Mining and Smithing second beta]] at launch
+
+* {{UL|type=update|update=Mining & Smithing Beta - Zodiac Festival|date=12 February 2018}}
+** Available during the [[Mining and Smithing beta#First beta|Mining and Smithing first (technical) beta]] at launch
+}}
+
+==Trivia==
+* This item was originally called an '''in progress smithing object'''.
+* Prior to the [[Update:Smithing Quality of Life|update]] of [[10 June]] [[2019]], multiple unfinished items could only be obtained by banking the unfinished item then making another at the forge/anvil, then repeating. The mechanics of smithing with multiple unfinished items were largely the same as after the update, though smithing would stop when any one item was completed - after the update, smithing continues until all unfinished items are completed.
+* When banking an unfinished item with [[placeholder|placeholders]] enabled, the bank will save a slot that can be filled by any unfinished item, regardless of the end product. This allows players to create layouts that facilitate fast banking of multiple items when AFK smithing.
+
+{{Mining and Smithing beta}}
+[[Category:Smithing]]

@@ -1,0 +1,44 @@
+{{Dialogue|item}}
+
+==Making noxious essence==
+===Using a noxious longbow===
+* {{Tbox|pic=Noxious longbow detail.png|Would you like to break down 1x Noxious longbow and receive 2x Noxious essence?}}
+** {{Tcond|Without free backpack space:}}
+*** {{Tbox|pic=Noxious essence detail.png|pic2=Noxious longbow detail.png|You need at least 1 inventory space to break down your : Noxious longbow.}}
+** {{Tcond|With free backpack space:}}
+*** {{Tselect|Break down your Noxious longbow?}}
+**** {{Topt|Yes}}
+***** {{Tact|removes=[[noxious longbow]]}} {{Tact|receives=two units of [[noxious essence]]}}
+***** {{RSFont|You break down 1x Noxious longbow into 2x Noxious essence.}}
+***** {{Tact|pop-up}}
+****** {{Pop-up|You break down 1x Noxious longbow into 2x Noxious essence.}}
+**** {{Topt|No}}
+***** {{Tact|end}}
+
+===Using a noxious scythe===
+* {{Tbox|pic=Noxious scythe detail.png|Would you like to break down 1x Noxious scythe and receive 2x Noxious essence?}}
+** {{Tcond|Without free backpack space:}}
+*** {{Tbox|pic=Noxious essence detail.png|pic2=Noxious scythe detail.png|You need at least 1 inventory space to break down your : Noxious scythe.}}
+** {{Tcond|With free backpack space:}}
+*** {{Tselect|Break down your Noxious scythe?}}
+**** {{Topt|Yes}}
+***** {{Tact|removes=[[noxious scythe]]}} {{Tact|receives=two units of [[noxious essence]]}}
+***** {{RSFont|You break down 1x Noxious scythe into 2x Noxious essence.}}
+***** {{Tact|pop-up}}
+****** {{Pop-up|You break down 1x Noxious scythe into 2x Noxious essence.}}
+**** {{Topt|No}}
+***** {{Tact|end}}
+
+===Using a noxious staff===
+* {{Tbox|pic=Noxious staff detail.png|Would you like to break down 1x Noxious staff and receive 2x Noxious essence?}}
+** {{Tcond|Without free backpack space:}}
+*** {{Tbox|pic=Noxious essence detail.png|pic2=Noxious staff detail.png|You need at least 1 inventory space to break down your : Noxious staff.}}
+** {{Tcond|With free backpack space:}}
+*** {{Tselect|Break down your Noxious staff?}}
+**** {{Topt|Yes}}
+***** {{Tact|removes=[[noxious staff]]}} {{Tact|receives=two units of [[noxious essence]]}}
+***** {{RSFont|You break down 1x Noxious staff into 2x Noxious essence.}}
+***** {{Tact|pop-up}}
+****** {{Pop-up|You break down 1x Noxious staff into 2x Noxious essence.}}
+**** {{Topt|No}}
+***** {{Tact|end}}

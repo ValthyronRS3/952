@@ -1,0 +1,35 @@
+# BOSSAV av-gwd2: presentation roles (Native950BHeartVisuals). grade CACHE-PROVEN / INFERRED / UNBOUND (candidate, preview only).
+# SEQ actor = the NPC whose render skeleton the sequence must animate (verified at startup). TILE = a MAP_ANIM spot.
+role	kind	actor	id	grade	evidence
+v.spawn	SEQ	22459	28257	INFERRED	910 spawn anim (VindictaInstance); skeleton 4563 = render 3684 stand 28252; 120 cycles
+v.melee	SEQ	22459	28253	INFERRED	910 attack/combatDefs; skeleton 4563; priority 20 (the autos' priority); 65 cycles ~ GIF 'Vindicta Auto Attack' 1.65 s
+v.block	SEQ	22459	28255	INFERRED	910 combatDefs defence; skeleton 4563; priority 10; 30 cycles
+v.ranged	SEQ	22459	28258	INFERRED	only unassigned priority-30 move of the on-foot set (archive 28833, 72 cycles, 3 sounds); guide struct 35395 'Phase 1 - Ranged attack' names no sequence - live check
+v.hurricane	SEQ	22459	28256	INFERRED	910 Hurricane; skeleton 4563; priority 30; 126 cycles ~ GIF 'Vindicta Hurricane Attack' 3.02 s
+v.hurricaneGfx	SPOT	22459	6111	INFERRED	910 Hurricane spot; model 110569 of the V&G effect block; seq 28262 120 cycles priority 30
+v.firewall	SEQ	22459	28259	INFERRED	910 fire-wall call; guide 35396 text 'raising her sword in the air, Vindicta will call on Gorvek'; priority 30; 88 cycles ~ GIF 2.24 s
+v.gorvekFlyby	SPOT	22459	6114	INFERRED	model 110563 = Gorvek's own NPC model (22463 models [110563,89529]) playing 28264 (skeleton 4563): Gorvek sweeping over; 910 fire-wall spot
+v.call	SEQ	22459	28260	CACHE-PROVEN	boss-guide struct 35397 'Phase 2 - Gorvek' p4835 = 28260 (Beasts struct 33312 p4831 enum 10932)
+m.mount	SEQ	22460	28263	INFERRED	910 mount transition; skeleton 4563; priority 40; 120 cycles = 4 ticks
+m.melee	SEQ	22460	28273	INFERRED	910 attack/combatDefs 22460; skeleton 4563; priority 20; 58 cycles ~ GIF 'Vindicta Phase 2 Melee Attack' 1.38 s
+m.block	SEQ	22460	28271	INFERRED	910 combatDefs defence 22460; priority 10
+m.ranged	SEQ	22460	28258	INFERRED	same move as v.ranged (72 cycles + the 6116 flight ~ GIF 'Vindicta Phase 2 Ranged Attack' 1.98 s); no mounted-set move of priority >= 20 is unassigned - live check
+spine.projectile	PROJ	0	6116	INFERRED	910 ranged projectile; model 110583 with the 10-cycle loop 28279 (a projectile)
+spine.impact	SPOT	0	6113	INFERRED	910 ranged impact on the target (phase 1); model 110585 of the V&G effect block; 70 cycles
+spine.splash	SPOT	0	6117	INFERRED	model 110583 = the spine projectile's model with the one-shot 28280 (60 cycles): the spines landing on the 3x3 (phase 2)
+fire.tile	TILE	0	6112	INFERRED	910 fire-wall tile spot; model 110584; seq 28266 lasts 1,500 cycles = 50 ticks = the wall's lifetime
+m.takeoff	SEQ	22460	28275	INFERRED	910 fly-away take-off; priority 30; 60 cycles ~ GIF 'Vindicta Phase 2 Fly Away' 1.38 s
+m.takeoffGfx	SPOT	22460	6118	INFERRED	910 take-off dust; model 110582 (seq 28282, 73 cycles)
+m.land	SEQ	22460	28276	INFERRED	910 landing; priority 35; 60 cycles
+m.landGfx	SPOT	22460	6119	INFERRED	the take-off dust model 110582 with the next one-shot 28283 (77 cycles): the landing dust
+m.breath	SEQ	22463	28277	CACHE-PROVEN	boss-guide struct 35398 'Phase 2 - Dragonfire wall' p4834 = 22463, p4835 = 28277
+m.breathGfx	SPOT	22463	6115	CACHE-PROVEN	boss-guide struct 35398 p4836 = 28278, the sequence of spot 6115 (model 110585)
+m.death	SEQ	22460	28272	INFERRED	910 combatDefs death 22460/22463; priority 45; 180 cycles = 6 ticks (profile deathTicks)
+m.fall	SEQ	22462	28524	INFERRED	910 hard-mode phase 2 -> 3 (CMVindicta 'falls off'); priority 45; 91 cycles
+g.melee	SEQ	22463	28525	INFERRED	910 combatDefs Gorvek attack; priority 20; 56 cycles (2-tick attack speed)
+cand.28274	SEQ	22460	28274	UNBOUND	910 'breath' - the guide names 28277; priority 5, no sound, 72 cycles: role not derived
+cand.6083	SPOT	22460	6083	UNBOUND	third variant of the dust model 110582 (seq 28281, 67 cycles); role not derived
+cand.6164	TILE	0	6164	UNBOUND	fire model 110584 with seq 28596 (2,250 cycles = 75 ticks); no wall that long in the fight
+hud.normal	HUD	22459	45405	CACHE-PROVEN	boss bar struct 45405: 8849 'Vindicta', 8850 200000, 8866 = Beasts struct 33312; not in 18324's switch -> default phase + mode elements
+hud.hard	HUD	22461	45408	CACHE-PROVEN	boss bar struct 45408: 8849 'Vindicta', 8850 300000 (hard mode), 8866 = 33312
+kill.jingle	JINGLE	0	21488	INFERRED	wiki File:Vindicta.ogg (revid 35551087) "{{Non-free music track|type=jingle|id=21488}}", played on the Vindicta page as "Vindicta and Gorvek are slain."; index-40 archive 21488 (BOSSAUTH heart)

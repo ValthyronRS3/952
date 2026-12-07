@@ -1,0 +1,44 @@
+SCRIPT 11327 SWITCHES []
+0 035e iload        0
+1 0511 push         (0, 1)
+2 0647 branch_eq    1
+3 0713 branch       4
+4 0511 push         (0, 34769)
+5 086b              0
+6 0495 return       0
+7 0713 branch       31
+8 035e iload        0
+9 0511 push         (0, 2)
+10 0647 branch_eq    1
+11 0713 branch       4
+12 0511 push         (0, 34770)
+13 086b              0
+14 0495 return       0
+15 0713 branch       23
+16 035e iload        0
+17 0511 push         (0, 3)
+18 0647 branch_eq    1
+19 0713 branch       4
+20 0511 push         (0, 34771)
+21 086b              0
+22 0495 return       0
+23 0713 branch       15
+24 035e iload        0
+25 0511 push         (0, 4)
+26 0647 branch_eq    1
+27 0713 branch       4
+28 0511 push         (0, 34772)
+29 086b              0
+30 0495 return       0
+31 0713 branch       7
+32 035e iload        0
+33 0511 push         (0, 5)
+34 0647 branch_eq    1
+35 0713 branch       3
+36 0511 push         (0, 34773)
+37 086b              0
+38 0495 return       0
+39 0511 push         (2, 'Spring Cleaner')
+40 0495 return       0
+41 0511 push         (2, '')
+42 0495 return       0

@@ -1,0 +1,653 @@
+0 3514 ['Combat & Action Bar'] None [1306, 1307, 2089, 1309, 3517, 1308, 3525]
+1 3513 ['Interfaces'] None [1300, 3518, 3519, 3520, 3524, 14528, 1303, 1305, 3521]
+2 3515 ['Camera'] None [3522, 3523]
+3 1296 ['Skills & XP'] None [1309, 14711, 3508, 1311, 3930, 411, 12942, 12943, 3640, 6886, 4354, 1514, 7575, 1312, 4169, 3526, 5989, 3510]
+4 1298 ['Item Drops'] None [1317, 1318, 1319, 4355]
+5 1297 ['Chat & Social'] None [1313, 1515, 1315, 1316]
+6 4675 ['Notifications'] None [4676, 4677, 3528, 17130, 3641, 3642, 3643, 14489]
+7 5634 ['Additional Options'] None [17515, 1320, 5635]
+8 3685 ['Third Party'] None [3686]
+9 14488 ['Group Ironman'] None [14489]
+10 17066 ['Wiki'] None [17067]
+11 17255 ['Visual Accessibility'] None [17256, 17257]
+12 1300 ['Game Interaction'] None None
+ ROW 6912 32486 {"5390": "Change the behaviour of game interaction and available options", "7513": 11}
+ ROW 6913 1451 {"7527": "Proximity Entity Highlighting", "7528": "Interactable entities in close proximity to the player are highlighted.<br>Enabling this option will also enable 'Entity Highlights' in the graphics settings.", "7529": 2, "7536": 1}
+ ROW 6914 41665 {"7524": 1, "7527": "Mouseover tooltips", "7528": "Display tooltips for game objects under the mouse cursor. Shows default action and item information.", "7529": 1}
+ ROW 6915 52679 {"7524": 1, "7527": "Mouseover tooltip options", "7528": "Display how many more options are available in the 'Choose Option' menu.", "7529": 1}
+ ROW 6916 11806 {"7527": "Walk Markers", "7528": "Displays an icon in the gameworld to indicate where you will walk to.", "7529": 1}
+ ROW 6917 40607 {"7524": 1, "7527": "Show extra potion information on tooltip", "7528": "Shows more information about potion effects on a potion's tooltip."}
+ ROW 6918 41653 {"7527": "One-button gameplay", "7528": "Always display the 'Choose Option' menu on left click.", "7529": 1}
+ ROW 6919 41654 {"7527": "Single tap gameplay", "7528": "Always display the 'Choose Option' menu on tap", "7529": 2}
+ ROW 6920 21160 {"7527": "Use full-screen dialogue boxes", "7528": "Use the full size of the screen when talking to NPCs. Also enables larger confirmation boxes.", "7529": 1}
+ ROW 6921 41657 {"7527": "Click-through chat boxes", "7528": "Allow interactions with the gameworld through the chat box interface.<br>Does not work if full-screen dialogue boxes are enabled.", "7529": 1, "7532": 0}
+ ROW 6922 41658 {"7527": "Tap-through chat boxes", "7528": "Tapping on the chat box background will tap on what's behind the chat box.", "7529": 2, "7532": 0}
+ ROW 6923 41737 {"7527": "Upper-left hover text", "7528": "Display text for default action on game objects under the mouse cursor.", "7529": 1}
+ ROW 6924 41662 {"7527": "Disable shortcuts to close windows", "7528": "Shortcut keys will highlight the window instead if open.", "7529": 1, "7531": 0}
+ ROW 6925 32487 {"5390": "Cutscenes", "7513": 11}
+ ROW 6926 41751 {"7527": "Skip travel cutscenes", "7528": "Cutscenes will no longer occur when travelling."}
+13 3522 ['System'] None None
+ ROW 7168 41773 {"7513": 5, "7514": 14576, "7527": "Camera mode", "7528": "<col=ffffff>Modern:</col> Larger maximum zoom and reduced default rotation speed.<br><col=ffffff>Classic:</col> Shorter maximum zoom and increased default rotation speed.<br><col=ffffff>Freedom:</col> Allows extreme zoom and angle values.<br><col=ffffff>Freedom Classic:</col> Freedom camera mode with classic movement."}
+ ROW 7169 4195 {"7513": 7, "7519": 0, "7520": 350, "7527": "Zoom sensitivity", "7528": "", "7529": 1, "7536": 1}
+ ROW 7170 41772 {"7527": "Lock zoom", "7528": "Fixes camera zoom to current distance."}
+ ROW 7171 1449 {"7524": 1, "7527": "Camera shake", "7528": "The camera may have shake effects in areas such as cutscenes."}
+14 3523 ['Sensitivity'] ['Control how quickly the camera reacts to input.'] None
+ ROW 7424 41766 {"7513": 7, "7519": 100, "7520": 250, "7527": "Keyboard sensitivity - Horizontal", "7529": 1, "7536": 1}
+ ROW 7425 41767 {"7513": 7, "7519": 70, "7520": 200, "7527": "Keyboard sensitivity - Vertical", "7529": 1, "7536": 1}
+ ROW 7426 41768 {"7513": 7, "7519": 4, "7520": 24, "7527": "Mouse sensitivity - Horizontal", "7528": "", "7529": 1, "7536": 1}
+ ROW 7427 41769 {"7513": 7, "7519": 3, "7520": 23, "7527": "Mouse sensitivity - Vertical", "7528": "", "7529": 1, "7536": 1}
+15 3517 ["'Choose Option' Menu"] ["These settings control which options are visible in the 'Choose Option' menu and the order that they appear in."] None
+ ROW 7680 41601 {"7513": 5, "7514": 14574, "7527": "Player attack option", "7528": "This setting controls where 'Attack' appears on another a player in the 'Choose Option' menu in a player vs. player situation.<br><br><col=ffffff>Left Click:</col> First option, left click to select.<br><col=ffffff>Combat Level:</col> First option if their combat level is equal to or below your own.<br><col=ffffff>Right Click:</col> Always a secondary option.<br><col=ffffff>Hidden:</col> Always hidden.", "7529": 1}
+ ROW 7681 41602 {"7513": 5, "7514": 14574, "7527": "NPC attack option", "7528": "This setting controls where 'Attack' appears for an attackable NPC in the 'Choose Option' menu.<br><br><col=ffffff>Left Click:</col> First option, left click to select.<br><col=ffffff>Combat Level:</col> First option if their combat level is equal to or below your own.<br><col=ffffff>Right Click:</col> Always a secondary option.<br><col=ffffff>Hidden:</col> Always hidden.", "7529": 1}
+ ROW 7682 41603 {"7513": 5, "7514": 14575, "7527": "Player attack option", "7528": "This setting controls where 'Attack' appears on another a player in the 'Choose Option' menu in a player vs. player situation.<br><br><col=ffffff>Tap:</col> First option, tap to select.<br><col=ffffff>Combat Level:</col> First option if their combat level is equal to or below your own.<br><col=ffffff>Hold:</col> Always a secondary option.<br><col=ffffff>Hidden:</col> Always hidden.", "7529": 2}
+ ROW 7683 41604 {"7513": 5, "7514": 14575, "7527": "NPC attack option", "7528": "This setting controls where 'Attack' appears for an attackable NPC in the 'Choose Option' menu.<br><br><col=ffffff>Tap:</col> First option, tap to select.<br><col=ffffff>Combat Level:</col> First option if their combat level is equal to or below your own.<br><col=ffffff>Hold:</col> Always a secondary option.<br><col=ffffff>Hidden:</col> Always hidden.", "7529": 2}
+ ROW 7684 41655 {"7527": "Hide familiar options", "7528": "Hides options for Summoning familiars from the 'Choose Option' menu."}
+ ROW 7685 41656 {"7527": "Hide duel option on players", "7528": "Hides options for Duelling other players from the 'Choose Option' menu."}
+16 3525 ['Hitsplats'] ['Change how hitsplats are displayed.'] None
+ ROW 7936 6194 {"5390": "Personal Hitsplats", "7513": 11}
+ ROW 7937 41647 {"7513": 4, "7514": 14577, "7527": "Melee damage", "7531": 0}
+ ROW 7938 41651 {"7513": 4, "7514": 14577, "7527": "Ranged damage", "7531": 0}
+ ROW 7939 41649 {"7513": 4, "7514": 14577, "7527": "Magic damage", "7531": 0}
+ ROW 7940 48005 {"7513": 4, "7514": 14577, "7527": "Necromancy damage", "7531": 0}
+ ROW 7941 6191 {"7513": 4, "7514": 9710, "7527": "Miscellaneous", "7531": 0}
+ ROW 7942 6195 {"5390": "Other Hitsplats", "7513": 11}
+ ROW 7943 41648 {"7513": 4, "7514": 14578, "7517": 15, "7527": "Melee damage", "7531": 0}
+ ROW 7944 41652 {"7513": 4, "7514": 14578, "7517": 15, "7527": "Ranged damage", "7531": 0}
+ ROW 7945 41650 {"7513": 4, "7514": 14578, "7517": 15, "7527": "Magic damage", "7531": 0}
+ ROW 7946 48006 {"7513": 4, "7514": 14578, "7517": 15, "7527": "Necromancy damage", "7531": 0}
+ ROW 7947 6192 {"7513": 4, "7514": 9711, "7527": "Miscellaneous", "7531": 0}
+17 3518 ['Appearance'] ['These settings control the appearance of windows, such as the Backpack.'] None
+ ROW 8192 41660 {"7527": "Lock interface customisation", "7528": "Prevent resizing and fix interfaces to their current positions.", "7529": 1, "7532": 0, "7534": 1}
+ ROW 8193 41659 {"7527": "Slim headers", "7528": "Use a smaller title bar header on Action Windows, such as the Backpack.", "7529": 1, "7532": 0, "7534": 1}
+ ROW 8194 41661 {"7527": "Hide title bars when locked", "7528": "Remove title bars from Action Windows when interface is locked.", "7529": 1, "7532": 0, "7534": 1}
+ ROW 8195 52678 {"7513": 4, "7514": 9822, "7517": 1, "7527": "Game Interface Layout", "7528": "Set the type of interface layout and behaviour.<br><br><col=0xffffff>Modern :</col> Fully customisable layout where all interface components can be moved and resized.<br><col=0xffffff>Classic :</col> A more traditional layout where interface components have a fixed position and the game window is easily resizeable.", "7529": 1}
+ ROW 8196 52676 {"7513": 4, "7514": 9818, "7517": 1, "7527": "Minimap Shape", "7528": "Adjust the shape of the minimap.", "7529": 1}
+ ROW 8197 52677 {"7513": 4, "7514": 9820, "7517": 1, "7527": "Chat Style", "7528": "Adjust the style of the chatbox.", "7529": 1, "7532": 0}
+ ROW 8198 661 {"7513": 4, "7514": 9823, "7517": 1, "7527": "Map Icons", "7528": "Set the style of the icons on the minimap and worldmap. Modern map icons were updated in 2014."}
+ ROW 8199 41663 {"7513": 7, "7519": 0, "7520": 255, "7527": "Transparency", "7528": "Adjust the background transparency for top level interfaces.", "7529": 1}
+ ROW 8200 32488 {"5390": "Advanced Interface Customisation", "7513": 11, "7529": 1}
+ ROW 8201 41740 {"7513": 10, "7518": "Open Edit Mode", "7527": "Edit Mode", "7528": "Fully customise the interfaces and overlays to your own preferences.", "7529": 1, "7532": 0}
+ ROW 8202 4291 {"7513": 10, "7518": "Legacy Options", "7527": "Legacy Options", "7528": "Change settings relating to Classic Combat Mode and classic elements of the game."}
+18 3519 ['UI Customisation'] ['These settings allow further customisation to the interface.'] None
+ ROW 8448 44514 {"7524": 1, "7527": "Show device status icons", "7529": 2}
+ ROW 8449 6849 {"7527": "Summoning stat display", "7528": "Show special move points instead of summoning points.", "7529": 2}
+ ROW 8450 52416 {"7524": 1, "7527": "Toggle NPC chat background", "7528": "Show the dark background behind NPC chat."}
+ ROW 8451 4299 {"4736": 35, "7513": 3, "7527": "Haptic Feedback", "7528": "Toggle phone vibration on/off for certain aspects of the game.", "7529": 2, "7536": 1}
+ ROW 8452 28400 {"7513": 3, "7527": "Right Action Buttons", "7528": "Always show the right action buttons on smaller screen sizes.", "7529": 2}
+19 3520 ['Information Windows'] ['Toggle individual progress windows and information systems.'] None
+ ROW 8704 41739 {"7527": "Guidance system hints", "7528": "Receive small tutorials and tips while playing."}
+ ROW 8705 11978 {"7524": 1, "7527": "Information pop-ups", "7528": "Show a pop-up when acquiring useful information, such as achievement completion."}
+ ROW 8706 6193 {"7524": 1, "7527": "Collection log pop-ups", "7528": "Show a pop-up when a collection log is updated."}
+ ROW 8707 41717 {"7524": 1, "7527": "XP pop-ups", "7528": "Display skill progression overlays while earning XP."}
+ ROW 8708 41718 {"7527": "Skill target based XP pop-ups", "7528": "Base skill progression overlays on XP/Level targets, if set."}
+ ROW 8709 41716 {"7524": 1, "7527": "Make-X progress window", "7528": "Display a progress information overlay while crafting items."}
+ ROW 8710 41734 {"7513": 5, "7514": 10750, "7527": "Slayer counter", "7528": "Show the number of creature kills required for Slayer Tasks.", "7529": 1}
+ ROW 8711 6817 {"7524": 1, "7527": "Highlight boosted skills", "7528": "Colours boosted and drained skills on the skills tab if set."}
+ ROW 8712 45332 {"7524": 1, "7527": "Boss kill timer", "7528": "Display the boss kill timer when fighting a boss in a rented instance.<br>Changes to this setting come into effect when you join your next boss instance."}
+ ROW 8713 45333 {"7524": 1, "7527": "Boss instance timer", "7528": "Display the boss instance kill timer while inside a rented instance.<br>Changes to this setting come into effect when you join your next boss instance."}
+20 3521 ['Game Clock'] None None
+ ROW 8960 41732 {"7513": 4, "7514": 9616, "7527": "Game clock visibility", "7528": "Display an in-game clock. Can only be displayed on the minimap in Classic layout. Server times are in UTC and is used by in-game events.", "7529": 1}
+ ROW 8961 48907 {"7513": 4, "7514": 17154, "7527": "Game clock visibility", "7528": "Display an in-game clock. Server times are in UTC and is used by in-game events.", "7529": 2}
+ ROW 8962 41728 {"7527": "Enable 5 minute D&D notification", "7528": "Receive notifications when your favourite distraction and diversions are about to start."}
+ ROW 8963 41729 {"7527": "Toggle favourite clock alarm", "7528": "Play a sound when your favourite minigames are about to start."}
+ ROW 8964 41731 {"7527": "Show reset timers on game clock", "7528": "Show D&D reset timers when hovering over the favourite icon near the game clock."}
+21 14528 ['Interface Sharing'] [''] None
+ ROW 9216 51059 {"7524": 1, "7527": "Allow interface sharing", "7528": "Allow others to view and load your interface layouts."}
+ ROW 9217 51060 {"7527": "Share game window size", "7528": "Allow others viewing your interface layouts to see the screen size of each layout."}
+ ROW 9218 41510 {"7524": 1, "7527": "Allow incoming share offers", "7528": "Receive requests from other players to share their action bar setups.", "7531": 0}
+22 1303 ['Inventory'] None None
+ ROW 9472 49186 {"7524": 1, "7527": "Drag items", "7528": "Drag items from your backpack.", "8966": 16832211}
+ ROW 9473 49185 {"7524": 1, "7527": "Drag to drop items", "7528": "Drag and drop items onto the gameworld to drop or destroy them."}
+ ROW 9474 49298 {"7524": 0, "7527": "Shift-click to drop items", "7528": "Hold shift and click items to drop them if they can be dropped.", "7529": 1}
+ ROW 9475 41666 {"7513": 6, "7519": 0, "7520": 28, "7527": "Dynamic backpack columns", "7528": "Set a fixed maximum number of columns for the inventory item slots. Set it to 0 to calculate this automatically.", "7529": 1}
+ ROW 9476 32489 {"5390": "Inventory Management", "7513": 11}
+ ROW 9477 41748 {"7527": "Auto-teleport current skilling urn and accumulators when full."}
+ ROW 9478 32490 {"5390": "Destroy Empty Containers", "7513": 11}
+ ROW 9479 41560 {"7527": "Destroy empty containers when cooking"}
+ ROW 9480 41562 {"7527": "Destroy empty bowls when eating"}
+ ROW 9481 41564 {"7527": "Destroy empty pie dishes when eating"}
+ ROW 9482 41566 {"7527": "Destroy empty beer glasses when drinking"}
+ ROW 9483 41563 {"7527": "Destroy empty vials when drinking the final dose of a potion"}
+ ROW 9484 41561 {"7527": "Destroy empty vials when mixing potions"}
+ ROW 9485 41565 {"7527": "Destroy empty vials when decanting potions"}
+ ROW 9486 41567 {"7527": "Destroy empty plant pots when farming"}
+ ROW 9487 41568 {"7527": "Destroy empty buckets when farming"}
+ ROW 9488 39206 {"7527": "Destroy empty buckets of sand when using them as an ingredient"}
+23 3524 ['Warning Screens'] [''] None
+ ROW 9728 32491 {"5390": "Bank PIN Settings", "7513": 11}
+ ROW 9729 41569 {"7527": "High risk area entry", "7528": "Requires Bank PIN to have been entered during the session, before entering dangerous locations.", "7535": 1}
+ ROW 9730 41570 {"7527": "High value drop warning", "7528": "Requires Bank PIN to have been entered during the session, before dropping high value items.", "7535": 1}
+ ROW 9731 41571 {"7527": "Require PIN every login", "7528": "Require Bank PIN to be reentered every new session. (Only if logged out for over 10 minutes.)", "7535": 1}
+ ROW 9732 4946 {"7513": 3, "7527": "Keyboard PIN entry", "7528": "Allow Bank PIN digits to be entered using the keyboard. This option is only available on Jagex Accounts.", "8966": 16824782}
+ ROW 9733 32492 {"5390": "Item Value Confirmation", "7513": 11}
+ ROW 9734 41749 {"7513": 1000, "7527": "Buy warning value", "7528": "Display confirmation message if buying an item from a shop valued over this amount.<br>Minimum value 100,000."}
+ ROW 9735 41750 {"7513": 1001, "7527": "Sell warning value", "7528": "Display confirmation message if selling an item to a shop valued over this amount.<br>Minimum value 30,000."}
+ ROW 9736 32493 {"5390": "Doomsayer warnings - each warning must be received multiple times before they can be turned off.", "7513": 11}
+ ROW 9737 41614 {"7524": 1, "7527": "Adamant Dragons"}
+ ROW 9738 41615 {"7524": 1, "7527": "Ascension Dungeon Boss Room"}
+ ROW 9739 37868 {"7527": "Arachnophobia Warning", "7538": 55}
+ ROW 9740 44289 {"7527": "Araxyte Hive", "7538": 51}
+ ROW 9741 41616 {"7527": "Chaos Tunnels", "7538": 27}
+ ROW 9742 41617 {"7524": 1, "7527": "Clan Wars - Dangerous"}
+ ROW 9743 41618 {"7524": 1, "7527": "Clan Wars - Safe"}
+ ROW 9744 41619 {"7527": "Contact Dungeon", "7538": 2}
+ ROW 9745 41620 {"7527": "Death Plateau", "7538": 24}
+ ROW 9746 41621 {"7527": "Dorgesh-Kaan City Exit", "7538": 19}
+ ROW 9747 41622 {"7527": "Dorgesh-Kaan Kalphites", "7538": 18}
+ ROW 9748 41624 {"7527": "Elid Genie Cave", "7538": 17}
+ ROW 9749 41625 {"7527": "Fairy Ring : Dorgesh-Kaan", "7538": 15}
+ ROW 9750 41627 {"7527": "H.A.M Tunnel from Mill", "7538": 14}
+ ROW 9751 41628 {"7527": "Icy Path Area", "7538": 11}
+ ROW 9752 44558 {"7527": "Item Pickup PvP", "7538": 54}
+ ROW 9753 41629 {"7527": "King Black Dragon Shortcut", "7538": 36}
+ ROW 9754 41630 {"7527": "Living Rock Caverns", "7538": 33}
+ ROW 9755 41631 {"7527": "Lumbridge Cellar", "7538": 16}
+ ROW 9756 41632 {"7527": "Lumbridge Swamp Rope", "7538": 13}
+ ROW 9757 41633 {"7527": "Mort Myre", "7538": 20}
+ ROW 9758 41634 {"7527": "Morytania", "7538": 34}
+ ROW 9759 41635 {"7527": "Nex Entrance", "7538": 39}
+ ROW 9760 41636 {"7527": "Observatory Stairs", "7538": 9}
+ ROW 9761 41637 {"7527": "Player-Owned Houses", "7538": 5}
+ ROW 9762 41638 {"7527": "Ranging Guild Tower", "7538": 23}
+ ROW 9763 41639 {"7527": "Ripper Demons", "7538": 37}
+ ROW 9764 41640 {"7527": "Shaman Cave", "7538": 12}
+ ROW 9765 41641 {"7527": "Shantay Pass", "7538": 10}
+ ROW 9766 41642 {"7527": "Shortcut to Ripper Demons", "7538": 38}
+ ROW 9767 41643 {"7527": "Stronghold of Security", "7538": 4}
+ ROW 9768 41846 {"7527": "Skeletal Wyvern", "7538": 50}
+24 1305 ['Buff Bar'] ['Change which icons are displayed in the buff and debuff bars and how they are displayed.'] None
+ ROW 9984 32494 {"5390": "Bar Display Settings", "7513": 11, "7529": 1}
+ ROW 9985 630 {"7513": 4, "7514": 16244, "7527": "Icon size", "7528": "The size of an icon in the buff/debuff pane.", "7529": 1}
+ ROW 9986 32495 {"5390": "General Gameplay", "7513": 11}
+ ROW 9987 49720 {"7524": 1, "7527": "Stat Buffs", "7528": "Includes any stat where the value has been increased."}
+ ROW 9988 49721 {"7524": 1, "7527": "Stat Debuffs", "7528": "Includes any stat where the value has been decreased."}
+ ROW 9989 41573 {"7524": 1, "7527": "Gameplay Boosts", "7528": "Includes any boosts that impact gameplay, such as Guthixian Cache rewards."}
+ ROW 9990 32496 {"5390": "Combat", "7513": 11}
+ ROW 9991 11805 {"7524": 1, "7527": "Potions", "7528": "Includes all potions."}
+ ROW 9992 41574 {"7524": 1, "7527": "Prayers", "7528": "Includes any prayers not displayed overhead."}
+ ROW 9993 41575 {"7524": 1, "7527": "Overhead prayers", "7528": "Includes any prayers displayed overhead."}
+ ROW 9994 41576 {"7524": 1, "7527": "Offensive abilities", "7528": "Includes abilities such as Sever and Slaughter."}
+ ROW 9995 41577 {"7524": 1, "7527": "Defensive abilities", "7528": "Includes abilities such as Anticipation and Freedom."}
+ ROW 9996 41578 {"7524": 1, "7527": "Item effects", "7528": "Includes potion and scrimshaw effects."}
+ ROW 9997 41579 {"7524": 1, "7527": "Pet effects", "7528": "Includes timers for familars and legendary pets."}
+ ROW 9998 41581 {"7524": 1, "7527": "Status effects", "7528": "Includes stun and poison effects."}
+ ROW 9999 32497 {"5390": "Skills", "7513": 11}
+ ROW 10000 41582 {"7524": 1, "7527": "Skilling", "7528": "Includes clan avatar and Thieving cooldown effects."}
+ ROW 10001 41583 {"7524": 1, "7527": "Invention perks", "7528": "Includes perks such as aftershock, devoted and crackling."}
+25 1306 ['Combat Mode'] ['Change which style of combat you use.'] None
+ ROW 10240 41598 {"7527": "Full Manual", "7528": "Trigger all abilities manually for full control.", "7537": 1}
+ ROW 10241 41599 {"7527": "Revolution Combat Mode", "7528": "Automate ability usage on the main action bar. Manual input overrides automation until it is activated.", "7537": 1}
+ ROW 10242 6371 {"7527": "Classic Combat Mode", "7528": "Simplified combat, removing abilities and closer to Old School combat.", "7537": 1}
+ ROW 10243 49439 {"5390": "Full Manual Combat", "7513": 11}
+ ROW 10244 49438 {"7524": 1, "7527": "Auto Attack", "7528": "Automatically trigger a combat styles <col=ffffff>Basic Attack</col> ability during combat."}
+ ROW 10245 49440 {"5390": "Revolution Combat", "7513": 11}
+ ROW 10246 41505 {"7513": 6, "7519": 1, "7520": 14, "7527": "Revolution size", "7528": "Set how many slots on the main action bar are automatically used in revolution combat."}
+ ROW 10247 41506 {"7524": 1, "7527": "Automatically trigger <col=ffffff>Basic</col> abilities during revolution combat.", "7528": ""}
+ ROW 10248 41507 {"7524": 1, "7527": "Automatically trigger <col=ffffff>Threshold</col> abilities during revolution combat.", "7528": ""}
+ ROW 10249 15425 {"7524": 1, "7527": "Automatically trigger <col=ffffff>Enhanced</col> abilities during revolution combat.", "7528": ""}
+ ROW 10250 41508 {"7524": 1, "7527": "Automatically trigger <col=ffffff>Ultimate</col> abilities during revolution combat."}
+ ROW 10251 48028 {"5390": "Magic", "7513": 11}
+ ROW 10252 32485 {"7527": "Auto-select magic spell", "7528": "When equipping a magic weapon, automatically attempt to select an appropriate spell."}
+ ROW 10253 48030 {"5390": "Summoning", "7513": 11}
+ ROW 10254 19409 {"7513": 5, "7514": 1663, "7527": "Familiar combat mode", "7528": "Choose how your familiar reacts to combat. You can still command your familiar to attack a target via the familiar interface.<br><br><col=0xffffff>Attack Same Target:</col> Your aggressive familiar will always attack the same target as you.<br><col=0xffffff>Reactive:</col> Your familiar will only attack in self defence.<br><col=0xffffff>Passive:</col> Your familiar will remain passive during combat."}
+26 1307 ['Action Bar'] ['Fine-tune your action bars to your liking.'] None
+ ROW 10496 49437 {"7513": 4, "7514": 17328, "7527": "Ability cooldown timer", "7528": "Display a cooldown timer over abilities on the actionbar that shows how long until it can be used again."}
+ ROW 10497 41504 {"7524": 1, "7527": "Allow ability queueing", "7528": "Trying to trigger an ability on cooldown will set it to activate once ready.", "7531": 0}
+ ROW 10498 4107 {"7527": "Automatically trigger regenerate", "7528": "Automatically trigger regenerate when leaving combat.", "7531": 0}
+ ROW 10499 41509 {"7527": "Manual spell casting", "7528": "Require selecting a target when using spells."}
+ ROW 10500 41510 {"7524": 1, "7527": "Allow incoming share offers", "7528": "Receive requests from other players to share their action bar setups.", "7531": 0}
+ ROW 10501 38945 {"7524": 1, "7527": "Confirm before action bar auto-setup", "7528": "If your action bar isn't empty, you will be asked to confirm before it is automatically setup with suggested abilities. You can find the auto-setup option at the cog icon on the action bar."}
+ ROW 10502 32500 {"5390": "Display Additional Action Bars", "7513": 11}
+ ROW 10503 41497 {"7513": 4, "7514": 10322, "7527": "Additional action bar 1", "7529": 1}
+ ROW 10504 41498 {"7513": 4, "7514": 10322, "7527": "Additional action bar 2", "7529": 1, "7534": 1}
+ ROW 10505 41499 {"7513": 4, "7514": 10322, "7527": "Additional action bar 3", "7529": 1}
+ ROW 10506 41500 {"7513": 4, "7514": 10322, "7527": "Additional action bar 4", "7529": 1}
+ ROW 10507 41501 {"7513": 4, "7514": 10322, "7527": "Action buttons", "7528": "Abilities within this action bar will be displayed in the interactive slots in the mobile interface.", "7529": 2}
+ ROW 10508 41502 {"7513": 4, "7514": 10322, "7527": "Revolution action bar", "7528": "Abilities within this action bar will be used automatically when in combat.", "7529": 2}
+ ROW 10509 32501 {"5390": "Change Action Bar Preset Names", "7513": 11}
+ ROW 10510 44067 {"7513": 4, "7514": 15485, "7527": "Action bar preset 1 name"}
+ ROW 10511 44069 {"7513": 4, "7514": 15485, "7527": "Action bar preset 2 name"}
+ ROW 10512 44086 {"7513": 4, "7514": 15485, "7527": "Action bar preset 3 name"}
+ ROW 10513 44247 {"7513": 4, "7514": 15485, "7527": "Action bar preset 4 name"}
+ ROW 10514 44987 {"7513": 4, "7514": 15485, "7527": "Action bar preset 5 name"}
+ ROW 10515 44988 {"7513": 4, "7514": 15485, "7527": "Action bar preset 6 name"}
+ ROW 10516 44989 {"7513": 4, "7514": 15485, "7527": "Action bar preset 7 name"}
+ ROW 10517 44990 {"7513": 4, "7514": 15485, "7527": "Action bar preset 8 name"}
+ ROW 10518 44991 {"7513": 4, "7514": 15485, "7527": "Action bar preset 9 name"}
+ ROW 10519 44992 {"7513": 4, "7514": 15485, "7527": "Action bar preset 10 name"}
+ ROW 10520 44993 {"7513": 4, "7514": 15485, "7527": "Action bar preset 11 name"}
+ ROW 10521 45066 {"7513": 4, "7514": 15485, "7527": "Action bar preset 12 name"}
+ ROW 10522 45089 {"7513": 4, "7514": 15485, "7527": "Action bar preset 13 name"}
+ ROW 10523 45090 {"7513": 4, "7514": 15485, "7527": "Action bar preset 14 name"}
+ ROW 10524 45091 {"7513": 4, "7514": 15485, "7527": "Action bar preset 15 name"}
+ ROW 10525 48008 {"7513": 4, "7514": 15485, "7527": "Action bar preset 16 name"}
+ ROW 10526 48009 {"7513": 4, "7514": 15485, "7527": "Action bar preset 17 name"}
+ ROW 10527 48010 {"7513": 4, "7514": 15485, "7527": "Action bar preset 18 name"}
+27 2089 ['Action Bar Binding'] ['Action bar binding settings can be used to switch the action bar presets on your main action bar and any additional action bars when changing your weapon.'] None
+ ROW 10752 32502 {"5390": "Action Bar Equipment Binding", "7513": 11}
+ ROW 10753 41511 {"7527": "Switch action bar presets when loading bank presets", "7528": "If you disable this option, the action bar presets on your action bars won't switch when you load bank presets even if action bar binding is enabled."}
+ ROW 10754 41512 {"7524": 1, "7527": "Action bar binding", "7528": "When changing weapons, any specified action bars will switch to action bar presets of your choice.<br><br><col=0xffffff>Weapon style:</col> If you equip a weapon of this style, the selected action bar will be switched to the chosen action bar preset.<br><col=0xffffff>Action bar:</col> This is the action bar on your HUD that will be set up if you equip a weapon of the chosen style. It will be switched to the chosen action bar preset.<br><col=0xffffff>Action bar preset:</col> This is the action bar preset you want to switch the selected action bar to if you equip a weapon of the chosen style."}
+ ROW 10755 32503 {"5390": "Action Bar Binding Setup 1", "7513": 11}
+ ROW 10756 41513 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10757 42729 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10758 42785 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10759 32504 {"5390": "Action Bar Binding Setup 2", "7513": 11}
+ ROW 10760 41514 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10761 42730 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10762 42786 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10763 32505 {"5390": "Action Bar Binding Setup 3", "7513": 11}
+ ROW 10764 41515 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10765 42774 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10766 42787 {"7513": 4, "7514": 15425, "7527": "Actionbar preset"}
+ ROW 10767 32506 {"5390": "Action Bar Binding Setup 4", "7513": 11}
+ ROW 10768 41516 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10769 42775 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10770 42788 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10771 32507 {"5390": "Action Bar Binding Setup 5", "7513": 11}
+ ROW 10772 41517 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10773 42776 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10774 42789 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10775 32508 {"5390": "Action Bar Binding Setup 6", "7513": 11}
+ ROW 10776 41518 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10777 42777 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10778 42790 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10779 32509 {"5390": "Action Bar Binding Setup 7", "7513": 11}
+ ROW 10780 41519 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10781 42778 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10782 42791 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10783 32510 {"5390": "Action Bar Binding Setup 8", "7513": 11}
+ ROW 10784 41520 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10785 42779 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10786 42792 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10787 32511 {"5390": "Action Bar Binding Setup 9", "7513": 11}
+ ROW 10788 41521 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10789 42780 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10790 42793 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10791 32512 {"5390": "Action Bar Binding Setup 10", "7513": 11}
+ ROW 10792 41522 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10793 42781 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10794 42794 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10795 32513 {"5390": "Action Bar Binding Setup 11", "7513": 11}
+ ROW 10796 42725 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10797 42782 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10798 42795 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10799 32735 {"5390": "Action Bar Binding Setup 12", "7513": 11}
+ ROW 10800 42726 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10801 42783 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10802 42796 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10803 32983 {"5390": "Action Bar Binding Setup 13", "7513": 11}
+ ROW 10804 42728 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10805 42784 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10806 42797 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10807 32984 {"5390": "Action Bar Binding Setup 14", "7513": 11}
+ ROW 10808 38946 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10809 39403 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10810 39405 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10811 32985 {"5390": "Action Bar Binding Setup 15", "7513": 11}
+ ROW 10812 39247 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10813 39404 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10814 39406 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10815 48023 {"5390": "Action Bar Binding Setup 16", "7513": 11}
+ ROW 10816 47994 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10817 47997 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10818 48000 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10819 48024 {"5390": "Action Bar Binding Setup 17", "7513": 11}
+ ROW 10820 47995 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10821 47998 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10822 48001 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+ ROW 10823 48025 {"5390": "Action Bar Binding Setup 18", "7513": 11}
+ ROW 10824 47996 {"7513": 4, "7514": 13443, "7527": "Weapon style"}
+ ROW 10825 47999 {"7513": 4, "7514": 15423, "7527": "Action bar", "8051": 15424}
+ ROW 10826 48002 {"7513": 4, "7514": 15425, "7527": "Action bar preset"}
+28 1308 ['Targeting'] ['Change how you interact with the combat system.'] None
+ ROW 11008 41596 {"7524": 1, "7527": "Target information", "7528": "Display target information when hovering over a target.", "7533": 0}
+ ROW 11009 41597 {"7524": 1, "7527": "Target reticules", "7528": "Display an active target marker on the floor when attacking a target.", "7531": 0}
+ ROW 11010 6880 {"7524": 1, "7527": "Target scenery with targeted movement abilities", "7528": "Whether targeted movement abilities such as Dive should target scenery."}
+ ROW 11011 32988 {"5390": "Target Cycling Keybinds", "7513": 11, "7529": 1}
+ ROW 11012 41774 {"7513": 10, "7518": "Go to Keybind", "7527": "Cycle target - Forwards keybind", "7528": "", "7529": 1}
+ ROW 11013 41775 {"7513": 10, "7518": "Go to Keybind", "7527": "Cycle target - Backwards keybind", "7528": "", "7529": 1}
+ ROW 11014 41776 {"7513": 10, "7518": "Go to Keybind", "7527": "Direct targeting keybind", "7528": "", "7529": 1}
+ ROW 11015 32989 {"5390": "Target Cycling Settings", "7513": 11}
+ ROW 11016 41778 {"7513": 6, "7519": 2, "7520": 9, "7527": "Maximum target distance", "7528": "Maximum distance from the player that a target can be cycled to."}
+ ROW 11017 6818 {"7527": "Set maximum target distance to weapon distance", "7528": "Uses the distance of the current weapon as the maximum target distance."}
+ ROW 11018 41779 {"7513": 4, "7514": 14112, "7527": "PvP area target selection", "7528": "Types of targets that can be cycled to."}
+29 1309 ['Combat XP'] ['These settings control the experience gained in combat. At least one skill must be selected in each of Melee, Ranged, and Magic categories.<br><br>Each setting splits the experience gained equally between the selected skills and Constitution.'] None
+ ROW 11264 32990 {"5390": "Melee", "7513": 11}
+ ROW 11265 41605 {"7527": "Attack XP", "7528": ""}
+ ROW 11266 41606 {"7527": "Strength XP", "7528": ""}
+ ROW 11267 41607 {"7527": "Defence XP", "7528": ""}
+ ROW 11268 32991 {"5390": "Ranged", "7513": 11}
+ ROW 11269 41608 {"7527": "Ranged XP", "7528": ""}
+ ROW 11270 41609 {"7527": "Defence XP", "7528": ""}
+ ROW 11271 32992 {"5390": "Magic", "7513": 11}
+ ROW 11272 41610 {"7527": "Magic XP", "7528": ""}
+ ROW 11273 41611 {"7527": "Defence XP", "7528": ""}
+ ROW 11274 48027 {"5390": "Necromancy", "7513": 11}
+ ROW 11275 48003 {"7527": "Necromancy XP", "7528": ""}
+ ROW 11276 48004 {"7527": "Defence XP", "7528": ""}
+ ROW 11277 32993 {"5390": "Block Combat XP from Specific Activities", "7513": 11}
+ ROW 11278 41612 {"7527": "Block PvP XP", "7528": "XP will no longer be granted from Player vs Player combat."}
+30 14711 ['XP'] None None
+ ROW 11520 41613 {"7524": 1, "7527": "Gain XP from lamp warning", "7528": "Display a confirmation dialogue when redeeming an XP lamp."}
+31 3526 ['Virtual Levelling'] ['These settings control what happens when your skills have more XP than the maximum level.'] None
+ ROW 11776 41752 {"7527": "Toggle virtual levelling", "7528": "XP beyond the maximum level in a skill will display as higher levels. This has no impact on gameplay."}
+ ROW 11777 41753 {"7527": "Toggle golden trim around max level stats", "7528": "Display a golden trim for skills at their maximum level in the skills interface."}
+ ROW 11778 41754 {"7513": 8, "7514": 10398, "7519": 0, "7520": 8, "7527": "Virtual level cap icon", "7528": "Display this icon on skills at the virtual level cap."}
+ ROW 11779 41755 {"7513": 8, "7514": 10399, "7519": 0, "7520": 8, "7527": "XP cap icon", "7528": "Icon to display on skills where you have reached the XP cap."}
+32 3508 ['Archaeology'] [''] None
+ ROW 12032 11766 {"7524": 1, "7527": "Sprite focus hitsplat", "7528": "Display hitsplat when acquiring 100% sprite focus."}
+ ROW 12033 11769 {"7524": 1, "7527": "Imcando mattock fragments", "7528": "Continue to discover Imcando mattock fragments after forging an Imcando mattock."}
+ ROW 12034 11767 {"7524": 1, "7527": "Museum donation warning", "7528": "Display a confirmation dialogue when attempting to donate all artefacts to the museum."}
+ ROW 12035 11768 {"7524": 1, "7527": "Kharid-et pylon warning", "7528": "Display a confirmation dialogue when using batteries if the Kharid-et pylons are already charged."}
+33 1514 ['Mining'] [''] None
+ ROW 12288 42836 {"7527": "Show stamina bar when mining", "7528": "Display an indicator of your current stamina when mining. (Stamina unlocks at 15 Mining.)"}
+ ROW 12289 4124 {"7524": 1, "7527": "Mining hitsplats", "7528": "Display the critical and multiplier hitsplats when mining."}
+ ROW 12290 1908 {"7524": 1, "7527": "Receive sedimentary geodes when mining"}
+ ROW 12291 2540 {"7524": 1, "7527": "Receiving igneous geodes when mining", "7528": "Note: if turned off this will also stop giving metamorphic geodes."}
+ ROW 12292 2813 {"7524": 1, "7527": "Receive metamorphic geodes when mining"}
+34 1311 ['Construction'] [''] None
+ ROW 12544 53239 {"7527": "Lock house", "7528": "Prevent visitors from entering your house."}
+ ROW 12545 41743 {"7513": 4, "7514": 14572, "7527": "Teleport arrival location", "7528": "Select where the Player-owned house teleport spell will take you."}
+ ROW 12546 53236 {"7527": "Hide furniture storage", "7528": "Hide the storage interface when moving placed furniture or selecting furniture from storage."}
+ ROW 12547 53237 {"7524": 1, "7527": "Continuous placement", "7528": "Keep furniture selected after placing if more are stored in furniture storage."}
+ ROW 12548 53238 {"7527": "Expand furniture storage", "7528": "Always expand the furniture storage when entering build mode."}
+ ROW 12549 32995 {"5390": "Aquarium Settings", "7513": 11}
+ ROW 12550 41542 {"7527": "Gaining Prawn Balls", "7528": "Gain Prawn Balls while fishing (Level 63 Construction required)."}
+ ROW 12551 41543 {"7513": 4, "7514": 14573, "7527": "Featherless Fly Fishing", "7528": "Choose the type of fish your prawn perk will grant you.<br>You must first unlock this perk from the Aquarium."}
+ ROW 12552 41544 {"7527": "Catching Great White Sharks", "7528": "You will be able to catch Great White Sharks.<br>You must first unlock this perk from the Aquarium."}
+35 1312 ['Slayer'] [''] None
+ ROW 12800 41734 {"7513": 5, "7514": 10750, "7527": "Slayer counter", "7528": "Show the number of creature kills required for Slayer Tasks.", "7529": 1}
+ ROW 12801 33224 {"5390": "Reaper Assignments", "7513": 11}
+ ROW 12802 41746 {"7524": 1, "7527": "Enable group assignments", "7528": "Include bosses that require more than one adventurer (Nex, Kalphite King, Vorago and Barrows: Rise of the Six) as possible assignments.<br><br>If eligible for at least one of these bosses, gain a 25% boost to reaper points on completion of any assignment.<br><br>This setting cannot be changed while a Soul Reaper assignment is active."}
+ ROW 12803 34086 {"7524": 1, "7527": "Enable skilling assignments", "7528": "Include skilling bosses (Croesus) as possible assignments.<br><br>This setting cannot be changed while a reaper assignment is active."}
+ ROW 12804 41747 {"7527": "Enable larger tasks", "7528": "Receive twice the normal number of souls assigned per task.<br><br>Gain a 25% boost to reaper points on completion of any assignment.<br><br>This setting cannot be changed while a reaper assignment is active."}
+36 12942 ['Fishing'] None None
+ ROW 13056 1450 {"7524": 1, "7527": "Bare-handed fishing", "7528": "Fish bare-handed and gain strength XP when not carrying a harpoon."}
+37 1313 ['Chat Customisation'] [''] None
+ ROW 13312 41584 {"7524": 1, "7527": "Enter quick chat", "7528": "When the enter message box is selected and is empty, use [Enter] as a shortcut to access quick chat.", "7529": 1}
+ ROW 13313 41585 {"7527": "Local timestamps in chat box", "7528": "Show your local time next to chat messages.<br>This may be different to the clock interface, which shows the UTC time."}
+ ROW 13314 41587 {"7513": 5, "7514": 14571, "7527": "Prefix for clan and friends chat", "7528": "Each option is displayed in the following formats:<br><col=ffffff>Full:</col>[MyClanName] MyName: MyMessage<br><col=ffffff>Short:</col>[CC] MyName: MyMessage <br><col=ffffff>Off:</col>MyName: MyMessage"}
+ ROW 13315 41733 {"7527": "Split private chat", "7528": "Fully customise the interfaces and overlays to your own preferences.", "7529": 1}
+ ROW 13316 40648 {"7513": 4, "7514": 1443, "7527": "Chat Box text size", "7528": "Choose the size of the chatbox text.", "7529": 1}
+ ROW 13317 5583 {"7513": 3, "7524": 1, "7527": "Wiki button visibility", "7528": "Show the wiki button in the local chat box.<br>If disabled, you can still search the wiki with the /wiki command.", "7529": 1}
+ ROW 13318 32996 {"5390": "Custom Message Colours", "7513": 11}
+ ROW 13319 41589 {"7513": 9, "7527": "Public"}
+ ROW 13320 41590 {"7513": 9, "7527": "Friends"}
+ ROW 13321 41591 {"7513": 9, "7527": "Private"}
+ ROW 13322 41592 {"7513": 9, "7527": "Clan"}
+ ROW 13323 41593 {"7513": 9, "7527": "Guest clan"}
+ ROW 13324 41594 {"7513": 9, "7527": "Group"}
+ ROW 13325 41595 {"7513": 9, "7527": "Group (team)"}
+ ROW 13326 50639 {"7513": 9, "7527": "Group Ironman", "7529": 5}
+ ROW 13327 40950 {"7513": 9, "7527": "Global Broadcast"}
+ ROW 13328 40951 {"7513": 9, "7527": "World Broadcast"}
+ ROW 13329 40952 {"7513": 9, "7527": "Friend Broadcast"}
+ ROW 13330 32997 {"5390": "Default Colours", "7513": 11}
+ ROW 13331 41588 {"7513": 10, "7518": "Reset to default", "7527": "Default colours", "7528": "Reset all chat colours to their default values."}
+38 3528 ['Sign-in Messages'] ['Change which notifications are displayed when you log in to the game.'] None
+ ROW 13568 41713 {"7527": "Hide player log in/out notification"}
+ ROW 13569 41727 {"7527": "Hide Eastern Lands login messages."}
+ ROW 13570 41726 {"7527": "Hide Player Owned Ports progress login messages."}
+ ROW 13571 28859 {"7527": "Hide Clan login messages."}
+ ROW 13572 44894 {"7527": "Hide Invention Machines progress login messages."}
+39 4676 ['Notification Channels'] ['Choose which notifications appear when the app is closed.<br><br>Toggling will turn phone notifications on / off per game.'] None
+ ROW 13824 33535 {"5390": "Push Notification Settings", "7513": 11}
+ ROW 13825 42813 {"7513": 10, "7518": "Open app settings", "7527": "Customise Push Notifications", "7528": "Opens the native application settings where you can customise your push notification settings."}
+ ROW 13826 33536 {"5390": "Distraction and Diversions", "7513": 11}
+ ROW 13827 45817 {"7513": 3, "7527": "Giant Oyster", "7536": 1}
+ ROW 13828 45819 {"7513": 3, "7527": "Troll Invasion", "7536": 1}
+ ROW 13829 45820 {"7513": 3, "7527": "God Statues", "7536": 1}
+ ROW 13830 45821 {"7513": 3, "7527": "Herby Werby", "7536": 1}
+ ROW 13831 45822 {"7513": 3, "7527": "Tears of Guthix", "7536": 1}
+ ROW 13832 33540 {"5390": "Player Owned Farm", "7513": 11}
+ ROW 13833 45815 {"7513": 3, "7527": "Trapper's return", "7536": 1}
+ ROW 13834 33541 {"5390": "Player Owned Ports", "7513": 11}
+ ROW 13835 45811 {"7513": 3, "7527": "Ship 1", "7536": 1}
+ ROW 13836 45812 {"7513": 3, "7527": "Ship 2", "7536": 1}
+ ROW 13837 45813 {"7513": 3, "7527": "Ship 3", "7536": 1}
+ ROW 13838 45814 {"7513": 3, "7527": "Ship 4", "7536": 1}
+ ROW 13839 33538 {"5390": "Archaeology", "7513": 11}
+ ROW 13840 45816 {"7513": 3, "7527": "Research Complete", "7536": 1}
+40 4677 ['Content Updates'] ['Choose which notifications appear while playing.'] None
+ ROW 14080 32999 {"5390": "Updates and Reminders", "7513": 11}
+ ROW 14081 41730 {"7524": 1, "7527": "Player Owned Ports ship updates", "7528": "Receive chat notifications for Player Owned Port ships updates."}
+ ROW 14082 44895 {"7524": 1, "7527": "Invention Machine updates", "7528": "Receive chat notifications for Invention machines progress."}
+ ROW 14083 31278 {"7524": 1, "7527": "Clan Event reminders", "7528": "Receive chat notifications when Clan Events are about to begin."}
+ ROW 14084 51467 {"7513": 5, "7514": 8091, "7527": "Achievement failure, progress and eligibility messaging", "7528": "<col=ffffff>Default: </col>Receive failure, progress and eligibility messaging for achievements you have yet to complete.<br><col=ffffff>All: </col>Receive failure, progress and eligibility messaging for all achievements, including those you have already completed.<br><col=ffffff>None: </col>Do not receive failure, progress and eligibility messaging for any achievement.", "8966": 16835019}
+ ROW 14085 47280 {"5390": "D&D Notifications", "7513": 11}
+ ROW 14086 41728 {"7527": "Enable 5 minute D&D notification", "7528": "Receive notifications when your favourite distraction and diversions are about to start."}
+ ROW 14087 41722 {"7524": 1, "7527": "Daemonheim Sinkholes", "7528": "Receive a chat notification when a Daemonheim sinkhole is due to appear."}
+ ROW 14088 41719 {"7524": 1, "7527": "Demon Raids", "7528": "Receive a chat notification when a demon flash mob is due to appear."}
+ ROW 14089 46323 {"7524": 1, "7527": "Timed Events", "7528": "Receive a chat notification when a timed event is due to spawn."}
+41 1315 ['Accept Aid'] ['Decide which players can offer to aid or assist you in various ways.'] None
+ ROW 14336 41710 {"7513": 5, "7514": 14570, "7527": "Invitations", "7528": "Controls clan invites, social Slayer, linking Dominion Tower medallions, inviting players to private hunting grounds, receiving a treasure chest key, and receiving clan meeting invitations."}
+ ROW 14337 41709 {"7513": 5, "7514": 14570, "7527": "Assistance requests", "7528": "Assist lower-level players by allowing them to access level-locked skill training methods that someone has unlocked. Gain XP for their actions while assisting."}
+ ROW 14338 33000 {"5390": "Spells and Teleport Assists", "7513": 11}
+ ROW 14339 41706 {"7513": 5, "7514": 14570, "7527": "Tele-other", "7528": "Controls group teleport and tele-other spells."}
+ ROW 14340 41707 {"7513": 5, "7514": 14570, "7527": "Lunar spells", "7528": "Controls non-teleport group effects from the Lunar spellbook."}
+ ROW 14341 41708 {"7513": 5, "7514": 14570, "7527": "Seren spells", "7528": "Controls group effects from the Seren spellbook."}
+ ROW 14342 33001 {"5390": "Other Assists", "7513": 11}
+ ROW 14343 41711 {"7513": 5, "7514": 14570, "7527": "Beneficial boosts", "7528": "Controls Clan Battlefield healing potions, butterfly effects, and social Slayer potion sharing options."}
+ ROW 14344 41712 {"7513": 5, "7514": 14570, "7527": "Miscellaneous", "7528": "Controls the capoeira dance, receiving a Lily of the valley, opening a glowing cracker, receiving items in Stealing Creation, and receiving frisbees."}
+42 1316 ['RuneMetrics Event Log'] ['Choose which events are displayed in your Event Log. Entries can be seen on the website.'] None
+ ROW 14592 41539 {"7524": 1, "7527": "Total XP milestones"}
+ ROW 14593 41533 {"7524": 1, "7527": "Level-ups"}
+ ROW 14594 41535 {"7524": 1, "7527": "Level-up milestones"}
+ ROW 14595 41537 {"7524": 1, "7527": "Total level milestones"}
+ ROW 14596 33002 {"5390": "Combat and Loot", "7513": 11}
+ ROW 14597 41541 {"7524": 1, "7527": "Item drops"}
+ ROW 14598 41524 {"7524": 1, "7527": "NPC kills"}
+ ROW 14599 41532 {"7524": 1, "7527": "Found items"}
+ ROW 14600 33003 {"5390": "Quests and Events", "7513": 11}
+ ROW 14601 41523 {"7524": 1, "7527": "Quests complete"}
+ ROW 14602 41525 {"7524": 1, "7527": "Quest point milestones"}
+ ROW 14603 41526 {"7524": 1, "7527": "Holiday events"}
+ ROW 14604 33168 {"5390": "Distraction and Diversions", "7513": 11}
+ ROW 14605 41527 {"7524": 1, "7527": "Champion's challenges"}
+ ROW 14606 41529 {"7524": 1, "7527": "Court cases"}
+ ROW 14607 41530 {"7524": 1, "7527": "Treasure trails"}
+ ROW 14608 33169 {"5390": "Dungeoneering", "7513": 11}
+ ROW 14609 41534 {"7524": 1, "7527": "Dungeoneering: deepest floor"}
+ ROW 14610 41536 {"7524": 1, "7527": "Dungeoneering: boss kills"}
+ ROW 14611 41538 {"7524": 1, "7527": "Dungeoneering: spent tokens"}
+ ROW 14612 41540 {"7524": 1, "7527": "Dungeoneering: found journals"}
+ ROW 14613 33170 {"5390": "Other Events", "7513": 11}
+ ROW 14614 41531 {"7524": 1, "7527": "Music milestones"}
+ ROW 14615 41528 {"7524": 1, "7527": "Miscellaneous"}
+43 1515 ['Friends'] ['Modify settings involving interactions with your friends here.'] None
+ ROW 14848 32998 {"5390": "Friend Trail", "7513": 11}
+ ROW 14849 4290 {"7513": 3, "7518": "Reset to default", "7527": "Friend Trail", "7528": "Prevent players who have you added to their friends list being able to plot a trail to your current location."}
+44 1317 ['Loot System'] ['Change how you pick up items from the floor.'] None
+ ROW 15104 41545 {"7527": "Multiple items open loot inventory", "7528": "The loot interface will open when picking items from the floor, such as monster drops, as long as there is more than one item that can be picked up.<br><br>Other loot settings can not be changed if this is disabled."}
+ ROW 15105 44944 {"7527": "Single items open loot inventory", "7528": "Use the loot interface even if there's only a single item to be picked up."}
+ ROW 15106 41546 {"7527": "Use area loot", "7528": "The loot radius will increase from the tile an item is on to seven tiles around the player."}
+ ROW 15107 33218 {"5390": "Loot Claiming Priorities", "7513": 11}
+ ROW 15108 41548 {"7527": "Decide by monetary value"}
+ ROW 15109 41549 {"7513": 4, "7514": 374, "7527": "Monetary value"}
+ ROW 15110 33219 {"5390": "Combat Drops", "7513": 11}
+ ROW 15111 41550 {"7527": "Armour and weapons"}
+ ROW 15112 41551 {"7527": "Ammunition"}
+ ROW 15113 41552 {"7527": "Combat consumables"}
+ ROW 15114 41554 {"7527": "Runes"}
+ ROW 15115 41555 {"7527": "Prayer items"}
+ ROW 15116 33220 {"5390": "Skilling Drops", "7513": 11}
+ ROW 15117 41553 {"7527": "Construction materials"}
+ ROW 15118 41559 {"7527": "Crafting materials"}
+ ROW 15119 41557 {"7527": "Farming items"}
+ ROW 15120 41558 {"7527": "Herblore items"}
+ ROW 15121 41556 {"7527": "Mining and Smithing items"}
+45 1318 ['Loot Beams'] ['Change how rare and high value drops are highlighted.'] None
+ ROW 15360 41696 {"7513": 1002, "7527": "Show loot beams", "7528": "Show Loot beams when the item dropped is above this value.<br>The value set can be in the range of 1,000 to 1,000,000."}
+ ROW 15361 33221 {"5390": "Custom loot beam Animations", "7513": 11}
+ ROW 15362 44290 {"7513": 2, "7518": "Any enabled loot beams will be rotated through in a set order."}
+ ROW 15363 41698 {"7527": "Default"}
+ ROW 15364 41699 {"7527": "Christmas"}
+ ROW 15365 41700 {"7527": "Water"}
+ ROW 15366 41701 {"7527": "Loved Up"}
+ ROW 15367 41702 {"7527": "Rainbow"}
+ ROW 15368 41703 {"7527": "Beach"}
+ ROW 15369 41704 {"7527": "Grave"}
+ ROW 15370 6805 {"7527": "Parcel"}
+ ROW 15371 49585 {"7527": "Floral"}
+ ROW 15372 19434 {"7527": "Snowman"}
+ ROW 15373 41547 {"7527": "Frozen"}
+ ROW 15374 52278 {"7527": "Warped"}
+ ROW 15375 382 {"7527": "Occult"}
+ ROW 15376 52564 {"7527": "Mariner"}
+ ROW 15377 52565 {"7527": "Corsair"}
+ ROW 15378 41697 {"7513": 10, "7518": "Turn Off", "7527": "Toggle all loot beams off"}
+ ROW 15379 33222 {"5390": "Show Activity-specific loot beam", "7513": 11}
+ ROW 15380 41705 {"7527": "Show beams for keys in Dungeoneering", "7528": "Highlights door keys on the floor in Daemonheim."}
+ ROW 15381 41761 {"7524": 1, "7527": "Receive loot beams for easy clue scrolls"}
+ ROW 15382 41762 {"7524": 1, "7527": "Receive loot beams for medium clue scrolls"}
+ ROW 15383 41763 {"7524": 1, "7527": "Receive loot beams for hard clue scrolls"}
+ ROW 15384 41764 {"7524": 1, "7527": "Receive loot beams for elite clue scrolls"}
+ ROW 15385 41765 {"7524": 1, "7527": "Receive loot beams for master clue scrolls"}
+46 1319 ['Clue Scrolls'] [''] None
+ ROW 15616 41756 {"7524": 1, "7527": "Receive easy clue scrolls"}
+ ROW 15617 41757 {"7524": 1, "7527": "Receive medium clue scrolls"}
+ ROW 15618 41758 {"7524": 1, "7527": "Receive hard clue scrolls"}
+ ROW 15619 41759 {"7524": 1, "7527": "Receive elite clue scrolls"}
+ ROW 15620 41760 {"7524": 1, "7527": "Receive master clue scrolls"}
+ ROW 15621 33223 {"5390": "Loot beam Options for Clue Scrolls", "7513": 11}
+ ROW 15622 41761 {"7524": 1, "7527": "Receive loot beams for easy clue scrolls"}
+ ROW 15623 41762 {"7524": 1, "7527": "Receive loot beams for medium clue scrolls"}
+ ROW 15624 41763 {"7524": 1, "7527": "Receive loot beams for hard clue scrolls"}
+ ROW 15625 41764 {"7524": 1, "7527": "Receive loot beams for elite clue scrolls"}
+ ROW 15626 41765 {"7524": 1, "7527": "Receive loot beams for master clue scrolls"}
+47 1320 ['Legacy Options'] ['Change to different interface and combat modes, for those who prefer how things used to be.'] None
+ ROW 15872 6371 {"7527": "Classic Combat Mode", "7528": "Simplified combat, removing abilities and closer to Old School combat.", "7537": 1}
+ ROW 15873 52678 {"7513": 4, "7514": 9822, "7517": 1, "7527": "Game Interface Layout", "7528": "Set the type of interface layout and behaviour.<br><br><col=0xffffff>Modern :</col> Fully customisable layout where all interface components can be moved and resized.<br><col=0xffffff>Classic :</col> A more traditional layout where interface components have a fixed position and the game window is easily resizeable.", "7529": 1}
+ ROW 15874 661 {"7513": 4, "7514": 9823, "7517": 1, "7527": "Map Icons", "7528": "Set the style of the icons on the minimap and worldmap. Modern map icons were updated in 2014."}
+48 5635 ['Account Settings'] ['Change any settings relating to your account.'] None
+ ROW 16128 24421 {"7513": 10, "7518": "Delete Account", "7527": "Delete your RuneScape account", "7528": "Deletion is permanent and will result in the loss of your items and progression.<br><col=0xffffff>Tapping this will take you to the RuneScape website.</col>", "7529": 4, "7535": 1}
+49 3510 ['Grace of the Elves'] None None
+ ROW 16384 41471 {"7513": 4, "7514": 448, "7527": "Consume a porter when overcharging", "7528": "Sets the behaviour for when consuming porters and one porter will not grant all of its charges."}
+ ROW 16385 11594 {"7524": 1, "7527": "Portal attunement warning", "7528": "Display a confirmation dialogue when attuning a max guild skill portal."}
+50 3640 ['Herblore'] [''] None
+ ROW 16640 44696 {"7524": 1, "7527": "Decant flask warning", "7528": "Display a confirmation dialogue before decanting or converting flasks."}
+51 6886 ['Hunter'] [''] None
+ ROW 16896 52850 {"7527": "Discard birdhouse meat", "7528": "Discard meat looted from birdhouses."}
+52 17130 ['Broadcasts - Global'] ['Choose which global broadcasts appear from other players while playing.'] None
+ ROW 17152 52272 {"7524": 1, "7527": "Drops - Hero Items", "7528": "E.g. Orlando Smith's hat, Hazelmere's signet ring, Tavia's fishing rod."}
+ ROW 17153 52273 {"7524": 1, "7527": "Milestones - Level", "7528": "E.g. 'All skills' milestones (Level 99, 120, and 200 million XP)."}
+ ROW 17154 52274 {"7524": 1, "7527": "Milestones - XP", "7528": "E.g. 200 million XP milestones."}
+ ROW 17155 52275 {"7524": 1, "7527": "Milestones - Capes", "7528": "E.g. Completionist cape, Master quest cape."}
+ ROW 17156 52276 {"7524": 1, "7527": "Feats", "7528": "E.g.  Collection log completion."}
+ ROW 17157 52277 {"7524": 1, "7527": "Special", "7528": "E.g. Combat mastery milestones, Collection titles (Final boss, Master of All)."}
+53 3641 ['Broadcasts - World'] ['Choose which world broadcasts appear from other players while playing.'] None
+ ROW 17408 44673 {"7524": 1, "7527": "Drops", "7528": "E.g. boss drops, boss pets, skilling pets."}
+ ROW 17409 44674 {"7524": 1, "7527": "Drops - Treasure Trail", "7528": "E.g. second age armour, third age armour, Orlando Smith's hat."}
+ ROW 17410 44675 {"7524": 1, "7527": "Milestones - Level", "7528": "E.g. 99 in a skill, 138 combat."}
+ ROW 17411 44676 {"7524": 1, "7527": "Milestones - XP", "7528": "E.g. 1 billion XP, virtual 120 XP."}
+ ROW 17412 44677 {"7524": 1, "7527": "Milestones - Capes", "7528": "E.g. quest cape."}
+ ROW 17413 44678 {"7524": 1, "7527": "Feats", "7528": "E.g. drop log completion, silver 'Warden' title, golden 'Warden' title."}
+ ROW 17414 44679 {"7524": 1, "7527": "Special", "7528": "E.g. 'Jack of Blades' title, 'Jack of Trades' title, 'Salty' title, 'Sandy' title, Vinny pet, Effy pet, chromatic partyhat."}
+54 3642 ['Broadcasts - Friends'] ['Choose which friend broadcasts appear from other players while playing.'] None
+ ROW 17664 44680 {"7524": 1, "7527": "Drops", "7528": "E.g. boss drops, boss pets, skilling pets."}
+ ROW 17665 44681 {"7524": 1, "7527": "Drops - Treasure Trail", "7528": "E.g. second age armour, third age armour, Orlando Smith's hat."}
+ ROW 17666 44682 {"7524": 1, "7527": "Milestones - Level", "7528": "E.g. 99 in a skill, 138 combat, all skills above a certain threshold."}
+ ROW 17667 44683 {"7524": 1, "7527": "Milestones - XP", "7528": "E.g. 1 billion XP, virtual 120 XP."}
+ ROW 17668 44684 {"7524": 1, "7527": "Milestones - Capes", "7528": "E.g. quest cape."}
+ ROW 17669 44686 {"7524": 1, "7527": "Feats", "7528": "E.g. drop log completion, silver 'Warden' title, golden 'Warden' title."}
+ ROW 17670 44687 {"7524": 1, "7527": "Special", "7528": "E.g. various titles, various pets, chromatic partyhat, Anachronia base camp completion, all Livid Farm spells unlocked, Archaeology qualifications, site mysteries and masteries."}
+ ROW 17671 44685 {"7524": 1, "7527": "Achievement Diaries", "7528": "E.g. Lumbridge, Varrock, Daemonheim."}
+55 3643 ['Broadcasts - Clan'] ['Choose which clan broadcasts appear from other players while playing.'] None
+ ROW 17920 44688 {"7524": 1, "7527": "Drops", "7528": "E.g. boss drops, boss pets, skilling pets."}
+ ROW 17921 44689 {"7524": 1, "7527": "Drops - Treasure Trail", "7528": "E.g. second age armour, third age armour, Orlando Smith's hat."}
+ ROW 17922 44690 {"7524": 1, "7527": "Milestones - Level", "7528": "E.g. 99 in a skill, 138 combat, all skills above a certain threshold."}
+ ROW 17923 44691 {"7524": 1, "7527": "Milestones - XP", "7528": "E.g. 1 billion XP, virtual 120 XP."}
+ ROW 17924 44692 {"7524": 1, "7527": "Milestones - Capes", "7528": "E.g. quest cape."}
+ ROW 17925 44694 {"7524": 1, "7527": "Feats", "7528": "E.g. drop log completion, silver 'Warden' title, golden 'Warden' title."}
+ ROW 17926 44695 {"7524": 1, "7527": "Special", "7528": "E.g. various titles, various pets, chromatic partyhat, Anachronia base camp completion, all Livid Farm spells unlocked, Archaeology qualifications, site mysteries and masteries."}
+ ROW 17927 44693 {"7524": 1, "7527": "Achievement Diaries", "7528": "E.g. Lumbridge, Varrock, Daemonheim."}
+56 14489 ['Broadcasts - Group Ironman'] ['Choose which broadcasts appear in your Group Ironman Chat from other group members while playing.'] None
+ ROW 18176 50640 {"7524": 1, "7527": "Drops", "7528": "E.g. boss drops, boss pets, skilling pets.", "7529": 5, "8966": 16833816}
+ ROW 18177 50641 {"7524": 1, "7527": "Drops - Treasure Trail", "7528": "E.g. second age armour, third age armour, Orlando Smith's hat.", "7529": 5, "8966": 16833817}
+ ROW 18178 50642 {"7524": 1, "7527": "Milestones - Level", "7528": "E.g. 99 in a skill, 138 combat, all skills above a certain threshold.", "7529": 5, "8966": 16833818}
+ ROW 18179 50643 {"7524": 1, "7527": "Milestones - XP", "7528": "E.g. 1 billion XP, virtual 120 XP.", "7529": 5, "8966": 16833819}
+ ROW 18180 50644 {"7524": 1, "7527": "Milestones - Capes", "7528": "E.g. quest cape.", "7529": 5, "8966": 16833820}
+ ROW 18181 50646 {"7524": 1, "7527": "Feats", "7528": "E.g. drop log completion, silver 'Warden' title, golden 'Warden' title.", "7529": 5, "8966": 16833822}
+ ROW 18182 50647 {"7524": 1, "7527": "Special", "7528": "E.g. various titles, various pets, chromatic partyhat, Anachronia base camp completion, all Livid Farm spells unlocked, Archaeology qualifications, site mysteries and masteries.", "7529": 5, "8966": 16833823}
+ ROW 18183 50645 {"7524": 1, "7527": "Achievement Diaries", "7528": "E.g. Lumbridge, Varrock, Daemonheim.", "7529": 5, "8966": 16833821}
+ ROW 18184 50648 {"7524": 1, "7527": "Quest completion", "7529": 5, "8966": 16833824}
+ ROW 18185 50649 {"7524": 1, "7527": "Personal best boss kill time", "7529": 5, "8966": 16833825}
+ ROW 18186 50650 {"7524": 1, "7527": "Level up - Any", "7528": "Broadcast every level up.", "7529": 5, "8966": 16833826}
+ ROW 18187 49184 {"7524": 1, "7527": "Milestones - Total level", "7528": "Broadcast when a player reaches a total level milestone.", "7529": 5, "8966": 16834290}
+ ROW 18188 49182 {"7524": 1, "7527": "Collection log drop - Any", "7528": "Broadcast collection log drops.", "7529": 5, "8966": 16831257}
+ ROW 18189 49183 {"7524": 1, "7527": "Group member death", "7528": "Broadcast when a player in the group dies.", "7529": 5, "8966": 16834289}
+57 3686 ['Steam'] None None
+ ROW 18432 44852 {"6800": 33, "7527": "Show active world", "7528": "Allow players on your Steam friends list to see which world you're playing on.", "7529": 3, "7536": 1}
+58 411 ['Farming'] [''] None
+ ROW 18688 33531 {"5390": "Player Owned Farm", "7513": 11}
+ ROW 18689 7096 {"7524": 1, "7527": "Gather produce warning", "7528": "Display a confirmation dialogue before gathering produce from an animal with less than 100% health or happiness."}
+59 3930 ['Divination'] None None
+ ROW 18944 29225 {"7524": 1, "7527": "Chronicle empower warning", "7528": "Display a confirmation dialogue when attempting to empower an energy rift."}
+ ROW 18945 29226 {"7524": 1, "7527": "Energy rift warning", "7528": "Display a confirmation dialogue when attempting to offer chronicles anywhere that is not an energy rift."}
+60 4169 ['Summoning'] [''] None
+ ROW 19200 33533 {"5390": "Familiar Combat", "7513": 11}
+ ROW 19201 19409 {"7513": 5, "7514": 1663, "7527": "Familiar combat mode", "7528": "Choose how your familiar reacts to combat. You can still command your familiar to attack a target via the familiar interface.<br><br><col=0xffffff>Attack Same Target:</col> Your aggressive familiar will always attack the same target as you.<br><col=0xffffff>Reactive:</col> Your familiar will only attack in self defence.<br><col=0xffffff>Passive:</col> Your familiar will remain passive during combat."}
+ ROW 19202 33534 {"5390": "Familiar Interaction", "7513": 11}
+ ROW 19203 19410 {"7524": 1, "7527": "Automatically open familiar interface", "7528": "Automatically open the familiar interface when summoning a familiar or legendary pet."}
+ ROW 19204 25699 {"7524": 1, "7527": "Automatically close familiar interface", "7528": "Automatically close the familiar interface when a familiar or legendary pet is dismissed, or when a familiar dies or runs out of time."}
+ ROW 19205 41655 {"7527": "Hide familiar options", "7528": "Hides options for Summoning familiars from the 'Choose Option' menu."}
+ ROW 19206 25700 {"7513": 5, "7514": 10304, "7517": 10, "7527": "Familiar interaction", "7528": "Choose what happens when you select the familiar globe on the action bar with a familiar summoned.<br><br><col=0xffffff>Follower details:</col> Open the familiar interface.<br><col=0xffffff>Special move:</col> Use your familiar special move. Requires appropriate scroll.<br><col=0xffffff>Attack Target:</col> Attack the selected target.<br><col=0xffffff>Call:</col> Call your familiar closer to you.<br><col=0xffffff>Dismiss:</col> Dismiss your familiar.<br><col=0xffffff>Take BoB:</col> Take items stored in your familiar. Requires beast of burden familiar.<br><col=0xffffff>Give BoB:</col> Give your backpack items to your familiar to store. Requires beast of burden familiar.<br><col=0xffffff>Renew:</col> Renew your familiar.<br><col=0xffffff>Interact:</col> Interact with your familiar to talk to them or perform an emote."}
+ ROW 19207 25701 {"7513": 5, "7514": 6386, "7527": "Pet interaction"}
+ ROW 19208 25702 {"7513": 5, "7514": 8460, "7527": "Legendary pet interaction"}
+61 4354 ['Invention'] [''] None
+ ROW 19456 45334 {"7513": 4, "7514": 16404, "7527": "Gizmo perk tooltip mode", "7528": "Choose how perks are displayed on tooltips for augmented items and gizmo shells."}
+62 4355 ['Item Stack Information'] [''] None
+ ROW 19712 4947 {"7524": 1, "7527": "Show stack information", "7528": "When an enemy drops items, show stack information above the loot pile."}
+ ROW 19713 627 {"7513": 4, "7514": 16504, "7527": "Stack value on item drop mode", "7528": "When an enemy drops items, choose how you want the stack value to be displayed."}
+ ROW 19714 45336 {"7527": "Show items in stack", "7528": "When an enemy drops items, each item will be listed individually."}
+63 7575 ['Necromancy'] [''] None
+ ROW 19968 48031 {"5390": "Rituals", "7513": 11}
+ ROW 19969 48012 {"7524": 1, "7527": "Clear ritual component confirmation", "7528": "Display a confirmation dialogue when attempting to clear a ritual component."}
+ ROW 19970 48013 {"7524": 1, "7527": "Repair ritual component confirmation", "7528": "Display a confirmation dialogue when attempting to repair a ritual component."}
+ ROW 19971 48014 {"7524": 1, "7527": "Override ritual component confirmation", "7528": "Display a confirmation dialogue when attempting to override a ritual component."}
+ ROW 19972 48015 {"7524": 1, "7527": "Repair all ritual components confirmation", "7528": "Display a confirmation dialogue when attempting to repair all ritual components via the pedestal."}
+ ROW 19973 48016 {"7524": 1, "7527": "Clear ritual site confirmation", "7528": "Display a confirmation dialogue when attempting to clear a ritual site."}
+ ROW 19974 48017 {"7524": 1, "7527": "Quit ritual warning", "7528": "Display a confirmation dialogue when attempting to quit a ritual."}
+ ROW 19975 26438 {"7524": 1, "7527": "Depleted alteration warning", "7528": "Display a confirmation dialogue when attempting to start a ritual with a recently depleted alteration glyph."}
+ ROW 19976 48019 {"7527": "Repair only highlighted ritual components", "7528": "Repair all only repairs ritual components that are highlighted (this is only applied when a ritual is selected). This includes ritual components that are required for the selected ritual, and alteration glyphs."}
+ ROW 19977 48020 {"7524": 1, "7527": "Repair only ritual components with 0 durability", "7528": "Repair all only repairs ritual components with 0 durability."}
+ ROW 19978 48018 {"7527": "Display component durability", "7528": "Display a headbar above ritual components when they lose durability."}
+ ROW 19979 48022 {"7524": 1, "7527": "Required component highlights", "7528": "Display highlights around ritual components that are required for the selected ritual, and alteration glyphs."}
+ ROW 19980 47643 {"7527": "Ritual output to focus storage", "7528": "Any ritual output that can be used as a focus object is placed into focus storage, rather than the ritual chest."}
+ ROW 19981 47194 {"7527": "Use highest tier communion item", "7528": "Always use the highest tier communion item from focus storage, rather than continuing to use the same item already placed on the pedestal."}
+ ROW 19982 48021 {"7527": "Colourblind mode", "7528": "Display colourblind variants for required ritual component highlights."}
+64 12943 ['Fletching'] [''] None
+ ROW 20224 24250 {"7524": 1, "7527": "Fletching workbench confirmation", "7528": "Display a confirmation dialogue at fletching workbenches to work on your in-progress fletching projects."}
+ ROW 20225 24331 {"7524": 1, "7527": "Fletching martial donation warning", "7528": "Display a confirmation dialogue that starting work on a martial weapon will donate the item to the local militia at the end of the process."}
+65 5989 ['Woodcutting'] [''] None
+ ROW 20480 46312 {"7524": 1, "7527": "Toggle imcando hatchet bird's nests drops", "7528": "Enable imcando hatchet bird's nests to drop from all trees."}
+66 17067 ['Wiki Sync'] None None
+ ROW 20736 52244 {"7527": "Send my progression data to RuneScape Wiki.", "7528": "League task progress will be sent to the RuneScape Wiki. You may then look up your display name on the Wiki to filter suggested tasks using their website alongside the in-game task interfaces.", "8966": 16835582}
+ ROW 20737 52245 {"7513": 10, "7518": "Force Sync", "7527": "Force Synchronisation.", "7528": "This button will re-send all information to the RuneScape Wiki. It may not be used for 30 minutes after using."}
+ ROW 20738 52246 {"7513": 10, "7518": "View Wiki", "7527": "Go To RuneScape Wiki.", "7528": "This will load the Leagues task page."}
+67 17256 ['High Contrast Mode'] ['Calibrate features for High Contrast Mode.'] None
+ ROW 20992 49800 {"7513": 3, "7527": "High Contrast Mode", "7528": "Adjust the game's visuals to better display important features. Adjusts entity highlights and skybox filters.<br>Adjusted settings are saved separately for High Contrast Mode's on and off states."}
+ ROW 20993 49801 {"7513": 4, "7514": 17458, "7527": "Entity Highlight Mode", "7528": "Customise when entities are highlighted while exploring the world.<br><br><col=0xffffff>Limitations:</col><br>Always On mode may negatively affect game performance.<br>Certain NPCs, like those outside your level range, will only highlight in Proximity and Always On mode.", "8051": 17459}
+ ROW 20994 49802 {"7513": 4, "7514": 17460, "7527": "Entity Highlight Type", "7528": "Customise how entities are visibly highlighted in the world."}
+ ROW 20995 49809 {"7513": 6, "7519": 1, "7520": 25, "7527": "Highlight Border Size", "7528": "Set the size of the border around highlighted entities."}
+ ROW 20996 49803 {"7513": 9, "7527": "Personal Highlight Colour", "7528": "Customise the highlight colour of your character. This will affect your silhouette regardless of Entity Highlight Mode."}
+ ROW 20997 49804 {"7513": 9, "7527": "Friendly Players Highlight Colour", "7528": "Customise the highlight colour of other friendly players."}
+ ROW 20998 49805 {"7513": 9, "7527": "Friendly NPC Highlight Colour", "7528": "Customise the highlight colour of friendly NPCs."}
+ ROW 20999 49806 {"7513": 9, "7527": "Enemies Highlight Colour", "7528": "Customise the highlight colour of attackable entities."}
+ ROW 21000 49807 {"7513": 9, "7527": "Interactables Highlight Colour", "7528": "Customise the highlight colour of interactable entities in the world."}
+ ROW 21001 49808 {"7513": 9, "7527": "Lootdrop Highlight Colour", "7528": "Customise the highlight colour of loot you find in the world."}
+ ROW 21002 49810 {"7513": 10, "7518": "Reset to Default", "7527": "Reset to Default", "7528": "Reset accessibility settings to their default state (highlight mode off, mouseover, border, no custom colours)."}
+68 17257 ['Text'] ['Adjust how in game text is displayed.'] None
+ ROW 21248 21160 {"7527": "Use full-screen dialogue boxes", "7528": "Use the full size of the screen when talking to NPCs. Also enables larger confirmation boxes.", "7529": 1}
+ ROW 21249 52416 {"7524": 1, "7527": "Toggle NPC chat background", "7528": "Show the dark background behind NPC chat."}
+ ROW 21250 52417 {"7513": 3, "7527": "Use full-screen interfaces", "7528": "Use the full size of the screen when opening applicable interfaces.", "7529": 1}
+ ROW 21251 41665 {"7524": 1, "7527": "Mouseover tooltips", "7528": "Display tooltips for game objects under the mouse cursor. Shows default action and item information.", "7529": 1}
+ ROW 21252 41737 {"7527": "Upper-left hover text", "7528": "Display text for default action on game objects under the mouse cursor.", "7529": 1}
+ ROW 21253 41653 {"7527": "One-button gameplay", "7528": "Always display the 'Choose Option' menu on left click.", "7529": 1}
+ ROW 21254 41654 {"7527": "Single tap gameplay", "7528": "Always display the 'Choose Option' menu on tap", "7529": 2}
+ ROW 21255 844 {"683": 1577, "1344": "Custom Cursors", "5727": "Use custom cursors instead of native cursors.", "6800": 6, "7513": 3, "7527": "Custom Cursors", "7528": "Use custom cursors instead of native cursors.", "7529": 1, "7536": 1}
+ ROW 21256 52415 {"683": 9365, "1344": "Cursor Scale", "5727": "Adjust the size of custom cursors. Requires the Custom Cursors setting to be toggled on.", "6800": 42, "7513": 4, "7514": 9365, "7527": "Cursor Scale", "7528": "Adjust the size of custom cursors. Requires the Custom Cursors setting to be toggled on.", "7529": 1, "7536": 1}
+69 17515 ['Cosmetic Overrides'] ['Control how you view the appearance of other players.'] None
+ ROW 21504 52680 {"7513": 3, "7527": "Hide other players' worn customisations", "8966": 16837654}
+ ROW 21505 52681 {"7513": 3, "7527": "Hide other players' animation customisations", "7528": "This includes walk, combat, teleport, rest and skilling animations, tool customisations and skilling icons."}
+ ROW 21506 52682 {"7513": 3, "7527": "Hide other players' familiar and conjured spirit customisations", "8966": 16837656}

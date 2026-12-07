@@ -1,0 +1,68 @@
+# world-4-20: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 2048..2559, y 10240..10751.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 42 rows over 23 distinct ids and 2 regions; 0 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 2376..2531, y 10249..10294.
+# Wiki pages this block draws from, most pins first:
+#   [[Ice troll female]] x9; [[Ice troll male]] x7; [[Ice troll grunt]] x6; [[Ice troll runt]] x5
+#   [[Alviss]] x1; [[Bork Sigmundson]] x1; [[Donal]] x1; [[Ferd]] x1; [[Finn]] x1; [[Fullangr]] x1
+3933	2517	10263	0	0	Alviss	world-4-20
+5477	2397	10294	0	0	Bork Sigmundson	world-4-20
+3938	2529	10256	0	0	Donal	world-4-20
+3937	2508	10278	0	0	Ferd	world-4-20
+3922	2508	10260	0	0	Finn	world-4-20
+3934	2519	10263	0	0	Fullangr	world-4-20
+3921	2506	10250	0	0	Halla	world-4-20
+5475	2381	10285	0	5	Ice troll female	world-4-20
+5475	2382	10275	0	5	Ice troll female	world-4-20
+5475	2387	10283	0	5	Ice troll female	world-4-20
+5475	2388	10271	0	5	Ice troll female	world-4-20
+5475	2392	10280	0	5	Ice troll female	world-4-20
+5475	2398	10278	0	5	Ice troll female	world-4-20
+5527	2416	10272	0	5	Ice troll female	world-4-20
+5527	2418	10282	0	5	Ice troll female	world-4-20
+5475	2420	10274	0	5	Ice troll female	world-4-20
+5476	2383	10281	0	5	Ice troll grunt	world-4-20
+5476	2388	10277	0	5	Ice troll grunt	world-4-20
+5476	2394	10274	0	5	Ice troll grunt	world-4-20
+5528	2413	10265	0	5	Ice troll grunt	world-4-20
+5528	2414	10276	0	5	Ice troll grunt	world-4-20
+5528	2420	10270	0	5	Ice troll grunt	world-4-20
+5474	2376	10280	0	5	Ice troll male	world-4-20
+5474	2378	10271	0	5	Ice troll male	world-4-20
+5474	2386	10268	0	5	Ice troll male	world-4-20
+5474	2397	10271	0	5	Ice troll male	world-4-20
+5474	2401	10285	0	5	Ice troll male	world-4-20
+5526	2415	10284	0	5	Ice troll male	world-4-20
+5526	2421	10266	0	5	Ice troll male	world-4-20
+5473	2390	10286	0	5	Ice troll runt	world-4-20
+5473	2393	10286	0	5	Ice troll runt	world-4-20
+5473	2396	10286	0	5	Ice troll runt	world-4-20
+5525	2406	10259	0	5	Ice troll runt	world-4-20
+5525	2414	10257	0	5	Ice troll runt	world-4-20
+3926	2526	10263	0	0	Ingrid	world-4-20
+3935	2516	10262	0	0	Jari	world-4-20
+3923	2521	10251	0	0	Osvald	world-4-20
+3920	2528	10259	0	0	Runa	world-4-20
+3924	2509	10257	0	0	Runolf	world-4-20
+3927	2531	10249	0	0	Thora	world-4-20
+3936	2504	10280	0	0	Thorodin	world-4-20
+3925	2523	10257	0	0	Tjorvi	world-4-20

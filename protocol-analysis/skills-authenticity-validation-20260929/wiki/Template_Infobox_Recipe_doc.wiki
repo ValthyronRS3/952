@@ -1,0 +1,695 @@
+{{documentation}}
+The '''Recipe''' template is used to show the details of a recipe step in item articles, such as a potion mixture or adding a cooking ingredient. It can also be used to display the experience gained for item creation.
+
+Use [[Template:Switch infobox]] to display multiple methods cleanly.
+
+==Parameters==
+{| class="wikitable"
+! Parameter
+! Format
+! Usage
+! Mandatory?
+|-
+| <code>method</code>
+| ''explanation of method''
+| An explanation or name for the method, only use if the item has multiple recipes and <code>improved</code> doees not apply; omitted if blank
+| No
+|-
+| <code>improved</code>
+| ''number''
+| The improved number of the recipe, for those whose recipes improve at higher level; omitted if blank
+| No
+|-
+| <code>members</code>
+| ''Yes'' or ''No''
+| Whether or not the item can only be created by members
+| Yes
+|-
+|-
+| <code>ticks</code>
+| ''Integer'' or ''varies''
+| The [[Game tick|ticks]] per action (number of ticks to complete this recipe or step)
+| Yes
+|-
+| <code>ticks2</code>
+| ''Integer''
+| A secondary [[Game tick|ticks]] per action such as for adding a secondary ingredient to potions where  the ticks varies based on how whether you are creating multiple
+| No
+|-
+| <code>ticksnote</code>
+| ''String''
+| Should be used with <code><nowiki>|ticks = varies</nowiki></code> or 'ticks2' to clarify. <code><nowiki>|ticksnote = 1</nowiki></code> yields: "When creating a single item"
+| No
+|-
+| <code>tool</code>
+| ''Link to tool''
+| A comma-separated list to tools required to create the item; e.g. <code><nowiki>tool = Hammer</nowiki></code> will display
+
+{{plink|Hammer}}
+| No
+|-
+| <code>process</code>
+| ''Link to process''
+| A comma-separated list of processes required to create the item; e.g. <code><nowiki>process = Lvl-2 Enchant</nowiki></code> will display
+
+{{ilink|Lvl-2 Enchant|size=21}}
+| No
+|-
+| <code>facility</code>
+| ''Link to facility''
+| A comma-separated list of facilities that can usually be identified through a minimap icon, such as a [[furnace]], and which is required to create the item; e.g. <code><nowiki>facility = Inventor's workbench</nowiki></code> will display
+
+{{Map clickpic|Inventor's workbench}} [[Inventor's workbench]]
+| No
+|-
+| <code>discovery</code>
+| ''Link to Invention blueprint''
+| A comma-seperated list of names of Invention blueprints, such as [[Portable fairy ring (blueprint)|Portable fairy ring]], which is required to be discovered to manufacture the item; e.g. <code><nowiki>discovery = Portable fairy ring</nowiki></code> will display
+
+[[Portable fairy ring (blueprint)|Portable fairy ring]]
+| No
+|-
+| colspan="4" style="text-align:center;" | The skill parameters are technically limited to 30 skills; however, this can be changed within the module
+|-
+| <code>skill1</code>
+| ''skill name'' or ''no''
+| The primary skill in which experience is gained, or which has a level requirement, for creating the item
+| Yes
+|-
+| <code>skill1lvl</code>
+| ''Integer''
+| The level required in the primary skill to create the item; omitted if blank.
+| No
+|-
+| <code>skill1boostable</code>
+| ''number''
+| Whether the skill level requirement is boostable
+| Yes
+|-
+| <code>skill1exp</code>
+| ''number''
+| The amount of experience gained for performing the action; amount is disregarded; e.g. if 15 bolts are made, use the experience gained for creating ''all 15''
+| Yes
+|-
+| <code>skill2</code>
+| ''skill name''
+| The secondary skill in which experience is gained, or which has a level requirement, for creating the item; omitted if blank
+| No
+|-
+| <code>skill2lvl</code>
+| ''Integer''
+| The level required in the secondary skill to create the item; omitted if blank.
+| No
+|-
+| <code>skill2boostable</code>
+| ''number''
+| Whether the skill level requirement is boostable
+| Yes
+|-
+| <code>skill2exp</code>
+| ''number''
+| The amount of experience gained in the secondary skill for performing the action; amount is disregarded; e.g. if 15 bolts are made, use the experience gained for creating ''all 15''; omitted if blank
+| No
+|-
+| <code>skill3</code>
+| ''skill name''
+| The tertiary skill in which experience is gained, or which has a level requirement, for creating the item; omitted if blank
+| No
+|-
+| <code>skill3lvl</code>
+| ''Integer''
+| The level required in the tertiary skill to create the item; omitted if blank.
+| No
+|-
+| <code>skill3boostable</code>
+| ''number''
+| Whether the skill level requirement is boostable
+| Yes
+|-
+| <code>skill3exp</code>
+| ''number''
+| The amount of experience gained in the tertiary skill for performing the action; amount is disregarded; e.g. if 15 bolts are made, use the experience gained for creating ''all 15''; omitted if blank
+| No
+|-
+| <code>quest</code>
+| ''Text to display''
+| The name of the ultimate quest requirement for creating the item. This parameter is unformatted, but will be prefixed with the Quest symbol; e.g. setting <code><nowiki>quest = [[Cook's Assistant]]</nowiki></code> will display
+
+[[File:Quest.png|21x21px|link=|alt=]] [[Cook's Assistant]]
+| 
+|-
+|-
+| <code>misc1</code>
+| rowspan="5" |  ''Text to display''
+| rowspan="5" | Unformatted text to indicate any other requirements for creating the item; omitted if blank
+| rowspan="5" | No
+|-
+| <code>misc2</code>
+|-
+| <code>misc3</code>
+|-
+| <code>misc4</code>
+|-
+| <code>misc5</code>
+|-
+| colspan="4" style="text-align:center;" | The material and output parameters can be sparse up to 15 entries each; to list 16 or more, they must be listed with no gaps between numbers
+|-
+| <code>mat#</code>
+| ''Exact name of the item''
+| Item name used for display (unless overridden with ''mat#name'') and fetching GEMW prices. Do not include brackets; e.g. <code>Abyssal whip</code> for [[Abyssal whip]]
+| rowspan="4" | Only for <code>mat1<x></code>
+|-
+| <code>mat#img</code>
+| ''image.png''
+| Item's image for display. Do not include the 'File:' prefix (though doing so will not break the template); do not use brackets
+
+This parameter can be removed if it would be the same as "'''name.png'''", and is auto generated for coins based on the quantity. To suppress an image, use <code>no</code>
+|-
+| <code>mat#name</code>
+| ''Display name of the item''
+| Item's name to display. Use optionally to override the item's exact name.
+|-
+| <code>mat#cost</code>
+| ''gemw'', ''mat'', ''coins'', ''currency'', ''calcvalue'', ''nrcvalue'', ''store'', ''dung'', ''popresource'',  or ''no'' (see [[#Prices]])
+| Price of the material - Omit if this item can be traded in the Grand Exchange
+* <code>mat</code> - Approximate invention material cost, see [[RuneScape:Material prices]].
+* <code>calcvalue</code> - Get calculated value from the item page, can be used for most items with a distinct value. Calculated using the [[Property:Calculated value|calculated value property]] set by {{t|Infobox Item}} (either an unformatted integer or a template/parser function outputting such).
+* <code>dung</code> - Get the buy price of [[dungeoneering]] items from the [[Smuggler#Shop|Smuggler]].
+* <code>no</code> - Use no if the item is not tradeable and has no distinct value.
+* An unformatted integer or template/parser function outputting an unformatted integer can also be used, but this is for backwards compatibility and has generally been replaced with <code>calcvalue</code>. See [[#Prices]] for how to format untradeable items with distinct values.
+|-
+| <code>mat#qty</code>
+| ''Integer''
+| The amount of the material used in the process
+
+This parameter can be removed if it would be '''1'''
+|-
+| <code>mat#qtynote</code>
+| ''String''
+| A note to add to the quantity.
+|-
+| <code>mat#pnote</code>
+| ''String''
+| A note to add to the material price.
+
+This parameter is generally not needed and is automatically set for the following price cases: divine energy, sandstone, ''mat'' and ''calcvalue''
+|-
+| <code>output#</code>
+| ''Exact name of the item''
+| Item name used for display and fetching GEMW prices. Will default to the pagename if not given; Do not include brackets; e.g. <code>Abyssal whip</code> for [[Abyssal whip]]
+| Yes
+|-
+| <code>output#qty</code>
+| ''Integer''
+| Amount of the item made for display and calculation; e.g. if 15 bolts are made, then <code>output1qty</code> should be set to <code>15</code>
+| No
+|-
+| <code>output#img</code>
+| ''image.png''
+| Item's image for display. Do not include the 'File:' prefix (though doing so will not break the template); do not use brackets
+
+This parameter can be removed if it would be the same as "'''name.png'''". To suppress an image, use <code>no</code>
+| No
+|-
+| <code>output#cost</code>
+| ''No''
+| The method used to look for the price of item; if the item can be traded on the Grand Exchange, omit this parameter, otherwise set it to "No"
+| Yes
+|-
+| <code>bucket</code>
+| ''No''
+| If false, will suppress bucket output. Set to false for historical/obsolete items.
+| No
+|-
+| <code>instructions</code>
+| ''text''
+| Instructions on how to make the item, usually a numbered list:
+<pre>
+# Step 1
+# Step 2
+# And so on
+</pre>
+# Step 1
+# Step 2
+# And so on
+| No
+|-
+| <code>totalvar</code>
+| ''String''
+| Gives the name of a MediaWiki variable which will be defined to contain the total price (without commas).
+| No
+|}
+
+===Prices===
+Certain materials can be any number of materials (in varying quantities), these are specially supported, and the lowest GE cost is displayed. Currently supported materials are [[Sandstone]] and [[Divine energy]]. In both cases the <code>mat#cost</code> parameter should be omitted. For sandstone, the price is the cheapest option to obtain one unit of [[extra fine sand]] on average. For divine energy, the quantity 1 is equal to the amount of energy required to create 1 [[Divine charge]]. In both cases a note (ref) will be added to the price which gives the source.
+
+Coins is also a special case and <code>mat#cost</code> can also be omitted.
+
+For invention materials <code>|mat#cost = mat</code> will use the approximate [[Materials|invention material]] value. Details on how these are calculated can be found at [[RuneScape:Material prices]]. A note (ref) will automatically be added to the price which gives the calculation method and links to the explanation page.
+
+For [[dungeoneering]] items <code>|mat#cost = dung</code> will use the buy price from the [[Smuggler#Shop|Smuggler]]. This only works for dungeoneering items directly sold by the smuggler.
+
+Certain materials are not tradeable on the Grand Exchange, but can still be given a distinct market value because all of their materials are. For most of these cases <code>|mat#cost = calcvalue</code> can be used which pulls the value from the item page itself ([[Property:Calculated value|calculated value property]]). '''Generally if this is appropriate but produces an error (No calculated value could be found for: ...), consider adding the value to the item page.''' See {{t|Infobox Item}} for details. A note (ref) will automatically be added to the price which gives the calculation method or raw price from the property.
+
+There may be special cases where <code>calcvalue</code> is not appropriate, or legacy cases not yet updated where prices can be given using a unformatted integer, or templates/parsers which evaluate as such. The maintenance category [[:Category:Recipes using manual values]] is added which helps update old templates. For full documentation for and the templates to use are:
+*[[Template:GETotal]], for simply addition
+*[[Template:GETotalqty]], for allowing quantities of items
+
+For example, an [[Extreme attack (3)]] is required for creating [[overload]]s; it would be included as:
+<pre>
+|mat1 = Extreme attack (3)
+|mat1img = Extreme attack (3).png
+|mat1qty = 1
+|mat1cost = {{GETotal|Super attack (3)|Clean avantoe}}
+</pre>
+
+===Total===
+The total cost for production will only be displayed if there are 2 or more items with a definite value.
+
+==Example==
+This is an example that uses random values just to display the functionality of the template
+<pre>
+{{Infobox Recipe
+|method = special method
+|members = Yes
+|ticks = 2
+|ticks2 = 4
+|ticksnote = When creating multiple
+|tool = Pestle and mortar
+|process = Powerful communion, Lvl-4 Enchant
+|facility = Obelisk
+|skill1 = Herblore
+|skill1lvl = 17
+|skill1boostable = No
+|skill1exp = 888
+|skill2 = Fletching
+|skill2lvl = 101
+|skill2boostable = 
+|skill2exp = 999
+|quest = Fully completed [[Cook's Assistant]]
+|misc1 = Must have soloed [[Nex]] with an [[Abyssal whip]]
+|mat1 = Supreme overload potion (6)
+|mat1cost = calcvalue
+|mat2 = Prayer renewal (4)
+|mat3 = Apple
+|mat3img = Cooking apple.png
+|mat3cost = 9001
+|mat3qty = 1337
+|mat4 = Argonite ore (Dungeoneering)
+|mat4txt = Argonite ore
+|mat4cost = 7777
+|mat5 = Runite ore
+|mat5cost = 5
+|mat6 = Primal 2h sword (Dungeoneering)
+|mat6xt = Primal 2h sword
+|mat6qty = 666
+|mat6cost = no
+|mat7 = Divine energy
+|mat7qty = 1
+|mat7img = incandescent energy.png
+|mat8 = Sandstone
+|mat8img = Sandstone (5kg).png
+|mat8name = Sandstone (of any size)
+|mat9 = Simple parts
+|mat9qty = 5
+|mat9cost = mat
+|mat10 = Red moss
+|mat10cost = dung
+|output1 = Supreme overload salve (6)
+|output1qty = 3
+|output1cost = No
+}}
+</pre>
+
+{{Infobox Recipe
+|method = special method
+|members = Yes
+|ticks = 2
+|ticks2 = 4
+|ticksnote = When creating multiple
+|tool = Pestle and mortar
+|process = Powerful communion, Lvl-4 Enchant
+|facility = Obelisk
+|skill1 = Herblore
+|skill1lvl = 17
+|skill1boostable = No
+|skill1exp = 888
+|skill2 = Fletching
+|skill2lvl = 101
+|skill2boostable = 
+|skill2exp = 999
+|quest = Fully completed [[Cook's Assistant]]
+|misc1 = Must have soloed [[Nex]] with an [[Abyssal whip]]
+|mat1 = Supreme overload potion (6)
+|mat1cost = calcvalue
+|mat2 = Prayer renewal (4)
+|mat3 = Apple
+|mat3img = Cooking apple.png
+|mat3cost = 9001
+|mat3qty = 1337
+|mat4 = Argonite ore (Dungeoneering)
+|mat4txt = Argonite ore
+|mat4cost = 7777
+|mat5 = Runite ore
+|mat5cost = 5
+|mat6 = Primal 2h sword (Dungeoneering)
+|mat6txt = Primal 2h sword
+|mat6qty = 666
+|mat6cost = no
+|mat7 = Divine energy
+|mat7qty = 1
+|mat7img = incandescent energy.png
+|mat8 = Sandstone
+|mat8img = Sandstone (5kg).png
+|mat8name = Sandstone (of any size)
+|mat9 = Simple parts
+|mat9qty = 5
+|mat9cost = mat
+|mat10 = Red moss
+|mat10cost = dung
+|output1 = Supreme overload salve (6)
+|output1qty = 3
+|output1cost = No
+}}
+<references group="recipe"/><!--Necessary on template page only-->
+
+==Blank infobox==
+===All parameters===
+<pre>
+{{Infobox Recipe
+|method = 
+|improved = 
+|members = 
+|ticks = 
+|ticks2 = 
+|ticksnote = 
+|tool = 
+|process = 
+|facility = 
+|skill1 = 
+|skill1lvl = 
+|skill1exp = 
+|quest = 
+|misc1 = 
+|mat1 = 
+|mat1img = 
+|mat1name = 
+|mat1qty = 
+|mat1cost = 
+|mat2 = 
+|mat2img = 
+|mat2name = 
+|mat2qty = 
+|mat2cost = 
+|mat3 = 
+|mat3img = 
+|mat3name = 
+|mat3qty = 
+|mat3cost = 
+|output1 = 
+|output1img = 
+|output1qty = 
+|output1cost = 
+|totalvar = 
+|instructions = 
+}}
+</pre>
+
+===Common parameters===
+<pre>
+{{Infobox Recipe
+|members = 
+|ticks = 
+|tool = 
+|process = 
+|facility = 
+|skill1 = 
+|skill1lvl = 
+|skill1exp = 
+|mat1 = 
+|mat1qty = 
+|mat1cost = 
+|mat2 = 
+|mat2qty = 
+|mat2cost = 
+|mat3 = 
+|mat3qty = 
+|mat3cost = 
+|output1 = 
+|output1cost = 
+}}
+</pre>
+
+{{TemplateData|<templatedata>
+{
+	"params": {
+		"method": {
+			"description": "An explanation or name for the method, only use if the item has multiple recipes and improved does not apply; omitted if blank",
+			"type": "string"
+		},
+		"improved": {
+			"description": "The improved number of the recipe, for those whose recipes improve at higher level; omitted if blank",
+			"type": "number"
+		},
+		"members": {
+			"description": "Whether or not the item can only be created by members: \"Yes\" or \"No\"",
+			"example": "Yes",
+			"type": "string",
+			"required": true
+		},
+		"ticks": {
+			"description": "The Game ticks per action (number of ticks to complete this recipe or step)",
+			"example": "2",
+			"type": "number",
+			"required": true
+		},
+		"ticks2": {
+			"description": "A secondary Game ticks per action such as for adding a secondary ingredient to potions where  the ticks varies based on how whether you are creating multiple",
+			"example": "1",
+			"type": "number"
+		},
+		"ticksnote": {
+			"description": "Should be used with \"|ticks = varies\" or 'ticks2' to clarify. \"|ticksnote = 1\" yields: \"When creating a single item\"",
+			"type": "string"
+		},
+		"tool": {
+			"description": "A comma-separated list of item names, without brackets, required to create the item but which are not consumed, such as a hammer",
+			"example": "Hammer",
+			"type": "string"
+		},
+		"process": {
+			"description": "A comma-separated list of processes, without brackets, required to create the item, such as an enchantment spell",
+			"example": "Lvl-2 Enchant",
+			"type": "string"
+		},
+		"facility": {
+			"description": "A link (without brackets) to a facility that can usually be identified through a minimap icon, such as a [[furnace]], and which is required to create the item; e.g. |facility = Inventor's workbench",
+			"example": "Inventor's workbench",
+			"type": "string"
+		},
+		"skill1": {
+			"description": "The name of the skill in which experience is gained, or which has a level requirement, for creating the item",
+			"type": "wiki-page-name",
+			"required": true
+		},
+		"skill1lvl": {
+			"description": "The level required in the skill to create the item; omitted if blank.",
+			"example": "15",
+			"type": "number",
+			"suggested": true
+		},
+		"skill1boostable": {
+			"description": "Whether the skill level requirement can be boosted to create the item.",
+			"example": "Yes",
+			"type": "string",
+			"required": true
+		},
+		"skill1exp": {
+			"description": "The amount of experience gained for performing the action; amount is disregarded; e.g. if 15 bolts are made, use the experience gained for creating ''all 15''",
+			"type": "number",
+			"required": true
+		},
+		"skill2": {
+			"description": "see skill1"
+		},
+		"skill2lvl": {
+			"description": "see skill1lvl"
+		},
+		"skill2boostable": {
+			"description": "see skill1boostable"
+		},
+		"skill2exp": {
+			"description": "see skill1exp"
+		},
+		"quest": {
+			"description": "The name of the ultimate quest requirement for creating the item. This parameter is unformatted, but will be prefixed with the Quest symbol",
+			"type": "unbalanced-wikitext"
+		},
+		"misc1": {
+			"description": "Unformatted text to indicate any other requirements for creating the item; omitted if blank",
+			"type": "string"
+		},
+		"misc2": {
+			"description": "Unformatted text to indicate any other requirements for creating the item; omitted if blank",
+			"type": "string"
+		},
+		"misc3": {
+			"description": "Unformatted text to indicate any other requirements for creating the item; omitted if blank",
+			"type": "string"
+		},
+		"misc4": {
+			"description": "Unformatted text to indicate any other requirements for creating the item; omitted if blank",
+			"type": "string"
+		},
+		"misc5": {
+			"description": "Unformatted text to indicate any other requirements for creating the item; omitted if blank",
+			"type": "string"
+		},
+		"mat1": {
+			"description": "Item name used for display and fetching GEMW prices. Do not include brackets; e.g. \"Abyssal whip\" for [[Abyssal whip]]. Additional materials are numbered after this (e.g mat2, mat3, all the way to a max of mat10)",
+			"example": "Abyssal whip",
+			"type": "wiki-page-name",
+			"autovalue": "",
+			"required": true
+		},
+		"mat1img": {
+			"description": "Item's image for display. Do not include the 'File:' prefix (though doing so will not break the template); do not use brackets. Additional materials are numbered after this (e.g mat2img, mat3img, all the way to a max of mat10img)",
+			"example": "This parameter can be removed if it would be the same as the pagename.png",
+			"type": "wiki-file-name",
+			"suggested": true
+		},
+		"mat1name": {
+			"description": "Item's name to display. Use optionally to override the item's exact name.",
+			"example": "Sandstone (of any size)",
+			"type": "string",
+			"autovalue": ""
+		},
+		"mat1qty": {
+			"description": "The amount of the material used in the process. This parameter can be removed if it would be \"1\". Additional materials are numbered after this (e.g mat2qty, mat3qty, all the way to a max of mat10qty)",
+			"example": "15",
+			"type": "number",
+			"suggested": true
+		},
+		"mat1cost": {
+			"description": "Price of the material; omit if the item has a Grand Exchange price; use ''mat'' for invention materials; use ''calcvalue'' if the item has a value outside of the Grand Exchange (e.g. a [[Blast fusion hammer]] is unvariable 1,000,000 coins); or set to no if the item is not tradeable and has no distinct value. Additional materials are numbered after this (e.g mat2cost, mat3cost, all the way to a max of mat15cost)",
+			"example": "''integer'' or ''no''",
+			"suggested": true
+		},
+		"mat2": {
+			"description": "see mat1"
+		},
+		"mat2img": {
+			"description": "see mat1img"
+		},
+		"mat2name": {
+			"description": "see mat1name"
+		},
+		"mat2qty": {
+			"description": "see mat1qty"
+		},
+		"mat2cost": {
+			"description": "see mat1cost"
+		},
+		"mat3": {
+			"description": "see mat1"
+		},
+		"mat3img": {
+			"description": "see mat1img"
+		},
+		"mat3name": {
+			"description": "see mat1name"
+		},
+		"mat3qty": {
+			"description": "see mat1qty"
+		},
+		"mat3cost": {
+			"description": "see mat1cost"
+		},
+		"mat4": {
+			"description": "see mat1"
+		},
+		"mat4img": {
+			"description": "see mat1img"
+		},
+		"mat4name": {
+			"description": "see mat1name"
+		},
+		"mat4qty": {
+			"description": "see mat1qty"
+		},
+		"mat4cost": {
+			"description": "see mat1cost"
+		},
+		"mat5": {
+			"description": "see mat1"
+		},
+		"mat5img": {
+			"description": "see mat1img"
+		},
+		"mat5name": {
+			"description": "see mat1name"
+		},
+		"mat5qty": {
+			"description": "see mat1qty"
+		},
+		"mat5cost": {
+			"description": "see mat1cost"
+		},
+		"mat6": {
+			"description": "see mat1"
+		},
+		"mat6img": {
+			"description": "see mat1img"
+		},
+		"mat6name": {
+			"description": "see mat1name"
+		},
+		"mat6qty": {
+			"description": "see mat1qty"
+		},
+		"mat6cost": {
+			"description": "see mat1cost"
+		},
+		"output1": {
+			"description": "Exact name of the item. Item name used for display and fetching GEMW prices. Will default to the pagename if not given; Do not include brackets.",
+			"example": "Abyssal whip",
+			"type": "string",
+			"required": true
+		},
+		"output1qty": {
+			"description": "Amount of the item made for display and calculation; e.g. if 15 bolts are made, then amount should be set to 15",
+			"example": "15",
+			"type": "number",
+			"suggested": true
+		},
+		"output1img": {
+			"description": "Item's image for display. Do not include the 'File:' prefix (though doing so will not break the template); do not use brackets",
+			"example": "Abyssal whip.png",
+			"type": "wiki-file-name",
+			"suggested": true
+		},
+		"output1cost": {
+			"description": "The method used to calculate the value of the item. If the item cannot be traded on the Grand Exchange, set to \"No\", otherwise omit this parameter.",
+			"example": "No",
+			"type": "string",
+			"suggested": true
+		},
+        "instructions": {
+			"description": "Instructions on how to make the item, usually a numbered list.",
+			"type": "string"
+		},
+        "totalvar": {
+			"description": "Gives the name of a MediaWiki variable which will be defined to contain the total price (without commas).",
+			"type": "string"
+		},
+		"bucket": {
+			"description": "If the value is 'No', will suppress bucket output. Set to 'No' for historical/obsolete items.",
+			"example": "No",
+			"deprecated": "Set to 'No' for historical/obsolete items."
+		}
+	},
+	"description": "The '''Recipe''' template is used to show the details of a recipe step in item articles, such as a potion mixture or adding a cooking ingredient. It can also be used to display the experience gained for item creation. For food items use [[Template:Infobox Cooking]] instead.",
+	"format": "\n{{_\n|_ = _\n}}\n"
+}
+</templatedata>}}
+<includeonly>[[Category:Infobox templates|Recipe]][[pt:Predefinição:Infobox criar]]</includeonly>

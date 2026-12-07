@@ -1,0 +1,8 @@
+import com.rs.cache.Cache; import com.rs.cache.loaders.*; import com.rs.game.*; import com.rs.game.player.client.*; import java.nio.file.Paths; import java.util.*;
+public class WitchPotionProbe950 {public static void main(String[] a)throws Exception {
+System.setProperty(Native950World.SPAWNS_PROPERTY,"false");System.setProperty(Native950World.LEGACY_SPAWNS_PROPERTY,"false"); Cache.initFlatReadOnly(Paths.get(a[0]));
+for(int id:new int[]{2024,568,71899,3366}){ObjectDefinitions d=ObjectDefinitions.getObjectDefinitions(id);System.out.println("OBJ "+id+" "+d.name+" opts="+Arrays.toString(d.options)+" size="+d.sizeX+","+d.sizeY+" config="+d.configFileId+","+d.configId+" transforms="+Arrays.toString(d.transforms)); if(d.transforms!=null)for(int t:d.transforms)if(t>0){ObjectDefinitions e=ObjectDefinitions.getObjectDefinitions(t);System.out.println("MORPH "+t+" "+e.name+" "+Arrays.toString(e.options)+" size="+e.sizeX+","+e.sizeY);}}
+for(int id:new int[]{307,47,583}){NPCDefinitions n=NPCDefinitions.getNPCDefinitions(id);System.out.println("NPC "+id+" "+n.name+" "+Arrays.toString(n.menuOptions));}
+Native950QuestCatalog.Quest q=Native950QuestCatalog.get(264);System.out.println("QUEST "+q.name+" points="+q.points);
+Native950World.getInstance().execute(()->{for(int[] t:new int[][]{{2967,3205},{2967,3204},{2966,3205},{2968,3204},{2953,3204},{2955,3204},{3012,3258}}){WorldTile tile=new WorldTile(t[0],t[1],0); World.getRegion(tile.getRegionId(),true);System.out.println("TILE "+tile+" free="+World.isFloorFree(0,t[0],t[1],1)+" object="+World.getObjectWithSlot(tile,2));}return null;}).get();
+}}

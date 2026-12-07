@@ -1,0 +1,390 @@
+# Crafting fourth pass (skill 12) - product records added to Native950Crafting.recipes().
+# Columns: family <TAB> product <TAB> animation <TAB> delay <TAB> prefer <TAB> tools <TAB> returns
+#   family    Recipe label prefix; also selects the trigger (see Native950CraftingFourthPass).
+#   product   950 item id whose param2640==11 production record supplies level, XP, inputs and tools.
+#   animation Sequence id played per completion, or -1.
+#   delay     Ticks between completions (RS Wiki Infobox Recipe "ticks").
+#   prefer    Ids preferred when the record offers an alternative-ingredient struct (param2675..2684).
+#             More than one id makes them interchangeable for a single batch (Recipe.withAlternatives).
+#   tools     Extra required tool ids beyond the record's own param2650..2652.
+#   returns   Extra outputs appended to the record's product, as id:amount.
+# Rows "object", "npc", "sequence" and "item" only declare extra cache identities to pin.
+Sew	41208	25594	3			
+Sew	25875	25594	3			
+Sew	25821	25594	3			
+Sew	1131	25594	3			
+Sew	41210	25594	3			
+Sew	25808	25594	3			
+Sew	25806	25594	3			
+Sew	41212	25594	3			
+Sew	41213	25594	3			
+Sew	41214	25594	3			
+Sew	41215	25594	3			
+Sew	41197	25594	3			
+Sew	12936	25594	3			
+Sew	12943	25594	3			
+Sew	12950	25594	3			
+Sew	12957	25594	3			
+Sew	24388	25594	3			
+Sew	25794	25594	3			
+Sew	25796	25594	3			
+Sew	25798	25594	3			
+Sew	25800	25594	3			
+Sew	56086	25594	3			
+Sew	56088	25594	3			
+Sew	56080	25594	3			
+Sew	56084	25594	3			
+Sew	56082	25594	3			
+Sew	10824	25594	3			
+Sew	41200	25594	3			
+Sew	41202	25594	4			
+Sew	25855	25594	3			
+Sew	41204	25594	3			
+Sew	25802	25594	3			
+Sew	41198	25594	3			
+Sew	25812	25594	3			
+Sew	1017	25594	3			
+Sew	581	25594	4			
+Sew	1015	25594	4			
+Sew	41206	25594	3			
+Sew	41227	25594	2			
+Sew	4095	25594	3			
+Sew	4097	25594	3			
+Sew	4089	25594	3			
+Sew	4093	25594	3			
+Sew	4091	25594	3			
+Sew	25656	25594	3			
+Sew	25646	25594	3			
+Sew	25662	25594	3			
+Sew	25642	25594	3			
+Sew	25658	25594	3			
+Sew	25650	25594	3			
+Sew	25660	25594	3			
+Sew	25648	25594	3			
+Sew	25668	25594	3			
+Sew	25644	25594	3			
+Craft	1169	25594	4		1733	
+Craft	1133	25594	4			
+Craft	25877	25594	4			
+Craft	25823	25594	4			
+Craft	1097	25594	4			
+Craft	25810	25594	4			
+Craft	10077	25594	3			
+Craft	10079	25594	3			
+Craft	10081	25594	4			
+Craft	10083	25594	3			
+Craft	10085	25594	4			
+Craft	25553	25594	3			
+Craft	29854	25594	1			
+Craft	29860	25594	1			
+Craft	29857	25594	1			
+# SKILLS15 crafting: chisel (1755) on snelms, crab helmet/claw and limestone brick, needle (1733) on the studded leather coif - the RS3 wiki Infobox Recipe "tool" of each.
+Craft	3327	-1	3		1755	
+Craft	3329	-1	3		1755	
+Craft	3331	-1	3		1755	
+Craft	3333	-1	3		1755	
+Craft	3335	-1	3		1755	
+Craft	3337	-1	3		1755	
+Craft	3339	-1	3		1755	
+Craft	3341	-1	3		1755	
+Craft	3343	-1	3		1755	
+Craft	7537	-1	2		1755	
+Craft	7539	-1	2		1755	
+Craft	3420	-1	2		1755	
+Craft	14859	-1	2			
+Craft	10973	884	2			
+Craft	4535	884	2			
+Craft	1761	-1	2	1937		1935:1
+Craft	1761	-1	2	1929		1925:1
+Craft	1761	-1	2	1921		1923:1
+String	39328	-1	1			
+String	39338	-1	1			
+String	39348	-1	1			
+String	31863	-1	1			
+String	60397	-1	1			
+String	10132	-1	1			
+String	6041	-1	1			
+Spin	15416	896	3			
+Spin	9438	896	3	9436,6043,6045,6047,6049		
+Weave	3224	883	4			
+Weave	41217	883	3			
+Weave	5418	883	4			
+Weave	5376	883	4			
+Weave	14858	883	4			
+Silver	9382	32626	3	2355		
+Silver	39322	32626	3	2355		
+Silver	39326	32626	3	2355		
+Silver	39324	32626	3	2355		
+Silver	39330	32626	3	2355		
+Silver	39332	32626	3	2355		
+Silver	39336	32626	3	2355		
+Silver	39334	32626	3	2355		
+Silver	39340	32626	3	2355		
+Silver	39342	32626	3	2355		
+Silver	39346	32626	3	2355		
+Silver	39344	32626	3	2355		
+Silver	39350	32626	3	2355		
+Silver	39816	32626	3	2355		
+Jewellery	31857	32626	3	2357		
+Jewellery	31859	32626	3	2357		
+Jewellery	31865	32626	3	2357		
+Jewellery	31861	32626	3	2357		
+Jewellery	39810	32626	3	2357		
+Jewellery	44546	32626	3	2357		
+Cut gem	1609	22774	1			
+Cut gem	1611	22775	1			
+Cut gem	1613	22776	1			
+Cut gem	1607	22777	1			
+Cut gem	1605	22778	1			
+Cut gem	1603	22779	1			
+Cut gem	1601	22780	1			
+Cut gem	1615	22781	1			
+Cut gem	6573	22782	1			
+Cut gem	31855	22783	1			
+Cut gem	56400	22781	1			
+Cut gem	21346	22774	1			
+Pottery	4438	896	2			
+Pottery	20271	896	2			
+Pottery	20277	896	2			
+Pottery	20283	896	2			
+Pottery	20289	896	2			
+Pottery	20295	896	2			
+Pottery	20301	896	2			
+Pottery	20307	896	2			
+Pottery	20313	896	2			
+Pottery	20319	896	2			
+Pottery	20325	896	2			
+Pottery	20331	896	2			
+Pottery	20337	896	2			
+Pottery	20343	896	2			
+Pottery	20349	896	2			
+Pottery	20355	896	2			
+Pottery	20361	896	2			
+Pottery	20367	896	2			
+Pottery	20373	896	2			
+Pottery	20379	896	2			
+Pottery	20385	896	2			
+Pottery	20391	896	2			
+Pottery	20397	896	2			
+Pottery	20403	896	2			
+Pottery	20409	896	2			
+Pottery	20415	896	2			
+Pottery	20421	896	2			
+Pottery	39008	896	2			
+Pottery	40764	896	2			
+Pottery	40772	896	2			
+Pottery	40780	896	2			
+Pottery	40788	896	2			
+Pottery	40796	896	2			
+Pottery	40804	896	2			
+Pottery	40812	896	2			
+Pottery	40820	896	2			
+Pottery	40828	896	2			
+Pottery	40836	896	2			
+Pottery	40844	896	2			
+Pottery	40852	896	2			
+Pottery	40860	896	2			
+Pottery	40868	896	2			
+Pottery	40876	896	2			
+Pottery	40884	896	2			
+Pottery	40892	896	2			
+Pottery	40900	896	2			
+Pottery	40908	896	2			
+Pottery	40916	896	2			
+Pottery	44766	896	2			
+Fire pottery	20053	32626	5			
+Fire pottery	4440	32626	5			
+Fire pottery	20272	32626	5			
+Fire pottery	20278	32626	5			
+Fire pottery	20284	32626	5			
+Fire pottery	20290	32626	5			
+Fire pottery	20296	32626	5			
+Fire pottery	20302	32626	5			
+Fire pottery	20308	32626	5			
+Fire pottery	20314	32626	5			
+Fire pottery	20320	32626	5			
+Fire pottery	20326	32626	5			
+Fire pottery	20332	32626	5			
+Fire pottery	20338	32626	5			
+Fire pottery	20344	32626	5			
+Fire pottery	20350	32626	5			
+Fire pottery	20356	32626	5			
+Fire pottery	20362	32626	5			
+Fire pottery	20368	32626	5			
+Fire pottery	20374	32626	5			
+Fire pottery	20380	32626	5			
+Fire pottery	20386	32626	5			
+Fire pottery	20392	32626	5			
+Fire pottery	20398	32626	5			
+Fire pottery	20404	32626	5			
+Fire pottery	20410	32626	5			
+Fire pottery	20416	32626	5			
+Fire pottery	20422	32626	5			
+Fire pottery	39010	32626	5			
+Fire pottery	40766	32626	5			
+Fire pottery	40774	32626	5			
+Fire pottery	40782	32626	5			
+Fire pottery	40790	32626	5			
+Fire pottery	40798	32626	5			
+Fire pottery	40806	32626	5			
+Fire pottery	40814	32626	5			
+Fire pottery	40822	32626	5			
+Fire pottery	40830	32626	5			
+Fire pottery	40838	32626	5			
+Fire pottery	40846	32626	5			
+Fire pottery	40854	32626	5			
+Fire pottery	40862	32626	5			
+Fire pottery	40870	32626	5			
+Fire pottery	40878	32626	5			
+Fire pottery	40886	32626	5			
+Fire pottery	40894	32626	5			
+Fire pottery	40902	32626	5			
+Fire pottery	40910	32626	5			
+Fire pottery	40918	32626	5			
+Fire pottery	44768	32626	5			
+Urn rune	20274	-1	1			
+Urn rune	20280	-1	1			
+Urn rune	20286	-1	1			
+Urn rune	20292	-1	1			
+Urn rune	20298	-1	1			
+Urn rune	20304	-1	1			
+Urn rune	20310	-1	1			
+Urn rune	20316	-1	1			
+Urn rune	20322	-1	1			
+Urn rune	20328	-1	1			
+Urn rune	20334	-1	1			
+Urn rune	20340	-1	1			
+Urn rune	20346	-1	1			
+Urn rune	20352	-1	1			
+Urn rune	20358	-1	1			
+Urn rune	20364	-1	1			
+Urn rune	20370	-1	1			
+Urn rune	20376	-1	1			
+Urn rune	20382	-1	1			
+Urn rune	20388	-1	1			
+Urn rune	20394	-1	1			
+Urn rune	20400	-1	1			
+Urn rune	20406	-1	1			
+Urn rune	20412	-1	1			
+Urn rune	20418	-1	1			
+Urn rune	20424	-1	1			
+Urn rune	39012	-1	1			
+Urn rune	40768	-1	1			
+Urn rune	40776	-1	1			
+Urn rune	40784	-1	1			
+Urn rune	40792	-1	1			
+Urn rune	40800	-1	1			
+Urn rune	40808	-1	1			
+Urn rune	40816	-1	1			
+Urn rune	40824	-1	1			
+Urn rune	40832	-1	1			
+Urn rune	40840	-1	1			
+Urn rune	40848	-1	1			
+Urn rune	40856	-1	1			
+Urn rune	40864	-1	1			
+Urn rune	40872	-1	1			
+Urn rune	40880	-1	1			
+Urn rune	40888	-1	1			
+Urn rune	40896	-1	1			
+Urn rune	40904	-1	1			
+Urn rune	40912	-1	1			
+Urn rune	40920	-1	1			
+Urn rune	44770	-1	1			
+Sand	1783	-1	1			
+Tan	1741	-1	1			
+Tan	1743	-1	1			
+Tan	1745	-1	1			
+Tan	2505	-1	1			
+Tan	2507	-1	1			
+Tan	2509	-1	1			
+Tan	24374	-1	1			
+Tan	6289	-1	1			
+Tan	56075	-1	1			
+Tan	25611	-1	1			
+Tan	48025	-1	1			
+Tan	60778	-1	1			
+Tan dear	25603	-1	1			
+Tan dear	25604	-1	1			
+Tan dear	25605	-1	1			
+Tan dear	25606	-1	1			
+Tan dear	25607	-1	1			
+Tan dear	25608	-1	1			
+Tan dear	25609	-1	1			
+Tan dear	25610	-1	1			
+Tan dear	25612	-1	1			
+Tan dear	56077	-1	1			
+Tan dear	48027	-1	1			
+Tan dear	60779	-1	1			
+Tan free	60378	-1	1			
+Tan free	60379	-1	1			
+Tan free	60380	-1	1			
+Tan free	60381	-1	1			
+Tan free	60382	-1	1			
+Tan free	60383	-1	1			
+Tan free	60384	-1	1			
+Tan free	60385	-1	1			
+Tan free	60386	-1	1			
+Tan free	60365	-1	1			
+Tan free	60294	-1	1			
+Tan free	60780	-1	1			
+# Stone cutting (RS Wiki: Sandstone, Granite; 1 tick, sandstone with a knife) and the molten-glass sandbag alternative.
+# Crafting wiki pass: granite 5kg -> 2kg, extra fine sand and the clay ring moved to crafting-wikipass-950.tsv.
+Craft	6971	-1	1		946	
+Craft	6975	-1	1		946	
+Craft	6979	-1	1			
+Craft	41548	-1	1		946	
+Craft	41549	-1	1		946	
+Craft	41550	-1	1		946	
+Craft	41551	-1	1			
+Melt glass	1775	32626	2	1783,9943		
+object	787					
+object	8717					
+object	66849					
+object	85047					
+object	94179					
+object	107722					
+object	133390					
+object	136757					
+object	3200					
+object	4310					
+object	5092					
+object	5093					
+object	20375					
+object	34801					
+object	61335					
+object	66848					
+object	94062					
+object	107724					
+object	126741					
+object	133378					
+object	3198					
+object	4308					
+object	5087					
+object	11601					
+object	34802					
+object	61334					
+object	66847					
+object	94063					
+object	107723					
+object	126742					
+object	133377					
+object	1344					
+object	2645					
+object	4373					
+object	10814					
+object	22726					
+object	94066					
+object	127767					
+object	133386					
+npc	680					
+npc	804					
+npc	1041					
+npc	2320					
+npc	2824					
+npc	20281					
+npc	20778					
+npc	24556					
+npc	28212					
+npc	32553					
+item	1633					
+item	1734					

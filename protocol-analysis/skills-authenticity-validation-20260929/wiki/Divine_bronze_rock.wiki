@@ -1,0 +1,95 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine bronze rock
+|image = [[File:Divine bronze rock.png]]
+|release = [[20 August]] [[2013]]
+|update = Divination Skill - Now Live
+|members = No
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 360
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to mine copper and tin ore. Others may use your mining rock, and have a chance to give you additional ore in noted form when they do. Mining requires a minimum Mining level of 1.
+|weight = 0.5
+|leagueRegion = No
+|id = 29294
+|calcvalue = {GETotalqty¦name1=Pale energy¦qty1=20¦name2=Copper ore¦qty2=10¦name3=Tin ore¦qty3=10}
+}}
+[[File:Divine bronze rock detail.png|left|150px]]
+The '''divine bronze rock''' is an item that could be created at level 1 [[Divination]], using 20 [[pale energy]], 10 [[copper ore]], and 10 [[tin ore]]. 
+
+It can then be mined by anyone for copper and tin ore. If anyone other than the owner mines it, the owner may be granted extra copper or tin ore as notes.
+
+It is one of several Divine locations that may be used in the creation of an [[Inferior locator]].
+
+==Mining info==
+{{Mining info
+|name = Divine bronze rock
+|level = 1
+|xp = 
+|tool = [[Pickaxes|Pickaxe]]
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = No
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 1.2
+|mat1 = Pale energy
+|mat1qty = 20
+|mat2 = Copper ore
+|mat2qty = 10
+|mat3 = Tin ore
+|mat3qty = 10
+|output1 = Divine bronze rock
+|output1cost = no
+|bucket=no
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineMining|name=Copper ore|level=1|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Copper ore|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|name=noted|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsLineMining|name=Tin ore|level=1|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Tin ore|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|name=noted}}}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 1
+|category = divination
+|calcvalue = {#expr:{{GEP|Pale energy|20}} + {{GEP|Copper ore|10}} + {{GEP|Tin ore|10}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=patch|update=Patch Notes (7 May 2019)|date=7 May 2019}}
+** The ore divine locations have been graphically updated.
+
+* {{UL|type=patch|update=Patch Notes (28 January 2019)|date=28 January 2019}}
+** Now correctly requires 10 tin and 10 copper ore to create.
+
+* {{UL|type=update|update=Divination Skill - Now Live|date=20 August 2013}}
+** Added to game.
+}}
+
+{{Divine locations}}
+{{Mining}}

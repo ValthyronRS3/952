@@ -1,0 +1,35 @@
+FAIL: Full manual: the basic attack fires every 3 ticks, swings on ticks [1, 7, 13, 19, 25]
+FAIL: Full manual: the basic attack fires every 3 ticks, swings on ticks [1, 7, 13, 19, 25]
+FAIL: Full manual: the basic attack fires every 3 ticks, swings on ticks [1, 7, 13, 19, 25]
+FAIL: Full manual: the basic attack fires every 3 ticks, swings on ticks [1, 7, 13, 19, 25]
+FAIL: Full manual: ten swings in thirty ticks, saw [1, 7, 13, 19, 25]
+FAIL: Full manual: a Strength-1 Bronze 2h swing is at most 30 LP (basic attack 110-130% of AD 18), saw [17, 15, 18, 7, 10] engine HP
+FAIL: Revolution: the basic attack fires every 3 ticks, swings on ticks [1, 7, 13, 19, 25]
+FAIL: Revolution: the basic attack fires every 3 ticks, swings on ticks [1, 7, 13, 19, 25]
+FAIL: Revolution: the basic attack fires every 3 ticks, swings on ticks [1, 7, 13, 19, 25]
+FAIL: Revolution: the basic attack fires every 3 ticks, swings on ticks [1, 7, 13, 19, 25]
+FAIL: Revolution: ten swings in thirty ticks, saw [1, 7, 13, 19, 25]
+FAIL: Revolution: the same basic attack and the same 9%: [9, 12, 10, 19, 9] [90, 90, 90, 90, 90]
+FAIL: Classic: the basic attack fires every 3 ticks, swings on ticks [1, 7, 13, 19, 25]
+FAIL: Classic: the basic attack fires every 3 ticks, swings on ticks [1, 7, 13, 19, 25]
+FAIL: Classic: the basic attack fires every 3 ticks, swings on ticks [1, 7, 13, 19, 25]
+FAIL: Classic: the basic attack fires every 3 ticks, swings on ticks [1, 7, 13, 19, 25]
+FAIL: Classic: ten swings in thirty ticks, saw [1, 7, 13, 19, 25]
+FAIL: Classic: the basic attack at regular ability damage, never the Legacy 230% window, saw [7, 21, 16, 8, 15]
+FAIL: Classic: the basic attack pays NO adrenaline, saw [90, 90, 90, 90, 90]
+FAIL: bare hands swing every 3 ticks too: 75 in 300 ticks
+FAIL: about one Strength-1 punch in ten shows 10 LP (AD 3 x 120% x 28% hit chance = 1.0 LP), saw 0 of 75
+FAIL: the Man's RS3 hit chance on Defence 1 with no armour is 60 x 120 / 44 -> 100%, saw 68 of 98 (the RS2 roll gave 68%)
+FAIL: Man landings are rolled in life points (0-100 LP), not 0-or-100: [0, 10]
+FAIL: at most one Man landing in five shows the 100-LP maximum, saw 39 of 98
+STATS Full manual swings [17, 15, 18, 7, 10] on ticks [1, 7, 13, 19, 25], adrenaline [90, 90, 90, 90, 90]
+STATS Revolution swings [9, 12, 10, 19, 9]; Classic swings [7, 21, 16, 8, 15], adrenaline [90, 90, 90, 90, 90]
+STATS unarmed: 0 of 75 punches showed 10 LP
+STATS Man: 68 of 98 swings accurate; landings (engine HP) [0, 10], 39 of 98 at 100 LP
+FAIL: an unarmed press names the missing weapon, not the target [messages: Attack a nearby creature before using Adaptive Strike.]
+FAIL: a Bronze 2h with a leather body (no roster row) queues Adaptive Strike [messages: Adaptive Strike currently supports plain metal weapons and armour.]
+FAIL: the Settings row 'Classic Combat Mode' selects Classic [messages: This combat mode is not available yet on the local server.]
+FAIL: the Settings row 'Revolution Combat Mode' selects Revolution [messages: This combat mode is not available yet on the local server.]
+FAIL: the Settings row 'Full Manual' selects Full manual [messages: This combat mode is not available yet on the local server.]
+FAIL: an armed player out of combat can cast Berserk [messages: Berserk needs a supported melee weapon.]
+Exception in thread "main" java.lang.AssertionError: 30 of 1493 combat-math checks failed

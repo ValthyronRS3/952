@@ -1,0 +1,53 @@
+# 910 -> 950 NPC identity remap for the legacy data/npcs/spawns.json rows the
+# id-validity gate refuses.
+# legacyId	targetId	legacyName	cacheName	wikiPage	verdictWas	evidence
+#
+# GENERATED - edit tools/npcwiki/RemapTableGenerator.java and its source harvest,
+# do not hand-edit.
+#
+# Native950IdValidity answers one question - does this id still mean what the 910
+# data meant? - and refuses everything else, correctly: id 42 is a Sheep in 910 and
+# 'Bill' in 950, and spawning it would put the wrong creature on the tile. This table
+# does not loosen that gate. It answers a different question for the refused ids:
+# WHICH creature did the 910 row mean, and what is that creature's id in THIS cache?
+#
+# Evidence required for every row below, all of it:
+#   1. the 910 definition's own name (protocol-analysis/id-validity/legacy-910-dump.json);
+#   2. what the RS3 wiki calls that creature today - the old title is kept as a redirect,
+#      so 'Tribesman' resolves to 'Wandering warrior' and 'Ali the Barman' to
+#      'Faisal the Barman';
+#   3. a wiki INFOBOX publishing the target id under that name - never a map pin, which
+#      can be years stale - on a page with no removal date;
+#   4. the installed 950 cache decoding the target id to exactly that name, with the raw
+#      bytes pinned in npc-remap-950.properties.
+# Where several 950 ids carry the name, the winner is the legacy id itself when it still
+# carries it, else the single id matching the 910 row's size, level and options, else a
+# set of ids indistinguishable from one another (lowest taken). Anything else stays
+# refused: reports/r2-npcwiki-remap-refusals.tsv lists every id that did, with the reason.
+#
+# 23 candidates -> 23 rows over 21 target ids, rescuing 85 spawn placements.
+# 16 of them keep the legacy id: the creature was renamed or restyled
+# between 910 and 950 and the gate could not tell that from a repurpose; the wiki can.
+191	191	Tribesman	Wandering warrior	Wandering warrior	repurposed	wiki redirect Tribesman -> Wandering warrior; same id; the wiki confirms the rename
+636	636	Cheerleader	Cheerleader	Cheerleader	repurposed	910 name; same id; the 950 cache still carries the 910 name
+931	26836	Jungle savage	Jungle dweller	Jungle dweller	repurposed	wiki redirect Jungle savage -> Jungle dweller
+1327	1327	Bear Cub	Bear cub	Bear cub	repurposed	910 name; same id; the 950 cache still carries the 910 name
+1328	1328	Unicorn Foal	Foal	Foal (white)	renamed	wiki redirect Unicorn Foal -> Foal (white); same id; the wiki confirms the rename
+1329	1329	Black unicorn Foal	Foal	Foal (black)	renamed	wiki redirect Black unicorn Foal -> Foal (black); same id; the wiki confirms the rename
+1631	1631	Rockslug	Rock slug	Rock slug	renamed	wiki redirect Rockslug -> Rock slug; same id; the wiki confirms the rename
+1632	1632	Rockslug	Rock slug	Rock slug	renamed	wiki redirect Rockslug -> Rock slug; same id; the wiki confirms the rename
+2333	2333	Vasquen	Vasquen	Vasquen	repurposed	910 name; same id; the 950 cache still carries the 910 name
+2335	2335	Dreven	Dreven	Dreven	repurposed	910 name; same id; the 950 cache still carries the 910 name
+3340	18932	Giant mole	Giant mole	Giant mole	repurposed	910 name; 4 indistinguishable 950 variants; lowest id taken
+3341	18938	Baby mole	Baby mole	Baby mole	repurposed	910 name
+3342	18938	Baby mole	Baby mole	Baby mole	repurposed	910 name
+3343	18938	Baby mole	Baby mole	Baby mole	repurposed	910 name
+3404	3404	Teplin Macagan	Teplin Macagan	Teplin Macagan	repurposed	910 name; same id; the 950 cache still carries the 910 name
+4455	4455	Fairy Fixit	Fairy Fixit	Fairy Fixit	repurposed	910 name; same id; the 950 cache still carries the 910 name
+5146	32642	Li'l lamb	Li'l lamb	Li'l lamb	repurposed	910 name
+6210	6210	Hellhound	Hellhound	Hellhound (God Wars Dungeon)	repurposed	910 name; same id; the 950 cache still carries the 910 name
+9711	9711	Rewards trader	Marmaros the rewards trader	Marmaros the rewards trader	renamed	wiki redirect Rewards trader -> Marmaros the rewards trader; same id; the wiki confirms the rename
+14847	16045	Melee training dummy	Melee training dummy	Training dummy	repurposed	910 name; 12 indistinguishable 950 variants; lowest id taken
+16554	16554	The Partner	The Partner	The Partner	repurposed	910 name; same id; the 950 cache still carries the 910 name
+22487	22487	Hellhound	Hellhound	Hellhound (Heart of Gielinor)	repurposed	910 name; same id; the 950 cache still carries the 910 name
+25513	25513	Solak	Solak, Guardian of the Grove	Solak, Guardian of the Grove	renamed	wiki redirect Solak -> Solak, Guardian of the Grove; same id; the wiki confirms the rename

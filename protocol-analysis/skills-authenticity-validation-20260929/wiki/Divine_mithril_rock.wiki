@@ -1,0 +1,87 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine mithril rock
+|image = [[File:Divine mithril rock.png]]
+|release = [[20 August]] [[2013]]
+|update = Divination Skill - Now Live
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 3050
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to mine mithril ore. Others may use your mining rock, and have a chance to give you additional ore in noted form when they do. Mining requires a minimum Mining level of 30.
+|weight = 0.5
+|leagueRegion = No
+|id = 29297
+|calcvalue = {GETotalqty¦name1=Glowing energy¦qty1=30¦name2=Mithril ore¦qty2=20}
+}}
+[[File:Divine mithril rock detail.png|left|125px]]
+The '''Divine mithril rock''' is an item that could be created at level 30 [[Divination]], using 30 [[glowing energy]] and 20 [[mithril ore]]. It can then be mined by anyone with a [[Mining]] level of 30 for mithril ore. If anyone other than the owner mines it, the owner can randomly be awarded noted mithril ore.
+
+Daily Challenges '''cannot''' be completed with the use of a Divine mithril rock.
+
+==Mining info==
+{{Mining info
+|name = Divine mithril rock
+|level = 30
+|xp = 
+|tool = [[Pickaxes|Pickaxe]]
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 30
+|skill1boostable = 
+|skill1exp = 13.1
+|mat1 = Glowing energy
+|mat1img = Glowing energy 10.png
+|mat1qty = 30
+|mat2 = Mithril ore
+|mat2qty = 20
+|output1 = Divine mithril rock
+|output1cost = No
+|bucket = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineMining|name=Mithril ore|level=30|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Mithril ore|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 30
+|category = divination
+|calcvalue = {#expr:{{GEP|Glowing energy|30}} + {{GEP|Mithril ore|20}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=patch|update=Patch Notes (7 May 2019)|date=7 May 2019}}
+** The ore divine locations have been graphically updated.
+
+* {{UL|type=update|update=Divination Skill - Now Live|date=20 August 2013}}
+** Added to game.
+}}
+
+{{Divine locations}}
+{{Mining}}

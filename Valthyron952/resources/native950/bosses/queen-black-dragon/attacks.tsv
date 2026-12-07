@@ -1,0 +1,13 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Bite	15454	MELEE	-	0	2480	0.5	ROLL	LANDING	0	6	-	-	-	Queen Black Dragon	Infobox Monster	37182339	max_melee = 2,480	-
+Swipe	15454	RANGED	-	0	2480	0.5	ROLL	LANDING	0	6	-	-	-	Queen Black Dragon	Infobox Monster	37182339	max_ranged = 2,480	-
+Dragonfire	15454	MAGIC	-	0	2480	0	ALWAYS	LANDING	0	6	-	-	-	Queen Black Dragon/Strategies	Overview	37107887	This attack will hit over 1500 without any dragonfire protection; however it is reduced to the low 400s with full antifire protection.	APX-qbd-breath-protection
+Firewall	15454	MAGIC	-	2500	2500	0	ALWAYS	LANDING	0	6	-	-	-	Queen Black Dragon/Strategies	Attacks: Fire wall	37107887	750 damage is dealt per hit if you are using super antifires, 1875 damage is dealt while using regular antifires, or 2500 damage without any dragonfire protection.	-
+Extreme centre	15454	MAGIC	-	6500	6500	0	ALWAYS	LANDING	0	6	-	-	-	Queen Black Dragon	Infobox Monster	37182339	max_spec = 6,500	-
+Extreme edge	15454	MAGIC	-	2500	2500	0	ALWAYS	LANDING	0	6	-	-	-	Queen Black Dragon/Strategies	Attacks: Extreme dragon breath	37107887	2500 (7500)	-
+Cloud	15454	TYPELESS	HARD	1050	1500	0	ALWAYS	LANDING	0	6	-	-	-	Queen Black Dragon/Strategies	Attacks: Tortured souls	37107887	dealing at least 1050 hard typeless damage on whatever it comes in contact with (up to 1500 on players)	-
+Platform	15454	TYPELESS	HARD	1500	1500	0	ALWAYS	LANDING	0	6	-	-	-	Queen Black Dragon/Strategies	Overview	37107887	Standing on one of these platforms for too long at once deals 1500 typeless damage every few seconds	APX-qbd-platform-cadence
+Convulsion	15454	TYPELESS	HARD	2000	2000	0	ALWAYS	LANDING	0	6	-	-	-	Queen Black Dragon/Strategies	Overview	37107887	the player begins receiving constant hard typeless hits of 2000 from the artefact until it is activated	APX-qbd-convulsion-cadence
+const:extremeCentreWest	15454	TYPELESS	HARD	1439	1439	0	ALWAYS	LANDING	0	0	-	-	-	Queen Black Dragon/Strategies	Attacks: Extreme dragon breath	37107887	Standing in the middle (the first artefact) and the two columns of tiles on either side of the actual platform will deal increased damage	-
+const:extremeCentreEast	15454	TYPELESS	HARD	1443	1443	0	ALWAYS	LANDING	0	0	-	-	-	Queen Black Dragon/Strategies	Attacks: Extreme dragon breath	37107887	Standing in the middle (the first artefact) and the two columns of tiles on either side of the actual platform will deal increased damage	-
+const:platformSouth	15454	TYPELESS	HARD	6364	6364	0	ALWAYS	LANDING	0	0	-	-	-	Queen Black Dragon/Strategies	Attacks: Extreme dragon breath	37107887	standing on the sides of both platforms, or in the middle at the water platform will deal less damage	-

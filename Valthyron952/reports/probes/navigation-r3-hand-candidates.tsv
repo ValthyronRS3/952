@@ -1,0 +1,4 @@
+# Round-3 hand candidates: returns and entrances the WIDENED traversal scan made visible, each with the legacy destination.
+# id	name	x	y	plane	option	kind	destX	destY	destPlane	replace	mapId	approachX	approachY	source
+32069	Tunnel	2646	9377	0	Pass through	EXIT	2631	2997	0					legacy ObjectHandler.java:2594 (id == 32069 -> useStairs(-1, new WorldTile(2631, 2997, 0))); the widened traversal scan finds the placement the first scan's option list could not see ('Pass through' was not in it), and the shipped row 3379 'Cave entrance' [Enter] @2629,2998,0 -> 2646,9378,0 lands right in front of it, so without this row that cave is one-way
+32068	Tunnel	2647	9377	0	Pass through	EXIT	2631	2997	0					the second tile of the SAME two-tile tunnel mouth as 32069 @2646,9377,0: the 950 map places both as type-0 walls with the same name, rotation and 'Pass through' option on adjacent tiles, and the legacy handler answers only the first. Stated inference, not a citation

@@ -1,0 +1,6 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.ItemDefinitions;import com.rs.cache.loaders.NPCDefinitions;import java.nio.file.Paths;import java.security.MessageDigest;
+public final class Native950CraftingGemBagsProbe{
+ static void pin(String kind,int index,int shift,int id)throws Exception{byte[] raw=Cache.STORE.getIndexes()[index].getFile(id>>>shift,id&((1<<shift)-1));StringBuilder hash=new StringBuilder();for(byte b:MessageDigest.getInstance("SHA-256").digest(raw))hash.append(String.format("%02x",b&255));System.out.println(kind+"."+id+"="+hash);}
+ public static void main(String[]args)throws Exception{Cache.initFlatReadOnly(Paths.get(args[0]));for(int id:new int[]{18338,31455}){ItemDefinitions d=ItemDefinitions.getItemDefinitions(id);System.out.println(id+" "+d.name+" inv="+java.util.Arrays.toString(d.inventoryOptions)+" 1264="+d.clientScriptData.get(1264)+" 1265="+d.clientScriptData.get(1265)+" 4840="+d.getCSOpcode(4840,-1)+" ordinary="+Native950InventoryMenu.usesOrdinaryOperations(id));pin("item",19,8,id);}NPCDefinitions n=NPCDefinitions.getNPCDefinitions(9711);System.out.println("npc9711 "+n.name+" ops="+java.util.Arrays.toString(n.menuOptions));pin("npc",18,7,9711);}
+}

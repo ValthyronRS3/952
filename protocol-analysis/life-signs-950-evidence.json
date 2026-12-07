@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "id": 29290,
+      "name": "Sign of life",
+      "equipSlot": 17,
+      "stackable": false,
+      "inventoryCooldownOption": 3,
+      "sha256": "c4c0e031322a5974360083306b7daedcd520f3a255ff8b2ea934aca1316047c3",
+      "cache": "19/114/106"
+    },
+    {
+      "id": 29292,
+      "name": "Portent of life",
+      "equipSlot": -1,
+      "stackable": false,
+      "inventoryCooldownOption": 3,
+      "sha256": "7b6910cfcaf3cdeb29afe0c8425da122d943aa9722a39c288969ece0413a1873",
+      "cache": "19/114/108"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://runescape.wiki/w/Sign_of_life",
+      "snapshot": "protocol-analysis/wiki-life-signs/Sign_of_life.txt",
+      "sha256": "f3192dc9d4db1ea5e94fccd3adf68c50a517defb62d701e47f9540b5c29f5b51"
+    },
+    {
+      "url": "https://runescape.wiki/w/Portent_of_life",
+      "snapshot": "protocol-analysis/wiki-life-signs/Portent_of_life.txt",
+      "sha256": "dd2d6fb7159607caaeddc342f6e87aece3bafc70ad8660ee37dcc8dc10b14520"
+    }
+  ],
+  "mechanics": {
+    "heal": "25% of current maximum life points, integer floor and minimum1",
+    "cooldownMillis": 3600000,
+    "offlineCountdown": true,
+    "featureTag": 16,
+    "scope": "Ordinary equipped sign or backpack portent at native PvM lethal-hit boundary. Equipped sign before backpack portent is explicit local precedence, not a claimed retail priority.",
+    "limits": "No guessed animation/buff packet. No Death variants, Defence cape, Death Support, Immortality, PvP/controller/dungeon exceptions or all-death-source claim."
+  },
+  "definitionValidation": "Runtime strict decoder independently validates name, slot, unnoted/unbound/unlent/unsharded shape, nonstackable and option3. Existing Divination catalogue already creates both items."
+}

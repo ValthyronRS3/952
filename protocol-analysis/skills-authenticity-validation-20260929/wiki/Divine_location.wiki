@@ -1,0 +1,666 @@
+{{Otheruses|def=no|locations of wisp colonies|Energy rift}}
+{{Historical article|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{HasCalculator|Calculator:Divination/Divine_locations}}
+[[File:Divine bronze rock detail.png|right|150px]]
+A '''divine location''' is a gathering node that can be placed almost anywhere using the [[Divination]] skill. They are useful for six skills, with divine locations covering a range of levels within those skills. You will need the required level to harvest from them, as boosts will not work. 
+
+The placer of a divine location may receive noted (if not stackable) resources and extra experience from that location if another player uses it. The chance of the placer receiving noted resources is usually 40%, except with [[divine adamantite rock]]s (30%), [[divine box trap]]s (30%), and [[divine runite rock]]s (20%). However, the placer can only receive contributions from up to five players at once. This feature allows players to make full use of their Divination, even if they don't have the gathering skills required to use their divine locations. Players receive normal experience for these actions even if they themselves don't have the required level to use their divine locations. Items received this way still count toward the daily limit.{{Reset|soft}}Divine locations reset each day at 00:00 UTC once you have lobbied. Gathering from a divine location will not count towards [[Challenge System|challenges]], and will not grant [[Equipment level|item experience]] to the gathering tool used. However, it did count towards relevant [[Yak Track]] tasks.
+
+There is no official world for divine locations; however, the [[Lumbridge Market]]  or [[Fort Forinthry]] bank chests on world 84 are popular spots for them, as is world 3 [[Grand Exchange]] for free players. Divine yews are placed at [[Burthorpe]] on world 48 (2600 total skill level required) at 00:00 every day and on world 140 at 17:00 every day.
+
+==Limitations==
+[[File:Placing divine box trap.gif|150px|thumb|A player placing a divine box trap]]
+One divine location could be created per day. After filling the third [[Memory-storage bot (Juna)|memory storage bot]] in [[Hall of Memories]], the player could create up to three divine locations per day. This limit was shared across all divine locations. 
+
+All divine locations remain active for 5 minutes unless interacted with then will remain active for approximately 30 seconds after first interaction, with the exception of the [[Divine herb patch III]] (~25 seconds), the [[Divine magic tree]] (~25 seconds), and the [[Divine runite rock]] (and higher rocks) (~15 seconds). The owner of the divine location gathers an item from the divine location every 1.8 seconds.
+
+There is no limit on how many locations players can place per day. A player can still place a divine location after they have reached their daily limit but they will not be able to collect from it and will not receive any noted resources.
+
+An [[Ironman Mode]] player cannot harvest from other people's divine locations, nor do they receive noted materials from other people using their placed location. A [[Group Ironman Mode]] player can harvest from divine locations of other players within the same group.
+
+Players may only collect a certain number of resources from divine locations per day, both through their own gathering and contributions from a created location, based on their total level at the start of the day, and will be notified when they are close to their daily limit, reaching a maximum cap of 250 resources. The maximum cap may be increased by 50% or 100% for a single day by using [[vis wax]].
+
+If a player has reached the resource cap and gains another 10 total levels on the same day (thus increasing the daily limit), they will not be able to gain the additional cap difference until reset. Players can check how many resources they have gathered through the [[quick chat]] phrase "I have gathered ... items from divine locations today." Alternatively, choosing the "Check limit" option on a divine location in the backpack or examining a placed divine location will prompt the message "You have gathered X/Y items from divine locations today."
+
+<math>DailyLimit=\left\lfloor \frac{\min(TotalLevel, 2500)}{10} \right\rfloor</math>
+{| class="wikitable"
+|+ Calculator
+| style="border:0px !important" |Total level
+| style="border:0px !important" class="jcInput" |<nowiki>name=skillstat_total_level|type=int|value=0|range=35,2736|sublist=calcresourcelimit</nowiki>
+| colspan="2" style="border:0px !important" class="jcInput" |<nowiki>name=daily|type=output|value= gives you 0 resources per day.</nowiki>
+|}
+
+<div class="jcCookies">variables=skillstat_total_level</div>
+<div class="jcSub">calcresourcelimit|
+let(level, skillstat_total_level)
+if (level > 2500) {
+  let(cap, 250)
+}{
+  let(cap, floor(level/10))
+}
+let(daily, " gives you " + cap + " resources per day.")
+</div>
+
+Some divine locations count more towards this limit:
+
+{| class="wikitable lighttable sortable"
+|-
+! Item type
+! Location
+! Resource count
+|-
+| Hunter
+| [[Divine deadfall trap|Deadfall trap]]
+| 2
+|-
+| Herbs
+| [[Divine herb patch I|Herb patch I]]
+| 2
+|-
+| Logs
+| [[Divine magic tree|Magic tree]]
+| 2
+|-
+| Fish
+| [[Divine lobster bubble|Lobster bubble]]
+| 2
+|-
+| Fish
+| [[Divine swordfish bubble|Swordfish bubble]]
+| 2
+|-
+|Fish
+|[[Divine shark bubble|Shark bubble]]
+|2
+|-
+| Ore
+| [[Divine adamantite rock|Adamantite rock]]
+| 3
+|-
+| Fish
+| [[Divine cavefish bubble|Cavefish bubble]]
+| 3
+|-
+| Herbs
+| [[Divine herb patch II|Herb patch II]]
+| 4
+|-
+| Divination
+| [[Divine simulacrum I|Simulacrum I]]
+| 4
+|-
+| Fish
+| [[Divine rocktail bubble|Rocktail bubble]]
+| 4
+|-
+| Divination
+| [[Divine simulacrum II|Simulacrum II]]
+| 4
+|-
+| Hunter
+| [[Divine box trap|Box trap]]
+| 5
+|-
+|Ore
+|[[Divine luminite rock|Luminite rock]]
+|6
+|-
+|Ore
+|[[Divine runite rock|Runite rock]]
+|6
+|-
+| Herbs
+| [[Divine herb patch III|Herb patch III]]
+| 8
+|-
+| Ore
+| [[Divine orichalcite rock|Orichalcite rock]]
+| 25
+|-
+| Ore
+| [[Divine drakolith rock|Drakolith rock]]
+| 25
+|-
+| Ore
+| [[Divine necrite rock|Necrite rock]]
+| 25
+|-
+| Ore
+| [[Divine phasmatite rock|Phasmatite rock]]
+| 25
+|-
+| Ore
+| [[Divine banite rock|Banite rock]]
+| 25
+|-
+| Ore
+| [[Divine light animica rock|Light animica rock]]
+| 25
+|-
+| Ore
+| [[Divine dark animica rock|Dark animica rock]]
+| 25
+|}
+
+==Divine trees==
+[[File:Chopping divine tree.gif|frame|Gathering resources from a divine maple tree.]]
+These require a [[Woodcutting]] level to use. The owner will receive noted logs if other players use the location. The [[Inferno adze]]'s and [[Seer's headband]]'s special effects do not work with divine trees. However, the [[Lumberjack clothing]] bonus experience will work on divine trees.
+
+{| class="wikitable sortable align-center-1 align-center-4 align-center-5 align-center-6 align-center-7 align-center-8"
+|-
+! {{skill clickpic|Divination}} level
+! class="unsortable" | Tree
+! class="unsortable" | Materials
+! class="unsortable" | {{skill clickpic|Divination}} XP
+! class="unsortable" | {{skill clickpic|Woodcutting}} level
+! Resource count
+! XP per collection
+! XP per resource
+! GE price per collection
+! GE price per resource
+|-
+| 7 || {{plink|Divine tree}} || 5 {{x}} {{plink|Pale energy}}<br>20 {{x}} {{plink|Logs}}|| 1.8|| 1|| 1|| 25|| 25|| {{Coins|{{GEP|Logs}}}}|| {{Coins|{{GEP|Logs}}}}
+|-
+| 13|| {{plink|Divine oak tree}}|| 15 {{x}} {{plink|Flickering energy}}<br>20 {{x}} {{plink|Oak logs}}|| 5.1|| 10|| 1|| 37.5|| 37.5|| {{Coins|{{GEP|Oak logs}}}}|| {{Coins|{{GEP|Oak logs}}}}
+|-
+| 21|| {{plink|Divine willow tree}}|| 20 {{x}} {{plink|Bright energy}}<br>20 {{x}} {{plink|Willow logs}}|| 7.2|| 20|| 1|| 67.5|| 67.5|| {{Coins|{{GEP|Willow logs}}}}|| {{Coins|{{GEP|Willow logs}}}}
+|-
+| 44||{{plink|Divine maple tree}}|| 25 {{x}} {{plink|Sparkling energy}}<br>20 {{x}} {{plink|Maple logs}}|| 9.3|| 40|| 1|| 100|| 100|| {{Coins|{{GEP|Maple logs}}}}|| {{Coins|{{GEP|Maple logs}}}}
+|-
+| 71|| {{plink|Divine yew tree}}|| 30 {{x}} {{plink|Lustrous energy}}<br>20 {{x}} {{plink|Yew logs}}|| 13.2|| 70|| 1|| 175|| 175|| {{Coins|{{GEP|Yew logs}}}}|| {{Coins|{{GEP|Yew logs}}}}
+|-
+| 83|| {{plink|Divine magic tree}}|| 40 {{x}} {{plink|Brilliant energy}}<br>5 {{x}} {{plink|Magic logs}}|| 18|| 80|| 2|| 250|| 125|| {{Coins|{{GEP|Magic logs}}}}|| {{Coins|{{GEP|Magic logs}} / 2 }}
+|}
+
+==Divine rocks==
+[[File:Mining divine rock.gif|frame|Gathering resources from a divine bane rock.]]
+These require a [[Mining]] level to use. The owner will receive noted ore if other players use the location. The special effects of the [[Varrock armour]] and [[Shooting Star (status)|Shooting Star buff]] do not work when mining divine rocks. However, the [[Golden mining suit]] bonus experience will work on divine rocks.
+
+{| class="wikitable sortable align-center-1 align-center-4 align-center-5 align-center-6 align-center-7 align-center-8"
+! {{skill clickpic|Divination}} level
+! class="unsortable" | Rock
+! class="unsortable" | Materials
+! class="unsortable" | {{skill clickpic|Divination}} XP
+! class="unsortable" | {{skill clickpic|Mining}} level
+! Resource count
+! XP per collection
+! XP per resource
+! GE price per collection
+! GE price per resource
+|-
+| 1
+| {{plink|Divine bronze rock}}
+| 20 {{x}} {{plink|Pale energy}}<br>10 {{x}} {{plink|Tin ore}}<br>10 {{x}} {{plink|Copper ore}}
+| 1.2
+| 1
+| 1
+| 17.5
+| 17.5
+| {{Coins|({{GEP|Copper ore}}+{{GEP|Tin ore}})/2}}
+| {{Coins|({{GEP|Copper ore}}+{{GEP|Tin ore}})/2}}
+|-
+| 10
+| {{plink|Divine iron rock}}
+| 20 {{x}} {{plink|Flickering energy}}<br>20 {{x}} {{plink|Iron ore}}
+| 4
+| 10
+| 1
+| 35
+| 35
+| {{Coins|{{GEP|Iron ore}}}}
+| {{Coins|{{GEP|Iron ore}}}}
+|-
+| 20
+| {{plink|Divine coal rock}}
+| 30 {{x}} {{plink|Bright energy}}<br>20 {{x}} {{plink|Coal}}
+| 7.2
+| 20
+| 1
+| 50
+| 50
+| {{Coins|{{GEP|Coal}}}}
+| {{Coins|{{GEP|Coal}}}}
+|-
+| 30
+| {{plink|Divine mithril rock}}
+| 30 {{x}} {{plink|Glowing energy}}<br>20 {{x}} {{plink|Mithril ore}}
+| 13.1
+| 30
+| 1
+| 80
+| 80
+| {{Coins|{{GEP|Mithril ore}}}}
+| {{Coins|{{GEP|Mithril ore}}}}
+|-
+| 40
+| {{plink|Divine adamantite rock}}
+| 40 {{x}} {{plink|Sparkling energy}}<br>25 {{x}} {{plink|Adamantite ore}}
+| 15.3
+| 40
+| 3
+| 95
+| 31.7
+| {{Coins|{{GEP|Adamantite ore}}}}
+| {{Coins|{{GEP|Adamantite ore|1/3}}}}
+|-
+| 40
+| {{plink|Divine luminite rock}}
+| 80 {{x}} {{plink|Sparkling energy}}<br>25 {{x}} {{plink|Luminite}}
+| 22
+| 40
+| 6
+| 95
+| 15.8
+| {{Coins|{{GEP|Luminite}}}}
+| {{Coins|{{GEP|Luminite|1/6}}}}
+|-
+| 50
+| {{plink|Divine runite rock}}
+| 80 {{x}} {{plink|Gleaming energy}}<br>25 {{x}} {{plink|Runite ore}}
+| 22
+| 50
+| 6
+| 125
+| 20.8
+| {{Coins|{{GEP|Runite ore}}}}
+| {{Coins|{{GEP|Runite ore|1/6}}}}
+|-
+| 60
+| {{plink|Divine orichalcite rock}}
+| 120 {{x}} {{plink|Vibrant energy}}<br>25 {{x}} {{plink|Orichalcite ore}}
+| 30
+| 60
+| 25
+| 200
+| 8
+| {{coins|{{GEP|Orichalcite ore}}}}
+| {{coins|{{GEP|Orichalcite ore|1/25}}}}
+|-
+| 60
+| {{plink|Divine drakolith rock}}
+| 120 {{x}} {{plink|Vibrant energy}}<br>25 {{x}} {{plink|Drakolith}}
+| 30
+| 60
+| 25
+| 200
+| 8
+| {{coins|{{GEP|Drakolith}}}}
+| {{coins|{{GEP|Drakolith|1/25}}}}
+|-
+| 70
+| {{plink|Divine necrite rock}}
+| 120 {{x}} {{plink|Lustrous energy}}<br>25 {{x}} {{plink|Necrite ore}}
+| 36
+| 70
+| 25
+| 325
+| 13
+| {{coins|{{GEP|Necrite ore}}}}
+| {{coins|{{GEP|Necrite ore|1/25}}}}
+|-
+| 70
+| {{plink|Divine phasmatite rock}}
+| 120 {{x}} {{plink|Lustrous energy}}<br>25 {{x}} {{plink|Phasmatite}}
+| 36
+| 70
+| 25
+| 325
+| 13
+| {{coins|{{GEP|Phasmatite}}}}
+| {{coins|{{GEP|Phasmatite|1/25}}}}
+|-
+| 80
+| {{plink|Divine banite rock}}
+| 160 {{x}} {{plink|Brilliant energy}}<br>25 {{x}} {{plink|Banite ore}}
+| 45
+| 80
+| 25
+| 475
+| 19
+| {{coins|{{GEP|Banite ore}}}}
+| {{coins|{{GEP|Banite ore|1/25}}}}
+|-
+| 90
+| {{plink|Divine light animica rock}}
+| 200 {{x}} {{plink|Luminous energy}}<br>25 {{x}} {{plink|Light animica}}
+| 60
+| 90
+| 25
+| 600
+| 24
+| {{coins|{{GEP|Light animica}}}}
+| {{coins|{{GEP|Light animica|1/25}}}}
+|-
+| 90
+| {{plink|Divine dark animica rock}}
+| 200 {{x}} {{plink|Luminous energy}}<br>25 {{x}} {{plink|Dark animica}}
+| 60
+| 90
+| 25
+| 600
+| 24
+| {{coins|{{GEP|Dark animica}}}}
+| {{coins|{{GEP|Dark animica|1/25}}}}
+|}
+
+==Divine fishing bubbles==
+[[File:Fishing divine bubble.gif|frame|Gathering resources from a divine fishing bubble.]]
+These require a [[Fishing]] level to use. The owner will receive noted fish if other players use the location. The [[fishing outfit]] does provide bonus experience while harvesting divine fishing bubbles, but [[Shark outfit]]'s consume ability does not work.
+
+[[Divine salmon bubble]]s and [[divine lobster bubble]]s can be rewarded from [[oak casket]]s; [[divine swordfish bubble]]s and [[divine shark bubble]]s from [[teak casket]]s; and [[divine cavefish bubble]]s and [[divine rocktail bubble]]s from [[mahogany casket]]s.
+
+{| class="wikitable sortable align-center-1 align-center-4 align-center-5 align-center-6 align-center-7 align-center-8"
+|-
+! {{skill clickpic|Divination}} level
+! class="unsortable" | Bubble
+! class="unsortable" | Materials
+! class="unsortable" | {{skill clickpic|Divination}} XP
+! class="unsortable" | {{skill clickpic|Fishing}} level
+! Resource count
+! XP per collection
+! XP per resource
+! GE price per collection
+! GE price per resource
+|-
+| 1
+| {{plink|Divine crayfish bubble}}
+| 5 {{x}} {{plink|Pale energy}}<br>20 {{x}} {{plink|Raw crayfish}}
+| 1
+| 1
+| 1
+| 10
+| 10
+| {{Coins|{{GEP|Raw crayfish}}}}
+| {{Coins|{{GEP|Raw crayfish}}}}
+|-
+| 11
+| {{plink|Divine herring bubble}}
+| 15 {{x}} {{plink|Flickering energy}}<br>20 {{x}} {{plink|Raw herring}}
+| 3
+| 10
+| 1
+| 30
+| 30
+| {{Coins|{{GEP|Raw herring}}}}
+| {{Coins|{{GEP|Raw herring}}}}
+|-
+| 20
+| {{plink|Divine trout bubble}}
+| 15 {{x}} {{plink|Bright energy}}<br>20 {{x}} {{plink|Raw trout}}
+| 5
+| 20
+| 1
+| 50
+| 50
+| {{Coins|{{GEP|Raw trout}}}}
+| {{Coins|{{GEP|Raw trout}}}}
+|-
+| 30
+| {{plink|Divine salmon bubble}}
+| 45 {{x}} {{plink|Glowing energy}}<br>20 {{x}} {{plink|Raw salmon}}
+| 7
+| 30
+| 1
+| 70
+| 70
+| {{Coins|{{GEP|Raw salmon}}}}
+| {{Coins|{{GEP|Raw salmon}}}}
+|-
+| 41
+| {{plink|Divine lobster bubble}}
+| 70 {{x}} {{plink|Sparkling energy}}<br>20 {{x}} {{plink|Raw lobster}}
+| 10
+| 40
+| 2
+| 90
+| 45
+| {{Coins|{{GEP|Raw lobster}}}}
+| {{Coins|{{GEP|Raw lobster}} / 2 }}
+|-
+| 53
+| {{plink|Divine swordfish bubble}}
+| 70 {{x}} {{plink|Gleaming energy}}<br>20 {{x}} {{plink|Raw swordfish}}
+| 13
+| 50
+| 2
+| 100
+| 50
+| {{Coins|{{GEP|Raw swordfish}}}}
+| {{Coins|{{GEP|Raw swordfish}} / 2 }}
+|-
+| 79
+| {{plink|Divine shark bubble}}
+| 60 {{x}} {{plink|Lustrous energy}}<br>20 {{x}} {{plink|Raw shark}}
+| 16
+| 76
+| 2
+| 110
+| 55
+| {{Coins|{{GEP|Raw shark}}}}
+| {{Coins|{{GEP|Raw shark}} / 2 }}
+|-
+| 89
+| {{plink|Divine cavefish bubble}}
+| 70 {{x}} {{plink|Radiant energy}}<br>15 {{x}} {{plink|Raw cavefish}}
+| 20
+| 85
+| 3
+| 300
+| 100
+| {{Coins|{{GEP|Raw cavefish}}}}
+| {{Coins|{{GEP|Raw cavefish}} / 3 }}
+|-
+| 91
+| {{plink|Divine rocktail bubble}}
+| 80 {{x}} {{plink|Luminous energy}}<br>10 {{x}} {{plink|Raw rocktail}}
+| 21
+| 90
+| 4
+| 380
+| 95
+| {{Coins|{{GEP|Raw rocktail}}}}
+| {{Coins|{{GEP|Raw rocktail}} / 4 }}
+|}
+
+==Divine herb patches==
+[[File:Picking divine herb patch.gif|frame|Gathering resources from a divine herb patch.]]
+These require a [[Farming]] level to use. The owner will receive noted herbs if other players use the location. Unlike the trees and rocks, these give multiple types of rewards, depending on the Farming level of the person using it.
+
+{| class="wikitable sortable align-center-1 align-center-4 align-center-5 align-center-6 align-center-7 align-center-8"
+|-
+! {{skill clickpic|Divination}} level
+! class="unsortable" | Patch
+! class="unsortable" | Materials
+! class="unsortable" | {{skill clickpic|Divination}} XP
+! class="unsortable" | {{skill clickpic|Farming}} level
+! Resource count
+! Avg XP per collection
+! Avg XP per resource
+! Avg GE price per collection
+! Avg GE price per resource
+|-
+| 12
+| {{plink|Divine herb patch I}}
+| 5 {{x}} {{plink|Flickering energy}}<br>10 {{x}} {{plink|Clean guam}}
+| 3.1
+| 9
+| 2
+| 24.9
+| 12.5
+| {{Coins| ( {{GEP|Grimy guam}}+{{GEP|Grimy marrentill}}+{{GEP|Grimy tarromin}}+{{GEP|Grimy harralander}}+{{GEP|Grimy ranarr}}+{{GEP|Grimy spirit weed}}+{{GEP|Grimy toadflax}} ) / 7 }}
+| {{Coins| ( {{GEP|Grimy guam}}+{{GEP|Grimy marrentill}}+{{GEP|Grimy tarromin}}+{{GEP|Grimy harralander}}+{{GEP|Grimy ranarr}}+{{GEP|Grimy spirit weed}}+{{GEP|Grimy toadflax}} ) / 14 }}
+|-
+| 51
+| {{plink|Divine herb patch II}}
+| 20 {{x}} {{plink|Gleaming energy}}<br>20 {{x}} {{plink|Clean irit}}
+| 11.3
+| 44
+| 4
+| 67.9
+| 17.0
+| {{Coins| ( {{GEP|Grimy irit}}+{{GEP|Grimy wergali}}+{{GEP|Grimy avantoe}}+{{GEP|Grimy kwuarm}}+{{GEP|Grimy snapdragon}} ) / 5 }}
+| {{Coins| ( {{GEP|Grimy irit}}+{{GEP|Grimy wergali}}+{{GEP|Grimy avantoe}}+{{GEP|Grimy kwuarm}}+{{GEP|Grimy snapdragon}} ) / 20 }}
+|-
+| 82
+| {{plink|Divine herb patch III}}
+| 10 {{x}} {{plink|Brilliant energy}}<br>5 {{x}} {{plink|Clean cadantine}}
+| 17.5
+| 67
+| 8
+| 200.7
+| 25.1
+| {{Coins| ( {{GEP|Grimy cadantine}}+{{GEP|Grimy lantadyme}}+{{GEP|Grimy dwarf weed}}+{{GEP|Grimy torstol}}+{{GEP|Grimy fellstalk}} ) / 5 }}
+| {{Coins| ( {{GEP|Grimy cadantine}}+{{GEP|Grimy lantadyme}}+{{GEP|Grimy dwarf weed}}+{{GEP|Grimy torstol}}+{{GEP|Grimy fellstalk}} ) / 40 }}
+|}
+
+==Divine hunter spots==
+[[File:Searching divine box trap.gif|frame|Gathering resources from a divine box trap.]]
+These require a [[Hunter]] level to use. The owner will receive noted hunter materials if other players use the location. Unlike the trees and rocks, these give multiple types of rewards, depending on the Hunter level of the person using it. The [[Enhanced yaktwee stick]] bonus experience will work on divine hunter spots.
+
+{| class="wikitable sortable align-center-1 align-center-4 align-center-5 align-center-6 align-center-7 align-center-8"
+|-
+! {{skill clickpic|Divination}} level
+! class="unsortable" | Trap
+! class="unsortable" | Materials
+! class="unsortable" | {{skill clickpic|Divination}} XP
+! class="unsortable" | {{skill clickpic|Hunter}} level
+! Resource count
+! Avg XP per collection
+! Avg XP per resource
+! Avg GE price per collection
+! Avg GE price per resource
+|-
+| 4
+| {{plink|Divine kebbit burrow}}
+| 25 {{x}} {{plink|Pale energy}}<br>20 {{x}} {{plink|Raw beast meat}}
+| 1.3
+| 1
+| 1
+| 93.1
+| 93.1
+| {{Coins| ( {{GEP|Polar kebbit fur}}+{{GEP|Raw beast meat}}+{{GEP|Common kebbit fur}}*2+{{GEP|Feldip weasel fur}}*2+{{GEP|Desert devil fur}}*2+{{GEP|Long kebbit spike}} ) / 6 }}
+| {{Coins| ( {{GEP|Polar kebbit fur}}+{{GEP|Raw beast meat}}+{{GEP|Common kebbit fur}}*2+{{GEP|Feldip weasel fur}}*2+{{GEP|Desert devil fur}}*2+{{GEP|Long kebbit spike}} ) / 6 }}
+|-
+| 24
+| {{plink|Divine bird snare}}
+| 30 {{x}} {{plink|Bright energy}}<br>20 {{x}} {{plink|Raw bird meat}}
+| 5.4
+| 1
+| 1
+| 69.0
+| 69.0
+| {{Coins| ( {{GEP|Red feather}}*4+{{GEP|Raw bird meat}}+{{GEP|Red feather}}*5+{{GEP|Yellow feather}}*5+{{GEP|Orange feather}}*4+{{GEP|Blue feather}}*4+{{GEP|Stripy feather}}*3+{{GEP|Wimpy feather}}*3 ) / 8 }}
+| {{Coins| ( {{GEP|Red feather}}*4+{{GEP|Raw bird meat}}+{{GEP|Red feather}}*5+{{GEP|Yellow feather}}*5+{{GEP|Orange feather}}*4+{{GEP|Blue feather}}*4+{{GEP|Stripy feather}}*3+{{GEP|Wimpy feather}}*3 ) / 8 }}
+|-
+| 34
+| {{plink|Divine deadfall trap}}
+| 45 {{x}} {{plink|Glowing energy}}<br>24 {{x}} {{plink|Kebbit claws}}
+| 7.5
+| 23
+| 2
+| 180
+| 90
+| {{Coins| ( {{GEP|Kebbit claws}}+{{GEP|Barb-tail harpoon}}*2+{{GEP|Kebbit spike}}+{{GEP|Diseased kebbit fur}}*2+{{GEP|Kebbit teeth}} ) / 5 }}
+| {{Coins| ( {{GEP|Kebbit claws}}+{{GEP|Barb-tail harpoon}}*2+{{GEP|Kebbit spike}}+{{GEP|Diseased kebbit fur}}*2+{{GEP|Kebbit teeth}} ) / 10 }}
+|-
+| 64
+| {{plink|Divine box trap}}
+| 45 {{x}} {{plink|Vibrant energy}}<br>20 {{x}} {{plink|Chinchompa}}
+| 13.4
+| 53
+| 5
+| 490.9
+| 98.2
+| {{Coins| ( {{GEP|Chinchompa}}+{{GEP|Red chinchompa}}+{{GEP|Raw pawya meat}}+{{GEP|Grenwall spikes}}*2 ) / 4 }}
+| {{Coins| ( {{GEP|Chinchompa}}+{{GEP|Red chinchompa}}+{{GEP|Raw pawya meat}}+{{GEP|Grenwall spikes}}*2 ) / 20 }}
+|}
+
+==Divine simulacrum==
+These require a [[Divination]] level to use. Additionally, these require [[Fate of the Gods]] completed to create. The owner receives divine energy and noted portents and signs if other players use the location. Unlike the trees and rocks, these give multiple types of rewards, depending on the Divination level of the person using it.
+
+{| class="wikitable sortable align-center-1 align-center-4 align-center-5"
+! {{skill clickpic|Divination}} level
+! class="unsortable" | Simulacrum
+! class="unsortable" | Materials
+! class="unsortable" | {{skill clickpic|Divination}} XP
+! class="unsortable" | {{skill clickpic|Divination}} level
+! Resource count
+! Avg XP per collection
+! Avg XP per resource
+|-
+| 75
+| {{plink|Divine simulacrum I}}
+| 100 {{x}} {{plink|Elder energy}}
+| 16
+| 65
+| rowspan="2" style="text-align:center" | 4
+| 
+|
+|-
+| 92
+| {{plink|Divine simulacrum II}}
+| 100 {{x}} {{plink|Elder energy}}
+| 16
+| 86
+|
+|
+|}
+
+==Memorial to Guthix==
+A buff from the [[Memorial to Guthix]] after handing in [[druid engram]] and activating it, Shared knowledge, divine locations will grant the players 125% experience but yield no items.
+
+This setting can be toggled on/off by the [[fountain of energy]] at the Memorial to Guthix. Although the players do not receive items, this is still affected by the resource gathering limit.
+
+==Guthixian cache boost==
+When completing a [[Guthixian cache]] one can gain certain benefits for up to 5 minutes. Included in these benefits is the following:
+
+* 10% chance for double loot from divine locations, at no extra cost to the player's gathering limit. Upon occurring, the player gets the message: {{RSFont|color=#36a51b|You received double loot, as you recently completed a Guthix cache!}}
+** Does not activate for [[Divine simulacrum|divine simulacrums]].
+** If players have the "Shared Knowledge" perk from Memorial to Guthix active, they will instead receive 25% extra experience for each double loot activation instead of items.
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=April Patch Week|date=7 April 2026}}
+** Removed all 'divine location' references from Faizan Augour's dialogue.
+
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=patch|update=June Patch Week - This Week In RuneScape|date=2 June 2025}}
+** The quickchat message "I have gathered X items from divine locations today" now has a quick response option of the same message.
+** Examining a placed divine location tells you how much you have gathered today.
+** Altered the text on the "Check limit" option on a divine location.
+
+* {{UL|type=patch|update=This Week In RuneScape: Prime Gaming & Steam News|date=19 July 2021}}
+** You will now receive a warning message when attempting to use a [[Dwarven tool]] in resource mode on a divine location while the '[[Memorial to Guthix#Prestiging|Shared Knowledge]]' buff is active. Previously, the buffs would wipe each other out and players would lose both benefits while still consuming tool charges.
+
+* {{UL|type=patch|update=Patch Notes (7 May 2019)|date=7 May 2019}}
+** New divine locations have been added for Mining up to [[light animica]] & [[dark animica]], and the level requirements have been readjusted for the current divine rocks in-game.
+** The ore divine locations have been graphically updated.
+
+* {{UL|type=patch|update=Patch Notes (7 January 2019)|date=7 January 2019}}
+** Divine location rocks have had their [[Divination]] requirements lowered to match the new mining requirements. [[Divine luminite]] has been added, but higher tier divine locations have not been added at this time.
+
+* {{UL|type=patch|update=Patch Notes (19 June 2017)|date=19 June 2017}}
+** Placing a Divine location no longer blocks auto-deploying [[protean traps]].
+
+* {{UL|type=patch|update=Patch Notes (17 November 2014)|date=17 November 2014}}
+** Mining from divine locations will now show the crystal pickaxe if the player possesses one.
+
+* {{UL|type=ninja|update=Patch Notes (23 June 2014)|date=23 June 2014}}
+** Players will now receive XP from other players using their divine locations.
+
+* {{UL|type=patch|update=Patch Notes (10 September 2013)|date=10 September 2013}}
+** Tweaks have been made to the woodcutting animations for divine locations.
+}}
+
+==Trivia==
+* Divine locations appear on the [[minimap]], with each location's marker roughly matching its shape and colour.
+* Prior to its removal, use of the [[Mahjarrat aura]] would increase the resource cap by 5%.
+* Divine locations in the [[Gorajo resource dungeon]] worked differently, persisting for much longer than a player-made variant.
+
+{{Divine locations}}
+[[pt:Locais divinos]]

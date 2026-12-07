@@ -1,0 +1,66 @@
+0000 0511 push         (0, 0)
+0001 0592 istore       1
+0002 0511 push         (0, 0)
+0003 0592 istore       2
+0004 0511 push         (0, 0)
+0005 0592 istore       3
+0006 0511 push         (0, 0)
+0007 0592 istore       4
+0008 035e iload        0
+0009 035e iload        2
+0010 00ab              1
+0011 0713 branch       15
+0012 035e iload        2
+0013 0592 istore       3
+0014 035e iload        2
+0015 0511 push         (0, 0)
+0016 0511 push         (0, 0)
+0017 0511 push         (0, 11607)
+0018 035e iload        1
+0019 067c              0
+0020 001d add          0
+0021 0592 istore       2
+0022 035e iload        1
+0023 0511 push         (0, 1)
+0024 001d add          0
+0025 0592 istore       1
+0026 0713 branch       -19
+0027 0511 push         (0, 0)
+0028 0592 istore       5
+0029 035e iload        3
+0030 0511 push         (0, 0)
+0031 0647 branch_eq    1
+0032 0713 branch       9
+0033 035e iload        0
+0034 0592 istore       5
+0035 035e iload        0
+0036 035e iload        2
+0037 0647 branch_eq    1
+0038 0713 branch       2
+0039 0511 push         (0, 1)
+0040 0592 istore       4
+0041 0713 branch       15
+0042 035e iload        0
+0043 035e iload        2
+0044 0647 branch_eq    1
+0045 0713 branch       7
+0046 035e iload        0
+0047 035e iload        3
+0048 0730              0
+0049 0592 istore       5
+0050 0511 push         (0, 1)
+0051 0592 istore       4
+0052 0713 branch       4
+0053 035e iload        0
+0054 035e iload        3
+0055 00c2              0
+0056 0592 istore       5
+0057 035e iload        1
+0058 035e iload        5
+0059 035e iload        4
+0060 0495 return       0
+0061 0511 push         (0, 0)
+0062 0511 push         (0, 0)
+0063 0511 push         (0, 0)
+0064 0495 return       0
+SWITCHES []

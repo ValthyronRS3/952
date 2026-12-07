@@ -1,0 +1,30 @@
+{
+  "official": {
+    "ranged": "https://secure.runescape.com/m=news/patch-notes-part-1---combat-style-modernisation",
+    "magic": "https://secure.runescape.com/m=news/patch-notes-part-2---combat-style-modernisation",
+    "conclusion": "Fixed per-ability impact timing independent of weapon and distance is explicit; integer basic delay is not specified."
+  },
+  "calculator": {
+    "file": "combat-authenticity-2026-09-30-wiki-rot-BnzL-RVP.js",
+    "sha256": "d7f23d850a607522b56baaa92d3c18fb247792970a656a00af153079a011aece",
+    "samples": {
+      "hit_delay:1": [
+        "e&&u<=n&&(o={dmgs:[],damageQueue:{},timers:JSON.parse(JSON.stringify(b)),tick:0,hit_delay:1,start_tick:0,cinderHitCount:0,poisonDamage:0,poisonPerTick:new Array(30).fill(0),lastAftershockProc:0,distributionStats:[],combatStyle:p._combatStyle||\"melee\",",
+        "c,d}function $l(e,r,t,i){var d;const n={dmgs:[],damageQueue:{},timers:{},tick:0,hit_delay:1,start_tick:0,cinderHitCount:0,poisonDamage:0,poisonPerTick:new Array(t).fill(0),lastAftershockProc:0,distributionStats:[],combatStyle:e._combatStyle||\"melee\",f"
+      ],
+      "const c=e.tick+e.hit_delay": [
+        "s),r[a.USE_RAW_ABILITY_DAMAGE]||(r[a.ABILITY_DAMAGE]=ct(r)),e.start_tick=e.tick;const c=e.tick+e.hit_delay;if((g=e.damageQueue)[c]??(g[c]=[]),dt(r,e.timers,t),t in _){const y=(d=_[t])==null?void 0:d.abilityClassification;Or(r,t)||(y===\"multihit\"?kt(e,r,t,c):y===\"ble"
+      ],
+      "function cr(e,r,t,i)": [
+        "st\"]&&(r[\"damage list\"]=r[\"damage list\"].map(()=>0)),r.minHit=0,r.varHit=0)}),e}function cr(e,r,t,i){let n=ka(r,t);Ha(r,n,e.timers,t).forEach(c=>{let g=c.ability;r.ability=g,Ma(r,c,e.timers,g).forEach(y=>{var u;r.isNulledTick&&(y=or(y)),(u=e.damageQueue)[i]??("
+      ]
+    },
+    "conclusion": "Calculator uses generic one-tick offset across styles; insufficient evidence for retail basic attack delay."
+  },
+  "unverified_observation": {
+    "url": "https://www.reddit.com/r/runescape/comments/1rjk3tj/hit_timings_feel_awful_in_the_new_system/",
+    "date": "2026-03-03",
+    "claim": "Ranged/Magic basic +2 ticks, Blitz +3 ticks; no current Jagex confirmation found. Do not promote this observation to verified rule."
+  },
+  "searched_wiki": "basic-impact-timing-wiki.json, basic-impact-timing2-wiki.json, timing3-wiki.json; current Magic(ability)37129731/Ranged(ability)37129730 do not specify impact delay."
+}

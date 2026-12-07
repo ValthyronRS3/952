@@ -1,0 +1,24 @@
+{{Dialogue|item}}
+
+==Recharge==
+===Without wearing an insignia===
+* {{RSFont|You don't have an insignia in your pocket slot to charge.}}
+
+===Wearing an insignia===
+* {{Tact|(With 100% charge:)}}
+** That item is already fully charged.
+* {{Tact|(With charge, but less than 100%:)}}
+** That item in your pocket slot still has [number]% charge remaining. Are you sure you want to recharge it now?
+** '''SELECT AN OPTION'''
+*** Yes, please recharge it.
+**** {{Tact|continue}}
+*** No thanks.
+**** {{Tact|end}}
+* {{Tact|removes=insignia recharge}}
+* {{Qact|The insignia becomes fully charged.}}
+* The insignia has been successfully charged to full.
+
+==Info==
+* The insignia recharge can be used on any of the reward insignias from Barbarian Assault.
+* This will cause the uncharged insignia to become active and provide its additional benefits, specific to each role.
+* You can obtain further insignia recharges as a lucky drop from the Penance Queen, or receive them as a guaranteed drop from the Penance King.

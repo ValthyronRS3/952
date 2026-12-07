@@ -1,0 +1,70 @@
+package com.rs.game.player.client;
+
+import com.rs.game.npc.NPC;
+import com.rs.game.player.dialogue.Dialogue;
+import com.rs.cache.loaders.ItemDefinitions;
+import java.util.List;
+
+/** Reclamation through the existing verified chatbox, using the authored Death in the City of Um. */
+public final class Native950DeathDialogue extends Dialogue {
+    private final NPC death;
+    private int stage,page,index;
+    private Native950DeathLedger.Row selected;
+    private boolean options;
+    public Native950DeathDialogue(NPC death){this.death=death;}
+    @Override public void start() {
+        if(!Native950DeathLedger.near(player,death)){end();return;}
+        try {
+            if(!Native950DeathLedger.warned(player)) {
+                stage=0;options=false;
+                sendDialogue("After your new-character free-death period, I will hold ordinary items beyond your protected items when you die."
+                        +" You can reclaim them here. This world uses cache item values for its fees; unusual or modified items remain with you.");
+            } else list();
+        }catch(IllegalArgumentException invalid){
+            stage=9;options=false;sendDialogue("Your reclaim record needs repair. Your items remain held and further deaths will keep your carried items.");
+        }
+    }
+    private void list() {
+        List<Native950DeathLedger.Row> rows=Native950DeathLedger.rows(player);
+        if(rows.isEmpty()){stage=9;options=false;sendDialogue("I have no items waiting for you.");return;}
+        if(page>=rows.size())page=0;
+        int count=Math.min(3,rows.size()-page);
+        String[] labels=new String[count+2];
+        for(int i=0;i<count;i++) {
+            Native950DeathLedger.Row row=rows.get(page+i);
+            labels[i]=row.amount+" x "+ItemDefinitions.getItemDefinitions(row.id).getName()+" ("+row.fee()+" coins)";
+        }
+        labels[count]="Next items";labels[count+1]="Leave";
+        stage=2;options=true;sendOptionsDialogue("Reclaim items (local cache valuation)",labels);
+    }
+    @Override public void run(int interfaceId,int componentId) {
+        if(!Native950DeathLedger.near(player,death)){end();return;}
+        if(stage==9){end();return;}
+        if(stage==0) {
+            stage=1;options=true;
+            sendOptionsDialogue("Do you understand the death and reclaim rules?","Yes, I understand.","Not yet.");return;
+        }
+        if(!options){end();return;}
+        options=false;
+        if(stage==1) {
+            if(componentId!=OPTION_1){end();return;}
+            Native950DeathLedger.acknowledge(player);list();return;
+        }
+        if(stage==2) {
+            List<Native950DeathLedger.Row> rows=Native950DeathLedger.rows(player);
+            int count=Math.min(3,Math.max(0,rows.size()-page));
+            int choice=componentId-OPTION_1;
+            if(choice<0||choice>count+1){end();return;}
+            if(choice==count){page+=3;list();return;}
+            if(choice==count+1){end();return;}
+            index=page+choice;selected=rows.get(index);stage=3;options=true;
+            sendOptionsDialogue("Reclaim this stack for "+selected.fee()+" coins?","Pay and reclaim.","Keep it in storage.");return;
+        }
+        if(stage==3) {
+            if(componentId!=OPTION_1){list();return;}
+            stage=9;sendDialogue(Native950DeathLedger.reclaim(player,index,selected));return;
+        }
+        end();
+    }
+    @Override public void finish() { }
+}

@@ -1,0 +1,34 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 0 of 16 rows are blocked.
+#
+# 16 source rows -> 16 placed rows over 12 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS2 shilo-taibwowannai (29 Sep 2026, hand edit): Duradel 8275 (the White Knights' Castle
+# version) x2 at planes 0+1 -> one Duradel 8466 (infobox version 'Slayer Master', SlayerMasterData id)
+# upstairs at 2869,2982,1 (wiki: 'found on the 2nd floor north of Fernahei's Fishing Hut'); Lapalok 8467
+# removed - he replaces Duradel only after While Guthix Sleeps (pin wrapper 8483, varbit 11754: 0 -> 8466).
+517	2870	2972	0	0	Fernahei	shilo
+8466	2869	2982	1	0	Duradel	shilo
+500	2883	2951	0	0	Mosol Rei	shilo
+514	2870	2974	1	0	Seravel	shilo
+505	2870	2954	0	5	Undead one	shilo
+504	2871	2951	0	5	Undead one	shilo
+5355	2872	2954	0	5	Undead one	shilo
+5358	2873	2951	0	5	Undead one	shilo
+505	2876	2947	0	5	Undead one	shilo
+5355	2876	2951	0	5	Undead one	shilo
+5356	2876	2955	0	5	Undead one	shilo
+504	2876	2957	0	5	Undead one	shilo
+5357	2877	2959	0	5	Undead one	shilo
+513	2857	2963	0	0	Yohnus	shilo

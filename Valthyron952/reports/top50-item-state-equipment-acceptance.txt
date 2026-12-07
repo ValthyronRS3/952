@@ -1,0 +1,68 @@
+[19 Sep 2026, 6:48:43 AM] [INFO] Modern read-only cache initiated from <project>\cache
+[19 Sep 2026, 6:48:43 AM] [INFO] ServiceProvider active and waiting for requests.
+[19 Sep 2026, 6:48:43 AM] [INFO] ServiceProvider => native 947 tick wheel installed; legacy WorldThread and pools are not started.
+[Valthyron952] Toolbelt default tools are unverified without the legacy enum chain (13730 -> 6979/6980 -> 2433); starting every belt on this cache empty
+[Valthyron952] UI bindings: loaded 11 slots, 15 interfaces, 119 vars, 139 scripts, 7 ops against the 950 cache
+[Valthyron952] Installed the allow-list id resolver from the 950 binding table
+[Valthyron952] M3 skills slot opens interface 1466 (binding 'skills')
+[Valthyron952] UI bindings: varp 10348 has no 950 binding (not declared in the binding table); rejected
+[Valthyron952] Dropped sendConfig(10348, 1): writer rejected varp 10348: id is not bound in the 947 table
+[Valthyron952] Dropped sendConfig(10348, 3): writer rejected varp 10348: id is not bound in the 947 table
+[Valthyron952] Dropped sendConfig(10348, 7): writer rejected varp 10348: id is not bound in the 947 table
+[Valthyron952] Dropped sendConfig(10348, 15): writer rejected varp 10348: id is not bound in the 947 table
+[Valthyron952] Interface action 1473:5 option=2 slot=0 item=58486
+[Valthyron952] Interaction rejected: You need Magic 99 to equip this item.
+[Valthyron952] Interface action 1473:5 option=2 slot=0 item=58486
+[Valthyron952] Interaction rejected: You need Magic 99 to equip this item.
+[Valthyron952] Interface action 1473:5 option=2 slot=0 item=58486
+[Valthyron952] Interaction rejected: You cannot change equipment right now.
+[Valthyron952] Interface action 1473:5 option=2 slot=1 item=1277
+[Valthyron952] Equipment equipped id=1277 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=2 item=1173
+[Valthyron952] Equipment equipped id=1173 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=0 item=58486
+[Valthyron952] Interaction rejected: The destination has no room for this item
+[Valthyron952] Interface action 1473:5 option=2 slot=0 item=58486
+[Valthyron952] Interaction rejected: You cannot remove or return that equipment here.
+[Valthyron952] Interface action 1473:5 option=2 slot=0 item=58486
+[Valthyron952] Equipment equipped id=58486 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=0 item=58486
+[Valthyron952] Interaction rejected: The item in that slot has changed
+[Valthyron952] Interface action 1473:5 option=2 slot=1 item=1173
+[Valthyron952] Equipment equipped id=1173 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=3 item=1053
+[Valthyron952] Equipment equipped id=1053 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=4 item=45543
+[Valthyron952] Equipment equipped id=45543 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=5 item=45541
+[Valthyron952] Equipment equipped id=45541 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=6 item=1635
+[Valthyron952] Equipment equipped id=1635 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=7 item=1007
+[Valthyron952] Equipment equipped id=1007 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=8 item=882
+[Valthyron952] Equipment equipped id=882 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=3 item=882
+[Valthyron952] Equipment equipped id=882 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=0 item=1277
+[Valthyron952] Equipment equipped id=1277 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1462:31 option=1 slot=3 item=1277
+[Valthyron952] Equipment removed id=1277 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=0 item=1277
+[Valthyron952] Equipment equipped id=1277 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1462:31 option=1 slot=3 item=1277
+[Valthyron952] Equipment removed id=1277 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1462:31 option=1 slot=13 item=882
+[Valthyron952] Equipment removed id=882 through the cache-driven equipment transaction
+[Valthyron952] Equipment equipped id=1053 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=0 item=1277
+[Valthyron952] Equipment equipped id=1277 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1473:5 option=2 slot=1 item=1277
+[Valthyron952] Interaction rejected: You cannot remove or return that equipment here.
+[Valthyron952] Interface action 1473:5 option=2 slot=1 item=1277
+[Valthyron952] Equipment equipped id=-1 through the cache-driven equipment transaction
+[Valthyron952] Interface action 1462:31 option=1 slot=3 item=1277
+[Valthyron952] Equipment removed id=1277 through the cache-driven equipment transaction
+PASS: actual-cache encrypted equipment preserves UUID/charges/XP and enforces removal callbacks between same-ID instances
+PASS: cache equipment requirements, staff/two-handed and shield swaps, full bags, controller vetoes, stale clicks, ammunition quantities, both genders and RAM save restore; 264 parsed950 frames
+LIMIT: item rendering still needs the real client; no account file, login or listening socket was used.

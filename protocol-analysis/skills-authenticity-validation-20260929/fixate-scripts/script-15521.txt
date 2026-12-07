@@ -1,0 +1,21 @@
+SCRIPT 15521 SWITCHES []
+0 0511 push         (0, 0)
+1 0195 setvar       35313920
+2 0511 push         (0, 0)
+3 0195 setvar       35314176
+4 0511 push         (0, 0)
+5 0195 setvar       35314432
+6 0511 push         (0, 0)
+7 0195 setvar       35314688
+8 0511 push         (0, 0)
+9 0195 setvar       35314944
+10 0511 push         (0, 0)
+11 0195 setvar       35315200
+12 0895 gosub        6431
+13 0511 push         (0, 1)
+14 0647 branch_eq    1
+15 0713 branch       3
+16 0511 push         (0, 1)
+17 0511 push         (0, 51380256)
+18 00e4              0
+19 0495 return       0

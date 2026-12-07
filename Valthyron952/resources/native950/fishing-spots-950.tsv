@@ -1,0 +1,201 @@
+# Fourth-pass Fishing spot table for revision 950. Owned by the Fishing skill; do not edit from another skill.
+# One row per (NPC id, native menu slot). The slot is the 1-based client menu index: slot 1 is menu option index 0
+# and slot 3 is index 2, which is how the 950 fishing-spot definitions lay out "Net/-/Bait", "Lure/-/Bait",
+# "Cage/-/Harpoon" and "Net/-/Harpoon". The option text must match the live 950 definition exactly before the row
+# is used, so a repurposed id can never quietly become a different spot.
+#
+# Site-to-id attribution comes from the wiki spot pages' Infobox NPC npcid lists
+# (Fishing spot (small fishing net, bait) / (lure, bait) / (cage, harpoon) / (big fishing net, harpoon) /
+# (crayfish) / (Karambwan) / (Holy Lake) / (frog spawn, eels) / (slimy eels) / (lava eels) / (Meiyerditch Dungeon) /
+# (Menaphos) / (Otto's Grotto) / (Piscatoris Fishing Colony), Cavefish shoal, Rocktail shoal, Minnow (fishing spot),
+# Prifddinas Waterfall Fishing). Every npc id is SHA-256 pinned in fishing-fourthpass-950.properties.
+#
+# role     tool family for substitute tools and the wiki highchance multipliers (Module:Fishing chance calculator).
+# tool     the item the row requires in the backpack or on the tool belt; 0 = none needed.
+# anim     pinned sequence id. delay: ticks between attempts (Fishing#Mechanics; 5 for the module's delay=5 fish).
+# modes    bait alternatives in priority order, "bait:FISH,FISH". bait 0 = no bait. The first mode whose bait the
+#          player holds is used, so stripy feathers take precedence over ordinary feathers at a Lure spot.
+# bare     fish attempted instead when barehanded fishing is learned and active (Barbarian Fishing); "-" if none.
+# back     item handed back when the mode's bait is consumed (the karambwan vessel empties); 0 = nothing.
+# flags    "nomatic" = the fishing rod-o-matic does not work here (Fishing rod-o-matic, Raw lava eel); "-" none.
+#
+# npc	slot	option	role	tool	anim	delay	modes	bare	back	flags	site	wiki
+#
+# Net/Bait family [Net,-,Bait]: shrimps+anchovies with a small net, sardine+herring with rod and bait.
+316	1	Net	NET	303	621	4	0:ANCHOVIES,SHRIMPS	-	0	-	Fishing Platform	Fishing spot (small fishing net, bait)
+316	3	Bait	ROD	307	622	4	313:HERRING,SARDINE	-	0	-	Fishing Platform	Fishing spot (small fishing net, bait)
+319	1	Net	NET	303	621	4	0:ANCHOVIES,SHRIMPS	-	0	-	Entrana	Fishing spot (small fishing net, bait)
+319	3	Bait	ROD	307	622	4	313:HERRING,SARDINE	-	0	-	Entrana	Fishing spot (small fishing net, bait)
+320	1	Net	NET	303	621	4	0:ANCHOVIES,SHRIMPS	-	0	-	Catherby	Fishing spot (small fishing net, bait)
+320	3	Bait	ROD	307	622	4	313:HERRING,SARDINE	-	0	-	Catherby	Fishing spot (small fishing net, bait)
+323	1	Net	NET	303	621	4	0:ANCHOVIES,SHRIMPS	-	0	-	Musa Point	Fishing spot (small fishing net, bait)
+323	3	Bait	ROD	307	622	4	313:HERRING,SARDINE	-	0	-	Musa Point	Fishing spot (small fishing net, bait)
+325	1	Net	NET	303	621	4	0:ANCHOVIES,SHRIMPS	-	0	-	Rimmington	Fishing spot (small fishing net, bait)
+325	3	Bait	ROD	307	622	4	313:HERRING,SARDINE	-	0	-	Rimmington	Fishing spot (small fishing net, bait)
+326	1	Net	NET	303	621	4	0:ANCHOVIES,SHRIMPS	-	0	-	Wilderness Bandit Camp	Fishing spot (small fishing net, bait)
+326	3	Bait	ROD	307	622	4	313:HERRING,SARDINE	-	0	-	Wilderness Bandit Camp	Fishing spot (small fishing net, bait)
+327	1	Net	NET	303	621	4	0:ANCHOVIES,SHRIMPS	-	0	-	Draynor Village	Fishing spot (small fishing net, bait)
+327	3	Bait	ROD	307	622	4	313:HERRING,SARDINE	-	0	-	Draynor Village	Fishing spot (small fishing net, bait)
+330	1	Net	NET	303	621	4	0:ANCHOVIES,SHRIMPS	-	0	-	Al Kharid	Fishing spot (small fishing net, bait)
+330	3	Bait	ROD	307	622	4	313:HERRING,SARDINE	-	0	-	Al Kharid	Fishing spot (small fishing net, bait)
+1331	1	Net	NET	303	621	4	0:ANCHOVIES,SHRIMPS	-	0	-	Rellekka	Fishing spot (small fishing net, bait)
+1331	3	Bait	ROD	307	622	4	313:HERRING,SARDINE	-	0	-	Rellekka	Fishing spot (small fishing net, bait)
+2724	1	Net	NET	303	621	4	0:ANCHOVIES,SHRIMPS	-	0	-	Barbarian Outpost	Fishing spot (small fishing net, bait)
+2724	3	Bait	ROD	307	622	4	313:HERRING,SARDINE	-	0	-	Barbarian Outpost	Fishing spot (small fishing net, bait)
+4908	1	Net	NET	303	621	4	0:ANCHOVIES,SHRIMPS	-	0	-	Lumbridge Swamp	Fishing spot (small fishing net, bait)
+4908	3	Bait	ROD	307	622	4	313:HERRING,SARDINE	-	0	-	Lumbridge Swamp	Fishing spot (small fishing net, bait)
+7045	1	Net	NET	303	621	4	0:ANCHOVIES,SHRIMPS	-	0	-	Feldip Hills	Fishing spot (small fishing net, bait)
+7045	3	Bait	ROD	307	622	4	313:HERRING,SARDINE	-	0	-	Feldip Hills	Fishing spot (small fishing net, bait)
+#
+# Lure/Bait family [Lure,-,Bait]: fly rod with feathers (trout/salmon) or stripy feathers (rainbow fish); rod and bait for pike.
+309	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	SW Tree Gnome Stronghold	Fishing spot (lure, bait)
+309	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	SW Tree Gnome Stronghold	Fishing spot (lure, bait)
+310	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	West of the Fishing Guild	Fishing spot (lure, bait)
+310	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	West of the Fishing Guild	Fishing spot (lure, bait)
+311	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	North of the Chaos Druid Tower	Fishing spot (lure, bait)
+311	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	North of the Chaos Druid Tower	Fishing spot (lure, bait)
+314	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	Fisher Realm	Fishing spot (lure, bait)
+314	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	Fisher Realm	Fishing spot (lure, bait)
+315	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	North of Seers Village	Fishing spot (lure, bait)
+315	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	North of Seers Village	Fishing spot (lure, bait)
+317	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	Shilo Village	Fishing spot (lure, bait)
+317	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	Shilo Village	Fishing spot (lure, bait)
+318	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	Entrana	Fishing spot (lure, bait)
+318	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	Entrana	Fishing spot (lure, bait)
+328	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	Barbarian Village	Fishing spot (lure, bait)
+328	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	Barbarian Village	Fishing spot (lure, bait)
+329	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	Lumbridge	Fishing spot (lure, bait)
+329	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	Lumbridge	Fishing spot (lure, bait)
+927	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	East of the Observatory	Fishing spot (lure, bait)
+927	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	East of the Observatory	Fishing spot (lure, bait)
+1189	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	Elf Camp	Fishing spot (lure, bait)
+1189	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	Elf Camp	Fishing spot (lure, bait)
+1190	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	East of the Elf Camp	Fishing spot (lure, bait)
+1190	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	East of the Elf Camp	Fishing spot (lure, bait)
+3019	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	Water Ravine Dungeon	Fishing spot (lure, bait)
+3019	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	Water Ravine Dungeon	Fishing spot (lure, bait)
+26461	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	Spirit grove	Fishing spot (lure, bait)
+26461	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	Spirit grove	Fishing spot (lure, bait)
+26462	1	Lure	FLYROD	309	622	4	10087:RAINBOW_FISH|314:SALMON,TROUT	-	0	-	Spirit grove	Fishing spot (lure, bait)
+26462	3	Bait	ROD	307	622	4	313:PIKE	-	0	-	Spirit grove	Fishing spot (lure, bait)
+#
+# Cage/Harpoon family [Cage,-,Harpoon]: lobster pot, and harpoon for swordfish/tuna (barehanded once Otto has taught it).
+312	1	Cage	POT	301	619	4	0:LOBSTER	-	0	-	Fishing Guild	Fishing spot (cage, harpoon)
+312	3	Harpoon	HARPOON	311	618	5	0:SWORDFISH,TUNA	SWORDFISH_BAREHAND,TUNA_BAREHAND	0	-	Fishing Guild	Fishing spot (cage, harpoon)
+321	1	Cage	POT	301	619	4	0:LOBSTER	-	0	-	Catherby	Fishing spot (cage, harpoon)
+321	3	Harpoon	HARPOON	311	618	5	0:SWORDFISH,TUNA	SWORDFISH_BAREHAND,TUNA_BAREHAND	0	-	Catherby	Fishing spot (cage, harpoon)
+324	1	Cage	POT	301	619	4	0:LOBSTER	-	0	-	Musa Point	Fishing spot (cage, harpoon)
+324	3	Harpoon	HARPOON	311	618	5	0:SWORDFISH,TUNA	SWORDFISH_BAREHAND,TUNA_BAREHAND	0	-	Musa Point	Fishing spot (cage, harpoon)
+1332	1	Cage	POT	301	619	4	0:LOBSTER	-	0	-	Rellekka	Fishing spot (cage, harpoon)
+1332	3	Harpoon	HARPOON	311	618	5	0:SWORDFISH,TUNA	SWORDFISH_BAREHAND,TUNA_BAREHAND	0	-	Rellekka	Fishing spot (cage, harpoon)
+1399	1	Cage	POT	301	619	4	0:LOBSTER	-	0	-	Miscellania	Fishing spot (cage, harpoon)
+1399	3	Harpoon	HARPOON	311	618	5	0:SWORDFISH,TUNA	SWORDFISH_BAREHAND,TUNA_BAREHAND	0	-	Miscellania	Fishing spot (cage, harpoon)
+3804	1	Cage	POT	301	619	4	0:LOBSTER	-	0	-	SE of the Demonic Ruins	Fishing spot (cage, harpoon)
+3804	3	Harpoon	HARPOON	311	618	5	0:SWORDFISH,TUNA	SWORDFISH_BAREHAND,TUNA_BAREHAND	0	-	SE of the Demonic Ruins	Fishing spot (cage, harpoon)
+5470	1	Cage	POT	301	619	4	0:LOBSTER	-	0	-	Jatizso	Fishing spot (cage, harpoon)
+5470	3	Harpoon	HARPOON	311	618	5	0:SWORDFISH,TUNA	SWORDFISH_BAREHAND,TUNA_BAREHAND	0	-	Jatizso	Fishing spot (cage, harpoon)
+7046	1	Cage	POT	301	619	4	0:LOBSTER	-	0	-	Feldip Hills	Fishing spot (cage, harpoon)
+7046	3	Harpoon	HARPOON	311	618	5	0:SWORDFISH,TUNA	SWORDFISH_BAREHAND,TUNA_BAREHAND	0	-	Feldip Hills	Fishing spot (cage, harpoon)
+26458	1	Cage	POT	301	619	4	0:LOBSTER	-	0	-	Spirit grove	Fishing spot (cage, harpoon)
+26458	3	Harpoon	HARPOON	311	618	5	0:SWORDFISH,TUNA	SWORDFISH_BAREHAND,TUNA_BAREHAND	0	-	Spirit grove	Fishing spot (cage, harpoon)
+26459	1	Cage	POT	301	619	4	0:LOBSTER	-	0	-	Spirit grove	Fishing spot (cage, harpoon)
+26459	3	Harpoon	HARPOON	311	618	5	0:SWORDFISH,TUNA	SWORDFISH_BAREHAND,TUNA_BAREHAND	0	-	Spirit grove	Fishing spot (cage, harpoon)
+26460	1	Cage	POT	301	619	4	0:LOBSTER	-	0	-	SE Anachronia	Fishing spot (cage, harpoon)
+26460	3	Harpoon	HARPOON	311	618	5	0:SWORDFISH,TUNA	SWORDFISH_BAREHAND,TUNA_BAREHAND	0	-	SE Anachronia	Fishing spot (cage, harpoon)
+#
+# Net/Harpoon family [Net,-,Harpoon]: big net (module order boots, seaweed, gloves, mackerel, oyster, casket, cod, bass) and harpoon for shark.
+313	1	Net	BIGNET	305	620	4	0:LEATHER_BOOTS,SEAWEED,LEATHER_GLOVES,MACKEREL,OYSTER,CASKET,COD,BASS	-	0	-	Fishing Guild	Fishing spot (big fishing net, harpoon)
+313	3	Harpoon	HARPOON	311	618	5	0:SHARK,GREAT_WHITE_SHARK	SHARK_BAREHAND	0	-	Fishing Guild	Fishing spot (big fishing net, harpoon)
+322	1	Net	BIGNET	305	620	4	0:LEATHER_BOOTS,SEAWEED,LEATHER_GLOVES,MACKEREL,OYSTER,CASKET,COD,BASS	-	0	-	Catherby	Fishing spot (big fishing net, harpoon)
+322	3	Harpoon	HARPOON	311	618	5	0:SHARK,GREAT_WHITE_SHARK	SHARK_BAREHAND	0	-	Catherby	Fishing spot (big fishing net, harpoon)
+1333	1	Net	BIGNET	305	620	4	0:LEATHER_BOOTS,SEAWEED,LEATHER_GLOVES,MACKEREL,OYSTER,CASKET,COD,BASS	-	0	-	Rellekka	Fishing spot (big fishing net, harpoon)
+1333	3	Harpoon	HARPOON	311	618	5	0:SHARK,GREAT_WHITE_SHARK	SHARK_BAREHAND	0	-	Rellekka	Fishing spot (big fishing net, harpoon)
+1405	1	Net	BIGNET	305	620	4	0:LEATHER_BOOTS,SEAWEED,LEATHER_GLOVES,MACKEREL,OYSTER,CASKET,COD,BASS	-	0	-	Ape Atoll	Fishing spot (big fishing net, harpoon)
+1405	3	Harpoon	HARPOON	311	618	5	0:SHARK,GREAT_WHITE_SHARK	SHARK_BAREHAND	0	-	Ape Atoll	Fishing spot (big fishing net, harpoon)
+1406	1	Net	BIGNET	305	620	4	0:LEATHER_BOOTS,SEAWEED,LEATHER_GLOVES,MACKEREL,OYSTER,CASKET,COD,BASS	-	0	-	Ape Atoll	Fishing spot (big fishing net, harpoon)
+1406	3	Harpoon	HARPOON	311	618	5	0:SHARK,GREAT_WHITE_SHARK	SHARK_BAREHAND	0	-	Ape Atoll	Fishing spot (big fishing net, harpoon)
+3574	1	Net	BIGNET	305	620	4	0:LEATHER_BOOTS,SEAWEED,LEATHER_GLOVES,MACKEREL,OYSTER,CASKET,COD,BASS	-	0	-	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+3574	3	Harpoon	HARPOON	311	618	5	0:SHARK,GREAT_WHITE_SHARK	SHARK_BAREHAND	0	-	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+3575	1	Net	BIGNET	305	620	4	0:LEATHER_BOOTS,SEAWEED,LEATHER_GLOVES,MACKEREL,OYSTER,CASKET,COD,BASS	-	0	-	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+3575	3	Harpoon	HARPOON	311	618	5	0:SHARK,GREAT_WHITE_SHARK	SHARK_BAREHAND	0	-	Burgh de Rott	Fishing spot (big fishing net, harpoon)
+5471	1	Net	BIGNET	305	620	4	0:LEATHER_BOOTS,SEAWEED,LEATHER_GLOVES,MACKEREL,OYSTER,CASKET,COD,BASS	-	0	-	Jatizso	Fishing spot (big fishing net, harpoon)
+5471	3	Harpoon	HARPOON	311	618	5	0:SHARK,GREAT_WHITE_SHARK	SHARK_BAREHAND	0	-	Jatizso	Fishing spot (big fishing net, harpoon)
+7044	1	Net	BIGNET	305	620	4	0:LEATHER_BOOTS,SEAWEED,LEATHER_GLOVES,MACKEREL,OYSTER,CASKET,COD,BASS	-	0	-	Feldip Hills	Fishing spot (big fishing net, harpoon)
+7044	3	Harpoon	HARPOON	311	618	5	0:SHARK,GREAT_WHITE_SHARK	SHARK_BAREHAND	0	-	Feldip Hills	Fishing spot (big fishing net, harpoon)
+20104	1	Net	BIGNET	305	620	4	0:LEATHER_BOOTS,SEAWEED,LEATHER_GLOVES,MACKEREL,OYSTER,CASKET,COD,BASS	-	0	-	Elf Camp	Fishing spot (big fishing net, harpoon)
+20104	3	Harpoon	HARPOON	311	618	5	0:SHARK,GREAT_WHITE_SHARK	SHARK_BAREHAND	0	-	Elf Camp	Fishing spot (big fishing net, harpoon)
+26463	1	Net	BIGNET	305	620	4	0:LEATHER_BOOTS,SEAWEED,LEATHER_GLOVES,MACKEREL,OYSTER,CASKET,COD,BASS	-	0	-	SE Anachronia	Fishing spot (big fishing net, harpoon)
+26463	3	Harpoon	HARPOON	311	618	5	0:SHARK,GREAT_WHITE_SHARK	SHARK_BAREHAND	0	-	SE Anachronia	Fishing spot (big fishing net, harpoon)
+#
+# Crayfish [Cage]: the level 1-20 free method. The wiki lists 6267, 6996, 7862, 7863 and 14907 for the three
+# crayfish sites without saying which id is at which site; 6996 is REPURPOSED in 950 and is deliberately absent.
+# SKILLS15 fishing: sequence 10009 holds the crayfish cage 13431 (CACHE-PROVEN, held item); 619 held the lobster pot 301.
+6267	1	Cage	CAGE	13431	10009	4	0:CRAYFISH	-	0	-	Lumbridge / Taverley / west of Sinclair Mansion	Fishing spot (crayfish)
+7862	1	Cage	CAGE	13431	10009	4	0:CRAYFISH	-	0	-	Lumbridge / Taverley / west of Sinclair Mansion	Fishing spot (crayfish)
+7863	1	Cage	CAGE	13431	10009	4	0:CRAYFISH	-	0	-	Lumbridge / Taverley / west of Sinclair Mansion	Fishing spot (crayfish)
+14907	1	Cage	CAGE	13431	10009	4	0:CRAYFISH	-	0	-	Lumbridge / Taverley / west of Sinclair Mansion	Fishing spot (crayfish)
+#
+# Named single-purpose spots.
+952	1	Net	NET	303	621	5	0:MONKFISH	-	0	-	Piscatoris Fishing Colony (910 roster id)	Raw monkfish
+3848	1	Net	NET	303	621	5	0:MONKFISH	-	0	-	Piscatoris Fishing Colony	Fishing spot (Piscatoris Fishing Colony)
+3848	3	Harpoon	HARPOON	311	618	5	0:SWORDFISH,TUNA	SWORDFISH_BAREHAND,TUNA_BAREHAND	0	-	Piscatoris Fishing Colony	Fishing spot (Piscatoris Fishing Colony)
+1174	1	Net	NET	303	621	4	0:KARAMBWANJI,SHRIMPS	-	0	-	Holy Lake	Fishing spot (Holy Lake)
+1176	1	Bait	VESSEL	3159	1193	4	3159:KARAMBWAN	-	3157	nomatic	North-east Karamja	Fishing spot (Karambwan)
+1177	1	Bait	VESSEL	3159	1193	4	3159:KARAMBWAN	-	3157	nomatic	North-east Karamja	Fishing spot (Karambwan)
+1178	1	Bait	VESSEL	3159	1193	4	3159:KARAMBWAN	-	3157	nomatic	North-east Karamja	Fishing spot (Karambwan)
+8841	1	Bait	ROD	307	622	5	313:CAVEFISH	-	0	-	Living Rock Caverns	Cavefish shoal
+8842	1	Bait	ROD	307	622	5	15263:ROCKTAIL	-	0	-	Living Rock Caverns	Rocktail shoal
+2067	1	Net	NET	303	621	4	0:FROG_SPAWN,SWAMP_WEED	-	0	-	Lumbridge Swamp Caves	Fishing spot (frog spawn, eels)
+2067	3	Bait	ROD	307	622	4	313:SLIMY_EEL,CAVE_EEL	-	0	-	Lumbridge Swamp Caves	Fishing spot (frog spawn, eels)
+2068	1	Net	NET	303	621	4	0:FROG_SPAWN,SWAMP_WEED	-	0	-	Lumbridge Swamp Caves	Fishing spot (frog spawn, eels)
+2068	3	Bait	ROD	307	622	4	313:SLIMY_EEL,CAVE_EEL	-	0	-	Lumbridge Swamp Caves	Fishing spot (frog spawn, eels)
+5748	1	Net	NET	303	621	4	0:FROG_SPAWN,SWAMP_WEED	-	0	-	Dorgesh-Kaan South Dungeon	Fishing spot (frog spawn, eels)
+5748	3	Bait	ROD	307	622	4	313:SLIMY_EEL,CAVE_EEL	-	0	-	Dorgesh-Kaan South Dungeon	Fishing spot (frog spawn, eels)
+5749	1	Net	NET	303	621	4	0:FROG_SPAWN,SWAMP_WEED	-	0	-	Dorgesh-Kaan South Dungeon	Fishing spot (frog spawn, eels)
+5749	3	Bait	ROD	307	622	4	313:SLIMY_EEL,CAVE_EEL	-	0	-	Dorgesh-Kaan South Dungeon	Fishing spot (frog spawn, eels)
+7636	3	Bait	ROD	307	622	4	313:SLIMY_EEL,CAVE_EEL	-	0	-	Meiyerditch Dungeon	Fishing spot (Meiyerditch Dungeon)
+1236	1	Bait	ROD	307	622	4	313:SLIMY_EEL	-	0	nomatic	Mort Myre	Fishing spot (slimy eels)
+1237	1	Bait	ROD	307	622	4	313:SLIMY_EEL	-	0	nomatic	Mort Myre	Fishing spot (slimy eels)
+1238	1	Bait	ROD	307	622	4	313:SLIMY_EEL	-	0	nomatic	Mort Myre	Fishing spot (slimy eels)
+800	1	Bait	OILYROD	1585	622	5	313:LAVA_EEL	-	0	nomatic	Taverley Dungeon	Fishing spot (lava eels)
+15020	1	Bait	OILYROD	1585	622	5	313:LAVA_EEL	-	0	nomatic	Wilderness Lava Maze	Fishing spot (lava eels)
+24571	1	Bait	ROD	307	622	4	313:BELTFISH,CATFISH,DESERT_SOLE	-	0	-	Menaphos	Fishing spot (Menaphos)
+24572	1	Bait	ROD	307	622	4	313:BELTFISH,CATFISH,DESERT_SOLE	-	0	-	Menaphos	Fishing spot (Menaphos)
+24573	1	Bait	ROD	307	622	4	313:BELTFISH,CATFISH,DESERT_SOLE	-	0	-	Menaphos	Fishing spot (Menaphos)
+24574	1	Bait	ROD	307	622	4	313:BELTFISH,CATFISH,DESERT_SOLE	-	0	-	Menaphos	Fishing spot (Menaphos)
+19298	1	Fish	ROD	307	622	4	0:MINNOW	-	0	-	Ashdale	Minnow (fishing spot)
+21778	1	Catch	ROD	307	622	4	0:SMALL_URCHIN	-	0	-	Prifddinas Waterfall	Prifddinas Waterfall Fishing
+21779	1	Catch	ROD	307	622	4	0:MEDIUM_URCHIN	-	0	-	Prifddinas Waterfall	Prifddinas Waterfall Fishing
+21780	1	Catch	ROD	307	622	4	0:LARGE_URCHIN	-	0	-	Prifddinas Waterfall	Prifddinas Waterfall Fishing
+#
+# Barbarian Fishing. Bait priority is the wiki's: fishing bait, then feathers, then fish offcuts, then caviar/roe.
+2722	1	Use-rod	BARBROD	11323	622	4	313:LEAPING_STURGEON,LEAPING_SALMON,LEAPING_TROUT|314:LEAPING_STURGEON,LEAPING_SALMON,LEAPING_TROUT|11334:LEAPING_STURGEON,LEAPING_SALMON,LEAPING_TROUT|11326:LEAPING_STURGEON,LEAPING_SALMON,LEAPING_TROUT|11324:LEAPING_STURGEON,LEAPING_SALMON,LEAPING_TROUT	-	0	-	Otto's Grotto	Fishing spot (Otto's Grotto)
+#
+# big8 arc pass: Fishing spot (Waiko) npcid 23132 [Bait] - rod + Wushanko fishing bait 37761, tarpon then seerfish in the
+# module's order; Fishing spot (Whale's Maw) npcids 23133,23134 [Net] - big fishing net, seerfish then sillago. Delay 4
+# (the module's default). Spawns: resources/native950/arc/arc-npcs-950.tsv (the wiki pins).
+23132	1	Bait	ROD	307	622	4	37761:TARPON,SEERFISH	-	0	-	Waiko	Fishing spot (Waiko)
+23133	1	Net	BIGNET	305	620	4	0:SEERFISH,SILLAGO	-	0	-	Whale's Maw	Fishing spot (Whale's Maw)
+23134	1	Net	BIGNET	305	620	4	0:SEERFISH,SILLAGO	-	0	-	Whale's Maw	Fishing spot (Whale's Maw)
+# big8 arc pass: Wobbegong spot 23136 [Fish] on uncharted isles (spawned by Native950ArcUncharted).
+23136	1	Fish	ROD	307	622	4	37761:WOBBEGONG	-	0	-	Uncharted Isles	Wobbegong spot
+#
+# SKILLS15 fishing: City of Um ghostly sole spot (Ghostly sole spot: npcid 30285, actions "Bait", "a fishing rod and fishing
+# bait ... level 66 Fishing", requirements Necromancy! - gated in Native950FishingSkills15.questRefusal).
+30285	1	Bait	ROD	307	622	4	313:GHOSTLY_SOLE	-	0	-	City of Um	Ghostly sole spot
+#
+# SKILLS15 fishing: Deep Sea Fishing hub (Deep Sea Fishing; every spot's "Fishing info": tool Fishing rod, bait N/A; the
+# swarm's tool is the big fishing net). Delay 4 (Fishing#Mechanics: "4 ticks for all other spots"). Spawned and moved by
+# Native950FishingDeepSea (no spawns.json rows). The swarm's row is a placeholder: its catch is rolled per attempt.
+25219	1	Catch	ROD	307	622	4	0:MAGNETIC_MINNOW	-	0	-	Deep Sea Fishing hub	Minnow shoal
+25223	1	Catch	ROD	307	622	4	0:GREEN_JELLYFISH	-	0	-	Deep Sea Fishing hub	Green blubber jellyfish (fishing spot)
+25225	1	Catch	ROD	307	622	4	0:GREEN_JELLYFISH	-	0	-	Deep Sea Fishing hub	Green blubber jellyfish (fishing spot)
+25224	1	Catch	ROD	307	622	4	0:BLUE_JELLYFISH	-	0	-	Deep Sea Fishing hub	Blue blubber jellyfish (fishing spot)
+25226	1	Catch	ROD	307	622	4	0:BLUE_JELLYFISH	-	0	-	Deep Sea Fishing hub	Blue blubber jellyfish (fishing spot)
+25221	1	Catch	ROD	307	622	4	0:SAILFISH	-	0	-	Deep Sea Fishing hub	Sailfish (fishing spot)
+25222	1	Catch	ROD	307	622	4	0:SWIFT_SAILFISH	-	0	-	Deep Sea Fishing hub	Swift sailfish
+25247	1	Catch	ROD	307	622	4	0:SAILFISH	-	0	-	Deep Sea Fishing hub	Calm sailfish
+25216	1	Catch	ROD	307	622	4	0:SEA_TURTLE	-	0	-	Deep Sea Fishing hub	Magical fishing spot
+25217	1	Catch	ROD	307	622	4	0:MANTA_RAY	-	0	-	Deep Sea Fishing hub	Magical fishing spot
+25218	1	Catch	ROD	307	622	4	0:GWS_DSF	-	0	-	Deep Sea Fishing hub	Magical fishing spot
+25220	1	Net	BIGNET	305	620	4	0:MAGNETIC_MINNOW	-	0	-	Deep Sea Fishing hub	Swarm

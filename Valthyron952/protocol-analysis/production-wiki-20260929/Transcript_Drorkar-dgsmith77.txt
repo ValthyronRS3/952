@@ -1,0 +1,98 @@
+{{Dialogue|npc}}
+{{Transcript NPC single|Drorkar}}
+{{Incomplete|invention dialogues missing}}
+
+==Power Station, before Perils of Ice Mountain==
+===Talk to===
+* '''Drorkar:''' Are you here with my delivery?
+* {{Anchor|normal}} {{Tselect|Select an Option}}
+** {{Topt|Yes.}}
+*** '''Player:''' Yes.
+*** '''Drorkar:''' Do you know how late you are? When I get back to Keldagrim I'm going to speak to your manager about this. Now, where's the crate?
+*** '''Player:''' Actually, I don't have any delivery.
+*** '''Drorkar:''' Then stop wasting my time.
+** {{Topt|No.}}
+*** '''Player:'''
+*** '''Drorkar:''' If you see the delivery guy, tell him he'd better get here or he's out of a job. Now, what do you want?
+*** {{Tselect|Select an Option}}
+**** {{Topt|What is this place?}}
+***** '''Player:''' What is this place?
+***** '''Drorkar:''' This, human, is the future.
+***** '''Drorkar:''' This generator provides power for the mine's machinery, all day, every day! It will dramatically increase industrial productivity and enhance the dwarven economy.
+***** {{Tselect|Select an Option}}
+****** {{Topt|How does it work?}}
+******* '''Player:''' How does it work?
+******* '''Drorkar:''' It uses a turbine driven by the hot air from people asking stupid questions.
+******* {{Tselect|Select an Option}}
+******** {{Topt|Really?}}
+********* '''Player:''' Really?
+********* '''Drorkar:''' Of course not, you idiot! But I'm hardly going to give industrial secrets to anyone who turns up. Now, leave me alone.
+******** {{Topt|There's no need to be sarcastic.}}
+********* '''Player:''' There's no need to be sarcastic.
+********* '''Drorkar:''' Then don't ask stupid questions! This is cutting-edge dwarven technology and I'm not going to give away its secrets to anyone who turns up.
+******** {{Topt|Forget it. I don't care anyway.}}
+********* '''Player:''' Forget it. I don't care, anyway.
+****** {{Topt|What is it powering?}}
+******* '''Player:''' What is it powering?
+******* '''Drorkar:''' At the moment, Nurmof's pickaxe machine. He was having trouble meeting demand, so he automated the construction process. His machine needed a power source and that's where we came in.
+******* '''Drorkar:''' That's just the start! As there are more pickaxes, there will be more metal being mined. This metal will need to be turned into products.
+******* '''Drorkar:''' So, there will be more machines and more power stations like this one to power them, and so on, towards a prosperous future!
+**** {{Topt|Do you have a quest for me?}}
+***** '''Player:''' Do you have a quest for me?
+***** '''Drorkar:''' Oh, yes, a quest for a brave adventurer. I want you to fetch me the Helmet of the Dwarf Lords from the Mountains of Gold. Then I will reward you with a magic pickaxe.
+***** '''Drorkar:''' No, I don't have a quest! Do I look like some layabout who needs passing adventurers to do his work for him? Now, I've got work to do, so let me get to it.
+**** {{Topt|What is the delivery?}}
+***** {{Tact|below}}
+** {{Topt|What is the delivery?}}
+*** '''Player:''' What is the delivery?
+*** '''Drorkar:''' New resources for the power station.
+*** '''Player:''' What resources?
+*** '''Drorkar:''' Oh, yes, like I'm going to give industrial details to anyone who walks in.
+
+===Attempting to open the nearby trapdoor===
+* '''Drorkar:''' You, there! That trapdoor is for power station workers only.
+
+==Keldagrim, after Perils of Ice Mountain==
+===Talk to===
+====Without Invention unlocked====
+* '''Drorkar:''' What do you want? I'm a very busy man.
+* {{Tbox|You need to gain access to the Invention skill before Drorkar will show any interest in you.}}
+
+====With Invention unlocked, without 40+ Invention====
+* {{Transcript missing}}
+
+====With Invention unlocked, with 40+ Invention====
+=====Before completing the Dwarven technology tree=====
+* {{Tcond|If the player is learning about dwarven steam technology:}}
+** {{Transcript missing}}
+* {{Tcond|If the player is not learning about dwarven steam technology:}}
+** '''Drorkar:''' Huh, for a human, you seem to know a thing or two about mining AND smithing - that's unusual even for dwarves.
+** '''Drorkar:''' But of more interest to me is that you clearly also know quite a bit about divine energy.
+** '''Drorkar:''' You're the human my apprentice, Doc, has told me about, aren't you? That human pioneer of 'invention'?
+** '''Player:''' I guess I must be.
+** '''Drorkar:''' Look, I'd be willing to enlighten you about the inner workings of dwarven steam technology, if you'd do the same for me with divine energy.
+** {{Tcond|If the player is learning about cave goblin electricity:}}
+*** '''Drorkar:''' Ah, but it seems your mind is busy trying to understand a different technology right now.
+*** '''Drorkar:''' You can change your mind and swap to dwarven steam?
+*** '''Drorkar:''' If you want to learn about Dwarven Steam instead, this will cost you 100 currency with Oldak.
+*** {{Tselect|Are you sure you want to change technologies?}}
+**** {{Topt|Yes}}
+***** {{Tcond|If the player does not have at least 100 Goblin Currency:}}
+****** '''Drorkar:''' You need 100 currency with Oldak to change.
+***** {{Tcond|If the player has at least 100 Goblin Currency:}}
+****** {{Transcript missing}}
+**** {{Topt|No}}
+***** '''Drorkar:''' Ah, okay, well come back whenever you're ready to learn.
+** {{Tcond|If the player is not learning about cave goblin electricity:}}
+*** '''Drorkar:''' Also, before that, I wanted to thank you for showing me the error of my ways with that dragon power station. I got so caught up trying to run my own company, I sort of lost myself, always angry and stressed. I've been much happier since I gave it up for my true passion of inventing.
+
+=====After completing the Dwarven technology tree=====
+* '''Drorkar:''' Thank you for teaching me the ways of divine energy. It's given me all kinds of ideas for my own inventions! I hope you're getting as much out of dwarven steam technology!
+* {{Tselect|What would you like to do?}}
+** {{Topt|View Technology}}
+*** {{Tact|opens=Dwarven technology}}
+** {{Topt|Leave}}
+*** {{Tact|end}}
+
+===Technology===
+* {{Transcript missing}}

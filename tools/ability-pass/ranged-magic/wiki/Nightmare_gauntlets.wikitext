@@ -1,0 +1,201 @@
+{{variant|enhanced}}
+{{Infobox Item
+|version1 = new
+|version2 = used
+|version3 = broken
+|name1 = Nightmare gauntlets
+|name2 = Nightmare gauntlets
+|name3 = Nightmare gauntlets (broken)
+|image1 = [[File:Nightmare gauntlets.png]]
+|image2 = [[File:Nightmare gauntlets (used).png]]
+|image3 = [[File:Nightmare gauntlets (broken).png]]
+|release = [[21 November]] [[2016]]
+|update = Children of Mah - Nautilus Pack - Thanksgiving
+|members = Yes
+|quest = No
+|tradeable = Yes
+|tradeable2 = No
+|tradeable3 = No
+|stacksinbank = No
+|stacksinbank1 = 
+|equipable = Yes
+|equipable3 = No
+|stackable = No
+|disassembly = Yes
+|noteable1 = Yes
+|actions = Wear, Check charges, Use, Drop, Examine
+|actions3 = Use, Drop, Examine
+|actions_equipped = Remove, Check charges, Examine
+|actions_bank = Wear
+|actions_bank3 = None
+|value = 80000
+|destroy = Drop
+|kept = reclaimable
+|exchange1 = gemw
+|examine = A powerful set of gloves that will aid a ranged combatant.
+|weight = 0.453
+|leagueRegion = Impossible
+|id1 = 39248
+|id2 = 39250
+|id3 = 39251
+|tooltip2 = Armour : 96<br>Ranged Bonus : 13<br>Type : Ranged<br>Level : 85<br>Steady Hands : +25% accuracy and allows movement when using the Snipe ability.<br>Item Charge: [number]%
+}}
+[[File:Nightmare gauntlets detail.png|left|90px]]
+The '''nightmare gauntlets''' are tier 85 [[Ranged]] power gloves that can be obtained as a drop from [[nightmare]]s. The gauntlets have a passive effect called ''Steady Hands'' which increases the player's [[hit chance]] by 25% when using [[Snipe]] and allows the player to use the ability while moving.
+
+Nightmare gauntlets degrade to a broken state over [[equipment degradation|60,000 charges of combat]]. They can be repaired by a [[Equipment degradation#Repair NPC|character capable of repairing equipment]] for 300,000 [[coins]], or for less when used with an [[armour stand]] or [[Whetstone (device)|whetstone]]. Once equipped, they instantly become untradeable, even if they have not been used in combat. Repairing the gloves will make them tradeable again.
+
+The drop rate of these gloves is 1/2,000 on a [[Slayer assignment]] and 1/10,000 off an assignment.{{CiteTwitter|author=Mod Timbo|url=https://twitter.com/JagexTimbo/status/963826441447198728|quote=1/2,000 chance on task, 1/10,000 off-task.|date=14 February 2018|archiveurl=https://reldo.runescape.wiki/i/109492|archivedate=22 October 2020|name=droprate}}
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = {{sc|defence|85}}
+|class = ranged
+|slot = hands
+|tier = 85
+|type = power
+|degrades = 60000
+|repair_cost = 300000
+|armour = 96.2
+|ranged = 13.2
+|image = Nightmare gauntlets equipped.png
+}}
+
+==Passive effect==
+''Steady Hands'' is the passive effect of nightmare gauntlets:
+* +25% [[hit chance]] and allows movement when using the [[Snipe]] ability.
+
+==Products==
+{{Uses material list}}
+
+==Drop sources==
+{{Drop sources|Nightmare gauntlets}}
+
+==Repair cost==
+{{repair cost|300000}}
+
+==Usage cost==
+{{Usage Cost Combat Charge
+|charges = 60000
+|method1desc = [[Equipment degradation#Repair NPC|Repair NPC]], [[armour stand]], [[whetstone (device)|whetstone]]
+|method1item1 = Coins
+|method1qty1 = 300000
+|method1smithing = true
+}}
+
+==Former interactions==
+===Three-tick Snipe===
+''This has been patched with an [[Update:This Week In RuneScape: The Spring Festival Begins!|update]] on [[29 March]] [[2021]].''
+{| class="wikitable mw-collapsible mw-collapsed"
+|-
+! Details
+|-
+|
+[[File:Ability queueing 3-tick Snipe.gif|frame|500px|A player casting Snipe followed by a queued Piercing Shot with Nightmare gauntlets equipped. Piercing Shot is cast three game ticks after the animation for Snipe begins.]]
+If the player starts the animation for Snipe on the first game tick, the animation for the cast begins on  the fourth tick, and the damage appears on the fifth tick. Because of this, the next ability following a snipe that hits the target can be cast as early as the fifth tick, one tick longer than the global cooldown of 1.8 seconds (three game ticks). However, if the player has ability queueing enabled and nightmare gauntlets equipped (both conditions have to be met), the player can do what is colloquially called '''three-tick Snipe''' (or 3t Snipe). The three in the name refers to the amount of ticks between the player starting the animation for Snipe and the player cast of the ability that follows Snipe. In this example, with ability queueing enabled, a queued ability following Snipe will be cast on the fourth tick.
+
+{{#vardefine:abilitysize|30}}
+<tabber>
+Normal usage of Snipe=
+{| class="wikitable" style="text-align:center;"
+|+ An example of the player casting Snipe and then [[Piercing Shot]]<ref group="note" name="overrides">For this, the Ranged ability lands one game tick after cast instead of two. Weapon overrides and distance from the target affect this.</ref> under normal use.
+! colspan="3" | Four-tick Snipe
+|-
+! Game tick
+! Ability information
+! Global cooldown information
+|-
+| 1 || Player starts animation for Snipe.<br/>Snipe goes on internal cooldown. || Global cooldown begins.
+|-
+| 2 || {{NA}} || {{NA}}
+|-
+| 3 || {{NA}} || {{NA}}
+|-
+| 4 || Player casts Snipe. || Global cooldown ends.
+|-
+| 5 || Snipe hits target.<br/>Player casts Piercing Shot.<br/>Piercing Shot goes on internal cooldown. || Global cooldown begins.
+|-
+| 6 || Piercing Shot hits target. || {{NA}}
+|-
+| 7 || {{NA}} || {{NA}}
+|-
+| 8 || {{NA}} || Global cooldown ends.<br/>Next ability can be cast this game tick.
+|}
+|-|
+Three-tick Snipe=
+{| class="wikitable" style="text-align:center;"
+|+ An example of the player casting Snipe and then a queued [[Piercing Shot]]<ref group="note" name="overrides" /> with Nightmare gauntlets equipped.
+! colspan="4" | Three-tick Snipe
+|-
+! Game tick
+! Ability information
+! Global cooldown information
+! Ability queuing information
+|-
+| 1 || Player starts animation for Snipe.<br/>Snipe goes on internal cooldown. || Global cooldown begins. || rowspan="2" | Player queues Piercing Shot [[File:Ability queued.png|{{#var:abilitysize}}px|link=Piercing Shot]]<br/>(after Snipe is started and before the third tick).
+|-
+| 2 || {{NA}} || {{NA}}
+|-
+| 3 || {{NA}} || {{NA}} ||  [[File:Ability queueing.png|{{#var:abilitysize}}px|link=]] Ability queuing icon has to be displayed over Piercing Shot this game tick.
+|-
+| 4 || Player casts Snipe.<br/>Player casts Piercing Shot.<br/>Piercing Shot goes on internal cooldown.|| Global cooldown ends and begins. || {{NA}}
+|-
+| 5 || Snipe hits target. Piercing Shot hits target.|| {{NA}} || {{NA}}
+|-
+| 6 || {{NA}} || {{NA}} || {{NA}}
+|-
+| 7 || {{NA}} || Global cooldown ends.<br/>Next ability can be cast this game tick. || {{NA}}
+|}
+</tabber>
+|}
+
+==Comparison with other gloves==
+{{Main|Comparison of high-level ranged gloves}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Disassembly==
+{{Disassembly
+|category = ranged 4
+|level = 85
+|special = Seren components[3]{1/2}, Zaros components[3]{1/2}
+|alwaysgivesaspecialmaterial = yes
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Combat Style Refinements & March Marketplace Drop|date=9 March 2026}}
+** Equipment damage values made consistent with their tier over all equipment
+*** Damage bonus: 13.5 → 13.2
+
+* {{UL|type=patch|update=This Week In RuneScape: The Spring Festival Begins!|date=29 March 2021}}
+** The time you can perform an Ability after using Snipe is now correct.
+
+* {{UL|type=patch|update=Patch Notes (21 January 2019)|date=21 January 2019}}
+** There is no longer a small delay of the character after using the Snipe ability with Nightmare gauntlets equipped.
+
+* {{UL|type=patch|update=Patch Notes (13 February 2017)|date=13 February 2017}}
+** Nightmare gloves no longer trigger the effect in PvP on free worlds.
+
+* {{UL|type=patch|update=Patch Notes (16 January 2017)|date=16 January 2017}}
+** The Nightmare gauntlets' naming and placement in the Defence skillguide has been fixed.
+
+*{{UL|type=hotfix|update=Patch_Notes_(9_January_2017)|date=28 December 2016}}
+** Nightmare gloves no longer provide their effect on free worlds.
+
+* {{UL|type=update|update=Children of Mah - Nautilus Pack - Thanksgiving|date=21 November 2016}}
+** Added to game.
+}}
+
+==Notes==
+{{Reflist|group=note}}
+
+==References==
+{{Reflist}}
+
+{{Ranged gloves}}
+[[pt:Manoplas de pesadelo]]
+[[Category:Adventurer's Log items]]
+[[Category:Announced items]]

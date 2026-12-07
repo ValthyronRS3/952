@@ -1,0 +1,39 @@
+# SKILLS11P2 agility (29 Sep 2026): Dorgesh-Kaan Agility Course (course 17, Native950AgilitySkills11P2). RS3 wiki
+# "Dorgesh-Kaan Agility Course" #Agility Course Route (walk-across cable 60, swing cable 50, swing-across ladder 60, swing cable 50,
+# squeeze-past jutting wall 20, squeeze-through tunnel 20, walk-across cable 60, swing-across ladder 60 = 380 each way) and
+# #Ranged Grapple Route (three pylons: 18 Agility going to the south-west generator, 36 returning; 18 Ranged + 18 Strength each,
+# paid by the class). Level 80 for every obstacle ("requires level 80 Agility"). Objects/tiles: tools/agility/skills11/S11Maps and
+# S11Objects on plane 3 of the 2721 map (course) and plane 2 (Turgall's room, the south-west generator).
+# Stages: 0-7 Agility route out (south-west), 10-17 Agility route back, 20-22 grapple route out, 30-32 grapple route back,
+# 90 stairs (no XP). Cables and ladders can be failed (FALL): "It is possible to fail on cables and ladders".
+#course	stage	id	x	y	plane	type	rot	option	level	boostable	xp	ex	ey	ep	dx	dy	dp	move	render	anim	duration	fail	path
+17	0	22569	2721	5240	3	22	2	Walk-across	80	1	60	2721	5241	3	2721	5230	3	WALK	155	-1	0	FALL	-
+17	1	22572	2729	5229	3	10	2	Swing	80	1	50	2728	5229	3	2733	5229	3	CLIMB	-1	751	2	FALL	-
+17	2	22564	2740	5224	3	10	2	Swing-across	80	1	60	2740	5225	3	2740	5214	3	CLIMB	-1	3378	3	FALL	-
+17	3	22572	2728	5215	3	10	0	Swing	80	1	50	2732	5215	3	2727	5215	3	CLIMB	-1	751	2	FALL	-
+17	4	22552	2721	5214	3	10	0	Squeeze-past	80	1	20	2721	5215	3	2721	5213	3	WALK	155	-1	0	NONE	-
+17	5	22557	2721	5206	3	10	1	Squeeze-through	80	1	20	2721	5209	3	2721	5205	3	WALK	295	-1	0	NONE	-
+17	6	22569	2720	5204	3	22	2	Walk-across	80	1	60	2720	5205	3	2720	5194	3	WALK	155	-1	0	FALL	-
+17	7	22564	2717	5192	3	10	3	Swing-across	80	1	60	2718	5192	3	2707	5192	3	CLIMB	-1	3378	3	FALL	-
+17	10	22564	2708	5192	3	10	1	Swing-across	80	1	60	2707	5192	3	2718	5192	3	CLIMB	-1	3378	3	FALL	-
+17	11	22569	2720	5195	3	22	0	Walk-across	80	1	60	2720	5194	3	2720	5205	3	WALK	155	-1	0	FALL	-
+17	12	22557	2721	5206	3	10	1	Squeeze-through	80	1	20	2721	5205	3	2721	5209	3	WALK	295	-1	0	NONE	-
+17	13	22552	2721	5214	3	10	0	Squeeze-past	80	1	20	2721	5213	3	2721	5215	3	WALK	155	-1	0	NONE	-
+17	14	22572	2728	5216	3	10	2	Swing	80	1	50	2727	5216	3	2732	5216	3	CLIMB	-1	751	2	FALL	-
+17	15	22564	2740	5215	3	10	0	Swing-across	80	1	60	2740	5214	3	2740	5225	3	CLIMB	-1	3378	3	FALL	-
+17	16	22572	2729	5228	3	10	0	Swing	80	1	50	2733	5228	3	2728	5228	3	CLIMB	-1	751	2	FALL	-
+17	17	22569	2721	5231	3	22	0	Walk-across	80	1	60	2721	5230	3	2721	5241	3	WALK	155	-1	0	FALL	-
+17	20	22664	2710	5242	3	10	3	Grapple	80	1	18	2720	5242	3	2709	5242	3	CLIMB	-1	828	4	NONE	-
+17	21	22664	2704	5224	3	10	2	Grapple	80	1	18	2704	5233	3	2704	5223	3	CLIMB	-1	828	4	NONE	-
+17	22	22664	2703	5212	3	10	2	Grapple	80	1	18	2703	5221	3	2703	5211	3	CLIMB	-1	828	4	NONE	-
+17	30	22664	2703	5212	3	10	2	Grapple	80	1	36	2703	5211	3	2703	5221	3	CLIMB	-1	828	4	NONE	-
+17	31	22664	2704	5224	3	10	2	Grapple	80	1	36	2704	5223	3	2704	5233	3	CLIMB	-1	828	4	NONE	-
+17	32	22664	2710	5242	3	10	3	Grapple	80	1	36	2709	5242	3	2720	5242	3	CLIMB	-1	828	4	NONE	-
+17	90	22609	2742	5237	3	22	0	Climb-down	1	1	0	2742	5236	3	2742	5239	2	CLIMB	-1	828	2	NONE	-
+17	90	22608	2742	5238	2	10	1	Climb-up	1	1	0	2742	5239	2	2742	5236	3	CLIMB	-1	828	2	NONE	-
+17	90	22609	2743	5237	3	22	0	Climb-down	1	1	0	2743	5236	3	2743	5239	2	CLIMB	-1	828	2	NONE	-
+17	90	22608	2743	5238	2	10	1	Climb-up	1	1	0	2743	5239	2	2743	5236	3	CLIMB	-1	828	2	NONE	-
+17	90	22651	2702	5196	3	22	0	Climb-down	1	1	0	2702	5197	3	2702	5194	2	CLIMB	-1	828	2	NONE	-
+17	90	22650	2702	5195	2	10	3	Climb-up	1	1	0	2702	5194	2	2702	5197	3	CLIMB	-1	828	2	NONE	-
+17	90	22651	2703	5196	3	22	0	Climb-down	1	1	0	2703	5197	3	2703	5194	2	CLIMB	-1	828	2	NONE	-
+17	90	22650	2703	5195	2	10	3	Climb-up	1	1	0	2703	5194	2	2703	5197	3	CLIMB	-1	828	2	NONE	-

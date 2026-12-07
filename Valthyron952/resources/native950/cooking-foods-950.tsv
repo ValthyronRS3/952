@@ -1,0 +1,154 @@
+# Fourth-pass Cooking: every ordinary food cooked at a station (fire, range, oven, stove, bonfire).
+# Level and base XP are NOT stored here: they are read from the 950 cache production record of the
+# product (param 2645 level, param 2697 experience x10) so the table can never drift from the cache.
+# Columns (tab separated):
+#   raw            raw/uncooked backpack input id
+#   product        cooked product id
+#   burnt          burnt result id, or 0 when the food cannot burn
+#   station        any | range | fire
+#   ticks          game ticks per item (RS wiki {{Infobox Recipe}} "ticks")
+#   stopRange      level at which burning stops on a range; 0 = never stops
+#   stopGaunt      same, wearing Cooking gauntlets (775);            '-' = same as stopRange
+#   stopFire       same, on an open fire;                            '-' = same as stopRange
+#   stopFireGaunt  same, on a fire with gauntlets;   '-' = the lower non-never of stopFire/stopGaunt
+#   stopLumb       same, on the Lumbridge Castle "Cook-o-Matic 25" range 114; '-' = no bonus
+#   extra          extra outputs returned with success AND with a burn (';' separated), '-' for none
+#   via            0 = the cache record input (2655) must equal raw
+#                  >0 = struct id whose 2655+n alternative list must contain raw
+#                  <0 = documented alias for a product with no production record of its own: level
+#                       and base XP are read from record item -via and raw is not checked against it.
+#                       No row needs it in this revision (the 950 cache stores a record for every
+#                       product below, baron shark 19948 included); it is kept for a future product
+#                       the cache does not price.
+#   xp             wiki experience when it differs from the cache record ("-" = the cache 2697 value).
+#                  RS wiki pass 26 Sep 2026: the current wiki wins every contradiction with the cache.
+#   fireXp         wiki experience on a fire when it differs from the range value ("-" = same as xp)
+#   chart          published skilling-success chart "low/high" (success = interpolate/255.0001), or
+#                  "low/high/range" when the published number is for a range only; "-" = none, the
+#                  linear stop-level model is used
+#   flags          comma list: noreduce (gauntlets, cape and the Lumbridge range do not apply),
+#                  always (always burns), capefails (the Cooking cape does not prevent the burn)
+#   note           free text
+#
+# raw	product	burnt	station	ticks	stopRange	stopGaunt	stopFire	stopFireGaunt	stopLumb	extra	via	xp	fireXp	chart	flags	note
+30076	30075	30077	any	4	19	-	-	-	-	-	0	-	-	-	-	Minnow
+51306	51304	51308	any	4	20	-	-	-	-	-	0	-	-	-	-	Davio
+3150	3151	592	any	4	28	-	-	-	-	-	0	-	-	-	-	Karambwanji (cache quest gate 2641=62 ignored); SKILLS15: burns to Ashes 592 (Karambwanji: "When a karambwanji is burnt, it becomes ashes")
+13435	13433	13437	any	4	34	-	-	-	31	-	0	-	-	-	-	Crayfish; SKILLS15 APPROX (wiki silent): Cook-o-Matic 25 lists crayfish, no published cookmatic level, stop-3
+317	315	7954	any	4	34	-	-	-	30	-	0	-	-	128/512/range	-	Shrimps: range chart 128/512 from User:Gaz Lloyd/sandbox/statrandoms (Tutorial Island range, Jagex-sourced)
+321	319	323	any	4	34	-	-	-	31	-	0	-	-	-	-	Anchovies; SKILLS15 APPROX (wiki silent): Cook-o-Matic 25 lists anchovies but no cookmatic level is published, stop-3 like the published rows
+327	325	323	any	4	37	-	-	-	34	-	0	-	-	-	-	Sardine
+345	347	357	any	4	41	-	-	-	38	-	0	-	-	-	-	Herring
+353	355	357	any	4	45	-	-	-	42	-	0	-	-	-	-	Mackerel
+335	333	343	any	4	49	-	-	-	46	-	0	-	-	-	-	Trout
+341	339	343	any	4	49	-	51	51	46	-	0	-	-	-	-	Cod burns 2 levels longer on a fire
+349	351	343	any	4	53	-	-	-	50	-	0	-	-	-	-	Pike
+331	329	343	any	4	58	-	-	-	55	-	0	-	-	-	-	Salmon
+3379	3381	3383	any	4	60	-	-	-	-	-	0	-	-	-	-	Cooked slimy eel (infobox 60; the Cooking page table says 58)
+359	361	367	any	4	63	-	-	-	-	-	0	-	-	-	-	Tuna
+10138	10136	10140	any	4	64	-	-	-	-	-	0	-	-	-	-	Rainbow fish
+5001	5003	5002	any	4	74	-	-	-	-	-	0	-	-	-	-	Cave eel (burnt cave eel 5002)
+377	379	381	any	4	74	64	-	-	73	-	0	-	-	-	-	Lobster
+363	365	367	any	4	79	-	-	-	-	-	0	-	-	-	-	Bass
+371	373	375	any	4	86	80	-	-	-	-	0	-	-	-	-	Swordfish
+40287	40293	40299	any	4	0	81	-	-	-	-	0	-	-	-	-	Desert sole
+2148	2149	0	any	4	0	-	-	-	-	-	0	-	-	-	-	Lava eel never burns (cache quest gate 2641=62 ignored)
+40289	40295	40300	any	4	86	83	-	87	-	-	0	-	-	-	-	Catfish; wiki firegaunt 87 is the fire+gauntlets stop, plain fire unpublished (Cooking page says 89)
+7944	7946	7948	any	4	90	87	92	90	-	-	0	-	-	-	-	Monkfish
+55302	55300	55304	any	4	0	-	-	-	-	-	0	-	-	-	-	Ghostly sole stop level unpublished
+40291	40297	40301	any	4	0	90	-	-	-	-	0	180	165	-	-	Beltfish: wiki 180 XP on a range, 165 on a fire (Beltfish infobox switch); the cache stores 165
+42256	42258	42264	any	4	0	90	-	-	-	-	0	-	-	-	-	Green blubber jellyfish
+383	385	387	any	4	0	94	-	-	-	-	0	-	-	-	-	Shark
+19947	19948	387	any	4	0	94	-	-	-	-	0	-	-	-	-	Baron shark (record 19948: 2645=80, 2697=2100, 2655=19947); gauntlet stop 94 borrowed from shark, the Baron shark infobox publishes none
+395	397	399	any	4	0	-	-	-	-	-	0	211.3	-	-	-	Sea turtle (wiki Infobox Recipe 211.3 XP; the cache record stores 212)
+34727	34729	34731	any	4	0	94	-	-	-	-	0	-	-	-	-	Great white shark
+60684	60682	60686	any	4	0	94	-	-	-	-	0	-	-	-	-	Giant crayfish
+15264	15266	15268	any	4	0	94	-	-	-	-	0	-	-	-	-	Cavefish
+389	391	393	any	4	0	-	-	-	-	-	0	-	-	-	-	Manta ray
+15270	15272	15274	any	4	0	94	-	-	-	-	0	-	-	-	-	Rocktail
+21520	21521	21522	any	4	0	99	-	-	-	-	0	-	-	-	-	Tiger shark
+42265	42267	42273	any	4	0	98	-	-	-	-	0	-	-	-	-	Blue blubber jellyfish
+42249	42251	42253	any	4	0	99	-	-	-	-	0	-	-	-	-	Sailfish
+3142	3144	3148	any	5	99	93	-	-	-	-	0	-	-	-	-	Cooked karambwan (cache quest gate 2641=62 ignored)
+2132	2142	2146	any	4	34	-	-	-	31	-	14965	-	-	-	-	Cooked meat from raw beef; SKILLS15 APPROX (wiki silent): Cook-o-Matic 25 lists red meats, stop-3
+2134	2142	2146	any	4	34	-	-	-	31	-	14965	-	-	-	-	Cooked meat from raw rat meat; SKILLS15 APPROX (wiki silent): Cook-o-Matic 25 red meats, stop-3
+2136	2142	2146	any	4	34	-	-	-	31	-	14965	-	-	-	-	Cooked meat from raw bear meat; SKILLS15 APPROX (wiki silent): Cook-o-Matic 25 red meats, stop-3
+23058	2142	2146	any	4	34	-	-	-	-	-	14965	-	-	-	-	Cooked meat from raw wolf meat
+12535	2142	2146	any	4	34	-	-	-	-	-	14965	-	-	-	-	Cooked meat from raw pawya meat
+10816	2142	2146	any	4	34	-	-	-	31	-	14965	-	-	-	-	Cooked meat from raw yak meat; SKILLS15 APPROX (wiki silent): Cook-o-Matic 25 red meats, stop-3
+2138	2140	2144	any	4	34	-	-	-	31	-	0	-	-	128/512	-	Cooked chicken: Cooked chicken page skilling success chart low 128 high 512; SKILLS15 APPROX (wiki silent): Cook-o-Matic 25 lists chicken, stop-3
+3226	3228	7222	any	5	34	-	-	-	-	-	0	-	-	-	-	Cooked rabbit (range or fire)
+1859	1861	2146	any	4	0	-	-	-	-	-	0	-	-	-	-	Ugthanki meat never stops burning
+9978	23060	9982	any	4	34	-	-	-	-	-	0	20	-	-	-	Poorly-cooked bird meat (infobox 20 XP; cache 30)
+9986	23062	9990	any	4	34	-	-	-	-	-	0	-	-	-	-	Poorly-cooked beast meat
+3363	3369	3375	any	5	47	-	-	-	44	-	0	-	-	-	-	Thin snail meat (infobox ticks 5, cookmatic 44)
+3365	3371	3375	any	5	50	-	-	-	47	-	0	-	-	-	-	Lean snail meat (infobox ticks 5, cookmatic 47)
+3367	3373	3375	any	5	56	-	-	-	53	-	0	-	-	-	-	Fat snail meat (infobox ticks 5, cookmatic 53)
+7518	7521	7520	any	5	62	-	-	-	-	-	0	-	-	-	-	Cooked crab meat (cache quest gate 2641=62 ignored)
+7529	7530	7531	range	4	62	-	-	-	-	-	0	-	-	-	-	Cooked fishcake: infobox facility Range (cache quest gate 2641=62 left open)
+2341	2343	2345	any	3	40	-	44	44	-	-	0	36.5	-	-	-	Cooked oomlie wrap (Cooked oomlie wrap infobox 36.5 XP; cache 30; the Cooking page table says 110)
+7224	7223	7222	fire	5	99	-	-	-	-	7225	0	-	-	-	-	Roast rabbit on a fire, iron spit returned
+9984	9980	9982	fire	5	99	-	-	-	-	7225	0	-	-	-	-	Roast bird meat on a fire, iron spit returned
+9992	9988	9990	fire	5	99	-	-	-	-	7225	0	-	-	-	-	Roast beast meat on a fire, iron spit returned
+7230	2878	2880	fire	5	99	-	-	-	-	7225	0	-	-	200/254	-	Cooked chompy on a fire, iron spit returned; Cooked chompy page chart 200/254; SKILLS15: failure is Ruined chompy 2880 + 2.5 XP (Cooked chompy: "If you fail, you get a ruined chompy and 2.5 Cooking experience instead."; Burnt chompy 7226 is "an unobtainable variant")
+2132	9436	0	range	4	0	-	-	-	-	-	14692	-	-	-	-	Sinew from raw beef on a range
+23058	9436	0	range	4	0	-	-	-	-	-	14692	-	-	-	-	Sinew from raw wolf meat on a range
+2136	9436	0	range	4	0	-	-	-	-	-	14692	-	-	-	-	Sinew from raw bear meat on a range
+10816	9436	0	range	4	0	-	-	-	-	-	14692	-	-	-	-	Sinew from raw yak meat on a range
+1859	9436	0	range	4	0	-	-	-	-	-	14692	-	-	-	-	Sinew from raw ugthanki meat on a range
+2321	2325	2329	range	4	45	-	-	-	42	-	0	-	-	-	-	Redberry pie
+2319	2327	2329	range	4	53	-	-	-	50	-	0	-	-	-	-	Meat pie
+7168	7170	2329	range	4	63	-	-	-	-	-	0	-	-	-	-	Mud pie
+2317	2323	2329	range	4	63	-	-	-	-	-	0	-	-	-	-	Apple pie
+7176	7178	2329	range	4	68	-	-	-	-	-	0	-	-	-	-	Garden pie
+7186	7188	2329	range	4	74	-	-	-	-	-	0	-	-	-	-	Fish pie
+7196	7198	2329	range	4	94	-	-	-	-	-	0	-	-	-	-	Admiral pie
+7206	7208	2329	range	4	0	-	-	-	-	-	0	-	-	-	-	Wild pie never stops burning
+7216	7218	2329	range	4	0	-	-	-	-	-	0	-	-	-	-	Summer pie stop level unpublished
+39887	39889	2329	range	4	0	-	-	-	-	-	0	-	-	-	-	Wilder pie stop level unpublished
+2307	2309	2311	range	4	37	-	-	-	34	-	0	-	-	118/492/range	-	Bread: range chart 118/492 from User:Gaz Lloyd/sandbox/statrandoms (Jagex-sourced)
+1863	1865	1867	range	4	37	-	-	-	-	-	0	-	-	-	-	Pitta bread
+2287	2289	2305	range	5	68	-	-	-	-	-	0	-	-	-	-	Plain pizza
+1889	1891	1903	range	4	74	-	-	-	71	1887	0	-	-	-	-	Cake, cake tin returned
+2001	2003	2005	range	4	58	-	-	-	55	-	0	-	-	68/392/range	-	Stew: infobox facility Range (the Cooking page prose also allows a fire); chart 68/392 from User:Gaz Lloyd/sandbox/statrandoms (Jagex-sourced)
+2009	2011	2013	any	4	74	-	-	-	-	-	0	-	-	-	-	Curry
+1942	6701	6699	range	5	0	-	-	-	-	-	0	-	-	-	-	Baked potato, range only
+7076	7078	7090	range	5	48	-	-	-	-	-	0	-	-	-	-	Scrambled egg, range only
+1871	7084	7092	any	5	77	-	-	-	-	-	0	-	-	-	-	Fried onions
+7080	7082	7094	any	5	90	-	-	-	-	-	0	-	-	-	-	Fried mushrooms
+5986	5988	5990	any	4	53	-	-	-	-	-	0	-	-	-	-	Cooked sweetcorn
+4237	4239	1923	any	4	53	-	-	-	-	-	0	-	-	78/412	noreduce	Nettle tea: chart 78/412 (Nettle tea page); fire = range and burn reduction effects do not apply
+7989	365	367	any	4	79	-	-	-	-	-	-365	-	-	-	-	Big bass -> Bass (Bass infobox 2: level 43, 130 XP, stop 79); the cache record of 365 lists only raw bass
+7991	373	375	any	4	86	80	-	-	-	-	-373	-	-	-	-	Big swordfish -> Swordfish (Swordfish infobox 2: stop 86, gauntlets 80)
+7993	385	387	any	4	0	94	-	-	-	-	-385	-	-	-	-	Big shark -> Shark (Shark infobox 2: never, gauntlets 94)
+3142	3146	3148	any	4	99	-	-	-	-	-	0	-	-	-	-	Poison karambwan (Poison karambwan infobox: level 1, 80 XP, stop 99); the product without Tai Bwo Wannai Trio
+2337	2426	2426	any	4	0	-	-	-	-	-	-2343	0	-	-	always,capefails	Raw oomlie cooked unwrapped always burns (Raw oomlie; Cooking cape trivia); level 50 from the oomlie wrap record, no XP
+2876	2880	2880	any	4	0	-	-	-	-	-	-2878	0	-	-	always,capefails	Raw chompy cooked directly always burns (Cooking page: hunter meats must be cooked on an iron spit; Cooking cape trivia); SKILLS15: into Ruined chompy 2880 (Ruined chompy: "the result of accidentally burning a raw chompy")
+4289	4291	2144	any	5	34	-	-	-	-	-	0	-	-	-	-	Cooked undead chicken (infobox: 30 XP, 5 ticks, stop 34)
+4287	4293	2146	any	4	34	-	-	-	-	-	0	-	-	-	-	Cooked undead meat (infobox: 30 XP, stop 34; ticks unpublished, 4 as ordinary meat)
+14539	14540	14541	any	4	34	-	-	-	31	-	0	-	-	-	-	Cooked turkey (infobox: 30 XP; ticks and stop unpublished: ordinary-meat 4 ticks and the chicken stop 34 are used); SKILLS15 APPROX (wiki silent): Cook-o-Matic 25 lists turkey, stop-3
+28635	28640	28650	any	2	49	-	-	-	-	-	0	-	-	-	-	Bacon (infobox: level 14, 68 XP, 2 ticks, stop 49); Bringing Home the Bacon gate 2641=61/198 enforced only if that quest is native
+28636	28642	28651	any	2	49	-	-	-	-	-	0	-	-	-	-	Bacon stack (infobox: level 24, 88 XP, 2 ticks, stop 49)
+28637	28644	28652	any	2	49	-	-	-	-	-	0	-	-	-	-	Bacon pile (infobox: level 34, 108 XP, 2 ticks, stop 49)
+28638	28646	28653	any	2	49	-	-	-	-	-	0	-	-	-	-	Bacon heap (infobox: level 44, 135 XP, 2 ticks, stop 49)
+28639	28648	28654	any	2	49	-	-	-	-	-	0	-	-	-	-	Bacon mound (infobox: level 54, 158 XP, 2 ticks, stop 49)
+28655	28656	28658	range	4	94	-	-	-	-	-	0	-	-	-	-	Pork pie (infobox: level 74, 210 XP, Range, stop 94)
+47948	47950	47984	any	4	80	77	-	-	-	-	0	-	-	-	-	Arcane apoterrasaur meat (infobox: 75, 150 XP, stop 80, gauntlets 77)
+47952	47954	47985	any	4	80	77	-	-	-	-	0	-	-	-	-	Scimitops meat (infobox: 75, 150 XP, stop 80, gauntlets 77)
+47956	47958	47986	any	4	80	77	-	-	-	-	0	-	-	-	-	Bagrada rex meat (infobox: 75, 150 XP, stop 80, gauntlets 77)
+47960	47962	47984	any	4	94	87	-	-	-	-	0	-	-	-	-	Spicati apoterrasaur meat (infobox: 81, 155 XP, stop 94, gauntlets 87)
+47964	47966	47985	any	4	94	87	-	-	-	-	0	-	-	-	-	Asciatops meat (infobox: 81, 160 XP, stop 94, gauntlets 87)
+47968	47970	47986	any	4	94	87	-	-	-	-	0	-	-	-	-	Corbicula rex meat (infobox: 81, 170 XP, stop 94, gauntlets 87)
+47972	47974	47984	any	4	99	94	-	-	-	-	0	-	-	-	-	Oculi apoterrasaur meat (infobox: 89, 215 XP, stop 99, gauntlets 94)
+47976	47978	47985	any	4	99	94	-	-	-	-	0	-	-	-	-	Malletops meat (infobox: 89, 215 XP, stop 99, gauntlets 94)
+47980	47982	47986	any	4	99	94	-	-	-	-	0	-	-	-	-	Pavosaurus rex meat (infobox: 89, 215 XP, stop 99, gauntlets 94)
+60764	60766	60768	any	4	0	-	-	-	-	-	0	-	-	-	-	Giant chinchompa meat (infobox: 99, 420 XP; no stop level published, treated as never stopping)
+60769	60771	60773	any	4	0	-	-	-	-	-	0	-	-	-	-	Giant kebbit meat (infobox: 99, 420 XP; no stop level published, treated as never stopping)
+60764	60774	0	range	4	0	-	-	-	-	-	52965	-	-	-	-	Apex sinew from raw giant chinchompa meat at a range (Apex sinew: 90, 20 XP)
+60769	60774	0	range	4	0	-	-	-	-	-	52965	-	-	-	-	Apex sinew from raw giant kebbit meat at a range
+2142	2146	0	any	4	0	-	-	-	-	-	-2142	0	-	-	-	Burnt meat made on purpose from cooked meat (Burnt meat infobox: level 1, 0 XP; Cooking cape trivia: the cape does not prevent it)
+6293	6297	6301	fire	4	48	-	48	-	-	-	0	-	-	-	-	Spider on stick; cache level16/80XP; Cooking wiki burn stop48
+# SKILLS15 cooking (4 Oct 2026): rows below added from the current RS3 wiki
+47383	47385	47386	range	4	68	-	-	-	-	-	0	-	-	-	-	Biscuits (Biscuits infobox: level 32, 100 XP, ticks 4, facility Range, noburnlevel 68, burnt biscuits); Chef's Assistant gate (record 62/197) open while the quest is not native
+38608	38581	38583	any	4	0	-	-	-	-	-	0	-	-	-	-	Cooked pekin (infobox: 91, 30 XP, ticks 4, Range/Fire, output1alt Burnt pekin); noburnlevel "No": APPROX (wiki silent) never stops burning
+38610	38584	38586	any	4	0	-	-	-	-	-	0	-	-	-	-	Cooked undead pekin (infobox: 91, 30 XP, ticks 4, Range/Fire, output1alt Cremated undead pekin); APPROX never stops burning

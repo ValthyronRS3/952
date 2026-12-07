@@ -1,0 +1,78 @@
+0000 0895 gosub        10074
+0001 054e              0
+0002 0592 istore       4
+0003 0895 gosub        10074
+0004 087a              0
+0005 0592 istore       5
+0006 0511 push         (0, 0)
+0007 0592 istore       6
+0008 0511 push         (0, 0)
+0009 0592 istore       7
+0010 0511 push         (0, 0)
+0011 0592 istore       8
+0012 0511 push         (0, 0)
+0013 0592 istore       9
+0014 0895 gosub        2956
+0015 0592 istore       9
+0016 0592 istore       8
+0017 0592 istore       7
+0018 0592 istore       6
+0019 0511 push         (0, 1)
+0020 035e iload        6
+0021 035e iload        2
+0022 051e multiply     0
+0023 035e iload        5
+0024 0585 divide       0
+0025 001d add          0
+0026 0592 istore       10
+0027 0511 push         (0, 1)
+0028 035e iload        7
+0029 035e iload        3
+0030 051e multiply     0
+0031 035e iload        4
+0032 0585 divide       0
+0033 001d add          0
+0034 0592 istore       11
+0035 0511 push         (0, 1)
+0036 035e iload        8
+0037 035e iload        2
+0038 051e multiply     0
+0039 035e iload        5
+0040 0585 divide       0
+0041 001d add          0
+0042 0592 istore       12
+0043 0511 push         (0, 1)
+0044 035e iload        9
+0045 035e iload        3
+0046 051e multiply     0
+0047 035e iload        4
+0048 0585 divide       0
+0049 001d add          0
+0050 0592 istore       13
+0051 035e iload        0
+0052 035e iload        10
+0053 0730              0
+0054 0592 istore       0
+0055 035e iload        1
+0056 035e iload        11
+0057 0730              0
+0058 0592 istore       1
+0059 035e iload        2
+0060 035e iload        10
+0061 035e iload        12
+0062 001d add          0
+0063 001d add          0
+0064 0592 istore       2
+0065 035e iload        3
+0066 035e iload        11
+0067 035e iload        13
+0068 001d add          0
+0069 001d add          0
+0070 0592 istore       3
+0071 035e iload        0
+0072 035e iload        1
+0073 035e iload        2
+0074 035e iload        3
+0075 00a6              0
+0076 0495 return       0
+SWITCHES []

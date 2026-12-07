@@ -1,0 +1,713 @@
+SCRIPT 929
+0 0511 push         (0, 33)
+1 0511 push         (0, 74)
+2 0511 push         (0, 15588)
+3 035e iload        0
+4 067c              0
+5 0592 istore       3
+6 035e iload        3
+7 0511 push         (0, -1)
+8 0412 branch_ne    1
+9 0713 branch       5
+10 035e iload        3
+11 0511 push         (0, 258048)
+12 0511 push         (0, 0)
+13 07a3              0
+14 0592 istore       0
+15 0511 push         (2, '')
+16 0717 sstore       0
+17 0511 push         (0, 0)
+18 0592 istore       4
+19 035e iload        0
+20 0511 push         (0, 749)
+21 0354              0
+22 0592 istore       5
+23 035e iload        0
+24 0511 push         (0, 750)
+25 0354              0
+26 0592 istore       6
+27 035e iload        2
+28 0511 push         (0, 1)
+29 0647 branch_eq    1
+30 0713 branch       8
+31 035e iload        0
+32 0511 push         (0, 770)
+33 0354              0
+34 0592 istore       5
+35 035e iload        0
+36 0511 push         (0, 771)
+37 0354              0
+38 0592 istore       6
+39 035e iload        5
+40 0511 push         (0, -1)
+41 0412 branch_ne    1
+42 0713 branch       72
+43 035e iload        5
+44 0014              0
+45 035e iload        6
+46 03f2              1
+47 0713 branch       67
+48 035e iload        2
+49 0511 push         (0, 1)
+50 0647 branch_eq    1
+51 0713 branch       14
+52 0511 push         (2, 'You need level ')
+53 035e iload        6
+54 0511 push         (0, 10)
+55 02b5              0
+56 0511 push         (2, ' ')
+57 0511 push         (0, 17)
+58 0511 push         (0, 36)
+59 0511 push         (0, 680)
+60 035e iload        5
+61 067c              0
+62 0511 push         (2, ' to add this item to your toolbelt.')
+63 0267              5
+64 0717 sstore       0
+65 0713 branch       47
+66 035e iload        0
+67 0262              0
+68 0511 push         (0, 5)
+69 0647 branch_eq    16
+70 035e iload        0
+71 0262              0
+72 0511 push         (0, 3)
+73 0647 branch_eq    1
+74 0713 branch       25
+75 035e iload        0
+76 046b              0
+77 0511 push         (0, 18)
+78 0412 branch_ne    1
+79 0713 branch       20
+80 035e iload        0
+81 0511 push         (0, 2832)
+82 0354              0
+83 0511 push         (0, 1)
+84 0412 branch_ne    1
+85 0713 branch       14
+86 0511 push         (2, 'You need level ')
+87 035e iload        6
+88 0511 push         (0, 10)
+89 02b5              0
+90 0511 push         (2, ' ')
+91 0511 push         (0, 17)
+92 0511 push         (0, 36)
+93 0511 push         (0, 680)
+94 035e iload        5
+95 067c              0
+96 0511 push         (2, ' to wield this item.')
+97 0267              5
+98 0717 sstore       0
+99 0713 branch       13
+100 0511 push         (2, 'You need level ')
+101 035e iload        6
+102 0511 push         (0, 10)
+103 02b5              0
+104 0511 push         (2, ' ')
+105 0511 push         (0, 17)
+106 0511 push         (0, 36)
+107 0511 push         (0, 680)
+108 035e iload        5
+109 067c              0
+110 0511 push         (2, ' to wear this item.')
+111 0267              5
+112 0717 sstore       0
+113 0511 push         (0, 1)
+114 0592 istore       4
+115 035e iload        2
+116 0511 push         (0, 1)
+117 0647 branch_eq    1
+118 0713 branch       9
+119 035e iload        0
+120 0511 push         (0, 772)
+121 0354              0
+122 0592 istore       5
+123 035e iload        0
+124 0511 push         (0, 773)
+125 0354              0
+126 0592 istore       6
+127 0713 branch       8
+128 035e iload        0
+129 0511 push         (0, 751)
+130 0354              0
+131 0592 istore       5
+132 035e iload        0
+133 0511 push         (0, 752)
+134 0354              0
+135 0592 istore       6
+136 035e iload        5
+137 0511 push         (0, -1)
+138 0412 branch_ne    1
+139 0713 branch       72
+140 035e iload        5
+141 0014              0
+142 035e iload        6
+143 03f2              1
+144 0713 branch       67
+145 035e iload        2
+146 0511 push         (0, 1)
+147 0647 branch_eq    1
+148 0713 branch       14
+149 0511 push         (2, 'You need level ')
+150 035e iload        6
+151 0511 push         (0, 10)
+152 02b5              0
+153 0511 push         (2, ' ')
+154 0511 push         (0, 17)
+155 0511 push         (0, 36)
+156 0511 push         (0, 680)
+157 035e iload        5
+158 067c              0
+159 0511 push         (2, ' to add this item to your toolbelt.')
+160 0267              5
+161 0717 sstore       0
+162 0713 branch       47
+163 035e iload        0
+164 0262              0
+165 0511 push         (0, 5)
+166 0647 branch_eq    16
+167 035e iload        0
+168 0262              0
+169 0511 push         (0, 3)
+170 0647 branch_eq    1
+171 0713 branch       25
+172 035e iload        0
+173 046b              0
+174 0511 push         (0, 18)
+175 0412 branch_ne    1
+176 0713 branch       20
+177 035e iload        0
+178 0511 push         (0, 2832)
+179 0354              0
+180 0511 push         (0, 1)
+181 0412 branch_ne    1
+182 0713 branch       14
+183 0511 push         (2, 'You need level ')
+184 035e iload        6
+185 0511 push         (0, 10)
+186 02b5              0
+187 0511 push         (2, ' ')
+188 0511 push         (0, 17)
+189 0511 push         (0, 36)
+190 0511 push         (0, 680)
+191 035e iload        5
+192 067c              0
+193 0511 push         (2, ' to wield this item.')
+194 0267              5
+195 0717 sstore       0
+196 0713 branch       13
+197 0511 push         (2, 'You need level ')
+198 035e iload        6
+199 0511 push         (0, 10)
+200 02b5              0
+201 0511 push         (2, ' ')
+202 0511 push         (0, 17)
+203 0511 push         (0, 36)
+204 0511 push         (0, 680)
+205 035e iload        5
+206 067c              0
+207 0511 push         (2, ' to wear this item.')
+208 0267              5
+209 0717 sstore       0
+210 0511 push         (0, 1)
+211 0592 istore       4
+212 035e iload        2
+213 0511 push         (0, 1)
+214 0647 branch_eq    1
+215 0713 branch       9
+216 035e iload        0
+217 0511 push         (0, 774)
+218 0354              0
+219 0592 istore       5
+220 035e iload        0
+221 0511 push         (0, 775)
+222 0354              0
+223 0592 istore       6
+224 0713 branch       8
+225 035e iload        0
+226 0511 push         (0, 753)
+227 0354              0
+228 0592 istore       5
+229 035e iload        0
+230 0511 push         (0, 754)
+231 0354              0
+232 0592 istore       6
+233 035e iload        5
+234 0511 push         (0, -1)
+235 0412 branch_ne    1
+236 0713 branch       72
+237 035e iload        5
+238 0014              0
+239 035e iload        6
+240 03f2              1
+241 0713 branch       67
+242 035e iload        2
+243 0511 push         (0, 1)
+244 0647 branch_eq    1
+245 0713 branch       14
+246 0511 push         (2, 'You need level ')
+247 035e iload        6
+248 0511 push         (0, 10)
+249 02b5              0
+250 0511 push         (2, ' ')
+251 0511 push         (0, 17)
+252 0511 push         (0, 36)
+253 0511 push         (0, 680)
+254 035e iload        5
+255 067c              0
+256 0511 push         (2, ' to add this item to your toolbelt.')
+257 0267              5
+258 0717 sstore       0
+259 0713 branch       47
+260 035e iload        0
+261 0262              0
+262 0511 push         (0, 5)
+263 0647 branch_eq    16
+264 035e iload        0
+265 0262              0
+266 0511 push         (0, 3)
+267 0647 branch_eq    1
+268 0713 branch       25
+269 035e iload        0
+270 046b              0
+271 0511 push         (0, 18)
+272 0412 branch_ne    1
+273 0713 branch       20
+274 035e iload        0
+275 0511 push         (0, 2832)
+276 0354              0
+277 0511 push         (0, 1)
+278 0412 branch_ne    1
+279 0713 branch       14
+280 0511 push         (2, 'You need level ')
+281 035e iload        6
+282 0511 push         (0, 10)
+283 02b5              0
+284 0511 push         (2, ' ')
+285 0511 push         (0, 17)
+286 0511 push         (0, 36)
+287 0511 push         (0, 680)
+288 035e iload        5
+289 067c              0
+290 0511 push         (2, ' to wield this item.')
+291 0267              5
+292 0717 sstore       0
+293 0713 branch       13
+294 0511 push         (2, 'You need level ')
+295 035e iload        6
+296 0511 push         (0, 10)
+297 02b5              0
+298 0511 push         (2, ' ')
+299 0511 push         (0, 17)
+300 0511 push         (0, 36)
+301 0511 push         (0, 680)
+302 035e iload        5
+303 067c              0
+304 0511 push         (2, ' to wear this item.')
+305 0267              5
+306 0717 sstore       0
+307 0511 push         (0, 1)
+308 0592 istore       4
+309 035e iload        2
+310 0511 push         (0, 1)
+311 0647 branch_eq    1
+312 0713 branch       9
+313 035e iload        0
+314 0511 push         (0, 776)
+315 0354              0
+316 0592 istore       5
+317 035e iload        0
+318 0511 push         (0, 777)
+319 0354              0
+320 0592 istore       6
+321 0713 branch       8
+322 035e iload        0
+323 0511 push         (0, 755)
+324 0354              0
+325 0592 istore       5
+326 035e iload        0
+327 0511 push         (0, 756)
+328 0354              0
+329 0592 istore       6
+330 035e iload        5
+331 0511 push         (0, -1)
+332 0412 branch_ne    1
+333 0713 branch       72
+334 035e iload        5
+335 0014              0
+336 035e iload        6
+337 03f2              1
+338 0713 branch       67
+339 035e iload        2
+340 0511 push         (0, 1)
+341 0647 branch_eq    1
+342 0713 branch       14
+343 0511 push         (2, 'You need level ')
+344 035e iload        6
+345 0511 push         (0, 10)
+346 02b5              0
+347 0511 push         (2, ' ')
+348 0511 push         (0, 17)
+349 0511 push         (0, 36)
+350 0511 push         (0, 680)
+351 035e iload        5
+352 067c              0
+353 0511 push         (2, ' to add this item to your toolbelt.')
+354 0267              5
+355 0717 sstore       0
+356 0713 branch       47
+357 035e iload        0
+358 0262              0
+359 0511 push         (0, 5)
+360 0647 branch_eq    16
+361 035e iload        0
+362 0262              0
+363 0511 push         (0, 3)
+364 0647 branch_eq    1
+365 0713 branch       25
+366 035e iload        0
+367 046b              0
+368 0511 push         (0, 18)
+369 0412 branch_ne    1
+370 0713 branch       20
+371 035e iload        0
+372 0511 push         (0, 2832)
+373 0354              0
+374 0511 push         (0, 1)
+375 0412 branch_ne    1
+376 0713 branch       14
+377 0511 push         (2, 'You need level ')
+378 035e iload        6
+379 0511 push         (0, 10)
+380 02b5              0
+381 0511 push         (2, ' ')
+382 0511 push         (0, 17)
+383 0511 push         (0, 36)
+384 0511 push         (0, 680)
+385 035e iload        5
+386 067c              0
+387 0511 push         (2, ' to wield this item.')
+388 0267              5
+389 0717 sstore       0
+390 0713 branch       13
+391 0511 push         (2, 'You need level ')
+392 035e iload        6
+393 0511 push         (0, 10)
+394 02b5              0
+395 0511 push         (2, ' ')
+396 0511 push         (0, 17)
+397 0511 push         (0, 36)
+398 0511 push         (0, 680)
+399 035e iload        5
+400 067c              0
+401 0511 push         (2, ' to wear this item.')
+402 0267              5
+403 0717 sstore       0
+404 0511 push         (0, 1)
+405 0592 istore       4
+406 035e iload        2
+407 0511 push         (0, 1)
+408 0647 branch_eq    1
+409 0713 branch       9
+410 035e iload        0
+411 0511 push         (0, 778)
+412 0354              0
+413 0592 istore       5
+414 035e iload        0
+415 0511 push         (0, 779)
+416 0354              0
+417 0592 istore       6
+418 0713 branch       8
+419 035e iload        0
+420 0511 push         (0, 757)
+421 0354              0
+422 0592 istore       5
+423 035e iload        0
+424 0511 push         (0, 758)
+425 0354              0
+426 0592 istore       6
+427 035e iload        5
+428 0511 push         (0, -1)
+429 0412 branch_ne    1
+430 0713 branch       72
+431 035e iload        5
+432 0014              0
+433 035e iload        6
+434 03f2              1
+435 0713 branch       67
+436 035e iload        2
+437 0511 push         (0, 1)
+438 0647 branch_eq    1
+439 0713 branch       14
+440 0511 push         (2, 'You need level ')
+441 035e iload        6
+442 0511 push         (0, 10)
+443 02b5              0
+444 0511 push         (2, ' ')
+445 0511 push         (0, 17)
+446 0511 push         (0, 36)
+447 0511 push         (0, 680)
+448 035e iload        5
+449 067c              0
+450 0511 push         (2, ' to add this item to your toolbelt.')
+451 0267              5
+452 0717 sstore       0
+453 0713 branch       47
+454 035e iload        0
+455 0262              0
+456 0511 push         (0, 5)
+457 0647 branch_eq    16
+458 035e iload        0
+459 0262              0
+460 0511 push         (0, 3)
+461 0647 branch_eq    1
+462 0713 branch       25
+463 035e iload        0
+464 046b              0
+465 0511 push         (0, 18)
+466 0412 branch_ne    1
+467 0713 branch       20
+468 035e iload        0
+469 0511 push         (0, 2832)
+470 0354              0
+471 0511 push         (0, 1)
+472 0412 branch_ne    1
+473 0713 branch       14
+474 0511 push         (2, 'You need level ')
+475 035e iload        6
+476 0511 push         (0, 10)
+477 02b5              0
+478 0511 push         (2, ' ')
+479 0511 push         (0, 17)
+480 0511 push         (0, 36)
+481 0511 push         (0, 680)
+482 035e iload        5
+483 067c              0
+484 0511 push         (2, ' to wield this item.')
+485 0267              5
+486 0717 sstore       0
+487 0713 branch       13
+488 0511 push         (2, 'You need level ')
+489 035e iload        6
+490 0511 push         (0, 10)
+491 02b5              0
+492 0511 push         (2, ' ')
+493 0511 push         (0, 17)
+494 0511 push         (0, 36)
+495 0511 push         (0, 680)
+496 035e iload        5
+497 067c              0
+498 0511 push         (2, ' to wear this item.')
+499 0267              5
+500 0717 sstore       0
+501 0511 push         (0, 1)
+502 0592 istore       4
+503 035e iload        2
+504 0511 push         (0, 1)
+505 0647 branch_eq    1
+506 0713 branch       9
+507 035e iload        0
+508 0511 push         (0, 780)
+509 0354              0
+510 0592 istore       5
+511 035e iload        0
+512 0511 push         (0, 781)
+513 0354              0
+514 0592 istore       6
+515 0713 branch       8
+516 035e iload        0
+517 0511 push         (0, 759)
+518 0354              0
+519 0592 istore       5
+520 035e iload        0
+521 0511 push         (0, 760)
+522 0354              0
+523 0592 istore       6
+524 035e iload        5
+525 0511 push         (0, -1)
+526 0412 branch_ne    1
+527 0713 branch       72
+528 035e iload        5
+529 0014              0
+530 035e iload        6
+531 03f2              1
+532 0713 branch       67
+533 035e iload        2
+534 0511 push         (0, 1)
+535 0647 branch_eq    1
+536 0713 branch       14
+537 0511 push         (2, 'You need level ')
+538 035e iload        6
+539 0511 push         (0, 10)
+540 02b5              0
+541 0511 push         (2, ' ')
+542 0511 push         (0, 17)
+543 0511 push         (0, 36)
+544 0511 push         (0, 680)
+545 035e iload        5
+546 067c              0
+547 0511 push         (2, ' to add this item to your toolbelt.')
+548 0267              5
+549 0717 sstore       0
+550 0713 branch       47
+551 035e iload        0
+552 0262              0
+553 0511 push         (0, 5)
+554 0647 branch_eq    16
+555 035e iload        0
+556 0262              0
+557 0511 push         (0, 3)
+558 0647 branch_eq    1
+559 0713 branch       25
+560 035e iload        0
+561 046b              0
+562 0511 push         (0, 18)
+563 0412 branch_ne    1
+564 0713 branch       20
+565 035e iload        0
+566 0511 push         (0, 2832)
+567 0354              0
+568 0511 push         (0, 1)
+569 0412 branch_ne    1
+570 0713 branch       14
+571 0511 push         (2, 'You need level ')
+572 035e iload        6
+573 0511 push         (0, 10)
+574 02b5              0
+575 0511 push         (2, ' ')
+576 0511 push         (0, 17)
+577 0511 push         (0, 36)
+578 0511 push         (0, 680)
+579 035e iload        5
+580 067c              0
+581 0511 push         (2, ' to wield this item.')
+582 0267              5
+583 0717 sstore       0
+584 0713 branch       13
+585 0511 push         (2, 'You need level ')
+586 035e iload        6
+587 0511 push         (0, 10)
+588 02b5              0
+589 0511 push         (2, ' ')
+590 0511 push         (0, 17)
+591 0511 push         (0, 36)
+592 0511 push         (0, 680)
+593 035e iload        5
+594 067c              0
+595 0511 push         (2, ' to wear this item.')
+596 0267              5
+597 0717 sstore       0
+598 0511 push         (0, 1)
+599 0592 istore       4
+600 035e iload        4
+601 0511 push         (0, 1)
+602 0647 branch_eq    1
+603 0713 branch       14
+604 035e iload        1
+605 0511 push         (0, 1)
+606 0647 branch_eq    1
+607 0713 branch       8
+608 025a sload        0
+609 0511 push         (2, '')
+610 003f              0
+611 0511 push         (0, 0)
+612 0412 branch_ne    1
+613 0713 branch       2
+614 025a sload        0
+615 0895 gosub        3686
+616 0511 push         (0, 0)
+617 0495 return       0
+618 0511 push         (0, 1)
+619 0495 return       0
+620 0511 push         (0, -1)
+621 0495 return       0
+SCRIPT 9965
+300 0713 branch       53
+301 035e iload        1
+302 0511 push         (0, 258)
+303 0354              0
+304 0511 push         (0, 1)
+305 0647 branch_eq    1
+306 0713 branch       47
+307 035e iload        1
+308 0511 push         (0, 277)
+309 0354              0
+310 0511 push         (0, -1)
+311 0647 branch_eq    1
+312 0713 branch       14
+313 035e iload        1
+314 0511 push         (0, 6296)
+315 0354              0
+316 0511 push         (0, 1)
+317 0647 branch_eq    1
+318 0713 branch       7
+319 0511 push         (0, 1)
+320 0499              0
+321 0511 push         (0, -2)
+322 0412 branch_ne    1
+323 0713 branch       2
+324 0511 push         (0, 0)
+325 0495 return       0
+326 0713 branch       27
+327 035e iload        1
+328 0511 push         (0, 4244)
+329 0354              0
+330 0511 push         (0, 0)
+331 0647 branch_eq    1
+332 0713 branch       21
+333 035e iload        1
+334 0511 push         (0, 277)
+335 0354              0
+336 01f8              0
+337 0511 push         (0, 99)
+338 03f2              1
+339 0713 branch       2
+340 0511 push         (0, 0)
+341 0495 return       0
+342 035e iload        1
+343 0511 push         (0, 259)
+344 0354              0
+345 0511 push         (0, 1)
+346 0647 branch_eq    1
+347 0713 branch       6
+348 0895 gosub        10622
+349 0511 push         (0, 1)
+350 073d              1
+351 0713 branch       2
+352 0511 push         (0, 0)
+353 0495 return       0
+354 035e iload        1
+355 0895 gosub        14404
+356 0511 push         (0, 0)
+357 0647 branch_eq    1
+358 0713 branch       2
+359 0511 push         (0, 0)
+360 0495 return       0
+361 0511 push         (0, 1)
+362 0495 return       0
+363 0511 push         (0, 0)
+364 0495 return       0
+PARAM 277 04651102ffffffff00
+PARAM 4244 046500020000000000
+PARAM 749 651102ffffffff00
+PARAM 750 6500020000000000
+PARAM 751 651102ffffffff00
+PARAM 752 6500020000000000
+PARAM 753 651102ffffffff00
+PARAM 754 6500020000000000
+PARAM 755 651102ffffffff00
+PARAM 756 6500020000000000
+PARAM 757 651102ffffffff00
+PARAM 758 6500020000000000
+PARAM 759 651102ffffffff00
+PARAM 760 6500020000000000
+PARAM 761 6500020000000000
+PARAM 762 6500020000000000
+PARAM 763 6500020000000000
+PARAM 764 650002ffffffff00
+PARAM 765 650002ffffffff00
+PARAM 766 650002ffffffff00
+PARAM 767 650002ffffffff00
+PARAM 768 650002ffffffff00
+PARAM 2954 04652c02ffffffff00
+PARAM 2955 04652c02ffffffff00

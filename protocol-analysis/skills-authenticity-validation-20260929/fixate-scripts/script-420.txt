@@ -1,0 +1,12 @@
+SCRIPT 420 SWITCHES []
+0 01ca getvar       33900800
+1 082f              0
+2 0511 push         (0, 421)
+3 01ca getvar       33901312
+4 01ca getvar       33901568
+5 0511 push         (0, 0)
+6 0511 push         (0, 0)
+7 0511 push         (2, 'iiii')
+8 0511 push         (0, 66387968)
+9 056b              0
+10 0495 return       0

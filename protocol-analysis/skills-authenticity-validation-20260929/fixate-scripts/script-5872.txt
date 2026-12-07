@@ -1,0 +1,176 @@
+SCRIPT 5872 SWITCHES []
+0 0511 push         (2, 'The potion slot is only available after you have completed the Daemonheim medium tasks.')
+1 0717 sstore       0
+2 0511 push         (0, 7602206)
+3 0592 istore       0
+4 0511 push         (0, 7602205)
+5 0592 istore       1
+6 0511 push         (0, 7602294)
+7 0592 istore       2
+8 0511 push         (0, 7602291)
+9 0592 istore       3
+10 0511 push         (0, 7602292)
+11 0592 istore       4
+12 034f              0
+13 0511 push         (0, 0)
+14 0647 branch_eq    1
+15 0713 branch       43
+16 0511 push         (0, 0)
+17 035e iload        2
+18 00e4              0
+19 0511 push         (0, 0)
+20 035e iload        3
+21 00e4              0
+22 0511 push         (0, 0)
+23 035e iload        4
+24 00e4              0
+25 0511 push         (0, 24444)
+26 035e iload        1
+27 033b              0
+28 0511 push         (0, -1)
+29 035e iload        0
+30 033b              0
+31 035e iload        0
+32 0105              0
+33 0511 push         (2, 'The potion slot is only available for use on a members world.')
+34 0717 sstore       0
+35 0511 push         (0, 8799)
+36 025a sload        0
+37 035e iload        2
+38 0511 push         (0, -1)
+39 0511 push         (2, 'sii')
+40 035e iload        2
+41 054b              0
+42 0511 push         (2, 'This slot is only for use on a members world.')
+43 0717 sstore       0
+44 0511 push         (0, 8799)
+45 025a sload        0
+46 035e iload        3
+47 0511 push         (0, -1)
+48 0511 push         (2, 'sii')
+49 035e iload        3
+50 054b              0
+51 0511 push         (0, 8799)
+52 025a sload        0
+53 035e iload        4
+54 0511 push         (0, -1)
+55 0511 push         (2, 'sii')
+56 035e iload        4
+57 054b              0
+58 0495 return       0
+59 0030 getvarbit    5256704
+60 0511 push         (0, 0)
+61 0647 branch_eq    1
+62 0713 branch       22
+63 0511 push         (2, 'This slot is only available after you have completed the Daemonheim hard tasks.')
+64 0717 sstore       0
+65 0511 push         (0, 0)
+66 035e iload        3
+67 00e4              0
+68 0511 push         (0, 0)
+69 035e iload        4
+70 00e4              0
+71 0511 push         (0, 8799)
+72 025a sload        0
+73 035e iload        3
+74 0511 push         (0, -1)
+75 0511 push         (2, 'sii')
+76 035e iload        3
+77 054b              0
+78 0511 push         (0, 8799)
+79 025a sload        0
+80 035e iload        4
+81 0511 push         (0, -1)
+82 0511 push         (2, 'sii')
+83 035e iload        4
+84 054b              0
+85 0030 getvarbit    5256192
+86 0511 push         (0, 0)
+87 0647 branch_eq    1
+88 0713 branch       21
+89 0511 push         (0, 0)
+90 035e iload        2
+91 00e4              0
+92 0511 push         (0, 24444)
+93 035e iload        1
+94 033b              0
+95 0511 push         (0, -1)
+96 035e iload        0
+97 033b              0
+98 035e iload        0
+99 0105              0
+100 0511 push         (2, 'The potion slot is only available after you have completed the Daemonheim medium tasks.')
+101 0717 sstore       0
+102 0511 push         (0, 8799)
+103 025a sload        0
+104 035e iload        2
+105 0511 push         (0, -1)
+106 0511 push         (2, 'sii')
+107 035e iload        2
+108 054b              0
+109 0495 return       0
+110 01ca getvar       987392
+111 0511 push         (0, -1)
+112 0647 branch_eq    1
+113 0713 branch       11
+114 0511 push         (0, 24444)
+115 035e iload        1
+116 033b              0
+117 0511 push         (0, -1)
+118 035e iload        0
+119 033b              0
+120 035e iload        0
+121 0105              0
+122 0511 push         (2, 'To bind a potion, right click it and select Bind. You may claim a bound potion from this slot once per floor.')
+123 0717 sstore       0
+124 0713 branch       42
+125 0511 push         (0, -1)
+126 035e iload        1
+127 033b              0
+128 01ca getvar       987392
+129 0511 push         (0, 1)
+130 035e iload        0
+131 02dd              0
+132 0030 getvarbit    5242368
+133 0511 push         (0, 1)
+134 0647 branch_eq    1
+135 0713 branch       15
+136 035e iload        0
+137 0105              0
+138 0511 push         (0, 10)
+139 0511 push         (2, 'Examine')
+140 035e iload        0
+141 0113              0
+142 0511 push         (2, '<col=ff9040>')
+143 01ca getvar       987392
+144 086b              0
+145 0267              2
+146 035e iload        0
+147 0637              0
+148 0511 push         (2, 'To bind a potion, right click it and select Bind. You have already claimed a potion on this floor.')
+149 0717 sstore       0
+150 0713 branch       16
+151 0511 push         (0, 1)
+152 0511 push         (2, 'Take')
+153 035e iload        0
+154 0113              0
+155 0511 push         (0, 10)
+156 0511 push         (2, 'Examine')
+157 035e iload        0
+158 0113              0
+159 0511 push         (2, '<col=ff9040>')
+160 01ca getvar       987392
+161 086b              0
+162 0267              2
+163 035e iload        0
+164 0637              0
+165 0511 push         (2, 'To bind a potion, right click it and select Bind. You may claim a bound potion from this slot once per floor.')
+166 0717 sstore       0
+167 0511 push         (0, 8799)
+168 025a sload        0
+169 035e iload        0
+170 0511 push         (0, -1)
+171 0511 push         (2, 'sii')
+172 035e iload        0
+173 054b              0
+174 0495 return       0

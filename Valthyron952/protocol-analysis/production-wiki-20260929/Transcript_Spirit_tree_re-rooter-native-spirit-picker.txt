@@ -1,0 +1,20 @@
+{{Dialogue|item}}
+
+==Tooltip==
+===When active===
+{{Item Tooltip|
+<poem>
+{{Colour|#EBE0BC|Charges remaining: [number]}}
+</poem>
+}}
+
+==Using a charge==
+* {{Tcond|If there are charges remaining:}}
+** {{RSFont|You use a charge of your spirit tree re-rooter. It has [number] charges remaining.}}
+* {{Tcond|If there is one charge remaining:}}
+** {{RSFont|You use a charge of your spirit tree re-rooter. It has 1 charge remaining.}}
+* {{Tcond|If no charges are remaining:}}
+** {{RSFont|As your spirit tree re-rooter runs out of charges, it crumbles to dust.}}
+
+==Check charges option==
+* {{RSFont|[Number] charge(s) remain in your : Spirit tree re-rooter}}{{Sic}}

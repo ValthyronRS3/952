@@ -1,0 +1,24 @@
+0000 0895 gosub        20967
+0001 0511 push         (0, 1)
+0002 0647 branch_eq    1
+0003 0713 branch       2
+0004 0511 push         (0, 1)
+0005 0495 return       0
+0006 0511 push         (0, 0)
+0007 0895 gosub        14974
+0008 0511 push         (0, 1)
+0009 0647 branch_eq    1
+0010 0713 branch       2
+0011 0511 push         (0, 1)
+0012 0495 return       0
+0013 01ca getvar       2448128
+0014 0511 push         (0, 0)
+0015 00ab              1
+0016 0713 branch       2
+0017 0511 push         (0, 1)
+0018 0495 return       0
+0019 0511 push         (0, 0)
+0020 0495 return       0
+0021 0511 push         (0, -1)
+0022 0495 return       0
+SWITCHES []

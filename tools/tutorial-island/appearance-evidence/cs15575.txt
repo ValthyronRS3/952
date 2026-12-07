@@ -1,0 +1,38 @@
+0000 0511 push         (2, '')
+0001 0717 sstore       0
+0002 0511 push         (2, '')
+0003 0717 sstore       1
+0004 01ca getvar       34445824
+0005 051a switch       0
+0006 0713 branch       17
+0007 0511 push         (2, 'Skin Colour')
+0008 0717 sstore       0
+0009 0713 branch       14
+0010 0511 push         (2, 'Hair Colour')
+0011 0717 sstore       0
+0012 0713 branch       11
+0013 0511 push         (2, 'Beard Colour')
+0014 0717 sstore       0
+0015 0713 branch       8
+0016 0511 push         (2, 'Torso Colour')
+0017 0717 sstore       0
+0018 0713 branch       5
+0019 0511 push         (2, 'Leg Colour')
+0020 0717 sstore       0
+0021 0713 branch       2
+0022 0511 push         (2, 'Shoe Colour')
+0023 0717 sstore       0
+0024 0511 push         (0, 93061250)
+0025 035e iload        0
+0026 0109              0
+0027 0511 push         (0, 1)
+0028 0647 branch_eq    1
+0029 0713 branch       3
+0030 086d              0
+0031 0511 push         (0, 93061244)
+0032 0047              0
+0033 025a sload        0
+0034 0511 push         (0, 93061243)
+0035 03c8              0
+0036 0495 return       0
+SWITCHES [{0: 1, 1: 4, 5: 7, 2: 10, 3: 13, 4: 16}]

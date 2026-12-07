@@ -1,0 +1,215 @@
+SCRIPT 14793 SWITCHES []
+0 0511 push         (0, 0)
+1 0592 istore       6
+2 035e iload        0
+3 0511 push         (0, 27)
+4 0895 gosub        7960
+5 0592 istore       6
+6 035e iload        0
+7 0511 push         (0, 6663)
+8 0354              0
+9 0592 istore       7
+10 0511 push         (0, 0)
+11 0592 istore       8
+12 0511 push         (0, 0)
+13 0592 istore       9
+14 035e iload        7
+15 0511 push         (0, -1)
+16 0412 branch_ne    1
+17 0713 branch       8
+18 035e iload        7
+19 0895 gosub        14579
+20 0592 istore       8
+21 035e iload        7
+22 0511 push         (0, 389136)
+23 0511 push         (0, 0)
+24 07a3              0
+25 0592 istore       9
+26 0511 push         (0, 49539)
+27 0895 gosub        14090
+28 0592 istore       10
+29 0511 push         (0, 94)
+30 0511 push         (0, 3)
+31 0064              0
+32 0592 istore       11
+33 035e iload        11
+34 0511 push         (0, -1)
+35 0412 branch_ne    1
+36 0713 branch       14
+37 035e iload        10
+38 0511 push         (0, -1)
+39 0412 branch_ne    1
+40 0713 branch       10
+41 035e iload        11
+42 0511 push         (0, 27)
+43 0895 gosub        7960
+44 035e iload        10
+45 0511 push         (0, 27)
+46 0895 gosub        7960
+47 00ab              1
+48 0713 branch       2
+49 035e iload        11
+50 0592 istore       10
+51 035e iload        10
+52 0511 push         (0, 27)
+53 0895 gosub        7960
+54 0592 istore       12
+55 0511 push         (0, -1)
+56 0592 istore       13
+57 0511 push         (0, 0)
+58 0592 istore       14
+59 0511 push         (0, 0)
+60 0592 istore       15
+61 035e iload        10
+62 0511 push         (0, -1)
+63 0412 branch_ne    1
+64 0713 branch       18
+65 035e iload        10
+66 0511 push         (0, 6663)
+67 0354              0
+68 0592 istore       13
+69 035e iload        13
+70 0511 push         (0, -1)
+71 0412 branch_ne    1
+72 0713 branch       10
+73 035e iload        13
+74 0895 gosub        14579
+75 0592 istore       14
+76 035e iload        10
+77 0511 push         (0, 6663)
+78 0354              0
+79 0511 push         (0, 389136)
+80 0511 push         (0, 0)
+81 07a3              0
+82 0592 istore       15
+83 0511 push         (2, '')
+84 0717 sstore       0
+85 035e iload        10
+86 0511 push         (0, -1)
+87 0647 branch_eq    1
+88 0713 branch       3
+89 0511 push         (2, '<col=FF00>')
+90 0717 sstore       0
+91 0713 branch       17
+92 035e iload        6
+93 035e iload        12
+94 00ab              1
+95 0713 branch       3
+96 0511 push         (2, '<col=FF00>')
+97 0717 sstore       0
+98 0713 branch       10
+99 035e iload        6
+100 035e iload        12
+101 03f2              1
+102 0713 branch       3
+103 0511 push         (2, '<col=FF0000>')
+104 0717 sstore       0
+105 0713 branch       3
+106 035e iload        1
+107 0282              0
+108 0717 sstore       0
+109 035e iload        0
+110 0511 push         (0, 59630)
+111 0647 branch_eq    1
+112 0713 branch       1
+113 0713 branch       14
+114 0511 push         (2, 'Level : ')
+115 025a sload        0
+116 035e iload        6
+117 0511 push         (0, 10)
+118 02b5              0
+119 0511 push         (2, '</col>')
+120 0267              4
+121 0511 push         (2, '')
+122 035e iload        2
+123 035e iload        3
+124 035e iload        4
+125 035e iload        5
+126 0895 gosub        7235
+127 0592 istore       5
+128 0511 push         (2, '')
+129 0717 sstore       1
+130 035e iload        7
+131 0511 push         (0, -1)
+132 0412 branch_ne    1
+133 0713 branch       76
+134 035e iload        10
+135 0511 push         (0, -1)
+136 0647 branch_eq    1
+137 0713 branch       3
+138 0511 push         (2, '<col=FF00>')
+139 0717 sstore       0
+140 0713 branch       17
+141 035e iload        8
+142 035e iload        14
+143 00ab              1
+144 0713 branch       3
+145 0511 push         (2, '<col=FF00>')
+146 0717 sstore       0
+147 0713 branch       10
+148 035e iload        8
+149 035e iload        14
+150 03f2              1
+151 0713 branch       3
+152 0511 push         (2, '<col=FF0000>')
+153 0717 sstore       0
+154 0713 branch       3
+155 035e iload        1
+156 0282              0
+157 0717 sstore       0
+158 0511 push         (2, 'Precision : ')
+159 025a sload        0
+160 035e iload        8
+161 0511 push         (0, 10)
+162 02b5              0
+163 0511 push         (2, '</col>')
+164 0267              4
+165 0511 push         (2, '')
+166 035e iload        2
+167 035e iload        3
+168 035e iload        4
+169 035e iload        5
+170 0895 gosub        7235
+171 0592 istore       5
+172 035e iload        10
+173 0511 push         (0, -1)
+174 0647 branch_eq    1
+175 0713 branch       3
+176 0511 push         (2, '<col=FF00>')
+177 0717 sstore       0
+178 0713 branch       17
+179 035e iload        9
+180 035e iload        15
+181 00ab              1
+182 0713 branch       3
+183 0511 push         (2, '<col=FF00>')
+184 0717 sstore       0
+185 0713 branch       10
+186 035e iload        9
+187 035e iload        15
+188 03f2              1
+189 0713 branch       3
+190 0511 push         (2, '<col=FF0000>')
+191 0717 sstore       0
+192 0713 branch       3
+193 035e iload        1
+194 0282              0
+195 0717 sstore       0
+196 0511 push         (2, 'Focus: ')
+197 025a sload        0
+198 035e iload        9
+199 0511 push         (0, 10)
+200 02b5              0
+201 0511 push         (2, '</col>')
+202 0267              4
+203 0511 push         (2, '')
+204 035e iload        2
+205 035e iload        3
+206 035e iload        4
+207 035e iload        5
+208 0895 gosub        7235
+209 0592 istore       5
+210 035e iload        5
+211 0495 return       0
+212 0511 push         (0, 0)
+213 0495 return       0

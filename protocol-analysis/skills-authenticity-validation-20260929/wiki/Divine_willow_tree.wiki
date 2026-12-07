@@ -1,0 +1,87 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine willow tree
+|image = [[File:Divine willow tree.png]]
+|release = [[20 August]] [[2013]]
+|update = Divination Skill - Now Live
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 700
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to chop willow logs. Others may use your tree, and have a chance to give you additional willow logs in noted form when they do. Chopping requires a minimum Woodcutting level of 20.
+|weight = 0.5
+|leagueRegion = no
+|id = 29306
+|calcvalue = {GETotalqty¦name1=Bright energy¦qty1=20¦name2=Willow logs¦qty2=20}
+}}
+[[File:Divine willow tree detail.png|125px|left]]
+The '''divine willow tree''' is a [[willow]] tree that could be created at level 21 [[Divination]], using 20 [[bright energy]] and 20 [[willow logs]]. It can then be chopped by anyone with a [[Woodcutting]] level of 20 for willow logs. If anyone other than the owner chops it, the owner can randomly be awarded noted willow logs.
+
+==Woodcutting info==
+{{Woodcutting info
+|name = Divine willow tree
+|level = 20
+|xp = 
+|tool = [[Hatchets|Hatchet]]
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 21
+|skill1boostable = 
+|skill1exp = 5.1
+|mat1 = Bright energy
+|mat1img = Bright energy 1.png
+|mat1qty = 20
+|mat2 = Willow logs
+|mat2qty = 20
+|output1 = Divine willow tree
+|output1cost = No
+|bucket = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineWC|name=Willow logs|level=20|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 31
+|category = divination
+|special = 
+|calcvalue = {#expr:{{GEP|Bright energy|20}} + {{GEP|Willow logs|20}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=patch|update=Beneath Scabaras' Sands Quest Launch - This Week In RuneScape|date=13 January 2025}}
+** Updated the level requirements for the divine Woodcutting locations to make them reflect their current Woodcutting counterparts:
+*** The Divination level requirement to make this item has been decreased from 31 to 21.
+*** This item's recipe now uses [[bright energy]] instead of [[glowing energy]].
+*** The Divination experience awarded for making this item has been decreased from 7.2 to 5.1.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=update|update=Divination Skill - Now Live|date=20 August 2013}}
+** Added to game.
+}}
+
+{{Divine locations}}

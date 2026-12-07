@@ -1,0 +1,95 @@
+<includeonly>The&#32;{{{txt|{{PAGENAME}}}}}{{#switch:{{{mode|none}}}
+|inherits = &#32;inherits the perk of the base cape: it
+|gains = &#32;gains a new perk that
+|none ='s perk
+}}&#32;{{#switch:{{{1}}}
+|Agility = prevents the player from failing any Agility obstacles, except for the [[Agility Pyramid]] sliding block and the [[Brimhaven Agility Arena]] sawblade (both can still deal damage if timed improperly, even whilst cape is equipped).{{#vardefine:skilltype|support}}
+|Archaeology = provides the ability to access the [[relic powers]] interface at banks, and increases sprite focus gained by 1%.{{#vardefine:skilltype|gathering}}
+|Archaeology master = provides 5–15%<!-- per Special:Diff/32440656 - may need additional testing --> of progress to the next discovery when discovering an [[artefact]]. When the effect triggers, the following message is shown: {{RSFont|Your Archaeology master skillcape perk grants some discovery progress.}}{{#vardefine:skilltype|gathering}}
+|Attack = gives a 2% chance for degradable items not to degrade (this does not apply to augmented items, except for those that [[Equipment degradation|degrade to dust]]).{{#vardefine:skilltype|combat}}
+|Attack master = grants a 2% increased hit chance for [[Melee]] attacks.{{#vardefine:skilltype|combat}}
+|Constitution = doubles base [[life points|life point]] regeneration to 0.2% every 6 seconds, which heals during combat and stacks with [[Fortitude]]. It also makes bank healing effects work in combat.{{#vardefine:skilltype|combat}}
+|Construction = has a 5% chance to save any plank type when building. This perk will activate during [[Construction Contracts]], and while using a [[furniture workbench]] and a [[portable workbench]]. Only one plank per action can be saved by the cape when it triggers.{{#vardefine:skilltype|artisan}}
+|Construction master = causes planks to be crafted in 1 [[Game tick|tick]] instead of the usual 2 ticks, and provides a 7% chance to save planks when constructing furniture.{{#vardefine:skilltype|artisan}}
+|Cooking = prevents all food from burning while cooking, making it superior to the [[cooking gauntlets]].
+|Crafting = provides unlimited [[thread]] and removes the need for thread when crafting [[Leather (disambiguation)|leather]] or [[Starbloom equipment|starbloom]], and provides a 0.75% chance to cut all [[gems]] of the same type in the player's backpack at once.
+
+The first uncut gem the Crafting cape triggers on can trigger the [[portable crafter]] and [[crystal chisel]] effects. However, any additional uncut gems that are cut by the capes perk lose out on the chance to be saved by a portable crafter and duplicated by a crystal chisel.{{#vardefine:skilltype|artisan}}
+|Defence = provides the effects of a [[sign of life]]/[[portent of life]] once an hour, and unlike them, it is not destroyed upon activation. It has a 1 hour cooldown, shared with the [[sign of life]], [[portent of life]], [[sign of death]], and the [[portent of death]]. The [[Sign of Life cooldown|cooldown timer]] continues even while lobbied or logged out. It cannot activate in [[PvP]] areas (except for [[Fight Pits]] and [[Deathmatch]]) or during [[Broken Home]] (if placed on the [[skillcape rack]]).{{#vardefine:skilltype|combat}}
+|Divination = boosts a spring's minimum duration by 30 seconds, one time per spring. This effect does not stack with that of [[Memorial to Guthix#Benefits|Ethereal Connection]]; skillcape takes priority.{{#vardefine:skilltype|gathering}}
+|Dungeoneering = provides unlimited teleports to all available [[resource dungeons]]. The cape can be worn inside Daemonheim (this does not extend to the support cape, max cape, or completionist cape).{{#vardefine:skilltype|support}}
+|Dungeoneering master = gives a chance to choose the boss faced on a floor ([[Dungeoneering master cape#Activation rate|details]]) and increases the chance of lore drops inside [[Daemonheim]], which stacks with the effects of a [[perfect juju dungeoneering potion]]. In addition, the chance of lore drops in [[Elite Dungeons]] is increased by 10%.{{CiteReddit|author=Mod Sova|url=https://old.reddit.com/r/runescape/comments/9khjcb/comment/e6z3mfc/|title=Drop Rates - Elite Dungeon II|quote=KC effects storymode rate yes.<br>The cape improves chances on the lore drops by 10%|date=1 October 2018|archiveurl=https://reldo.runescape.wiki/i/27964314|archivedate=9 August 2026}}{{#vardefine:skilltype|support}}
+|Farming = provides a 5% chance per action to instantly harvest all remaining resources from a crop (applying any bonus from [[juju farming potion]] and [[Bountiful Harvest 2]]), and notes the harvested crops automatically. The cape can trigger on the last remaining produce of any crops.{{#vardefine:skilltype|gathering}}
+|Farming master = automatically treats Farming patches with [[supercompost]] for free, and allows the player to increase the health and happiness of all of their [[player-owned farm]] animals by 20% once per day. This does not use up supercompost stored with the [[tool leprechaun]]s nor automatic composting charges; and if [[ultracompost]]ing is selected with the Leprechauns, this will automatically take priority over the supercompost provided by the perk.{{#vardefine:skilltype|gathering}}
+|Firemaking = acts as a [[Light sources|light source]] with level 3 brightness (which also works in the inventory), and [[sealed clue scroll]]s from [[fire spirit]]s will have their denominators reduced by 75.{{#vardefine:skilltype|artisan}}
+|Fishing = provides a 5% chance to gain an additional catch. No experience is given for the additional catch.{{#vardefine:skilltype|gathering}}
+|Fletching = provides a 0.75% chance to make extra bolts, arrows, and darts. This effect stacks additively with other benefits. Experience is awarded for making extra ammunition.
+
+The following message is shown when the cape activates: {{RSFont|Your fletching skillcape hones your skills, allowing you to spread your resources further to make an extra bundle of: [Resource]|color=#ff6600}}{{#vardefine:skilltype|artisan}}
+|Herblore = instantly cleans all grimy herbs in the player's inventory. No experience will be gained for doing this.{{#vardefine:skilltype|artisan}}
+|Herblore master = enables the batch creation of 5 [[overload]] or [[elder overload potion]]s for 4 sets of ingredients, alternatively 4 [[supreme overload potion]]s for 3 sets of ingredients.{{#vardefine:skilltype|artisan}}
+|Hunter = after each activation of the skillcape, allows the player to instantly lay or reset their next [[box trap]], [[marasamaw plant]], or [[tortle trap]], causing it to become active after 2 [[game tick]]s.{{#vardefine:skilltype|gathering}}
+|Invention = provides a 2% charge drain reduction, which stacks multiplicatively with other reductions.{{#vardefine:skilltype|none}}
+|Invention master = increases the chance of receiving uncommon and rare components when disassembling by 20%.{{#vardefine:skilltype|none}}
+|Magic = provides the ability to change the [[spellbook]] at [[bank]]s, which is the same feature as an unlimited [[book switcher]].{{#vardefine:skilltype|combat}}
+|Magic master = doubles the duration of [[hex spells]], except [[Teleport Block]] and [[Bind (spell)|Bind]], [[Snare]], and [[Entangle]] in [[player versus player]] environments{{#vardefine:skilltype|combat}}
+|Mining = provides a 5% double ore chance on all [[Ore#Core ores|core rocks]]. Whenever double ore is received, bonus XP equal to the level requirement to mine that rock is awarded.{{#vardefine:skilltype|gathering}}
+|Necromancy = provides the effect of an alteration [[Glyphs|glyph]] during [[Rituals|rituals]]. The glyph can be changed at will, but boosts cannot be used to select a glyph above the player's base level. The glyph cannot be changed during a ritual.{{#vardefine:skilltype|combat}}
+|Necromancy master = gives a 10% chance not to drain runes when using [[Lesser Bone Shield|Lesser]] or [[Greater Bone Shield]].{{#vardefine:skilltype|combat}}
+|Prayer = provides the effect of having two lit [[Incense burners (furniture)|incense burners]] without having to light them, when offering bones on an altar in a [[player-owned house]] and also acts like a [[first age cape]] if the player owns one.{{#vardefine:skilltype|combat}}
+|Ranged = increases the special effect chance of ranged [[ammunition]] by 20% of its current chance.{{#vardefine:skilltype|combat}}
+|Ranged master = grants a 10% chance to not consume ranged [[ammunition]].{{#vardefine:skilltype|combat}}
+|Runecrafting = provides an unknown chance to act as an [[anima stone]] whilst crafting runes.
+
+The following message is shown when the cape activates: {{RSFont|Your skillcape perk triggers and acts as an anima stone.|colour=#3CB71E}}{{#vardefine:skilltype|artisan}}
+|Slayer = provides the ability to teleport to available [[Slayer Masters]]. If the player has [[skull (status|opted into PvP]] and attempts to teleport to [[Mandrith]], they will receive a Wilderness warning prompt before they can continue.{{#vardefine:skilltype|support}}
+|Slayer master = gives a 20% chance to choose what a new task will be when obtaining a new [[Slayer assignment]]. This effect does not work for [[Slayer#Social Slayer|co-op slayer]]. Instead if both players own the Slayer master cape, there is a chance they will be allowed to reroll their assignment 4 times.{{#vardefine:skilltype|support}}
+|Smithing = provides the effect of whenever an unfinished smithing item is reheated, the next strike generates +5 base progress. This works with the [[smithing autoheater]], [[advanced smithing autoheater|advanced variant]], and the [[Superheat Item]] spell, providing the same bonus.{{#vardefine:skilltype|artisan}}
+|Strength = causes [[Dismember]] to deal an additional 3 hits of damage.{{#vardefine:skilltype|combat}}
+|Strength master = causes [[Dismember]], [[Slaughter]], and [[Massacre]] to heal an additional 3% [[life points]].{{#vardefine:skilltype|combat}}
+|Summoning = provides a 2% chance not to consume a charm when infusing [[Summoning pouches]] (but not making [[binding contract]]s), which stacks with [[spirit gems]] and the [[modified shaman's headdress]].{{#vardefine:skilltype|combat}}
+|Thieving = automatically notes all Thieving loot from pickpocketing.{{#vardefine:skilltype|support}}
+|Thieving master = reduces loot lost during [[heists]] by 30%.{{#vardefine:skilltype|support}}
+|Woodcutting = provides an increased chance of receiving a [[Bird's nests|bird's nest]] or [[crystal geode]].{{#vardefine:skilltype|gathering}}
+|Quest = adds 30 seconds onto the player's time in [[Tears of Guthix]] and brings together a variety of lore-related teleports into one item.{{#vardefine:skilltype|none}}
+}}{{#ifeq:{{{hide}}}|yes||<nowiki />
+
+====Multi-perk capes====
+The {{PAGENAME}}'s perk can be added to multi-perk capes:
+
+* Up to three perks can be added to the [[max cape]], the [[completionist cape]], and their master, trimmed, and hooded versions.  All of the added perks are shared among the three-perk capes, thus it is not possible to have different configurations of perks on the different capes. Additionally, except inside [[Soul Wars]], all cape-slot items that do not have their own perks inherit the perks added to the three-perk capes.
+{{#ifeq:{{#var:skilltype}}|none||* Up to two perks of [[Skills#Skill types|{{#var:skilltype}}]] skillcapes can be added to the [[{{#switch:{{#var:skilltype}}|combat=combatant's|support=support|gatherer=gatherer's|artisan=artisan's}} cape]]. All of the added perks are shared among all instances of the same cape.}}
+
+This can be done by using a [[Capes of Accomplishment|Cape of Accomplishment]] with the desired perk on one of the capes. The {{PAGENAME}} is lost in the process. The perk can later be removed, but the cape is not reimbursed.{{#ifeq:{{#sub:{{{1|}}}|0|6}}|Slayer|<br>
+===Teleport locations===
+{{Teleport map
+|combine=true
+|flatten=true
+|coordinates1=3051,3953|name1=Mandrith|title1=[[Mandrith]]
+|coordinates2=4132,4058|name2=Laniakea|title2=[[Laniakea]]
+|coordinates3=2194,3327|name3=Morvran|title3=[[Morvran]]
+|coordinates4=2869,2982|name4=Duradel|title4=[[Duradel]] / [[Lapalok]]|plane4=1
+|coordinates5=138,64|name5=Kuradal|title5=[[Kuradal]]|mapID5=36
+|coordinates6=3358,2993|name6=Sumona|title6=[[Sumona]]
+|coordinates7=2444,4431|name7=Chaeldar|title7=[[Chaeldar]]|mapID7=1
+|coordinates8=3512,3509|name8=Mazchna|title8=[[Mazchna]] / [[Achtryn]]
+|coordinates9=3290,3540|name9=The Raptor|title9=[[The Raptor]]
+|coordinates10=3091,3478|name10=Vannaka|title10=[[Vannaka]]
+|coordinates11=3221,3221|name11=Jacquelyn|title11=[[Jacquelyn]]
+|coordinates12=2890,3548|name12=Turael|title12=[[Turael]] / [[Spria]]
+}}|}}{{#ifeq:{{#sub:{{{1|}}}|0|6}}|Quest|<br>
+The teleports provided by this cape are:
+{{Teleport map
+|combine=true
+|flatten=true
+|coordinates1=2540,5773|name1=Ancient Guthix Temple|title1=[[Ancient Guthix Temple]]|mapID1=177
+|coordinates2=1183,5396|name2=Behind the Scenes|title2=[[Behind the Scenes (location)|Behind the scenes]]|mapID2=-1|plane2=1
+|coordinates3=3189,3360|name3=Champions' Guild|title3=[[Champions' Guild]]
+|coordinates4=2826,12624|name4=The Empty Throne Room|title4=[[The Empty Throne Room]]|mapID4=709
+|coordinates5=4194,5751|name5=Glacor Cave|title5=[[Glacor Cave]]|mapID5=450
+|coordinates6=231,166|name6=Fountain of Heroes|title6=[[Fountain of Heroes]]|mapID6=719
+|coordinates7=2728,3348|name7=Legends' Guild|title7=[[Legends' Guild]]
+|coordinates8=3251,9517|name8=Tears of Guthix|title8=[[Chasm of Tears|Tears of Guthix]]|mapID8=634
+|coordinates9=3254,3449|name9=Varrock Museum|title9=[[Varrock Museum]]
+|coordinates10=2367,3354|name10=World Gate|title10=[[World Gate]]
+}}|}} }}</includeonly><noinclude>{{/doc}}</noinclude>

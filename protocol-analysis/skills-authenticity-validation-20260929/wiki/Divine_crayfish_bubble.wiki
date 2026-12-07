@@ -1,0 +1,82 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine crayfish bubble
+|image = [[File:Divine crayfish bubble.png]]
+|release = [[24 March]] [[2014]]
+|update = Fate of the Gods
+|members = No
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 90
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to fish crayfish. Others may use your fishing bubble, and have a chance to give you additional fish in noted form when they do. Fishing requires a minimum Fishing level of 1.
+|weight = 0.5
+|leagueRegion = No
+|id = 31080
+|calcvalue = {GETotalqty¦name1=Pale energy¦qty1=5¦name2=Raw crayfish¦qty2=20}
+}}
+[[File:Divine crayfish bubble detail.png|left|100px]]
+The '''Divine crayfish bubble''' is a [[divine location]] that could be created at level 1 [[Divination]], using 5 [[pale energy]] and 20 [[raw crayfish]], granting 1 Divination experience. It can then be fished by anyone with a [[Fishing]] level of 1 or higher for raw crayfish, giving 10 Fishing experience each time. If anyone other than the owner fishes from it, the owner can randomly be awarded noted raw crayfish. Crayfish gleaned from the divine bubble will count as one resource towards the daily divine location limit.
+
+==Fishing info==
+{{Fishing info
+|name = Divine crayfish bubble
+|level = 1
+|xp = 10
+|tool = No
+|bait = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = No
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 1
+|mat1 = Pale energy
+|mat1img = Pale energy 1.png
+|mat1qty = 5
+|mat2 = Raw crayfish
+|mat2qty = 20
+|output1 = Divine crayfish bubble
+|output1cost = No
+|bucket = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineFish|name=Raw crayfish|level=1|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Raw crayfish|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 1
+|category = divination
+|special = 
+|calcvalue = {#expr:{{GEP|Pale energy|5}} + {{GEP|Raw crayfish|20}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=update|update=Fate of the Gods|date=24 March 2014}}
+** Added to game.
+}}
+
+{{Divine locations}}

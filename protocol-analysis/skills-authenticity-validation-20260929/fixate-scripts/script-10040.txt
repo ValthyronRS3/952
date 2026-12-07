@@ -1,0 +1,10 @@
+SCRIPT 10040 SWITCHES []
+0 0895 gosub        13749
+1 0511 push         (0, 1)
+2 0647 branch_eq    1
+3 0713 branch       4
+4 0511 push         (0, 3)
+5 0511 push         (2, '')
+6 035e iload        0
+7 0113              0
+8 0495 return       0

@@ -1,0 +1,21 @@
+// script 20940 args int=2 str=0
+0000 iload                        0
+0001 push                         0
+0002 gosub                        20141
+0003 istore                       2
+0004 iload                        1
+0005 push                         1343488
+0006 push                         0
+0007 db_getfield                  0
+0008 istore                       3
+0009 iload                        2
+0010 iload                        3
+0011 op947_3f2                    1
+0012 branch                       2
+0013 push                         1
+0014 return                       0
+0015 push                         0
+0016 return                       0
+0017 push                         -1
+0018 return                       0
+SWITCHES []

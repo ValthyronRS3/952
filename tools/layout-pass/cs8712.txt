@@ -1,0 +1,18 @@
+SWITCHES []
+0 035e iload        0
+1 035e iload        1
+2 0511 push         (0, 2)
+3 0511 push         (0, 16)
+4 051e multiply     0
+5 0730              0
+6 0454              1
+7 0713 branch       3
+8 0511 push         (0, 4095)
+9 0495 return       0
+10 0713 branch       4
+11 035e iload        0
+12 0511 push         (0, 4095)
+13 04d3 min          0
+14 0495 return       0
+15 0511 push         (0, 0)
+16 0495 return       0

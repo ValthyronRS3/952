@@ -1,0 +1,64 @@
+0000 035e iload        0
+0001 0511 push         (0, 2532)
+0002 0540              0
+0003 0511 push         (0, 1)
+0004 0412 branch_ne    1
+0005 0713 branch       2
+0006 0511 push         (0, 24000)
+0007 0495 return       0
+0008 035e iload        0
+0009 051a switch       0
+0010 0713 branch       48
+0011 0030 getvarbit    4512000
+0012 0495 return       0
+0013 0713 branch       47
+0014 0030 getvarbit    4512256
+0015 0495 return       0
+0016 0713 branch       44
+0017 0030 getvarbit    4512512
+0018 0495 return       0
+0019 0713 branch       41
+0020 0030 getvarbit    4577024
+0021 0495 return       0
+0022 0713 branch       38
+0023 0030 getvarbit    4806656
+0024 0495 return       0
+0025 0713 branch       35
+0026 0030 getvarbit    4806912
+0027 0495 return       0
+0028 0713 branch       32
+0029 0030 getvarbit    5439488
+0030 0495 return       0
+0031 0713 branch       29
+0032 0030 getvarbit    7098880
+0033 0495 return       0
+0034 0713 branch       26
+0035 0030 getvarbit    7099136
+0036 0495 return       0
+0037 0713 branch       23
+0038 0030 getvarbit    7725056
+0039 0495 return       0
+0040 0713 branch       20
+0041 0030 getvarbit    7725312
+0042 0495 return       0
+0043 0713 branch       17
+0044 0030 getvarbit    9055232
+0045 0495 return       0
+0046 0713 branch       14
+0047 0030 getvarbit    9436160
+0048 0495 return       0
+0049 0713 branch       11
+0050 0030 getvarbit    10516480
+0051 0495 return       0
+0052 0713 branch       8
+0053 0030 getvarbit    12651264
+0054 0495 return       0
+0055 0713 branch       5
+0056 0030 getvarbit    13087488
+0057 0495 return       0
+0058 0713 branch       2
+0059 0511 push         (0, 24000)
+0060 0495 return       0
+0061 0511 push         (0, 0)
+0062 0495 return       0
+SWITCHES [{19019: 1, 19022: 4, 19025: 7, 19061: 10, 21088: 13, 21091: 16, 7013: 19, 31340: 22, 31341: 25, 35092: 28, 35101: 31, 35832: 34, 37703: 37, 40627: 40, 45277: 43, 6218: 46}]

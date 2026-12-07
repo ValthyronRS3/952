@@ -1,0 +1,12 @@
+{
+  "source": "https://runescape.wiki/w/Transcript%3AWood_box",
+  "fetchedAt": "2026-09-30T11:21:37.809Z",
+  "parse": {
+    "title": "Transcript:Wood box",
+    "pageid": 1058727,
+    "revid": 37183177,
+    "wikitext": {
+      "*": "{{Dialogue|item}}\n\n==Fill==\n===With logs in backpack===\n* {{Tcond|With space in wood box:}}\n** {{Qact|The logs are deposited into the wood box.}}\n* {{Tcond|If the wood box is full:}}\n** {{RSFont|The wood box is too full to deposit any items from your backpack.|colour=#EB2F2F}}\n** {{Tact|pop-up}}\n*** {{Pop-up|The wood box is too full <br>to deposit any items<br> from your backpack.|warning=yes}}\n===Without any logs in backpack===\n* {{RSFont|Your backpack does not contain any items that can be stored in the wood box.|colour=#eb2f2f}} <!-- filtered -->\n* {{Tact|pop-up}}\n** {{Pop-up|Your backpack does not<br>contain any items that<br> can be stored in the<br> wood box.|warning=yes}}\n\n==Empty==\n* {{RSFont|You can only empty your wood box into your bank.|colour=#eb2f2f}} \n* {{Tact|pop-up}}\n** {{Pop-up|You can only empty your<br> wood box into your<br>bank.|warning=yes}}\n\n==Inspect==\n===Empty===\n* {{RSFont|Your wood box is empty.}} \n* {{Tact|pop-up}}\n** {{Pop-up|Your wood box is empty.}}\n===Filled===\n* {{RSFont|Your wood box contains: <br> [number]/180 Logs}}"
+    }
+  }
+}

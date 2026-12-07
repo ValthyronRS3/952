@@ -1,0 +1,75 @@
+# SKILLS15 hunter: penguin Tracking in the Penguin Hunter area (wiki "Penguin (Hunter)" Hunter info: Tracking level 45, 250 XP,
+# noose wand; "Success chance - tracking" low 236 high 984). Same format as hunter-tracking-950.tsv, plane 1. Generated from the
+# real 950 (2721) plane-1 scene by tools/Native950HunterSkills15PenguinTrackProbe.java: Burrow 43244-43246 [Inspect] = BURROW,
+# Snowdrift 43247-43267 [Inspect] = HIDE (every snowdrift can end a trail; none has an Attack option, so the catch is a second
+# Inspect of the last snowdrift), EDGE = the 4-entry track multilocs (varbits 13760-13798, transforms [-1, a, b, -1]).
+# Edges whose end spot lies more than 3.5 tiles from the segment end are dropped (13779 3.6, 13790 5.8, 13791 4.1).
+# AREA  name  creature  level  xp  rewards  burrowObjectIds
+AREA	penguin	Penguin	45	250	14832:1:1	43244,43245,43246
+SPOT	penguin	2697	4012	43248	HIDE	Snowdrift
+SPOT	penguin	2698	4002	43267	HIDE	Snowdrift
+SPOT	penguin	2701	4005	43266	HIDE	Snowdrift
+SPOT	penguin	2701	4017	43247	HIDE	Snowdrift
+SPOT	penguin	2704	4006	43249	HIDE	Snowdrift
+SPOT	penguin	2704	4013	43259	HIDE	Snowdrift
+SPOT	penguin	2706	4020	43260	HIDE	Snowdrift
+SPOT	penguin	2707	4025	43258	HIDE	Snowdrift
+SPOT	penguin	2708	4018	43244	BURROW	Burrow
+SPOT	penguin	2712	4011	43265	HIDE	Snowdrift
+SPOT	penguin	2712	4017	43261	HIDE	Snowdrift
+SPOT	penguin	2712	4026	43257	HIDE	Snowdrift
+SPOT	penguin	2713	4005	43250	HIDE	Snowdrift
+SPOT	penguin	2714	4018	43266	HIDE	Snowdrift
+SPOT	penguin	2716	4005	43246	BURROW	Burrow
+SPOT	penguin	2716	4008	43266	HIDE	Snowdrift
+SPOT	penguin	2717	4012	43264	HIDE	Snowdrift
+SPOT	penguin	2718	4007	43252	HIDE	Snowdrift
+SPOT	penguin	2718	4025	43256	HIDE	Snowdrift
+SPOT	penguin	2719	4015	43263	HIDE	Snowdrift
+SPOT	penguin	2719	4020	43262	HIDE	Snowdrift
+SPOT	penguin	2720	4006	43251	HIDE	Snowdrift
+SPOT	penguin	2720	4011	43266	HIDE	Snowdrift
+SPOT	penguin	2721	4023	43245	BURROW	Burrow
+SPOT	penguin	2722	4006	43253	HIDE	Snowdrift
+SPOT	penguin	2723	4009	43266	HIDE	Snowdrift
+SPOT	penguin	2723	4026	43266	HIDE	Snowdrift
+SPOT	penguin	2725	4019	43266	HIDE	Snowdrift
+SPOT	penguin	2726	4010	43266	HIDE	Snowdrift
+SPOT	penguin	2726	4014	43254	HIDE	Snowdrift
+SPOT	penguin	2726	4022	43255	HIDE	Snowdrift
+EDGE	penguin	13760	2718	4025	2721	4023
+EDGE	penguin	13761	2719	4020	2725	4019
+EDGE	penguin	13762	2712	4017	2708	4018
+EDGE	penguin	13763	2717	4012	2719	4015
+EDGE	penguin	13764	2726	4014	2719	4015
+EDGE	penguin	13765	2697	4012	2704	4013
+EDGE	penguin	13766	2704	4013	2712	4011
+EDGE	penguin	13767	2717	4012	2720	4011
+EDGE	penguin	13768	2723	4009	2726	4010
+EDGE	penguin	13769	2720	4006	2722	4006
+EDGE	penguin	13770	2713	4005	2716	4005
+EDGE	penguin	13771	2718	4007	2716	4005
+EDGE	penguin	13772	2701	4017	2704	4013
+EDGE	penguin	13773	2704	4013	2704	4006
+EDGE	penguin	13774	2706	4020	2707	4025
+EDGE	penguin	13775	2712	4017	2712	4026
+EDGE	penguin	13776	2714	4018	2712	4017
+EDGE	penguin	13777	2712	4017	2712	4011
+EDGE	penguin	13778	2713	4005	2712	4011
+EDGE	penguin	13780	2718	4025	2719	4020
+EDGE	penguin	13781	2720	4006	2718	4007
+EDGE	penguin	13782	2718	4007	2720	4011
+EDGE	penguin	13783	2723	4009	2720	4011
+EDGE	penguin	13784	2726	4010	2726	4014
+EDGE	penguin	13785	2725	4019	2726	4014
+EDGE	penguin	13786	2701	4017	2697	4012
+EDGE	penguin	13787	2701	4005	2697	4012
+EDGE	penguin	13788	2701	4005	2704	4006
+EDGE	penguin	13789	2713	4005	2704	4006
+EDGE	penguin	13792	2721	4023	2726	4022
+EDGE	penguin	13793	2718	4025	2712	4026
+EDGE	penguin	13794	2707	4025	2712	4026
+EDGE	penguin	13795	2701	4017	2707	4025
+EDGE	penguin	13796	2708	4018	2704	4013
+EDGE	penguin	13797	2719	4020	2714	4018
+EDGE	penguin	13798	2719	4015	2719	4020

@@ -1,0 +1,103 @@
+0000 035e iload        1
+0001 0511 push         (0, 1)
+0002 03f2              1
+0003 0713 branch       2
+0004 025a sload        0
+0005 0495 return       0
+0006 025a sload        0
+0007 025f              0
+0008 0592 istore       3
+0009 035e iload        3
+0010 0511 push         (0, 0)
+0011 0647 branch_eq    1
+0012 0713 branch       2
+0013 025a sload        0
+0014 0495 return       0
+0015 0511 push         (0, 1)
+0016 0592 istore       4
+0017 025a sload        0
+0018 035e iload        0
+0019 035e iload        2
+0020 0326              0
+0021 0592 istore       5
+0022 025a sload        0
+0023 035e iload        0
+0024 035e iload        2
+0025 0071              0
+0026 0592 istore       6
+0027 035e iload        6
+0028 035e iload        0
+0029 073d              1
+0030 0713 branch       6
+0031 035e iload        5
+0032 035e iload        1
+0033 073d              1
+0034 0713 branch       2
+0035 025a sload        0
+0036 0495 return       0
+0037 0511 push         (0, -1)
+0038 0592 istore       7
+0039 0511 push         (2, '')
+0040 0717 sstore       1
+0041 035e iload        4
+0042 035e iload        3
+0043 03f2              1
+0044 0713 branch       39
+0045 035e iload        4
+0046 035e iload        3
+0047 001d add          0
+0048 0511 push         (0, 2)
+0049 0585 divide       0
+0050 0592 istore       7
+0051 025a sload        0
+0052 0511 push         (0, 0)
+0053 035e iload        7
+0054 0128              0
+0055 0511 push         (2, '...')
+0056 0267              2
+0057 0717 sstore       1
+0058 025a sload        1
+0059 035e iload        0
+0060 035e iload        2
+0061 0326              0
+0062 0592 istore       5
+0063 025a sload        1
+0064 035e iload        0
+0065 035e iload        2
+0066 0071              0
+0067 0592 istore       6
+0068 035e iload        6
+0069 035e iload        0
+0070 073d              1
+0071 0713 branch       9
+0072 035e iload        5
+0073 035e iload        1
+0074 073d              1
+0075 0713 branch       5
+0076 035e iload        7
+0077 0511 push         (0, 1)
+0078 001d add          0
+0079 0592 istore       4
+0080 0713 branch       2
+0081 035e iload        7
+0082 0592 istore       3
+0083 0713 branch       -43
+0084 035e iload        4
+0085 0511 push         (0, 1)
+0086 00ab              1
+0087 0713 branch       10
+0088 025a sload        0
+0089 0511 push         (0, 0)
+0090 035e iload        4
+0091 0511 push         (0, 1)
+0092 0730              0
+0093 0128              0
+0094 0511 push         (2, '...')
+0095 0267              2
+0096 0495 return       0
+0097 0713 branch       2
+0098 0511 push         (2, '...')
+0099 0495 return       0
+0100 0511 push         (2, '')
+0101 0495 return       0
+SWITCHES []

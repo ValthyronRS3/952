@@ -1,0 +1,141 @@
+{{variant|standard=Binding rod}}
+{{Infobox Item
+|version1 = new
+|version2 = used
+|version3 = uncharged
+|name1 = Crystal binding rod (new)
+|name2 = Crystal binding rod
+|name3 = Crystal binding rod (uncharged)
+|image = [[File:Crystal binding rod.png]]
+|image3 = [[File:Crystal binding rod (uncharged).png]]
+|release = [[12 May]] [[2025]]
+|update = Augmented Runecrafting & Thieving launches today! - This Week In RuneScape
+|members = Yes
+|quest = No
+|restriction = surface
+|tradeable = No
+|stacksinbank = No
+|gimstorage = Yes
+|stacksinbank1 = Yes
+|equipable = Yes
+|stackable = No
+|options1 = Wield, Use, Destroy, Examine
+|options2 = Wield, Check, Use, Convert, Disassemble, Examine
+|options3 = N/A
+|options_equipped1 = Remove, Examine
+|options_equipped2 = Remove, Check, Examine
+|options_equipped3 = Remove, Check, Examine
+|options_bank1 = Wield
+|options_bank2 = Wield
+|options_bank3 = N/A
+|value = 50000
+|alchable = No
+|disassembly = Yes
+|disassembly1 = No
+|destroy = You must manufacture another one at an Invention workbench. You will also lose all the item's XP and gizmos.
+|examine = You think you could channel the power of altars to bind runes using this rod.
+|examine1 = You think you could channel the power of altars to bind runes using this rod. It hasn't been used yet.
+|weight = 1.000
+|kept = reclaimable
+|id1 = 58898
+|id2 = 58899
+|id3 = 58900
+|calcvalue = {#expr: {CVP¦Binding rod} + {GETotalqty¦mat1=Offcut components¦matqty1=10¦mat2=Manufactured components¦matqty2=4} }
+}}
+{{Synced switch
+|version1 = [[File:Crystal binding rod (new) detail.png|left|100px]]
+|version2 = [[File:Crystal binding rod detail.png|left|100px]]
+|version3 = [[File:Crystal binding rod (uncharged) detail.png|left|100px]]
+}}
+The '''crystal binding rod''' is an enhanced [[Runecrafting]] tool that can be made at level 82 [[Invention]] after the player has discovered [[Crystal binding rod (blueprint)|its blueprint]]. It contains two gizmo slots for [[Tool gizmo|regular]] and [[ancient tool gizmo]]s and requires level 81 Runecrafting to use. While charged, it increases the player's multiplier for crafting [[runes]] by an additive 5% yield (not including [[combination runes]]).
+
+The crystal binding rod has twice the charge drain of the standard version, meaning that each time that runes are crafted, 21 seconds worth of charges are used. Its usefulness is that it grants 17.6% more Invention [[experience]] when disassembled or siphoned because it counts as a tier 80 item instead of tier 70 item. It also functions as a [[crystal tool]] which are treated as a tier 90 item when siphoned with a [[crystal tool siphon]] for Invention experience, an effective 35.3% increase of experience compared to using a [[Equipment siphon]] on a regular binding rod. This is the only skilling item that is eligible to be siphoned with a crystal tool siphon that is not made made via a [[crystal tool seed]] or a [[Dragon tool]].
+
+It contains two [[tool gizmo]] slots and gains [[Item level|item experience]] at a rate of 6.5% of the base experience of crafting runes while wielding it. It does not gain item experience from [[Runecrafting#Imbuing weapons|imbuing weapons]], siphoning in the [[Runespan]], using [[protean items]], or crafting runes at the [[Ourania Runecrafting Altar]]. The increased experience from the [[savvy runecrafting]] levelling benefit contributes towards item experience gain. The [[runic attuner]] does not contribute towards item experience gain. Players intending to level up a binding rod are recommended to craft [[necrotic runes]], as they give higher base experience to offset the fact that they cannot use the above mentioned effects.
+
+{{Augmented degrade|level=80|slot=tool}}
+
+Upon death in the [[Wilderness]] while opted into [[Player versus player|PvP]], the crystal binding rod and all its gizmos will be lost. No [[coins]] will be dropped.
+
+Charged crystal binding rods can be converted back into new ones provided that they don't contain gizmos installed and have gained no item experience.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = charged
+|requirements = {{sc|Runecrafting|81}}
+|class = none
+|slot = weapon
+|invslot = tool
+|tier = n/a
+|invtier = 80
+|type = prevents attack
+|damage = 0.0
+|accuracy = 0
+|style = n/a
+|attack_range = 1
+|speed = 4
+|image = Crystal binding rod equipped.png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 3
+|facility = Inventor's workbench
+|skill1 = Invention
+|skill1lvl = 82
+|skill1boostable = Yes
+|skill1exp = 2910.0
+|skill2 = Crafting
+|skill2lvl = 1
+|skill2boostable = No
+|skill2exp = 250.0
+|discovery = Crystal binding rod
+|mat1 = Binding rod (new)
+|mat1cost = calcvalue
+|mat2 = Harmonic dust
+|mat2cost = no
+|mat2qty = 150
+|mat3 = Offcut components
+|mat3qty = 10
+|mat3cost = mat
+|mat4 = Manufactured components
+|mat4qty = 4
+|mat4cost = mat
+|output1 = Crystal binding rod (new)
+|output1cost = no
+}}
+
+==Perks==
+{{Main|Optimal skilling perk setup}}
+
+==Disassembly==
+{{Disassembly research offcut and manufactured}}
+{{Disassembly
+|level = 80
+|category = binding rods
+|augmented = true
+}}
+
+{{Augmented levelling|80}}
+
+==Achievements==
+* {{Achievement|The Greatest Gift of All}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Weapon Improvements & Necromancy Soundtrack - This Week In RuneScape|date=27 May 2025}}
+** The charge drain rate for the binding rod has been lowered.
+** Updated the [[value]]s for the binding rods and pickpocketing bags to have a higher value for reclaiming upon death.
+*** Value increased from 1 to 50,000.
+
+* {{UL|type=update|update=Augmented Runecrafting & Thieving launches today! - This Week In RuneScape|date=12 May 2025}}
+** Added to game.
+}}
+
+{{Devices}}
+{{Augmented tools}}
+{{Crystal equipment}}

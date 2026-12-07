@@ -1,0 +1,59 @@
+{{Dialogue|scenery}}
+
+==Take compost==
+===Without free backpack space===
+* {{RSFont|You do not have enough free space to take compost from a compost bin.|colour=#EB2F2F}}
+* {{Tact|pop-up}}
+** {{Pop-up|You do not have enough free space to take compost from a compost bin.|warning=yes}}
+
+===With free backpack space===
+* {{Tact|(The following appears in an interface titled SELECT AN OPTION:)}}
+** What kind of compost would you like to take?
+** Compost: [number] available.
+*** {{Qact|The player starts to collect compost.}}
+*** {{Tact|(Repeated for each bucket of compost taken:)}}
+**** {{Tact|receives=compost}}
+**** {{RSFont|You take a bucket of Compost.}}
+** Supercompost: [number] available.
+*** {{Qact|The player starts to collect supercompost.}}
+*** {{Tact|(Repeated for each bucket of compost taken:)}}
+**** {{Tact|receives=supercompost}}
+**** {{RSFont|You take a bucket of Supercompost.}}
+** Ultracompost: [number] available.
+*** {{Qact|The player starts to collect ultracompost.}}
+*** {{Tact|(Repeated for each bucket of ultracompost taken:)}}
+**** {{Tact|receives=ultracompost}}
+**** {{RSFont|You take a bucket of Ultracompost.}}
+
+==Check contents==
+* {{Tact|(In a pop-up:)}}
+** {{Pop-up|Your compost bin contains the following processed items:<br>[number]x Compost<br>[number]x Supercompost<br>[number]x Ultracompost<br><br>Your compost bin is processing the following items:<br>[number]x Compost<br>[number]x Supercompost<br>[number]x Ultracompost}}
+
+==Add all weeds==
+===Without weeds===
+* {{Tact|(In a pop-up:)}}
+** {{Pop-up|You do not have any weeds to add to the compost bin.|warning=yes}}
+
+===With weeds===
+====Without space in compost====
+* {{RSFont|Your compost bin is full, so you were unable to add any more items to it.}}
+
+====With space in compost====
+* {{Tact|removes=[[weeds]]}}
+
+==Using compostable items on the compost bin==
+===Without space for the item===
+* {{Tbox|You do not have any space remaining for this item in your compost bin.}}
+===With space for the item===
+====Before turning off the confirmation====
+* {{Tselect|How many items would you like to place in the compost bin?}}
+** {{Topt|Choose amount.}}
+*** How many items would you like to place in the compost bin?<br><br>[Input field]
+*** {{Tact|(Entering a number over 0:)}}
+**** {{Tact|removes=entered amount of items}}
+** {{Topt|Add all.}}
+*** {{Tact|below}}
+** {{Topt|Add all, and don't ask me again.}}
+*** {{Tact|below}}
+====After turning off the confirmation====
+* {{Tact|removes=all items up to the bin's capacity}}

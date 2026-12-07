@@ -1,0 +1,117 @@
+{{Infobox Item
+|version1 = new
+|version2 = used
+|version3 = broken
+|name1 = Grifolic visor
+|name2 = Grifolic visor (degraded)
+|name3 = Grifolic visor (degraded)
+|image1 = [[File:Grifolic visor.png]]
+|image2 = [[File:Grifolic visor (degraded).png]]
+|image3 = [[File:Grifolic visor (degraded) (broken).png]]
+|release = [[28 November]] [[2011]]
+|update = Polypore Dungeon
+|members = Yes
+|quest = No
+|tradeable = No
+|tradeable1 = Yes
+|stacksinbank = No
+|stacksinbank1 = 
+|equipable = Yes
+|disassembly = Yes
+|stackable = No
+|noteable1 = Yes
+|options = Wear, Check, Clean
+|options_equipped = Check	
+|value1 = 30000
+|value2 = 20000
+|value3 = 100
+|destroy = Drop
+|kept = reclaimable
+|ikod = {{GEP|Grifolic visor}}
+|exchange1 = gemw
+|examine = A visor encrusted with grifolic flakes.
+|weight = 0.4
+|id1 = 22470
+|id2 = 22472
+|id3 = 22473
+}}
+{{Synced switch
+|version1 = [[File:Grifolic visor detail.png|left|200px]]
+|version2 = [[File:Grifolic visor (degraded) detail.png|left|200px]]
+|version3 = [[File:Grifolic visor (degraded) (broken) detail.png|left|200px]]
+}}
+{{Synced switch
+|version1 = 
+[[File:Grifolic visor (male) chathead.png|left|125px]]
+[[File:Grifolic visor (female) chathead.png|left|125px]]
+|version2 = [[File:Grifolic visor (degraded) chathead.png|left|125px]]
+}}
+The '''grifolic visor''' is degrading mid-level magic head armour that requires 60 [[Defence]] to wear. It is part of the [[grifolic armour]] set. It can be made at level 60 [[Crafting]] by sewing 400 [[grifolic flake]]s onto a [[mycelium visor web]], granting 40 Crafting experience. Creation (and repair) can be [[Assist System|assisted]].
+
+The grifolic visor degrades over [[Equipment degradation|30,000 charges of combat]], and will revert into a mycelium visor web when fully degraded. A partially degraded visor can be repaired using grifolic flakes - 4 per 1% - which also requires 60 Crafting and some thread, granting a scaled amount of Crafting experience. If it fully degrades, it will need to be re-created from the visor web.
+
+The visor can be cleaned at any point to return the mycelium visor web, and half of the remaining charges in grifolic flakes, rounded up - e.g. an 80% charged visor will return {{#expr:ceil(400*0.8*0.5)}} flakes. Additionally, [[alchemy]] performed on the visor returns a scaling amount of coins based on the remaining charges.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = {{sc|defence|60}}
+|class = magic
+|slot = head
+|tier = 60
+|type = tank
+|degrades = 30000
+|armour = 226.4
+|life = 600
+|image = Grifolic armour equipped (male).png
+|altimage = Grifolic armour equipped (female).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = yes
+|ticks = 4
+|skill1 = Crafting
+|skill1lvl = 60
+|skill1boostable = 
+|skill1exp = 40
+|mat1 = Mycelium visor web
+|mat2 = Grifolic flake
+|mat2qty = 400
+|mat3 = Thread
+|output1 = Grifolic visor
+}}
+
+==Usage cost==
+{{Usage Cost Combat Charge
+|charges = 30000
+|method1desc = [[Needle]] and [[thread]]
+|method1item1 = Grifolic flake
+|method1qty1 = 400
+}}
+
+==Disassembly==
+{{Disassembly
+|level = 60
+|category = magic helm
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=110 Crafting Launches Today! - This Week In RuneScape|date=16 June 2025}}
+** Crafting level of fungal/grifolic/ganodermic visor/leggings/poncho now match their Defence level.
+*** This item's Crafting requirement was lowered from 65 to 60.
+
+* {{UL|type=patch|update=November PostJam Patch Week - This Week In RuneScape|date=25 November 2024}}
+** Given a 600 [[life points]] bonus.
+
+* {{UL|type=ninja|update=Patch Notes (17 December 2013)|date=17 December 2013}}
+** Armours no longer degrades from players taking damage from the desert heat or bugs in dark areas.
+
+* {{UL|type=update|update=Polypore Dungeon|date=28 November 2011}}
+** Added to game.
+}}
+
+{{Magic headgear}}
+{{polypore equipment}}
+[[Category:Polypore Dungeon]]

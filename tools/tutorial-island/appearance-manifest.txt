@@ -1,0 +1,12 @@
+NEW FILES (copied to main with root authorization)
+game/com/rs/game/player/client/Native950TutorialAppearance.java
+game/com/rs/game/player/client/Native950TutorialAppearanceAcceptance.java
+resources/native950/tutorial-appearance-950.tsv
+resources/native950/tutorial-appearance-950.properties
+
+API: Native950TutorialAppearance.open(Player, BooleanSupplier eligible, Runnable completed); handle(Player, InterfaceAction); isOpen(Player); close(Player); tick(Player).
+Owns original full-screen1420. Root must reject unrelated inputs while mandatory appearance is active and replay1477 HUD on successful completion. Callback must advance durable state once; close alone never advances.
+Native controls: sex113/105, tabs91/87/83/79/75/71, styles98 directordinal, colours130 evenchild, skinpopup122, randomise132, Done50/51.
+All174 style rows and132 reordered starter palette entries derive from original7869/7860 and pinned enums/structs;661 pins. Original secondary hair-colour control not enabled; ordinary primary hair colour is supported. Game-mode798 exists but optional mode button is hidden pending a clearly disclosed nonfunctional-mode policy. Full render not independently tested in real client yet.
+Fresh Wiki: Tutorial_Island rev37130803; Appearance rev37184034; Group_Ironman_Launch update rev36590666. Local provenance production-wiki-20260929/*-tutorial-appearance.source.txt.
+Acceptance: 4287 checks /1243 encrypted inputs /174styles /132palette rows /307saved completions. Log tools/tutorial-island/appearance-acceptance.log.

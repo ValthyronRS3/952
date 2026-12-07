@@ -1,0 +1,13 @@
+0511 push         (0, 9)
+0511 push         (0, 6)
+0895 gosub        8292
+0511 push         (0, 1)
+0647 branch_eq    1
+0713 branch       2
+0030 getvarbit    15375616
+0495 return       0
+0030 getvarbit    10777856
+0495 return       0
+0511 push         (0, 0)
+0495 return       0
+FOOTER 0000000c000000000000000000000000000001

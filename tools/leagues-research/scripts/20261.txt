@@ -1,0 +1,42 @@
+// script 20261  args int=1 str=0 callers=20260
+0000 getvarbit                    14951424 ; varbit 58404
+0001 push                         0
+0002 branch_eq                    1
+0003 branch                       2
+0004 push                         -1
+0005 return                       0
+0006 push                         0
+0007 istore                       1
+0008 push                         0
+0009 istore                       2
+0010 getvarbit                    14951424 ; varbit 58404
+0011 push                         63
+0012 branch_ne                    1
+0013 branch                       2
+0014 getvarbit                    14951424 ; varbit 58404
+0015 istore                       2
+0016 iload                        1
+0017 iload                        2
+0018 op947_73d                    1
+0019 branch                       12
+0020 iload                        1
+0021 gosub                        20142
+0022 push                         1
+0023 branch_eq                    1
+0024 branch                       2
+0025 iload                        1
+0026 return                       0
+0027 iload                        1
+0028 push                         1
+0029 add                          0
+0030 istore                       1
+0031 branch                       -16
+0032 iload                        1
+0033 iload                        0
+0034 push                         1
+0035 op947_730                    0
+0036 min                          0
+0037 return                       0
+0038 push                         0
+0039 return                       0
+SWITCHES []

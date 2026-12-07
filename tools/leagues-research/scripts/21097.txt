@@ -1,0 +1,57 @@
+// script 21097  args int=1 str=0 callers=20270,21051
+0000 iload                        0
+0001 push                         1343504
+0002 getvarbit                    14952448 ; varbit 58408
+0003 db_getfield                  0
+0004 istore                       1
+0005 push                         0
+0006 istore                       2
+0007 iload                        1
+0008 push                         -1
+0009 branch_ne                    1
+0010 branch                       5
+0011 iload                        1
+0012 push                         1347616
+0013 push                         0
+0014 db_getfield                  0
+0015 istore                       2
+0016 push                         0
+0017 push                         94568458
+0018 op947_e4                     0
+0019 push                         94568497
+0020 push                         94568499
+0021 push                         94568498
+0022 push                         94568500
+0023 push                         "Membership Required"
+0024 push                         21217
+0025 push                         1007
+0026 push                         1
+0027 push                         -1
+0028 push                         -1
+0029 gosub                        8421
+0030 push                         "You must be a member to activate this relic."
+0031 sstore                       0
+0032 iload                        2
+0033 push                         1
+0034 branch_eq                    1
+0035 branch                       2
+0036 push                         "You must be a member to activate this blessing."
+0037 sstore                       0
+0038 sload                        0
+0039 push                         "<br>To continue your Leagues journey, please subscribe to RuneScape."
+0040 op947_267                    2
+0041 push                         94568501
+0042 op947_3c8                    0
+0043 gosub                        6431
+0044 push                         0
+0045 branch_eq                    1
+0046 branch                       4
+0047 push                         "Subscribe"
+0048 push                         94568502
+0049 op947_3c8                    0
+0050 branch                       3
+0051 push                         "Close"
+0052 push                         94568502
+0053 op947_3c8                    0
+0054 return                       0
+SWITCHES []

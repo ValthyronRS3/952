@@ -1,0 +1,22 @@
+SCRIPT 426 SWITCHES []
+0 0511 push         (0, 0)
+1 0592 istore       3
+2 0511 push         (0, 0)
+3 0592 istore       4
+4 0511 push         (0, 1)
+5 025a sload        0
+6 035e iload        2
+7 0511 push         (1, -1)
+8 0511 push         (0, -1)
+9 0511 push         (0, -1)
+10 0511 push         (0, -1)
+11 0511 push         (0, -1)
+12 0895 gosub        7775
+13 0592 istore       4
+14 0592 istore       3
+15 035e iload        0
+16 035e iload        1
+17 035e iload        3
+18 035e iload        4
+19 0895 gosub        14984
+20 0495 return       0

@@ -1,0 +1,98 @@
+{{Dialogue|npc}}
+{{Transcript NPC|Celia Diggory}}
+
+==At the Varrock Dig Site==
+===Talking to her===
+* '''Celia Diggory:''' Hello adventurer. Have you come to help with the excavation effort?
+* {{tcond|If the player is carrying Senntisten scrolls:}}
+** '''Celia Diggory:''' I see you've found something special amidst the rubble!
+** '''Celia Diggory:''' It really belongs in a museum. I could work on a translation and give you a copy?
+** {{tcond|If player has one scroll:}}
+*** {{tselect|{{transcript missing}}}}
+**** {{topt|Yes, take my scroll for study.}}
+***** '''Celia Diggory:''' Thank you! I'll make sure this gets safely to the Varrock museum.
+***** {{tbox|Celia spends a few minutes reading the scroll and scribbling in a notebook.}} <!-- unchecked but probably tbox -->
+***** '''Celia Diggory:''' Would you like a copy of the translation?
+***** {{tselect|{{transcript missing}}}}
+****** {{topt|Yes, please.}}
+******* {{tact|continue|transcript}}
+****** {{topt|No thank you.}}
+******* {{tact|continue}}
+**** {{topt|No, I'd like to hold onto it.}}
+***** {{tact|continue}}
+** {{tcond|If player has multiple scrolls:}}
+*** {{tselect|{{transcript missing}}}}
+**** {{topt|Yes, take my scrolls for study.}}
+***** '''Celia Diggory:''' Thank you! I'll make sure these get safely to the Varrock museum.
+***** {{tbox|Celia spends a few minutes reading the scroll and scribbling in a notebook.}} <!-- unchecked but probably tbox -->
+***** '''Celia Diggory:''' Would you like a copy of the translation?
+***** {{tselect|{{transcript missing}}}}
+****** {{topt|Yes, please.}}
+******* {{tact|continue|transcript}}
+****** {{topt|No thank you.}}
+******* {{tact|continue}}
+**** {{topt|No, I'd like to hold onto it.}}{{fact|Does this say 'it', not 'them'?}}
+***** {{tact|continue}}
+* {{tselect|Choose an option:}}
+** {{anchor|excavation}} {{topt|Excavation effort?|First time seeing these options:}}
+*** '''Celia Diggory:''' One of our dig teams recently unearthed an ancient doorway. The entryway has mostly given way, hence the lift, but this chamber appears largely intact.
+*** '''Celia Diggory:''' The architecture definitely reflects the second age Zarosian style, suggesting that this was part of the ancient city of Senntisten!
+*** '''Celia Diggory:''' It appears to be a chamber of great importance. We suspect that this room would have served as Zaros' throne room!
+*** '''Celia Diggory:''' There appears to be a large amount of residual divine energy around, suggesting a major divine event took place here!
+*** {{tact|previous}}
+** {{topt|What's down there?|Only above, and after having seen these options before:}}  <!-- i.e. also after returning here from another option, don't have to go through the 'excavation' option dialogue -->
+*** {{tact|above|excavation}}
+** {{topt|What is this place?|Only below, and after having seen these options before:}}
+*** {{tact|above|excavation}}
+** {{anchor|help}} {{topt|Is there any way I can help out?|cond=Only outside:}}
+*** '''Celia Diggory:'''We've been mining crystals out from the digsite. There are deposits of dark animica ore you can mine, as it's just getting in our way.
+*** '''Celia Diggory:''' Next, if you're sufficiently skilled in Agility we need to transport the crystals up here. There are bikes you can use to move it.
+*** '''Celia Diggory:''' Finally if you've practiced your Divination, we're asking for people to try to transmute the crystals.
+*** '''Celia Diggory:''' There appears to be a large amount of residual divine energy around, suggesting a major divine event took place here!
+*** '''Celia Diggory:''' We've noticed this energy moving around the room, even interacting with some of our equipment. It appears to be having a positive effect at least, so I suggest you direct your attention towards it.
+*** {{tselect|Select an Option}}
+**** {{topt|Why are you mining out the crystals?}}
+***** '''Celia Diggory:''' They appeared to be growing somehow. You should've seen the state of the place when we first found it. They were everywhere.
+***** '''Celia Diggory:''' We've decided to make sure we mine them out entirely, it's the only way to be sure they won't continue to create problems as the restoration continues.
+***** {{tact|other}}
+**** {{topt|Why are you transmuting the crystals?}}
+***** '''Celia Diggory:''' In order to render them inert. One of our sponsors requested the different colourations. He should be sending someone down to collect them.
+***** {{tact|other}}
+**** {{topt|Ask about something else.}}
+***** {{tact|previous}}
+** {{topt|How can I help out here?|cond=Only inside:}}
+*** {{tact|above|help}}
+** {{topt|Weren't you just outside?|cond=Only inside:}}
+*** '''Celia Diggory:''' I rode down on the elevator. I was stood right next to you. Don't you recall?
+*** {{tact|previous}}
+** {{anchor|transcript}} {{topt|Can you give me a copy of the translated letters?{{fact|Does this say 'letter' with only a single one handed in?}}|cond=After having returned a Senntisten scroll:}}
+*** {{tselect|Which transcript would you like?}}
+**** {{topt|Scroll 1 - Letter signed 'Pontifex Madromurt'.}}
+***** {{tbox|Celia hands you a book.|pic=Letter signed 'Pontifex Madromurt' detail.png}}
+***** {{tact|previous}}
+**** {{topt|Scroll 2 - Letter signed 'Pontifex Nabor'.|cond=With the second scroll handed in:}}
+***** {{tbox|Celia hands you a book.|pic=Letter signed 'Pontifex Nabor' detail.png}}
+***** {{tact|previous}}
+**** {{topt|Scroll 3 - Letter signed 'Pontifex Bilrach'.|cond=With the third scroll handed in:}}
+***** {{tbox|Celia hands you a book.|pic=Letter signed 'Pontifex Bilrach' detail.png}}
+***** {{tact|previous}}
+**** {{topt|[More...]}}
+***** {{topt|Scroll 4 - Damaged letter.|cond=With the fourth scroll handed in:}}
+****** {{tbox|Celia hands you a book.|pic=Damaged letter detail.png}}
+****** {{tact|initial}}
+***** {{topt|All of them.}}
+****** {{tbox|Celia hands you some books.|pic=Damaged letter detail.png}}
+****** {{tact|initial}}
+***** {{topt|Never mind.}}
+****** {{tact|initial}}
+***** {{topt|[More...]}}
+****** {{tact|previous}}
+** {{topt|Bye.}}
+*** '''Player:''' Bye.
+
+===Check progress===
+* {{RSFont|So far you've gained {{Colour|#0f0|[number]}}/800,000 experience in Agility, and {{Colour|#0f0|[number]}}/800,000 experience in Divination.}}
+* {{RSFont|You've also handed in {{Colour|#0f0|[0-4]}} out of 4 Senntisten scrolls.}}
+
+===Treasure Trails===
+* {{transcript missing}}

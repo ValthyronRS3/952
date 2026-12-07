@@ -1,0 +1,24 @@
+0000 035e iload        0
+0001 087a              0
+0002 0511 push         (0, 100)
+0003 051e multiply     0
+0004 0592 istore       1
+0005 035e iload        0
+0006 054e              0
+0007 0592 istore       2
+0008 035e iload        1
+0009 0511 push         (0, 0)
+0010 0647 branch_eq    4
+0011 035e iload        2
+0012 0511 push         (0, 0)
+0013 0647 branch_eq    1
+0014 0713 branch       2
+0015 0511 push         (0, 177)
+0016 0495 return       0
+0017 035e iload        1
+0018 035e iload        2
+0019 0585 divide       0
+0020 0495 return       0
+0021 0511 push         (0, 0)
+0022 0495 return       0
+SWITCHES []

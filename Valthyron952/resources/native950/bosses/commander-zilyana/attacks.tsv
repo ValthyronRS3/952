@@ -1,0 +1,24 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Sword slash	6247	MELEE	-	0	1800	0.5	ROLL	LANDING	0	2	inReach:1	-	-	Commander Zilyana/Strategies	Strategy	37137174	hitting up to 1,800 damage to a single target	APX-gwd1-zilyana-choice
+Lightning	6247	MAGIC	-	0	2200	0.5	ROLL	LANDING	0	2	inReach:1	-	-	Commander Zilyana/Strategies	Strategy	37137174	hitting the player with lightning for up to 2,200 damage	APX-gwd1-zilyana-choice
+Sword slash (hard mode)	17084	MELEE	-	0	1900	0.5	ROLL	LANDING	0	3	hardInReach:1	-	-	Commander Zilyana/Strategies	Hard mode	37137174	they have a slightly higher maximum hit of 1,900	APX-gwd1-zilyana-choice
+Lightning (hard mode)	17084	MAGIC	-	0	1990	0.5	ROLL	LANDING	0	3	hardInReach:1	-	-	Commander Zilyana/Strategies	Hard mode	37137174	but her Magic max hit is reduced to 1,990	APX-gwd1-zilyana-choice
+Standing-under bind	17084	TYPELESS	HARD	250	250	0	ALWAYS	LANDING	0	0	-	-	-	Commander Zilyana/Strategies	Hard mode	37137174	Zilyana can bind players for 250 damage if they walk under her.	APX-gwd1-standunder-type
+const:standUnderBindTicks	17084	TYPELESS	HARD	3	3	0	ALWAYS	LANDING	0	0	-	-	-	General Graardor	Hard mode and The World Wakes	37171419	be bound for three ticks (Zilyana's pages give no duration: the shared GWD hard-mode rule on the Graardor page)	APX-gwd1-zilyana-bind
+Lightning storm	17084	TYPELESS	HARD	200	1700	0	ALWAYS	LANDING	2	2	-	-	-	Commander Zilyana/Strategies	Hard mode	37137174	This deals between 200-1,700 hard typeless damage every 2 ticks.	-
+const:stormFirstAutos	17084	TYPELESS	HARD	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Commander Zilyana/Strategies	Hard mode	37137174	the first batch appears after two auto-attacks	-
+const:stormNextAutosMin	17084	TYPELESS	HARD	8	8	0	ALWAYS	LANDING	0	0	-	-	-	Commander Zilyana/Strategies	Hard mode	37137174	while the second appears after approximately 8-10 auto-attacks	-
+const:stormNextAutosMax	17084	TYPELESS	HARD	10	10	0	ALWAYS	LANDING	0	0	-	-	-	Commander Zilyana/Strategies	Hard mode	37137174	while the second appears after approximately 8-10 auto-attacks	-
+const:stormHits	17084	TYPELESS	HARD	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Commander Zilyana/Strategies	Hard mode	37137174	The lightning randomly bounces around the chamber (lifetime unpublished)	APX-gwd1-zilyana-storm-lifetime
+const:stormBounce	17084	TYPELESS	HARD	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Commander Zilyana/Strategies	Hard mode	37137174	The lightning randomly bounces around the chamber and may hit players other than its original target.	APX-gwd1-zilyana-storm-bounce
+const:transitionTicks	17084	TYPELESS	HARD	17	17	0	ALWAYS	LANDING	0	0	-	-	-	Commander Zilyana/Strategies	Hard mode	37137174	There is a ten second period of time in her transition phase during which Zilyana will take no damage.	-
+const:ultimateDeathTicks	17084	TYPELESS	HARD	17	17	0	ALWAYS	LANDING	0	0	-	-	-	Commander Zilyana/Strategies	Hard mode	37137174	before her bar is filled (this takes approximately ten seconds)	-
+const:ultimateDeathRestoreLp	17084	TYPELESS	HARD	25000	25000	0	ALWAYS	LANDING	0	0	-	-	-	Commander Zilyana/Strategies	Hard mode	37137174	she will restore 25,000 life points	-
+const:bloodStackDamagePercent	-	TYPELESS	HARD	10	10	0	ALWAYS	LANDING	0	0	-	-	-	Commander Zilyana	intro	37171420	her power will be boosted, granting her stronger attacks. This effect stacks (to a cap)	APX-gwd1-zilyana-blood
+const:bloodStackCap	-	TYPELESS	HARD	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Commander Zilyana	intro	37171420	This effect stacks (to a cap), so continued use of blood spells may prove fatal.	APX-gwd1-zilyana-blood
+const:bloodHitsPerStack	-	TYPELESS	HARD	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Commander Zilyana	intro	37171420	If blood spells are used on her consistently	APX-gwd1-zilyana-blood
+const:cryChancePercent	-	TYPELESS	HARD	10	10	0	ALWAYS	LANDING	0	0	-	-	-	Commander Zilyana	Quotes	37171420	Commander Zilyana Quotes (10 voiced lines; rate unpublished)	APX-gwd1-cry-rate
+const:respawnStandard	-	TYPELESS	HARD	120	120	0	ALWAYS	LANDING	0	0	-	-	-	Instance	Boss instances	37158127	Standard: 72 seconds	-
+const:respawnFast	-	TYPELESS	HARD	83	83	0	ALWAYS	LANDING	0	0	-	-	-	Instance	Boss instances	37158127	Fast: 50 seconds	-
+const:respawnFastest	-	TYPELESS	HARD	45	45	0	ALWAYS	LANDING	0	0	-	-	-	Instance	Boss instances	37158127	Fastest: 27 seconds	-
+const:respawnPublic	-	TYPELESS	HARD	120	120	0	ALWAYS	LANDING	0	0	-	-	-	Instance	Boss instances	37158127	Standard: 72 seconds (public room: no published time; DECISIONS #12)	APX-gwd1-public-respawn

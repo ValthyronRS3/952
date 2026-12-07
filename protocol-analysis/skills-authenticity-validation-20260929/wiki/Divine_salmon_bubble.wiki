@@ -1,0 +1,65 @@
+{{Infobox Item
+|name = Divine salmon bubble
+|image = [[File:Divine salmon bubble.png]]
+|release = [[24 March]] [[2014]]
+|update = Fate of the Gods
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 1320
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to fish salmon. Others may use your fishing bubble, and have a chance to give you additional fish in noted form when they do. Fishing requires a minimum Fishing level of 30.
+|weight = 0.5
+|leagueRegion = Asgarnia,Wilderness
+|id = 31083
+|calcvalue = {GETotalqty¦name1=Glowing energy¦qty1=45¦name2=Raw salmon¦qty2=20}
+}}
+[[File:Divine salmon bubble detail.png|left|100px]]
+A '''divine salmon bubble''' is a [[divine location]] that can be found as a possible reward from opening [[oak casket]]s. It can be placed on the ground and fished by anyone with a [[Fishing]] level of 30 or higher for raw salmon, giving 70 Fishing experience each time. If anyone other than the owner fishes from it, the owner can randomly be awarded noted raw salmon.
+
+==Fishing info==
+{{Fishing info
+|name = Divine salmon bubble
+|level = 30
+|xp = 70
+|tool = No
+|bait = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineFish|name=Raw salmon|level=30|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Raw salmon|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 30
+|category = divination
+|calcvalue = {#expr:{{GEP|Glowing energy|45}} + {{GEP|Raw salmon|20}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=update|update=Fate of the Gods|date=24 March 2014}}
+** Added to game.
+}}
+
+== Trivia ==
+
+* Before the [[DailyScape Overhaul|Dailyscape Overhaul]] of [[16 March]] [[2026]] that removed the ability to create divine locations, divine salmon bubbles could be created at level 30 [[Divination]], using 45 [[glowing energy]] and 20 [[raw salmon]], giving 7 Divination experience. They are now exclusively obtained from [[oak casket]]s. Despite this, the destroy text still states that divine locations can only be created once a day.
+{{Divine locations}}

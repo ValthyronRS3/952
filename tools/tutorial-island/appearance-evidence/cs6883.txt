@@ -1,0 +1,26 @@
+0000 035e iload        0
+0001 0511 push         (0, -1)
+0002 0647 branch_eq    1
+0003 0713 branch       2
+0004 0511 push         (0, 0)
+0005 0495 return       0
+0006 035e iload        0
+0007 0511 push         (0, 2772)
+0008 0540              0
+0009 0592 istore       1
+0010 035e iload        1
+0011 0511 push         (0, 10)
+0012 0511 push         (0, 0)
+0013 0511 push         (0, 6571)
+0014 01ca getvar       67072
+0015 067c              0
+0016 0647 branch_eq    1
+0017 0713 branch       3
+0018 0511 push         (0, 1)
+0019 0495 return       0
+0020 0713 branch       2
+0021 0511 push         (0, 0)
+0022 0495 return       0
+0023 0511 push         (0, 0)
+0024 0495 return       0
+SWITCHES []

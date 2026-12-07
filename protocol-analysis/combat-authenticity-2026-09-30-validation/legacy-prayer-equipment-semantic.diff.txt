@@ -1,0 +1,318 @@
+private void pruneNativeLeechBoosts();
+--- 
+
++++ 
+
+@@ -1,5 +1,5 @@
+
+ private void pruneNativeLeechBoosts();
+ Code:
+-bipush 7
++bipush 9
+ anewarray #CP // class "[I"
+ dup
+@@ -94,4 +94,30 @@
+
+ iastore
+ aastore
++dup
++bipush 7
++iconst_2
++newarray int
++dup
++iconst_0
++bipush 7
++iastore
++dup
++iconst_1
++bipush 41
++iastore
++aastore
++dup
++bipush 8
++iconst_2
++newarray int
++dup
++iconst_0
++bipush 8
++iastore
++dup
++iconst_1
++bipush 42
++iastore
++aastore
+ astore_1
+ aload_1
+private void recalculatePrayer();
+--- 
+
++++ 
+
+@@ -5,4 +5,10 @@
+
+ getfield #CP // Field ancientcurses:Z
+ invokespecial #CP // Method recalculatePrayer:(Z)V
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokestatic #CP // Method com/rs/game/player/client/Native950Fortitude.refreshMaximum:(Lcom/rs/game/player/Player;)V
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokestatic #CP // Method com/rs/game/player/client/Native950EclipsedSoul.refreshBuff:(Lcom/rs/game/player/Player;)V
+ aload_0
+ getfield #CP // Field player:Lcom/rs/game/player/Player;
+public double getDamageMultiplier(int);
+--- 
+
++++ 
+
+@@ -52,4 +52,9 @@
+
+ iaload
+ iadd
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++iload_1
++invokestatic #CP // Method com/rs/game/player/client/Native950Zealots.damageBonus:(Lcom/rs/game/player/Player;I)I
++iadd
+ i2d
+ ldc2_w #CP // double 100.0d
+public double getNecromancyDamageMultiplier();
+--- 
+
++++ 
+
+@@ -23,4 +23,9 @@
+
+ iaload
+ iadd
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++iconst_3
++invokestatic #CP // Method com/rs/game/player/client/Native950Zealots.damageBonus:(Lcom/rs/game/player/Player;I)I
++iadd
+ i2d
+ ldc2_w #CP // double 100.0d
+public void adjustStat();
+--- 
+
++++ 
+
+@@ -28,4 +28,9 @@
+
+ iaload
+ iadd
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++iconst_0
++invokestatic #CP // Method com/rs/game/player/client/Native950Zealots.damageBonus:(Lcom/rs/game/player/Player;I)I
++iadd
+ istore_2
+ aload_0
+@@ -56,4 +61,9 @@
+
+ iaload
+ iadd
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++iconst_1
++invokestatic #CP // Method com/rs/game/player/client/Native950Zealots.damageBonus:(Lcom/rs/game/player/Player;I)I
++iadd
+ istore 4
+ aload_0
+@@ -83,4 +93,9 @@
+
+ iconst_5
+ iaload
++iadd
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++iconst_2
++invokestatic #CP // Method com/rs/game/player/client/Native950Zealots.damageBonus:(Lcom/rs/game/player/Player;I)I
+ iadd
+ istore 6
+@@ -190,4 +205,9 @@
+
+ iaload
+ iadd
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++iconst_3
++invokestatic #CP // Method com/rs/game/player/client/Native950Zealots.damageBonus:(Lcom/rs/game/player/Player;I)I
++iadd
+ invokevirtual #CP // Method com/rs/network/packet/PacketDispatcher.sendConfig:(II)V
+ aload_0
+@@ -200,4 +220,11 @@
+
+ iconst_0
+ invokevirtual #CP // Method com/rs/network/packet/PacketDispatcher.sendConfigByFile:(II)V
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokevirtual #CP // Method com/rs/game/player/Player.isNative950:()Z
++ifeq ADDR
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokestatic #CP // Method com/rs/game/player/client/Native950EquipmentStats.publish:(Lcom/rs/game/player/Player;)V
+ return
+ 
+public void handleEquipment(int, int, int, int, int);
+--- 
+
++++ 
+
+@@ -580,5 +580,5 @@
+
+ 1783
+ 
+-1892
++1893
+ 
+ 3028
+@@ -774,5 +774,5 @@
+
+ 
+ 1804
+-default: 1889
++default: 1890
+ }
+ iload 4
+@@ -787,5 +787,5 @@
+
+ aload_0
+ getfield #CP // Field player:Lcom/rs/game/player/Player;
+-ldc #CP // String You can not operate that.
++ldc_w #CP // String You can not operate that.
+ invokevirtual #CP // Method com/rs/game/player/Player.sendMessage:(Ljava/lang/String;)V
+ iload 4
+public void refresh(int...);
+--- 
+
++++ 
+
+@@ -7,5 +7,26 @@
+
+ aload_0
+ getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokestatic #CP // Method com/rs/game/player/client/Native950InventionCombatPerks.equipmentChanged:(Lcom/rs/game/player/Player;)V
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokevirtual #CP // Method com/rs/game/player/Player.isNative950:()Z
++ifeq ADDR
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
+ invokestatic #CP // Method com/rs/game/player/client/Native950SkillingOutfitHistory.recordWorn:(Lcom/rs/game/player/Player;)V
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokevirtual #CP // Method com/rs/game/player/Player.isNative950:()Z
++ifeq ADDR
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokestatic #CP // Method com/rs/game/player/client/Native950NecromancyWeaponEffects.equipmentChanged:(Lcom/rs/game/player/Player;)V
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokevirtual #CP // Method com/rs/game/player/Player.isNative950:()Z
++ifeq ADDR
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokestatic #CP // Method com/rs/game/player/client/Native950RangedMagicEquipment.tick:(Lcom/rs/game/player/Player;)V
+ aload_1
+ ifnull ADDR
+public void refreshNativeDamageBuffDisplay();
+--- 
+
++++ 
+
+@@ -0,0 +1,62 @@
+
++public void refreshNativeDamageBuffDisplay();
++Code:
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++ifnull ADDR
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokevirtual #CP // Method com/rs/game/player/Player.isNative950:()Z
++ifeq ADDR
++aload_0
++getfield #CP // Field buffs:[[I
++ifnonnull ADDR
++return
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokevirtual #CP // Method com/rs/game/player/Player.getPackets:()Lcom/rs/network/packet/PacketDispatcher;
++sipush 1030
++aload_0
++iconst_0
++invokevirtual #CP // Method getDamageMultiplier:(I)D
++ldc2_w #CP // double 100.0d
++dmul
++invokestatic #CP // Method java/lang/Math.round:(D)J
++l2i
++invokevirtual #CP // Method com/rs/network/packet/PacketDispatcher.sendConfig:(II)V
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokevirtual #CP // Method com/rs/game/player/Player.getPackets:()Lcom/rs/network/packet/PacketDispatcher;
++sipush 1032
++aload_0
++iconst_1
++invokevirtual #CP // Method getDamageMultiplier:(I)D
++ldc2_w #CP // double 100.0d
++dmul
++invokestatic #CP // Method java/lang/Math.round:(D)J
++l2i
++invokevirtual #CP // Method com/rs/network/packet/PacketDispatcher.sendConfig:(II)V
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokevirtual #CP // Method com/rs/game/player/Player.getPackets:()Lcom/rs/network/packet/PacketDispatcher;
++sipush 1034
++aload_0
++iconst_2
++invokevirtual #CP // Method getDamageMultiplier:(I)D
++ldc2_w #CP // double 100.0d
++dmul
++invokestatic #CP // Method java/lang/Math.round:(D)J
++l2i
++invokevirtual #CP // Method com/rs/network/packet/PacketDispatcher.sendConfig:(II)V
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokevirtual #CP // Method com/rs/game/player/Player.getPackets:()Lcom/rs/network/packet/PacketDispatcher;
++sipush 11307
++aload_0
++invokevirtual #CP // Method getNecromancyDamageMultiplier:()D
++ldc2_w #CP // double 100.0d
++dmul
++invokestatic #CP // Method java/lang/Math.round:(D)J
++l2i
++invokevirtual #CP // Method com/rs/network/packet/PacketDispatcher.sendConfig:(II)V
++return
++
+public void refreshPrayerPoints();
+--- 
+
++++ 
+
+@@ -1,4 +1,10 @@
+
+ public void refreshPrayerPoints();
+ Code:
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokestatic #CP // Method com/rs/game/player/client/Native950Fortitude.refreshMaximum:(Lcom/rs/game/player/Player;)V
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokestatic #CP // Method com/rs/game/player/client/Native950EclipsedSoul.refreshBuff:(Lcom/rs/game/player/Player;)V
+ aload_0
+ getfield #CP // Field player:Lcom/rs/game/player/Player;
+public void setPrayerpoints(int);
+--- 
+
++++ 
+
+@@ -4,4 +4,7 @@
+
+ iload_1
+ putfield #CP // Field prayerpoints:I
++aload_0
++getfield #CP // Field player:Lcom/rs/game/player/Player;
++invokestatic #CP // Method com/rs/game/player/client/Native950Fortitude.refreshMaximum:(Lcom/rs/game/player/Player;)V
+ return
+ 

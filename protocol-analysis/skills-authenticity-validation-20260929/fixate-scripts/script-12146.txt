@@ -1,0 +1,43 @@
+SCRIPT 12146 SWITCHES []
+0 0511 push         (0, 5)
+1 0639              23
+2 0511 push         (0, 0)
+3 0592 istore       1
+4 0511 push         (0, 2)
+5 00a2 setvarbit    7744000
+6 0895 gosub        12152
+7 0511 push         (0, 0)
+8 00a2 setvarbit    7747584
+9 0511 push         (0, 0)
+10 00a2 setvarbit    7747840
+11 0511 push         (0, 0)
+12 00a2 setvarbit    7748096
+13 0511 push         (0, 0)
+14 00a2 setvarbit    7748352
+15 0511 push         (0, 0)
+16 00a2 setvarbit    7748608
+17 0511 push         (2, "Success! Looks like you're on the right track.")
+18 0511 push         (0, 111935585)
+19 03c8              0
+20 0511 push         (0, 12143)
+21 0511 push         (0, 0)
+22 0389              0
+23 0511 push         (0, 10)
+24 001d add          0
+25 035e iload        0
+26 0511 push         (2, 'iii')
+27 0511 push         (0, 111935543)
+28 056b              0
+29 0511 push         (0, 111935507)
+30 0166              0
+31 0511 push         (0, 65)
+32 0730              0
+33 0592 istore       2
+34 0511 push         (0, 12147)
+35 0511 push         (0, -2147483645)
+36 035e iload        2
+37 0511 push         (2, 'ii')
+38 0511 push         (0, 111935507)
+39 056b              0
+40 0895 gosub        12128
+41 0495 return       0

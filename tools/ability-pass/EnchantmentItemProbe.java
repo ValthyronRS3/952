@@ -1,0 +1,3 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.ItemDefinitions;import java.nio.file.Paths;import java.security.MessageDigest;import java.util.*;
+public final class EnchantmentItemProbe{ public static void main(String[] a)throws Exception{Cache.initFlatReadOnly(Paths.get(a[0]));for(int id:new int[]{53363,53365,53367}){ItemDefinitions d=ItemDefinitions.getItemDefinitions(id);System.out.println(id+" "+d.getName()+" "+Arrays.toString(d.inventoryOptions)+" "+d.clientScriptData);StringBuilder s=new StringBuilder();for(byte b:MessageDigest.getInstance("SHA-256").digest(Cache.STORE.getIndexes()[19].getFile(id>>8,id&255)))s.append(String.format("%02x",b&255));System.out.println("item."+id+"="+s);}System.exit(0);}}

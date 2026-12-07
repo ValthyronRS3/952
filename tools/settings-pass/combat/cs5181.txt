@@ -1,0 +1,53 @@
+035e iload        2
+0895 gosub        5178
+0592 istore       5
+035e iload        0
+035e iload        1
+0109              0
+0511 push         (0, 1)
+0647 branch_eq    1
+0713 branch       42
+0511 push         (0, -1)
+0511 push         (2, '')
+000f              0
+035e iload        0
+051a switch       0
+0713 branch       8
+035e iload        5
+035e iload        2
+0511 push         (0, 7517)
+0540              0
+035e iload        3
+035e iload        4
+0895 gosub        18941
+0495 return       0
+035e iload        5
+051a switch       1
+0713 branch       17
+035e iload        2
+035e iload        5
+035e iload        2
+0511 push         (0, 7517)
+0540              0
+035e iload        3
+035e iload        4
+0895 gosub        5182
+0713 branch       16
+035e iload        5
+035e iload        2
+0511 push         (0, 7517)
+0540              0
+035e iload        3
+035e iload        4
+0895 gosub        5197
+0713 branch       8
+035e iload        3
+0895 gosub        12585
+035e iload        5
+035e iload        2
+0511 push         (0, 7517)
+0540              0
+035e iload        4
+0895 gosub        7909
+0495 return       0
+FOOTER 000000340006000000000005000000000200020144001e0000000101440030000000010005000028520000000100003c4100000001000034830000000a00003c3f0000000a00003c400000000a003d

@@ -1,0 +1,247 @@
+SCRIPT 14633 SWITCHES [{}, {86: 1, 88: 33, 89: 65, 90: 83}, {1: 1, 2: 8, 3: 15}]
+0 035e iload        0
+1 035e iload        1
+2 035e iload        2
+3 0895 gosub        14634
+4 0592 istore       3
+5 0511 push         (2, '<img=')
+6 0511 push         (2, '7')
+7 0511 push         (2, '> ')
+8 035e iload        3
+9 0511 push         (0, 10)
+10 0585 divide       0
+11 0511 push         (0, 1)
+12 06a4              0
+13 0511 push         (2, ' Archaeology XP')
+14 0267              5
+15 0717 sstore       0
+16 0511 push         (0, -1)
+17 0592 istore       4
+18 0511 push         (0, -1)
+19 0592 istore       5
+20 0511 push         (0, 0)
+21 0592 istore       6
+22 0511 push         (0, 0)
+23 0592 istore       7
+24 0511 push         (0, -1)
+25 0592 istore       8
+26 035e iload        0
+27 0511 push         (0, 368864)
+28 072a              0
+29 0592 istore       9
+30 035e iload        8
+31 0511 push         (0, 1)
+32 001d add          0
+33 0592 istore       8
+34 035e iload        8
+35 035e iload        9
+36 03f2              1
+37 0713 branch       11
+38 025a sload        0
+39 0511 push         (2, '<br><img=')
+40 0511 push         (2, '7')
+41 0511 push         (2, '> ')
+42 035e iload        0
+43 0511 push         (0, 368864)
+44 035e iload        8
+45 07a3              0
+46 0267              5
+47 0717 sstore       0
+48 0713 branch       -19
+49 0511 push         (0, -1)
+50 0592 istore       8
+51 035e iload        0
+52 0511 push         (0, 368880)
+53 072a              0
+54 0592 istore       10
+55 035e iload        8
+56 0511 push         (0, 1)
+57 001d add          0
+58 0592 istore       8
+59 035e iload        8
+60 035e iload        10
+61 03f2              1
+62 0713 branch       21
+63 035e iload        0
+64 0511 push         (0, 368880)
+65 035e iload        8
+66 07a3              0
+67 0592 istore       7
+68 0592 istore       4
+69 035e iload        4
+70 051a switch       0
+71 025a sload        0
+72 0511 push         (2, '<br><img=')
+73 0511 push         (2, '7')
+74 0511 push         (2, '> ')
+75 035e iload        7
+76 0511 push         (0, 10)
+77 02b5              0
+78 0511 push         (2, ' x ')
+79 035e iload        4
+80 086b              0
+81 0267              7
+82 0717 sstore       0
+83 0713 branch       -29
+84 0511 push         (0, -1)
+85 0592 istore       8
+86 035e iload        0
+87 0511 push         (0, 368896)
+88 072a              0
+89 0592 istore       11
+90 0511 push         (0, -1)
+91 0592 istore       12
+92 035e iload        8
+93 0511 push         (0, 1)
+94 001d add          0
+95 0592 istore       8
+96 035e iload        8
+97 035e iload        11
+98 03f2              1
+99 0713 branch       99
+100 035e iload        0
+101 0511 push         (0, 368896)
+102 035e iload        8
+103 07a3              0
+104 0592 istore       7
+105 0592 istore       5
+106 035e iload        5
+107 079a              0
+108 051a switch       1
+109 0713 branch       88
+110 035e iload        7
+111 0511 push         (0, 1)
+112 0647 branch_eq    1
+113 0713 branch       10
+114 025a sload        0
+115 0511 push         (2, '<br><img=')
+116 0511 push         (2, '7')
+117 0511 push         (2, '> Damaged artefact (')
+118 035e iload        5
+119 0895 gosub        14592
+120 0511 push         (2, ')')
+121 0267              6
+122 0717 sstore       0
+123 0713 branch       17
+124 035e iload        7
+125 0511 push         (0, 1)
+126 00ab              1
+127 0713 branch       13
+128 025a sload        0
+129 0511 push         (2, '<br><img=')
+130 0511 push         (2, '7')
+131 0511 push         (2, '> ')
+132 035e iload        7
+133 0511 push         (0, 10)
+134 02b5              0
+135 0511 push         (2, ' x damaged artefacts (')
+136 035e iload        5
+137 0895 gosub        14592
+138 0511 push         (2, ')')
+139 0267              8
+140 0717 sstore       0
+141 0713 branch       56
+142 035e iload        7
+143 0511 push         (0, 1)
+144 0647 branch_eq    1
+145 0713 branch       10
+146 025a sload        0
+147 0511 push         (2, '<br><img=')
+148 0511 push         (2, '7')
+149 0511 push         (2, '> Damaged artefact (')
+150 035e iload        5
+151 0895 gosub        14578
+152 0511 push         (2, ')')
+153 0267              6
+154 0717 sstore       0
+155 0713 branch       17
+156 035e iload        7
+157 0511 push         (0, 1)
+158 00ab              1
+159 0713 branch       13
+160 025a sload        0
+161 0511 push         (2, '<br><img=')
+162 0511 push         (2, '7')
+163 0511 push         (2, '> ')
+164 035e iload        7
+165 0511 push         (0, 10)
+166 02b5              0
+167 0511 push         (2, ' x damaged artefacts (')
+168 035e iload        5
+169 0895 gosub        14578
+170 0511 push         (2, ')')
+171 0267              8
+172 0717 sstore       0
+173 0713 branch       24
+174 035e iload        5
+175 0511 push         (0, 364624)
+176 0511 push         (0, 0)
+177 07a3              0
+178 0592 istore       12
+179 025a sload        0
+180 0511 push         (2, '<br><img=')
+181 0511 push         (2, '7')
+182 0511 push         (2, '> ')
+183 035e iload        7
+184 0511 push         (0, 10)
+185 02b5              0
+186 0511 push         (2, ' x ')
+187 035e iload        12
+188 086b              0
+189 0267              7
+190 0717 sstore       0
+191 0713 branch       6
+192 025a sload        0
+193 0511 push         (2, '<br><img=')
+194 0511 push         (2, '7')
+195 0511 push         (2, '> New Research')
+196 0267              4
+197 0717 sstore       0
+198 0713 branch       -107
+199 0511 push         (0, -1)
+200 0592 istore       8
+201 035e iload        0
+202 0511 push         (0, 368912)
+203 072a              0
+204 0592 istore       13
+205 035e iload        8
+206 0511 push         (0, 1)
+207 001d add          0
+208 0592 istore       8
+209 035e iload        8
+210 035e iload        13
+211 03f2              1
+212 0713 branch       29
+213 035e iload        0
+214 0511 push         (0, 368912)
+215 035e iload        8
+216 07a3              0
+217 0592 istore       6
+218 035e iload        6
+219 051a switch       2
+220 0713 branch       20
+221 025a sload        0
+222 0511 push         (2, '<br><img=')
+223 0511 push         (2, '7')
+224 0511 push         (2, '> Archaeological materials')
+225 0267              4
+226 0717 sstore       0
+227 0713 branch       13
+228 025a sload        0
+229 0511 push         (2, '<br><img=')
+230 0511 push         (2, '7')
+231 0511 push         (2, '> Damaged artefacts (rare)')
+232 0267              4
+233 0717 sstore       0
+234 0713 branch       6
+235 025a sload        0
+236 0511 push         (2, '<br><img=')
+237 0511 push         (2, '7')
+238 0511 push         (2, '> Ability to harness more energy from the monolith')
+239 0267              4
+240 0717 sstore       0
+241 0713 branch       -37
+242 025a sload        0
+243 0495 return       0
+244 0511 push         (2, '')
+245 0495 return       0

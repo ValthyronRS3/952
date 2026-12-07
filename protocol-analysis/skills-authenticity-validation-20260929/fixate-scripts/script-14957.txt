@@ -1,0 +1,69 @@
+SCRIPT 14957 SWITCHES []
+0 0511 push         (2, '')
+1 0717 sstore       0
+2 0511 push         (0, 885)
+3 035e iload        0
+4 06c2              0
+5 0511 push         (0, 1)
+6 06a4              0
+7 0511 push         (2, ' x ')
+8 035e iload        0
+9 086b              0
+10 0267              3
+11 0717 sstore       0
+12 035e iload        0
+13 0511 push         (0, 6659)
+14 0354              0
+15 0592 istore       1
+16 035e iload        1
+17 0511 push         (0, -1)
+18 0412 branch_ne    1
+19 0713 branch       44
+20 0511 push         (0, 27)
+21 0014              0
+22 035e iload        1
+23 0511 push         (0, 360512)
+24 0511 push         (0, 0)
+25 07a3              0
+26 03f2              1
+27 0713 branch       12
+28 025a sload        0
+29 0511 push         (2, '<br><br><col=FF0000>Requires: ')
+30 035e iload        1
+31 0511 push         (0, 360512)
+32 0511 push         (0, 0)
+33 07a3              0
+34 0511 push         (0, 1)
+35 06a4              0
+36 0511 push         (2, ' Archaeology</col>')
+37 0267              4
+38 0717 sstore       0
+39 0713 branch       11
+40 025a sload        0
+41 0511 push         (2, '<br><br>Requires: ')
+42 035e iload        1
+43 0511 push         (0, 360512)
+44 0511 push         (0, 0)
+45 07a3              0
+46 0511 push         (0, 1)
+47 06a4              0
+48 0511 push         (2, ' Archaeology')
+49 0267              4
+50 0717 sstore       0
+51 035e iload        1
+52 0511 push         (0, 360464)
+53 0511 push         (0, 0)
+54 07a3              0
+55 0511 push         (0, 2)
+56 0647 branch_eq    1
+57 0713 branch       6
+58 025a sload        0
+59 0511 push         (2, '<br><br>')
+60 035e iload        1
+61 0895 gosub        14789
+62 0267              3
+63 0717 sstore       0
+64 025a sload        0
+65 0495 return       0
+66 0511 push         (2, '')
+67 0495 return       0

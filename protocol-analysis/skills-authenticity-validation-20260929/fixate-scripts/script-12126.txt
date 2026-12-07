@@ -1,0 +1,24 @@
+SCRIPT 12126 SWITCHES []
+0 01ca getvar       34864128
+1 035e iload        0
+2 00ab              1
+3 0713 branch       10
+4 0511 push         (0, 12127)
+5 0511 push         (0, -2147483645)
+6 0389              0
+7 0511 push         (0, 500)
+8 001d add          0
+9 0511 push         (2, 'ii')
+10 0511 push         (0, 111935525)
+11 056b              0
+12 0895 gosub        12128
+13 0495 return       0
+14 0511 push         (0, -1)
+15 0511 push         (2, '')
+16 0511 push         (0, 111935525)
+17 056b              0
+18 035e iload        0
+19 035e iload        1
+20 035e iload        2
+21 0895 gosub        12129
+22 0495 return       0

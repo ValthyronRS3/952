@@ -1,0 +1,57 @@
+# world-1-0: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 512..1023, y 0..511.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 32 rows over 5 distinct ids and 3 regions; 0 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 736..1009, y 297..379.
+# Wiki pages this block draws from, most pins first:
+#   [[TzekHaar-Hur]] x14; [[TzekHaar-Mej]] x6; [[TzekHaar-Xil]] x6; [[TzekHaar-Kih]] x5; [[Aurelius]] x1
+22443	736	300	0	0	Aurelius	world-1-0
+28587	986	377	0	5	TzekHaar-Hur	world-1-0
+28587	987	359	0	5	TzekHaar-Hur	world-1-0
+28587	988	347	0	5	TzekHaar-Hur	world-1-0
+28587	988	369	0	5	TzekHaar-Hur	world-1-0
+28587	996	317	0	5	TzekHaar-Hur	world-1-0
+28587	997	298	0	5	TzekHaar-Hur	world-1-0
+28587	997	354	0	5	TzekHaar-Hur	world-1-0
+28587	997	379	0	5	TzekHaar-Hur	world-1-0
+28587	998	307	0	5	TzekHaar-Hur	world-1-0
+28587	998	325	0	5	TzekHaar-Hur	world-1-0
+28587	999	337	0	5	TzekHaar-Hur	world-1-0
+28587	999	370	0	5	TzekHaar-Hur	world-1-0
+28587	1007	330	0	5	TzekHaar-Hur	world-1-0
+28587	1009	357	0	5	TzekHaar-Hur	world-1-0
+28591	976	371	0	5	TzekHaar-Kih	world-1-0
+28591	989	313	0	5	TzekHaar-Kih	world-1-0
+28591	997	338	0	5	TzekHaar-Kih	world-1-0
+28591	997	363	0	5	TzekHaar-Kih	world-1-0
+28591	1006	354	0	5	TzekHaar-Kih	world-1-0
+28590	976	376	0	5	TzekHaar-Mej	world-1-0
+28590	985	306	0	5	TzekHaar-Mej	world-1-0
+28590	989	351	0	5	TzekHaar-Mej	world-1-0
+28590	999	345	0	5	TzekHaar-Mej	world-1-0
+28590	1007	366	0	5	TzekHaar-Mej	world-1-0
+28590	1008	337	0	5	TzekHaar-Mej	world-1-0
+28588	988	297	0	5	TzekHaar-Xil	world-1-0
+28588	996	329	0	5	TzekHaar-Xil	world-1-0
+28588	999	312	0	5	TzekHaar-Xil	world-1-0
+28588	999	361	0	5	TzekHaar-Xil	world-1-0
+28588	999	374	0	5	TzekHaar-Xil	world-1-0
+28588	1007	349	0	5	TzekHaar-Xil	world-1-0

@@ -1,0 +1,42 @@
+{{Dialogue|item}}
+
+==Duplicating food==
+* {{tcond|With bank space for the duplicate item:}}
+** {{RSFont|Your modified sous chef's toque allows you to make an extra portion of food. The extra portion has been sent to your bank.}} <!-- filtered -->
+** {{tact|receives=duplicate food item in bank}}
+* {{tcond|Without bank space for the duplicate item:}}
+** {{RSFont|Your modified sous chef's toque allows you to make an extra portion of food.}} <!-- filtered -->
+** {{tcond|Without inventory space:}}
+*** {{qact|Duplicate food item drops on the floor below the player.}}
+** {{tcond|With inventory space:}}
+*** {{tact|receives=duplicate food item}}
+
+==Teleport==
+* {{tcond|With some teleport charges remaining:}}
+** {{tselect|Teleport to the Cooking Guild?}}
+*** {{topt|Yes, teleport. ([1-3] remaining)}}
+**** {{qact|Player teleports to the [[Cooking Guild]].}}
+**** {{RSFont|You have [number] teleport[s] left to use today.}}
+*** {{topt|No thanks.}}
+**** {{tact|end}}
+* {{tcond|With no teleport charges remaining:}}
+** {{RSFont|You have used up all your teleports with this item for today. They will automatically recharge tomorrow.}}
+
+==Receive items==
+===With some items left to be claimed today===
+* {{tcond|Every time until one of the two options is selected, then never again:}}
+** {{tselect|How would you like to receive your pie shells?}}
+*** {{topt|Unnoted.}}
+**** {{tact|(Setting is changed.)}}
+**** {{tact|continue}}
+*** {{topt|Noted.}}
+**** {{tact|(Setting is changed.)}}
+**** {{tact|continue}}
+** If you would like to change this setting in the future, you can do so in the 'Cooking' menu under Skills & Experience section of the Gameplay settings.
+* {{tcond|Without inventory space:}}
+** {{RSFont|You do not have enough inventory space to do that.}}
+* {{tcond|With inventory space:}}
+** {{tact|receives=1-10 [[pie shell]]s}}  <!--depending on space/#owned outfit pieces -->
+** {{RSFont|Your items have been placed in your inventory.}}
+===Having received all items today===
+* {{RSFont|You have already been granted as many items as you can for today.}}

@@ -1,0 +1,64 @@
+SWITCHES []
+0 035e iload        4
+1 0895 gosub        10405
+2 0592 istore       5
+3 035e iload        5
+4 0511 push         (0, -1)
+5 0647 branch_eq    1
+6 0713 branch       1
+7 0495 return       0
+8 035e iload        5
+9 0511 push         (0, 3494)
+10 0540              0
+11 0592 istore       6
+12 035e iload        5
+13 0511 push         (0, 3503)
+14 0540              0
+15 0592 istore       7
+16 035e iload        7
+17 0511 push         (0, -1)
+18 0647 branch_eq    1
+19 0713 branch       1
+20 0495 return       0
+21 035e iload        4
+22 0895 gosub        1886
+23 0592 istore       8
+24 0030 getvarbit    6955264
+25 0511 push         (0, 0)
+26 0647 branch_eq    1
+27 0713 branch       20
+28 035e iload        6
+29 0511 push         (0, -1)
+30 0412 branch_ne    1
+31 0713 branch       16
+32 035e iload        6
+33 0895 gosub        20544
+34 035e iload        2
+35 035e iload        6
+36 0895 gosub        20540
+37 01f9 max          0
+38 04d3 min          0
+39 0592 istore       2
+40 035e iload        6
+41 0895 gosub        20545
+42 035e iload        3
+43 035e iload        6
+44 0895 gosub        20541
+45 01f9 max          0
+46 04d3 min          0
+47 0592 istore       3
+48 035e iload        2
+49 035e iload        3
+50 0511 push         (0, 0)
+51 0511 push         (0, 0)
+52 035e iload        7
+53 0055              0
+54 035e iload        0
+55 035e iload        1
+56 0511 push         (0, 0)
+57 0511 push         (0, 0)
+58 035e iload        7
+59 07c5              0
+60 035e iload        4
+61 0895 gosub        8390
+62 0495 return       0

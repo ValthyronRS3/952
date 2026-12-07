@@ -1,0 +1,58 @@
+# Thieving fourth pass - stalls (RS3 wiki values, revision 950 object ids).
+# key<TAB>level<TAB>baseXp<TAB>respawnSeconds<TAB>fullObjectId<TAB>emptyObjectId<TAB>lootTable
+#   level/baseXp/respawnSeconds: wiki "Thieving" #Stalls table plus the per-stall page.
+#   respawn ticks are round(respawnSeconds / 0.6), minimum 1.
+#   emptyObjectId 0 = the 950 cache publishes no matching "empty" variant for this stall, so the
+#   object is removed for the respawn window exactly as the third-pass code did.
+VEG_STALL	2	10.0	1.2	4706	0	veg
+VEG_STALL	2	10.0	1.2	4708	0	veg
+VEGETABLE_STALLS	2	10.0	2.0	66696	66697	vegetables
+VEGETABLE_STALLS	2	10.0	2.0	135636	135637	vegetables
+VEGETABLE_STALLS	2	10.0	2.0	135638	135639	vegetables
+BAKERS_STALL_ARDOUGNE	5	16.0	1.8	34384	34381	bakery
+BAKERY_STALL	5	16.0	1.8	66692	66693	bakery
+BAKERY_STALL_KELDAGRIM	5	16.0	7.2	6163	0	bakery
+CRAFTING_STALL	5	16.0	7.0	4874	0	crafting
+CRAFTING_STALL	5	16.0	7.0	6166	0	crafting
+CRAFTING_STALL	5	16.0	7.0	66700	66701	crafting
+CRAFTING_STALL_TINY_ACORNS	5	16.0	7.0	51654	51655	toy_dragon
+FOOD_STALL	5	16.0	7.0	4875	0	banana
+GENERAL_STALL	5	16.0	7.0	4876	0	general
+TEA_STALL	5	16.0	7.0	635	634	tea
+COUNTER_GUTANOTH	15	6.5	7.0	2792	0	rock_cake
+COUNTER_GUTANOTH	15	6.5	7.0	2793	0	rock_cake
+SILK_STALL	20	24.0	4.0	34383	34381	silk
+SILK_STALL_MENAPHOS	20	24.0	3.6	107479	0	silk_menaphos
+MARKET_STALL	22	27.0	7.0	14011	0	market
+MARKET_STALL	22	27.0	7.0	61836	0	market
+MARKET_STALL	22	27.0	7.0	75887	0	market
+WINE_STALL	22	27.0	7.2	66694	66695	wine
+SEED_STALL	27	10.0	11.0	66698	66699	seed
+SEED_STALL_DRAYNOR	27	10.0	6.6	7053	2567	seed_draynor
+SEED_STALL_DRAYNOR	27	10.0	6.6	61839	2567	seed_draynor
+SEED_STALL_DRAYNOR	27	10.0	6.6	75886	2567	seed_draynor
+FUR_STALL	35	36.0	15.0	4278	0	fur
+FUR_STALL_ARDOUGNE	35	36.0	7.2	34387	34381	fur
+FISH_STALL	42	42.0	7.2	4277	0	fish
+FISH_STALL	42	42.0	7.2	4705	0	fish
+FISH_STALL	42	42.0	7.2	4707	0	fish
+FISH_STALL_CATHERBY	42	42.0	7.2	104420	104421	fish
+LAMP_STALL	46	57.5	6.6	107477	107478	lamp
+LAMP_STALL	46	57.5	6.6	109000	0	lamp
+CROSSBOW_STALL	49	52.0	11.0	17031	0	crossbow
+SILVER_STALL	50	54.0	30.0	34382	34381	silver
+SILVER_STALL_KELDAGRIM	50	54.0	7.2	6164	0	silver_keldagrim
+SPICE_STALL	65	81.0	28.0	34386	34381	spice
+MAGIC_STALL	65	100.0	30.0	4877	0	magic
+SCIMITAR_STALL	65	160.0	30.0	4878	0	scimitar
+GEM_STALL	75	160.0	80.4	34385	34381	gem
+GEM_STALL_KELDAGRIM	75	160.0	80.4	6162	0	gem
+# The six 120-band stalls below. The Zanaris Market trinket stall publishes its loot table inline; the
+# other five publish theirs through {{DataTable|view = drops}}, which was transcribed from the rendered
+# pages in the RS3-wiki pass of 26 Sep 2026 (thieving-loot-950.tsv, stall_* tables).
+ZANARIS_SPIRIT_STALL	107	1025.9	3.6	134685	134686	stall_zanaris_spirit
+ZANARIS_SEED_STALL	114	1234.5	3.6	134687	134688	stall_zanaris_seed
+DARKMEYER_MEAT_STALL	115	1264.3	3.6	134691	134692	stall_darkmeyer_meat
+ZANARIS_TRINKET_STALL	116	1294.0	4.8	134689	134690	trinket
+DARKMEYER_MAGIC_STALL	117	1323.8	3.6	134693	134694	stall_darkmeyer_magic
+DARKMEYER_POTION_STALL	119	1404.6	3.6	134695	134696	stall_darkmeyer_potion

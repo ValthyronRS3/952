@@ -1,0 +1,86 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine coal rock
+|image = [[File:Divine coal rock.png]]
+|release = [[20 August]] [[2013]]
+|update = Divination Skill - Now Live
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 870
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to mine coal. Others may use your mining rock, and have a chance to give you additional coal in noted form when they do. Mining requires a minimum Mining level of 20.
+|weight = 0.5
+|leagueRegion = No
+|id = 29296
+|calcvalue = {GETotalqty¦name1=Bright energy¦qty1=30¦name2=Coal¦qty2=20}
+}}
+[[File:Divine coal rock detail.png|left|100px]]
+The '''divine coal rock''' is an item that could be created at level 20 [[Divination]], using 30 [[bright energy]] and 20 [[coal]]. It can then be mined by anyone with a [[Mining]] level of 20 for coal ore. If anyone other than the owner mines it, the owner can randomly be awarded noted coal ore. It can also be obtained as one of the rewards for [[Treasure Hunter]].
+
+==Mining info==
+{{Mining info
+|name = Divine coal rock
+|level = 20
+|xp = 
+|tool = [[Pickaxes|Pickaxe]]
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 20
+|skill1boostable = 
+|skill1exp = 7.2
+|mat1 = Bright energy
+|mat1img = Bright energy 10.png
+|mat1qty = 30
+|mat2 = Coal
+|mat2qty = 20
+|output1 = Divine coal rock
+|output1cost = No
+|bucket=no
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineMining|name=Coal|level=20|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Coal|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 20
+|category = divination
+|special = 
+|calcvalue = {#expr:{{GEP|Bright energy|30}} + {{GEP|Coal|20}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=patch|update=Patch Notes (7 May 2019)|date=7 May 2019}}
+** The ore divine locations have been graphically updated.
+
+* {{UL|type=update|update=Divination Skill - Now Live|date=20 August 2013}}
+** Added to game.
+}}
+
+{{Divine locations}}
+{{Mining}}

@@ -1,0 +1,35 @@
+STATUS UPDATE22:38: The native mapping research below was implemented in Native950ClansStore/Clans/ClansUi/ClanPackets. See r8-community-notes-2026-09-22.md final checkpoint for persistence, supported controls, limits and PASS validation. This is no longer an unimplemented mapping proposal.
+
+R8 CLAN FOLLOW-UP RESEARCH -- 2026-09-22
+Read-only investigation, NOT enabled runtime support.
+
+Current blockers to simply reusing the 910 ClansManager
+- Native950Bootstrap explicitly excludes ClansManager. Its static cachedClans would be null without a new controlled initializer; do not start ServerLauncher or legacy WorldThread alongside Native950World.
+- Native950PacketDispatcher.sendClanChannel and sendClanSettings currently strict-refuse those unverified legacy calls.
+- Native950Save/FeatureState do not currently capture player.clanName or connectedClanChannel. A membership save adapter and logout ownership are required before enabling persistent creation/invite/leave.
+- Legacy ClansManager serializes standalone Clan objects through SerializableFilesManager, calls World.getPlayer, direct legacy UI IDs and old var/script helpers, and emits both settings and channel updates. It needs deliberate adaptation; forwarding one packet is insufficient.
+- Legacy PacketDispatcher writes channel selector myClan?1:0. Current native reader accepts named channel slots 0..2 and uses negative selector for the guest slot; current1440 script4428 pushes0 before normalized0x484 (current9500x8bc), so copying the old selector without proving its role is unsafe.
+
+Original binary SHA
+fc7492548627a4068e88a7a45ba4f0be93004adf246bb4b174b24ae588768b36
+
+Actual950 native server mapping (read against protocol-analysis/950-native.json and original executable)
+-64: CLANCHANNEL_FULL, vtable140b5d1c8, dispatch1401095f0, parser1400f5e70.
+  Signed selector first; one-byte payload clears corresponding channel. Nonempty calls14014cfb0.
+  Reader14014cfb0: flags u8; default format2, ifflags&4 then format u8. Advances16 bytes (first UID long ignored, second BE64 revision read); title CP1252-NUL; channel bool; minimumKick signedbyte; minimumTalk signedbyte; membercount BEu16; rows{displayName NUL,rank signedbyte,worldBEu16}; ifformat>=3 each row adds boolean.
+  Constructor1400f5fae sets selector at channel+0x5c; reads at1400f5fea. Positive0..2 updates state19888+(selector+3)*16; negative updates +0x70/+0x78.
+-66: CLANSETTINGS_FULL, vtable140b5d2e8, dispatch1401097a0, parser1400f5c00.
+  Signed selector first; one-byte payload clears corresponding settings. Nonempty calls14014ef20 constructor ->14014f0b0.
+  Reader accepts versions1..6 (14014f0e7..ee), requires(flags&3)==2 (14014f101..105).
+  Version3 shape matches legacy data block: version:u8,flags2:u8,revisionBE32,creationBE32,memberCountBEu16,banCountu8,titleNUL,allowGuestsbool,talks8,kicks8,lootShares8,coinSharebool; rows{nameNUL,ranks8,memberExtraBE32}; bansNUL; parametersCountBEu16 then typedBE32 keys/values. Version4 adds int after title,version5 rowu16,version6 rowbool.
+  Positive0..2 updates state19888+selector*16; negative +0x60/+0x68.
+-22: ordinary Clan message, vtable140b5d468, dispatch1401099a0, parser1400f32d0.
+  selector:s8,sender:NUL,messageId:BEu16+BEu24,rights:u8,smart-character-length/Huffman text. Resolves positive channel via14014e610, negative via state+0x70; drops message if corresponding roster does not exist. Native escaping140100920 at1400f3575; chat type41 for own channel,44 for guest (1400f3581..94), feed14014c130. Uses shared global message duplicate ring with FC/PM: any backend must share Native950Social.nextChannelMessageId.
+-61 settings deltas and125 channel deltas exist; full snapshots would avoid implementing them initially.170 is NOT ClanSettingsFull (reader140109310 consumes another short/string payload); do not use that earlier tentative guess.
+
+Current1440 authored controls
+22 addban/allowrecruits;29removeban;72tempkick(onOp4630);79permanentban(onOp4549);100joinown;108details/log/loginmessage;116noticeboard;124settings;132invite;140leaveclan;157joinguest;165guestdetails/log;173guestnoticeboard.90/143/145/147 are client view toggles, already retained.
+The actual create-clan flow is outside1440 (legacy ClanCreateD/NPC); no fabricated clan should be silently assigned on opening this tab.
+
+Recommended integration sequence
+Prove sender/reader field oracle, adapt packet facade with bounded snapshots and correct selector, implement explicit native lifecycle and persisted membership plus global clan transaction storage, then adapt real create/invite/guest join/details/settings controls against current cache. Carry over 910 rank/ban rules, not its old UI addresses. Exercise multi-session invitation acceptance, stale-session/rank authorization, membership checkpoint/restart, owner transfer and guest kick before making those buttons active.

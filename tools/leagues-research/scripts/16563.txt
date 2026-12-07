@@ -1,0 +1,94 @@
+0000 iload                        0
+0001 push                         114752
+0002 op947_72a                    0
+0003 istore                       1
+0004 push                         0
+0005 istore                       2
+0006 push                         0
+0007 istore                       3
+0008 push                         ""
+0009 sstore                       0
+0010 iload                        2
+0011 iload                        1
+0012 op947_3f2                    1
+0013 branch                       78
+0014 iload                        0
+0015 push                         114752
+0016 iload                        2
+0017 db_getfield                  0
+0018 sstore                       0
+0019 istore                       3
+0020 iload                        3
+0021 push                         1
+0022 branch_eq                    4
+0023 getvarbit                    9943552 ; varbit 38842
+0024 push                         0
+0025 branch_eq                    1
+0026 branch                       60
+0027 iload                        0
+0028 switch                       0
+0029 branch                       52
+0030 push                         5154
+0031 push                         -2147483644
+0032 push                         1
+0033 push                         "ii"
+0034 op947_6a                     0
+0035 branch                       46
+0036 iload                        2
+0037 push                         1
+0038 add                          0
+0039 switch                       1
+0040 branch                       41
+0041 getvarbit                    10258944 ; varbit 40074
+0042 push                         0
+0043 branch_eq                    1
+0044 branch                       2
+0045 push                         ""
+0046 sstore                       0
+0047 branch                       34
+0048 getvarbit                    7226624 ; varbit 28229
+0049 push                         0
+0050 branch_eq                    1
+0051 branch                       2
+0052 push                         ""
+0053 sstore                       0
+0054 branch                       27
+0055 getvarbit                    7226112 ; varbit 28227
+0056 push                         0
+0057 branch_eq                    1
+0058 branch                       2
+0059 push                         ""
+0060 sstore                       0
+0061 branch                       20
+0062 getvarbit                    7226368 ; varbit 28228
+0063 push                         0
+0064 branch_eq                    1
+0065 branch                       2
+0066 push                         ""
+0067 sstore                       0
+0068 branch                       13
+0069 getvarbit                    7225856 ; varbit 28226
+0070 push                         0
+0071 branch_eq                    1
+0072 branch                       2
+0073 push                         ""
+0074 sstore                       0
+0075 branch                       6
+0076 getvarbit                    9896960 ; varbit 38660
+0077 push                         0
+0078 branch_eq                    1
+0079 branch                       2
+0080 push                         ""
+0081 sstore                       0
+0082 iload                        2
+0083 push                         1
+0084 add                          0
+0085 sload                        0
+0086 op947_83c                    0
+0087 iload                        2
+0088 push                         1
+0089 add                          0
+0090 istore                       2
+0091 branch                       -82
+0092 return                       0
+SWITCHES [{"1013":1,"1200":7},{"2":1,"3":8,"4":15,"5":22,"6":29,"7":36}]

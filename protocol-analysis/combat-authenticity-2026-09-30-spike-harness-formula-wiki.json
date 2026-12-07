@@ -1,0 +1,50 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "ns": 10,
+        "title": "Template:Nodon spike harness",
+        "missing": true
+      },
+      {
+        "pageid": 1090209,
+        "ns": 0,
+        "title": "Nodon spike harness",
+        "revisions": [
+          {
+            "revid": 37062174,
+            "parentid": 37028955,
+            "timestamp": "2026-06-06T00:11:26Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{HasCalculator|Calculator:Combat/Spike Harness}}\n{{Infobox Item\n|name = Nodon spike harness\n|image = [[File:Nodon spike harness.png]]\n|release = [[24 November]] [[2025]]\n|update = Heists: Thieving Skill Update Launches Today! - This Week In RuneScape\n|members = Yes\n|quest = No\n|restriction = surface\n|tradeable = Yes\n|equipable = Yes\n|stackable = No\n|disassembly = No\n|noteable = Yes\n|value = 750000\n|destroy = Drop\n|options = Fill, Wear, Check contents, Use, Retrieve contents, Examine\n|options_bank = Wear, Retrieve contents\n|kept = reclaimable\n|exchange = gemw\n|examine = Indispensible for fighting False Users.\n|weight = 1\n|id = 59925\n}}\n[[File:Nodon spike harness detail.png|left|x100px]]\nThe '''Nodon spike harness''' is a piece of melee equipment that can hold [[Armour spikes (disambiguation)|armour spikes]]. It is equipped in the [[Ammunition slot|ammo slot]]. Up to a certain amount of armour spikes of a single type can be stored in the harness. On death, no armour spikes are lost when the harness is kept or retrieved.\n\nNodon spike harness is a possible reward from the [[Asuran Arsenal]].\n\nThe spike harness has a passive effect that increases the damage of armour spikes, based on the melee damage bonus from power armour worn. Notably, the damage bonus only includes items in the glove, helm, chest, leg, and boot slots. Jewellery, capes, pocket slot items, and hybrid equipment are excluded. The harness's own style bonus does not contribute.\n\nUnlike armour spikes themselves, the spike harness must be equipped in order for them to trigger.\n\nWhen killed in unsafe [[Player killing|PvP]] combat the harness is lost without dropping anything in its place.{{fact|Possibly changed with the 15 December 2025 update}}\n\nCurrently the retrieve contents option when used from the bank interface equips the nodon spike harness instead.\n\n==Combat stats==\n{{Infobox Bonuses\n|requirements = {{sc|attack|90}}\n|class = melee\n|slot = ammo\n|tier = No\n|armourTier = n/a\n|armourDamageTier = 90\n|damage = 0.0\n|style = none\n|strength = 24.1\n}}\n\n==Passive effect==\nIts [[passive effect]], ''Karmic Retribution,'' activates after the spike harness is worn for at least 5.4 seconds, and increases the damage of armour spikes by a proportion of the damage bonus of all worn melee power armour, depending on the player's current life points. This bonus starts at 65% of the damage bonus, and gains an additional 50% when the wearer drops below 60% of their maximum life points, increasing the bonus to 115% in total.\n\nThe maximum possible bonus from this item can be achieved from wearing a full set of [[vestments of havoc armour]], along with the [[enhanced gloves of passage]], resulting in +91 and +70 damage for the constant and low life points bonuses, respectively. Paired with [[primal abyssal armour spikes]] at level 100 [[Smithing]], this results in the spikes dealing 248 damage, or 324 damage below 60% of maximum life points.\n\n==Calculator==\n{{Calculator:Combat/Spike Harness}}\n\n==Drop sources==\n{{Drop sources}}\n\n==Transcript==\n{{Hastranscript|item}}\n\n==Update history==\n{{UH|\n* {{UL|type=hidden|update=Winter Patch Week - This Week In RuneScape|date=15 December 2025}}\n** Item value was changed from 1 to 750,000.\n** The claim fee is adjusted accordingly from 50,000.\n\n* {{UL|type=patch|update=Winter Patch Week - This Week In RuneScape|date=15 December 2025}}\n** The Nodon spike harness has been made tradeable.\n\n* {{UL|type=update|update=Heists: Thieving Skill Update Launches Today! - This Week In RuneScape|date=24 November 2025}}\n** Added to game.\n}}\n\n==Trivia==\n* The Nodon spike harness is currently the only [[ammunition slot]] item to provide a melee [[damage bonus]].\n\n{{Asuran Arsenal}}\n{{Heists}}\n{{Armour spikes}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 1095204,
+        "ns": 116,
+        "title": "Calculator:Combat/Spike Harness",
+        "revisions": [
+          {
+            "revid": 36900748,
+            "parentid": 0,
+            "timestamp": "2025-12-16T12:15:49Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "<noinclude>{{Affiliated Discord/PVME}}{{JSCalculator}}{{Calc use|Calculator:Template/Combat/Spike Harness}}</noinclude>\n<!-- Parameters to pass to the calculator.  This part is hidden on the page.  -->\n<!-- param=Parameter Name|Displayed Name|Default Value|Input Type -->\n{{#vardefine:size|32}}\n<div class=\"jcConfig\">\n template  = Calculator:Template/Combat/Spike Harness\n form      = harnessCalcForm\n result    = harnessCalcResult\n \n param     = geargroup|Player Equipped [[Melee]] [[Armour#Power|Power Armour]]||group|headSlot,headSlotTier,headSlotBonus,bodySlot,bodySlotTier,bodySlotBonus,legsSlot,legsSlotTier,legsSlotBonus,glovesSlot,glovesSlotTier,glovesSlotBonus,bootsSlot,bootsSlotTier,bootsSlotBonus\n param     = headSlot|{{plinkp|Worn Equipment#Head slot|pic=Head slot|size=x{{#var:size}}}} Head slot|No|buttonselect|No,Tier,Bonus|Tier=headSlotTier;Bonus=headSlotBonus\n param     = headSlotTier|Tier|90|int|1-120\n param     = headSlotBonus|Bonus|28|int|1-120\n param     = bodySlot|{{plinkp|Worn Equipment#Torso slot|pic=Torso slot|size=x{{#var:size}}}} Body slot|No|buttonselect|No,Tier,Bonus|Tier=bodySlotTier;Bonus=bodySlotBonus\n param     = bodySlotTier|Tier|90|int|1-120\n param     = bodySlotBonus|Bonus|42|int|1-120\n param     = legsSlot|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot|size=x{{#var:size}}}} Legs slot|No|buttonselect|No,Tier,Bonus|Tier=legsSlotTier;Bonus=legsSlotBonus\n param     = legsSlotTier|Tier|90|int|1-120\n param     = legsSlotBonus|Bonus|37|int|1-120\n param     = glovesSlot|{{plinkp|Worn Equipment#Hands slot|pic=Gloves slot|size=x{{#var:size}}}} Gloves slot|No|buttonselect|No,Tier,Bonus|Tier=glovesSlotTier;Bonus=glovesSlotBonus\n param     = glovesSlotTier|Tier|90|int|1-120\n param     = glovesSlotBonus|Bonus|14|int|1-120\n param     = bootsSlot|{{plinkp|Worn Equipment#Feet slot|pic=Feet slot|size=x{{#var:size}}}} Boots slot|No|buttonselect|No,Tier,Bonus|Tier=bootsSlotTier;Bonus=bootsSlotBonus\n param     = bootsSlotTier|Tier|90|int|1-120\n param     = bootsSlotBonus|Bonus|19|int|1-120\n \n param     = lifePoints|Life Points|10595|int|1000-32000\n</div>\n\n<!-- Here is the visible part of the calculator: the form and result -->\n<div id=\"harnessCalcForm\">This text will disappear if the form is loaded properly.</div>\n<div id=\"harnessCalcResult\">This text will disappear if the form is submitted.</div>\n<noinclude>{{/doc}}[[Category:Calculators]]</noinclude>"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

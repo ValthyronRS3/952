@@ -1,0 +1,119 @@
+SWITCHES [{2629: 1}, {1668: 1, 1578: 11, 6362: 17, 1669: 23}, {1669: 1}]
+0 0511 push         (0, 11010049)
+1 0511 push         (0, 11010086)
+2 0511 push         (0, 11010050)
+3 01ca getvar       2189056
+4 0511 push         (0, 192512)
+5 0511 push         (0, 0)
+6 07a3              0
+7 0511 push         (0, 21218)
+8 0895 gosub        9554
+9 01ca getvar       2189056
+10 0895 gosub        6545
+11 0511 push         (0, 1)
+12 0647 branch_eq    1
+13 0713 branch       3
+14 0511 push         (0, 0)
+15 0511 push         (0, 11010070)
+16 00e4              0
+17 0511 push         (2, '')
+18 0717 sstore       0
+19 01ca getvar       2189056
+20 051a switch       0
+21 0713 branch       12
+22 0511 push         (2, 'Deposit all')
+23 0511 push         (0, 11010078)
+24 03c8              0
+25 0511 push         (2, 'Deposit all materials into your material storage.')
+26 0717 sstore       0
+27 0511 push         (0, 3876)
+28 025a sload        0
+29 0511 push         (0, -2147483645)
+30 0511 push         (0, -2147483643)
+31 0511 push         (2, 'sii')
+32 0511 push         (0, 11010070)
+33 054b              0
+34 0511 push         (0, 0)
+35 0592 istore       0
+36 01ca getvar       2189056
+37 0895 gosub        6546
+38 0511 push         (0, 1)
+39 0647 branch_eq    1
+40 0713 branch       43
+41 01ca getvar       2189056
+42 051a switch       1
+43 0713 branch       35
+44 0030 getvarbit    5904128
+45 0511 push         (0, 1)
+46 0647 branch_eq    1
+47 0713 branch       2
+48 0495 return       0
+49 0713 branch       3
+50 0511 push         (2, 'Pet Chance')
+51 0511 push         (0, 11010095)
+52 03c8              0
+53 0713 branch       25
+54 0030 getvarbit    7350272
+55 0511 push         (0, 1)
+56 0412 branch_ne    1
+57 0713 branch       1
+58 0495 return       0
+59 0713 branch       19
+60 0030 getvarbit    13186560
+61 0511 push         (0, 1)
+62 0412 branch_ne    1
+63 0713 branch       1
+64 0495 return       0
+65 0713 branch       13
+66 0511 push         (2, 'Number of rolls left: ')
+67 0030 getvarbit    4554752
+68 0511 push         (0, 10)
+69 02b5              0
+70 0267              2
+71 0717 sstore       0
+72 0511 push         (0, 3876)
+73 025a sload        0
+74 0511 push         (0, -2147483645)
+75 0511 push         (0, -2147483643)
+76 0511 push         (2, 'sii')
+77 0511 push         (0, 11010079)
+78 054b              0
+79 0511 push         (0, 1)
+80 0592 istore       0
+81 0511 push         (0, 0)
+82 0511 push         (0, 11010079)
+83 00e4              0
+84 01ca getvar       2189056
+85 0895 gosub        6547
+86 0511 push         (0, 1)
+87 0647 branch_eq    1
+88 0713 branch       17
+89 01ca getvar       2189056
+90 051a switch       2
+91 0713 branch       9
+92 0511 push         (2, 'Using this button will convert all Dominion Tower items into more Factor points that will be added to the XP book reward.')
+93 0717 sstore       0
+94 0511 push         (0, 3876)
+95 025a sload        0
+96 0511 push         (0, -2147483645)
+97 0511 push         (0, -2147483643)
+98 0511 push         (2, 'sii')
+99 0511 push         (0, 11010080)
+100 054b              0
+101 0511 push         (0, 1)
+102 0592 istore       0
+103 0511 push         (0, 0)
+104 0511 push         (0, 11010080)
+105 00e4              0
+106 035e iload        0
+107 0511 push         (0, 1)
+108 0647 branch_eq    1
+109 0713 branch       7
+110 0511 push         (0, 11010048)
+111 087a              0
+112 0511 push         (0, 0)
+113 0511 push         (0, 0)
+114 0511 push         (0, 1)
+115 0511 push         (0, 11010048)
+116 0055              0
+117 0495 return       0

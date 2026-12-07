@@ -1,0 +1,14 @@
+SCRIPT 16106 SWITCHES []
+0 035e iload        1
+1 0511 push         (0, 2)
+2 0647 branch_eq    1
+3 0713 branch       5
+4 035e iload        0
+5 0511 push         (0, 1)
+6 0895 gosub        12504
+7 001d add          0
+8 0592 istore       0
+9 035e iload        0
+10 0495 return       0
+11 0511 push         (0, 0)
+12 0495 return       0

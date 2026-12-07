@@ -1,0 +1,213 @@
+{{External|os|rsc}}
+The '''rare drop table''' is a group of lists of [[items]] that can be gained from monster drops. [[Luck|Luck enhancers]] will affect the quality of loot obtained when receiving the reward.
+
+When slaying [[monster]]s, some have a chance to access [[Drops|loot]] from the rare drop table, either in addition to, or replacing loot from their own unique drop table. Unlike a monster's standard drop table, the rare drop table is shared by many monsters including most [[Slayer monsters]] and [[boss]]es. Luck enhancers are taken into account when the mob is killed (for most monsters) and is not based on what is worn before the monster is killed. See [[Rare drop table#Monsters that access the rare drop table|below]] for a list of monsters that give access to the rare drop table.
+
+By wearing a [[grace of the elves]], the rare drop table can be accessed through training [[Skills#Skill types|gathering skills]] and capturing [[Seren spirit]]s. Luck enhancers are taken into account when the Seren spirit is looted rather than when it spawns.
+{{ToC|limit=1|align=none}}
+
+==Mechanics==
+The rare drop table is actually a set of three different tables, referred to as the gem table, the rare table, and the super rare table in this article. Whenever an item is to be obtained, be it from a killed monster or a Seren spirit, those sources have a list of possible items that is specific to each source. These items are each assigned a different chance to appear, called a [[Drops#Drop rate|drop rate]]. Some monsters have on their list of drops an entry that, instead of picking from its usual drops, will instead lead into the [[#Gem table|gem table]]. This will replace their usual drop.
+
+From the gem table the player may get an uncut [[Gems|gem]], a [[half of a key]], and other select items, or they may roll onto the rare table. The rare table has more valuable items, and a small chance to roll onto a third table, the super rare table. A separate roll, along with the roll on the super rare table, for the player's attempt at a [[Hazelmere's signet ring]] has an unknown chance.
+
+Many monsters give direct access to the [[#Rare table|rare table]], without needing to roll through the gem table first. Some monsters access both the gem table as a primary drop and the rare table as a tertiary drop, making it technically possible to get two rare drop table rolls in a single kill. Seren spirits also draw from the rare table directly.
+
+===Luck enhancers===
+[[Luck enhancers]] can affect chances to access the rare drop table, as well as improve loot obtained from the rare drop table.
+
+{| class="wikitable align-center-1" style="max-width: 50em"
+|-
+! Tier
+! Effect
+|-
+| 1
+| Increased chance to access the rare drop table
+|-
+| 2
+| Increased chance to access the rare drop table and receive improved loot from it
+|-
+| 3
+| Further increased chance to access the rare drop table and receive improved loot from it
+|-
+| 4
+| Still further increased chance to access the rare drop table and receive improved loot from it, and the ability to receive the [[Vecna skull]] and [[Hazelmere's signet ring]]
+|}
+
+==Gem table==
+{{DropLogProject|jagex=yes}}
+This is the first level of the tables, containing the least valuable rewards.
+{{DropsTableHead|version=Gem table|leagueRegion=Global}}
+{{DropsLine|name=Coins|members=yes|quantity=250-499|rarity=63/128}}
+{{DropsLine|name=Coins|quantity=50|rarity=70/128|namenotes={{F2POnly}}}}
+{{DropsLine|name=Uncut sapphire|quantity=1|rarity=31/128|altrarity=32/128|raritynotes={{DropNote|32/128 in free-to-play, replacing dragonstone.}}}}
+{{DropsLine|name=Uncut emerald|quantity=1|rarity=16/128}}
+{{DropsLine|name=Uncut ruby|quantity=1|rarity=8/128}}
+{{DropsLine|name=Uncut diamond|quantity=1|rarity=2/128}}
+{{DropsLine|name=Rune javelin|members=yes|quantity=5|rarity=4/128}}
+{{DropsLine|name=Uncut dragonstone|members=yes|quantity=1|rarity=1/128}}
+{{DropsLine|name=Tooth half of a key|members=yes|quantity=1|rarity=1/128}}
+{{DropsLine|name=Loop half of a key|members=yes|quantity=1|rarity=1/128}}
+{{DropsLine|name=Rare drop table#Rare table|members=yes|alt=Rare table|namenotes=<ref group="d">Moves the drop up to the [[Rare drop table#Rare table|rare table]]</ref>|quantity=1|rarity=1/128|gemw=no}}
+{{DropsTableBottom}}
+
+==Rare table==
+{{DropLogProject|jagex=yes}}
+The rare table is the second level of the rare drop table, containing drops of intermediate value. Monsters of 80+ combat and 50+ Slayer can access this table directly. [[Strykewyrm]]s are an exception, as they can also roll the gem table.{{CiteTwitter|author=Mod Timbo|quote=It is true. All strykewyrms can roll on the Gem table, Ice Strykes can also roll directly on the RDT too.|url=https://twitter.com/JagexTimbo/status/963015149601853440|date=12 February 2018|archiveurl=https://reldo.runescape.wiki/i/109801|archivedate=22 January 2019}} With tier 4 luck active, the denominator changes from 64 to 52 as [[molten glass]], [[raw lobster]] and [[runite stone spirit]] are removed from drop table.{{CiteVideo|author=Mod Timbo|title=RuneScape's Game Jam - Day 2|url=https://www.youtube.com/watch?v=XrQ5VKBZGF4|timestamp=24:06|date=19 February 2017|site=YouTube|quote=If you wear the elite ring, you can no longer roll lobsters, flax or molten glass in the rare drop table. [...]<br />
+[If I was to have tier 4 luck active, I'd only have a 1% chance of potentially getting a more unique drop at Telos?]<br />
+Yes, that's right. So it's 1% on the best bosses, that'll scale to like 2-3% on like, Graardor.|archiveurl=|archivedate=|name=no-t4}}
+{{DropsTableHead|version=Rare table|leagueRegion=Global}}
+{{DropsLine|name=Uncut dragonstone|members=yes|quantity=1|rarity=8/64|altraritydash=-|altrarity=8/52}}
+{{DropsLine|name=Loop half of a key|members=yes|quantity=1|rarity=6/64|altraritydash=-|altrarity=6/52}}
+{{DropsLine|name=Tooth half of a key|members=yes|quantity=1|rarity=6/64|altraritydash=-|altrarity=6/52}}
+{{DropsLine|name=Huge plated rune salvage|members=yes|quantity=1 (noted)|rarity=5/64|altraritydash=-|altrarity=5/52}}
+{{DropsLine|name=Magic logs|members=yes|quantity=65-85 (noted)|rarity=4/64|altraritydash=-|altrarity=4/52}}
+{{DropsLine|name=Rune arrowheads|members=yes|quantity=110-140|rarity=4/64|altraritydash=-|altrarity=4/52}}
+{{DropsLine|name=Soft clay|members=yes|quantity=35-45 (noted)|rarity=4/64|altraritydash=-|altrarity=4/52}}
+{{DropsLine|name=Small bladed orikalkum salvage|members=yes|quantity=1 (noted)|rarity=2/64|altraritydash=-|altrarity=2/52}}
+{{DropsLine|name=Catalytic anima stone|members=yes|quantity=35-45|rarity=2/64|altraritydash=-|altrarity=2/52}}
+{{DropsLine|name=Teak plank|members=yes|quantity=45-55 (noted)|rarity=2/64|altraritydash=-|altrarity=2/52}}
+{{DropsLine|name=Dragon bones|members=yes|quantity=35-45 (noted)|rarity=2/64|altraritydash=-|altrarity=2/52}}
+{{DropsLine|name=Dragon helm|members=yes|quantity=1|rarity=2/64|altraritydash=-|altrarity=2/52}}
+{{DropsLine|name=Dragon longsword|members=yes|quantity=1|rarity=1/128|altraritydash=-|altrarity=1/104}}
+{{DropsLine|name=Off-hand dragon longsword|members=yes|quantity=1|rarity=1/128|altraritydash=-|altrarity=1/104}}
+{{DropsLine|name=Molten glass|members=yes|quantity=45-55 (noted)|rarity=4/64|altrarity=0|raritynotes={{DropNote|Removed from the drop table with tier 2 luck.}}}}
+{{DropsLine|name=Runite stone spirit|members=yes|quantity=25-35|rarity=4/64|altrarity=4/60|altrarity2=0|raritynotes={{DropNote|Removed from the drop table with tier 3 luck.}}}}
+{{DropsLine|name=Raw lobster|members=yes|quantity=135-165 (noted)|rarity=4/64|altraritydash=-|altrarity=4/56|altrarity2=0|raritynotes={{DropNote|Removed from the drop table with tier 4 luck.}}}}
+{{DropsLine|name=Rare drop table#Super rare table|alt=Super rare table|namenotes=<ref group="d">Moves the drop up to the [[Rare drop table#Super rare table|Super rare table]]</ref>|quantity=1|rarity=4/64|altraritydash=-|altrarity=4/52|gemw=no|members=yes}}
+{{DropsTableBottom}}
+
+==Super rare table==
+{{DropLogProject|jagex=yes}}
+The super rare table can only be accessed via the rare table (excluding [[Queen Black Dragon]]'s mechanic of rolling directly on the super rare table), and contains the most valuable drops. 
+
+While rolling on the super rare table, there is approximately a 1/640 chance{{fact}} to hit a subtable that contains [[Hazelmere's signet ring]] and other gnomish items. When hitting this table, with tier 4 luck active, the player has a 10% chance of receiving the Hazelmere's signet ring, and a 90% chance of receiving a [[Blurberry Special]]. Without tier 4 luck active, the player receives a [[Cheese+tom batta]].{{CiteReddit|url=https://www.reddit.com/r/runescape/comments/18aokzm/comment/kbzdae0/?context=8&depth=9|title=Rare Drop Table official rates|quote=You're not dumb (and no-one is dumb for asking questions) - <del>the chance for HSR is on top of what you win from the Super Rare table rather than replacing it.</del> EDIT: Actually, I'm misremembering. If you succeed on rolling for a HSR, you'll only get the item from the roll (Cheese+Tom batta, Blurberry special or HSR) and not both the HSR roll item + Super Rare table drop.<br/>Whenever you roll the Super Rare table, there's a separate roll for your attempt at the HSR. If you succeed, it then checks to see what tier of luck you have access to - if you don't have tier 4 luck then you roll a Cheese+Tom Batta. Then there's another roll and if you're successful then you get a HSR and if you aren't, you get a Blurberry Special.|author=Mod Timbo|date=4 Dec 2023|accessdate=7 Dec 2023|archiveurl=https://archive.is/ZDlmR|archivedate=7 Dec 2023}} This makes Hazelmere's signet ring approximately a 1/6400 drop from the super rare table, with tier 4 luck active.
+
+{{DropsTableHead|version=Super rare table|leagueRegion=Global}}
+{{DropsLine|name=Hazelmere's signet ring|members=yes|quantity=1|rarity=1/6400|approx=yes|raritynotes={{DropNote|name=t4|Requires tier 4 [[luck]].}}|citations={{CiteReddit|url=https://www.reddit.com/r/runescape/comments/65vj4d/hazelmeres_ring_just_a_kill_away/dge0lmj/|title=Hazelmeres Ring just a kill away|quote=Hazelmere's Signet ring is a rare drop from the Super Rare section of the RDT and it requires you to have Tier 4 luck active in order to get it to drop. It is, essentially, a much (much) rarer Vecna Skull.|author=Mod Timbo|date=17 April 2017|accessdate=17 April 2017|archiveurl=https://reldo.runescape.wiki/i/99924|archivedate=17 April 2017|name=Source}}}}
+{{DropsLine|name=Blurberry Special|members=yes|quantity=1|rarity=9/6400|approx=yes|raritynotes={{DropNote|name=t4}}|citations={{CiteReddit|url=https://www.reddit.com/r/runescape/comments/6e78on/first_hsr_dropped_but_pm_was_off_for_the_person/di841g6/|title=JagexTimbo comments on First HSR dropped but PM was off for the person who got it|quote=I feel like I should clear up a few things, especially now that the first one has dropped.<br/>
+The person who got it looks like they were doing some AFK Slayer, they got it whilst killing Dark Beasts and they are a maxed player with a few 200m skills. I don't want to say anymore than that really, I've sent them a message telling them about the ring including what its special effect is.<br/>
+Regarding the droprate, I've been working with the Analytics team and improving the drop rate based on data gradually ever since the Luck Rework update. This is the first day of the week (because of our Bank Holiday) so I asked about last weeks data to change the droprate again but instead found out that someone got one. We may look to change it again in the future.<br/>
+Last week, we made a change that if you get a Blurberry special then you failed a 1/10 chance to get the ring. If you aren't wearing Luck of the Dwarves and try to roll HSR then you get a Cheese and Tomato Batta. Since the change (6 days worth of data) there have been 18 Blurberry Specials dropped as a result of failed HSR rolls.
+E: Clarifying that I've been making the droprate more common, not less common.
+|author=Mod Timbo|date=30 May 2017|accessdate=30 May 2017|archiveurl=https://reldo.runescape.wiki/i/104327|archivedate=30 May 2017|name=timbo}}}}
+{{DropsLine|name=Cheese+tom batta|members=yes|quantity=1|rarity=1/640|approx=yes|raritynotes={{DropNote|Without tier 4 [[luck]], replacing Hazelmere's signet ring and blurberry special.}}|citations={{NamedRef|timbo}}}}
+{{DropsLine|name=Dragon helm|members=yes|quantity=1|rarity=39/640}}
+{{DropsLine|name=Shield left half|members=yes|quantity=1|rarity=20/640}}
+{{DropsLine|name=Dragon spear|members=yes|quantity=1|rarity=35/640}}
+{{DropsLine|name=Dragon longsword|members=yes|quantity=1|rarity=39/1280}}
+{{DropsLine|name=Off-hand dragon longsword|members=yes|quantity=1|rarity=39/1280}}
+{{DropsLine|name=Huge plated rune salvage|members=yes|quantity=18-22 (noted)|rarity=15/640}}
+{{DropsLine|name=Yew logs|members=yes|quantity=675-825 (noted)|rarity=20/640}}
+{{DropsLine|name=Super restore (4)|members=yes|quantity=45-55 (noted)|rarity=30/640}}
+{{DropsLine|name=Prayer potion (4)|members=yes|quantity=45-55 (noted)|rarity=30/640}}
+{{DropsLine|name=Raw rocktail|members=yes|quantity=180-220 (noted)|rarity=25/640}}
+{{DropsLine|name=Mahogany plank|members=yes|quantity=270-330 (noted)|rarity=15/640}}
+{{DropsLine|name=Magic seed|members=yes|quantity=3-5|rarity=10/640}}
+{{DropsLine|name=Water talisman|members=yes|quantity=68-82 (noted)|rarity=8/640}}
+{{DropsLine|name=Battlestaff|members=yes|quantity=180-220 (noted)|rarity=8/640}}
+{{DropsLine|name=Hardened dragon bones|members=yes|quantity=45-55 (noted)|rarity=10/640}}
+{{DropsLine|name=Onyx bolt tips|members=yes|quantity=135-165|rarity=8/640}}
+{{DropsLine|name=Ciku seed|members=yes|quantity=1|rarity=8/640}}
+{{DropsLine|name=Golden dragonfruit seed|members=yes|quantity=14-16|rarity=15/640}}
+{{DropsLine|name=Uncut diamond|members=yes|quantity=45-55 (noted)|rarity=25/640}}
+{{DropsLine|name=Uncut dragonstone|members=yes|quantity=45-55 (noted)|rarity=10/640}}
+{{DropsLine|name=Soul rune|members=yes|quantity=450-550|rarity=8/640}}
+{{DropsLine|name=Light animica stone spirit|members=yes|quantity=270-330|rarity=20/640}}
+{{DropsLine|name=Dark animica stone spirit|members=yes|quantity=270-330|rarity=20/640}}
+{{DropsLine|name=Primal stone spirit|members=yes|quantity=90-140|rarity=20/640}}
+{{DropsLine|name=Crystal key|members=yes|quantity=9-11 (noted)|rarity=60/640}}
+{{DropsLine|name=White berries|members=yes|quantity=65-85 (noted)|rarity=15/640}}
+{{DropsLine|name=Ectoplasm|members=yes|quantity=270-330|rarity=20/640}}
+{{DropsLine|name=Medium spiky orikalkum salvage|members=yes|quantity=3-5 (noted)|rarity=20/640}}
+{{DropsLine|name=Large blunt necronium salvage|members=yes|quantity=2 (noted)|rarity=15/640}}
+{{DropsLine|name=Wine of Saradomin|members=yes|quantity=14-16 (noted)|rarity=8/640}}
+{{DropsLine|name=Starbloom flower seed|members=yes|quantity=5-8|rarity=25/640}}
+{{DropsLine|name=Distraction & Diversion reset token (daily)|members=yes|quantity=1|rarity=10/640|gemw=no}}
+{{DropsLine|name=Distraction & Diversion reset token (weekly)|members=yes|quantity=1|rarity=10/640|gemw=no}}
+{{DropsLine|name=Distraction & Diversion reset token (monthly)|members=yes|quantity=1|rarity=10/640|gemw=no}}
+{{DropsLine|name=Vecna skull|members=yes|quantity=1|rarity=8/640|raritynotes={{DropNote|Requires tier 4 [[luck]]. Without it, coins are dropped instead.}}}}
+{{DropsLine|name=Coins|members=yes|quantity=7500-12500|rarity=8/640|raritynotes={{DropNote|Without tier 4 [[luck]], replacing Vecna skull.}}}}
+{{DropsTableBottom}}
+
+==Free-to-play rare table==
+{{DropLogProject|jagex=yes}}
+On [[free-to-play]] worlds, monsters with access to the rare drop table will not advance past the [[#Gem table|gem table]]. However, the [[#Rare table|rare]] table can still be accessed by killing the [[King Black Dragon]], which has a unique interaction in which it bypasses the gem table and directly accesses the rare table.
+
+{{DropsTableHead|version=Free-to-play rare table|leagueRegion=Global}}
+{{DropsLine|namenotes={{F2POnly}}|name=Raw swordfish|quantity=30-50 (noted)|rarity=20/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Uncut diamond|quantity=1|rarity=16/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Huge plated rune salvage|quantity=1|rarity=10/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Yew logs|quantity=68-82 (noted)|rarity=8/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Rune arrowheads|quantity=113-137|rarity=8/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Raw lobster|quantity=135-165 (noted)|rarity=8/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Green dragon leather|quantity=30-40 (noted)|rarity=8/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Flax|quantity=450-550 (noted)|rarity=8/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Uncut emerald|quantity=20-30 (noted)|rarity=8/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Chocolate dust|quantity=20-40 (noted)|rarity=8/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Runite stone spirit|quantity=3|rarity=8/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Uncut ruby|quantity=20-10 (noted)|rarity=4/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Oak logs|quantity=78-88 (noted)|rarity=4/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Gold stone spirit|quantity=45-55|rarity=4/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Big bones|quantity=68-82 (noted)|rarity=4/128}}
+{{DropsLine|namenotes={{F2POnly}}|name=Blue dragon leather|quantity=20-30 (noted)|rarity=2/128}}
+{{DropsTableBottom}}
+
+==Monsters that access the rare drop table==
+The following is a list of monsters that can roll on the rare drop table. Check a monster's page to see drop rate specifics.
+
+{{Alphabetical header}}
+<div style="columns: 18em">
+{{#dpl:
+|namespace = 
+|uses = Template:Rare drop table
+|mode = category
+|ordermethod = titlewithoutnamespace
+|order = ascending
+}}
+</div>
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Patch Notes: Aura Overhaul|date=13 April 2026}}
+** The [[aura refresh]] drop on the super rare drop table has been replaced by [[starbloom flower seed]]s.
+
+* {{UL|type=patch|update=Mining & Smithing 110 Launching Today! - This Week In RuneScape|date=12 August 2024}}
+** The [[earth talisman]]s drop on the super rare drop table has been replaced by [[primal stone spirit]]s.
+
+* {{UL|type=patch|update=Master Cape Customisation & December Community Hitlist - This Week In RuneScape|date=4 December 2023}}
+** Rebalanced and updated the rare and super-rare loot tables to remove some of the less valuable items (such as runite stone spirits, molten glass and raw lobsters) and increase variance of items dropping in multiples.
+
+* {{UL|type=patch|update=Wilderness Ninja Strike! - This Week In RuneScape|date=13 March 2023}}
+** Brawling Gloves are no longer obtainable outside of the Wilderness.
+
+* {{UL|type=update|update=Garden of Kharid & DXP: LIVE Friday! - This Week In RuneScape|date=7 November 2022}}
+** Herb drops replaced with their seeds instead.
+
+* {{UL|type=patch|update=Patch Notes (4 May 2020)|date=4 May 2020}}
+** Adamantite and gold stone spirits have been replaced by necrite and phasmatite stone spirits for the common Rare Drop Table.
+** Adamantite, coal, and runite stone spirits have been replaced by phasmatite, necrite, drakolith, and orichalcite stone spirits for the Super Rare Drop Table.
+
+* {{UL|type=update|update=New Luck Items & Luck Rework|date=27 March 2017}}
+** Luck is a hidden stat that affects your chance of benefiting from: 
+*** Accessing the rare drop table (now granting an additional drop, not replacing the usual drop).{{CiteReddit|url=https://www.reddit.com/r/runescape/comments/61wz3p/whats_with_the_new_rdt_nerf/dfilic6/|title=Whats with the new rdt nerf?|author=Mod Timbo|date=28 March 2017|accessdate=28 March 2017|quote=RDT is now a bonus drop instead of replacing one of your regular drops. As a result, the chance to roll RDT was reduced because it now drops on top of anything else you get.
+
+The better the tier of luck you have access, the better the loot you get from RDT (and you have a better chance to roll RDT with the right tier of luck for the monster too).
+
+There has been no nerfs to the actual loot that comes from RDT, you're just seeing it less frequently. That being said, now that the loot is rarer, I'm going to be reworking the RDT to be worth more going forward.|archiveurl=https://reldo.runescape.wiki/i/105995|archivedate=3 June 2021}}
+
+* {{UL|type=patch|update=Patch Notes (11 August 2014)|date=11 August 2014}}
+** The chance for monsters to roll on the super rare section of the rare drop table has been reduced. This impacts low level monsters the most, high level monsters will see little difference.
+
+* {{UL|type=update|update=Ring of Wealth, Shanties, Trolls and Dungeoneering|date=15 March 2011}}
+** Rare drop table rework.
+}}
+
+==Trivia==
+* In the initial implementation of the rare drop table it was possible to receive [[nothing]].
+
+==References==
+{{reflist}}
+
+[[Category:Drop tables]]
+[[Category:Luck]]

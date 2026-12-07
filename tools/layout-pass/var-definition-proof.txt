@@ -1,0 +1,71 @@
+TARGET 0x1403f2dd0
+CALL 0x1401867f3
+1401867e3  mov      edx, ecx
+1401867e5  mov      qword ptr [rcx + 0x10], r8
+1401867e9  mov      r11, r9
+1401867ec  inc      qword ptr [r9 + 0x18]
+1401867f0  mov      rcx, r9
+1401867f3  call     0x1403f2dd0
+1401867f8  cmp      dword ptr [rip + 0x98485a], 0x3020100
+140186802  mov      qword ptr [r10 + 0x18], rax
+140186806  mov      rcx, qword ptr [r11 + 0x18]
+14018680a  lea      rax, [rcx + 4]
+14018680e  mov      qword ptr [r11 + 0x18], rax
+140186812  mov      rax, qword ptr [r11 + 0x10]
+140186816  mov      edx, dword ptr [rcx + rax]
+140186819  jne      0x140186839
+14018681b  mov      ecx, edx
+14018681d  mov      eax, edx
+14018681f  shl      eax, 8
+CALL 0x14018992a
+14018991a  pop      rax
+14018991b  mov      qword ptr [rbx], rax
+14018991e  call     0x1400acc00
+140189923  inc      qword ptr [rsi + 0x18]
+140189927  mov      rcx, rsi
+14018992a  call     0x1403f2dd0
+14018992f  mov      qword ptr [rbx + 0x50], rax
+140189933  mov      rcx, qword ptr [rsi + 0x18]
+140189937  mov      r8, qword ptr [rsi + 0x10]
+14018993b  movzx    edx, byte ptr [r8 + rcx]
+140189940  cmp      edx, 0x80
+140189946  jae      0x140189952
+140189948  lea      rax, [rcx + 1]
+14018994c  mov      qword ptr [rsi + 0x18], rax
+140189950  jmp      0x140189977
+CALL 0x14018af47
+14018af37  popfq    
+14018af38  add      byte ptr [rax - 0x75], cl
+14018af3b  retf     
+14018af3c  mov      qword ptr [rsi], rax
+14018af3f  mov      byte ptr [rsi + 0x68], 4
+14018af43  inc      qword ptr [rbx + 0x18]
+14018af47  call     0x1403f2dd0
+14018af4c  lea      rdx, [rsi + 0x50]
+14018af50  mov      r8, rbx
+14018af53  mov      rcx, rax
+14018af56  mov      r9, qword ptr [rax]
+14018af59  call     qword ptr [r9 + 0x10]
+14018af5d  mov      rcx, rbx
+14018af60  call     0x140186710
+14018af65  mov      rbx, qword ptr [rsp + 0x30]
+14018af6a  mov      qword ptr [rsi + 0x70], rax
+14018af6e  mov      rax, rdi
+14018af71  mov      qword ptr [rdi], rsi
+TARGET 0x1403f2d10
+CALL 0x140120c20
+140120c10  and      al, 0x60
+140120c13  movzx    edi, al
+140120c16  call     0x1400a9d10
+140120c1b  mov      ecx, edi
+140120c1d  movzx    ebx, ax
+140120c20  call     0x1403f2d10
+140120c25  mov      byte ptr [rbp + 0x160], 4
+140120c2c  lea      r8, [rsp + 0x60]
+140120c31  lea      rdx, [rbp + 0x148]
+140120c38  mov      rcx, qword ptr [rax]
+140120c3b  mov      rdi, qword ptr [rcx + 0x10]
+140120c3f  mov      rcx, rax
+140120c42  call     rdi
+140120c44  lea      r8, [rbp + 0x148]
+140120c4b  mov      edx, ebx

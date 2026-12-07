@@ -1,0 +1,110 @@
+{{variant|augmented}}
+{{Infobox Item
+|version1 = new
+|version2 = used
+|version3 = broken
+|name1 = Staff of limitless air
+|name2 = Staff of limitless air
+|name3 = Staff of limitless air (broken)
+|image1 = [[File:Staff of limitless air.png]]
+|image2 = [[File:Staff of limitless air (used).png]]
+|image3 = [[File:Staff of limitless air (broken).png]]
+|release = [[26 February]] [[2018]]
+|update = Clue Scroll Overhaul - Lightning Weapons
+|members = Yes
+|quest = No
+|tradeable = No
+|stacksinbank = No
+|gimstorage = Yes
+|stacksinbank1 = 
+|equipable = Yes
+|equipable3 = No
+|stackable = No
+|actions = Wear, Check charges
+|actions3 = None
+|actions_equipped = Check charges
+|actions_equipped3 = None
+|value = 1000000
+|destroy = Drop
+|kept = reclaimable
+|disassembly = Yes
+|examine = It's a very magical stick.
+|weight = 2.267
+|id1 = 41824
+|id2 = 41831
+|id3 = 41837
+|calcvalue = {GETotal¦Elemental impetus¦Mystic air staff¦Air talisman}
+}}
+[[File:Staff of limitless air detail.png|left|100px]]
+The '''staff of limitless air''' is a tier 82 two-handed magic weapon that provides infinite [[air rune]]s. It is created by combining an [[elemental impetus]], a [[mystic air staff]], and an [[air talisman]]. Doing so requires 75 [[crafting]], but can be [[Assist System|assisted]]. This process is irreversible. The staff of limitless air can be [[augmentation|augmented]] with an [[augmentor]]. It requires level 82 [[Magic]] to wield.
+
+The staff degrades for [[Equipment degradation|60,000 charges of combat]] to a broken state. It can be repaired by a [[repair NPC]] for {{NoCoins|1500000}}, or for less on an [[armour stand]].
+
+{{clear|left}}
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = {{sc|magic|82}}
+|class = magic
+|slot = 2h
+|tier = 82
+|degrades = 60000
+|repair_cost = 1500000
+|damage = 0.0
+|accuracy = 2023
+|style = spell
+|attack_range = 8
+|speed = 6
+|image = Staff of limitless air equipped.png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|skill1 = Crafting
+|skill1lvl = 75
+|skill1boostable = yes
+|skill1exp = 800
+|mat1 = Elemental impetus
+|mat2 = Mystic air staff
+|mat3 = Air talisman
+|output1 = Staff of limitless air
+|output1cost = no
+}}
+
+==Products==
+{{Uses material list|Staff of limitless air}}
+
+==Repair cost==
+{{Repair cost|1500000}}
+
+==Usage cost==
+{{Usage Cost Combat Charge
+|charges = 60000
+|method1desc = [[Repair NPC]], [[armour stand]], [[whetstone (device)|whetstone]]
+|method1item1 = Coins
+|method1qty1 = 1500000
+|method1smithing = true
+}}
+
+==Disassembly==
+{{Disassembly
+|category = staff
+|level = 82
+|special = Fortunate components[1]
+|alwaysgivesaspecialmaterial = yes
+|calcvalue = {GETotal¦Elemental impetus¦Mystic air staff¦Air talisman}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Patch Notes (26 March 2018)|date=26 March 2018}}
+** Corrected an issue with the un-augmented limitless staff tooltips not showing correct item charge.
+
+* {{UL|type=update|update=Clue Scroll Overhaul - Lightning Weapons|date=26 February 2018}}
+** Added to game.
+}}
+
+{{Treasure trails rewards}}
+{{staff}}
+[[Category:Augmentable items]]

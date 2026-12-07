@@ -1,0 +1,30 @@
+140154770  add      eax, 0x5001547
+140154775  adc      eax, 0xcccccc00
+14015477b  int3     
+14015477c  int3     
+14015477d  int3     
+14015477e  int3     
+14015477f  int3     
+140154780  mov      r11, rsp
+140154783  mov      qword ptr [r11 + 0x10], rdx
+140154787  push     rbp
+140154788  push     r15
+14015478a  lea      rbp, [r11 - 0x5f]
+14015478e  sub      rsp, 0xd8
+140154795  mov      rax, qword ptr [rip + 0xd3ea2c]
+14015479c  mov      r8, rdx
+14015479f  mov      r15, rcx
+1401547a2  mov      qword ptr [rbp - 0x31], rax
+1401547a6  cmp      rax, qword ptr [rcx + 0xa0]
+1401547ad  jb       0x140154ead
+1401547b3  mov      qword ptr [r11 - 0x38], r13
+1401547b7  movabs   rdx, 0x6666666666666667
+1401547c1  mov      qword ptr [r11 - 0x40], r14
+1401547c5  xor      r13d, r13d
+1401547c8  mov      qword ptr [r11 - 0x18], rbx
+1401547cc  lea      r14, [rcx + 0xa8]
+1401547d3  mov      rax, qword ptr [r14]
+1401547d6  mov      qword ptr [r11 - 0x20], rsi
+1401547da  mov      qword ptr [r11 - 0x28], rdi
+1401547de  mov      qword ptr [r11 - 0x30], r12
+1401547e2  cmp      rax, qword ptr [r14 + 8]

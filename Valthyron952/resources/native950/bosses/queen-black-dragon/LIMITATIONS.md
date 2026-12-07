@@ -1,0 +1,23 @@
+# QBD source reference and limits (implementation checkpoint)
+
+Fresh RS3 wiki API snapshot: `temp/bosses/qbd-current-wiki.json`, retrieved 2026-09-26. Queen Black Dragon revision37182339, Strategies37107887, Summoning portal37182350, Giant worm37141197, Tortured soul37144523. Raw cache hashes are in pins.properties; presentation bindings follow the paired 950 cache and 910 encounter ownership recorded in the dossier. The current wiki overrides older book previews and 910 values.
+
+The module implements four25,000LP phase pools, surviving each depleted pool until its artefact is activated; the final activation awards manual completion while the Queen remains alive and goes to sleep. Native scene copies include the arena and coffer chamber. Current skill gate, practice mode, rejoin, native artefacts, permanent reward custody, current combat forms, fire walls, clouds, soul siphon, worm spawns, extreme breath and royal crossbow brandishing are covered by the implementation and its acceptance program.
+
+Explicit approximations requiring observed-current-game evidence:
+- Wake12ticks, inter-phase20ticks, uniform10-way attack-choice dispatch, soul reteleport40ticks/cloud lifetime40ticks, cloud travel1tile/tick and half-speed soul walking. These values are not published precisely by the wiki.
+- Wall warning2ticks,7ticks between walls; precise moving two-row collision derived from the legacy encounter. Gaps use the current wiki's1436/1440/1446 columns.
+- Ordinary breath range0..2480 with full-protection cap450 and regular-antifire cap1240. The wiki only specifies over1500 without protection and low400s with full protection. Shield-only wall protection currently follows the super-antifire tier; the wiki does not give an exact separate value.
+- Extreme breath delay4ticks,3hits and centre columns1437..1445 above the water platform. Exact centre boundary and warning duration are unpublished. Brandishing currently completes immediately during that hot-fire window; facing direction and the forge animation are not yet proven.
+- Souls warn at0/4/8/12ticks, finish time-stop charging at17ticks, and freeze actions for17ticks (10seconds rounded to game ticks). Queen hit delivery is deferred; full client visual freeze and every unrelated engine timer are not globally frozen. Add movement/actions are held, but already-launched add missiles and some pre-existing effects need further pause/resume coverage.
+- Worm landing5ticks after its visual;11worms at10tick spacing, then2000LP artefact leakage every4ticks. Platform damage starts after8ticks and repeats every4ticks. Platform collision polygons are the paired legacy layout.
+- Soul melee animation is intentionally absent because its exact attack sequence role is unknown. The current-cache retail boss health bar (struct4912) now shows the combined remaining four phase pools and closes on final artefact completion. The historical overlay1285 mapping is invalid in cache2721: it contains only a type6 component0 with no hooks; the old artefact/veil components are absent. A scan of104,227 current widgets found no matching old varc/script hooks. See `protocol-analysis/boss-pass-classic-2026-09-29.md` and `temp/boss-pass-classic/qbd-overlay-search.log`. Boss music, shield charge generation, Song from the Depths damage reduction, achievement-condition counters and quest ownership remain integration work.
+- Coffer supports partial backpack claims, bank deposit with cache-certified unnoting, and logout banking after the coffer is opened. Overflow remains in durable custody. Per-item discard is not implemented.
+
+All unsupported or approximate behavior is implementation debt; this file does not claim the full boss port is complete.
+
+## Final lifecycle verification, 26 September 2026
+
+`Native950KingQueenLifecycleAcceptance` adds 45 native Queen checks within a 62-check combined fixture. Unsafe real death, correct outside grave, Death office and encrypted rejoin pass. Normal completion replay and completed rejoin preserve exact coffer custody. Encrypted practice entry, actual safe death, retained inventory, rejoin and all four practice phase completions produce no new loot or kill count. Practice uses the existing native respawn hub policy. The full original QBD mechanics acceptance also passes45 checks.
+
+The audit fixed rejected plane0 support-object ownership while keeping combat on plane1; supplied the pinned sleeping15509 passive footprint profile; and preserved actual phase HP across form-profile changes. The passive row's10LP is an inert presentation placeholder and is not an authored combat pool. Evidence and exact scope: `temp/bosses/out/combat-king-queen-lifecycle/CHECKPOINT.md`. Existing approximation and visual QA limitations remain.

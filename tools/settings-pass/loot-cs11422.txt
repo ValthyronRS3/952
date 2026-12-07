@@ -1,0 +1,21 @@
+035e iload        1
+0511 push         (0, -1)
+0647 branch_eq    1
+0713 branch       1
+0495 return       0
+035e iload        1
+05a2              0
+0511 push         (0, 1)
+0647 branch_eq    1
+0713 branch       9
+0511 push         (0, 8103)
+035e iload        0
+03c6              0
+0511 push         (0, 8104)
+035e iload        1
+03c6              0
+0511 push         (0, 8105)
+035e iload        2
+03c6              0
+0495 return       0
+FOOTER 00000014000300000000000300000000000001

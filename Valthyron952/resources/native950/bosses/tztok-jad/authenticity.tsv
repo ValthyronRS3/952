@@ -1,0 +1,11 @@
+# BOSSAUTH telos (4 Oct 2026): every Fight Cave / TzTok-Jad rule changed or flagged in the authenticity pass (grades as in bosses/telos/authenticity.tsv).
+# Proof: Native950BTztokJadAuthenticityAcceptance (scenario names); Native950BossWavesAcceptance stays green. Not read by code.
+item	value	grade	page	section	revid	quote	note
+Wave 1 line	TzHaar-Mej-Jal: "You're on your own now, JalYt. Prepare to fight for your life!"	AUTHENTIC	Transcript:TzHaar-Mej-Jal	Fight Cave	36342816	"Start of wave 1: ... You're on your own now, JalYt. Prepare to fight for your life!"	chathead dialogue; was missing
+Wave 63 line	TzHaar-Mej-Jal: "Look out, here comes TzTok-Jad!"	AUTHENTIC	Transcript:TzHaar-Mej-Jal	Fight Cave	36342816	"Start of wave 63: ... Look out, here comes TzTok-Jad!"	chathead dialogue; was a plain game message
+Victory line	TzHaar-Mej-Jal: "You even defeated TzTok-Jad, I am most impressed! Please accept this gift as a reward."	AUTHENTIC	Transcript:TzHaar-Mej-Jal	Fight Cave	36342816	"After defeating TzTok-Jad: ... You even defeated TzTok-Jad, I am most impressed! Please accept this gift as a reward."	opens 2 ticks after the player stands outside; was a plain game message
+Death / exit with Tokkul	TzHaar-Mej-Jal: "Well done in the cave, here take Tokkul as reward."	AUTHENTIC	Transcript:TzHaar-Mej-Jal	Fight Cave	36342816	"After dying in the Fight Cave: ... Well done in the cave, here take Tokkul as reward."	also used for leaving by the exit with Tokkul (INFERRED); was missing
+Nothing earned	TzHaar-Mej-Jal: "Well I suppose you tried... better luck next time."	AUTHENTIC	Transcript:TzHaar-Mej-Jal	Fight Cave	36342816	"After exiting or dying in the Fight Cave without earning TokKul: ... Well I suppose you tried... better luck next time."	only when the Tokkul is 0
+Jad attack timings	melee +1, ranged +4 (boulder spot +3), magic projectile +2 / hit +3	APPROXIMATED	TzTok-Jad	Strategy	37156394	"all of which can be blocked completely by switching to the correct protection prayers before the attack connects"	tick timings unpublished (910); 16195/16202 carry no frame sounds to re-time against
+Tzhaar egg (TzRek-Jad)	not rolled	LIMIT	TzTok-Jad; Boss pets	Secondary drops; TzRek-Jad row	37156394	"rarity=" (blank); Bucket dropsline Rarity "Unknown"	the rate and threshold are unpublished
+Music	none	AUTHENTIC	TzHaar Fight Cave	infobox	37161430	"music = N/A"	

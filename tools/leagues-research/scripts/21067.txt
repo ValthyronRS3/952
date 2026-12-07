@@ -1,0 +1,62 @@
+// script 21067 args int=0 str=0
+0000 push                         92340340
+0001 op947_5                      0
+0002 op947_33a                    0
+0003 push                         0
+0004 branch_eq                    1
+0005 branch                       39
+0006 getvarbit                    14948096 ; varbit 58391
+0007 gosub                        20931
+0008 push                         1
+0009 branch_eq                    1
+0010 branch                       34
+0011 push                         92340340
+0012 push                         0
+0013 push                         0
+0014 push                         0
+0015 push                         0
+0016 push                         0
+0017 push                         32
+0018 push                         32
+0019 push                         0
+0020 push                         0
+0021 push                         23835
+0022 gosub                        2994
+0023 push                         92340340
+0024 push                         1
+0025 push                         40
+0026 push                         0
+0027 push                         0
+0028 push                         0
+0029 push                         40
+0030 push                         32
+0031 push                         1
+0032 push                         0
+0033 push                         2100
+0034 push                         "<col=EB2F2F>You must be a member to access this region.</col>"
+0035 gosub                        2995
+0036 push                         0
+0037 push                         36
+0038 push                         4
+0039 add                          0
+0040 push                         0
+0041 push                         0
+0042 push                         92340341
+0043 op947_7c5                    0
+0044 branch                       6
+0045 push                         0
+0046 push                         0
+0047 push                         0
+0048 push                         0
+0049 push                         92340341
+0050 op947_7c5                    0
+0051 getvar                       35724032 ; varp 139547
+0052 push                         1568800
+0053 push                         0
+0054 db_getfield                  0
+0055 sstore                       0
+0056 sload                        0
+0057 push                         92340341
+0058 op947_3c8                    0
+0059 return                       0
+SWITCHES []

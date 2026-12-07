@@ -1,0 +1,115 @@
+{{ability sequence|Dismember|Slaughter|Massacre}}
+{{Infobox Ability
+|name = Dismember
+|image = Dismember.png
+|release = [[20 November]] [[2012]]
+|update = Evolution of Combat: Now Live!
+|skill = Melee
+|type = Enhanced
+|target = Single
+|adrenaline = 0
+|members = No
+|level = 50
+|damage = 240%
+|cooldown = 24
+|equipment = Any
+|description = Slice at the target causing them to '''Bleed'''.
+* 25%-35% [[File:Ability damage.png|16px]] Melee damage per hit every {{ticks|2||reverse}}.
+* 8 hits.
+* Damage over time.
+* Heals you for 4% of the damage dealt.
+* Can be recast within {{ticks|40||reverse}} of the previous cast.
+
+Second Cast: Stab the target, causing them to '''Bleed'''.<br>
+Third Cast: Swing at the target causing them to '''Bleed'''.
+|anim = Dismember.gif
+|animresize = 200
+|buff=Dismember (status);Dismember (status, buff)
+|id = 44244
+|sfx=Ability-Dismember.wav
+}}
+'''Dismember''' is an enhanced melee [[ability]]. It requires level 50 [[Attack]] to use. When activated, the player inflicts a bleed upon their opponent, doing 8 hits, dealing 25-31% [[ability damage]] per hit every {{Ticks|2}}. Each individual hit is rounded down. The player receives healing for 4% of the damage dealt.
+
+Dismember is a three-stage ability, with [[Slaughter]] recast unlocked at level 60 Attack and [[Massacre]] recast unlocked at level 75. The Slaughter and Massacre recasts apply a more powerful bleed at the cost of 25% adrenaline each. All three bleeds can be active at the same time, and they heal the player for 4%-12% of the damage they deal, depending on the bleed.
+
+The [[Lunging]] perk increases the damage of Dismember by 10% plus an additional 3% per rank. The [[Masterwork Spear of Annihilation]] special effect extends Dismember by 4 hits to a total of 12 hits. The [[Strength cape]]'s perk extends Dismember by 3 hits to a total of 11 hits. The [[Strength master cape]]'s perk heals an additional 3% life points for Dismember, Slaughter, and Massacre. All ability modifiers stack with each other; see [[#Dismember with modifiers|below]].
+
+{{Bleeds:_Unaffected_boosts}}
+
+==Dismember with modifiers==
+{{Incomplete|Updated for Combat Style Moderisation I think? Double check these numbers with the spear and cape effects}}
+{| class="wikitable align-center-1" style="text-align:right;"
+|-
+! rowspan="2" | Lunging<br/>Rank
+! rowspan="2" | Damage Increase
+! colspan="5" | Average Damage
+! colspan="3" | Effective Increase (as compared to standard 8 hits)
+|-
+! 1 Hit
+! 8 Hits
+! 12 Hits (Spear)
+! 11 Hits (Cape)
+! 15 Hits (Cape + Spear)
+! 12 Hits (Spear)
+! 11 Hits (Cape)
+! 15 Hits (Cape + Spear)
+|-
+| {{NA}} || +0% || 30% || {{#expr:30*8}}% || {{#expr:30*12}}% || {{#expr:30*11}}% || {{#expr:30*15}}% || +{{#expr:(30*12)-(30*8)}}% || +{{#expr:(30*11)-(30*8)}}% || +{{#expr:(30*15)-(30*8)}}%
+|-
+| 1 || +6% || {{#expr:30+(30*.06)}}% || {{#expr:(30+(30*.06))*8}}% || {{#expr:(30+(30*.06))*12}}% || {{#expr:(30+(30*.06))*11}}% || {{#expr:(30+(30*.06))*15}}% || +{{#expr:((30+(30*.06))*12)-((30+(30*.06))*8)}}% || +{{#expr:((30+(30*.06))*11)-((30+(30*.06))*8)}}% || +{{#expr:((30+(30*.06))*15)-((30+(30*.06))*8)}}%
+|-
+| 2 || +12% || {{#expr:30+(30*.12)}}% || {{#expr:(30+(30*.12))*8}}% || {{#expr:(30+(30*.12))*12}}% || {{#expr:(30+(30*.12))*11}}% || {{#expr:(30+(30*.12))*15}}% || +{{#expr:((30+(30*.12))*12)-((30+(30*.12))*8)}}% || +{{#expr:((30+(30*.12))*11)-((30+(30*.12))*8)}}% || +{{#expr:((30+(30*.12))*15)-((30+(30*.12))*8)}}%
+|-
+| 3 || +18% || {{#expr:30+(30*.18)}}% || {{#expr:(30+(30*.18))*8}}% || {{#expr:(30+(30*.18))*12}}% || {{#expr:(30+(30*.18))*11}}% || {{#expr:(30+(30*.18))*15}}% || +{{#expr:((30+(30*.18))*12)-((30+(30*.18))*8)}}% || +{{#expr:((30+(30*.18))*11)-((30+(30*.18))*8)}}% || +{{#expr:((30+(30*.18))*15)-((30+(30*.18))*8)}}%
+|-
+| 4 || +24% || {{#expr:30+(30*.24)}}% || {{#expr:(30+(30*.24))*8}}% || {{#expr:(30+(30*.24))*12}}% || {{#expr:(30+(30*.24))*11}}% || {{#expr:(30+(30*.24))*15}}% || +{{#expr:((30+(30*.24))*12)-((30+(30*.24))*8)}}% || +{{#expr:((30+(30*.24))*11)-((30+(30*.24))*8)}}% || +{{#expr:((30+(30*.24))*15)-((30+(30*.24))*8)}}%
+|}
+
+==Monsters that use Dismember==
+{{Ability-using monsters|cols=3}}
+
+==Gallery==
+<gallery>
+File:Dismember (two-handed sword).gif|[[Two-handed sword]]/[[Spear]] animation
+File:Dismember (halberd).gif|[[Halberd]]/[[Maul]] animation
+</gallery>
+
+==Transcript==
+{{Hastranscript}}
+
+==Graphical updates==
+{{GU|subject=icons
+|{{GUL|date=[[20 November]] [[2012]]|update=Evolution of Combat: Now Live!|img=Dismember (2012).png|name=Dismember}}
+|{{GUL|date=[[2 March]] [[2026]]|update=March's Month Ahead & Combat Style Modernisation|img=Dismember.png|name=Dismember}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Combat Style Refinements & March Marketplace Drop|date=9 March 2026}}
+** Dismember: Heals 10% of damage → Heals 4% of damage
+
+* {{UL|type=update|update=Patch Notes: Part 1 - Combat Style Modernisation|date=2 March 2026}}
+** Changed from Strength ability to Melee ability.
+** Changed from 14 Strength to 50 Attack to use.
+** Adrenaline gain: 8% → 0%
+** 5 hits → 8 hits
+** Average damage per hit: 28% → 30%
+*** Average total damage: 140% → 240%
+** Now heals for 10% of damage dealt.
+** Can be recast at higher levels to reapply bleed effects:
+*** [[Slaughter]] unlocks as a recast at Level 60 Attack.
+*** [[Massacre]] unlocks as a recast at Level 75 Attack.
+	
+* {{UL|type=update|update=Combat Update & Thok's Smashing Buffs- This Week In RuneScape|date=4 March 2024}}
+** Damage range: 20-37% → 25-31%
+** Removed skewed damage rolling, so Dismember no longer has a disproportionate chance to hit the minimum damage.
+
+* {{UL|type=patch|update=Weekly update 26th of November|date=26 November 2018}}
+** Bleeds no longer deal 1 damage on their first hit in PvP.
+
+* {{UL|type=update|update=Evolution of Combat: Now Live!|date=20 November 2012}}
+** Added to game.
+}}
+
+{{Melee Abilities}}
+[[pt:Desmembramento]]

@@ -1,0 +1,44 @@
+SCRIPT 14775 SWITCHES []
+0 01ca getvar       2358272
+1 0511 push         (0, 340016)
+2 0511 push         (0, 0)
+3 07a3              0
+4 0895 gosub        12585
+5 0592 istore       0
+6 035e iload        0
+7 0511 push         (0, 42991628)
+8 00e4              0
+9 035e iload        0
+10 0511 push         (0, 1)
+11 0647 branch_eq    1
+12 0713 branch       1
+13 0495 return       0
+14 0511 push         (0, 23796)
+15 0592 istore       1
+16 0511 push         (0, 23796)
+17 0592 istore       2
+18 01ca getvar       2358272
+19 0895 gosub        14512
+20 01ca getvar       2358528
+21 0412 branch_ne    1
+22 0713 branch       4
+23 0511 push         (0, 23798)
+24 0592 istore       1
+25 0511 push         (0, 23797)
+26 0592 istore       2
+27 035e iload        1
+28 0511 push         (0, 42991628)
+29 033b              0
+30 0511 push         (0, 44)
+31 0511 push         (0, 42991628)
+32 035e iload        2
+33 0511 push         (2, 'ii')
+34 0511 push         (0, 42991628)
+35 01e3              0
+36 0511 push         (0, 44)
+37 0511 push         (0, 42991628)
+38 035e iload        1
+39 0511 push         (2, 'ii')
+40 0511 push         (0, 42991628)
+41 039a              0
+42 0495 return       0

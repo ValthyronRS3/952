@@ -1,0 +1,194 @@
+{
+  "revision": 950,
+  "struct": 33650,
+  "params": {
+    "2793": 33,
+    "2794": "Reprisal",
+    "2806": 6,
+    "2807": 85,
+    "2795": "Use the targets power against them.",
+    "2802": 799,
+    "8120": 6451,
+    "4030": 12391,
+    "2809": 1,
+    "2796": 100,
+    "2799": 3,
+    "2798": 150,
+    "2880": 5,
+    "2819": 1,
+    "3740": 10,
+    "5542": 5,
+    "8109": 0,
+    "8114": 2,
+    "8115": 60,
+    "8112": 1,
+    "8170": 1,
+    "3394": 0,
+    "4650": "Unlocked by reading the Reprisal ability codex."
+  },
+  "constitution_enum6737_row33": 33650,
+  "scripts": {
+    "6570": [
+      {
+        "switch_instruction": 28,
+        "body": [
+          "035e iload        3",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       2",
+          "0389              0",
+          "0195 setvar       35546112",
+          "035e iload        4",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       16",
+          "035e iload        2",
+          "035e iload        1",
+          "0730              0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "0389              0",
+          "001d add          0",
+          "0195 setvar       35546368",
+          "0389              0",
+          "035e iload        0",
+          "0511 push         (0, 3740)",
+          "0540              0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "001d add          0",
+          "0195 setvar       34960384",
+          "0713 branch       1755"
+        ]
+      }
+    ],
+    "9379": [],
+    "4252": [],
+    "11073": [
+      {
+        "switch_instruction": 1,
+        "body": [
+          "01ca getvar       34960384",
+          "0495 return       0",
+          "0713 branch       1016"
+        ]
+      }
+    ],
+    "11077": [],
+    "10886": [],
+    "15411": [
+      {
+        "switch_instruction": 21,
+        "body": [
+          "0030 getvarbit    8352768",
+          "0495 return       0",
+          "0713 branch       331"
+        ]
+      }
+    ],
+    "6995": [],
+    "8426": [],
+    "6506": [
+      {
+        "switch_instruction": 10,
+        "body": [
+          "01ca getvar       35546112",
+          "01ca getvar       35546368",
+          "0495 return       0",
+          "0713 branch       339"
+        ]
+      }
+    ],
+    "6583": [
+      {
+        "switch_instruction": 5,
+        "body": [
+          "01ca getvar       35546368",
+          "035e iload        1",
+          "001d add          0",
+          "0195 setvar       35546368",
+          "01ca getvar       35546112",
+          "035e iload        1",
+          "001d add          0",
+          "0195 setvar       35546112",
+          "0713 branch       692"
+        ]
+      }
+    ]
+  },
+  "pins": {
+    "12.6570.0": "96b6a06122c617e8ff3244090b59383eed717b9054c96ad934106fc8d16944bd",
+    "12.9379.0": "0343ce8ebef13c8bb795d0afe92cf9cf106d30b588f0459b914336743da68797",
+    "12.4252.0": "6d402a6927460ab811115b4a221381a7c7e5e4fecb5eed46dac5439b8932d3a7",
+    "12.11073.0": "f86e0f32320fb5c35ba702f315d000a9ec65e27206be4d436005cea224a1f906",
+    "12.11077.0": "ac191d3c08dd9d3599f02d3153025b53207fa47852908fc6221d435af7657e7b",
+    "12.10886.0": "913dfd45f93fdc565c2a866bedf898797530ec7511a1c44c1846f30c0020558a",
+    "12.15411.0": "a6b529b89e60fe74fcaed76165b45bc18511b5983667fc3cfb846bd8babd7073",
+    "12.6995.0": "adca1fd2c144f29b32d861020ca8294a7c973002fc1c7b9f6598e3af0c476b5d",
+    "12.8426.0": "1b39cbfa51741284830694e05278b94bc7edf08fed8c638bdcaff4e36d07c5e1",
+    "12.6506.0": "329b492dd0b642f433e8fa725dd8d9aa9abaa10aa26ed06771f7e1222be0583f",
+    "12.6583.0": "2837f1e1e51f0d825f2bd00aa6eebc77db652a285a01b2c1894a2eadf5066dd3",
+    "22.1051.18": "83df033028a55f8a17c0072516dcbef24e74be24b83ad7bc4ae91cd5a7f96f41",
+    "17.26.81": "ea12e679d25074f61d1fba58844c74df30b7bfb3546c46347a89487848ede109",
+    "2.69.32628": "1211762d665b5e7c8fbbd6d635655bfdea28bebc45f45a77815ef977abbd7c20",
+    "2.69.32613": "7d1779678d8263fb6250e2cfc8a6455cdcdb5266f7fda2ddabc7b2de78ad3596",
+    "19.146.254": "fab28eb83e30a610ff21d5201747834e4f7f893aa3a535a4a2560bd6ca8b6a0b",
+    "8.799.0": "1216b42abaa4769a0ea38ee9c85df56cce5308e798ba07aed41a4b83bbadc50c",
+    "3.1430.66": "baa357c92c4d81405c5cc8645bcde3c8fc629e6c62be875d91b808485fea8a6c"
+  },
+  "unlock_varbit32628_raw": "010018d702181800",
+  "target_varbit32613_raw": "0100169f020f0f00",
+  "actionbar_use_component": {
+    "format": 11,
+    "type": 5,
+    "contentType": 0,
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 30,
+    "wMode": 0,
+    "hMode": 0,
+    "xMode": 1,
+    "yMode": 1,
+    "parent": 65,
+    "hidden": false,
+    "noClickThrough": false,
+    "graphic": 14520,
+    "texture": 0,
+    "tiling": false,
+    "alphaFlag": false,
+    "transparency": 0,
+    "outline": 0,
+    "shadow": 0,
+    "flipV": 0,
+    "flipH": 0,
+    "colour": 16777215,
+    "spriteClickMask": 0,
+    "gapBytes": "00000000ffffffff0000",
+    "optionMask": 2097154,
+    "opBase": null,
+    "ops": [
+      "Use"
+    ],
+    "opCursor1": [
+      0,
+      46
+    ],
+    "pauseText": null,
+    "dragDeadZone": 0,
+    "dragDeadTime": 0,
+    "dragRender": 0,
+    "targetVerb": null,
+    "mouseOverCursor": 65535,
+    "onDragComplete": [
+      7001,
+      -2147483645,
+      -2147483643,
+      -2147483642
+    ],
+    "_consumed": 121,
+    "_len": 121
+  },
+  "counter": "No8110 stack flag and no11077/10886 exact case. No invented damage counter.",
+  "recast_click": "1430:66 has option1 Use,mask2097154, no onOp/onClick and only onDragComplete7001. Generic cooldown arc is presentation; direct click has no per-ability script veto. This does not substitute for actual GUI/keybind validation."
+}

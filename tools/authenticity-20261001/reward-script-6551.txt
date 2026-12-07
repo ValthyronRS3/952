@@ -1,0 +1,45 @@
+SWITCHES []
+0 0511 push         (0, 33)
+1 0511 push         (0, 6245)
+2 035e iload        0
+3 0620              0
+4 0511 push         (0, 0)
+5 0412 branch_ne    1
+6 0713 branch       2
+7 0511 push         (0, 1)
+8 0495 return       0
+9 0511 push         (0, 33)
+10 0511 push         (0, 6246)
+11 035e iload        0
+12 0620              0
+13 0511 push         (0, 0)
+14 0412 branch_ne    1
+15 0713 branch       2
+16 0511 push         (0, 1)
+17 0495 return       0
+18 0511 push         (0, 33)
+19 0511 push         (0, 8842)
+20 035e iload        0
+21 0620              0
+22 0511 push         (0, 0)
+23 0412 branch_ne    1
+24 0713 branch       2
+25 0511 push         (0, 1)
+26 0495 return       0
+27 0030 getvarbit    10768384
+28 0511 push         (0, 1)
+29 0647 branch_eq    1
+30 0713 branch       9
+31 0511 push         (0, 33)
+32 0511 push         (0, 14535)
+33 035e iload        0
+34 0620              0
+35 0511 push         (0, 0)
+36 0412 branch_ne    1
+37 0713 branch       2
+38 0511 push         (0, 1)
+39 0495 return       0
+40 0511 push         (0, 0)
+41 0495 return       0
+42 0511 push         (0, -1)
+43 0495 return       0

@@ -1,0 +1,146 @@
+{{Infobox Ability
+|name = Greater Barge
+|image = Greater Barge.png
+|release = [[13 August]] [[2018]]
+|update = Elite Dungeons - Dragonkin Laboratory
+|skill = Melee
+|type = Basic
+|target = Single
+|adrenaline = +9
+|members = Yes
+|level = 65
+|damage = 85%
+|cooldown = 20.4
+|equipment = Any
+|description = Run up and ram the target.
+* Move up to 10 tiles towards the target.
+* 75%-95% [[File:Ability damage.png|16px]] Melee damage.
+* Clears Bound debuff.
+* Binds the target for {{ticks|11||reverse}}.
+* Deals an additional 5%-7% [[File:Ability damage.png|16px]] Melee damage for every {{ticks|1||reverse}} since your last attack.
+* After {{ticks|8||reverse}} since your last attack, your next Channelled ability cast within {{ticks|10||reverse}} is dealt as Damage over time.
+* Generates 1 [[File:Bloodlust (max stacks, sprite).png|16px]] Bloodlust stack.
+* Generates 9% [[File:Adrenaline.png|16px]] Adrenaline.
+Maximum additional damage duration: {{ticks|10||reverse}}.
+|anim = Barge.gif
+|buff=Greater Barge (status);Bloodlust
+|id = 40935
+|sfx = Ability-Barge.wav
+}}
+'''Greater Barge''' is an upgraded version of the [[Barge]] ability, requiring level 65 [[Attack]] to use. It is unlocked by reading a [[Greater Barge ability codex]], replacing the former ability.
+
+Similarly to Barge, it does not share a cooldown with [[Surge]], [[Escape]], [[Dive]], and [[Bladed Dive]] in the Wilderness.
+
+==Usage==
+Like the standard Barge, Greater Barge causes the player to charge to their target, breaking free of binds, binding the target for 6.6 seconds, and dealing 75%-95% [[ability damage]]. Additionally, for each tick (0.6 seconds) since the player has stopped attacking their target, Greater Barge's damage range is increased by 5-12% (the tooltip incorrectly states 5-7%), capping at 10 ticks (6 seconds) for a range of 125-165% ability damage.
+
+Like its standard counterpart, this ability is affected by the [[Mobile]] perk and [[Shadow's Grace]] relic power, bringing the cooldown down to 10.2 seconds.
+
+If this period of time has been at least 4.8 seconds (8 ticks), indicated by the buff icon [[File:Greater Barge (self status).png]], Greater Barge gains  [[Greater Barge (status)|another effect]]: using it as the next ability grants the player the [[Endless Assault]] buff (indicated by the buff bar icon [[File:Endless Assault.png]]), causing the first melee channeled ability ([[Assault]], [[Flurry]], or [[Greater Flurry]]) used within 6 seconds (10 ticks) of casting Greater Barge to deal its damage as damage over time, as opposed to being a channeled ability. This does not, however, change the ability to be considered a Damage Over Time ability — it retains its original classification.
+
+The ability's tooltip is partially incorrect - it states that the player has to be in combat with a target and wait for the buff icon for the secondary effect to activate, but it may be used as an initial attack and the secondary effect will still activate.<!--as in the player uses the ability against a target without having to attack them first-->
+
+This means that another ability can be used once this effect is consumed without cancelling out the channeled ability used to consume the Greater Barge effect. [[Critical strike]]s and damage boosting effects will also increase the damage dealt from these hits. 
+
+When using [[Flurry]] or its [[Greater Flurry|stronger variant]] with Greater Barge's effect, the AoE effect is completely removed, converting all hits to standard attacks against the player's current target.
+
+In bossing or high-level monster situations, Greater Barge works best with [[Berserk]], an adrenaline potion, and Assault. The player can then follow-up with Greater Flurry to increase the duration of Berserk. This maximises as much damage as possible while taking slightly less time to deal massive damage.
+
+Unlike normal [[bleeds]], unequipping or changing the weapon during the damage-over-time effect will alter the damage due to the nature of this ability rolling each hit. This is useful to know for monsters with damage-reflect abilities. For example, if accidentally barge-bleeding an ability during [[Araxxor]]'s web shield, one can simply unequip their weapon to reduce reflect damage.
+
+==Analysis==
+Despite the tooltip's description, Greater Barge's damage is based on the time since the player has moved off their target (either by moving away, or by using Surge, Escape, or Bladed Dive). Provided the target is clicked first, if Greater Barge is used as the opening ability (while initially starting fallen out of combat) to engage in combat on a target it acts as an instant {{#expr:(75+5*10)}}%-{{#expr:(95+7*10)}}% damage ability (145% average) and the second buff icon will appear. If the player chooses to move off of their target immediately after an ability and allows one global cooldown of time to pass (3 ticks), Greater Barge acts as a {{#expr:(75+3*5)}}%-{{#expr:(95+3*7)}}%.
+
+{| class="wikitable sticky-header" style="text-align:center;"
+|+ Table of Greater Barge damage ranges
+! Ticks off target <ref name="0 tick barge" group="m">If already engaged in combat, Greater Barge effectively becomes a minimum of a {{#expr:(75+1*5)}}%-{{#expr:(95+1*7)}}% damage ability in normal use, where the only ways to achieve {{#expr:(75+0*5)}}%-{{#expr:(95+0*7)}}% would be through ability stalling, style switching from a Magic auto attack into Greater Barge on the same tick, or engaging with the target with an already ability queued Greater Barge.</ref> 
+! Minimum
+! Maximum 
+! Average
+|-
+| 0 || {{#expr:(75+0*5)}}%  || {{#expr:(95+0*7)}}% || {{#expr:(85+0*6)}}%
+|-
+| 1 || {{#expr:(75+1*5)}}%  || {{#expr:(95+1*7)}}% || {{#expr:(85+1*6)}}%
+|-
+| 2 || {{#expr:(75+2*5)}}%  || {{#expr:(95+2*7)}}% || {{#expr:(85+2*6)}}%
+|-
+| 3 || {{#expr:(75+3*5)}}%  || {{#expr:(95+3*7)}}% || {{#expr:(85+3*6)}}%
+|-
+| 4 || {{#expr:(75+4*5)}}%  || {{#expr:(95+4*7)}}% || {{#expr:(85+4*6)}}%
+|-
+| 5 || {{#expr:(75+5*5)}}%  || {{#expr:(95+5*7)}}% || {{#expr:(85+5*6)}}%
+|-
+| 6 || {{#expr:(75+6*5)}}%  || {{#expr:(95+6*7)}}% || {{#expr:(85+6*6)}}%
+|-
+| 7 || {{#expr:(75+7*5)}}%  || {{#expr:(95+7*7)}}% || {{#expr:(85+7*6)}}%
+|-
+| 8 || {{#expr:(75+8*5)}}%  || {{#expr:(95+8*7)}}% || {{#expr:(85+8*6)}}%
+|-
+| 9 || {{#expr:(75+9*5)}}%  || {{#expr:(95+9*7)}}% || {{#expr:(85+9*6)}}%
+|-
+| 10 || {{#expr:(75+10*5)}}%  || {{#expr:(95+10*7)}}% || {{#expr:(85+10*6)}}%
+|}
+
+===Hit timings===
+Greater Barge hits 1 tick after it was activated.
+
+==Achievements==
+* {{Achievement|Unlocking Expertise}}
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=hidden|update=Blooming Burrow Returns!|date=30 March 2026}}
+** The phrase "Channeled attack" was changed to "Channelled ability" in the tooltip for this ability.
+
+* {{UL|type=update|update=Patch Notes: Part 1 - Combat Style Modernisation|date=2 March 2026}}
+** Changed from Attack ability to Melee ability.
+** Changed from 30 Attack to 65 Attack to use.
+** Adrenaline gain: 8% → 9%
+
+* {{UL|type=update|update=Combat Update & Thok's Smashing Buffs- This Week In RuneScape|date=4 March 2024}}
+** Damage range: 25-125% → 75-95%; additional damage: 2-10% → 5-7%
+** Greater Barge now uses the correct animation
+** Channelled abilities under the [[Endless Assault]] effect now deal hits using the normal hit timings of the ability, rather than being forced to every 4 ticks
+** Mobile perk / Shadow's Grace no longer causes Greater Barge to generate half adrenaline.
+
+* {{UL|type=patch|update=Black Friday Bundles - This Week In RuneScape|date=21 November 2022}}
+** Greater Barge will no longer sometimes increase melee attack range when using the legacy combat mode.
+** Removed some clunkiness from Greater Barge:
+*** The Greater Barge buff is no longer lost if players click a target.
+*** Fixed some issues that prevented Greater Barge from working correctly if [[ability queueing|queued]].
+** Greater Barge's description was updated to better explain the damage range.
+
+* {{UL|type=patch|update=Free To Play Area Graphical Updates - This Week In RuneScape|date=5 September 2022}}
+** Fixed an issue where [[Fury]] and [[Frenzy]]'s damage over time would not increase when used with Greater Barge's effect.
+
+* {{UL|type=patch|update=This Week In RuneScape: Heartstealer Quest and Ninja Strike 19: Fairy Rings|date=8 February 2021}}
+** The first hit of the '[[Destroy]]' ability will no longer be delayed after converting it to a damage-over-time (such as by using the 'Mutated Barge' ability).
+
+* {{UL|type=patch|update=This Week In RuneScape - 01/09/20#Patch Notes|date=1 September 2020}}
+** Players are now able to use [[movement abilities]], such as Surge, in the [[Vorago]], [[Nex]], and [[Telos]] instance lobbies.
+
+* {{UL|type=patch|update=Patch Notes (9 September 2019)|date=9 September 2019}}
+** Corrected various references to Mutated Barge, Flurry, Fury, and Dazing Shot to Greater Barge, Flurry, Fury, and Dazing Shot.
+
+* {{UL|type=patch|update=September Mobile Update|date=2 September 2019}}
+** Mutated abilities have been renamed to greater abilities, in line with new lesser abilities.
+
+* {{UL|type=patch|update=Patch Notes (1 October 2018)|date=1 October 2018}}
+** Damage from Mutated Barge's DoT proc will no longer persist after a finished duel.
+
+* {{UL|type=update|update=Elite Dungeons - Dragonkin Laboratory|date=13 August 2018}}
+** Added to game.
+}}
+
+==Trivia==
+* Prior to [[Update:Patch Notes: Part 1 - Combat Style Modernisation|March 2nd 2026]], when using "Setup Action bar" to automatically fill the action bar with abilities, it is possible for Greater Barge to be listed twice for no benefit.
+* Prior to [[Update:Patch Notes: Part 1 - Combat Style Modernisation|March 2nd 2026]], the animation for the channeled ability that is dealt as damage over time changed to the one used by the, now removed, [[Slaughter]].
+
+==Notes==
+{{reflist|group=m}}
+
+{{Melee Abilities}}
+{{Dragonkin Laboratory}}

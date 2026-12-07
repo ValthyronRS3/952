@@ -1,0 +1,26 @@
+Read-only Tutorial Island doorway review, 2026-10-01T01:00Z
+
+Source: frozen tools/tutorial-island/release2/runtime-classpath.txt; actual paired cache directory cache.
+Probe: tools/tutorial-island/door-research/TutorialDoorProbe.java
+Output: tools/tutorial-island/door-research/routes.log
+Private classes: tools/tutorial-island/door-research/classes
+
+All four single doors and both leaves of both gate pairs were checked. All 16 opened direction routes were one straight segment/two tiles without alternative routing. All 16 initial closed routes and all 16 routes after temporary-object expiry were impossible. Actual ordinary ObjectHandler.handleDoor / handleGate(...,3600) were invoked inside an isolated Native950World, with 12 fixture ticks to verify automatic reclosure. No live server, profile or main source changed.
+
+First door110897: cache tile3802,4259 plane0 type0 rotation0, clip2, model87459. Ordinary helper opens same ID at3801,4259 rotation1. Door wall crosses3801/3802; immediate outside side3802 must choose returning destination3801 (predicate <=3801 for outgoing side).
+Chef110898:3776,4242 rotation2 ->3777,4242 rotation3. Predicate <=3776 correct.
+Finance110899:3834,4276 rotation0 ->3833,4276 rotation1. Door wall crosses3833/3834; predicate <=3833 for outgoing side.
+Prayer110900:3826,4254 rotation1 ->3826,4255 rotation2. Predicate y<=4254 correct.
+Survival gates110907/110908:3793,4244/4243 rotation2. Both move east1; north leaf rotation1, south leaf rotation3. Predicate x<=3793 correct.
+Combat gates110911/110912:3678,4310/4309 rotation2. Both move east1; north leaf rotation1, south leaf rotation3. Predicate x<=3678 correct.
+
+The new root walkDoor implementation inspected in main uses exact live object identity, ordinary collision updates, no-alternative bounded pathfinding and checked queued walking. No additional concrete blocker beyond the two side predicates above was found. Appearance/lesson admission is not expanded by this review.
+
+Keep the actual ladders as separate-map transitions. Quest down110945→110947 and combat110948↔110946 connect noncontiguous surface/cave chunks even though both are plane0. Bottom110947 must refuse return, matching current Wiki Tutorial Island warning. Native950QuestDoors.pass uses useStairs and is not suitable as an ordinary door-walking replacement.
+
+Wiki: https://runescape.wiki/w/Tutorial_Island (already fresh archived in protocol-analysis/skills-authenticity-validation-20260929/wiki/Tutorial_Island.wiki), lines30–32 door then go outside, line56 mining ladder point of no return. 2020 patch notes in same page say the first door no longer forcewalks the player into conversation.
+
+Compile command (PowerShell, workspace root):
+$doorCp=(Get-Content tools/tutorial-island/release2/runtime-classpath.txt -Raw).Trim()
+& 'C:\Program Files\Eclipse Adoptium\jdk-8.0.472.8-hotspot\bin\javac.exe' -encoding ISO-8859-1 -cp $doorCp -d tools/tutorial-island/door-research/classes tools/tutorial-island/door-research/TutorialDoorProbe.java
+& 'C:\Program Files\Eclipse Adoptium\jre-8.0.492.9-hotspot\bin\java.exe' -Xmx1500m -cp "tools/tutorial-island/door-research/classes;$doorCp" com.rs.game.player.client.TutorialDoorProbe cache

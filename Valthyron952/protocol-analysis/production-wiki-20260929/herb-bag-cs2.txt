@@ -1,0 +1,175 @@
+=== script 1493: 87 instructions, footer counts [9, 0, 0, 0, 0, 0], 0 switch table(s)
+     0     1 0511 push          (0, 0)
+     1     8 0592 istore        0
+     2    14 0511 push          (0, 15289)
+     3    21 08ac               0
+     4    24 0592 istore        1
+     5    30 0511 push          (0, 0)
+     6    37 0592 istore        2
+     7    43 0511 push          (0, 0)
+     8    50 0592 istore        3
+     9    56 0511 push          (0, 0)
+    10    63 0592 istore        4
+    11    69 0511 push          (0, 0)
+    12    76 0592 istore        5
+    13    82 0511 push          (0, 0)
+    14    89 0592 istore        6
+    15    95 0511 push          (0, -1)
+    16   102 0592 istore        7
+    17   108 0511 push          (0, -1)
+    18   115 0592 istore        8
+    19   121 035e iload         0
+    20   127 035e iload         1
+    21   133 03f2               1
+    22   139 0713 branch        47
+    23   145 0511 push          (0, 0)
+    24   152 0511 push          (0, 33)
+    25   159 0511 push          (0, 15289)
+    26   166 035e iload         0
+    27   172 067c               0
+    28   175 0592 istore        7
+    29   181 035e iload         7
+    30   187 0895 gosub         1491
+    31   193 0592 istore        8
+    32   199 035e iload         8
+    33   205 0511 push          (0, -1)
+    34   212 0412 branch_ne     1
+    35   218 0713 branch        29
+    36   224 0511 push          (0, 866)
+    37   231 035e iload         8
+    38   237 0325               0
+    39   240 0592 istore        2
+    40   246 035e iload         2
+    41   252 0511 push          (0, 0)
+    42   259 00ab               1
+    43   265 0713 branch        21
+    44   271 0511 push          (0, 1)
+    45   278 0592 istore        6
+    46   284 035e iload         7
+    47   290 035e iload         2
+    48   296 0895 gosub         14349
+    49   302 0592 istore        3
+    50   308 035e iload         2
+    51   314 035e iload         3
+    52   320 0730               0
+    53   323 0592 istore        4
+    54   329 0511 push          (0, 866)
+    55   336 035e iload         7
+    56   342 035e iload         4
+    57   348 035e iload         8
+    58   354 0895 gosub         2294
+    59   360 0511 push          (0, 1)
+    60   367 0647 branch_eq     1
+    61   373 0713 branch        2
+    62   379 0511 push          (0, 1)
+    63   386 0592 istore        5
+    64   392 0895 gosub         1492
+    65   398 035e iload         0
+    66   404 0511 push          (0, 1)
+    67   411 001d add           0
+    68   414 0592 istore        0
+    69   420 0713 branch        -51
+    70   426 035e iload         6
+    71   432 0511 push          (0, 0)
+    72   439 0647 branch_eq     1
+    73   445 0713 branch        3
+    74   451 0511 push          (2, 'The herb bag is already empty.')
+    75   485 0895 gosub         14152
+    76   491 0713 branch        9
+    77   497 035e iload         5
+    78   503 0511 push          (0, 0)
+    79   510 0647 branch_eq     1
+    80   516 0713 branch        3
+    81   522 0511 push          (2, "You don't have enough space in your bank to do that.")
+    82   578 0895 gosub         14152
+    83   584 0713 branch        2
+    84   590 0511 push          (2, 'You empty the herbs to your bank.')
+    85   627 0895 gosub         14153
+    86   633 0495 return        0
+=== script 12556: 86 instructions, footer counts [9, 0, 0, 0, 0, 0], 0 switch table(s)
+     0     1 0511 push          (0, 0)
+     1     8 0592 istore        0
+     2    14 0511 push          (0, 13250)
+     3    21 08ac               0
+     4    24 0592 istore        1
+     5    30 0511 push          (0, 0)
+     6    37 0592 istore        2
+     7    43 0511 push          (0, 0)
+     8    50 0592 istore        3
+     9    56 0511 push          (0, 0)
+    10    63 0592 istore        4
+    11    69 0511 push          (0, 0)
+    12    76 0592 istore        5
+    13    82 0511 push          (0, 0)
+    14    89 0592 istore        6
+    15    95 0511 push          (0, -1)
+    16   102 0592 istore        7
+    17   108 0511 push          (0, -1)
+    18   115 0592 istore        8
+    19   121 035e iload         0
+    20   127 035e iload         1
+    21   133 03f2               1
+    22   139 0713 branch        46
+    23   145 0511 push          (0, 0)
+    24   152 0511 push          (0, 33)
+    25   159 0511 push          (0, 13250)
+    26   166 035e iload         0
+    27   172 067c               0
+    28   175 0592 istore        7
+    29   181 035e iload         7
+    30   187 0895 gosub         21001
+    31   193 0592 istore        8
+    32   199 035e iload         8
+    33   205 0511 push          (0, -1)
+    34   212 0412 branch_ne     1
+    35   218 0713 branch        28
+    36   224 0511 push          (0, 1011)
+    37   231 035e iload         8
+    38   237 0325               0
+    39   240 0592 istore        2
+    40   246 035e iload         2
+    41   252 0511 push          (0, 0)
+    42   259 00ab               1
+    43   265 0713 branch        20
+    44   271 0511 push          (0, 1)
+    45   278 0592 istore        6
+    46   284 035e iload         7
+    47   290 035e iload         2
+    48   296 0895 gosub         14349
+    49   302 0592 istore        3
+    50   308 035e iload         2
+    51   314 035e iload         3
+    52   320 0730               0
+    53   323 0592 istore        4
+    54   329 0511 push          (0, 1011)
+    55   336 035e iload         7
+    56   342 035e iload         4
+    57   348 035e iload         8
+    58   354 0895 gosub         2294
+    59   360 0511 push          (0, 1)
+    60   367 0647 branch_eq     1
+    61   373 0713 branch        2
+    62   379 0511 push          (0, 1)
+    63   386 0592 istore        5
+    64   392 035e iload         0
+    65   398 0511 push          (0, 1)
+    66   405 001d add           0
+    67   408 0592 istore        0
+    68   414 0713 branch        -50
+    69   420 035e iload         6
+    70   426 0511 push          (0, 0)
+    71   433 0647 branch_eq     1
+    72   439 0713 branch        3
+    73   445 0511 push          (2, 'The herb bag is already empty.')
+    74   479 0895 gosub         14152
+    75   485 0713 branch        9
+    76   491 035e iload         5
+    77   497 0511 push          (0, 0)
+    78   504 0647 branch_eq     1
+    79   510 0713 branch        3
+    80   516 0511 push          (2, "You don't have enough space in your bank to do that.")
+    81   572 0895 gosub         14152
+    82   578 0713 branch        2
+    83   584 0511 push          (2, 'You empty the herbs to your bank.')
+    84   621 0895 gosub         14153
+    85   627 0495 return        0

@@ -1,0 +1,32 @@
+// 3979 iargs=0
+0000 push                         0
+0001 istore                       0
+0002 push                         0
+0003 istore                       1
+0004 getvarbit                    15743744 ; varbit 61499
+0005 push                         15
+0006 branch_ne                    1
+0007 branch                       2
+0008 getvarbit                    15743744 ; varbit 61499
+0009 istore                       1
+0010 iload                        0
+0011 iload                        1
+0012 op947_73d                    1
+0013 branch                       12
+0014 iload                        0
+0015 gosub                        20142
+0016 push                         1
+0017 branch_eq                    1
+0018 branch                       2
+0019 iload                        0
+0020 return                       0
+0021 iload                        0
+0022 push                         1
+0023 add                          0
+0024 istore                       0
+0025 branch                       -16
+0026 push                         -1
+0027 return                       0
+0028 push                         0
+0029 return                       0
+SWITCHES []

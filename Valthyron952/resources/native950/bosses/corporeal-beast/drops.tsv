@@ -1,0 +1,57 @@
+# Corporeal Beast drops (BOSSAUTH araxxor). Wiki Corporeal Beast 37153250 "Drops"; Gem drop table 36827234.
+# The sigil table is its own roll every kill ("There is a 1/256 chance of hitting the sigil drop table ... equal chance of getting any
+# sigil"; the EV formula adds 1/256 x sigils on top of 1/512 x the full main table, whose 32 rows + the gem row fill 512/512). The
+# main table leaves exactly the 10/512 gem-drop-table slot unassigned: Native950BCorporealBeastLoot rolls the gem table 10 times when
+# the main roll is empty, and the gem table's unassigned 1/128 is its rare-drop-table row (Native950BossRareDrops).
+# The Corporeal bone (1/2500, threshold 500) is the pets.properties token; the dark energy core drops Ashes in its encounter.
+T	corp-main	Corporeal Beast	37153250	2026-08-11T10:08:06Z	main	1	1	0	0
+R	corp-main	MAIN	main	13734	1	1	-	1/64	Spirit shield	shield	8/512
+R	corp-main	MAIN	main	13754	1	1	-	3/512	Holy elixir	shield	3/512
+R	corp-main	MAIN	main	1405	1	1	-	5/256	Mystic air staff	weapons	10/512
+R	corp-main	MAIN	main	1403	1	1	-	5/256	Mystic water staff	weapons	10/512
+R	corp-main	MAIN	main	1407	1	1	-	5/256	Mystic earth staff	weapons	10/512
+R	corp-main	MAIN	main	1401	1	1	-	5/256	Mystic fire staff	weapons	10/512
+R	corp-main	MAIN	main	563	100	100	-	17/512	Law rune	runes and ammunition	17/512
+R	corp-main	MAIN	main	890	750	750	-	1/32	Adamant arrow	runes and ammunition	16/512
+R	corp-main	MAIN	main	9144	250	250	-	25/512	Rune bolts	runes and ammunition	25/512
+R	corp-main	MAIN	main	9245	175	175	-	5/128	Onyx bolts (e)	runes and ammunition	20/512
+R	corp-main	MAIN	main	2	2000	2000	-	17/512	Cannonball	runes and ammunition	17/512
+R	corp-main	MAIN	main	5321	24	24	-	15/512	Watermelon seed	seeds	15/512
+R	corp-main	MAIN	main	5295	10	10	-	5/512	Ranarr seed	seeds	5/512
+R	corp-main	MAIN	main	5296	10	10	-	1/16	Toadflax seed	seeds	32/512
+R	corp-main	MAIN	main	5315	1	1	-	17/512	Yew seed	seeds	17/512
+R	corp-main	MAIN	main	41224	2	3	-	9/128	Mystic cloth	resources	36/512
+R	corp-main	MAIN	main	384	70	70	-	21/512	Raw shark	resources	21/512
+R	corp-main	MAIN	main	1754	100	100	-	9/256	Green dragonhide	resources	18/512
+R	corp-main	MAIN	main	8781	150	150	-	5/256	Teak plank	resources	10/512
+R	corp-main	MAIN	main	1514	75	75	-	3/128	Magic logs	resources	12/512
+R	corp-main	MAIN	main	226	20	20	-	21/512	Limpwurt root	resources	21/512
+R	corp-main	MAIN	main	44807	35	35	-	9/256	Adamantite stone spirit	spirits	18/512
+R	corp-main	MAIN	main	44811	25	25	-	3/128	Necrite stone spirit	spirits	12/512
+R	corp-main	MAIN	main	44812	25	25	-	17/512	Phasmatite stone spirit	spirits	17/512
+R	corp-main	MAIN	main	54921	65	75	-	5/256	Mahogany wood spirit	spirits	10/512
+R	corp-main	MAIN	main	1618	15	15	-	11/256	Uncut diamond	other	22/512
+R	corp-main	MAIN	main	11133	1	1	-	19/512	Regen bracelet	other	19/512
+R	corp-main	MAIN	main	7060	30	30	-	21/512	Tuna potato	other	21/512
+R	corp-main	MAIN	main	240	120	120	-	15/512	White berries	other	15/512
+R	corp-main	MAIN	main	9738	120	120	-	15/512	Desert goat horn	other	15/512
+R	corp-main	MAIN	main	995	20000	50000	-	5/256	Coins	other	10/512
+R	corp-main	MAIN	main	5953	40	40	-	5/256	Antipoison++ (4)	other	10/512
+T	corp-sigils	Corporeal Beast	37153250	2026-08-11T10:08:06Z	sigils	1	1	0	0
+R	corp-sigils	MAIN	main	13752	1	1	-	1/1024	Spectral sigil	sigils	1/1024
+R	corp-sigils	MAIN	main	13746	1	1	-	1/1024	Arcane sigil	sigils	1/1024
+R	corp-sigils	MAIN	main	13750	1	1	-	1/1024	Elysian sigil	sigils	1/1024
+R	corp-sigils	MAIN	main	13748	1	1	-	1/1024	Divine sigil	sigils	1/1024
+T	corp-tertiary	Corporeal Beast	37153250	2026-08-11T10:08:06Z	tertiary	1	1	0	0
+R	corp-tertiary	TERT	head	63051	1	1	-	1/500	Corporeal Beast's head	tertiary	1/500
+T	corp-gems	Gem drop table	36827234	2025-09-22T18:47:34Z	gems	1	1	0	0
+R	corp-gems	MAIN	main	995	250	500	-	63/128	Coins	gem drop table	63/128
+R	corp-gems	MAIN	main	1623	1	1	-	31/128	Uncut sapphire	gem drop table	31/128
+R	corp-gems	MAIN	main	1621	1	1	-	16/128	Uncut emerald	gem drop table	16/128
+R	corp-gems	MAIN	main	1619	1	1	-	8/128	Uncut ruby	gem drop table	8/128
+R	corp-gems	MAIN	main	1617	1	1	-	2/128	Uncut diamond	gem drop table	2/128
+R	corp-gems	MAIN	main	830	5	5	-	4/128	Rune javelin	gem drop table	4/128
+R	corp-gems	MAIN	main	1631	1	1	-	1/128	Uncut dragonstone	gem drop table	1/128
+R	corp-gems	MAIN	main	985	1	1	-	1/128	Tooth half of a key	gem drop table	1/128
+R	corp-gems	MAIN	main	987	1	1	-	1/128	Loop half of a key	gem drop table	1/128
+N	8133	corp-main	1	Corporeal Beast	Corporeal Beast

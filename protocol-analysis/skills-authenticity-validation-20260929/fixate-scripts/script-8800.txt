@@ -1,0 +1,10 @@
+SCRIPT 8800 SWITCHES []
+0 025a sload        0
+1 0511 push         (0, 1000)
+2 0511 push         (0, 25)
+3 035e iload        0
+4 035e iload        1
+5 0511 push         (0, 27)
+6 0511 push         (0, 14931919)
+7 0895 gosub        8803
+8 0495 return       0

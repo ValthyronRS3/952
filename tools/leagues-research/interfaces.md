@@ -1,0 +1,510 @@
+## Interface 1442 (37 components)
+- 0: type0 parent=-1 ; hooks=onLoad(20250) onVarpTransmit(20250) ; varpTriggers=12426,13521
+- 1: type0 parent=0 ; hooks=onLoad(21084,-2147483645)
+- 5: type10 parent=4 ; hooks=onLoad(10642,-2147483645)
+- 6: type10 parent=11 ; hooks=onLoad(10642,-2147483645)
+- 7: type4 parent=11 ; hooks=onLoad(14111,-2147483645,-2147483643,3)
+- 8: type10 parent=2 ; text="Leagues Shop" ; ops=["View League shop"]
+- 9: type10 parent=2 ; text="League Hiscores" ; ops=["View League hiscores"]
+- 10: type10 parent=2 ; text="Change link" ; ops=["Change Link"] ; hooks=onVarpTransmit(18337,-2147483645) onOp(11546) ; varpTriggers=13541
+- 13: type4 parent=4 ; hooks=onLoad(14111,-2147483645,-2147483643,1)
+- 15: type4 parent=4 ; hooks=onLoad(14111,-2147483645,-2147483643,3)
+- 16: type10 parent=3 ; hooks=onLoad(10642,-2147483645)
+- 18: type0 parent=3 ; hooks=onLoad(11740,-2147483645)
+- 19: type0 parent=3 ; hooks=onLoad(11742,-2147483645)
+- 20: type4 parent=3 ; text="Trophy" ; hooks=onLoad(14111,-2147483645,-2147483643,1)
+- 21: type4 parent=3 ; text="Points" ; hooks=onLoad(14111,-2147483645,-2147483643,1)
+- 22: type3 parent=12 ; hooks=onClick(21052)
+- 23: type0 parent=12 ; hooks=onLoad(8420,94502936,94502947,94502938,94502948,"Change nominated account",21217,1007)
+- 25: type10 parent=24 ; hooks=onLoad(10642,-2147483645)
+- 27: type4 parent=26 ; text="Warning! You can only set this ONCE per league." ; hooks=onLoad(2732,-2147483645,-2147483643,6)
+- 29: type13 parent=26 ; hooks=onLoad(10642,-2147483645) hook22(15761,"event_text",-2147483647)
+- 32: type10 parent=30 ; text="Confirm " ; ops=["Confirm"] ; hooks=onLoad(10642,-2147483645)
+- 33: type0 hidden parent=30 ; hooks=onLoad(9524,-2147483645,4,-1)
+- 34: type10 parent=31 ; text="Cancel" ; ops=["Go Back"] ; hooks=onLoad(10642,-2147483645) hook21(17356)
+- 36: type0 parent=23 ; hooks=onClick(17356)
+
+## Interface 1443 (55 components)
+- 0: type0 parent=-1 ; hooks=onLoad(20251) onVarpTransmit(20252) ; varpTriggers=12333,12333,12334,12335,12336,12337,12328
+- 1: type0 parent=0 ; hooks=onLoad(20243,-2147483645) onVarpTransmit(20243,-2147483645) ; varpTriggers=12328,13521,12324
+- 4: type0 parent=2 ; hooks=onLoad(11742,-2147483645)
+- 5: type0 parent=2 ; hooks=onLoad(11742,-2147483645)
+- 11: type3 parent=10 ; hooks=onClick(21098)
+- 12: type0 parent=10 ; hooks=onLoad(8420,94568497,94568499,94568498,94568500,"Membership Required",21217,1007)
+- 14: type10 parent=13 ; hooks=onLoad(10642,-2147483645)
+- 15: type4 parent=13 ; text="Relic Name" ; hooks=onLoad(2732,-2147483645,-2147483643,0)
+- 18: type10 parent=17 ; hooks=onLoad(10642,-2147483645)
+- 21: type3 parent=16 ; hooks=onLoad(16387,-2147483645,14486)
+- 29: type10 parent=28 ; hooks=onLoad(10642,-2147483645)
+- 30: type10 parent=26 ; hooks=onLoad(10642,-2147483645)
+- 31: type4 parent=26 ; text="Passive Effects" ; hooks=onLoad(2732,-2147483645,-2147483643,0)
+- 33: type3 parent=32 ; hooks=onLoad(2732,-2147483645,-2147483643,15)
+- 38: type10 parent=36 ; text="Activate" ; ops=["Unlock"] ; hooks=onLoad(10642,-2147483645) hook21(20270)
+- 39: type10 parent=37 ; text="Tier Selection" ; ops=["Go Back"] ; hooks=onLoad(10642,-2147483645) hook21(20269)
+- 41: type4 parent=28 ; text="Warning!" ; hooks=onLoad(2732,-2147483645,-2147483643,6)
+- 42: type4 parent=28 ; hooks=onLoad(2732,-2147483645,-2147483643,3)
+- 45: type10 parent=44 ; text="Activate Relic" ; ops=["Activate"] ; hooks=onLoad(10642,-2147483645)
+- 46: type0 parent=44 ; hooks=onLoad(9524,-2147483645,4,-1)
+- 48: type10 parent=47 ; text="Cancel" ; ops=["Go Back"] ; hooks=onLoad(10642,-2147483645) hook21(20271)
+- 52: type0 parent=12 ; ops=["Close"] ; hooks=onOp(21098)
+- 53: type4 parent=50 ; hooks=onLoad(2732,-2147483645,-2147483643,3)
+- 54: type10 parent=50 ; text="Subscribe" ; ops=["Confirm"] ; hooks=onLoad(10642,-2147483645) hook21(21098)
+
+## Interface 1361 (25 components)
+- 0: type0 parent=-1
+- 2: type0 parent=0 ; hooks=onVarpTransmit(20280) ; varpTriggers=3680,3680
+- 3: type0 parent=0 ; hooks=onVarpTransmit(20319,-2147483645) ; varpTriggers=1297,7122,1228
+- 6: type0 parent=0 ; hooks=onVarpTransmit(20283) ; varpTriggers=12351
+- 7: type0 parent=-1 ; hooks=onLoad(20279,-2147483645,89194504,89194507) onVarpTransmit(20279,-2147483645,89194504,89194507) onStatTransmit(20279,-2147483645,89194504,89194507) ; varpTriggers=12314,12324
+- 9: type0 parent=8 ; hooks=onLoad(20244,-2147483645) onVarpTransmit(20244,-2147483645) ; varpTriggers=12324,12332,12332,12324
+- 10: type0 parent=8 ; hooks=onLoad(349,-2147483645)
+- 15: type3 parent=13 ; hooks=onLoad(16387,-2147483645,4367)
+- 23: type0 parent=18 ; hooks=onLoad(349,-2147483645)
+- 24: type0 parent=18 ; hooks=onLoad(16554,-2147483645,100)
+
+## Interface 1479 (22 components)
+- 0: type0 parent=-1
+- 2: type0 parent=0 ; hooks=onVarpTransmit(20319,-2147483645) ; varpTriggers=1297,7122,1228
+- 3: type0 parent=0 ; hooks=onVarpTransmit(20288) ; varpTriggers=12323
+- 6: type0 parent=0 ; hooks=onVarpTransmit(20289) ; varpTriggers=12323
+- 7: type0 parent=-1 ; hooks=onLoad(20278)
+- 8: type0 parent=7 ; hooks=onLoad(20243,-2147483645) onVarpTransmit(20243,-2147483645) ; varpTriggers=13521
+- 10: type0 parent=9 ; hooks=onLoad(11742,-2147483645)
+- 13: type13 parent=12 ; hooks=onLoad(10642,-2147483645) hook22(20284,"event_text",-2147483647)
+
+## Interface 1409 (152 components)
+- 0: type0 parent=-1
+- 2: type0 parent=-1 ; hooks=onLoad(20193)
+- 3: type0 parent=2 ; hooks=onLoad(21081,-2147483645) onVarpTransmit(21081,-2147483645) ; varpTriggers=12324
+- 13: type4 parent=14 ; text="You have a new region available to unlock!"
+- 15: type0 parent=4 ; hooks=onVarpTransmit(21047) ; varpTriggers=12330
+- 37: type0 parent=36 ; hooks=onLoad(21032,-2147483645,92340262)
+- 38: type4 parent=36 ; text="Anachronia"
+- 39: type5 parent=35 ; ops=["View"] ; sprite=1081 ; hooks=onLoad(21035,-2147483645)
+- 42: type0 parent=41 ; hooks=onLoad(21032,-2147483645,92340267)
+- 43: type4 parent=41 ; text="Asgarnia"
+- 44: type5 parent=40 ; ops=["View"] ; sprite=22281 ; hooks=onLoad(21035,-2147483645)
+- 47: type0 parent=46 ; hooks=onLoad(21032,-2147483645,92340272)
+- 48: type4 parent=46 ; text="Kharidian<br>Desert"
+- 49: type5 parent=45 ; ops=["View"] ; sprite=22291 ; hooks=onLoad(21035,-2147483645)
+- 52: type0 parent=51 ; hooks=onLoad(21032,-2147483645,92340277)
+- 53: type4 parent=51 ; text="Fremennik<br>Province"
+- 54: type5 parent=50 ; ops=["View"] ; sprite=22297 ; hooks=onLoad(21035,-2147483645)
+- 57: type0 parent=56 ; hooks=onLoad(21032,-2147483645,92340282)
+- 58: type4 parent=56 ; text="Kandarin"
+- 59: type5 parent=55 ; ops=["View"] ; sprite=22282 ; hooks=onLoad(21035,-2147483645)
+- 62: type0 parent=61 ; hooks=onLoad(21032,-2147483645,92340287)
+- 63: type4 parent=61 ; text="Karamja"
+- 64: type5 parent=60 ; ops=["View"] ; sprite=22298 ; hooks=onLoad(21035,-2147483645)
+- 67: type0 parent=66 ; hooks=onLoad(21032,-2147483645,92340292)
+- 68: type4 parent=66 ; text="Misthalin"
+- 69: type5 parent=65 ; ops=["View"] ; sprite=22279 ; hooks=onLoad(21035,-2147483645)
+- 72: type0 parent=71 ; hooks=onLoad(21032,-2147483645,92340297)
+- 73: type4 parent=71 ; text="Morytania"
+- 74: type5 parent=70 ; ops=["View"] ; sprite=22294 ; hooks=onLoad(21035,-2147483645)
+- 77: type0 parent=76 ; hooks=onLoad(21032,-2147483645,92340302)
+- 78: type4 parent=76 ; text="Tirannwn"
+- 79: type5 parent=75 ; ops=["View"] ; sprite=24250 ; hooks=onLoad(21035,-2147483645)
+- 82: type0 parent=81 ; hooks=onLoad(21032,-2147483645,92340307)
+- 83: type4 parent=81 ; text="Wilderness"
+- 84: type5 parent=80 ; ops=["View"] ; sprite=22300 ; hooks=onLoad(21035,-2147483645)
+- 87: type0 parent=86 ; hooks=onLoad(21032,-2147483645,92340312)
+- 88: type4 parent=86 ; text="Havenhythe"
+- 89: type5 parent=85 ; ops=["View"] ; sprite=35676 ; hooks=onLoad(21035,-2147483645)
+- 99: type4 parent=90 ; hooks=onLoad(10496,-2147483645,-2147483643,0)
+- 102: type0 parent=100 ; ops=["Select"] ; hooks=onOp(20204,-2147483645,1)
+- 105: type0 parent=100 ; ops=["Select"] ; hooks=onOp(20204,-2147483645,2)
+- 108: type0 parent=100 ; ops=["Select"] ; hooks=onOp(20204,-2147483645,3)
+- 111: type0 parent=100 ; ops=["Select"] ; hooks=onOp(20204,-2147483645,4)
+- 117: type4 parent=116 ; text="I'm a placeholder overview"
+- 119: type4 parent=118 ; text="I'm a placeholder key information page"
+- 121: type4 parent=120 ; text="I'm a placeholder unlocks page"
+- 123: type4 parent=122 ; text="I'm a placeholder drops page"
+- 126: type10 parent=125 ; text="Back to Map" ; ops=["Back"] ; hooks=onLoad(10642,-2147483645) hook21(21077)
+- 128: type10 parent=127 ; text="Unlock" ; ops=["Unlock"] ; hooks=onLoad(10642,-2147483645) hook21(21050)
+- 129: type3 parent=5 ; hooks=onClick(21052)
+- 130: type0 parent=5 ; hooks=onLoad(8420,92340355,92340359,92340356,92340360,"Membership Required",21217,1007)
+- 133: type4 parent=132 ; hooks=onLoad(2732,-2147483645,-2147483643,3)
+- 134: type10 parent=132 ; text="Subscribe" ; ops=["Subscribe"] ; hooks=onLoad(10642,-2147483645) hook21(21098)
+- 136: type0 parent=130 ; ops=["Close"] ; hooks=onOp(21052)
+- 137: type3 parent=6 ; hooks=onClick(21052)
+- 138: type0 parent=6 ; hooks=onLoad(8420,92340355,92340359,92340356,92340360,"Membership Required",21217,1007)
+- 140: type10 parent=139 ; hooks=onLoad(10642,-2147483645)
+- 142: type4 parent=141 ; text="Warning!" ; hooks=onLoad(2732,-2147483645,-2147483643,6)
+- 143: type4 parent=141 ; hooks=onLoad(2732,-2147483645,-2147483643,3)
+- 146: type0 parent=138 ; hooks=onOp(21052)
+- 148: type10 parent=147 ; text="Unlock Region" ; ops=["Activate"] ; hooks=onLoad(10642,-2147483645)
+- 149: type0 hidden parent=147 ; hooks=onLoad(9524,-2147483645,4,-1)
+- 151: type10 parent=150 ; text="Cancel" ; ops=["Go Back"] ; hooks=onLoad(10642,-2147483645) hook21(21049)
+
+## Interface 1395 (30 components)
+- 0: type0 parent=-1
+- 1: type0 parent=0 ; hooks=onLoad(8420,91422722,91422723,-1,-1,"",21259,-1)
+- 15: type4 parent=14 ; hooks=onLoad(2732,-2147483645,-2147483643,3)
+
+## Interface 1396 (27 components)
+- 0: type0 parent=-1 ; hooks=onLoad(20184)
+- 1: type0 parent=0 ; hooks=onVarpTransmit(20185) ; varpTriggers=12328,1750,1751,1752
+- 3: type3 parent=-1
+- 4: type5 parent=-1 ; sprite=35185
+- 5: type0 parent=-1
+- 7: type0 parent=5 ; hooks=onLoad(10069,91488281,91488282,-1,-1,"",28782,-1,-1)
+- 15: type10 parent=11 ; text="Play RuneScape" ; ops=["Play RuneScape"]
+- 18: type5 parent=6 ; sprite=35284 ; hooks=onLoad(21080,-2147483645)
+- 22: type10 hidden parent=16 ; text="Play RuneScape" ; ops=["Play RuneScape"]
+- 23: type10 parent=16 ; text="Become a Member" ; ops=["Become a Member"]
+- 24: type10 parent=16 ; text="Play Leagues" ; ops=["Play League"]
+
+## Interface 1401 (55 components)
+- 0: type0 parent=-1 ; hooks=onLoad(20208)
+- 1: type0 parent=0 ; hooks=onVarpTransmit(20210) ; varpTriggers=12318
+- 2: type0 parent=0 ; hooks=onVarpTransmit(20228) ; varpTriggers=12328
+- 4: type0 parent=-1
+- 5: type3 parent=-1
+- 6: type5 parent=-1 ; sprite=35185
+- 7: type0 parent=-1
+- 9: type0 parent=7 ; hooks=onLoad(10069,91815989,91815990,-1,-1,"",28782,-1,-1)
+- 10: type5 parent=8 ; sprite=35284 ; hooks=onLoad(21080,-2147483645)
+- 19: type10 parent=18 ; hooks=onLoad(10642,-2147483645)
+- 23: type10 parent=20 ; text="This Account" ; ops=["This Account"] ; hooks=onLoad(10642,-2147483645) hook21(20215)
+- 25: type10 parent=24 ; hooks=onLoad(10642,-2147483645)
+- 29: type10 parent=26 ; text="Alt Account" ; ops=["Alt Account"] ; hooks=onLoad(10642,-2147483645) hook21(20216)
+- 33: type10 parent=32 ; hooks=onLoad(10642,-2147483645)
+- 35: type10 parent=32 ; text="Go Back" ; ops=["Go Back"] ; hooks=onLoad(10642,-2147483645) hook21(20217)
+- 36: type10 parent=32 ; text="Continue" ; ops=["Continue"] ; hooks=onLoad(10642,-2147483645)
+- 37: type10 parent=32 ; text="Confirm Link" ; ops=["Confirm Link"] ; hooks=onLoad(10642,-2147483645)
+- 38: type0 parent=32 ; hooks=onLoad(9524,-2147483645,4,-1)
+- 39: type10 parent=31 ; hooks=onLoad(10642,-2147483645)
+- 42: type13 parent=41 ; hooks=onLoad(10642,-2147483645) hook22(20229,"event_text",-2147483647)
+- 43: type10 parent=16 ; hooks=onLoad(10642,-2147483645)
+- 46: type10 parent=16 ; text="Return To Lobby" ; ops=["Return To Lobby"] ; hooks=onLoad(10642,-2147483645)
+- 47: type10 parent=16 ; text="Play Leagues" ; ops=["Play League"] ; hooks=onLoad(10642,-2147483645) hook21(20213)
+- 51: type0 parent=41 ; hooks=onLoad(9524,-2147483645,4,-1)
+
+## Interface 1406 (16 components)
+- 0: type0 parent=-1 ; hooks=onLoad(8420,92143617,92143630,92143618,92143631,"Additional Features",21218,1007)
+- 3: type0 parent=2 ; hooks=onLoad(11740,-2147483645)
+- 4: type0 parent=2 ; hooks=onLoad(20236) onVarpTransmit(20236) ; varpTriggers=9451
+- 5: type4 parent=4 ; text="WikiSync" ; hooks=onLoad(10496,-2147483645,-2147483643,0)
+- 6: type4 parent=4 ; hooks=onLoad(10496,-2147483645,-2147483643,3)
+- 8: type4 parent=4 ; hooks=onLoad(10496,-2147483645,-2147483643,3)
+- 9: type4 parent=4 ; text="Interface Sharing" ; hooks=onLoad(10496,-2147483645,-2147483643,0)
+- 10: type4 parent=4 ; hooks=onLoad(10496,-2147483645,-2147483643,3)
+- 11: type10 parent=4 ; text="Play Leagues" ; ops=["Enable WikiSync"] ; hooks=onLoad(10642,-2147483645) hook21(21079)
+- 12: type10 parent=7 ; text="Enable WikiSync" ; ops=["Enable WikiSync"]
+- 13: type10 parent=7 ; text="View Wiki List" ; ops=["Wiki Link"]
+- 15: type0 parent=0 ; ops=["Close"] ; hooks=onOp(29)
+
+## Interface 21 (29 components)
+- 0: type4 parent=16 ; hooks=onLoad(4631) onVarcTransmit(4631) ; varcTriggers=1519
+- 4: type0 parent=-1
+- 23: type5 parent=15 ; ops=["Close"] ; sprite=5450 ; hooks=onOp(29)
+- 24: type5 parent=15 ; sprite=5451 ; hooks=onMouseOver(4209,-2147483645,0) onMouseLeave(4209,-2147483645,1)
+- 25: type5 parent=15 ; sprite=5452 ; hooks=onClick(4207,-2147483645,0) onRelease(4207,-2147483645,1)
+
+## Interface 24 (21 components)
+- 0: type0 parent=-1 ; hooks=onVarpTransmit(1394) onVarcTransmit(1715) ; varpTriggers=1513 ; varcTriggers=1043
+- 3: type0 parent=19 ; hooks=onLoad(16466,-2147483645)
+- 6: type4 parent=5 ; text="Brothers slain:" ; ops=["","","","","","","","","","  "] ; hooks=onLoad(10496,-2147483645,-2147483643,3)
+- 7: type4 parent=5 ; text="4/8" ; hooks=onVarpTransmit(16471) ; varpTriggers=1513
+- 9: type4 parent=8 ; text="Creatures slain:" ; ops=["","","","","","","","",""," "] ; hooks=onLoad(10496,-2147483645,-2147483643,3)
+- 10: type4 parent=8 ; text="9999" ; hooks=onVarpTransmit(1394) ; varpTriggers=1513
+
+## Interface 1512 (30 components)
+- 0: type0 parent=-1
+- 1: type0 parent=0 ; hooks=onVarpTransmit(20755) ; varpTriggers=12905
+- 2: type0 parent=0 ; hooks=onVarpTransmit(20753) ; varpTriggers=12905
+- 3: type0 parent=0 ; hooks=onVarpTransmit(20199) ; varpTriggers=12905
+- 4: type0 parent=0 ; hooks=onLoad(20729) onVarpTransmit(20747) onInvTransmit(20743) ; varpTriggers=12904 ; invTriggers=1004
+- 5: type0 parent=0 ; hooks=onVarpTransmit(20744) ; varpTriggers=12904
+- 6: type0 parent=0 ; hooks=onVarpTransmit(20745) ; varpTriggers=12906
+- 7: type0 parent=0 ; ops=["Search"] ; hooks=onOp(20732)
+- 8: type0 parent=-1 ; hooks=onLoad(8420,99090441,99090453,99090442,99090457,"",53299,-1)
+- 14: type12 parent=13 ; ops=["Toggle"] ; hooks=onLoad(10642,-2147483645) onOp(20754)
+- 25: type0 parent=8 ; ops=["Close"] ; hooks=onOp(29)
+- 26: type0 parent=-1
+- 28: type10 parent=27 ; ops=["Toggle"] ; hooks=onLoad(10642,-2147483645) onOp(20735)
+
+## Interface 276 (29 components)
+- 0: type0 parent=-1
+- 2: type0 parent=1 ; hooks=onVarpTransmit(11181) ; varpTriggers=5839
+- 3: type0 parent=1 ; hooks=onLoad(1314,-2147483645)
+- 5: type0 parent=4 ; ops=["Open Settings"]
+- 9: type0 parent=8 ; hooks=onVarpTransmit(13891) ; varpTriggers=7879
+- 15: type0 parent=8 ; hooks=onLoad(15064)
+- 18: type0 hidden parent=8 ; hooks=onLoad(8409,1048)
+
+## Interface 815 (11 components)
+- 0: type0 parent=-1
+- 6: type10 parent=5 ; text="Settings" ; ops=["Select"] ; hooks=onOp(15624,-2147483645)
+- 7: type10 parent=5 ; text="Account" ; ops=["Select"] ; hooks=onOp(15624,-2147483645)
+- 8: type10 parent=5 ; text="Messages" ; ops=["Select"] ; hooks=onOp(15624,-2147483645)
+- 9: type10 parent=5 ; text="Terms & Conditions" ; ops=["Select"] ; hooks=onOp(15624,-2147483645)
+- 10: type10 parent=5 ; text="Sign Out" ; ops=["Select"] ; hooks=onOp(15624,-2147483645)
+
+## Interface 906 (174 components)
+- 0: type0 parent=-1 ; hooks=onLoad(3057)
+- 2: type0 parent=1 ; ops=["Select"]
+- 3: type0 parent=1 ; ops=["Select"]
+- 4: type0 parent=1 ; hooks=onVarpTransmit(10106) ; varpTriggers=9917
+- 23: type3 parent=0 ; ops=["","","","","","","","",""," "]
+- 24: type0 parent=0 ; hooks=onLoad(16920,59375616,59375640)
+- 25: type0 parent=0 ; hooks=onLoad(15625)
+- 31: type0 parent=29 ; ops=["Select"] ; hooks=onOp(3059,0)
+- 32: type0 parent=29 ; ops=["Select"] ; hooks=onOp(3059,1)
+- 33: type0 parent=29 ; ops=["Select"] ; hooks=onOp(3059,2)
+- 34: type0 parent=29 ; ops=["Select"] ; hooks=onOp(3059,3)
+- 35: type0 parent=29 ; ops=["Select"] ; hooks=onOp(3059,4)
+- 36: type0 parent=29 ; ops=["Select"] ; hooks=onOp(3059,5)
+- 38: type0 parent=37 ; ops=["","","","","","","","",""," "]
+- 40: type0 parent=37 ; ops=["","","","","","","","",""," "]
+- 42: type0 parent=41 ; hooks=onLoad(10896,-2147483645,-1,2828)
+- 48: type0 hidden parent=43 ; ops=["","","","","","","","",""," "]
+- 49: type0 hidden parent=43 ; ops=["","","","","","","","",""," "]
+- 55: type4 parent=53 ; text="Warning! Your session will expire within the next 5 minutes. Please log out and reload your client if you wish to continue playing." ; hooks=onLoad(10496,-2147483645,-2147483643,0)
+- 58: type4 parent=56 ; hooks=onLoad(10496,-2147483645,-2147483643,0)
+- 62: type0 parent=61 ; ops=["World select"] ; hooks=onOp(3059,1)
+- 63: type4 parent=62 ; text="World: Auto" ; hooks=onLoad(10496,-2147483645,-2147483643,0)
+- 71: type0 parent=66 ; hooks=onMouseOver(4135,59375688,12751,59375689,12752,59375690,12753) onMouseLeave(4135,59375688,12748,59375689,12749,59375690,12750) onClick(4135,59375688,12754,59375689,12755,59375690,12756) onRelease(4135,59375688,12748,59375689,12749,59375690,12750)
+- 77: type5 parent=75 ; sprite=35180 ; hooks=onMouseOver(44,-2147483645,35181) onMouseLeave(44,-2147483645,35180) onRelease(44,-2147483645,35181) onHold(44,-2147483645,35182)
+- 80: type5 parent=78 ; sprite=35183 ; hooks=onMouseOver(44,-2147483645,35184) onMouseLeave(44,-2147483645,35183) onRelease(44,-2147483645,35183) onHold(44,-2147483645,35184)
+- 81: type0 parent=65 ; ops=["Play Now"]
+- 82: type4 parent=65 ; text="Play Now"
+- 85: type0 parent=84 ; hooks=onLoad(10896,-2147483645,-1,2830)
+- 86: type4 parent=84 ; text="Queued World:" ; hooks=onLoad(10496,-2147483645,-2147483643,3)
+- 87: type4 parent=84 ; text="999"
+- 88: type4 parent=84 ; text="Position:" ; hooks=onLoad(10496,-2147483645,-2147483643,3)
+- 89: type4 parent=84 ; text="999"
+- 90: type0 parent=84 ; hooks=onMouseOver(44,59375707,27809) onMouseLeave(44,59375707,27808) onMouseRepeat(8799,"Leave Queue",-2147483645,-1) onClick(4702)
+- 94: type5 parent=93 ; sprite=23796 ; hooks=onMouseRepeat(8799,"Your selected favourite worlds",-2147483645,-1)
+- 95: type0 parent=93 ; ops=["Select","Remove"]
+- 96: type0 parent=93 ; ops=["Select","Remove"]
+- 97: type0 parent=93 ; ops=["Select","Remove"]
+- 100: type0 hidden parent=98 ; ops=["","","","","","","","",""," "]
+- 101: type0 hidden parent=98 ; ops=["","","","","","","","","","  "]
+- 102: type0 hidden parent=98 ; hooks=onLoad(15592)
+- 104: type4 parent=102 ; text="Please wait..." ; hooks=onLoad(10496,-2147483645,-2147483643,2)
+- 105: type0 parent=102 ; ops=["Select"]
+- 108: type0 parent=107 ; ops=["Select"] ; hooks=onOp(3059,0)
+- 109: type0 parent=107 ; ops=["Select"] ; hooks=onOp(3059,1)
+- 110: type0 parent=107 ; ops=["Select"] ; hooks=onOp(3059,2)
+- 117: type4 parent=116 ; text="Welcome Back" ; hooks=onLoad(10496,-2147483645,-2147483643,0)
+- 118: type4 parent=116 ; text="Display Name"
+- 119: type4 parent=116 ; text="loading..." ; hooks=onLoad(10496,-2147483645,-2147483643,3)
+- 120: type0 parent=115 ; hooks=onVarcTransmit(17078,-2147483645,59375740,59375743) ; varcTriggers=7108
+- 122: type10 parent=121 ; ops=["select"]
+- 123: type5 parent=121 ; sprite=25022 ; hooks=onLoad(13914,-2147483645,28698)
+- 125: type10 parent=124 ; ops=["select"]
+- 126: type5 parent=124 ; sprite=23812 ; hooks=onLoad(13914,-2147483645,28700)
+- 128: type10 parent=127 ; ops=["select"]
+- 129: type5 parent=127 ; sprite=23816 ; hooks=onLoad(13914,-2147483645,28703)
+- 131: type10 parent=130 ; ops=["select"]
+- 132: type5 parent=130 ; sprite=23806 ; hooks=onLoad(13914,-2147483645,28699)
+- 134: type10 parent=133 ; ops=["select"]
+- 135: type5 parent=133 ; sprite=23810 ; hooks=onLoad(13914,-2147483645,28704)
+- 137: type10 parent=136 ; ops=["select"]
+- 138: type5 parent=136 ; sprite=23835 ; hooks=onLoad(13914,-2147483645,28696)
+- 142: type0 parent=25 ; ops=["Close"] ; hooks=onOp(15615)
+- 144: type0 hidden parent=143 ; ops=["","","","","","","","","","  "]
+- 145: type0 hidden parent=143 ; ops=["","","","","","","","","","   "]
+- 146: type0 hidden parent=143 ; ops=["","","","","","","","","","    "]
+- 152: type0 hidden parent=-1
+- 154: type0 parent=-1
+- 155: type0 hidden parent=-1
+- 158: type0 parent=-1
+- 171: type0 parent=158 ; hooks=onLoad(6237,-2147483645)
+- 172: type0 hidden parent=158 ; hooks=onClick(1586)
+- 173: type3 parent=-1
+
+## Interface 907 (188 components)
+- 0: type0 parent=-1 ; hooks=onLoad(10058)
+- 5: type0 hidden parent=4 ; hooks=onLoad(16878)
+- 6: type4 parent=5 ; text="Next Week's Modifiers" ; hooks=onLoad(15618,-2147483645,0)
+- 8: type5 parent=7 ; ops=["Select"] ; sprite=21734 ; hooks=onOp(13252)
+- 12: type4 parent=11 ; text="This Week's Modifiers" ; hooks=onLoad(15618,-2147483645,0)
+- 14: type5 parent=13 ; ops=["Select"] ; hooks=onOp(13252)
+- 18: type4 parent=17 ; text="New Content" ; hooks=onLoad(15618,-2147483645,0)
+- 21: type0 parent=19 ; hooks=onLoad(9524,-2147483645,2,-1)
+- 22: type0 hidden parent=17 ; ops=["Select"]
+- 23: type0 hidden parent=17 ; ops=["Select"]
+- 24: type0 hidden parent=17 ; ops=["Select"]
+- 25: type0 hidden parent=17 ; ops=["Select"]
+- 26: type0 hidden parent=17 ; ops=["Select"]
+- 27: type0 hidden parent=17 ; ops=["Select"]
+- 28: type0 hidden parent=17 ; ops=["Select"]
+- 29: type0 hidden parent=17 ; ops=["Select"]
+- 30: type0 hidden parent=17 ; ops=["Select"]
+- 31: type0 hidden parent=17 ; ops=["Select"]
+- 32: type0 hidden parent=17 ; ops=["Select"]
+- 33: type0 hidden parent=17 ; ops=["Select"]
+- 34: type0 hidden parent=17 ; ops=["Select"]
+- 35: type0 hidden parent=17 ; ops=["Select"]
+- 36: type0 hidden parent=17 ; ops=["Select"]
+- 37: type0 parent=17 ; hooks=onVarpTransmit(9551) onVarcTransmit(9551) ; varpTriggers=6601,9663,10287,9903,10296,1751,10430,10430 ; varcTriggers=3905
+- 38: type5 parent=37 ; ops=["Select"]
+- 43: type0 hidden parent=37 ; hooks=onLoad(10048,-2147483645)
+- 44: type0 hidden parent=4 ; hooks=onVarpTransmit(10037,1,-2) ; varpTriggers=6601,10287,9903,10296,1751,10430,10430
+- 45: type4 parent=44 ; text="New Content" ; hooks=onLoad(15618,-2147483645,0)
+- 49: type0 parent=47 ; hooks=onLoad(9524,-2147483645,2,-1)
+- 50: type5 parent=46 ; ops=["Select"]
+- 51: type0 hidden parent=46 ; ops=["Select"]
+- 52: type0 hidden parent=46 ; ops=["Select"]
+- 53: type0 hidden parent=46 ; ops=["Select"]
+- 54: type0 hidden parent=46 ; ops=["Select"] ; hooks=onOp(13252)
+- 55: type0 hidden parent=46 ; ops=["Select"] ; hooks=onOp(13252)
+- 56: type0 hidden parent=46 ; ops=["Select"]
+- 57: type0 hidden parent=46 ; ops=["Select"]
+- 58: type0 hidden parent=46 ; ops=["Select"]
+- 59: type0 hidden parent=46 ; ops=["Select"] ; hooks=onOp(13252)
+- 60: type0 hidden parent=46 ; ops=["Select"] ; hooks=onOp(13252)
+- 61: type0 hidden parent=46 ; ops=["Select"] ; hooks=onOp(13252)
+- 62: type0 hidden parent=46 ; ops=["Select"] ; hooks=onOp(13252)
+- 63: type0 hidden parent=46 ; ops=["Select"] ; hooks=onOp(13252)
+- 64: type0 hidden parent=46 ; ops=["Select"]
+- 68: type0 hidden parent=44 ; hooks=onLoad(10048,-2147483645)
+- 71: type0 parent=70 ; hooks=onVarpTransmit(10037,0,-2) ; varpTriggers=6601,10287,9903,10296,1751,10430,10430
+- 72: type4 parent=71 ; hooks=onLoad(15618,-2147483645,0)
+- 77: type0 parent=75 ; hooks=onLoad(9524,-2147483645,2,-1)
+- 79: type0 hidden parent=75 ; ops=["Select"]
+- 80: type0 hidden parent=75 ; ops=["Select"]
+- 81: type0 hidden parent=75 ; ops=["Select"]
+- 82: type0 hidden parent=75 ; ops=["Select"] ; hooks=onOp(13252)
+- 83: type0 hidden parent=75 ; ops=["Select"] ; hooks=onOp(13252)
+- 84: type0 hidden parent=75 ; ops=["Select"]
+- 85: type0 hidden parent=75 ; ops=["Select"]
+- 86: type0 hidden parent=75 ; ops=["Select"]
+- 87: type0 hidden parent=75 ; ops=["Select"] ; hooks=onOp(13252)
+- 88: type0 hidden parent=75 ; ops=["Select"] ; hooks=onOp(13252)
+- 89: type0 hidden parent=75 ; ops=["Select"] ; hooks=onOp(13252)
+- 90: type0 hidden parent=75 ; ops=["Select"] ; hooks=onOp(13252)
+- 91: type0 hidden parent=75 ; ops=["Select"] ; hooks=onOp(13252)
+- 92: type0 hidden parent=75 ; ops=["Select"]
+- 96: type0 hidden parent=71 ; hooks=onLoad(10048,-2147483645)
+- 97: type0 parent=70 ; hooks=onVarpTransmit(10037,2,-2) ; varpTriggers=6601,10287,9903,10296,1751,10430,10430
+- 98: type4 parent=97 ; hooks=onLoad(15618,-2147483645,0)
+- 100: type0 parent=97 ; ops=["Select"]
+- 103: type0 parent=101 ; hooks=onLoad(9524,-2147483645,2,-1)
+- 105: type0 hidden parent=101 ; ops=["Select"]
+- 106: type0 hidden parent=101 ; ops=["Select"]
+- 107: type0 hidden parent=101 ; ops=["Select"]
+- 108: type0 hidden parent=101 ; ops=["Select"] ; hooks=onOp(13252)
+- 109: type0 hidden parent=101 ; ops=["Select"] ; hooks=onOp(13252)
+- 110: type0 hidden parent=101 ; ops=["Select"]
+- 111: type0 hidden parent=101 ; ops=["Select"]
+- 112: type0 hidden parent=101 ; ops=["Select"]
+- 113: type0 hidden parent=101 ; ops=["Select"] ; hooks=onOp(13252)
+- 114: type0 hidden parent=101 ; ops=["Select"] ; hooks=onOp(13252)
+- 115: type0 hidden parent=101 ; ops=["Select"] ; hooks=onOp(13252)
+- 116: type0 hidden parent=101 ; ops=["Select"] ; hooks=onOp(13252)
+- 117: type0 hidden parent=101 ; ops=["Select"] ; hooks=onOp(13252)
+- 118: type0 hidden parent=101 ; ops=["Select"]
+- 122: type0 hidden parent=97 ; hooks=onLoad(10048,-2147483645)
+- 125: type0 parent=123 ; hooks=onLoad(8420,59441278,59441293,59441279,59441294,"Get more keys",21218,1007)
+- 129: type0 parent=128 ; ops=["Select"] ; hooks=onLoad(6233,-2147483645,-1,28556,"") onOp(10927)
+- 131: type4 parent=128 ; text="Buy Keys" ; hooks=onLoad(10496,-2147483645,-2147483643,2)
+- 133: type0 parent=132 ; ops=["Select"] ; hooks=onLoad(6233,-2147483645,-1,28556,"") onOp(10928)
+- 135: type4 parent=132 ; text="Earn Keys" ; hooks=onLoad(10496,-2147483645,-2147483643,2)
+- 137: type0 parent=136 ; hooks=onLoad(180,-2147483645,-1,28556) onMouseRepeat(10070,"You can only redeem keys using bonds from within the game.",400,-2147483645,-1)
+- 140: type4 parent=138 ; text="Use Bonds" ; hooks=onLoad(10496,-2147483645,-2147483643,2)
+- 142: type0 parent=125 ; ops=["Close"] ; hooks=onOp(10929)
+- 144: type4 parent=143 ; text="Latest News" ; hooks=onLoad(15618,-2147483645,0)
+- 149: type0 parent=148 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 152: type0 parent=151 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 155: type0 parent=154 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 158: type0 parent=157 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 161: type0 parent=160 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 164: type0 parent=163 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 167: type0 parent=166 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 170: type0 parent=169 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 173: type0 parent=172 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 176: type0 parent=175 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 179: type0 parent=178 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 182: type0 parent=181 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 186: type4 hidden parent=185 ; text="There are currently no news articles to display.<br>Please check back later." ; hooks=onLoad(10496,-2147483645,-2147483643,0)
+- 187: type4 hidden parent=185 ; text="There are no news articles to display." ; hooks=onLoad(10496,-2147483645,-2147483643,0)
+
+## Interface 1587 (122 components)
+- 0: type0 parent=-1 ; hooks=onLoad(8420,104005633,104005752,104005634,104005753,"World Select",21218,1047)
+- 4: type10 parent=3 ; text="Regular Worlds" ; ops=["Normal Worlds"] ; hooks=onLoad(10642,-2147483645) hook21(20330)
+- 6: type10 parent=3 ; text="League Worlds" ; ops=["League Worlds"] ; hooks=onLoad(10642,-2147483645) hook21(20331)
+- 7: type5 parent=3 ; hooks=onLoad(21086,-2147483645)
+- 11: type9 parent=8 ; hooks=onLoad(10496,-2147483645,-2147483643,2)
+- 12: type0 parent=2 ; hooks=onLoad(7414,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749) onVarpTransmit(7415,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749) ; varpTriggers=5090
+- 18: type9 parent=17 ; hooks=onLoad(10496,-2147483645,-2147483643,2)
+- 23: type4 parent=22 ; text="World" ; ops=["Select"] ; hooks=onLoad(6342,-2147483645,-2147483643) onOp(11020,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749,104005659)
+- 24: type0 parent=22 ; hooks=onLoad(10896,104005657,104005658,28556)
+- 26: type0 parent=24 ; ops=["Select"] ; hooks=onOp(11020,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749,104005659)
+- 27: type0 parent=24 ; hooks=onLoad(11019,-2147483645) onVarcTransmit(11019,-2147483645) ; varcTriggers=996,997
+- 31: type0 parent=30 ; hooks=onLoad(10896,104005664,104005665,28556)
+- 33: type0 parent=31 ; ops=["Select"] ; hooks=onOp(11020,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749,104005666)
+- 34: type0 parent=31 ; hooks=onLoad(11019,-2147483645) onVarcTransmit(11019,-2147483645) ; varcTriggers=996,997
+- 35: type4 parent=30 ; text="Players" ; ops=["Select"] ; hooks=onLoad(6342,-2147483645,-2147483643) onOp(11020,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749,104005666)
+- 39: type0 parent=38 ; hooks=onLoad(10896,104005672,104005673,28556)
+- 41: type0 parent=39 ; ops=["Select"] ; hooks=onOp(11020,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749,104005674)
+- 42: type0 parent=39 ; hooks=onLoad(11019,-2147483645) onVarcTransmit(11019,-2147483645) ; varcTriggers=996,997
+- 43: type4 parent=38 ; text="Activity" ; ops=["Select"] ; hooks=onLoad(6342,-2147483645,-2147483643) onOp(11020,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749,104005674)
+- 47: type0 parent=46 ; hooks=onLoad(10896,104005680,104005681,28556)
+- 49: type0 parent=47 ; ops=["Select"] ; hooks=onOp(11020,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749,104005682)
+- 50: type0 parent=47 ; hooks=onLoad(11019,-2147483645) onVarcTransmit(11019,-2147483645) ; varcTriggers=996,997
+- 51: type4 parent=46 ; text="Location" ; ops=["Select"] ; hooks=onLoad(6342,-2147483645,-2147483643) onOp(11020,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749,104005682)
+- 55: type0 parent=54 ; hooks=onLoad(10896,104005688,104005689,28556)
+- 57: type0 parent=55 ; ops=["Select"] ; hooks=onOp(11020,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749,104005690)
+- 58: type0 parent=55 ; hooks=onLoad(11019,-2147483645) onVarcTransmit(11019,-2147483645) ; varcTriggers=996,997
+- 59: type4 parent=54 ; text="Type" ; ops=["Select"] ; hooks=onLoad(6342,-2147483645,-2147483643) onOp(11020,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749,104005690)
+- 63: type0 parent=62 ; hooks=onLoad(10896,104005696,104005697,28556)
+- 65: type0 parent=63 ; ops=["Select"] ; hooks=onOp(11020,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749,104005698)
+- 66: type0 parent=63 ; hooks=onLoad(11019,-2147483645) onVarcTransmit(11019,-2147483645) ; varcTriggers=996,997
+- 67: type5 parent=62 ; ops=["Select"] ; sprite=23802 ; hooks=onOp(11020,104005644,104005645,104005646,104005647,104005640,104005641,104005642,104005749,104005698)
+- 69: type9 parent=17 ; hooks=onLoad(10496,-2147483645,-2147483643,2)
+- 70: type0 parent=16 ; hooks=onLoad(6233,104005703,104005704,28556,"Refresh")
+- 72: type0 parent=70 ; ops=["Refresh"]
+- 73: type10 parent=16 ; text="Auto: Quiet world" ; ops=["Quiet world"] ; hooks=onLoad(10642,-2147483645) hook21(3087,1,104005749)
+- 74: type0 parent=16 ; hooks=onLoad(7793,-2147483645,21361)
+- 75: type4 parent=16 ; text="World 123" ; hooks=onLoad(11018,-2147483645)
+- 76: type0 parent=16 ; hooks=onLoad(11016,104005713,104005712,104005720,104005708,104005709,104005715,104005711,104005714,104005722,104005723) onVarpTransmit(6309,104005713,104005712,104005720,104005708,104005709,104005715,104005711,104005714,104005722,104005723) ; varpTriggers=5090
+- 78: type0 parent=77 ; hooks=onLoad(10475,-2147483645)
+- 84: type0 parent=83 ; hooks=onLoad(7699,-2147483645)
+- 85: type0 parent=83 ; hooks=onLoad(7728,-2147483645)
+- 86: type0 parent=83 ; hooks=onLoad(7729,-2147483645)
+- 87: type0 hidden parent=83 ; hooks=onLoad(8225,-2147483645)
+- 88: type0 parent=83 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645) onOp(10457,104005708,104005709,104005715,104005711,104005714,104005722,104005723)
+- 89: type4 parent=83 ; text="Settings" ; hooks=onLoad(7993,-2147483645)
+- 96: type0 parent=95 ; hooks=onLoad(7793,-2147483645,21361)
+- 98: type0 parent=97 ; hooks=onLoad(7041,-2147483645)
+- 99: type0 parent=97 ; hooks=onLoad(7042,-2147483645)
+- 100: type0 parent=97 ; hooks=onLoad(7044,-2147483645)
+- 101: type0 hidden parent=97 ; hooks=onLoad(7047,-2147483645)
+- 102: type0 parent=97 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 103: type0 hidden parent=97 ; hooks=onLoad(7060,-2147483645)
+- 105: type4 parent=104 ; text="Yes" ; hooks=onLoad(7061,-2147483645)
+- 107: type0 parent=106 ; hooks=onLoad(7062,-2147483645)
+- 108: type0 parent=106 ; hooks=onLoad(7063,-2147483645)
+- 109: type0 parent=106 ; hooks=onLoad(7065,-2147483645)
+- 110: type0 hidden parent=106 ; hooks=onLoad(7068,-2147483645)
+- 111: type0 parent=106 ; ops=["Select"] ; hooks=onLoad(4213,-2147483645)
+- 112: type0 hidden parent=106 ; hooks=onLoad(7074,-2147483645)
+- 114: type4 parent=113 ; text="No" ; hooks=onLoad(7232,-2147483645)
+- 116: type4 parent=115 ; hooks=onLoad(10496,-2147483645,-2147483643,3)
+- 119: type4 parent=117 ; text="Loading, please wait..." ; hooks=onLoad(10496,-2147483645,-2147483643,0)
+- 121: type0 parent=0 ; ops=["Close"] ; hooks=onOp(29)
+
+## Interface 1319 (44 components)
+- 0: type0 parent=-1
+- 2: type5 hidden parent=0 ; ops=["Exit"] ; sprite=2201 ; hooks=onMouseOver(44,-2147483645,2202) onMouseLeave(44,-2147483645,2201) onClick(44,-2147483645,2203)
+- 7: type5 parent=6 ; ops=["Toggle XP Display","Toggle XP Pop-up","Setup","Toggle Production Dialog"] ; sprite=2730 ; hooks=onMouseLeave(1180,-2147483645) onOp(9897,-2147483644) onMouseRepeat(1179,-2147483645)
+- 11: type5 hidden parent=0 ; ops=["Search Wiki"] ; sprite=23528 ; hooks=onOp(15388)
+- 13: type5 hidden parent=0 ; ops=["View Leagues"]
+- 18: type0 hidden parent=0 ; ops=["Toggle Metrics","RuneMetrics Settings","Open Graphs","Open Drops"] ; hooks=onMouseLeave(8805) onVarpTransmit(20498) onOp(12601,-2147483644) onMouseRepeat(8799,"RuneMetrics",-2147483645,-1) ; varpTriggers=94
+- 19: type5 parent=8 ; ops=["","","","","","Toggle run mode","Rest"] ; sprite=35514
+- 20: type4 parent=8 ; text="100%" ; hooks=onLoad(1019,-2147483645)
+- 21: type5 parent=9 ; ops=["Toggle Slayer Counter"] ; sprite=18807 ; hooks=onMouseLeave(8805) onOp(20508) onMouseRepeat(8799,"Run Energy",-2147483645,-1)
+- 22: type5 parent=9 ; sprite=20270 ; hooks=onMouseOver(44,-2147483645,18808) onMouseLeave(44,-2147483645,20270) onClick(44,-2147483645,-1)
+- 25: type5 parent=10 ; ops=["Toggle XP Display","Toggle XP Pop-up","Setup","Toggle Production Dialog"] ; sprite=18807 ; hooks=onMouseLeave(8805) onOp(9897,-2147483644) onMouseRepeat(8799,"Run Energy",-2147483645,-1)
+- 27: type5 parent=10 ; sprite=20270 ; hooks=onMouseOver(44,-2147483645,18808) onMouseLeave(44,-2147483645,20270) onClick(44,-2147483645,-1)
+- 31: type5 parent=14 ; ops=["Open World Map","Clear your marker","Open World Select","Skybox/Filters","Toggle High Contrast Mode"] ; sprite=18813 ; hooks=onLoad(334,-2147483645) onMouseLeave(8805) onVarpTransmit(334,-2147483645) onMouseRepeat(8799,"World Map",-2147483645,-1) ; varpTriggers=2391,2807,3680
+- 33: type5 parent=15 ; ops=["Open Lodestone Network","Teleport Previous Destination"] ; sprite=14333 ; hooks=onLoad(5841,-2147483645) onMouseOver(44,-2147483645,18817) onMouseLeave(44,-2147483645,18816) onVarpTransmit(5841,-2147483645) onMouseRepeat(8799,"Home Teleport",-2147483645,-1) ; varpTriggers=3
+- 36: type5 parent=17 ; ops=["Turn Run mode on","Rest"] ; sprite=18807 ; hooks=onLoad(1315,-2147483645) onMouseLeave(8805) onMouseRepeat(8799,"Run Energy",-2147483645,-1) onVarcTransmit(1740,-2147483645) ; varcTriggers=119
+- 38: type5 parent=17 ; sprite=20270 ; hooks=onMouseOver(44,-2147483645,18808) onMouseLeave(44,-2147483645,20270) onClick(44,-2147483645,-1)
+- 40: type5 parent=17 ; sprite=18819 ; hooks=onLoad(2304,86442003,86442023,86442004) onDragComplete(7001,-2147483645,-2147483643,-2147483642)
+- 41: type4 parent=17 ; text="100%" ; hooks=onLoad(1019,-2147483645)
+- 43: type5 parent=18 ; sprite=2374 ; hooks=onMouseOver(44,-2147483645,2375) onMouseLeave(44,-2147483645,2374)

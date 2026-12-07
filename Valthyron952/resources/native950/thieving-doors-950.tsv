@@ -1,0 +1,42 @@
+# Thieving fourth pass - pickable doors (RS3 wiki "Thieving" #Pickable doors / Template:Pickable Doors,
+# plus each door's own article, whose {{Object map}} gives the exact retail placement and whose
+# ===Success chance=== section gives the skilling-success parameters).
+# key<TAB>level<TAB>xp<TAB>lockpickRequired<TAB>objectId<TAB>x<TAB>y<TAB>plane<TAB>failXp<TAB>trapPercent<TAB>trapLow<TAB>trapHigh<TAB>chancePairs<TAB>lockpickChancePairs
+#   One row per real map placement: object ids 2552-2559 are reused all over the world, so a door is
+#   bound by id AND coordinate. Every placement below is the coordinate published in the door's own
+#   {{Object map}} and was confirmed present, with a Pick-lock option, in the live 950 map by
+#   tools/ThievingDoorSweep950B.java (out/thieving-doorsweep-b.log).
+#   lockpickRequired 1 = the wiki marks the door as needing a lockpick (1523 or the master thief's 42617).
+#   failXp       = experience the wiki records for a failed attempt (Cell door: "0.5 experience on failure").
+#   trapPercent  = the trap roll the door's article documents, as a percentage of maximum life points,
+#                  taken before the lock roll and with no level requirement (0 = the article documents none).
+#   trapLow/trapHigh = the {{Thieving success calculator}} "Disarming the trap" pair of that same article;
+#                  the roll is the generic skilling-success function (wiki "Skilling success chance"),
+#                  which is what the articles say ("two successive skilling success chance rolls").
+#   chancePairs  = the article's "Unlocking the door" low,high pair(s), semicolon separated. A door with
+#                  several pairs publishes a stacking bonus for consecutive failures (only the Port Sarim
+#                  cell door does: "Failing to pick the lock increases the success chance of your next
+#                  attempt, stacking up to 3 times"); the last pair is reused for every later attempt.
+#   lockpickChancePairs = the same list while carrying a lockpick, where the article publishes one
+#                  ("-" when it does not; the doors that REQUIRE a lockpick publish only the one pair,
+#                  which already assumes it). "guaranteed" = the article states the attempt cannot fail
+#                  (cell door: "Carrying a lockpick ... so much the fourth attempt is guaranteed from
+#                  level 1"); no number is invented for it.
+CELL_DOOR_PORT_SARIM	1	4.0	0	40186	3015	3182	0	0.5	0	0	0	0,100;70,175;140,250;210,325	60,300;130,375;200,450;guaranteed
+CELL_DOOR_PORT_SARIM	1	4.0	0	40186	3018	3187	0	0.5	0	0	0	0,100;70,175;140,250;210,325	60,300;130,375;200,450;guaranteed
+ARDOUGNE_NORTH_BANK_DOOR	13	15.0	0	2556	2610	3316	0	0	10	32	250	4,40	-
+ARDOUGNE_MARKET_DOOR	16	15.0	0	34812	2672	3301	0	0	0	0	0	32,250	-
+ARDOUGNE_MARKET_DOOR	16	15.0	0	34812	2672	3308	0	0	0	0	0	32,250	-
+ARDOUGNE_SEWER_GATE	31	25.0	0	2552	2655	9715	0	0	0	0	0	16,100	-
+ARDOUGNE_SEWER_GATE	31	25.0	0	2553	2655	9714	0	0	0	0	0	16,100	-
+MAGIC_AXE_HUT_DOOR	32	22.5	1	2557	3190	3957	0	0	0	0	0	24,175	-
+MAGIC_AXE_HUT_DOOR	32	22.5	1	2557	3191	3963	0	0	0	0	0	24,175	-
+MAGIC_AXE_HUT_DOOR_SPIRIT_REALM	32	22.5	1	2557	2785	4385	0	0	0	0	0	24,175	-
+MAGIC_AXE_HUT_DOOR_SPIRIT_REALM	32	22.5	1	2557	2786	4391	0	0	0	0	0	24,175	-
+PIRATES_HIDEOUT_DOOR	39	35.0	1	65717	3038	3956	0	0	0	0	0	12,87	-
+PIRATES_HIDEOUT_DOOR	39	35.0	1	65717	3041	3959	0	0	0	0	0	12,87	-
+PIRATES_HIDEOUT_DOOR	39	35.0	1	65717	3044	3956	0	0	0	0	0	12,87	-
+CHAOS_DRUID_TOWER_DOOR	46	37.5	0	2554	2565	3356	0	0	6	220	280	8,75	-
+ARDOUGNE_CASTLE_DOOR	61	50.0	0	2555	2579	3286	1	0	10	200	270	4,40	-
+ARDOUGNE_CASTLE_DOOR	61	50.0	0	2555	2579	3307	1	0	10	200	270	4,40	-
+YANILLE_AGILITY_DUNGEON_DOOR	82	50.0	1	2559	2601	9482	0	0	0	0	0	4,40	-

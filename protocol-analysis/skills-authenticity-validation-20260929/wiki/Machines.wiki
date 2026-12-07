@@ -1,0 +1,471 @@
+'''Machines''' are a branch of the [[Invention]] skill, serving as counterparts to [[devices]]. Machines were introduced with an [[Update:Invention Batch 2 Launch|update]] on [[18 September]] [[2017]].
+
+Machines are built in the initially blocked off back portion of the [[Invention Guild]]. Upon reaching 60 Invention, [[Doc]] will offer a short optional tutorial on machines (which can be skipped at any time after starting).
+
+==Mechanics==
+[[File:Machine_hotspot.png|thumb|250px|A machine hotspot.]]
+===Generator and charge===
+The first machine built is the generator. Only one generator can be built, though it can be upgraded twice. The generator converts [[divine charge]]s into 'machine charge' and distributes this to all the other machines in the guild.
+
+The generator also has a maximum power allotment, and each machine uses some amount of this allotment. Upgrading the generator provides more power, and upgraded versions of the other machines require more power. New machines can only be built if there is still enough power available for them; you can check this by hovering over the energy icon in the building interface or checking the generator. Having all 5 tier 2 machines would require a total of 260 power, and since the [[jumbo generator]] only provides 160 power (200 with a tier 3 [[Workshop (Fort Forinthry)|Workshop]] at [[Fort Forinthry]]), it is not possible to have all 5 tier 2 machines built at once.
+
+Downgrading machines give experience as the lower tier version again, but will use additional materials.
+
+[[File:InventionMachinePlacements.png|center|thumb|The positions of the machines as displayed when viewing them remotely from [[Workshop (Fort Forinthry)]]]]
+
+===Building===
+Machines are built on [[machine hotspot]]s in the Invention Guild basement. There are six hotspots and any of the machines can be built in any of the hotspots. One can build multiple copies of a single machine, except the alchemisers, which have a cap of two. Building machines costs a significant number of materials.
+
+Once built, machines can be upgraded (using more materials) to a more powerful version that processes more, but also costs more power allotment and machine charge to run.
+
+Additionally boosts can be used to build and upgrade machines.
+
+===Usage===
+Machines perform their associated action automatically at every hour, on the hour – the 'machine tick'. They run even when the player is offline. Each machine processes a different amount of actions per hour, at a specific cost of machine charge (and sometimes extra items). The inputs are processed into outputs at the machine tick.
+
+Machines will continue to process and use charge for as long as they have machine charge and input items available, and as long as there is space in the output slots.
+
+===Interfaces===
+====Generator====
+The generator shows how much machine charge and power allotment is used and available. Machine charge can be replenished with [[divine charge]]s – 3000 machine charge per divine charge.
+
+====Machines====
+[[File:Machine hotspot interface.png|thumb|250px|The Machine hotspot interface]]
+Machines have three input slots, which accept all items relevant to the machine – though items of over 500,000 [[Grand Exchange]] value each cannot be input, nor can [[Augmentation|augmented items]]. Items are processed from left to right, signified by a highlighted square around the item that will be processed at the next machine tick.
+
+The bar in the centre shows the total machine charge available in the generator, with the small marking showing how much the machine will require to fully process all of the inputs.
+
+There are three output slots, where the processed items will be placed, with an estimation of how long it will take to process everything (until either charge or inputs run out).
+
+==Machines==
+===Generators===
+{| class="wikitable align-center-1 align-center-5"
+!colspan="2"|Generator
+!Level
+!XP
+!Power allotment
+!Materials required
+|-
+|{{plinkt|Simple generator|size=25}}
+|{{skill clickpic|Invention|60}}
+|{{skill clickpic|Invention|4,250}}
+|100 {{plinkp||pic=Power (icon)}}
+|
+{|
+|{{plinktx|Connector parts|30}}
+|-
+|{{plinktx|Smooth parts|100}}
+|-
+|{{plinktx|Simple parts|100}}
+|-
+|{{plinktx|Metallic parts|30}}
+|}
+|-
+|{{plinkt|Large generator|size=25}}
+|{{skill clickpic|Invention|80}}
+|{{skill clickpic|Invention|5,250}}
+|125 {{plinkp||pic=Power (icon)}}
+|
+{|
+|{{plinktx|Precious components|30}}
+|-
+|{{plinktx|Delicate parts|100}}
+|-
+|{{plinktx|Clear parts|100}}
+|-
+|{{plinktx|Base parts|100}}
+|}
+|-
+|{{plinkt|Jumbo generator|size=25}}
+|{{skill clickpic|Invention|102}}
+|{{skill clickpic|Invention|6,350}}
+|160 {{plinkp||pic=Power (icon)}}
+|
+{|
+|{{plinktx|Powerful components|15}}
+|-
+|{{plinktx|Precious components|50}}
+|-
+|{{plinktx|Metallic parts|50}}
+|-
+|{{plinktx|Magic parts|80}}
+|}
+|}
+
+===Machines===
+{| class="wikitable sortable sticky-header align-center-1 align-center-5 align-center-7 align-center-9"
+!colspan="2" | Machine
+!Level
+!XP
+!Power<br>required
+!Materials<br>required
+!Capacity
+!Running<br>costs
+!Hourly<br>production
+!Description
+|-
+| {{plinkt|Automatic hide tanner|size=25}}
+| {{skill clickpic|Invention|93}}
+| {{skill clickpic|Invention|2,950}}
+| 25 {{plinkp||pic=Power (icon)}}
+|
+{|
+|{{plinktx|Needle|50}}
+|-
+|{{plinktx|Protective components|3}}
+|-
+|{{plinktx|Deflecting parts|100}}
+|-
+|{{plinktx|Padded parts|30}}
+|}
+|10,000
+|225 machine charge per hour
+|45
+| rowspan="2" |Tans all types of hides (excluding [[yak-hide]]) into leather with no coin cost
+|-
+| {{plinkt|Optimised hide tanner|size=25}}
+| {{skill clickpic|Invention|111}}
+| {{skill clickpic|Invention|6,800}}
+|50 {{plinkp||pic=Power (icon)}}
+|
+{|
+|{{plinktx|Thread|100}}
+|-
+|{{plinktx|Protective components|10}}
+|-
+|{{plinktx|Evasive components|10}}
+|-
+|{{plinktx|Cover parts|100}}
+|}
+|30,000
+|840 machine charge per hour
+|140
+|-
+| {{plinkt|Partial potion producer|size=25}}
+| {{skill clickpic|Invention|90}}
+| {{skill clickpic|Invention|2,875}}
+| 20 {{plinkp||pic=Power (icon)}}
+|
+{|
+|{{plinktx|Living components|15}}
+|-
+|{{plinktx|Smooth parts|125}}
+|-
+|{{plinktx|Clear parts|250}}
+|-
+|{{plinktx|Organic parts|250}}
+|}
+|3,750
+|75 machine charge per hour<br />1 {{plink|vial of water}} per herb
+|13
+| rowspan="2" |Turns clean herbs into unfinished potions<br>Does not benefit from the [[scroll of cleansing]]
+|-
+| {{plinkt|Partial potion producer DX|size=25}}
+| {{skill clickpic|Invention|114}}
+| {{skill clickpic|Invention|6,950}}
+| 50 {{plinkp||pic=Power (icon)}}
+|
+{|
+|{{plinktx|Healthy components|30}}
+|-
+|{{plinktx|Living components|30}}
+|-
+|{{plinktx|Base parts|100}}
+|-
+|{{plinktx|Clear parts|250}}
+|}
+|13,000
+|210 machine charge per hour<br />1 {{plink|vial of water}} per herb
+|40
+|-
+| {{plinkt|Plank maker (machine)|size=25}}
+| {{skill clickpic|Invention|99}}
+| {{skill clickpic|Invention|3,100}}
+| 30 {{plinkp||pic=Power (icon)}}
+|
+{|
+|{{plinktx|Saw|10}}
+|-
+|{{plinktx|Direct components|10}}
+|-
+|{{plinktx|Crafted parts|150}}
+|-
+|{{plinktx|Simple parts|150}}
+|}
+|2,500
+|225 machine charge per hour
+|13
+| rowspan="2" |Turns logs into planks with no coin cost
+|-
+| {{plinkt|High capacity plank maker|size=25}}
+| {{skill clickpic|Invention|117}}
+| {{skill clickpic|Invention|7,100}}
+| 65 {{plinkp||pic=Power (icon)}}
+|
+{|
+|{{plinktx|Precise components|20}}
+|-
+|{{plinktx|Sharp components|20}}
+|-
+|{{plinktx|Living components|30}}
+|-
+|{{plinktx|Crafted parts|300}}
+|}
+|7,500
+|600 machine charge per hour
+|40
+|-
+| {{plinkt|Alchemiser|size=25}}
+| {{skill clickpic|Invention|72}}
+| {{skill clickpic|Invention|2,425}}
+| 20 {{plinkp||pic=Power (icon)}}
+|
+{|
+|{{plinktx|Imbued components|5}}
+|-
+|{{plinktx|Delicate parts|125}}
+|-
+|{{plinktx|Clear parts|250}}
+|-
+|{{plinktx|Magic parts|250}}
+|}
+|1,500
+|45 machine charge per hour<br>5 {{plink|fire rune}} per item<br>1 {{plink|nature rune}} per item
+|8
+| rowspan="2" |Casts [[High Level Alchemy]] on inputs.
+|-
+| {{plinkt|Alchemiser mk. II|size=25}}
+| {{skill clickpic|Invention|108}}
+| {{skill clickpic|Invention|6,650}}
+| 55 {{plinkp||pic=Power (icon)}}
+|
+{|
+|{{plinktx|Fire battlestaff|10}}
+|-
+|{{plinktx|Imbued components|10}}
+|-
+|{{plinktx|Pious components|10}}
+|-
+|{{plinktx|Spiritual parts|100}}
+|}
+|5,000
+|150 machine charge per hour<br />1 {{plink|nature rune}} per item
+|25
+|-
+| {{plinkt|Auto disassembler|size=25}}
+| {{skill clickpic|Invention|60}}
+| {{skill clickpic|Invention|4,250}}
+| 30 {{plinkp||pic=Power (icon)}}
+|
+{|
+|{{plinktx|Direct components|5}}
+|-
+|{{plinktx|Base parts|100}}
+|-
+|{{plinktx|Head parts|100}}
+|-
+|{{plinktx|Simple parts|200}}
+|}
+|7,500
+|180 machine charge per hour
+|35
+| rowspan="2" |[[Disassemble]]s input items<br>Uses the player's current [[junk chance reduction]]
+|-
+|{{plinkt|Auto disassembler mk. II|size=25}}
+| {{skill clickpic|Invention|81}}
+| {{skill clickpic|Invention|5,300}}
+|40 {{plinkp||pic=Power (icon)}}
+|
+{|
+|{{plinktx|Sharp components|10}}
+|-
+|{{plinktx|Head parts|100}}
+|-
+|{{plinktx|Tensile parts|200}}
+|-
+|{{plinktx|Flexible parts|200}}
+|}
+|13,000
+|230 machine charge per hour
+|60
+|}
+
+==Analysis==
+===Cumulative requirements===
+The material requirements to build both tiers of a machine (three tiers for generator) at once.
+{| class="wikitable"
+!Machine
+!Material
+|-
+|[[Jumbo generator]]
+|100 {{plinkp|Base parts}}, 100 {{plinkp|Clear parts}}, 30 {{plinkp|Connector parts}}, 100 {{plinkp|Delicate parts}}, 80 {{plinkp|Magic parts}}<br />80 {{plinkp|Metallic parts}}, 100 {{plinkp|Simple parts}}, 100 {{plinkp|Smooth parts}}, 15 {{plinkp|Powerful components}}, 80 {{plinkp|Precious components}}
+|-
+|[[Optimised hide tanner]]
+|50 {{plinkp|Needle}}, 100 {{plinkp|Thread}}, 100 {{plinkp|Cover parts}}, 100 {{plinkp|Deflecting parts}}<br />100 {{plinkp|Padded parts}}, 10 {{plinkp|Evasive components}}, 13 {{plinkp|Protective components}}
+|-
+|[[Partial potion producer DX]]
+|100 {{plinkp|Base parts}}, 500 {{plinkp|Clear parts}}, 250 {{plinkp|Organic parts}}<br />125 {{plinkp|Smooth parts}}, 30 {{plinkp|Healthy components}}, 45 {{plinkp|Living components}}
+|-
+|[[High capacity plank maker]]
+|10 {{plinkp|Saw}}, 450 {{plinkp|Crafted parts}}, 150 {{plinkp|Simple parts}}, 10 {{plinkp|Direct components}}<br />30 {{plinkp|Living components}}, 20 {{plinkp|Precise components}}, 20 {{plinkp|Sharp components}}
+|-
+|[[Alchemiser mk. II]]
+|10 {{plinkp|Fire battlestaff}}, 250 {{plinkp|Clear parts}}, 125 {{plinkp|Delicate parts}}, 250 {{plinkp|Magic parts}}<br />100 {{plinkp|Spiritual parts}}, 15 {{plinkp|Imbued components}}, 10 {{plinkp|Pious components}}
+|-
+|[[Auto disassembler mk. II]]
+|100 {{plinkp|Base parts}}, 200 {{plinkp|Flexible parts}}, 200 {{plinkp|Head parts}}, 200 {{plinkp|Simple parts}}<br />200 {{plinkp|Tensile parts}}, 5 {{plinkp|Direct components}}, 10 {{plinkp|Sharp components}}
+|}
+
+===Output and maintenance===
+A [[divine charge]] costs {{NoCoins|{{GEP|Divine charge}}|c}} and provides 3,000 machine charge, so each machine charge costs the same as a single charge: {{NoCoins|{{#vardefineecho:pc|{{#expr:{{GEP|Divine charge}}/3000}}}} round 2|c}}. The output and cost of each machine (including secondary ingredients such as [[vial of water|vials of water]], [[nature rune]]s, and [[fire rune]]s) are listed below:
+{| class="wikitable align-center-5 align-center-6 align-left-1 align-right-7 align-right-8"
+! rowspan="2" |Machine
+! rowspan="2" |Items per hour
+! colspan="2" |Machine charge
+! colspan="2" |Secondary ingredient(s)
+! colspan="2" |Cost
+|-
+!Per item
+!Hourly
+!Per item
+!Hourly
+!Per item
+!Hourly
+|-
+|[[Automatic hide tanner]]
+|45
+|{{#expr: 225/45 round 2}}
+|225
+|{{NA}}
+|{{NA}}
+|{{coins|{{#var:pc}}*225/45 round 0}}
+|{{coins|{{#var:pc}}*225 round 0}}
+|-
+|[[Optimised hide tanner]]
+|140
+|{{#expr: 840/140 round 2}}
+|840
+|{{NA}}
+|{{NA}}
+|{{coins|{{#var:pc}}*840/140 round 0}}
+|{{coins|{{#var:pc}}*840 round 0}}
+|-
+|[[Partial potion producer]]
+|13
+|{{#expr: 75/13 round 2}}
+|75
+|1 {{plinkp|Vial of water}}
+|13 {{plinkp|Vial of water}}
+|{{coins|{{#var:pc}}*75/13 + {{GEP|Vial of water}} round 0}}
+|{{coins|{{#var:pc}}*75 + {{GEP|Vial of water|13}} round 0}}
+|-
+|[[Partial potion producer DX]]
+|40
+|{{#expr: 210/40 round 2}}
+|210
+|1 {{plinkp|Vial of water}}
+|40 {{plinkp|Vial of water}}
+|{{coins|{{#var:pc}}*210/40 + {{GEP|Vial of water}} round 0}}
+|{{coins|{{#var:pc}}*210 + {{GEP|Vial of water|40}} round 0}}
+|-
+|[[Plank maker (machine)|Plank maker]]
+|13
+|{{#expr: 225/13 round 2}}
+|225
+|{{NA}}
+|{{NA}}
+|{{coins|{{#var:pc}}*225/13 round 0}}
+|{{coins|{{#var:pc}}*225 round 0}}
+|-
+|[[High capacity plank maker]]
+|40
+|{{#expr: 600/40 round 2}}
+|600
+|{{NA}}
+|{{NA}}
+|{{coins|{{#var:pc}}*600/40 round 0}}
+|{{coins|{{#var:pc}}*600 round 0}}
+|-
+|[[Alchemiser]]
+|8
+|{{#expr: 45/8 round 2}}
+|45
+|1 {{plinkp|Nature rune}}, 5 {{plinkp|Fire rune}}
+|8 {{plinkp|Nature rune}}, 40 {{plinkp|Fire rune}}
+|{{coins|{{#var:pc}}*45/8 + {{GEP|Nature rune}} + {{GEP|Fire rune|5}} round 0}}
+|{{coins|{{#var:pc}}*45 + ({{GEP|Nature rune}} + {{GEP|Fire rune|5}})*8 round 0}}
+|-
+|[[Alchemiser mk. II]]
+|25
+|{{#expr: 150/25 round 2}}
+|150
+|1 {{plinkp|Nature rune}}
+|25 {{plinkp|Nature rune}}
+|{{coins|{{#var:pc}}*150/25 + {{GEP|Nature rune}} round 0}}
+|{{coins|{{#var:pc}}*150 + {{GEP|Nature rune|25}} round 0}}
+|-
+|[[Auto disassembler]]
+|35
+|{{#expr: 180/35 round 2}}
+|180
+|{{NA}}
+|{{NA}}
+|{{coins|{{#var:pc}}*180/35 round 0}}
+|{{coins|{{#var:pc}}*180 round 0}}
+|-
+|[[Auto disassembler mk. II]]
+|60
+|{{#expr: 230/60 round 2}}
+|230
+|{{NA}}
+|{{NA}}
+|{{coins|{{#var:pc}}*230/60 round 0}}
+|{{coins|{{#var:pc}}*230 round 0}}
+|}
+
+==Money making guide==
+{{Mmgsection|Operating the Alchemiser mk. II|Operating partial potion producer DX|Using the auto disassembler mk. II to make empty divine charge|Operating high capacity plank maker|Operating optimised hide tanner|Operating partial potion producer DX}}
+
+==Transcript==
+{{Hastranscript|scenery}}
+
+==Update history==
+{{UH|
+* {{UL|type=hidden|update=New Foundations & DXP! - This Week In RuneScape|date=13 February 2023}}
+** Maximum possible machine power increased, available as an upgrade from [[Fort Forinthry]].
+** Players can no longer have more than two alchemiser-type machines built in the Invention Guild. If more than two of them were built before the update, the lowest tier ones were removed and their content was sent to the player's bank.
+
+* {{UL|type=patch|update=This Week In RuneScape: Improvements, Fixes & Senntisten Archaeology|date=9 August 2021}}
+** In-progress [[Urns]] can no longer be stored in Invention machine inventories.
+
+* {{UL|type=ninja|update=TWIR - Violet is Blue Too, Yak Track And More!|date=14 December 2020}}
+** Players will now receive log in and update messages whenever their Invention machines have finished processing their inputs, run out of secondary inputs, or run out of charges.
+*** These messages can be toggled in the Login Messages or Notification Messages option menus.
+** [[Auto disassembler]] machines will now display the correct processing time for items disassembled in batches, such as ammunition.
+*** The charge used to process such items will now be correctly calculated and consumed.
+
+* {{UL|type=patch|update=This Week In RuneScape - 03/08/20#patch-notes|date=3 August 2020}}
+** The correct icon will now display when selecting an invention machine to build.
+
+* {{UL|type=patch|update=Patch Notes (28 August 2018)|date=28 August 2018}}
+** The Auto Disassembler and Auto Alcher should no longer hold reclaimable items such as rune pouches, which was effectively allowing players to receive multiples of these items.
+
+* {{UL|type=hotfix|update=Patch Notes (25 September 2017)|date=22 September 2017}}
+** Machine batch disassembly now does multiple batches per machine tick.
+
+* {{UL|type=hotfix|update=Patch Notes (25 September 2017)|date=21 September 2017}}
+** Several checks for machine charge usage were fixed.
+
+* {{UL|type=hotfix|update=Patch Notes (25 September 2017)|date=19 September 2017}}
+** An issue where machines were not running correctly was fixed.
+** An issue with the 'withdraw products' option on a machine was fixed.
+
+* {{UL|type=hotfix|update=Patch Notes (25 September 2017)|date=18 September 2017}}
+** The checks behind creating a tier 2 machine to ensure the tier 1 is already built were tightened.
+
+* {{UL|type=update|update=Invention Batch 2 Launch|date=18 September 2017}}
+** Added to game.
+}}
+
+{{Machines}}
+{{Invention}}

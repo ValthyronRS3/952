@@ -1,0 +1,116 @@
+SCRIPT 12201 SWITCHES [{1: 1, 2: 5, 3: 9, 4: 13, 5: 17, 6: 21}]
+0 035e iload        0
+1 0895 gosub        12076
+2 0592 istore       6
+3 0511 push         (2, 'null')
+4 0717 sstore       0
+5 0511 push         (2, 'null')
+6 0717 sstore       1
+7 035e iload        6
+8 0511 push         (0, 486)
+9 0412 branch_ne    1
+10 0713 branch       42
+11 035e iload        6
+12 0511 push         (0, -1)
+13 0412 branch_ne    1
+14 0713 branch       38
+15 035e iload        5
+16 0511 push         (0, 1)
+17 0647 branch_eq    1
+18 0713 branch       15
+19 035e iload        6
+20 035e iload        1
+21 0895 gosub        12078
+22 0717 sstore       0
+23 025a sload        0
+24 0511 push         (2, '<br>This perk uses up two slots on a gizmo.')
+25 0267              2
+26 0717 sstore       1
+27 035e iload        6
+28 0511 push         (0, 32816)
+29 0511 push         (0, 0)
+30 07a3              0
+31 035e iload        2
+32 033b              0
+33 0713 branch       18
+34 035e iload        6
+35 035e iload        1
+36 0895 gosub        12078
+37 0717 sstore       0
+38 025a sload        0
+39 0511 push         (2, '<br>')
+40 035e iload        6
+41 0511 push         (0, 32832)
+42 0511 push         (0, 0)
+43 07a3              0
+44 0267              3
+45 0717 sstore       1
+46 035e iload        6
+47 0511 push         (0, 32800)
+48 0511 push         (0, 0)
+49 07a3              0
+50 035e iload        2
+51 033b              0
+52 0713 branch       7
+53 0511 push         (2, 'None')
+54 0717 sstore       0
+55 0511 push         (2, 'No perk in this slot.')
+56 0717 sstore       1
+57 0511 push         (0, -1)
+58 035e iload        2
+59 033b              0
+60 035e iload        6
+61 0511 push         (0, 32880)
+62 072a              0
+63 0511 push         (0, 1)
+64 00ab              1
+65 0713 branch       31
+66 035e iload        1
+67 051a switch       0
+68 0713 branch       24
+69 0511 push         (0, 24238)
+70 035e iload        3
+71 033b              0
+72 0713 branch       23
+73 0511 push         (0, 24239)
+74 035e iload        3
+75 033b              0
+76 0713 branch       19
+77 0511 push         (0, 24240)
+78 035e iload        3
+79 033b              0
+80 0713 branch       15
+81 0511 push         (0, 24253)
+82 035e iload        3
+83 033b              0
+84 0713 branch       11
+85 0511 push         (0, 10564)
+86 035e iload        3
+87 033b              0
+88 0713 branch       7
+89 0511 push         (0, 10600)
+90 035e iload        3
+91 033b              0
+92 0713 branch       3
+93 0511 push         (0, -1)
+94 035e iload        3
+95 033b              0
+96 0713 branch       3
+97 0511 push         (0, -1)
+98 035e iload        3
+99 033b              0
+100 035e iload        4
+101 0511 push         (0, -1)
+102 0412 branch_ne    1
+103 0713 branch       3
+104 025a sload        0
+105 035e iload        4
+106 03c8              0
+107 0511 push         (0, 3876)
+108 025a sload        1
+109 035e iload        2
+110 0511 push         (0, -1)
+111 0511 push         (2, 'sii')
+112 035e iload        2
+113 054b              0
+114 0495 return       0

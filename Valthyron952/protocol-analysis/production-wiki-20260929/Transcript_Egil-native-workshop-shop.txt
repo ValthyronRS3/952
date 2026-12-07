@@ -1,0 +1,92 @@
+{{Dialogue|npc}}
+{{Incomplete|Dialogue for exchanging cannons and for unknown brackets of sword rating percentages}}
+
+==Talk to==
+* '''Egil:''' Welcome to the Artisans' Workshop. We've got normal smithing in the front, and burial smithing in the back! 
+* '''Egil:''' Also, I... my cousin will occasionally stop by and hand you some ceremonial sword plans to complete for extra experience.
+* {{Tselect|What would you like to say?}}
+** {{Topt|What's a ceremonial sword?}}
+*** '''Egil:''' A ceremonial sword distinguishes the wielder from his peers. They are items of beauty and craftsmanship that are favoured by officers and the very rich.
+*** '''Player:''' I'm guessing they're expensive?
+*** '''Egil:''' Quite so. We use only the purest metal to get the most malleable and perfect swords. Each blade requires a lot of ore, which we smelt into a pure, dense metal. But if we give you some plans, we'll supply all the materials so you'll be able to freely smith your ceremonial sword!
+*** {{Tact|previous}}
+** {{topt|Can you show me how to make a ceremonial sword?}}
+*** {{Qact|The player enters an instance of the workshop, wherein the ceremonial sword interface opens and a tutorial begins.}}
+*** {{Tbox|You need to hammer the sword into the design above.}}
+*** {{Tbox|Choose points along the sword, hammering away as it cools. Once the sword is cool, you will no longer be able to work the sword.}}
+*** {{Qact|A soft hit is performed on the upper-right corner of the sword.}}
+*** {{Tbox|There are different strengths of 'hit'.}}
+*** {{Tbox|A hard hit can make a dent of 0-5cm on your sword.|pic=Hammer detail.png}}
+*** {{Qact|A hard hit is performed on the upper-right corner of the sword.}}
+*** {{Tbox|A medium hit can make a dent of 0-3cm on your sword.|pic=Hammer detail.png}}
+*** {{Qact|A medium hit is performed on the lower-right corner of the sword.}}
+*** {{Tbox|A soft hit can make a dent of 0-2cm on your sword.|pic=Hammer detail.png}}
+*** {{Qact|A soft hit is performed on the lower-right corner of the sword.}}
+*** {{Tbox|A careful hit will always make a dent of 1cm on your sword, but will take twice the time and will cool your sword quicker.|pic=Hammer detail.png}}
+*** {{Qact|A careful hit is performed on the lower-right corner of the sword.}}
+*** {{Tbox|Be careful: if you make a dent of more than 6cm on the breadth of the blade, or 8cm on the point, the sword will shatter.|pic=Hammer detail.png}}
+*** '''Egil:''' Once your sword is as close to the plans as possible, or it has cooled down, speak to me.
+*** {{Qact|Sten walks over to face Egil.}}
+*** '''Egil:''' I'll reward you with extra experience based on how closely you kept to the design.
+*** {{Qact|The screen fades out to black then back in; the player is back in the non-instanced workshop.}}
+** {{Topt|Can you rate my sword?|cond=If the player has ceremonial sword plans in their backpack}}
+*** {{Tact|removes=the ceremonial sword plans}}
+*** {{Tact|(If the sword was between [unknown] to 99%:}} <!-- lower bound is ≤ 88 -->
+**** {{RSFont|Your sword is awarded [number]% of its potential experience. Reasonable work.}}
+*** {{Tact|(For other ranges:)}}
+**** {{Transcript missing}}
+**** Your sword is awarded [number]% of its potential experience.
+** {{topt|Who are you?}}
+*** '''Egil:''' I am Egil, ceremonial sword specialist and, apparently, one of the workshop's more senior artisans.
+*** '''Player:''' Apparently?
+*** '''Egil:''' I don't hold much stock in titles. They garnish the ego, but are rather impractical.
+*** {{Tact|previous}}
+** {{Topt|Can I change my cannon?}}
+*** {{Tcond|If the player doesn't have a cannon:}}
+**** '''Egil:''' I'm afraid you don't have any cannon upgrades unlocked. You can unlock golden and royale cannon upgrades here at my store, or different upgrades through other methods you may uncover on your travels.
+**** {{Tact|previous}}
+*** {{Tcond|Otherwise:}}
+**** {{Anchor|cannon}} {{Tselect|Choose an option:}}
+***** {{Topt|Dwarf multicannon.}}
+****** {{Tact|(If the player did not bring their existing multicannon in their backpack:)}}
+******* {{RSFont|You need to bring a golden, royale, or siege engine multicannon to exchange for a normal dwarf multicannon.}}
+******* '''Egil:''' Don't waste my time, we're not giving you multicannons for free! You'll need to bring in a multicannon and I'll convert it.
+******* {{Tact|initial}}
+****** {{Tact|(Otherwise:)}}
+******* {{Transcript missing}}
+***** {{Topt|Gold multicannon.}}
+****** {{Tact|(If the player did not bring their existing multicannon in their backpack:)}}
+******* {{RSFont|You need to bring a normal, royale, or siege engine multicannon to exchange for a golden dwarf multicannon.}}
+******* '''Egil:''' Don't waste my time, we're not giving you multicannons for free! You'll need to bring in a multicannon and I'll convert it.
+******* {{Tact|initial}}
+****** {{Tact|(Otherwise:)}}
+******* {{Transcript missing}}
+***** {{Topt|Royale multicannon.|cond=If the player has unlocked the royale cannon:}}
+****** {{Tact|(If the player did not bring their existing multicannon in their backpack:)}}
+******* {{RSFont|You need to bring a normal, golden, or siege engine multicannon to exchange for a royale dwarf multicannon.}}
+******* '''Egil:''' Don't waste my time, we're not giving you multicannons for free! You'll need to bring in a multicannon and I'll convert it.
+******* {{Tact|initial}}
+****** {{Tact|(Otherwise:)}}
+******* {{Transcript missing}}
+** {{Topt|[More...]}}
+*** {{Tselect|What would you like to say:}}
+**** {{topt|Luminite Injector?}}
+***** '''Player:''' What is a luminite injector?
+***** '''Egil:''' If you activate it anywhere in the workshop, it'll overload the pipes within the workshop, causing you and everyone else to generate more progress while smithing!
+***** '''Player:''' That sounds dangerous. How long does it last?
+***** '''Egil:''' Ah, the workshop can take it! She might burst a pipe every now and then, though. They each last for 5 minutes, but you can queue several up to work at once.
+***** {{Tcond|If luminite injectors are active:}}
+****** '''Egil:''' In fact, there is one active right now! It'll expire in [time given in minutes and seconds].
+***** {{Tact|initial}}
+**** {{topt|Are there any rewards?}}
+***** {{Tact|opens=Artisans' Workshop Reward Shop}}
+**** {{topt|Goodbye.}}
+***** {{Tact|end}}
+**** {{topt|[More...]}}
+***** {{Tact|initial}}
+
+==Rewards==
+* {{Tact|opens=Artisans' Workshop Reward Shop}}
+
+==Change cannon==
+* {{Tact|above2|cannon}}

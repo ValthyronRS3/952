@@ -1,0 +1,67 @@
+{{Dialogue|scenery}}
+
+==Turn on / Change season==
+* {{tselect|Switch to which season?}}
+** {{topt|Spring.}}
+*** {{tcond|If spring is already the selected season:}}
+**** {{anchor|already}} {{RSFont|Your farm is already artificially in that season.|colour=#eb2f2f}}
+**** {{tact|pop-up}}
+***** {{pop-up|Your farm is already<br>artificially in that season.|warning=yes}}
+*** {{tcond|If spring is not already the selected season:}}
+**** {{qact|Skybox changes.}}  <!-- buggy: spring rain effect is not consistently applied; also when turning off seasonaliser during natural spring time -->
+**** {{RSFont|Your farm is now in artifical spring.}}
+**** {{tact|pop-up}}
+***** {{pop-up|Your farm is now in artifical<br>spring.}}
+**** {{RSFont|The seasonaliser has no effect on the crown, cloak, pet or armour of seasons.}} <!-- filtered -->
+** {{topt|Summer.}}
+*** {{tcond|If summer is already the selected season:}}
+**** {{tact|above|already}}
+*** {{tcond|If summer is not already the selected season:}}
+**** {{qact|Skybox changes.}}
+**** {{RSFont|Your farm is now in artifical summer.}}
+**** {{tact|pop-up}}
+**** {{RSFont|The seasonaliser has no effect on the crown, cloak, pet or armour of seasons.}} <!-- filtered -->
+***** {{pop-up|Your farm is now in artifical<br>summer.}}
+** {{topt|Autumn.}}
+*** {{tcond|If autumn is already the selected season:}}
+**** {{tact|above|already}}
+*** {{tcond|If autumn is not already the selected season:}}
+**** {{qact|Skybox changes.}}
+**** {{RSFont|Your farm is now in artifical autumn.}}
+**** {{tact|pop-up}}
+***** {{pop-up|Your farm is now in artifical<br>autumn.}}
+**** {{RSFont|The seasonaliser has no effect on the crown, cloak, pet or armour of seasons.}} <!-- filtered -->
+** {{topt|Winter.}}
+*** {{tcond|If winter is already the selected season:}}
+**** {{tact|above|already}}
+*** {{tcond|If winter is not already the selected season:}}
+**** {{qact|Skybox changes.}}
+**** {{RSFont|Your farm is now in artifical winter.}}
+**** {{tact|pop-up}}
+***** {{pop-up|Your farm is now in artifical<br>winter.}}
+**** {{RSFont|The seasonaliser has no effect on the crown, cloak, pet or armour of seasons.}} <!-- filtered -->
+** {{topt|Switch off seasonaliser.}}
+*** {{tcond|If the seasonaliser is already off:}}
+**** {{RSFont|The seasonaliser is already switched off.|colour=#eb2f2f}}
+**** {{tact|pop-up}}
+***** {{pop-up|The seasonaliser is already<br>switched off.|warning=yes}}
+*** {{tcond|If the seasonaliser is not already off:}}
+**** {{qact|Skybox changes.}}  <!-- technically doesn't change when selected season and natural season are the same, however it does reapply the skybox, e.g. rain during spring can start/stop -->
+**** {{RSFont|Your farm is now in [season].}}
+**** {{tact|pop-up}}
+***** {{pop-up|Your farm is now in [season].}}
+
+==Check season==
+* {{RSFont|Your farm is now in [natural season].}}
+* {{RSFont|The seasonaliser has no effect on the crown, cloak, pet or armour of seasons.}} <!-- filtered -->
+
+==Entering the farm==
+* {{tcond|If the seasonaliser is off:}}
+** {{RSFont|Your farm is now in [natural season].}}
+* {{tcond|If the seasonaliser is on:}}
+** {{tact|(One of the following is shown, depending on the selected season:)}}
+*** {{RSFont|Your farm is now in artifical spring.}}
+*** {{RSFont|Your farm is now in artifical summer.}}
+*** {{RSFont|Your farm is now in artifical autumn.}}
+*** {{RSFont|Your farm is now in artifical winter.}}
+** {{RSFont|The seasonaliser has no effect on the crown, cloak, pet or armour of seasons.}} <!-- filtered -->

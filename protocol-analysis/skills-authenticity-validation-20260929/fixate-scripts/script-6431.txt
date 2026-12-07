@@ -1,0 +1,14 @@
+SCRIPT 6431 SWITCHES []
+0 0030 getvarbit    9943552
+1 0511 push         (0, 1)
+2 0647 branch_eq    4
+3 0895 gosub        13749
+4 0511 push         (0, 1)
+5 0647 branch_eq    1
+6 0713 branch       2
+7 0511 push         (0, 1)
+8 0495 return       0
+9 0511 push         (0, 0)
+10 0495 return       0
+11 0511 push         (0, -1)
+12 0495 return       0

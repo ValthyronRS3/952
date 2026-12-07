@@ -1,0 +1,87 @@
+SCRIPT 6455 SWITCHES []
+0 035e iload        0
+1 0511 push         (0, 1)
+2 0647 branch_eq    1
+3 0713 branch       12
+4 0511 push         (0, -1)
+5 0195 setvar       34056960
+6 0511 push         (0, 0)
+7 0195 setvar       34058496
+8 0511 push         (0, 0)
+9 0511 push         (0, 0)
+10 0511 push         (0, 10)
+11 0511 push         (0, 200)
+12 0511 push         (0, 1)
+13 0511 push         (0, 1)
+14 0895 gosub        6443
+15 0713 branch       13
+16 01ca getvar       34056960
+17 0030 getvarbit    172288
+18 0647 branch_eq    1
+19 0713 branch       9
+20 0030 getvarbit    172288
+21 0511 push         (0, 0)
+22 00ab              1
+23 0713 branch       5
+24 035e iload        0
+25 0511 push         (0, 0)
+26 0647 branch_eq    1
+27 0713 branch       1
+28 0495 return       0
+29 0895 gosub        6473
+30 0895 gosub        15002
+31 0030 getvarbit    172288
+32 0511 push         (0, 1)
+33 03f2              1
+34 0713 branch       1
+35 0495 return       0
+36 0030 getvarbit    172288
+37 0895 gosub        7487
+38 0030 getvarbit    172288
+39 0895 gosub        7488
+40 0511 push         (0, 0)
+41 0511 push         (0, 0)
+42 0511 push         (0, 10)
+43 0511 push         (0, 200)
+44 0511 push         (0, 1)
+45 0511 push         (0, 1)
+46 0895 gosub        6443
+47 0511 push         (0, -1)
+48 0511 push         (0, -1)
+49 0030 getvarbit    8791296
+50 0895 gosub        6454
+51 0511 push         (0, -1)
+52 0195 setvar       34245376
+53 0511 push         (0, 22)
+54 0895 gosub        10993
+55 0511 push         (0, 1)
+56 0511 push         (0, 85918168)
+57 00e4              0
+58 0511 push         (0, 1)
+59 0511 push         (0, 85918143)
+60 00e4              0
+61 0030 getvarbit    172288
+62 0895 gosub        6876
+63 0895 gosub        6873
+64 0895 gosub        6878
+65 0895 gosub        6880
+66 0030 getvarbit    172288
+67 0511 push         (0, 1)
+68 0647 branch_eq    1
+69 0713 branch       12
+70 0511 push         (0, 1)
+71 0195 setvar       34058240
+72 0511 push         (0, 85918039)
+73 0511 push         (0, 0)
+74 0109              0
+75 0511 push         (0, 1)
+76 0647 branch_eq    1
+77 0713 branch       3
+78 0511 push         (0, 6373)
+79 0511 push         (0, 1)
+80 03c6              0
+81 0713 branch       2
+82 0511 push         (0, 0)
+83 0195 setvar       34058240
+84 0895 gosub        13254
+85 0495 return       0

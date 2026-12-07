@@ -1,0 +1,14 @@
+# SKILLS15 hunter (4-5 Oct 2026): trap definitions added by the pass, read by Native950HunterCreatures.loadTraps() after
+# hunter-traps-950.tsv (the same 8 columns; kept in its own file so the mixed-EOL table is only ever edited in place).
+#
+# Player sequences changed in hunter-traps-950.tsv: 5267/5271 were the Young tree [Dismantle] / failed Net trap locs' own
+# objectAnimation (950 defs; frame groups 22660/22664 = loc family) and 5275 a kebbit sequence (910 TrapAction.HunterNPC
+# lists 5275/5277 as the kebbit's), so they were played on the wrong model. Net traps now lay with 5215 and are taken with
+# 5212 (INFERRED: both sit in the 2006 player Hunter frame-group family 13897-13906 beside 5207 snare check and 5236 teasing
+# stick); deadfalls are set and taken with 5208 (910 TrapAction.Traps BOULDER_TRAP "set emote, remove emote" = 5208, 5208).
+#
+# Rockodile (wiki Plover bird: "set up a trap using the nearby rockodiles and a log"; 950 defs: 109405 Rockodile [Set trap]
+# x5 at 3275-3288,2663-2684; 109407 [Dismantle, Investigate] seq 5193 = laid; 109408 seq 5194 = collapsed; 109409/109410
+# trigger seqs 30855/30856; 109411/109412 [Check] seqs 30857/30858). Deadfall materials (knife + a log).
+trap	anchor	trapItem	laid	failed	caught	layAnim	takeAnim
+DEADFALL	109405	0	109407	109408	109411	5208	5208

@@ -1,0 +1,1572 @@
+# combat2: per-row RS3 wiki corrections for the admitted combatDefs.json rows.
+# A row is applied only while the live definition still reports the armour rating
+# (param 2865) and combat level that corroborated its wiki row; otherwise the
+# authored values stand. An empty column means no correction for that field.
+#   lifePoints  displayed life points (engine HP x10)
+#   style       RANGE/MAGE -> MELEE only (the profile style also picks the reach)
+#   aggressive  true/false
+#   meleeMaxHit the wiki figure; param641 the cache store that must still equal it
+#   tolerance   wiki page placing this creature in the never-tolerant set, or empty
+#   damageType  RANGE/MAGE: the combat-triangle damage type, split off from the
+#               reach, applied only when the cache's own combat class agrees;
+#               combatClass is that param 26 value and must still be present
+id	name	rowStyle	lifePoints	style	aggressive	meleeMaxHit	param641	armour	level	wikiPage	tolerance	damageType	combatClass
+1	Man	MELEE				12	120	130	4	Man#Blue			
+2	Man	MELEE	150			12	120	130	4	Man#Red			
+3	Man	MELEE	150			12	120	130	4	Man#Green			
+4	Woman	MELEE	150			12	120	130	4	Woman#Purple			
+5	Woman	MELEE	150			12	120	130	4	Woman#Brown			
+6	Woman	MELEE	150			12	120	130	4	Woman#Red			
+7	Farmer	MELEE	250			30	300	150	7	Farmer#1			
+8	Thief	MELEE	500			40	400	202	14	Thief#Standard			
+9	Guard	MELEE	650			52	520	234	18	Guard (Falador)#Sword (weak to fire)			
+13	Wizard	MAGE	650					234	18	Wizard			
+16	Man	MELEE	150			12	120	130	4	Man#Al Kharid			
+18	Al Kharid warrior	MELEE	650			52	520	234	18	Al Kharid warrior			
+20	Paladin	MELEE	1750			175	1750	536	49	Paladin			
+21	Hero	MELEE	1850			185	1850	571	51	Hero			
+23	Knight of Ardougne	MELEE	1900			190	1900	590	53	Knight of Ardougne			
+24	Man	MELEE	150			12	120	130	4	Man (East Ardougne)			
+25	Woman	MELEE	150			12	120	130	4	Woman (East Ardougne)			
+32	Guard	MELEE	650			65	650	234	18	Guard (Ardougne)			
+38	Shipyard worker	MELEE				100	1000	316	28	Shipyard worker#1			
+39	Shipyard worker	MELEE				100	1000	316	28	Shipyard worker#2			
+46	Duck	MELEE	250			20	200	110	1	Duck#Male			
+47	Rat	MELEE	50					110	1	Rat#Common			
+48	Oomlie bird	MELEE	11400			1280	12800	1264	89	Oomlie bird			
+49	Hellhound	MELEE				264	2640	1335	92	Hellhound#Level 92			
+52	Baby blue dragon	MELEE			false	128	1280	486	44	Baby blue dragon		MAGE	3
+58	Shadow spider	MELEE	1650		false	132	1320	502	46	Shadow spider		RANGE	2
+59	Giant spider	MELEE	550		false	40	400	120	2	Giant spider#Level 2		RANGE	2
+60	Giant spider	MELEE				480	4800	368	33	Giant spider#Level 33		RANGE	2
+62	Jungle spider	MELEE	5450		false	1240	12400	1197	86	Jungle spider#Common		RANGE	2
+63	Deadly red spider	MELEE	6150		false			1409	95	Deadly red spider		RANGE	2
+64	Ice spider	MELEE	2400			440	4400	454	42	Ice spider		RANGE	2
+73	Zombie	MELEE	450		false	36	360	191	12	Zombie#Level 12			
+74	Zombie	MELEE	800		false	64	640	268	22	Zombie#Level 22			
+76	Zombie	MELEE	1050		false	105	1050	329	29	Zombie (Entrana Dungeon)			
+78	Giant bat	MELEE	1000			200	2000	202	14	Giant bat#Normal			
+79	Death wing	MELEE	2750			220	2200	983	77	Death wing		MAGE	3
+81	Cow	MELEE				20	200	110	2	Cow#Standard (1)			
+82	Lesser demon	MELEE						850	70	Lesser demon#1		MAGE	3
+83	Greater demon	MELEE						1101	82	Greater demon#1		MAGE	3
+86	Giant rat	MELEE			false	100	1000	150	7	Giant rat#Level 7 (brown)			
+87	Giant rat	MELEE			false	100	1000	150	7	Giant rat#Level 7 (grey)			
+88	Dungeon rat	MELEE	650		true	52	520	234	18	Dungeon rat#Level 18 (brown)			
+89	Unicorn	MELEE	2100			220	2200	213	15	Unicorn			
+90	Skeleton	MELEE				44	440	213	15	Skeleton#Level 15			
+91	Skeleton	MELEE			false	48	480	223	16	Skeleton#Level 16			
+92	Skeleton	MELEE				92	920	354	32	Skeleton#Level 32			
+93	Skeleton	MELEE	2100		false	168	1680	668	58	Skeleton#Level 58			
+94	Skeleton Mage	MAGE	700					245	19	Skeleton Mage			
+96	Adolescent White wolf	MELEE	1300			120	1200	140	6	Adolescent White wolf			
+97	White wolf	MELEE	1650			220	2200	171	12	White wolf			
+103	Ghost	MELEE	900		false			292	25	Ghost#1		MAGE	3
+104	Ghost	MELEE	900		false			292	25	Ghost#2		MAGE	3
+105	Grizzly bear	MELEE	3750			460	4600	354	32	Grizzly bear#Standard			
+106	Black bear	MELEE	2900			340	3400	280	23	Black bear			
+107	Scorpion	MELEE	2000		false	200	2000	202	14	Scorpion#Level 14		RANGE	2
+108	Poison Scorpion	MELEE	5650		false	700	7000	536	49	Poison Scorpion		RANGE	2
+109	Pit Scorpion	MELEE	3250		false	800	8000	628	56	Pit Scorpion		RANGE	2
+110	Fire giant	MELEE				335	3350	1197	85	Fire giant#Bare-handed			
+111	Ice giant	MELEE				750	7500	571	47	Ice giant#2			
+112	Moss giant	MELEE				625	6250	486	40	Moss giant#Variant 1			
+113	Jogre	MELEE	4100			246	2460	648	57	Jogre#1			
+114	Mogre	MELEE	6300			625	6250	609	45	Mogre			
+115	Ogre	MELEE	4800		false	288	2880	801	67	Ogre#Wearing top			
+116	Cyclops	MELEE	4500		false	180	1800	732	63	Cyclops (Ardougne Zoo)			
+117	Hill giant	MELEE				450	4500	341	26	Hill giant#1			
+118	Dwarf	MELEE	350			28	280	171	9	Dwarf#Standard (1)			
+119	Chaos dwarf	MELEE			false	170	1700	519	47	Chaos dwarf			
+124	Earth warrior	MELEE	9650			600	6000	1011	61	Earth warrior			
+125	Ice warrior	MELEE				640	6400	395	40	Ice warrior#Normal			
+126	Otherworldly being	MELEE	5650					536	55	Otherworldly being		MAGE	3
+127	Magic axe	MELEE	3250			600	6000	381	38	Magic axe			
+133	Black unicorn	MELEE	3900			480	4800	368	33	Black unicorn			
+134	Poison spider	MELEE	3700					732	53	Poison spider#Common		RANGE	2
+138	Terrorbird	MELEE	4800			600	6000	454	42	Terrorbird#1			
+139	Terrorbird	MELEE	4800			600	6000	454	42	Terrorbird#2			
+140	Soulless	MELEE	1650			132	1320	502	46	Soulless			
+141	Big Wolf	MELEE	2950		false	340	3400	234	20	Big Wolf#Grey			
+143	Jungle Wolf	MELEE	9200		false	1160	11600	955	78	Jungle Wolf			
+144	King Scorpion	MELEE	2650			360	3600	257	22	King Scorpion			
+145	Ice warrior	MELEE	4200			640	6400	395	40	Ice warrior#Ice Queen's Lair			
+158	Shadow warrior	MELEE	7800		false	940	9400	778	65	Shadow warrior			
+168	Gnome woman	RANGE	1500	MELEE		120	1200	454	42	Gnome woman#1			
+169	Gnome woman	RANGE	1500	MELEE		120	1200	454	42	Gnome woman#2			
+170	Man	MELEE	150			12	120	130	4	Man#Musa Point			
+172	Dark wizard	MAGE	2000		false			381	35	Dark wizard#Wilderness (1)			
+173	Invrigar the Necromancer	MELEE	1500					454	42	Invrigar the Necromancer		MAGE	3
+174	Dark wizard	MAGE	1300		false			257	21	Dark wizard#Wilderness (2)			
+175	Mugger	MELEE	550			44	440	213	15	Mugger#1			
+178	Black Knight	MELEE			false	110	1100	341	30	Black Knight#1			
+179	Black Knight	MELEE	1100		false	110	1100	341	30	Black Knight#1			
+180	Highwayman	MELEE	400			32	320	181	11	Highwayman#1			
+181	Chaos druid	MELEE						354	32	Chaos druid#Bald		MAGE	3
+187	Rogue	MELEE	350			67	672	171	9	Rogue			
+193	Chaos druid warrior	MELEE	2350			188	1880	778	65	Chaos druid warrior			
+201	Jailer	MELEE	1400			168	1680	424	39	Jailer			
+202	Black Heather	MELEE	100000		true			3031	138	Black Heather		MAGE	3
+203	Donny the Lad	MELEE	100000		true	2212	22127	3031	138	Donny the Lad			
+204	Speedy Keith	MELEE	100000					3031	138	Speedy Keith		RANGE	2
+221	Black Knight Titan	MELEE	13200		false	120	1200	316	28	Black Knight Titan#Holy Grail			
+224	Dungeon rat	MELEE	400			32	320	181	11	Dungeon rat#Level 11 (1)			
+237	Renegade Knight	MELEE	1500			16	160	257	21	Renegade Knight			
+238	Thrantax the Mighty	MELEE	5000			200	2000	850	70	Thrantax the Mighty			
+247	Sir Mordred	MELEE	1700		false	68	680	280	23	Sir Mordred			
+255	Khazard Guard	MELEE	1100			88	880	341	30	Khazard Guard#1			
+256	Khazard Guard	MELEE	1100			88	880	341	30	Khazard Guard#2			
+269	Bouncer	MELEE	13150		false	440	4400	983	77	Bouncer#Fight Arena			
+274	Guardian of Armadyl	MELEE	1500			120	1200	454	42	Guardian of Armadyl#Temple of Ikov, male			
+277	Fire Warrior of Lesarkus	MAGE	2750					983	77	Fire Warrior of Lesarkus			
+296	Guard	MELEE	1250			100	1000	381	35	Guard (Edgeville)#1			
+297	Guard	MELEE	1250			100	1000	381	35	Guard (Edgeville)#2			
+298	Guard	MELEE	1250			100	1000	381	35	Guard (Edgeville)#3			
+299	Guard	MELEE	1250			100	1000	381	35	Guard (Edgeville)#4			
+374	Ogre	MELEE	9300			310	3100	1197	86	Ogre (God Wars Dungeon)			
+412	Bat	MELEE	1000			200	2000	202	14	Bat			
+446	Giant rat	MELEE			false	100	1000	150	7	Giant rat#Level 7 (grey)			
+447	Jail guard	MELEE	1100			88	880	341	30	Jail guard#Short hair			
+448	Jail guard	MELEE	1100			88	880	341	30	Jail guard#Long hair			
+449	Jail guard	MELEE	1100			88	880	341	30	Jail guard#Bald			
+475	Khazard trooper	MELEE	1600			128	1280	486	44	Khazard trooper#Warlord			
+477	Khazard warlord	MELEE	1900		false	152	1520	590	53	Khazard warlord			
+491	Ghost	MELEE			false	60	600	316	28	Ghost (Ourania Runecrafting Altar)		MAGE	3
+493	Grave scorpion	MELEE	1000		true	200	2000	202	14	Grave scorpion		RANGE	2
+502	Undead one	MELEE	1600			192	1920	486	44	Undead one#Skeleton (level 44)			
+504	Undead one	MELEE	1600			128	1280	486	44	Undead one#Zombie (level 44)			
+505	Undead one	MELEE	1650			132	1320	502	46	Undead one#Zombie (level 46)			
+507	Nazastarool	MELEE	5000			152	1520	590	53	Nazastarool#Zombie			
+667	Chronozon	MELEE	13150		false	480	4800	1132	84	Chronozon#Family Crest		MAGE	3
+677	Black demon	MAGE	7000	MELEE		560	5600	1486	98	Black demon (The Grand Tree)			
+688	Tower Archer	RANGE	500					202	14	Tower Archer#North			
+749	Angry barbarian spirit	MELEE	3800			304	3040	1526	106	Angry barbarian spirit			
+750	Enraged barbarian spirit	MELEE	3800			304	3040	1526	106	Enraged barbarian spirit			
+751	Berserk barbarian spirit	MELEE	3800			304	3040	1526	106	Berserk barbarian spirit			
+752	Ferocious barbarian spirit	MELEE	3800			304	3040	1526	106	Ferocious barbarian spirit			
+753	Melzar the Mad	MELEE	4500		false			424	39	Melzar the Mad#Dragon Slayer			
+767	Glophren	MAGE	15000					2178	119	Glophren			
+795	Ice Queen	MELEE	5500			440	4400	983	77	Ice Queen		MAGE	3
+799	Pirate Guard	MELEE	1500			120	1200	454	42	Pirate Guard			
+827	Rowdy slave	MELEE	250			20	200	150	7	Rowdy slave			
+837	Shantay guard	MELEE	550			44	440	213	15	Shantay guard			
+840	Ugthanki	MELEE	1000			80	800	316	28	Ugthanki			
+852	Ogre chieftain	MELEE	11600			278	2784	1070	81	Ogre chieftain#1			
+856	Gorad	MELEE	7600			182	1824	590	53	Gorad			
+870	Enclave guard	MELEE	11600			278	2784	1070	81	Enclave guard			
+878	Colonel Radick	MELEE	3400			81	816	280	23	Colonel Radick			
+894	Hazeel Cultist	MELEE	1000					316	28	Hazeel Cultist		MAGE	3
+912	Battle mage	MAGE	2750					983	77	Battle mage#Zamorak			
+913	Battle mage	MAGE	2750					983	77	Battle mage#Saradomin			
+914	Battle mage	MAGE	2750					983	77	Battle mage#Guthix			
+917	Jail guard	MELEE	1100			88	880	341	30	Jail guard#Medium hair			
+934	Nezikchened	MELEE	20800			735	7350	1132	84	Nezikchened#Legends' Quest			
+938	Ranalph Devere	MELEE	3375		false	270	2700	732	63	Ranalph Devere			
+988	Sir Jerro	MELEE	2900			550	5500	1070	81	Sir Jerro			
+989	Sir Carl	MELEE	2900			550	5500	1070	81	Sir Carl			
+990	Sir Harry	MELEE	2900			550	5500	1070	81	Sir Harry			
+997	Kalrag	MELEE	2900		false	232	2320	1070	81	Kalrag			
+998	Othainian	MELEE	2800			224	2240	1011	78	Othainian			
+999	Doomion	MELEE	2800			224	2240	1011	78	Doomion			
+1000	Holthion	MELEE	2800			224	2240	1011	78	Holthion			
+1002	Disciple of Iban	MELEE	1600			96	960	486	44	Disciple of Iban		MAGE	3
+1007	Zamorak wizard	MAGE	8000					850	70	Zamorak wizard			
+1009	Poison spider	MELEE	550			33	330	213	15	Poison spider#Observatory		RANGE	2
+1019	Fire elemental	MELEE	1600			144	1440	486	44	Fire elemental		MAGE	3
+1020	Earth elemental	MELEE	1600		false	192	1920	486	44	Earth elemental#Normal			
+1021	Air elemental	MELEE	1600			144	1440	486	44	Air elemental		RANGE	2
+1022	Water elemental	MELEE	1600			144	1440	486	44	Water elemental			
+1053	Ghast	MELEE	2500			150	1500	381	35	Ghast#Regular			
+1092	White Knight	MELEE	1350			108	1080	409	37	White Knight (Burthorpe)			
+1096	Stick	MELEE	13400		false	1830	18300	1164	85	Stick			
+1097	Pee Hat	MELEE	13150			1800	18000	1132	84	Pee Hat			
+1098	Kraka	MELEE	13150			1800	18000	1132	84	Kraka			
+1106	Mountain troll	MELEE	9200		false	1620	16200	955	75	Mountain troll#1			
+1107	Mountain troll	MELEE	9200		false	1620	16200	955	75	Mountain troll#2			
+1108	Mountain troll	MELEE	9200		false	1620	16200	955	75	Mountain troll#3			
+1109	Mountain troll	MELEE	9200		false	1620	16200	955	75	Mountain troll#4			
+1110	Mountain troll	MELEE	9200		false	1620	16200	955	75	Mountain troll#5			
+1111	Mountain troll	MELEE	9200		false	1620	16200	955	75	Mountain troll#6			
+1112	Mountain troll	MELEE	9200		false	1620	16200	955	75	Mountain troll#7			
+1115	Troll general	MELEE	14550		false	1950	19500	1299	91	Troll general#Sword			
+1116	Troll general	MELEE	14550		false	1950	19500	1299	91	Troll general#Hammer			
+1117	Troll general	MELEE	14550		false	1950	19500	1299	91	Troll general#Club			
+1118	Troll spectator	MELEE	7800			1175	11750	778	65	Troll spectator#1			
+1119	Troll spectator	MELEE	7800			1175	11750	778	65	Troll spectator#2			
+1120	Troll spectator	MELEE	7800			1175	11750	778	65	Troll spectator#3			
+1121	Troll spectator	MELEE	7800			1175	11750	778	65	Troll spectator#4			
+1122	Troll spectator	MELEE	7800			1175	11750	778	65	Troll spectator#5			
+1123	Troll spectator	MELEE	7800			1175	11750	778	65	Troll spectator#6			
+1124	Troll spectator	MELEE	7800			1175	11750	778	65	Troll spectator#7			
+1125	Dad	MELEE	23550			1925	19250	983	77	Dad			
+1127	Berry	MELEE	9200			1620	16200	955	75	Berry#Awake			
+1129	Berry	MELEE	9200			1620	16200	955	75	Berry#Sleeping			
+1138	Mountain troll	MELEE	9200		false	1620	16200	955	75	Mountain troll#8			
+1153	Kalphite Worker	MELEE	4200			168	1680	668	58	Kalphite Worker#Normal			
+1154	Kalphite Soldier	MELEE	4700			188	1880	778	65	Kalphite Soldier			
+1155	Kalphite Guardian	MELEE	5200			208	2080	901	72	Kalphite Guardian#Normal			
+1156	Kalphite Worker	MELEE	4200		true	168	1680	668	58	Kalphite Worker#Kalphite Queen			
+1157	Kalphite Guardian	MELEE	5200			208	2080	901	72	Kalphite Guardian#Kalphite Queen			
+1172	The Shaikahan	MELEE	3500		false	200	2000	850	70	The Shaikahan			
+1183	Elf warrior	MELEE	3200					1264	89	Elf warrior#Range		RANGE	2
+1184	Elf warrior	MELEE	3000			240	2400	1132	84	Elf warrior#Melee			
+1192	Rabbit	MELEE	250			20	200	110	1	Rabbit#Regular			
+1193	Rabbit	MELEE	250			20	200	110	1	Rabbit#Regular			
+1194	Rabbit	MELEE	250			20	200	110	1	Rabbit#Regular			
+1195	Grizzly bear	MELEE	3750			460	4600	354	32	Grizzly bear#Tirannwn			
+1196	Grizzly bear cub	MELEE	1300					257	21	Grizzly bear cub			
+1200	Tyras guard	MELEE	2100		false	168	1680	668	58	Tyras guard			
+1203	Tyras guard	MELEE	2100		false	168	1680	668	58	Tyras guard			
+1204	Tyras guard	MELEE	2100		false	168	1680	668	58	Tyras guard			
+1218	Ghoul	MELEE				620	6200	628	50	Ghoul#Brown			
+1219	Leech	MELEE	2100		false	210	2100	668	58	Leech			
+1227	Myre Blamish Snail	RANGE	500	MELEE		50	500	202	14	Myre Blamish Snail#Round			
+1228	Blood Blamish Snail	MELEE	500		true	50	500	202	14	Blood Blamish Snail#Round			
+1230	Bruise Blamish Snail	RANGE	500	MELEE	true	50	500	202	14	Bruise Blamish Snail#Round			
+1232	Myre Blamish Snail	RANGE	500	MELEE		50	500	202	14	Myre Blamish Snail#Pointed			
+1233	Blood Blamish Snail	MELEE	500		true	50	500	202	14	Blood Blamish Snail#Pointed			
+1235	Bruise Blamish Snail	RANGE	500	MELEE	true	50	500	202	14	Bruise Blamish Snail#Pointed			
+1240	Loar Shadow	MELEE	4200		false			668	58	Loar Shade#Shadow			
+1241	Loar Shade	MELEE	4200		false			668	58	Loar Shade#Shade			
+1243	Phrin Shadow	MELEE	4800					801	67	Phrin Shade#Shadow			
+1244	Phrin Shade	MELEE	4800					801	67	Phrin Shade#Shade			
+1245	Riyl Shadow	MELEE	5400			518	5184	955	75	Riyl Shade#Shadow			
+1246	Riyl Shade	MELEE	5400			518	5184	955	75	Riyl Shade#Shade			
+1248	Asyn Shade	MELEE	6000			576	5760	1132	84	Asyn Shade#Shade			
+1249	Fiyr Shadow	MELEE	7000			672	6720	1486	98	Fiyr Shade#Shadow			
+1250	Fiyr Shade	MELEE	7000			672	6720	1486	98	Fiyr Shade#Shade			
+1264	Saradomin wizard	MELEE	8000			612	6125	1486	98	Saradomin wizard		MAGE	3
+1265	Rock crab	MELEE			true	300	3000	850	47	Rock crab			
+1279	The Draugen	MELEE	2000			240	2400	628	96	The Draugen#Fremennik Trials			
+1306	Freidir	MELEE	1400			168	1680	424	39	Freidir			
+1307	Borrokar	MELEE	1400			168	1680	424	39	Borrokar			
+1308	Lanzig	MELEE	1400			168	1680	424	39	Lanzig			
+1319	Fox	MELEE	1600			128	1280	486	44	Fox			
+1326	Bear cub	MELEE	1300		false	300	3000	257	21	Bear cub			
+1330	Fenris wolf	MELEE	4950		false	700	7000	470	46	Fenris wolf			
+1351	Dagannoth mother	MELEE	4500			360	3600	1132	84	Dagannoth mother (Horror from the Deep)#Air spells			
+1352	Dagannoth mother	MELEE	4500			360	3600	1132	84	Dagannoth mother (Horror from the Deep)#Water spells			
+1353	Dagannoth mother	MELEE	4500			360	3600	1132	84	Dagannoth mother (Horror from the Deep)#Earth spells			
+1354	Dagannoth mother	MELEE	4500			360	3600	1132	84	Dagannoth mother (Horror from the Deep)#Fire spells			
+1355	Dagannoth mother	MELEE	4500			360	3600	1132	84	Dagannoth mother (Horror from the Deep)#Ranged			
+1356	Dagannoth mother	MELEE	4500			360	3600	1132	84	Dagannoth mother (Horror from the Deep)#Melee			
+1367	Skraeling	MELEE	200			16	160	140	5	Skraeling#1			
+1368	Skraeling	MELEE	200			16	160	140	5	Skraeling#2			
+1381	Alrik	MELEE	200			16	160	140	5	Alrik			
+1386	Rannveig	MELEE	200			16	160	140	5	Rannveig			
+1388	Valgerd	MELEE	200			16	160	140	5	Valgerd			
+1389	Skraeling	MELEE	200			16	160	140	5	Skraeling#3			
+1390	Broddi	MELEE	200			16	160	140	5	Broddi			
+1391	Skraeling	MELEE	200			16	160	140	5	Skraeling#4			
+1392	Ragnvald	MELEE	200			16	160	140	5	Ragnvald			
+1403	Rooster	MELEE	250			15	150	110	1	Rooster#Standard			
+1404	Rabbit	MELEE	250			20	200	110	1	Rabbit#Miscellania			
+1442	Duke	MELEE	2700			216	2160	955	75	Duke			
+1443	Oipuis	MELEE	2700			216	2160	955	75	Oipuis			
+1444	Uyoro	MELEE	2700			216	2160	955	75	Uyoro			
+1445	Ouhai	MELEE	2700			216	2160	955	75	Ouhai			
+1446	Uodai	MELEE	2700			216	2160	955	75	Uodai			
+1447	Padulah	MELEE	2700			216	2160	955	75	Padulah	Ape Atoll		
+1456	Monkey Archer	RANGE	2900					1070	81	Monkey Archer#Level 81	Ape Atoll		
+1457	Monkey Archer	RANGE	3000					1132	84	Monkey Archer#Level 84	Ape Atoll		
+1458	Monkey Archer	RANGE	2850					1040	79	Monkey Archer#Level 79	Ape Atoll		
+1459	Monkey Guard	MELEE	3200			256	2560	1264	89	Monkey Guard#Level 89	Ape Atoll		
+1460	Monkey Guard	MELEE	3150			252	2520	1230	88	Monkey Guard#Level 88 (bearded)	Ape Atoll		
+1466	Monkey Zombie	MELEE	2700			216	2160	955	75	Monkey Zombie#75	Ape Atoll		
+1467	Monkey Zombie	MELEE	2600			208	2080	901	72	Monkey Zombie#72	Ape Atoll		
+1472	Jungle demon	MELEE	15000			745	7450	850	70	Jungle demon#Monkey Madness			
+1478	Jungle spider	MELEE	3150		false	189	1890	1230	88	Jungle spider#Ape Atoll		RANGE	2
+1536	Possessed pickaxe	MELEE	1750		false	140	1400	536	49	Possessed pickaxe#Abandoned Mine			
+1539	Skeletal miner	MELEE	1750			140	1400	536	49	Skeletal miner			
+1540	Treus Dayth	MELEE	9450		false	432	4320	732	63	Treus Dayth#Haunted Mine			
+1549	Ghost	MELEE				120	1200	454	42	Ghost (Abandoned Mine)			
+1556	Arrg	MELEE	23550		false	1100	11000	983	77	Arrg#Troll Romance			
+1558	Ice wolf	MELEE	6500		false	880	8800	628	58	Ice wolf#Trollweiss			
+1560	Ice Troll	MELEE	10500		false	1200	12000	1132	84	Ice troll#Troll tunnels (1)			
+1562	Ice Troll	MELEE	10500		false	1200	12000	1132	84	Ice troll#Troll tunnels (3)			
+1564	Ice Troll	MELEE	10500		false	1200	12000	1132	84	Ice troll#Troll tunnels (5)			
+1565	Ice Troll	MELEE	10500		false	1200	12000	1132	84	Ice troll#Troll tunnels (6)			
+1575	Skeleton Hellhound	MELEE	8000			307	3072	486	44	Skeleton Hellhound			
+1582	Fire giant	MELEE				335	3350	1197	85	Fire giant#Bare-handed			
+1583	Fire giant	MELEE				335	3350	1197	85	Fire giant#Spiked with sword (unused)			
+1584	Fire giant	MELEE				335	3350	1197	85	Fire giant#Club			
+1585	Fire giant	MELEE				335	3350	1197	85	Fire giant#Club			
+1586	Fire giant	MELEE				335	3350	1197	85	Fire giant#Sword			
+1587	Moss giant	MELEE				625	6250	486	40	Moss giant#Variant 2			
+1588	Moss giant	MELEE				625	6250	486	40	Moss giant#Variant 3			
+1589	Baby red dragon	MELEE			false	136	1360	519	47	Baby red dragon		MAGE	3
+1593	Wild dog	MELEE	1250		true	100	1000	381	35	Wild dog			
+1600	Cave crawler	MELEE	2650		false			257	24	Cave crawler		RANGE	2
+1601	Cave crawler	MELEE	2650		false			257	24	Cave crawler		RANGE	2
+1602	Cave crawler	MELEE			false			257	24	Cave crawler		RANGE	2
+1603	Cave crawler	MELEE	2650		false			257	24	Cave crawler		RANGE	2
+1608	Kurask	MELEE			true	224	2240	1011	78	Kurask#Variant 1			
+1609	Kurask	MELEE			true	224	2240	1011	78	Kurask#Variant 2			
+1610	Gargoyle	MELEE			true	268	2680	1372	93	Gargoyle#Regular			
+1611	Swarming turoth	MELEE	3600			840	8400	668	60	Swarming turoth			
+1612	Banshee	MELEE	2500		true	360	3600	245	24	Banshee		MAGE	3
+1613	Nechryael	MELEE				276	2760	1447	96	Nechryael		RANGE	2
+1614	Death spawn	MELEE	500			384	3840	316	95	Death spawn#Normal		MAGE	3
+1615	Abyssal demon	MELEE				672	6720	1608	98	Abyssal demon			
+1616	Basilisk	MELEE	4800			840	8400	454	49	Basilisk#Large			
+1617	Basilisk	MELEE	4800			840	8400	454	49	Basilisk#Small			
+1618	Bloodveld	MELEE	10250			680	6800	628	52	Bloodveld#Normal			
+1619	Bloodveld	MELEE	9050			620	6200	571	47	Bloodveld#Smaller			
+1620	Cockatrice	MELEE	4050			360	3600	381	31	Cockatrice		RANGE	2
+1623	Turoth	MELEE	4200			960	9600	850	68	Turoth#68 (Male)			
+1624	Dust devil	MELEE	8000					1164	85	Dust devil		RANGE	2
+1626	Turoth	MELEE	4200			960	9600	850	68	Turoth#68 (Female)			
+1627	Turoth	MELEE	3600			840	8400	668	60	Turoth#60 (Large)			
+1628	Turoth	MELEE	3600			840	8400	668	60	Turoth#60 (Small)			
+1629	Turoth	MELEE	4200			960	9600	850	68	Turoth#68 (Male, lighter)			
+1630	Turoth	MELEE	4200			960	9600	850	68	Turoth#68 (Male, darker)			
+1633	Pyrefiend	MELEE	4050					381	38	Pyrefiend		MAGE	3
+1634	Pyrefiend	MELEE	4050					381	38	Pyrefiend		MAGE	3
+1635	Pyrefiend	MELEE	4050					381	38	Pyrefiend		MAGE	3
+1636	Pyrefiend	MELEE	4050					381	38	Pyrefiend		MAGE	3
+1637	Jelly	MELEE	8200					825	61	Jelly#1		RANGE	2
+1638	Jelly	MELEE	8200					825	61	Jelly#2		RANGE	2
+1639	Jelly	MELEE	8200					825	61	Jelly#3		RANGE	2
+1640	Jelly	MELEE	8200					825	61	Jelly#4		RANGE	2
+1641	Jelly	MELEE	8200					825	61	Jelly#5		RANGE	2
+1642	Jelly	MELEE	8200					825	61	Jelly#6		RANGE	2
+1643	Infernal Mage	MAGE	6500					628	63	Infernal Mage#1			
+1644	Infernal Mage	MAGE	6500					628	63	Infernal Mage#2			
+1645	Infernal Mage	MAGE	6500					628	63	Infernal Mage#3			
+1646	Infernal Mage	MAGE	6500					628	63	Infernal Mage#4			
+1647	Infernal Mage	MAGE	6500					628	63	Infernal Mage#5			
+1648	Crawling hand	MELEE	1450			80	800	150	6	Crawling hand#Level 6 (1)			
+1649	Crawling hand	MELEE	1450			80	800	150	6	Crawling hand#Level 6 (2)			
+1650	Crawling hand	MELEE	1450			80	800	150	6	Crawling hand#Level 6 (3)			
+1651	Crawling hand	MELEE	1450			80	800	150	6	Crawling hand#Level 6 (4)			
+1652	Crawling hand	MELEE	1450			80	800	150	6	Crawling hand#Level 6 (5)			
+1653	Crawling hand	MELEE	1750			140	1400	181	10	Crawling hand#Level 10 (1)			
+1654	Crawling hand	MELEE	1750			140	1400	181	10	Crawling hand#Level 10 (2)			
+1655	Crawling hand	MELEE	1750			140	1400	181	10	Crawling hand#Level 10 (3)			
+1656	Crawling hand	MELEE	1750			140	1400	181	10	Crawling hand#Level 10 (4)			
+1657	Crawling hand	MELEE	1750			140	1400	181	10	Crawling hand#Level 10 (5)			
+1681	Moss giant	MELEE	1000		false	216	2160	316	24	Moss giant (Glarial's Tomb)			
+1691	Undead cow	MELEE	1000			20	200	110	2	Undead cow			
+1692	Undead chicken	MELEE	700			75	750	150	7	Undead chicken#Port Phasmatys			
+1698	Tortured soul	MELEE	3000			114	1140	590	53	Tortured soul (Port Phasmatys)		MAGE	3
+1710	H.A.M. Guard	MELEE	1100			88	880	341	30	H.A.M. Guard#1			
+1711	H.A.M. Guard	MELEE	1100			88	880	341	30	H.A.M. Guard#2			
+1712	H.A.M. Guard	MELEE	1100			88	880	341	30	H.A.M. Guard#3			
+1751	Terrorbird	MELEE	4800			600	6000	454	42	Terrorbird#3			
+1752	Mounted terrorbird gnome	MELEE	5300			660	6600	502	46	Mounted terrorbird gnome#Level 46			
+1757	Farmer	MELEE	250			30	300	150	7	Farmer#2			
+1758	Farmer	MELEE	250			30	300	150	7	Farmer#3			
+1760	Farmer	MELEE	250			30	300	150	7	Farmer#4 (unused)			
+1796	Dwarf gang member	MELEE	1250			125	1250	381	35	Dwarf gang member#Blonde hair			
+1814	Camp dweller	MELEE	550			44	440	213	15	Camp dweller#1			
+1822	Cave goblin	MELEE	50					110	1	Cave goblin (monster)#1			
+1823	Cave goblin	MELEE	50					110	1	Cave goblin (monster)#2			
+1824	Cave goblin	MELEE	50					110	1	Cave goblin (monster)#3			
+1825	Cave goblin	MELEE	50					110	1	Cave goblin (monster)#4			
+1828	Giant frog	MELEE	5100					486	33	Giant frog		RANGE	2
+1829	Big frog	MELEE	3300					316	18	Big frog		RANGE	2
+1831	Cave slime	MELEE	3150					304	22	Cave slime		RANGE	2
+1832	Cave bug	MELEE	650					140	6	Cave bug#Level 6		RANGE	2
+1874	Desert snake	MELEE	300			18	180	160	8	Desert snake		RANGE	2
+1885	Bandit champion	MELEE	1950			156	1560	609	54	Bandit champion			
+1904	Menaphite Thug	MELEE	1450			116	1160	439	40	Menaphite Thug#Initial			
+1905	Menaphite Thug	MELEE	1450			116	1160	439	40	Menaphite Thug#Pickpocket			
+1906	Tough Guy	MELEE	4000			200	2000	628	54	Tough Guy			
+1914	Dessous	MELEE	26250		false	864	8640	1132	84	Dessous#Blessed pot			
+1915	Dessous	MELEE	26250		false	864	8640	1132	84	Dessous#Silver pot			
+1926	Bandit	MELEE	1950					609	54	Bandit (Kharidian Desert Bandit Camp)			
+1931	Bandit	MELEE	1950					609	54	Bandit (Kharidian Desert Bandit Camp)			
+1936	Ice troll	MELEE	10500		false	1200	12000	1132	84	Ice troll#Ice Path (1)			
+1938	Ice troll	MELEE	10500		false	1200	12000	1132	84	Ice troll#Ice Path (3)			
+1940	Ice troll	MELEE	10500		false	1200	12000	1132	84	Ice troll#Ice Path (5)			
+1941	Ice troll	MELEE	10500		false	1200	12000	1132	84	Ice troll#Ice Path (6)			
+1951	Ice wolf	MELEE	8400			1350	13500	850	72	Ice wolf#Ice path			
+1952	Ice wolf	MELEE	8400			1350	13500	850	72	Ice wolf#Ice path			
+1953	Ice wolf	MELEE	8400			1350	13500	850	72	Ice wolf#Ice path			
+1954	Ice wolf	MELEE	8400			1350	13500	850	72	Ice wolf#Ice path			
+1955	Ice wolf	MELEE	8400			1350	13500	850	72	Ice wolf#Ice path			
+1956	Ice wolf	MELEE	8400			1350	13500	850	72	Ice wolf#Ice path			
+1976	Shadow Hound	MELEE	2400			192	1920	801	67	Shadow Hound			
+1991	Possessed Priest	MAGE	2000					628	56	Possessed Priest		RANGE	2
+1994	Jackal	MELEE	3500			140	1400	536	49	Jackal			
+1995	Locust	MELEE	1200			48	480	223	16	Locust			
+1997	Plague frog	MELEE	2650					257	17	Plague frog			
+2001	Scarab swarm	MELEE	900			45	450	191	12	Scarab swarm			
+2029	Torag the Corrupted	MELEE	12000			1260	12600	1299	150	Torag the Corrupted#Normal			
+2030	Verac the Defiled	MELEE	12000			1260	12600	1299	150	Verac the Defiled#Normal			
+2031	Bloodworm	MELEE	2250			270	2700	732	63	Bloodworm			
+2032	Crypt rat	MELEE	2500					850	70	Crypt rat			
+2033	Giant crypt rat	MELEE	2750			330	3300	983	77	Giant crypt rat			
+2034	Crypt spider	MELEE	2250			270	2700	732	63	Crypt spider			
+2035	Giant crypt spider	MELEE	3000			360	3600	850	84	Giant crypt spider			
+2036	Skeleton	MELEE	3100			372	3720	850	86	Skeleton (Barrows)#Level 86 (1)			
+2037	Skeleton	MELEE	3150			378	3780	850	88	Skeleton (Barrows)#Level 88 (1)			
+2044	Zogre	MELEE	2000			160	1600	628	56	Zogre#1			
+2045	Zogre	MELEE	2000			240	2400	628	56	Zogre#2			
+2046	Zogre	MELEE	2000			240	2400	628	56	Zogre#3			
+2047	Zogre	MELEE	2000			240	2400	628	56	Zogre#4			
+2048	Zogre	MELEE	2000			240	2400	628	56	Zogre#5			
+2049	Zogre	MELEE	2000			240	2400	628	56	Zogre#6			
+2050	Skogre	MELEE	2000			240	2400	628	56	Skogre#Dancing			
+2051	Zogre	MELEE	2000			240	2400	628	56	Zogre#Dancing (1)			
+2052	Zogre	MELEE	2000			240	2400	628	56	Zogre#Dancing (2)			
+2053	Zogre	MELEE	2000			240	2400	628	56	Zogre#Dancing (3)			
+2054	Zogre	MELEE	2000			240	2400	628	56	Zogre#Dancing (4)			
+2055	Zogre	MELEE	2000			240	2400	628	56	Zogre#Drummer			
+2056	Skogre	MELEE	2000			240	2400	628	56	Skogre#Drumming			
+2057	Skogre	MELEE	2000			240	2400	628	56	Skogre#Walking			
+2060	Slash Bash	MELEE	6000			252	2520	668	58	Slash Bash			
+2073	Cave goblin guard	MELEE	750			60	600	257	21	Cave goblin guard#Club			
+2074	Cave goblin guard	MELEE	750			60	600	257	21	Cave goblin guard#Spear			
+2091	Giant rat	MELEE	1450		false	100	1000	150	7	Giant rat#Level 7 (grey)			
+2134	Black Guard Berserker	MELEE	1900			152	1520	590	53	Black Guard Berserker#Level 53 (1)			
+2135	Black Guard Berserker	MELEE	1900			152	1520	590	53	Black Guard Berserker#Level 53 (2)			
+2136	Black Guard Berserker	MELEE	1900			152	1520	590	53	Black Guard Berserker#Level 53 (1)			
+2236	Market Guard	MELEE	1500			150	1500	454	42	Market Guard			
+2247	Gnome troop	RANGE	1700					519	47	Gnome troop#Battlefield of Khazard			
+2248	Gnome troop	RANGE	1700					519	47	Gnome troop#Battlefield of Khazard			
+2256	Paladin	MELEE	1750			175	1750	536	49	Paladin			
+2263	Abyssal leech	MELEE	2600					901	72	Abyssal leech		RANGE	2
+2264	Abyssal guardian	MELEE	2850					1040	79	Abyssal guardian		MAGE	3
+2265	Abyssal walker	MELEE	2750			275	2750	983	77	Abyssal walker			
+2285	Sir Leye	MELEE	500			10	100	110	7	Sir Leye			
+2452	Giant Rock Crab	MELEE	17550			600	6000	1694	75	Giant Rock Crab			
+2454	Dagannoth spawn	MELEE	2350		true	188	1880	778	65	Dagannoth spawn			
+2457	Wallasalki	MAGE	8125					1299	91	Wallasalki#91			
+2489	Bush snake	MELEE	3050					1164	85	Bush snake		RANGE	2
+2490	Bush snake	MELEE	3050					1164	85	Bush snake		RANGE	2
+2491	Jungle spider	MELEE	5450		false	1240	12400	1197	86	Jungle spider#Tai Bwo Wannai Cleanup		RANGE	2
+2492	Jungle spider	MELEE	5450		false	1240	12400	1197	86	Jungle spider#Tai Bwo Wannai Cleanup		RANGE	2
+2499	Broodoo victim	MAGE	2250	MELEE				732	63	Broodoo victim#Green			
+2547	Chaos druid	MELEE	1150					354	32	Chaos druid#Shaved		MAGE	3
+2591	TzHaar-Mej	MELEE	3100					1197	86	TzHaar-Mej			
+2603	TzHaar-Hur	MELEE	3100		true	310	3100	1197	86	TzHaar-Hur#Level 86			
+2605	TzHaar-Xil	MELEE				248	2480	1197	86	TzHaar-Xil#Melee			
+2607	TzHaar-Xil	MELEE				248	2480	1197	86	TzHaar-Xil#Melee			
+2608	TzHaar-Xil	MELEE				248	2480	1197	86	TzHaar-Xil#Melee			
+2611	TzHaar-Ket	MELEE	3100			248	2480	1197	86	TzHaar-Ket			
+2677	Highwayman	MELEE	400			32	320	181	11	Highwayman#2			
+2682	Rat	MELEE	50					110	1	Rat#Stronghold of Security			
+2683	Hengel	MELEE	150			12	120	130	4	Hengel			
+2693	Duck	MELEE	250			20	200	110	1	Duck#Female			
+2698	Black knight	MELEE	1200		false	96	960	368	33	Black knight (Jacob Higgs)			
+2699	Port Sarim guard	MELEE	650			52	520	234	18	Port Sarim guard#2			
+2700	Port Sarim guard	MELEE	650			52	520	234	18	Port Sarim guard#1			
+2701	Port Sarim guard	MELEE	650			52	520	234	18	Port Sarim guard#1			
+2702	Port Sarim guard	MELEE	650			52	520	234	18	Port Sarim guard#1			
+2703	Port Sarim guard	MELEE	650			52	520	234	18	Port Sarim guard#1			
+2709	Fire wizard	MAGE	900					292	25	Fire wizard			
+2710	Water wizard	MAGE	700					245	19	Water wizard			
+2711	Earth wizard	MAGE	800					268	22	Earth wizard			
+2712	Air wizard	MAGE	600					223	16	Air wizard			
+2734	Tz-Kih	MELEE	3000			244	2440	1164	22	Tz-Kih#TzHaar Fight Cave			
+2736	Tz-Kek	MELEE	6200			248	2480	1197	45	Tz-Kek#Fight Cave - Large			
+2739	Tok-Xil	RANGE	7500					1230	90	Tok-Xil#Fight Cave			
+2741	Yt-MejKot	MELEE	10000			1152	11520	1264	180	Yt-MejKot#Fight Caves			
+2746	Yt-HurKot	MELEE	10000		false	260	2600	1299	108	Yt-HurKot			
+2783	Dark beast	MELEE				600	6000	1694	101	Dark beast#8,500 life points			
+2804	Desert lizard	MELEE	3600		true	440	4400	341	30	Desert lizard#Green			
+2805	Desert lizard	MELEE	3600		true	440	4400	341	30	Desert lizard#Yellow			
+2806	Desert lizard	MELEE	3600		true	440	4400	341	30	Desert lizard#Orange			
+2807	Small lizard	MELEE	2650		true	300	3000	257	21	Small lizard#Green			
+2808	Small lizard	MELEE	2650		true	300	3000	257	21	Small lizard#Yellow			
+2849	Evil spirit	MELEE	6500		false	160	1600	628	56	Evil spirit			
+2850	Fever spider	MELEE	4200			740	7400	850	70	Fever spider		RANGE	2
+2883	Dagannoth Rex	MELEE				1788	17880	1409	303	Dagannoth Rex			
+2885	Giant Rock Crab	MELEE	17550		true	600	6000	1694	75	Giant Rock Crab			
+2889	Rock lobster	MELEE	3600			144	1440	1566	100	Rock lobster			
+2892	Spinolyp	MAGE	1000					955	75	Spinolyp			
+2894	Spinolyp	MAGE	1000					955	75	Spinolyp			
+2896	Spinolyp	MAGE	1000					955	75	Spinolyp			
+2919	Agrith Naar	MELEE	4500			264	2640	1132	84	Agrith Naar#Shadow of the Storm			
+3026	Black golem	MELEE	2750			220	2200	983	77	Black golem			
+3042	Poltenip	MELEE	550			44	440	213	15	Poltenip			
+3043	Radat	MELEE	550			44	440	213	15	Radat			
+3057	Earth Warrior Champion	MELEE	5000			1010	10106	983	77	Earth Warrior Champion			
+3058	Giant Champion	MELEE				735	7350	628	56	Giant Champion			
+3059	Ghoul Champion	MELEE	9000			918	9188	850	70	Ghoul Champion			
+3061	Hobgoblin Champion	RANGE	6000					536	49	Hobgoblin Champion			
+3062	Imp Champion	MELEE	2000			183	1838	202	14	Imp Champion			
+3063	Jogre Champion	MELEE	6000			1286	12863	1486	98	Jogre Champion			
+3064	Lesser Demon Champion	MELEE	7000			1470	14700	1924	112	Lesser Demon Champion		MAGE	3
+3065	Skeleton Champion	RANGE	4000					381	35	Skeleton Champion			
+3066	Zombie Champion	MELEE	5000			551	5513	454	42	Zombie Champion			
+3067	Leon d'Cour	MELEE	10000			1470	14700	1924	112	Leon d'Cour			
+3068	Skeletal Wyvern	MELEE	12500			1100	11000	1608	109	Skeletal Wyvern#1			
+3072	Ice giant	MELEE	7450			750	7500	571	47	Ice giant#1			
+3073	Ice warrior	MELEE	4200			640	6400	395	40	Ice warrior#Normal			
+3090	Haakon the Champion	MELEE	5800		false	725	7250	439	40	Haakon the Champion			
+3153	Harpie Bug Swarm	MELEE	2250					732	63	Harpie Bug Swarm		RANGE	2
+3189	Pirate	MELEE	950		false	76	760	304	26	Pirate#Level 26 (Brimhaven)			
+3201	Killerwatt	MELEE	3600			450	4500	710	55	Killerwatt		RANGE	2
+3202	Killerwatt	MELEE	3600			450	4500	710	55	Killerwatt		RANGE	2
+3222	Drunken man	MELEE	200			16	160	140	5	Drunken man			
+3223	Man	MELEE	150			12	120	130	4	Man#Beret			
+3225	Man	MELEE	150			12	120	130	4	Man#Grey			
+3226	Woman	MELEE	150			12	120	130	4	Woman#Falador			
+3228	Guard	MELEE	650			52	520	234	18	Guard (Falador)#Sword (weak to water)			
+3229	Guard	MELEE	650					234	18	Guard (Falador)#Crossbow		RANGE	2
+3230	Guard	MELEE	650			52	520	234	18	Guard (Falador)#Axe			
+3231	Guard	MELEE	650					234	18	Guard (Falador)#Bow (1)		RANGE	2
+3232	Guard	MELEE	650					234	18	Guard (Falador)#Bow (2)		RANGE	2
+3233	Guard	MELEE	650					234	18	Guard (Falador)#Bow (3)		RANGE	2
+3237	Cuffs	MELEE	450			36	360	191	12	Cuffs			
+3239	Rusty	MELEE	450			36	360	191	12	Rusty			
+3240	Jeff	MELEE	450			36	360	191	12	Jeff			
+3241	Guard	MELEE	600		false	48	480	223	16	Guard (Falador)#North of Falador			
+3242	Dark wizard	MAGE	2000					381	35	Dark wizard#Dark Wizards' Tower (3)			
+3243	Dark wizard	MAGE	2000					381	35	Dark wizard#Dark Wizards' Tower (4)			
+3244	Dark wizard	MAGE	1300					257	21	Dark wizard#Dark Wizards' Tower (5)			
+3264	Goblin	MELEE	1750					181	11	Goblin#1			
+3265	Goblin	MELEE	1750					181	11	Goblin#2			
+3266	Goblin	MELEE	1750					181	11	Goblin#3			
+3267	Goblin	MELEE	1750					181	11	Goblin#4			
+3309	Cow	MELEE	1000			20	200	110	2	Cow#Zanaris			
+3313	Tanglefoot	MELEE	6000					825	68	Tanglefoot		RANGE	2
+3346	Mutated zygomite	MELEE	3600			780	7800	710	58	Mutated zygomite#Level 58		RANGE	2
+3347	Mutated zygomite	MELEE	4200			840	8400	850	65	Mutated zygomite#Level 65		RANGE	2
+3376	Baby black dragon	MELEE	2500			150	1500	850	70	Baby black dragon			
+3406	Icefiend	MELEE	6000			240	2400	1132	84	Icefiend (God Wars Dungeon)			
+3407	Guard	MELEE	1250			100	1000	381	35	Guard (Edgeville)#5			
+3408	Guard	MELEE	1250			100	1000	381	35	Guard (Edgeville)#6			
+3409	Wild jade vine	MELEE	12000			936	9360	628	72	Wild jade vine#Stage 1			
+3419	Ogre	MELEE	4800			288	2880	801	67	Ogre#Topless			
+3421	Crab	MELEE	1100			88	880	341	30	Crab#Mogre Camp (30)			
+3422	Mudskipper	MELEE	1200			96	960	368	33	Mudskipper#Level 33			
+3423	Mudskipper	MELEE	1250			100	1000	381	35	Mudskipper#Level 35			
+3424	Crab	MELEE	1050			84	840	329	29	Crab#Mogre Camp (29)			
+3449	Jogre	MELEE	4100			246	2460	648	57	Jogre#2			
+3450	Jogre	MELEE	4100			246	2460	648	57	Jogre#3			
+3451	Ogre	MELEE	4800		false	288	2880	801	67	Ogre#Wearing top			
+3478	Cyclossus	MELEE	12600			960	9600	1264	89	Cyclossus			
+3484	Big Snake	MELEE	2300			184	1840	755	64	Big Snake			
+3493	Agrith-Na-Na	MELEE	4800			288	2880	1264	89	Agrith-Na-Na#Recipe for Disaster		MAGE	3
+3494	Flambeed	MELEE	4800			384	3840	1264	89	Flambeed			
+3496	Dessourt	MELEE	4950			297	2970	1335	92	Dessourt		MAGE	3
+3497	Gelatinnoth Mother	MELEE	4875			292	2925	1299	91	Gelatinnoth Mother#Air spells		MAGE	3
+3498	Gelatinnoth Mother	MELEE	4875			292	2925	1299	91	Gelatinnoth Mother#Water spells		MAGE	3
+3499	Gelatinnoth Mother	MELEE	4875			292	2925	1299	91	Gelatinnoth Mother#Melee		MAGE	3
+3500	Gelatinnoth Mother	MELEE	4875			292	2925	1299	91	Gelatinnoth Mother#Earth spells		MAGE	3
+3501	Gelatinnoth Mother	MELEE	4875			292	2925	1299	91	Gelatinnoth Mother#Fire spells		MAGE	3
+3502	Gelatinnoth Mother	MELEE	4875			292	2925	1299	91	Gelatinnoth Mother#Ranged		MAGE	3
+3524	Vampyre Juvinate	MELEE	2100		false			668	58	Vampyre Juvinate (In Aid of the Myreque)#Male			
+3531	Vampyre Juvenile	MELEE	2000			160	1600	628	56	Vampyre Juvenile#Male			
+3532	Vampyre Juvenile	MELEE	2000			160	1600	628	56	Vampyre Juvenile#Male			
+3533	Vampyre Juvenile	MELEE	2000			160	1600	628	56	Vampyre Juvenile#Female			
+3586	Hellhound	MELEE	4700			376	3760	1132	84	Hellhound (player-owned house, historical)			
+3589	Kalphite Soldier	MELEE	4000			320	3200	1486	98	Kalphite Soldier (player-owned house, historical)			
+3618	Tentacle	MELEE	6000			280	2800	1132	97	Tentacle			
+3619	Head	MELEE	6000			280	2800	1299	100	Head			
+3675	Vulture	MELEE	1900			152	1520	590	53	Vulture			
+3697	Skeleton fremennik	MELEE	850			102	1020	280	23	Skeleton fremennik#Level 23			
+3700	Skeleton fremennik	MELEE	1000			120	1200	316	28	Skeleton fremennik#Level 28			
+3703	Skeleton fremennik	MELEE	1100			132	1320	341	30	Skeleton fremennik#Level 30			
+3706	Ulfric	MELEE	3500			210	2100	536	49	Ulfric			
+3707	Brine rat	MELEE	4800		true	640	6400	454	43	Brine rat			
+3727	Splatter	MELEE	3000			432	4320	454	42	Splatter#42			
+3728	Splatter	MELEE	4000			576	5760	628	56	Splatter#56			
+3729	Splatter	MELEE	5000			720	7200	850	70	Splatter#70			
+3730	Splatter	MELEE	6000			864	8640	1132	84	Splatter#84			
+3731	Splatter	MELEE	7000			1008	10080	1486	98	Splatter#98			
+3742	Ravager	MELEE	2600		true	374	3744	395	36	Ravager#36			
+3743	Ravager	MELEE	3400		true	489	4896	519	47	Ravager#47			
+3744	Ravager	MELEE	4200		true	604	6048	668	58	Ravager#58			
+3745	Ravager	MELEE	5000		true	720	7200	850	70	Ravager#70			
+3746	Ravager	MELEE	5800		true	835	8352	1070	81	Ravager#81			
+3747	Spinner	MELEE	3000			432	4320	454	42	Spinner#42			
+3748	Spinner	MELEE	3700			532	5328	571	51	Spinner#51			
+3749	Spinner	MELEE	4600			662	6624	755	64	Spinner#64			
+3750	Spinner	MELEE	5500			792	7920	983	77	Spinner#77			
+3751	Spinner	MELEE	6400			921	9216	1264	89	Spinner#89			
+3754	Torcher	MAGE	4300					689	60	Torcher#60			
+3755	Torcher	MAGE	4300					689	60	Torcher#60			
+3756	Torcher	MAGE	5700					1040	79	Torcher#79			
+3757	Torcher	MAGE	5700					1040	79	Torcher#79			
+3758	Torcher	MAGE	6800					1409	95	Torcher#95			
+3759	Torcher	MAGE	6800					1409	95	Torcher#95			
+3760	Torcher	MAGE	7700					1783	107	Torcher#107			
+3761	Torcher	MAGE	7700					1783	107	Torcher#107			
+3772	Brawler	MELEE	3800			547	5472	590	53	Brawler#Level 53			
+3773	Brawler	MELEE	4800			691	6912	801	67	Brawler#Level 67			
+3774	Brawler	MELEE	6000			864	8640	1132	84	Brawler#Level 84			
+3775	Brawler	MELEE	7000			1008	10080	1486	98	Brawler#Level 98			
+3776	Brawler	MELEE	8000			1152	11520	1924	112	Brawler#Level 112			
+3783	Frog	MELEE	4700			800	8000	983	67	Frog			
+3814	Gnome Archer	RANGE	1500					454	42	Gnome Archer			
+3815	Gnome Driver	MELEE	1650			132	1320	502	46	Gnome Driver			
+3816	Gnome Mage	MAGE	1700					519	47	Gnome Mage			
+3851	Skeleton Mage	MAGE	1750					536	49	Skeleton Mage (Piscatoris Fishing Colony)#Attackable			
+3939	Sea Snake Young	MELEE	4500			168	1687	732	63	Sea Snake Young		RANGE	2
+3940	Sea Snake Hatchling	MELEE	3500			168	1687	732	63	Sea Snake Hatchling		RANGE	2
+3943	Giant Sea Snake	MELEE	13500			506	5061	732	63	Giant Sea Snake		RANGE	2
+4261	Goblin	MELEE	550		true	40	400	120	2	Goblin#Level 2 (1)			
+4262	Goblin	MELEE	550		true	40	400	120	2	Goblin#Level 2 (2)			
+4263	Goblin	MELEE	550			40	400	120	2	Goblin#Level 2 (3)			
+4264	Goblin	MELEE	550			40	400	120	2	Goblin#Level 2 (4)			
+4265	Goblin	MELEE	550			40	400	120	2	Goblin#Level 2 (5)			
+4266	Goblin	MELEE	550			40	400	120	2	Goblin#Level 2 (6)			
+4267	Goblin	MELEE	550			40	400	120	2	Goblin#Level 2 (7)			
+4268	Goblin	MELEE	550			40	400	120	2	Goblin#Level 2 (8)			
+4269	Goblin	MELEE	550			40	400	120	2	Goblin#Level 2 (9)			
+4270	Goblin	MELEE	550			40	400	120	2	Goblin#Level 2 (10)			
+4271	Goblin	MELEE	550			40	400	120	2	Goblin#Level 2 (11)			
+4272	Goblin	MELEE	1300			80	800	140	5	Goblin#Level 5 (1)			
+4273	Goblin	MELEE	1300			80	800	140	5	Goblin#Level 5 (2)			
+4274	Goblin	MELEE	1300			80	800	140	5	Goblin#Level 5 (3)			
+4275	Goblin	MELEE	1300			80	800	140	5	Goblin#Level 5 (4)			
+4276	Goblin	MELEE	1300			80	800	140	5	Goblin#Level 5 (5)			
+4278	Animated Bronze Armour	MELEE	400			32	320	181	11	Animated Bronze Armour			
+4279	Animated Iron Armour	MELEE	900			72	720	292	25	Animated Iron Armour			
+4280	Animated Steel Armour	MELEE	1400			112	1120	424	39	Animated Steel Armour			
+4281	Animated Black Armour	MELEE	1650			132	1320	502	46	Animated Black Armour			
+4282	Animated Mithril Armour	MELEE	1900			152	1520	590	53	Animated Mithril Armour			
+4283	Animated Adamant Armour	MELEE	2400			192	1920	801	67	Animated Adamant Armour			
+4284	Animated Rune Armour	MELEE	2900			232	2320	1070	81	Animated Rune Armour			
+4291	Cyclops	MELEE				205	2050	648	57	Cyclops#57 (Stab)			
+4292	Cyclops	MELEE				245	2450	825	68	Cyclops#68 (Stab)			
+4336	Guard	MELEE	1300		true	104	1040	395	36	Guard (Death to the Dorgeshuun)			
+4345	Albino bat	MELEE	2500			620	6200	470	43	Albino bat			
+4347	Giant mosquito	MELEE	3150			252	2520	1230	88	Giant mosquito			
+4352	Jungle horror	MELEE	4800			1000	10000	454	48	Jungle horror			
+4381	Ankou	MELEE			false	800	8000	590	54	Ankou			
+4382	Ankou	MELEE			false	800	8000	590	54	Ankou			
+4383	Ankou	MELEE			false	800	8000	590	54	Ankou			
+4387	Ghost	MELEE	5300		false			502	46	Ghost (Stronghold of Security)#1		MAGE	3
+4388	Ghost	MELEE	5300		false			502	46	Ghost (Stronghold of Security)#2		MAGE	3
+4389	Flesh Crawler	MELEE	3600		false			341	26	Flesh Crawler		RANGE	2
+4390	Flesh Crawler	MELEE	3600		false			341	26	Flesh Crawler		RANGE	2
+4391	Flesh Crawler	MELEE	3600		false			341	26	Flesh Crawler		RANGE	2
+4392	Zombie	MELEE	1900		false	180	1800	191	12	Zombie (Stronghold of Security)#Level 12			
+4393	Zombie	MELEE	2650		false	300	3000	257	21	Zombie (Stronghold of Security)#Level 21			
+4394	Zombie	MELEE	2650		false	300	3000	257	21	Zombie (Stronghold of Security)#Level 21			
+4395	Giant rat	MELEE	1650		false	140	1400	171	9	Giant rat#Level 9 (Stronghold of Security, 1)			
+4400	Giant spider	MELEE			false			304	29	Giant spider#Level 29		RANGE	2
+4402	Scorpion	MELEE	3150		false			304	26	Scorpion#Level 26 (Stronghold of Security, 1)		RANGE	2
+4403	Scorpion	MELEE	3150		false			304	26	Scorpion#Level 26 (Stronghold of Security, 2)		RANGE	2
+4404	Minotaur	MELEE				200	2000	181	12	Minotaur#Level 12			
+4407	Goblin	MELEE	1300			80	800	140	5	Goblin (Stronghold of Security)#Level 5 (a)			
+4408	Goblin	MELEE	1300			80	800	140	5	Goblin (Stronghold of Security)#Level 5 (b)			
+4409	Goblin	MELEE	1300			80	800	140	5	Goblin (Stronghold of Security)#Level 5 (c)			
+4410	Goblin	MELEE	1300			80	800	140	5	Goblin (Stronghold of Security)#Level 5 (d)			
+4411	Goblin	MELEE	1300			80	800	140	5	Goblin (Stronghold of Security)#Level 5 (e)			
+4412	Goblin	MELEE	1300			80	800	140	5	Goblin (Stronghold of Security)#Level 5 (f)			
+4418	Gorak	MELEE	2650		false	212	2120	928	74	Gorak#Gorak Plane			
+4440	Stag	MELEE	900			72	720	292	25	Stag (Enchanted Valley)			
+4470	Tree spirit	MELEE	450			36	360	191	12	Tree spirit (Enchanted Valley)			
+4479	Goblin	MELEE	1300			80	800	140	5	Goblin (Goblin Village)#Red (1)			
+4481	Goblin	MELEE	1300			80	800	140	5	Goblin (Goblin Village)#Red (2)			
+4482	Goblin	MELEE	1300			80	800	140	5	Goblin (Goblin Village)#Red (3)			
+4483	Goblin	MELEE	1300			80	800	140	5	Goblin (Goblin Village)#Red (4)			
+4484	Goblin	MELEE	1300			80	800	140	5	Goblin (Goblin Village)#Red (5)			
+4485	Goblin	MELEE	1300			80	800	140	5	Goblin (Goblin Village)#Red (6)			
+4486	Goblin	MELEE	1300			80	800	140	5	Goblin (Goblin Village)#Green (1)			
+4487	Goblin	MELEE	1300			80	800	140	5	Goblin (Goblin Village)#Green (2)			
+4488	Goblin	MELEE	1300			80	800	140	5	Goblin (Goblin Village)#Green (3)			
+4489	Goblin	MELEE	1300			80	800	140	5	Goblin (Goblin Village)#Green (4)			
+4491	Goblin	MELEE	1300			80	800	140	5	Goblin (Goblin Village)#Green (5)			
+4492	Goblin	MELEE	1300			80	800	140	5	Goblin (Goblin Village)#Green (6)			
+4499	Goblin	MELEE	1300			80	800	140	5	Goblin#2			
+4540	Bandos avatar	MELEE	7500			220	2200	983	77	Bandos avatar			
+4546	Jake	MELEE	750			60	600	257	21	Jake			
+4548	Wilson	MELEE	750			60	600	257	21	Wilson			
+4658	Mega Duck	MAGE	100000	MELEE	false	10	100	110	0	Mega Duck			
+4665	Baby blue dragon	MELEE	1600		false	128	1280	486	44	Baby blue dragon		MAGE	3
+4666	Baby blue dragon	MELEE	1600		false	128	1280	486	44	Baby blue dragon		MAGE	3
+4667	Baby red dragon	MELEE	1700		false	136	1360	519	47	Baby red dragon		MAGE	3
+4668	Baby red dragon	MELEE	1700		false	136	1360	519	47	Baby red dragon		MAGE	3
+4685	Ice giant	MELEE	7450			750	7500	571	47	Ice giant#1			
+4686	Ice giant	MELEE	7450			750	7500	571	47	Ice giant#2			
+4687	Ice giant	MELEE	7450			750	7500	571	47	Ice giant#2			
+4688	Moss giant	MELEE				625	6250	486	40	Moss giant#Variant 4			
+4689	Hill giant	MELEE				450	4500	341	26	Hill giant#2			
+4690	Hill giant	MELEE				450	4500	341	26	Hill giant#3			
+4691	Hill giant	MELEE				450	4500	341	26	Hill giant#4			
+4692	Hill giant	MELEE				450	4500	341	26	Hill giant#5			
+4693	Hill giant	MELEE				450	4500	341	26	Hill giant#6			
+4694	Lesser demon	MELEE	5000					850	70	Lesser demon#2		MAGE	3
+4695	Lesser demon	MELEE	5000					850	70	Lesser demon#3		MAGE	3
+4696	Lesser demon	MELEE	5000					850	70	Lesser demon#4		MAGE	3
+4697	Lesser demon	MELEE	5000					850	70	Lesser demon#5		MAGE	3
+4698	Greater demon	MELEE	6000					1101	82	Greater demon#2		MAGE	3
+4699	Greater demon	MELEE	6000					1101	82	Greater demon#3		MAGE	3
+4700	Greater demon	MELEE	6000					1101	82	Greater demon#4		MAGE	3
+4701	Greater demon	MELEE	6000					1101	82	Greater demon#5		MAGE	3
+4702	Black demon	MAGE	9000					1486	98	Black demon#2			
+4703	Black demon	MAGE	9000					1486	98	Black demon#3			
+4704	Black demon	MAGE	9000					1486	98	Black demon#4			
+4705	Black demon	MAGE	9000					1486	98	Black demon#5			
+4706	Moss giant	MELEE	6400			625	6250	486	40	Moss giant#Pirate's Cove			
+4774	Vampyre Juvenile	MELEE	2000			160	1600	628	56	Vampyre Juvenile#Male			
+4775	Vampyre Juvenile	MELEE	2000			160	1600	628	56	Vampyre Juvenile#Female			
+4810	Vyrelady	MELEE						-1	-1	-	Aggressiveness#With items		
+4811	Vyrelady	MELEE						-1	-1	-	Aggressiveness#With items		
+4812	Vyrelady	MELEE						-1	-1	-	Aggressiveness#With items		
+4821	Vyrelady	MELEE						-1	-1	-	Aggressiveness#With items		
+4890	Slug Prince	MELEE	3700			177	1776	571	51	Slug Prince			
+4910	Earth elemental	MELEE	1600		false	192	1920	486	44	Earth elemental#Ore			
+4920	Giant crypt rat	MELEE	2750			330	3300	983	77	Giant crypt rat			
+4921	Giant crypt rat	MELEE	2750			330	3300	983	77	Giant crypt rat			
+4922	Giant rat	MELEE	1450		false	100	1000	150	7	Giant rat#Level 7 (grey)			
+4923	Giant rat	MELEE	1450		false	100	1000	150	7	Giant rat#Level 7 (brown)			
+4924	Giant rat	MELEE	1450		false	100	1000	150	7	Giant rat#Level 7 (grey)			
+4926	Giant rat	MELEE	1450		false	100	1000	150	7	Giant rat#Level 7 (brown)			
+4927	Giant rat	MELEE	1450		false	100	1000	150	7	Giant rat#Level 7 (grey)			
+4928	Dungeon rat	MELEE	650			52	520	234	18	Dungeon rat#Level 18 (grey)			
+4929	Dungeon rat	MELEE	650			52	520	234	18	Dungeon rat#Level 18 (brown, arrows)			
+4930	Goat	MELEE	250			20	200	150	7	Goat			
+4931	Goat	MELEE	250			20	200	150	7	Goat			
+4932	Billy Goat	MELEE	550			44	440	213	15	Billy Goat#Brown			
+4935	Billy Goat	MELEE	550			44	440	213	15	Billy Goat#Tan			
+4944	Giant rat	MELEE	1650		false	140	1400	171	9	Giant rat#Level 9 (Stronghold of Security, 2)			
+4945	Giant rat	MELEE	1650		false	140	1400	171	9	Giant rat#Level 9 (Stronghold of Security, 3)			
+4971	Baby Roc	MELEE	3500			160	1600	628	56	Baby Roc			
+4972	Giant Roc	MELEE	10000			220	2200	983	77	Giant Roc#My Arm's Big Adventure			
+5137	Kebbit	MELEE	500			40	400	202	14	Kebbit (Eagles' Peak)			
+5176	Ogre shaman	MAGE	13000	MELEE	false	312	3120	1299	91	Ogre shaman#1			
+5181	Ogre shaman	MAGE	13000	MELEE	false	312	3120	1299	91	Ogre shaman#2			
+5184	Ogre shaman	MAGE	13000	MELEE	false	312	3120	1299	91	Ogre shaman#3			
+5187	Ogre shaman	MAGE	13000	MELEE	false	312	3120	1299	91	Ogre shaman#4			
+5188	Nial Swiftfling	MELEE	10050			464	4640	1070	81	Nial Swiftfling#Glorious Memories		RANGE	2
+5190	Ogre shaman	MAGE	13000	MELEE	false	312	3120	1299	91	Ogre shaman#2			
+5193	Ogre shaman	MAGE	13000	MELEE	false	312	3120	1299	91	Ogre shaman#3			
+5248	Queen spawn	MELEE	11390			576	5760	648	69	Queen spawn			
+5250	Scarab mage	MAGE	2700					955	75	Scarab mage#Sophanem Dungeon			
+5293	Zombie	MELEE	450		false	36	360	191	12	Zombie#Level 12			
+5294	Zombie	MELEE	450		false	36	360	191	12	Zombie#Level 12			
+5295	Zombie	MELEE	450		false	36	360	191	12	Zombie#Level 12			
+5296	Zombie	MELEE	450		false	36	360	191	12	Zombie#Level 12			
+5297	Zombie	MELEE	450		false	36	360	191	12	Zombie#Level 12			
+5298	Zombie	MELEE	450		false	36	360	191	12	Zombie#Level 12			
+5300	Zombie	MELEE	450		false	36	360	191	12	Zombie#Level 12			
+5303	Zombie	MELEE	450		false	36	360	191	12	Zombie#Level 12			
+5304	Zombie	MELEE	450		false	36	360	191	12	Zombie#Level 12			
+5305	Zombie	MELEE	450		false	36	360	191	12	Zombie#Level 12			
+5306	Zombie	MELEE	450		false	36	360	191	12	Zombie#Level 12			
+5307	Zombie	MELEE	450		false	36	360	191	12	Zombie#Level 12			
+5308	Zombie	MELEE	800		false	64	640	268	22	Zombie#Level 22			
+5310	Zombie	MELEE	800			64	640	268	22	Zombie (Wilderness)#Level 22 (1)			
+5323	Zombie	MELEE	1050			105	1050	329	29	Zombie (Wilderness)#Level 29 (1)			
+5324	Zombie	MELEE	1050			105	1050	329	29	Zombie (Wilderness)#Level 29 (2)			
+5325	Zombie	MELEE	1050			105	1050	329	29	Zombie (Wilderness)#Level 29 (3)			
+5326	Zombie	MELEE	1050			105	1050	329	29	Zombie (Wilderness)#Level 29 (2)			
+5327	Zombie	MELEE	1050			105	1050	329	29	Zombie (Wilderness)#Level 29 (4)			
+5328	Zombie	MELEE	1050		false	105	1050	329	29	Zombie (Entrana Dungeon)			
+5329	Zombie	MELEE	1050		false	105	1050	329	29	Zombie (Entrana Dungeon)			
+5330	Zombie	MELEE	1050		false	105	1050	329	29	Zombie (Entrana Dungeon)			
+5331	Zombie	MELEE	1050		false	105	1050	329	29	Zombie (Entrana Dungeon)			
+5333	Skeleton	MELEE	550			44	440	213	15	Skeleton#Level 15			
+5334	Skeleton	MELEE	550			44	440	213	15	Skeleton#Level 15			
+5342	Ghost	MELEE	900		false			292	25	Ghost#3		MAGE	3
+5343	Ghost	MELEE	900		false			292	25	Ghost#3		MAGE	3
+5344	Ghost	MELEE	900		false			292	25	Ghost#3		MAGE	3
+5345	Ghost	MELEE	900		false			292	25	Ghost#3		MAGE	3
+5346	Ghost	MELEE	900		false			292	25	Ghost#3		MAGE	3
+5347	Ghost	MELEE	900		false			292	25	Ghost#3		MAGE	3
+5348	Ghost	MELEE	900		false			292	25	Ghost#3		MAGE	3
+5349	Ghost	MELEE	900		false			292	25	Ghost#4		MAGE	3
+5350	Ghost	MELEE	900		false			292	25	Ghost#5		MAGE	3
+5351	Ghost	MELEE	900		false			292	25	Ghost#6		MAGE	3
+5352	Ghost	MELEE	900		false			292	25	Ghost#7		MAGE	3
+5353	Undead one	MELEE	1600			192	1920	486	44	Undead one#Skeleton (level 44)			
+5355	Undead one	MELEE	1600			128	1280	486	44	Undead one#Zombie (level 44)			
+5356	Undead one	MELEE	1600			128	1280	486	44	Undead one#Zombie (level 44)			
+5357	Undead one	MELEE	1650			132	1320	502	46	Undead one#Zombie (level 46)			
+5358	Undead one	MELEE	1650			132	1320	502	46	Undead one#Zombie (level 46)			
+5361	Waterfiend	RANGE			false			1486	107	Waterfiend		MAGE	3
+5364	Confused barbarian	MELEE	3000			240	2400	1132	84	Confused barbarian			
+5369	Ghost	MELEE	5300		false			502	46	Ghost (Stronghold of Security)#3		MAGE	3
+5370	Ghost	MELEE	5300		false			502	46	Ghost (Stronghold of Security)#4		MAGE	3
+5371	Ghost	MELEE	5300		false			502	46	Ghost (Stronghold of Security)#5		MAGE	3
+5375	Zombie	MELEE	1900		false	180	1800	191	12	Zombie (Stronghold of Security)#Level 12			
+5376	Zombie	MELEE	1900		false	180	1800	191	12	Zombie (Stronghold of Security)#Level 12			
+5377	Zombie	MELEE	2650		false	300	3000	257	21	Zombie (Stronghold of Security)#Level 21			
+5378	Zombie	MELEE	2650		false	300	3000	257	21	Zombie (Stronghold of Security)#Level 21			
+5379	Zombie	MELEE	2650		false	300	3000	257	21	Zombie (Stronghold of Security)#Level 21			
+5380	Zombie	MELEE	2650		false	300	3000	257	21	Zombie (Stronghold of Security)#Level 21			
+5393	Zombie	MELEE	2600			208	2080	901	72	Zombie (Lair of Tarn Razorlor)#72			
+5413	Possessed pickaxe	MELEE	3500		false	220	2200	983	77	Possessed pickaxe#Lair of Tarn Razorlor			
+5414	Animated spade	MELEE	2600		true	208	2080	901	72	Animated spade			
+5417	Terror dog	MELEE	4700			188	1880	778	65	Terror dog#Level 65		RANGE	2
+5418	Terror dog	MELEE	4400			176	1760	710	61	Terror dog#Level 61		RANGE	2
+5420	Tarn	MELEE	2850					1040	79	Tarn#Tarn		MAGE	3
+5421	Mutant tarn	MELEE	11400			228	2280	1040	79	Tarn#Mutant tarn			
+5452	Icelord	MELEE	1500			90	900	454	42	Icelord#Ranged		RANGE	2
+5453	Icelord	MELEE	1500			120	1200	454	42	Icelord#Melee (1)			
+5454	Icelord	MELEE	1500					454	42	Icelord#Melee (2)			
+5455	Icelord	MELEE	1500					454	42	Icelord#Melee (3)			
+5472	Ice Troll King	MELEE	14550			1300	13000	1299	91	Ice Troll King			
+5473	Ice troll runt	MELEE	6150			760	7600	590	53	Ice troll runt#Variant 1			
+5474	Ice troll male	MELEE	8200			980	9800	825	68	Ice troll male#Variant 1			
+5475	Ice troll female	RANGE	8200		false			825	68	Ice troll female#Variant 1			
+5521	Ice troll runt	MELEE	6150			760	7600	590	53	Ice troll runt#Variant 2			
+5522	Ice troll male	MELEE	8200			980	9800	825	68	Ice troll male#Variant 2			
+5523	Ice troll female	RANGE	8200		false			825	68	Ice troll female#Variant 2			
+5525	Ice troll runt	MELEE	6150			760	7600	590	53	Ice troll runt#Variant 3			
+5526	Ice troll male	MELEE	8200			980	9800	825	68	Ice troll male#Variant 3			
+5527	Ice troll female	RANGE	8200		false			825	68	Ice troll female#Variant 3			
+5529	Yak	MELEE				120	1200	454	42	Yak			
+5593	Frogeel	MELEE	8200			720	7200	825	68	Frogeel		RANGE	2
+5594	Spidine	MELEE	2250			135	1350	732	63	Spidine		RANGE	2
+5595	Swordchick	MELEE	2250			180	1800	732	63	Swordchick			
+5596	Jubster	MELEE	2450			196	1960	825	68	Jubster			
+5597	Newtroost	MELEE	2000			160	1600	628	56	Newtroost			
+5603	Unicow	MELEE	2050			123	1230	648	57	Unicow		MAGE	3
+5629	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#1			
+5630	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#1			
+5631	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#2			
+5632	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#2			
+5633	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#3			
+5634	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#4			
+5635	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#5			
+5636	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#5			
+5637	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#6			
+5638	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#7			
+5639	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#8			
+5640	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#9			
+5641	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#10			
+5642	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#11			
+5643	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#12			
+5644	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#13			
+5645	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#14			
+5646	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#15			
+5647	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#16			
+5648	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#17			
+5649	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#17			
+5650	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#18			
+5651	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#18			
+5652	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#19			
+5653	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#19			
+5654	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#20			
+5655	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#20			
+5656	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#21			
+5657	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#21			
+5658	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#22			
+5659	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#23			
+5660	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#23			
+5661	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#24			
+5662	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#24			
+5663	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#25			
+5664	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#25			
+5665	Zombie pirate	MELEE	1750		false	140	1400	536	49	Zombie pirate (Harmony Island)#26			
+5666	Barrelchest	MELEE	30200		false	1323	13230	1372	93	Barrelchest#Great Brain Robbery			
+5750	Cave bug	MELEE	1650					171	11	Cave bug#Level 11		RANGE	2
+5751	Molanisk	MELEE	6150		true			590	44	Molanisk		RANGE	2
+5829	Rabbit	MELEE	250			20	200	110	1	Rabbit#Miscellania			
+5842	Outlaw	MELEE	1150			92	920	354	32	Outlaw			
+5843	Outlaw	MELEE	1150			92	920	354	32	Outlaw			
+5844	Outlaw	MELEE	1150			92	920	354	32	Outlaw			
+5845	Outlaw	MELEE	1150			92	920	354	32	Outlaw			
+5846	Outlaw	MELEE	1150			92	920	354	32	Outlaw			
+5847	Outlaw	MELEE	1150			92	920	354	32	Outlaw			
+5848	Outlaw	MELEE	1150			92	920	354	32	Outlaw			
+5849	Outlaw	MELEE	1150			92	920	354	32	Outlaw			
+5850	Outlaw	MELEE	1150			92	920	354	32	Outlaw			
+5851	Outlaw	MELEE	1150			92	920	354	32	Outlaw			
+5860	H.A.M. Mage	MAGE	2000					316	28	H.A.M. Mage			
+5902	The Inadequacy	MELEE				1564	15645	1486	98	The Inadequacy#Dream Mentor		MAGE	3
+5903	The Everlasting	MELEE	19150			964	9648	1372	93	The Everlasting#Dream Mentor		MAGE	3
+5904	The Untouchable	MELEE	16000		true	864	8640	1694	98	The Untouchable#Dream Mentor		MAGE	3
+5905	The Illusive	MELEE	5000			907	9072	1230	88	The Illusive#Dream Mentor		MAGE	3
+5906	A Doubt	MELEE	2750			220	2200	983	77	A Doubt#Normal			
+5908	Goblin statue	MELEE	5000		false	200	2000	850	70	Goblin statue			
+5919	Guard	MELEE	900			72	720	292	25	Guard (Varrock)#Male			
+5920	Guard	MELEE	900			72	720	292	25	Guard (Varrock)#Captain			
+5923	Man	MELEE	150			12	120	130	4	Man#Varrock			
+5924	Woman	MELEE	150			12	120	130	4	Woman#Varrock			
+5928	Thief	MELEE	850			40	408	181	11	Thief#Varrock (3)			
+5929	Thief	MELEE	850			40	408	181	11	Thief#Varrock (4)			
+5993	Experiment No.2	MELEE	4600			368	3680	755	64	Experiment No.2			
+5996	Glod	MELEE	21000			376	3760	778	68	Glod			
+6006	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Boris			
+6007	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Imre			
+6008	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Yuri/Jeroen			
+6009	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Joseph			
+6010	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Nikolai			
+6011	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Eduard			
+6012	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Lev			
+6013	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Georgy			
+6014	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Svetlana			
+6015	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Irina			
+6016	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Alexis			
+6017	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Milla			
+6018	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Galina			
+6019	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Sofiya			
+6020	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Ksenia			
+6021	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Yadviga			
+6022	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Nikita			
+6023	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Vera			
+6024	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Zoja			
+6025	Werewolf	MELEE	2250		false	225	2250	732	63	Werewolf#Liliya			
+6026	Boris	MELEE	1000			100	1000	316	28	Boris			
+6027	Imre	MELEE	1000			100	1000	316	28	Imre			
+6028	Yuri	MELEE	1000			100	1000	316	28	Yuri			
+6029	Joseph	MELEE	1000			100	1000	316	28	Joseph			
+6030	Nikolai	MELEE	1000			100	1000	316	28	Nikolai			
+6031	Eduard	MELEE	1000			100	1000	316	28	Eduard			
+6032	Lev	MELEE	1000			100	1000	316	28	Lev			
+6033	Georgy	MELEE	1000			100	1000	316	28	Georgy			
+6034	Svetlana	MELEE	1000			100	1000	316	28	Svetlana			
+6035	Irina	MELEE	1000			100	1000	316	28	Irina			
+6036	Alexis	MELEE	1000			100	1000	316	28	Alexis			
+6037	Milla	MELEE	1000			100	1000	316	28	Milla			
+6038	Galina	MELEE	1000			100	1000	316	28	Galina			
+6039	Sofiya	MELEE	1000			100	1000	316	28	Sofiya			
+6040	Ksenia	MELEE	1000			100	1000	316	28	Ksenia			
+6041	Yadviga	MELEE	1000			100	1000	316	28	Yadviga			
+6042	Nikita	MELEE	1000			100	1000	316	28	Nikita			
+6043	Vera	MELEE	1000			100	1000	316	28	Vera			
+6044	Zoja	MELEE	1000			100	1000	316	28	Zoja			
+6045	Liliya	MELEE	1000			100	1000	316	28	Liliya			
+6046	Big Wolf	MELEE	2950		false	340	3400	234	20	Big Wolf#White			
+6052	Ice wolf	MELEE	6500		false	880	8800	628	58	Ice wolf#Trollweiss			
+6078	Cyclops	MELEE				205	2050	648	57	Cyclops#57 (Slash)			
+6079	Cyclops	MELEE				245	2450	825	68	Cyclops#68 (Slash)			
+6080	Cyclops	MELEE				205	2050	648	57	Cyclops#57 (Crush)			
+6081	Cyclops	MELEE				245	2450	825	68	Cyclops#68 (Crush)			
+6088	Zombie rat	MELEE	100					120	2	Zombie rat#Small with normal tail			
+6089	Zombie rat	MELEE	100					120	2	Zombie rat#Large			
+6090	Zombie rat	MELEE	100					120	2	Zombie rat#Small with cut tail			
+6094	Ghost	MELEE	450		false	36	360	191	12	Ghost (Melzar's Maze)#Hooded without cape			
+6095	Ghost	MELEE	450		false	36	360	191	12	Ghost (Melzar's Maze)#Hooded with cape			
+6096	Ghost	MELEE	450		false	36	360	191	12	Ghost (Melzar's Maze)#Grounded hair			
+6097	Ghost	MELEE	450		false	36	360	191	12	Ghost (Melzar's Maze)#Floating hair			
+6098	Ghost	MELEE	450		false	36	360	191	12	Ghost (Melzar's Maze)#Veiled			
+6099	Zombie	MELEE	500			40	400	202	14	Zombie (Melzar's Maze)#Weaker			
+6100	Zombie	MELEE	500			50	500	202	14	Zombie (Melzar's Maze)#Stronger			
+6101	Lesser demon	MELEE	2000			120	1200	628	56	Lesser demon (Melzar's Maze)		MAGE	3
+6102	Lost barbarian	MELEE	3000			240	2400	1132	84	Lost barbarian			
+6103	Skeleton hero	MELEE	2650		false	212	2120	928	74	Skeleton hero			
+6104	Skeleton brute	MELEE	3150		false	252	2520	1230	88	Skeleton brute			
+6105	Skeleton warlord	MELEE	3250		false	260	2600	1299	91	Skeleton warlord			
+6106	Skeleton heavy	MELEE	3200			256	2560	1264	89	Skeleton heavy			
+6107	Skeleton thug	MELEE	3050		false	244	2440	1164	85	Skeleton thug			
+6109	Mounted terrorbird gnome	MELEE	6150			950	9500	590	53	Mounted terrorbird gnome#Level 53 (1)			
+6110	Mounted terrorbird gnome	MELEE	6150			950	9500	590	53	Mounted terrorbird gnome#Level 53 (2)			
+6111	Mounted terrorbird gnome	MELEE	6150			950	9500	590	53	Mounted terrorbird gnome#Level 53 (3)			
+6113	Duck	MELEE	250			20	200	110	1	Duck#Land			
+6115	Seagull	MELEE	250			20	200	110	1	Seagull#Sarim, 5 feathers			
+6116	Seagull	MELEE	250			20	200	110	1	Seagull#Sarim, 10 feathers			
+6203	K'ril Tsutsaroth	MELEE				1500	15000	1132	650	K'ril Tsutsaroth#Normal			
+6204	Tstanon Karlak	MELEE	7500			365	3650	1299	102	Tstanon Karlak			
+6206	Zakl'n Gritch	RANGE	7500					1299	102	Zakl'n Gritch			
+6208	Balfrug Kreeyath	MAGE	7500					1299	102	Balfrug Kreeyath			
+6211	Imp	MELEE	200		true	16	160	140	5	Imp (God Wars Dungeon)			
+6212	Werewolf	MELEE	6400			256	2560	1264	89	Werewolf (God Wars Dungeon)#Male			
+6213	Werewolf	MELEE	6400			256	2560	1264	89	Werewolf (God Wars Dungeon)#Female			
+6214	Vampyre	MELEE	6400			256	2560	1264	89	Vampyre			
+6215	Bloodveld	MELEE	10250			680	6800	628	52	Bloodveld (God Wars Dungeon)			
+6216	Pyrefiend	MELEE	6600			264	2640	1335	92	Pyrefiend (God Wars Dungeon)			
+6218	Gorak	MELEE	6800		false	272	2720	1409	95	Gorak (God Wars Dungeon)			
+6219	Spiritual warrior	MELEE				280	2800	1486	98	Spiritual warrior#Zamorak			
+6223	Wingman Skree	MAGE	10000					1299	102	Wingman Skree			
+6225	Flockleader Geerin	RANGE	10000					1299	102	Flockleader Geerin			
+6227	Flight Kilisa	MELEE	10000			250	2500	1299	102	Flight Kilisa			
+6229	Spiritual warrior	MELEE				280	2800	1486	98	Spiritual warrior#Armadyl			
+6232	Aviansie	RANGE	6400					1264	89	Aviansie#Melee, level 89			
+6233	Aviansie	RANGE	6400					1264	89	Aviansie#Melee, level 89			
+6234	Aviansie	RANGE	6400					1264	89	Aviansie#Ranged, level 89			
+6235	Aviansie	RANGE	6600					1335	92	Aviansie#Melee, level 92			
+6236	Aviansie	RANGE	6600					1335	92	Aviansie#Ranged, level 92			
+6237	Aviansie	RANGE	6600					1335	92	Aviansie#Melee, level 92			
+6238	Aviansie	RANGE	6800					1409	95	Aviansie#Ranged, level 95			
+6239	Aviansie	RANGE	6800					1409	95	Aviansie#Ranged, level 95			
+6240	Aviansie	RANGE	6400					1264	89	Aviansie#Melee, level 89			
+6241	Aviansie	RANGE	6400					1264	89	Aviansie#Ranged, level 89			
+6242	Aviansie	RANGE	6400					1264	89	Aviansie#Ranged, level 89			
+6243	Aviansie	RANGE	6400					1264	89	Aviansie#Melee, level 89			
+6244	Aviansie	RANGE	6400					1264	89	Aviansie#Melee, level 89			
+6245	Aviansie	RANGE	6400					1264	89	Aviansie#Ranged, level 89			
+6246	Aviansie	RANGE	6800					1409	95	Aviansie#Ranged, level 95			
+6248	Starlight	MELEE				624	6240	1299	102	Starlight			
+6255	Spiritual warrior	MELEE				350	3500	1486	98	Spiritual warrior#Saradomin			
+6258	Knight of Saradomin	MELEE				325	3250	1299	91	Knight of Saradomin#Male			
+6259	Knight of Saradomin	MELEE				325	3250	1299	91	Knight of Saradomin#Female			
+6261	Sergeant Strongstack	MELEE	5475			365	3650	1299	102	Sergeant Strongstack			
+6263	Sergeant Steelwill	MAGE	5475					1299	102	Sergeant Steelwill			
+6265	Sergeant Grimspike	RANGE	5475					1299	102	Sergeant Grimspike			
+6268	Jogre	MELEE	9300			310	3100	1197	86	Jogre (God Wars Dungeon)			
+6269	Cyclops	MELEE	9750			325	3250	1299	91	Cyclops (God Wars Dungeon)#1			
+6270	Cyclops	MELEE	9750			325	3250	1299	91	Cyclops (God Wars Dungeon)#2			
+6271	Ork	MELEE	6800			340	3400	1409	95	Ork#1			
+6272	Ork	MELEE	6800			340	3400	1409	95	Ork#2			
+6273	Ork	MELEE	6800			340	3400	1409	95	Ork#3			
+6274	Ork	MELEE	6800			340	3400	1409	95	Ork#4			
+6275	Hobgoblin	MELEE			false	325	3250	1299	91	Hobgoblin (God Wars Dungeon)			
+6276	Spiritual ranger	MELEE						1486	98	Spiritual ranger#Bandos		RANGE	2
+6277	Spiritual warrior	RANGE		MELEE		350	3500	1486	98	Spiritual warrior#Bandos			
+6279	Goblin	MELEE	6000		true	300	3000	1132	84	Goblin (God Wars Dungeon)#Sword			
+6285	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#1	Aggressiveness#That never become tolerant		
+6286	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#2	Aggressiveness#That never become tolerant		
+6287	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#3	Aggressiveness#That never become tolerant		
+6288	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#4	Aggressiveness#That never become tolerant		
+6289	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#5	Aggressiveness#That never become tolerant		
+6290	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#6	Aggressiveness#That never become tolerant		
+6291	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#7	Aggressiveness#That never become tolerant		
+6292	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#8	Aggressiveness#That never become tolerant		
+6293	Warped terrorbird	MELEE	5900					1101	82	Warped terrorbird#8	Aggressiveness#That never become tolerant		
+6294	Warped terrorbird	MELEE	5900					1101	82	Warped terrorbird#9	Aggressiveness#That never become tolerant		
+6295	Warped terrorbird	MELEE	5900					1101	82	Warped terrorbird#10	Aggressiveness#That never become tolerant		
+6296	Warped tortoise	MELEE	5200			156	1560	901	72	Warped tortoise#Immune		MAGE	3
+6297	Warped tortoise	MELEE	5200			156	1560	901	72	Warped tortoise#Vulnerable		MAGE	3
+6322	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#1 (chimed)	Aggressiveness#That never become tolerant		
+6323	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#2 (chimed)	Aggressiveness#That never become tolerant		
+6324	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#3 (chimed)	Aggressiveness#That never become tolerant		
+6325	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#4 (chimed)	Aggressiveness#That never become tolerant		
+6326	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#5 (chimed)	Aggressiveness#That never become tolerant		
+6327	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#6 (chimed)	Aggressiveness#That never become tolerant		
+6328	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#7 (chimed)	Aggressiveness#That never become tolerant		
+6329	Warped terrorbird	MELEE	5900			177	1770	1101	82	Warped terrorbird#8 (chimed)	Aggressiveness#That never become tolerant		
+6330	Warped terrorbird	MELEE	5900					1101	82	Warped terrorbird#8 (chimed)	Aggressiveness#That never become tolerant		
+6331	Warped terrorbird	MELEE	5900					1101	82	Warped terrorbird#9 (chimed)	Aggressiveness#That never become tolerant		
+6332	Warped terrorbird	MELEE	5900					1101	82	Warped terrorbird#10 (chimed)	Aggressiveness#That never become tolerant		
+6344	Elite defiler	RANGE	3250		false			1299	91	Elite defiler			
+6354	Pirate	MELEE	1150		false			354	32	Pirate#Level 32 (Asgarnian Ice Dungeon)			
+6358	Pest Queen	MELEE	51200		false	1286	12863	1486	599	Pest Queen#The Void Stares Back		RANGE	2
+6363	Zamorak warrior	MELEE	2200			176	1760	710	61	Zamorak warrior#61			
+6364	Zamorak warrior	MELEE	2350			188	1880	778	65	Zamorak warrior#65			
+6365	Zamorak ranger	RANGE	2300		false			755	64	Zamorak ranger#1			
+6369	Cave lizard	MELEE	2350		false			778	65	Cave lizard		RANGE	2
+6371	Zamorak crafter	MELEE	950			76	760	304	26	Zamorak crafter			
+6372	Zamorak crafter	MELEE	950			76	760	304	26	Zamorak crafter			
+6376	Jungle spider	MELEE	1750		false	105	1050	536	49	Jungle spider#Jade Vine (level 49)		RANGE	2
+6377	Jungle spider	MELEE	1500		false	90	900	454	42	Jungle spider#Jade Vine (level 42)		RANGE	2
+6378	Tenacious toucan	MELEE	5250			1200	12000	1132	84	Tenacious toucan			
+6379	Giant ant worker	MELEE	1750			140	1400	536	49	Giant ant worker			
+6380	Giant ant soldier	MELEE	2500			200	2000	850	70	Giant ant soldier			
+6381	Giant wasp	MELEE	3000			240	2400	1132	84	Giant wasp#Level 84			
+6382	Pernicious parrot	MELEE	3700			900	9000	732	63	Pernicious parrot			
+6383	Giant wasp	MELEE	2500			200	2000	850	70	Giant wasp#Level 70			
+6469	Snothead	MELEE	700			56	560	245	19	Snothead			
+6470	Snailfeet	MELEE	900			54	540	292	25	Snailfeet		RANGE	2
+6473	Strongbones	MELEE	1300			78	780	395	36	Strongbones		MAGE	3
+6761	Dried zombie	MELEE	2400			192	1920	801	67	Dried zombie#Dried			
+6762	Dried zombie	MELEE	2400			192	1920	801	67	Dried zombie#Unmoisturised			
+6763	Dried zombie	MELEE	2400			192	1920	801	67	Dried zombie#Parched			
+6774	Scabaras lancer	MELEE	2750			220	2200	983	77	Scabaras lancer			
+6777	Locust lancer	MELEE	2750			220	2200	983	77	Locust lancer			
+6780	Scabaras mage	MAGE	2750		false			983	77	Scabaras mage			
+7078	Ogress champion	MELEE	2400			192	1920	801	67	Ogress champion			
+7079	Ogress warrior	MELEE	2250		false	180	1800	732	63	Ogress warrior#Club			
+7080	Ogress warrior	MELEE	2250		false	180	1800	732	63	Ogress warrior#Spear			
+7081	Ogress	MELEE	2100		false	168	1680	668	58	Ogress#Club			
+7082	Ogress	MELEE	2100		false	168	1680	668	58	Ogress#Spear			
+7085	Ogre statue	MELEE	5000		false	216	2160	955	75	Ogre statue			
+7086	Ourg statue	MELEE	5700		false	228	2280	1040	79	Ourg statue			
+7105	Chaos druid	MELEE	1150					354	32	Chaos druid#Long hair		MAGE	3
+7158	Cockroach drone	MELEE	1200			60	600	130	4	Cockroach drone			
+7159	Cockroach worker	MELEE	3600			440	4400	341	30	Cockroach worker			
+7160	Cockroach soldier	MELEE	10500			1000	10000	850	70	Cockroach soldier			
+7161	Mugger	MELEE	550			44	440	213	15	Mugger#2			
+7162	Mugger	MELEE	550			44	440	213	15	Mugger#3			
+7379	Yeti	MELEE	2250			180	1800	732	63	Yeti			
+7380	Yeti	MELEE	2250			180	1800	732	63	Yeti			
+7381	Gnoeals	MAGE	2500					850	70	Gnoeals			
+7382	Gnoeals	MAGE	2500					850	70	Gnoeals			
+7443	Highwayman	MELEE	400			32	320	181	11	Highwayman#3			
+7459	Jelly	MELEE	8200					825	61	Jelly#7		RANGE	2
+7460	Jelly	MELEE	8200					825	61	Jelly#8		RANGE	2
+7475	Tumeken's shadow	MELEE	1500			120	1200	454	42	Tumeken's shadow#Level 42			
+7497	Golem guard	MELEE	1350			108	1080	409	37	Golem guard			
+7500	Small scarab	MELEE	1500			120	1200	454	42	Small scarab#Normal			
+7501	Small scarab	MELEE	1500			120	1200	454	42	Small scarab#Zombie (1)			
+7502	Small scarab	MELEE	1500			120	1200	454	42	Small scarab#Zombie (2)			
+7503	Small scarab	MELEE	1500			120	1200	454	42	Small scarab#Zombie (3)			
+7528	Khazard Guard	MELEE	950			76	760	304	26	Khazard Guard (prison)			
+7640	Skeletal hand	MELEE	8400		false	800	8000	850	63	Skeletal hand			
+7641	Zombie hand	MELEE	9200			880	8800	955	69	Zombie hand			
+7642	Mutated bloodveld	MELEE	14550			1000	10000	1299	81	Mutated bloodveld#A			
+7643	Mutated bloodveld	MELEE	14550			1000	10000	1299	81	Mutated bloodveld#B			
+7711	Cerberus	MELEE	1200			96	960	368	33	Cerberus			
+7767	TzHaar-Hur	MELEE	3500		true	210	2100	1486	98	TzHaar-Hur#Level 98			
+7768	TzHaar-Hur	MELEE	3500		true			1486	98	TzHaar-Hur#Level 98			
+7769	TzHaar-Hur	MELEE	3500		true			1486	98	TzHaar-Hur#Level 98			
+7786	Mighty banshee	MELEE	6150			860	8600	590	61	Mighty banshee		MAGE	3
+7787	Cave crawler	MELEE	6500		false			628	59	Cave crawler (Pollnivneach Slayer Dungeon)		RANGE	2
+7793	Banshee mistress	MELEE	15000			201	2010	1372	93	Banshee mistress		MAGE	3
+7795	Insectoid assassin	RANGE	2900					1070	81	Insectoid assassin			
+7797	Kurask overlord	MELEE	23550			1500	15000	983	90	Kurask overlord			
+7798	Monstrous cave crawler	RANGE	23550					732	76	Monstrous cave crawler			
+7799	Basilisk boss	MELEE	18550			800	8000	732	79	Basilisk boss			
+7800	Mightiest turoth	MELEE	21000			1400	14000	850	83	Mightiest turoth			
+7805	Kurask minion	MELEE	10500					850	73	Kurask minion			
+7837	Customs Officer	MELEE	1350			108	1080	409	37	Customs Officer (Rocking Out)#Female			
+7838	Customs Officer	MELEE	1350			108	1080	409	37	Customs Officer (Rocking Out)#Male			
+7873	Man	MELEE	100					120	2	Man#Lumbridge (1)			
+7874	Man	MELEE	100					120	2	Man#Lumbridge (2)			
+7875	Man	MELEE	100					120	2	Man#Lumbridge (3)			
+7876	Man	MELEE	100					120	2	Man#Lumbridge (4)			
+7877	Man	MELEE	100					120	2	Man#Lumbridge (5)			
+7878	Man	MELEE	100					120	2	Man#Lumbridge (6)			
+7879	Man	MELEE	100					120	2	Man#Lumbridge (7)			
+7880	Woman	MELEE	100					120	2	Woman#Lumbridge (1)			
+7881	Woman	MELEE	100					120	2	Woman#Lumbridge (2)			
+7882	Woman	MELEE	100					120	2	Woman#Lumbridge (3)			
+7883	Woman	MELEE	100					120	2	Woman#Lumbridge (4)			
+7884	Woman	MELEE	100					120	2	Woman#Lumbridge (5)			
+7913	Warped cockroach	MELEE	500					110	1	Warped cockroach		RANGE	2
+7914	Corpse spider	MELEE	600					130	4	Corpse spider		RANGE	2
+7915	Warped fly	MELEE	700					150	7	Warped fly		RANGE	2
+7916	Crawling corpse torso	MELEE	800					171	9	Crawling corpse torso		MAGE	3
+7917	Crawling corpse torso	MELEE	800					171	9	Crawling corpse torso		MAGE	3
+7918	Crawling corpse torso	MELEE	800					171	9	Crawling corpse torso		MAGE	3
+7919	Crawling corpse torso	MELEE	800					171	9	Crawling corpse torso		MAGE	3
+7920	Warped rat	MELEE	1900			180	1800	191	12	Warped rat			
+7922	Warped bat	MELEE	2250					223	16	Warped bat		MAGE	3
+7923	Corpse archer	RANGE	2350					234	18	Corpse archer			
+7924	Corpse archer	RANGE	2350					234	18	Corpse archer			
+7925	Corpse archer	RANGE	2350					234	18	Corpse archer			
+7926	Corpse archer	RANGE	2350					234	18	Corpse archer			
+7927	Corpse archer	RANGE	2350					234	18	Corpse archer			
+7928	Corpse archer	RANGE	2350					234	18	Corpse archer			
+7966	Chaos druid	MELEE	200		false			140	13	Chaos druid (Learning the Ropes)		MAGE	3
+7994	Ghostly warrior	MELEE	2200		false	176	1760	710	61	Ghostly warrior			
+7998	Ghost	MELEE	1800		false	108	1080	553	50	Ghost (Spirit of Summer)#1		MAGE	3
+7999	Ghost	MELEE	1800		false	108	1080	553	50	Ghost (Spirit of Summer)#2		MAGE	3
+8125	Tormented wraith	MELEE	4500		false	270	2700	628	42	Tormented wraith		MAGE	3
+8127	Dark energy core	MAGE	3500					202	105	Dark energy core			
+8149	Armoured zombie	MELEE	6200			297	2976	1197	86	Armoured zombie#Melee			
+8150	Armoured zombie	MELEE	6200			297	2976	1197	86	Armoured zombie#Melee			
+8151	Armoured zombie	MELEE	6200			297	2976	1197	86	Armoured zombie#Melee			
+8152	Armoured zombie	MELEE	6200			297	2976	1197	86	Armoured zombie#Melee			
+8153	Armoured zombie	MELEE	6200			297	2976	1197	86	Armoured zombie#Melee			
+8159	Armoured zombie	MELEE				297	2976	1197	86	Armoured zombie (Defender of Varrock)#No shield			
+8160	Armoured zombie	MELEE				297	2976	1197	86	Armoured zombie (Defender of Varrock)#Square shield			
+8161	Armoured zombie	MELEE				297	2976	1197	86	Armoured zombie (Defender of Varrock)#Dual axes			
+8162	Armoured zombie	MELEE				297	2976	1197	86	Armoured zombie (Defender of Varrock)#Kite shield			
+8163	Armoured zombie	MELEE				297	2976	1197	86	Armoured zombie (Defender of Varrock)#Square shield			
+8173	Guard	MELEE	2400			57	576	223	16	Guard (Defender of Varrock)			
+8281	Balance Elemental	MELEE	20000			1209	12096	2125	117	Balance Elemental#Magic		MAGE	3
+8312	Elite Dark Warrior	MELEE	3500			350	3500	1486	98	Elite Dark Warrior			
+8313	Elite Dark Warrior	MELEE	3500			350	3500	1486	98	Elite Dark Warrior			
+8314	Elite Dark Warrior	MELEE	3500			350	3500	1486	98	Elite Dark Warrior			
+8315	Elite Dark Warrior	MELEE	3500			350	3500	1486	98	Elite Dark Warrior			
+8316	Elite Dark Ranger	RANGE	3500		false			1486	98	Elite Dark Ranger			
+8317	Elite Dark Ranger	RANGE	3500		false			1486	98	Elite Dark Ranger			
+8318	Elite Dark Ranger	RANGE	3500		false			1486	98	Elite Dark Ranger			
+8319	Elite Dark Ranger	RANGE	3500		false			1486	98	Elite Dark Ranger			
+8320	Elite Dark Mage	MAGE	3500					1486	98	Elite Dark Mage			
+8321	Elite Dark Mage	MAGE	3500					1486	98	Elite Dark Mage			
+8322	Elite Dark Mage	MAGE	3500					1486	98	Elite Dark Mage			
+8323	Elite Dark Mage	MAGE	3500					1486	98	Elite Dark Mage			
+8324	Elite Black Knight	MELEE	3600			288	2880	1566	100	Elite Black Knight			
+8325	Elite Black Knight	MELEE	3600			288	2880	1566	100	Elite Black Knight			
+8326	Elite Black Knight	MELEE	3600			288	2880	1566	100	Elite Black Knight			
+8327	Elite Black Knight	MELEE	3600			288	2880	1566	100	Elite Black Knight			
+8334	Mercenary axeman	MELEE	3250			260	2600	1299	91	Mercenary axeman			
+8436	Suspicious outsider	MELEE	2000			160	1600	628	56	Suspicious outsider			
+8437	Elite Khazard guard	MELEE	2750			220	2200	983	77	Elite Khazard guard#1			
+8438	Elite Khazard guard	MELEE	2750			220	2200	983	77	Elite Khazard guard#2			
+8439	Elite Khazard guard	MELEE	2750			220	2200	983	77	Elite Khazard guard#3			
+8440	Elite Khazard guard	MELEE	2750			220	2200	983	77	Elite Khazard guard#4			
+8549	Phoenix	MAGE	10000					1132	84	Phoenix			
+8559	Greater reborn warrior	MELEE	2950			236	2360	1101	82	Greater reborn warrior			
+8561	Lesser reborn ranger	RANGE	2450					825	68	Lesser reborn ranger			
+8563	Greater reborn ranger	RANGE	2950					1101	82	Greater reborn ranger			
+8565	Lesser reborn mage	MAGE	2450					825	68	Lesser reborn mage			
+8567	Greater reborn mage	MAGE	2950					1101	82	Greater reborn mage			
+8568	Greater reborn mage	MAGE	2950					1101	82	Greater reborn mage			
+8596	Avatar of Destruction	MELEE	125000			960	9600	1486	65	Avatar of Destruction			
+8597	Avatar of Creation	MELEE	125000			960	9600	1486	65	Avatar of Creation			
+8598	Pyrefiend	MELEE	2250					732	63	Pyrefiend (Soul Wars)		MAGE	3
+8599	Jelly	MELEE	2250					732	63	Jelly (Soul Wars)		RANGE	2
+8658	Ogre	MELEE	4800		false	288	2880	801	67	Ogre#Wearing top			
+8660	Ogre chieftain	MELEE	11600			278	2784	1070	81	Ogre chieftain#3			
+8771	Chaos dwogre	MELEE				264	2640	1335	92	Chaos dwogre#Standard		RANGE	2
+8776	Chaos dwarf hand cannoneer	RANGE	2500					850	70	Chaos dwarf hand cannoneer#Male			
+8778	Chaos dwarf	MELEE	1000		false	80	800	316	28	Chaos dwarf (Chaos Dwarf Battlefield)#Male			
+8779	Chaos dwarf	MELEE	1000			80	800	316	28	Chaos dwarf (Chaos Dwarf Battlefield)#Female			
+8782	Black Guard crossbowdwarf	RANGE	2500					850	70	Black Guard crossbowdwarf#Female			
+8783	Black Guard berserker	MELEE				160	1600	628	56	Black Guard Berserker#Level 56			
+8784	Black Guard berserker	MELEE	2000			160	1600	628	56	Black Guard Berserker#Level 56			
+8799	Chaos dwarf hand cannoneer	MELEE	10000			262	2625	850	70	Chaos dwarf hand cannoneer (Hilda)		RANGE	2
+8813	Trade floor guard	MELEE	2500			200	2000	850	70	Trade floor guard			
+8828	Giant rat	MELEE	1450		false	100	1000	150	7	Giant rat#Level 7 (brown)			
+8829	Giant rat	MELEE	1450		false	100	1000	150	7	Giant rat#Level 7 (grey)			
+8832	Living rock protector	MELEE	5500			500	5000	1335	92	Living rock protector			
+8834	Living rock patriarch	MELEE	25000		true	1000	10000	1409	95	Living rock patriarch			
+8871	Dark wizard	MAGE	800		false			171	9	Dark wizard#Varrock stone circle (7)			
+8872	Dark wizard	MAGE	900		false			181	11	Dark wizard#Varrock stone circle (8)			
+8873	Dark wizard	MAGE	950		false			191	12	Dark wizard#Varrock stone circle (9)			
+8874	Dark wizard	MAGE	1000		false			202	14	Dark wizard#Varrock stone circle (10)			
+8986	Banshee Champion	MAGE	8000					732	63	Banshee Champion			
+8987	Aberrant Spectre Champion	MAGE	5500					1132	84	Aberrant Spectre Champion			
+8988	Mummy Champion	MELEE	6500			1378	13781	1694	105	Mummy Champion#Normal			
+8993	Leprechaun Champion	MELEE	500			367	3675	202	20	Leprechaun Champion			
+9054	Waterfiend	RANGE	8000					1486	102	Waterfiend (Ghorrock)#Level 102		MAGE	3
+9056	Waterfiend	RANGE	8000					1486	102	Waterfiend (Ghorrock)#Level 102		MAGE	3
+9057	Waterfiend	RANGE	8000					1486	102	Waterfiend (Ghorrock)#Level 102		MAGE	3
+9058	Waterfiend	RANGE	8000					1486	102	Waterfiend (Ghorrock)#Level 102		MAGE	3
+9059	Waterfiend	RANGE	8000					1486	102	Waterfiend (Ghorrock)#Level 102		MAGE	3
+9077	Waterfiend	RANGE	20000					1694	107	Waterfiend (Ghorrock)#Level 107		MAGE	3
+9089	Dagannoth sentinel	MELEE	25000			1036	10368	1486	98	Dagannoth sentinel		RANGE	2
+9092	Dagannoth guardian	MELEE	10000			400	4000	1486	98	Dagannoth guardian			
+9096	Wallasalki	MAGE	3000					1132	84	Wallasalki#Blood Runs Deep			
+9176	Skeletal horror	MELEE	50000			390	3900	1299	91	Skeletal horror#Intact			
+9184	Ogre	MELEE	9300			310	3100	1197	86	Ogre (God Wars Dungeon)			
+9185	Ogre	MELEE	9300			310	3100	1197	86	Ogre (God Wars Dungeon)			
+9356	Count Draynor	MELEE	2000		false	300	3000	316	28	Count Draynor#Vampyre Slayer (stabbed)			
+9357	Count Draynor	MELEE	2000			300	3000	316	28	Count Draynor#Vampyre Slayer			
+9382	Dungeon spider	MELEE	750		true	60	600	316	60	Dungeon spider (Vengeance)			
+9437	Decaying avatar	MELEE	50000			1043	10430	1486	98	Decaying avatar#Nomad's Requiem			
+9455	Corruption beast	MELEE	2250			180	1800	732	63	Corruption beast			
+9607	Corpse archer	RANGE	2350					234	18	Corpse archer			
+9608	Corpse archer	RANGE	2350					234	18	Corpse archer			
+9609	Corpse archer	RANGE	2350					234	18	Corpse archer			
+9612	Corpse mage	MAGE	2650		false			257	21	Corpse mage			
+9613	Corpse mage	MAGE	2650		false			257	21	Corpse mage			
+9614	Corpse mage	MAGE	2650		false			257	21	Corpse mage			
+9615	Corpse mage	MAGE	2650		false			257	21	Corpse mage			
+9616	Corpse mage	MAGE	2650		false			257	21	Corpse mage			
+9617	Corpse mage	MAGE	2650		false			257	21	Corpse mage			
+9618	Corpse mage	MAGE	2650		false			257	21	Corpse mage			
+9619	Corpse mage	MAGE	2650		false			257	21	Corpse mage			
+9620	Corpse mage	MAGE	2650		false			257	21	Corpse mage			
+9621	Corpse mage	MAGE	2650		false			257	21	Corpse mage			
+9622	Dragith Nurn	MELEE	7900		false	280	2800	304	26	Dragith Nurn		MAGE	3
+9624	Reese	MELEE	750					110	1	Reese			
+9626	Caitlin	MAGE	750					110	1	Caitlin			
+9641	Dragith Nurn	MELEE	7900		false	280	2800	304	26	Dragith Nurn		MAGE	3
+9725	Night-gazer Khighorahk	MAGE	2500	MELEE				150	7	Night-gazer Khighorahk#7			
+9753	Sagittare	RANGE	2500	MELEE				150	7	Sagittare#7			
+9767	Rammernaut	MELEE	2500			60	600	150	7	Rammernaut#Level 7			
+9842	Lexicus Runewright	MAGE	2500	MELEE				150	7	Lexicus Runewright#7			
+9898	Har'Lakk the Riftsplitter	MAGE	2500	MELEE				150	7	Har'Lakk the Riftsplitter#7			
+9912	Luminescent icefiend	RANGE	500	MELEE				110	1	Luminescent icefiend#1			
+9929	Plane-freezer Lakhrahnaz	MAGE	500					110	1	Plane-freezer Lakhrahnaz#1			
+10024	To'Kash the Bloodchiller	MAGE	500	MELEE				110	1	To'Kash the Bloodchiller#1			
+10040	Icy Bones	MELEE	500					110	1	Icy Bones#1			
+10059	Hobgoblin Geomancer	MAGE	2500	MELEE				150	7	Hobgoblin Geomancer#7			
+10073	Bulwark beast	MAGE	2500	MELEE				150	7	Bulwark beast#7 (armoured)			
+10111	Unholy cursebearer	MAGE	10000					519	47	Unholy cursebearer#47			
+10128	Bal'lak the Pummeller	MELEE	10000			40	400	1299	91	Bal'lak the Pummeller#91			
+10157	Ice spider	MELEE	100					110	1	Ice spider (Dungeoneering)#1			
+10158	Ice spider	MELEE	500			20	200	150	7	Ice spider (Dungeoneering)#7			
+10159	Ice spider	MELEE	1000			40	400	202	14	Ice spider (Dungeoneering)#14			
+10160	Ice spider	MELEE	1500			60	600	257	21	Ice spider (Dungeoneering)#21			
+10161	Ice spider	MELEE	2000			80	800	316	28	Ice spider (Dungeoneering)#28			
+10162	Ice spider	MELEE	2500			100	1000	381	35	Ice spider (Dungeoneering)#35			
+10163	Ice spider	MELEE	3000			120	1200	454	42	Ice spider (Dungeoneering)#42			
+10164	Ice spider	MELEE	3500			140	1400	536	49	Ice spider (Dungeoneering)#49			
+10165	Ice spider	MELEE	4000			160	1600	628	56	Ice spider (Dungeoneering)#56			
+10166	Ice spider	MELEE	4500			180	1800	732	63	Ice spider (Dungeoneering)#63			
+10167	Ice spider	MELEE	5000			200	2000	850	70	Ice spider (Dungeoneering)#70			
+10168	Animated pickaxe	MELEE	400			20	200	110	5	Animated pickaxe#5			
+10178	Earth warrior	MELEE	300					130	4	Earth warrior (Dungeoneering)#4			
+10186	Earth warrior	MELEE	8800		true	352	3520	1486	123	Earth warrior (Dungeoneering)#123			
+10188	Hellhound	MELEE	5000			200	2000	732	70	Hellhound (Dungeoneering)#70		RANGE	2
+10212	Icefiend	RANGE	400					140	5	Icefiend (Dungeoneering)#5			
+10217	Icefiend	RANGE	8400		true			1486	117	Icefiend (Dungeoneering)#117			
+10225	Ice warrior	MELEE	100					110	1	Ice warrior (Dungeoneering)#1			
+10226	Ice warrior	MELEE	1000			40	400	150	14	Ice warrior (Dungeoneering)#14			
+10227	Ice warrior	MELEE	2000			80	800	202	28	Ice warrior (Dungeoneering)#28			
+10228	Ice warrior	MELEE	3000			120	1200	257	42	Ice warrior (Dungeoneering)#42			
+10229	Ice warrior	MELEE	4000			160	1600	316	56	Ice warrior (Dungeoneering)#56			
+10230	Ice warrior	MELEE	5000			200	2000	454	70	Ice warrior (Dungeoneering)#70			
+10231	Ice warrior	MELEE	6000			240	2400	628	84	Ice warrior (Dungeoneering)#84			
+10232	Ice warrior	MELEE	7000			280	2800	850	98	Ice warrior (Dungeoneering)#98			
+10233	Ice warrior	MELEE	8000			320	3200	1132	112	Ice warrior (Dungeoneering)#112			
+10234	Ice warrior	MELEE	9000			360	3600	1486	126	Ice warrior (Dungeoneering)#126			
+10235	Ice warrior	MELEE	9900			396	3960	1924	138	Ice warrior (Dungeoneering)#138			
+10246	Forgotten warrior	MELEE	3000			168	1680	454	42	Forgotten warrior (kratonite)#Level 42 (1)			
+10288	Forgotten warrior	MELEE	5000			280	2800	850	70	Forgotten warrior (zephyrium)#Level 70 (1)			
+10320	Forgotten ranger	RANGE	100					110	1	Forgotten ranger#Level 1 (1)			
+10325	Forgotten ranger	RANGE	1000					202	14	Forgotten ranger#Level 14 (2)			
+10330	Forgotten ranger	RANGE	2000					316	28	Forgotten ranger#Level 28 (3)			
+10335	Forgotten ranger	RANGE	3000					454	42	Forgotten ranger#Level 42 (4)			
+10340	Forgotten ranger	RANGE	5000					850	70	Forgotten ranger#Level 70 (1)			
+10345	Forgotten ranger	RANGE	6000					850	84	Forgotten ranger#Level 84 (2)			
+10346	Forgotten ranger	RANGE	6000					850	84	Forgotten ranger#Level 84 (3)			
+10350	Forgotten ranger	RANGE	7000					1132	98	Forgotten ranger#Level 98 (3)			
+10355	Forgotten ranger	RANGE	8000					1132	112	Forgotten ranger#Level 112 (4)			
+10366	Zombie	MELEE	2000			100	1000	316	28	Zombie (Dungeoneering, melee)#28			
+10378	Zombie	MELEE						454	42	Zombie (Dungeoneering, ranged)#42		RANGE	2
+10439	Forgotten warrior	MELEE	2000			112	1120	316	28	Forgotten warrior (marmaros)#Level 28 (1)			
+10460	Ice elemental	RANGE	900					191	12	Ice elemental#12			
+10465	Ice elemental	MELEE	6400		true			1264	89	Ice elemental#89		RANGE	2
+10480	Giant rat	MELEE	300			12	120	130	4	Giant rat (Dungeoneering)#4			
+10481	Giant rat	MELEE	1000			40	400	202	14	Giant rat (Dungeoneering)#14			
+10482	Giant rat	MELEE	1800			72	720	292	25	Giant rat (Dungeoneering)#25			
+10483	Giant rat	MELEE	2600			104	1040	395	36	Giant rat (Dungeoneering)#36			
+10484	Giant rat	MELEE	3400			136	1360	519	47	Giant rat (Dungeoneering)#47			
+10485	Giant rat	MELEE	4200			168	1680	668	58	Giant rat (Dungeoneering)#58			
+10486	Giant rat	MELEE	5000			200	2000	850	70	Giant rat (Dungeoneering)#70			
+10492	Lesser demon	MAGE	5000					850	70	Lesser demon (Dungeoneering)#Level 70			
+10496	Dungeon spider	MELEE	350			28	280	110	5	Dungeon spider#5			
+10507	Forgotten warrior	MELEE	9000			504	5040	1694	126	Forgotten warrior (promethium)#Level 126 (1)			
+10528	Forgotten warrior	MELEE	9900			650	6500	1829	138	Forgotten warrior (primal)#Level 138 (1)			
+10541	Forgotten warrior	MELEE	10000			650	6500	1829	138	Forgotten warrior (primal)#Level 138 (10)			
+10545	Forgotten warrior	MELEE				650	6500	1486	138	Forgotten warrior (primal)#Level 138 (14)			
+10560	Forgotten mage	MAGE	100					110	1	Forgotten mage#Level 1			
+10570	Forgotten mage	MAGE	2000					316	28	Forgotten mage#Level 28 (blastbox)			
+10576	Forgotten mage	MAGE	4000					628	56	Forgotten mage#Level 56			
+10580	Forgotten mage	MAGE	5000					850	70	Forgotten mage#Level 70			
+10590	Forgotten mage	MAGE	7000					1299	98	Forgotten mage#Level 98 (surgebox)			
+10595	Forgotten mage	MAGE	8000					1486	112	Forgotten mage#Level 112 (surgebox)			
+10597	Forgotten mage	MAGE	9000					1694	126	Forgotten mage#Level 126			
+10600	Forgotten mage	MAGE	9900					1924	138	Forgotten mage#Level 138			
+10630	Skeleton	MELEE	1300			52	520	234	18	Skeleton (Dungeoneering, melee)#18			
+10680	Skeleton	MELEE	9900					1924	138	Skeleton (Dungeoneering, ranged)#138		RANGE	2
+10694	Crawling hand	MELEE	1000			20	200	150	7	Crawling hand (Dungeoneering)			
+10695	Cave crawler	MELEE	4400			84	840	341	29	Cave crawler (Dungeoneering)			
+10696	Cave slime	MELEE	7800		false	124	1240	609	44	Cave slime (Dungeoneering)			
+10697	Pyrefiend	MELEE	4400		true	148	1480	341	50	Pyrefiend (Dungeoneering)			
+10698	Night spider	MELEE	8000			214	2140	628	73	Night spider			
+10699	Jelly	MELEE	9000		true			732	63	Jelly (Dungeoneering)			
+10700	Spiritual guardian	MELEE	10600			236	2360	928	82	Spiritual guardian			
+10701	Seeker	RANGE	24000					983	86	Seeker (Dungeoneering)			
+10702	Nechryael	MELEE	32000			320	3200	1132	112	Nechryael (Dungeoneering)			
+10703	Death spawn	MELEE	8000			384	3840	628	56	Death spawn#Dungeoneering			
+10704	Edimmu	MAGE						1486	122	Edimmu (Dungeoneering)	Aggressiveness#That never become tolerant		
+10705	Soulgazer	RANGE	40000					1924	128	Soulgazer (Dungeoneering)#Dungeoneering		MAGE	3
+10706	Hill giant	MELEE	1000			50	500	202	14	Hill giant (Dungeoneering)#14			
+10707	Hill giant	MELEE	1500			75	750	257	21	Hill giant (Dungeoneering)#21			
+10708	Hill giant	MELEE	2000			100	1000	316	28	Hill giant (Dungeoneering)#28			
+10718	Greater demon	MELEE	3100			100	1000	850	43	Greater demon (Dungeoneering)#Level 43			
+10722	Black demon	MAGE	12400	MELEE		500	5000	850	86	Black demon (Dungeoneering)#Level 86			
+10736	Ankou	MELEE	500		false	20	200	110	7	Ankou (Dungeoneering)#7			
+10744	Animated book	MAGE	200					120	2	Animated book#2			
+10754	Fire giant	MELEE	1500			75	750	257	21	Fire giant (Dungeoneering)#21			
+10762	Ice giant	MELEE	1300			65	650	234	18	Ice giant (Dungeoneering)#18			
+10763	Ice giant	MELEE	2600			130	1300	395	36	Ice giant (Dungeoneering)#36			
+10764	Ice giant	MELEE	3900			195	1950	609	54	Ice giant (Dungeoneering)#54			
+10765	Ice giant	MELEE	5200			260	2600	901	72	Ice giant (Dungeoneering)#72			
+10766	Ice giant	MELEE	6500			325	3250	983	91	Ice giant (Dungeoneering)#91			
+10767	Ice giant	MELEE	7800			390	3900	1132	109	Ice giant (Dungeoneering)#109			
+10768	Ice giant	MELEE	9100			455	4550	1486	127	Ice giant (Dungeoneering)#127			
+10769	Ice giant	MELEE	9900			495	4950	1924	138	Ice giant (Dungeoneering)#138			
+10791	Thrower troll	RANGE	2200					341	30	Thrower troll (Dungeoneering)#30			
+10797	Brute	MELEE	1500			84	840	257	21	Brute#21			
+10821	Ghost	MAGE	200					120	2	Ghost (Dungeoneering, monster)#2 (occult)			
+10823	Ghost	MELEE	2300					354	32	Ghost (Dungeoneering, monster)#32 (occult)		MAGE	3
+10826	Ghost	MELEE	5500					732	77	Ghost (Dungeoneering, monster)#77 (occult)		MAGE	3
+10827	Ghost	MAGE	6600		true			850	92	Ghost (Dungeoneering, monster)#92 (occult)			
+10831	Mysterious shade	MAGE	100					110	1	Mysterious shade#1		RANGE	2
+10906	Bat	MELEE	200		false			120	2	Bat (Dungeoneering)#2			
+10907	Bat	MELEE	1400			56	560	245	19	Bat (Dungeoneering)#19			
+10910	Giant bat	MELEE	5000			200	2000	609	70	Giant bat (Dungeoneering)#70			
+10985	Ghost	MELEE	1150			92	920	354	32	Ghost (Dungeoneering, monster)#32 (puzzle)			
+10986	Ghost	MELEE	1150			92	920	354	32	Ghost (Dungeoneering, monster)#32 (puzzle)			
+10987	Ghost	MELEE	1700			136	1360	519	47	Ghost (Dungeoneering, monster)#47 (puzzle)			
+10988	Ghost	MELEE	1700			136	1360	519	47	Ghost (Dungeoneering, monster)#47 (puzzle)			
+10991	Ghost	MELEE	2750			220	2200	983	77	Ghost (Dungeoneering, monster)#77 (puzzle)			
+10992	Ghost	MELEE	2750			220	2200	983	77	Ghost (Dungeoneering, monster)#77 (puzzle)			
+11258	Minotaur	MELEE	1600			128	1280	486	44	Minotaur (Turael's basement)			
+11260	Goblin	MELEE	200			16	160	140	5	Goblin (Turael's basement)#Level 5			
+11261	Goblin	MELEE	400			32	320	181	11	Goblin (Turael's basement)#Level 11			
+11266	Ravenous snail	MELEE	1750					536	49	Ravenous snail		RANGE	2
+11354	Ivory Bre'egth (cursed)	MAGE	2950					1101	82	Ivory Bre'egth (cursed)			
+11563	Pit ogre	MELEE	3650			292	2920	1608	102	Pit ogre (historical)			
+11587	Pit ogre	MELEE	2500			300	3000	850	70	Pit ogre (Love Story)			
+11696	Black Knight guardian	MELEE	2750			220	2200	983	77	Black Knight guardian#Level 77			
+11708	Gravecreeper	MAGE	12321	MELEE				1335	92	Gravecreeper#92			
+11722	Skeletal minion	MELEE	250					150	7	Skeletal minion#7			
+11737	Necrolord	MAGE	2500					1486	98	Necrolord#98			
+11752	Runebound behemoth	MAGE	10000	MELEE				1299	91	Runebound behemoth#91			
+11767	Runebound behemoth	MAGE	10000	MELEE				1299	91	Runebound behemoth#91			
+11782	Runebound behemoth	MAGE	10000	MELEE				1299	91	Runebound behemoth#91			
+11797	Runebound behemoth	MAGE	10000	MELEE				1299	91	Runebound behemoth#91			
+11812	Runebound behemoth	MAGE	10000	MELEE				1299	91	Runebound behemoth#91			
+11827	Runebound behemoth	MAGE	10000	MELEE				1299	91	Runebound behemoth#91			
+11887	Mysterious mage	MAGE	250		false			150	7	Mysterious mage			
+11910	Flesh-Spoiler spawn	MELEE	250			25	250	150	7	Flesh-Spoiler spawn#7			
+11925	Flesh-Spoiler Haasghenahk	MAGE	2500	MELEE				1132	84	Flesh-Spoiler Haasghenahk#84 (first form)			
+11940	Skeletal warrior	MELEE	10000			40	400	1299	91	Skeletal warrior#91			
+11941	Skeletal warrior	MELEE	10000			40	400	1299	91	Skeletal warrior#91			
+11942	Skeletal warrior	MELEE	10000			40	400	1299	91	Skeletal warrior#91			
+11984	Skeletal warrior	MELEE	19799		true	792	7920	3031	138	Skeletal warrior#138			
+11999	Skeletal sorcerer	MAGE	10000					1299	91	Skeletal sorcerer#91			
+12000	Skeletal sorcerer	MAGE	10000					1299	91	Skeletal sorcerer#91			
+12001	Skeletal sorcerer	MAGE	10000					1299	91	Skeletal sorcerer#91			
+12044	Skeletal archer	RANGE	10000					1299	91	Skeletal archer#91			
+12045	Skeletal archer	RANGE	10000					1299	91	Skeletal archer#91			
+12046	Skeletal archer	RANGE	10000					1299	91	Skeletal archer#91			
+12349	Giant rat	MELEE	1450		false	100	1000	150	7	Giant rat#Level 7 (grey)			
+12350	Giant rat	MELEE	1450		false	100	1000	150	7	Giant rat#Level 7 (grey)			
+12351	Giant rat	MELEE	1450		false	100	1000	150	7	Giant rat#Level 7 (grey)			
+12352	Giant spider	MELEE	550		false	40	400	120	2	Giant spider#Level 2		RANGE	2
+12353	Goblin	MELEE				40	400	120	2	Goblin (Lumbridge)#6			
+12354	Goblin	MELEE				40	400	120	2	Goblin#Level 2 (7)			
+12355	Goblin	MELEE				40	400	120	2	Goblin (Lumbridge)#7			
+12356	Goblin	MELEE	550			40	400	120	2	Goblin#Level 2 (8)			
+12357	Goblin	MELEE				40	400	120	2	Goblin (Lumbridge)#8			
+12677	World-gorger Shukarhazh	MAGE	12000					316	126	World-gorger Shukarhazh#126			
+12737	Warped Gulega	MAGE	10000					1486	98	Warped Gulega#98			
+12752	Kal'Ger the Warmonger	MELEE	60000			864	8640	628	126	Kal'Ger the Warmonger#126 melee			
+12769	Kal'Ger the Warmonger	MELEE	90000			1008	10080	1132	134	Kal'Ger the Warmonger#134 melee			
+12803	Kal'Ger the Warmonger	MELEE				1224	12240	2178	151	Kal'Ger the Warmonger#151 melee			
+12837	Kal'Ger the Warmonger	MELEE				1368	13680	2458	168	Kal'Ger the Warmonger#168 melee			
+12848	Dreadnaut	MELEE	10000			50	500	1409	95	Dreadnaut#95			
+12865	Blink	MAGE	9000					1299	91	Blink#91			
+12886	Hope devourer	MAGE	10000	MELEE				1132	84	Hope devourer#84			
+12914	Giant rat	MELEE	300			12	120	130	4	Giant rat (Dungeoneering)#4 (Warped)			
+12919	Giant rat	MELEE	4200			168	1680	668	58	Giant rat (Dungeoneering)#58 (Warped)			
+12920	Giant rat	MELEE	5000			200	2000	850	70	Giant rat (Dungeoneering)#70 (Warped)			
+13219	Ayuni	MELEE	50000					1486	98	Ayuni#Do No Evil			
+13229	Lesser demon	MELEE	3000			720	7200	850	70	Lesser demon (Do No Evil)#1			
+13231	Small scarab	MELEE	1800		false	108	1080	553	50	Small scarab (Do No Evil)			
+13451	Fumus	MAGE	10000					1694	111	Fumus#Nex			
+13452	Umbra	MAGE	10000					1694	111	Umbra#Nex			
+13453	Cruor	MAGE	10000					1694	111	Cruor#Nex			
+13454	Glacies	MAGE	10000					1694	111	Glacies#Nex			
+13456	Ancient warrior	MELEE	3700			370	3700	1650	103	Ancient warrior			
+13457	Ancient ranger	RANGE	3700					1650	103	Ancient ranger			
+13458	Blood reaver	MAGE	7400					1694	108	Blood reaver			
+13459	Ancient mage	MAGE	3700					1650	103	Ancient mage			
+13603	'Rum'-pumped crab	MELEE	3000			240	2400	1132	84	'Rum'-pumped crab#1			
+13604	'Rum'-pumped crab	MELEE	3000			240	2400	1132	84	'Rum'-pumped crab#2			
+13605	'Rum'-pumped crab	MELEE	3000			240	2400	1132	84	'Rum'-pumped crab#3			
+13606	'Rum'-pumped crab	MELEE	3000			240	2400	1132	84	'Rum'-pumped crab#3			
+13607	'Rum'-pumped crab	MELEE	3000			240	2400	1132	84	'Rum'-pumped crab#4			
+13657	Troll ranger	RANGE	1100					341	30	Troll ranger#Level 30			
+13658	Troll ranger	RANGE	1450					439	40	Troll ranger#Level 40			
+13659	Troll ranger	RANGE	1800					553	50	Troll ranger#Level 50			
+13674	Summoner	MAGE	1450					439	40	Summoner#40			
+13675	Summoner	MAGE	1800					553	50	Summoner#50			
+13676	Summoner	MAGE	2150					689	60	Summoner#60			
+13677	Summoner	MAGE	2500					850	70	Summoner#70			
+13820	Mutated jadinko baby	MELEE				268	2680	1372	93	Mutated jadinko baby		RANGE	2
+13821	Mutated jadinko guard	MELEE				500	5000	1447	96	Mutated jadinko guard		RANGE	2
+13822	Mutated jadinko male	MELEE				600	6000	1566	100	Mutated jadinko male		RANGE	2
+14023	Swamp snake	MELEE	3000			112	1120	454	42	Swamp snake#Easy route		MAGE	3
+14030	Giant snail	RANGE	6000					1132	114	Giant snail#Medium route			
+14031	Giant snail	RANGE	7000					1486	146	Giant snail#Hard route			
+14038	Ghast	MELEE	2000			80	800	316	28	Ghast#Temple Trekking (easy route)			
+14039	Ghast	MELEE	2500			180	1800	732	63	Ghast#Temple Trekking (medium route)			
+14040	Ghast	MELEE	6500			260	2600	1299	91	Ghast#Temple Trekking (hard route)			
+14052	Riyl shadow	MELEE	3000			120	1200	454	42	Riyl shadow (Temple Trekking)			
+14053	Asyn shadow	MELEE	5000			200	2000	850	70	Asyn shadow (Temple Trekking)			
+14120	Vyrelady	MELEE	11370			672	6720	1486	98	Vyrelady#1	Aggressiveness#With items	MAGE	3
+14122	Vyrelady	MELEE	11370			672	6720	1486	98	Vyrelady#2	Aggressiveness#With items	MAGE	3
+14124	Vyrelady	MELEE	11370			672	6720	1486	98	Vyrelady#3	Aggressiveness#With items	MAGE	3
+14126	Vyrelady	MELEE	11370			672	6720	1486	98	Vyrelady#4	Aggressiveness#With items	MAGE	3
+14137	Vyrelady	MELEE	11370			672	6720	1486	98	Vyrelady#5	Aggressiveness#With items	MAGE	3
+14139	Vyrelady	MELEE	11370			672	6720	1486	98	Vyrelady#6	Aggressiveness#With items	MAGE	3
+14177	Vanstrom Klause	MELEE	40000			840	8400	1486	140	Vanstrom Klause#Vampyre (TBoD)			
+14179	Vanstrom Klause	MELEE	40000			840	8400	1486	140	Vanstrom Klause#Mist (TBoD)			
+14211	Monkey Archer	RANGE						-1	-1	-	Ape Atoll		
+14257	Enhanced ice titan	MELEE	21000			504	5040	1486	98	Enhanced ice titan			
+14297	Akrisae the Doomed	MELEE	12000					1486	115	Akrisae the Doomed#Barrows		MAGE	3
+14298	Akrisae the Doomed	MELEE	12000					1486	115	Akrisae the Doomed#Barrows		MAGE	3
+14299	Akrisae the Doomed	MELEE	12000					1486	115	Akrisae the Doomed#Barrows		MAGE	3
+14300	Akrisae the Doomed	MELEE	12000					1486	115	Akrisae the Doomed#Barrows		MAGE	3
+14304	Enduring glacyte	MELEE			true	816	8160	1694	114	Enduring glacyte			
+14436	Black Knight Titan	MELEE	13200		false	180	1800	316	28	Black Knight Titan#Dominion Tower			
+14483	Bouncer	MELEE	13150		false	660	6600	983	77	Bouncer#Dominion Tower			
+14688	Grifolapine	MELEE						1486	103	Grifolapine#Normal		MAGE	3
+14689	Grifolapine	MELEE						1486	103	Grifolapine#Neem oil		MAGE	3
+14692	Fungal rodent	MELEE						304	26	Fungal rodent#Normal		MAGE	3
+14693	Fungal rodent	MELEE						304	26	Fungal rodent#Neem oil		MAGE	3
+14696	Ganodermic beast	MELEE						1486	112	Ganodermic beast#Normal		MAGE	3
+14697	Ganodermic beast	MELEE						1132	112	Ganodermic beast#Neem oil		MAGE	3
+14698	Ganodermic runt	MELEE						1486	112	Ganodermic runt#Normal		MAGE	3
+14699	Ganodermic runt	MELEE	12500					1132	112	Ganodermic runt#Neem oil		MAGE	3
+14700	Grifolaroo	MELEE						1566	107	Grifolaroo#Normal		MAGE	3
+14701	Grifolaroo	MELEE						1566	107	Grifolaroo#Neem oil		MAGE	3
+15172	LolthenKILL	MAGE	6500	MELEE	true			1299	91	LolthenKILL			
+15202	TokHaar-Xil	RANGE	5475					1608	140	TokHaar-Xil			
+15204	TokHaar-Ket	MELEE	5475			864	8640	1608	180	TokHaar-Ket			
+15206	TokHaar-Yt-MejKot	MELEE	9000			2000	20000	1783	300	TokHaar-Yt-MejKot			
+15213	TokHaar-Ket-Dill	MELEE	6000			1117	11175	1694	120	TokHaar-Ket-Dill#Armoured			
+15214	TokHaar-Ket-Dill	MELEE	6000			1117	11175	1694	120	TokHaar-Ket-Dill#Unarmoured			
+15307	Pitiful zombie	MELEE	4000		true	100	1000	300	56	Pitiful zombie			
+15309	Skeleton	MELEE	4000		true	100	1000	300	56	Skeleton (Thok Your Block Off)#Normal			
+15464	Giant worm	MAGE	6500		true			1299	72	Giant worm			
+15510	Tortured soul	MELEE	2000		true	600	6000	1372	93	Tortured soul (Queen Black Dragon)			
+16697	Kalphite King	MELEE				2560	25600	2178	2500	Kalphite King#Melee			
+16706	Exiled kalphite marauder	MAGE						1486	98	Exiled kalphite marauder	Aggressiveness#That never become tolerant		
+16732	Demon boss	MAGE		MELEE				975	200	Demon boss#Wilderness			
+16905	Automaton Generator	MAGE	7500					1132	84	Automaton Generator#During The World Wakes			
+16906	Automaton Tracer	RANGE	7500		true			1132	84	Automaton Tracer#The World Wakes			
+16907	Automaton Guardian	MELEE	7500		true	600	6000	1132	84	Automaton Guardian#During The World Wakes			
+17157	Vitalis	MELEE				1250	12500	1132	130	Vitalis			
+17158	Stone clone	MELEE				1828	18280	2178	138	Stone clone#Melee			
+18540	Dharok the Wretched	MELEE				1296	12960	1924	650	Dharok the Wretched#Rise of the Six			
+18541	Guthan the Infested	MELEE				1296	12960	1924	650	Guthan the Infested#Rise of the Six (with spear)			
+18544	Torag the Corrupted	MELEE				1296	12960	1924	650	Torag the Corrupted#Rise of the Six			
+18545	Verac the Defiled	MELEE				1296	12960	1924	650	Verac the Defiled#Rise of the Six			
+18621	Airut	MELEE	16875			816	8160	2458	122	Airut#Melee			
+18622	Airut	RANGE	16875					2458	122	Airut#Ranged			
+18932	Giant mole	MELEE			false	720	7200	732	230	Giant mole#Normal			
+19146	Blood nihil	MELEE			true	1000	10000	1924	160	Blood nihil#Boss			
+19147	Ice nihil	MAGE			true			1924	160	Ice nihil#Boss			
+19148	Shadow nihil	RANGE			true			1924	160	Shadow nihil#Boss			
+19149	Smoke nihil	MAGE			true			1924	160	Smoke nihil#Boss			
+19458	Bladed spider	RANGE		MELEE				850	96	Bladed spider			
+19459	Imbued spider	RANGE						850	96	Imbued spider		MAGE	3
+19468	Mirrorback spider	MELEE	3000			768	7680	850	96	Mirrorback spider		MAGE	3
+19469	Pulsing spider	RANGE			false			850	96	Pulsing spider		MAGE	3
+21433	Ankou	MELEE	23550		false	1100	11000	668	67	Ankou (elite)			
+21495	Earth warrior	MELEE	32600			800	8000	1335	75	Earth warrior (elite)			
+21496	Greater demon	MELEE	24000					1876	92	Greater demon (elite)		MAGE	3
+21497	Super Cow	MELEE	1650			80	800	140	5	Super Cow			
+21499	Aquanite	MAGE	28000					2343	104	Aquanite (elite)			
+21500	Waterfiend	RANGE	32000		false			2458	111	Waterfiend (elite)			
+21501	Nechryael	MELEE	32000			828	8280	2400	106	Nechryael (elite)		RANGE	2
+21502	Abyssal demon	MELEE	34000			2016	20160	2639	107	Abyssal demon (elite)			
+21503	Dust devil	MELEE	32000		true			1973	95	Dust devil (elite)		RANGE	2
+21504	Infernal Mage	MAGE	21000					850	77	Infernal Mage (elite)			
+21505	Harpie Bug Swarm	MELEE	9000					1299	72	Harpie Bug Swarm (elite)		RANGE	2
+21630	Crystal Shapeshifter	MELEE			true	980	9800	1924	112	Crystal Shapeshifter#Melee			
+21631	Crystal Shapeshifter	RANGE			true			1924	112	Crystal Shapeshifter#Ranged			
+21632	Crystal Shapeshifter	MAGE			true			1924	112	Crystal Shapeshifter#Magic			
+21994	Ripper Demon	MELEE			true	950	9504	2458	131	Ripper Demon			
+21995	Slasher Demon	MELEE	67126		true	979	9792	2577	138	Slasher Demon			
+22002	Smoke mirage	MAGE	11250					2178	122	Smoke mirage			
+22003	Blood mirage	MAGE	11250					2178	122	Blood mirage			
+22004	Shadow mirage	MAGE	11250					2178	122	Shadow mirage			
+22007	Acheron mammoth	MELEE	50625			1819	18191	2400	131	Acheron mammoth			
+22438	Helwyr	MELEE				1224	12240	1486	1000	Helwyr#Normal mode			
+22453	Avaryss, the Unceasing	MELEE				816	8160	1486	1000	Avaryss, the Unceasing#Normal mode			
+22459	Vindicta	MELEE				3000	30000	1694	1000	Vindicta#Normal mode			
+22460	Gorvek and Vindicta	MELEE				3000	30000	1694	1000	Gorvek and Vindicta#Normal mode			
+22461	Vindicta	MELEE				4500	45000	1924	1000	Vindicta#Hard mode			
+22462	Gorvek and Vindicta	MELEE			false	4500	45000	1924	1000	Gorvek and Vindicta#Hard mode			
+22463	Gorvek	MELEE	150000			4500	45000	1694	1000	Gorvek			
+22470	Seren archer	RANGE			true			1694	108	Seren archer			
+22471	Seren warrior	MELEE			true	980	9800	1694	108	Seren warrior			
+22472	Seren mage	MAGE			true			1694	108	Seren mage			
+22473	Wolf	MELEE			true			1694	108	Wolf (Heart of Gielinor)			
+22477	Automaton champion	MAGE			true			1924	118	Automaton champion			
+22479	Wight ranger	RANGE			true			1694	108	Wight ranger			
+22480	Wight	MELEE			true	980	9800	1694	108	Wight			
+22481	Skeleton	MELEE			true	980	9800	1694	108	Skeleton (Heart of Gielinor)			
+22482	Fallen champion	MELEE			true	1041	10413	1924	119	Fallen champion#melee			
+22483	Fallen champion	RANGE			true			1924	119	Fallen champion#ranged			
+22484	Fallen champion	MAGE			true			1924	119	Fallen champion#magic			
+22486	Bloodveld	MELEE	14550		true	1000	10000	1299	81	Bloodveld (Heart of Gielinor)			
+22488	Black Knight	MELEE			true	980	9800	1694	108	Black Knight (Heart of Gielinor)			
+22490	Chaos dwarf	MELEE			true	980	9800	1694	108	Chaos dwarf (Heart of Gielinor)			
+22491	Chaos dwarf	MELEE			true	980	9800	1694	108	Chaos dwarf (Heart of Gielinor)			
+22493	Champion of Infernus	MAGE			true			1924	119	Champion of Infernus			
+22494	Black Knight champion	MELEE			true			1924	115	Black Knight champion			
+22495	Butcher demon	MELEE			true			1924	118	Butcher demon			
+22496	Abyssal demon	MELEE				768	7680	1694	108	Abyssal demon (Heart of Gielinor)			
+22497	Nechryael	MELEE				768	7680	1694	108	Nechryael (Heart of Gielinor)			
+22498	Ancient warrior	MELEE			true			1694	108	Ancient warrior (Heart of Gielinor)			
+22499	Ancient ranger	RANGE	8000		true			1694	108	Ancient ranger (Heart of Gielinor)			
+22500	Ancient mage	MAGE	8000		true			1694	108	Ancient mage (Heart of Gielinor)			
+22501	Blood reaver	MAGE	20000		true			1924	115	Blood reaver (Heart of Gielinor)			
+22721	Linza the Disgraced	MELEE	150000			1200	12000	1694	150	Linza the Disgraced#Barrows			
+22918	Anima-golem	MELEE				1470	14700	1924	500	Anima-golem		MAGE	3
+24598	Corrupted worker	MELEE	15000					1924	113	Corrupted worker			
+24599	Salawa akh	MELEE	12500			1152	11520	1608	106	Salawa akh			
+24600	Feline akh	MELEE	15000			1166	11664	1738	109	Feline akh			
+24601	Scarab akh	MELEE	22000			921	9216	1924	122	Scarab akh			
+24602	Crocodile akh	MELEE	18000			1561	15619	1924	115	Crocodile akh			
+24603	Gorilla akh	MELEE	20000			1296	12960	1486	111	Gorilla akh			
+24604	Imperial warrior akh	MELEE	25000			1368	13680	2577	130	Imperial warrior akh			
+24605	Imperial mage akh	MAGE	25000					2577	130	Imperial mage akh			
+24606	Imperial ranger akh	RANGE	25000					2577	130	Imperial ranger akh			
+24830	Vinecrawler	RANGE	32000					2765	140	Vinecrawler		MAGE	3
+24831	Bulbous crawler	MELEE						2765	140	Bulbous crawler		RANGE	2
+24832	Moss golem	MELEE	35000					2765	140	Moss golem#Normal			
+25620	Goku the Unrelenting	MAGE			true			1566	111	Goku the Unrelenting			
+25621	Sarkhan the Serpentspeaker	MELEE			true	1966	19668	1566	111	Sarkhan the Serpentspeaker			
+25622	Ahoeitu the Chef	MELEE			true	1966	19668	1566	111	Ahoeitu the Chef			
+25623	Xiang the Water-shaper	MELEE			true	1966	19668	1566	111	Xiang the Water-shaper			
+25624	Jade the Unruly	MELEE			true	1966	19668	1566	111	Jade the Unruly			
+25625	Ol' Sawtooth	MELEE			true	1966	19668	1486	120	Ol' Sawtooth			
+25627	Horrific crassian	MELEE			true	1966	19668	1132	93	Horrific crassian			
+25628	The Violet Lotus	MELEE			true	1966	19668	1566	111	The Violet Lotus			
+25629	Yukimura of Hanto	MELEE			true	1378	13781	1694	105	Yukimura of Hanto			
+25630	Arhat paragon	MAGE			true			1924	121	Arhat paragon			

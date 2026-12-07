@@ -1,0 +1,92 @@
+0000 iload                        0
+0001 push                         114688
+0002 push                         0
+0003 db_getfield                  0
+0004 sstore                       0
+0005 push                         16777215
+0006 istore                       2
+0007 iload                        1
+0008 switch                       0
+0009 branch                       23
+0010 getvar                       35213312 ; varc 6480
+0011 gosub                        17399
+0012 istore                       2
+0013 sstore                       0
+0014 branch                       70
+0015 iload                        0
+0016 switch                       1
+0017 branch                       14
+0018 op947_162                    0
+0019 push                         1
+0020 op947_6a4                    0
+0021 push                         "kg"
+0022 op947_267                    2
+0023 sstore                       0
+0024 branch                       7
+0025 getvar                       35213312 ; varc 6480
+0026 gosub                        17399
+0027 istore                       2
+0028 sstore                       0
+0029 branch                       2
+0030 gosub                        16545
+0031 sstore                       0
+0032 branch                       52
+0033 iload                        0
+0034 switch                       2
+0035 branch                       49
+0036 getvarbit                    11549440 ; varbit 45115
+0037 push                         1
+0038 branch_eq                    1
+0039 branch                       3
+0040 push                         "Filter Prayers"
+0041 sstore                       0
+0042 branch                       2
+0043 push                         "Show all Prayers"
+0044 sstore                       0
+0045 branch                       39
+0046 getvarbit                    7000064 ; varbit 27344
+0047 push                         0
+0048 branch_eq                    1
+0049 branch                       3
+0050 push                         "Filter unavailable abilities"
+0051 sstore                       0
+0052 branch                       2
+0053 push                         "Show unavailable abilities"
+0054 sstore                       0
+0055 branch                       29
+0056 getvarbit                    13053184 ; varbit 50989
+0057 push                         0
+0058 branch_eq                    1
+0059 branch                       3
+0060 push                         "Filter locked abilities"
+0061 sstore                       0
+0062 branch                       2
+0063 push                         "Show locked abilities"
+0064 sstore                       0
+0065 branch                       19
+0066 getvarbit                    13053440 ; varbit 50990
+0067 push                         0
+0068 branch_eq                    1
+0069 branch                       3
+0070 push                         "Filter lodestone teleports"
+0071 sstore                       0
+0072 branch                       2
+0073 push                         "Show lodestone teleports"
+0074 sstore                       0
+0075 branch                       9
+0076 getvarbit                    11427072 ; varbit 44637
+0077 push                         0
+0078 branch_eq                    1
+0079 branch                       3
+0080 push                         "Filter spells"
+0081 sstore                       0
+0082 branch                       2
+0083 push                         "Show all spells"
+0084 sstore                       0
+0085 sload                        0
+0086 iload                        2
+0087 return                       0
+0088 push                         ""
+0089 push                         0
+0090 return                       0
+SWITCHES [{"1":1,"2":6},{"1016":8,"1202":1,"6007":13},{"6001":1,"6002":11,"6003":21,"6004":31,"6005":41}]

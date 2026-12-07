@@ -1,0 +1,184 @@
+{{Other uses|the item from Treasure Hunter|similar items|Sawmill (disambiguation)}}
+{{Official world|name=Portable Skilling|p2p=84}}
+{{R2Rbox/mtx}}
+{{Multi Infobox
+|text1 = Item
+|item1 = {{Infobox Item
+|name = Portable sawmill
+|image = [[File:Portable sawmill.png]]
+|release = [[1 May]] [[2014]]
+|update = Treasure Hunter – Portable Skill Stations
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|disassembly = No
+|actions = Deploy, Extend existing, Destroy, Examine
+|value = 500
+|convert = 300
+|alchable = No
+|destroy = Are you sure you wish to destroy your Treasure Hunter prize? You can't reclaim it!
+|kept = alwaysinclwild
+|exchange = gemw
+|examine = A portable sawmill, for your on-the-go plank-making needs.
+|weight = 0
+|id = 31043
+}}
+|text2 = Scenery
+|item2 = {{Infobox Scenery
+|name = Portable sawmill
+|image = Portable sawmill (scenery).png
+|release = [[1 May]] [[2014]]
+|update = Treasure Hunter – Portable Skill Stations
+|members = No
+|quest = None
+|location = Varies
+|actions = Make Planks, Examine
+|examine = A portable sawmill, for your on-the-go plank-making needs.
+|map = no
+|id = 89769
+}}
+}}
+[[File:Portable sawmill detail.png|left|112px]]
+[[File:Using Portable sawmill.gif|frame|right|A player using a portable sawmill.]]
+A '''portable sawmill''' is a [[portable skilling station]] that acts likes [[sawmill operator]] when planted.
+
+It can be placed anywhere that you can light a fire and is both visible to and usable by all other players. It vanishes 5 minutes after being placed. When using the sawmill, players are asked how many logs they would like to convert into planks. The cost for making a plank with the sawmill is 10% lower than the cost from the sawmill operator.
+
+==Locations==
+{{Portable locations|sawmill}}
+
+==Profit==
+{{See also|Calculator:Construction/Plank making}}
+{{#vardefine:port|{{#expr:(3600/8750)/(5 * 60) * 1000 round 2}}}}
+The following table estimates profit for every 1,000 logs turned into planks. Milling rates can be higher with use of a one-step bank, such as at the [[Lumbridge#Lumbridge Market|Lumbridge Market]] bank chest, along with a bank preset with mahogany logs. The following calculation assumes 1,000 logs will be processed at a cost of {{#var:port}} portable sawmill used.
+
+{| class="wikitable sortable align-center-1 align-left-2 align-center-3 align-left-4"  style="text-align:right"
+! rowspan="2" colspan="2" | Log
+! rowspan="2" colspan="2" | Plank
+! colspan="2" | Cost<ref group="n">Has an additional hourly cost of {{NoCoins|{{GEP|Portable sawmill|12}}|c}} if providing the portable.</ref>
+! rowspan="2" | Plank value
+! colspan="2" | Profit/Loss
+|-
+! Fee<ref group="n">Is 90% of the fee charged by a [[sawmill operator]].</ref>
+! Log price
+! Per plank
+! Hourly
+|-
+| {{plinkt|Logs}}
+| {{plinkt|Plank}}
+| {{Coins|90}}
+| {{Coins|{{GEP|Logs}}}}
+| {{Coins|{{GEP|Plank}}}}
+| {{Coins|{{GEP|Plank}} - ({{GEP|Logs}} + 90) round 0}}
+| {{Coins|({{GEP|Plank|1000}} - ({{GEP|Logs}} + 90) * 1000) - {{GEP|Portable sawmill|{{#var:port}}}} round 0}}
+|-
+| {{plinkt|Oak logs}}
+| {{plinkt|Oak plank}}
+| {{Coins|225}}
+| {{Coins|{{GEP|Oak logs}}}}
+| {{Coins|{{GEP|Oak plank}}}}
+| {{Coins|{{GEP|Oak plank}} - ({{GEP|Oak logs}} + 225) round 0}}
+| {{Coins|({{GEP|Oak plank|1000}} - ({{GEP|Oak logs}} + 225) * 1000) - {{GEP|Portable sawmill|{{#var:port}}}} round 0}}
+|-
+| {{plinkt|Willow logs}}
+| {{plinkt|Willow plank}}
+| {{Coins|225}}
+| {{Coins|{{GEP|Willow logs}}}}
+| {{Coins|{{GEP|Willow plank}}}}
+| {{Coins|{{GEP|Willow plank}} - ({{GEP|Willow logs}} + 225) round 0}}
+| {{Coins|({{GEP|Willow plank|1000}} - ({{GEP|Willow logs}} + 225) * 1000) - {{GEP|Portable sawmill|{{#var:port}}}} round 0}}
+|-
+| {{plinkt|Teak logs}}
+| {{plinkt|Teak plank}}
+| {{Coins|450}}
+| {{Coins|{{GEP|Teak logs}}}}
+| {{Coins|{{GEP|Teak plank}}}}
+| {{Coins|{{GEP|Teak plank}} - ({{GEP|Teak logs}} + 450) round 0}}
+| {{Coins|({{GEP|Teak plank|1000}} - ({{GEP|Teak logs}} + 450) * 1000) - {{GEP|Portable sawmill|{{#var:port}}}} round 0}}
+|-
+| {{plinkt|Maple logs}}
+| {{plinkt|Maple plank}}
+| {{Coins|450}}
+| {{Coins|{{GEP|Maple logs}}}}
+| {{Coins|{{GEP|Maple plank}}}}
+| {{Coins|{{GEP|Maple plank}} - ({{GEP|Maple logs}} + 450) round 0}}
+| {{Coins|({{GEP|Maple plank|1000}} - ({{GEP|Maple logs}} + 450) * 1000) - {{GEP|Portable sawmill|{{#var:port}}}} round 0}}
+|-
+| {{plinkt|Acadia logs}}
+| {{plinkt|Acadia plank}}
+| {{Coins|450}}
+| {{Coins|{{GEP|Acadia logs}}}}
+| {{Coins|{{GEP|Acadia plank}}}}
+| {{Coins|{{GEP|Acadia plank}} - ({{GEP|Acadia logs}} + 450) round 0}}
+| {{Coins|({{GEP|Acadia plank|1000}} - ({{GEP|Acadia logs}} + 450) * 1000) - {{GEP|Portable sawmill|{{#var:port}}}} round 0}}
+|-
+| {{plinkt|Mahogany logs}}
+| {{plinkt|Mahogany plank}}
+| {{Coins|1350}}
+| {{Coins|{{GEP|Mahogany logs}}}}
+| {{Coins|{{GEP|Mahogany plank}}}}
+| {{Coins|{{GEP|Mahogany plank}} - ({{GEP|Mahogany logs}} + 1350) round 0}}
+| {{Coins|({{GEP|Mahogany plank|1000}} - ({{GEP|Mahogany logs}} + 1350) * 1000) - {{GEP|Portable sawmill|{{#var:port}}}} round 0}}
+|-
+| {{plinkt|Yew logs}}
+| {{plinkt|Yew plank}}
+| {{Coins|1800}}
+| {{Coins|{{GEP|Yew logs}}}}
+| {{Coins|{{GEP|Yew plank}}}}
+| {{Coins|{{GEP|Yew plank}} - ({{GEP|Yew logs}} + 1800) round 0}}
+| {{Coins|({{GEP|Yew plank|1000}} - ({{GEP|Yew logs}} + 1800) * 1000) - {{GEP|Portable sawmill|{{#var:port}}}} round 0}}
+|-
+| {{plinkt|Magic logs}}
+| {{plinkt|Magic plank}}
+| {{Coins|3150}}
+| {{Coins|{{GEP|Magic logs}}}}
+| {{Coins|{{GEP|Magic plank}}}}
+| {{Coins|{{GEP|Magic plank}} - ({{GEP|Magic logs}} + 3150) round 0}}
+| {{Coins|({{GEP|Magic plank|1000}} - ({{GEP|Magic logs}} + 3150) * 1000) - {{GEP|Portable sawmill|{{#var:port}}}} round 0}}
+|-
+| {{plinkt|Elder logs}}
+| {{plinkt|Elder plank}}
+| {{Coins|4500}}
+| {{Coins|{{GEP|Elder logs}}}}
+| {{Coins|{{GEP|Elder plank}}}}
+| {{Coins|{{GEP|Elder plank}} - ({{GEP|Elder logs}} + 4500) round 0}}
+| {{Coins|({{GEP|Elder plank|1000}} - ({{GEP|Elder logs}} + 4500) * 1000) - {{GEP|Portable sawmill|{{#var:port}}}} round 0}}
+|-
+| {{plinkt|Eternal magic logs}}
+| {{plinkt|Eternal plank}}
+| {{NA}}
+| {{Coins|{{GEP|Eternal magic logs}}}}
+| {{Coins|{{GEP|Eternal plank}}}}
+| {{NA}}
+| {{NA}} <!-- {{Coins|{{GEP|Eternal plank}} - ({{GEP|Elder logs}} + 5400) round 0}}
+| {{Coins|({{GEP|Eternal plank|1000}} - ({{GEP|Elder logs}} + 5400) * 1000) - {{GEP|Portable sawmill|{{#var:port}}}} round 0}}-->
+|}
+{{Reflist|group="n"}}
+
+==Drop sources==
+{{Drop sources|Portable sawmill}}
+
+==Transcript==
+{{Hasdialogue|scenery}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Mobile Lobby Updates & Raptor's Rampage Continues - This Week In RuneScape|date=16 January 2023}}
+** Portable skilling locations can no longer be placed on top of Crux Eqal Knights.
+
+* {{UL|type=patch|update=Patch Notes (26 June 2017)|date=26 June 2017}}
+** It is now possible to extend time of existing portables by using the 'Extend Portable' option on your Portable Object.
+
+* {{UL|type=patch|update=Patch Notes (7 July 2014)|date=7 July 2014}}
+** Players can no longer use portable sawmills or take vials from portable wells after they have vanished.
+
+* {{UL|type=update|update=Treasure Hunter – Portable Skill Stations|date=1 May 2014}}
+** Added to game.
+}}
+
+==Trivia==
+* As of [[6 June]] [[2016]], checking the duration of a portable skill station will no longer interrupt skilling actions. This action can also be done remotely.
+
+{{Portables}}

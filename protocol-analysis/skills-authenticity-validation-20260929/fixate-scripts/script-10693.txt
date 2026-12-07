@@ -1,0 +1,81 @@
+SCRIPT 10693 SWITCHES [{101253121: 1, 101253123: 19, 101253125: 35}]
+0 0511 push         (0, -1)
+1 0592 istore       1
+2 0511 push         (0, -1)
+3 0592 istore       2
+4 0511 push         (0, -1)
+5 0592 istore       3
+6 0511 push         (0, 12)
+7 0592 istore       4
+8 035e iload        0
+9 051a switch       0
+10 0713 branch       50
+11 0030 getvarbit    6542592
+12 0511 push         (0, 0)
+13 0647 branch_eq    5
+14 0511 push         (0, 101253148)
+15 0308              0
+16 0511 push         (0, 0)
+17 0647 branch_eq    1
+18 0713 branch       1
+19 0495 return       0
+20 0511 push         (0, 46268421)
+21 0592 istore       1
+22 0511 push         (0, 101253148)
+23 0592 istore       2
+24 0511 push         (0, 101253150)
+25 0592 istore       3
+26 0511 push         (0, 24)
+27 0592 istore       4
+28 0713 branch       33
+29 0030 getvarbit    6542848
+30 0511 push         (0, 0)
+31 0647 branch_eq    5
+32 0511 push         (0, 101253155)
+33 0308              0
+34 0511 push         (0, 0)
+35 0647 branch_eq    1
+36 0713 branch       1
+37 0495 return       0
+38 0511 push         (0, 46268420)
+39 0592 istore       1
+40 0511 push         (0, 101253155)
+41 0592 istore       2
+42 0511 push         (0, 101253164)
+43 0592 istore       3
+44 0713 branch       17
+45 0030 getvarbit    6543104
+46 0511 push         (0, 0)
+47 0647 branch_eq    5
+48 0511 push         (0, 101253159)
+49 0308              0
+50 0511 push         (0, 0)
+51 0647 branch_eq    1
+52 0713 branch       1
+53 0495 return       0
+54 0511 push         (0, 46268419)
+55 0592 istore       1
+56 0511 push         (0, 101253159)
+57 0592 istore       2
+58 0511 push         (0, 101253166)
+59 0592 istore       3
+60 0713 branch       1
+61 0495 return       0
+62 0511 push         (0, 0)
+63 035e iload        2
+64 00e4              0
+65 035e iload        4
+66 0511 push         (0, 10)
+67 02b5              0
+68 035e iload        3
+69 03c8              0
+70 0511 push         (0, 10694)
+71 035e iload        1
+72 035e iload        2
+73 035e iload        3
+74 035e iload        4
+75 0511 push         (0, 1)
+76 0511 push         (2, 'iiiii')
+77 035e iload        1
+78 056b              0
+79 0495 return       0

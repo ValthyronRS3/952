@@ -1,0 +1,35 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Melee	19457	MELEE	-	0	1341	0.5	ROLL	LANDING	0	4	-	-	-	Araxxor	Infobox Monster	37182351	max_melee = 1341	-
+Ranged	19457	RANGED	-	0	1341	0.5	ROLL	LANDING	0	4	-	-	-	Araxxor	Infobox Monster	37182351	max_ranged = 1341	-
+Magic	19457	MAGIC	-	0	1341	0.5	ROLL	LANDING	0	4	-	-	-	Araxxor	Infobox Monster	37182351	max_magic = 1341	-
+Cleave	19457	TYPELESS	HARD	4000	4000	0	ALWAYS	LANDING	0	4	-	-	-	Araxxi/Strategies	Special attacks (Cleave)	37145092	dealing a minimum of 4,000 hard typeless damage to players	APX-cleave-delay
+Cocoon	19457	TYPELESS	HARD	200	200	0	ALWAYS	LANDING	0	4	-	-	-	Araxxi/Strategies	Special attacks (Cocoon)	37145092	The attack does a minimum of 200 hard typeless damage per tick that the player remains in the cocoon	-
+Egg bomb	19457	TYPELESS	HARD	0	3000	0	ALWAYS	LANDING	0	4	-	-	-	Araxxi/Strategies	Special attacks (Egg bomb)	37145092	then they take up to 3,000 damage. The amount is reduced by 900 for each valid target hit	APX-bomb-flight
+Acidic spider	19457	TYPELESS	HARD	32000	32000	0	ALWAYS	LANDING	0	4	-	-	-	Araxxi/Strategies	Special attacks (Bomb spider)	37145092	If it hits it will deal 32,000 hard typeless damage to the player and one-shot you	APX-spider-fuse
+Darkness	19457	TYPELESS	HARD	50	1000	0	ALWAYS	LANDING	0	4	-	-	-	Araxxi/Strategies	Special attacks (Spotlight)	37145092	The amount of damage dealt starts at 50 per hit with 0% enrage. The damage increases every few ticks, capping at 1,000 damage	APX-dark-cadence
+Sludge	19457	TYPELESS	HARD	1000	4000	0	ALWAYS	LANDING	0	4	-	-	-	Araxxi/Strategies	Putrid acid	37145092	it deals increasing amounts of hard typeless damage continuously until the player moves at least one tile away from it	APX-sludge-base
+const:killEnrage	19464	-	-	20	20	-	-	-	0	0	-	-	-	Araxxi/Strategies	Enrage mechanic	37145092	With each kill the enrage goes up by 20% (after Araxxi's corpse is looted).	-
+const:cleaveMinionRange	19457	-	-	4	4	-	-	-	0	0	-	-	-	Araxxi/Strategies	Special attacks (Cleave)	37145092	The range of cleave is four squares against spider minions.	-
+const:cleaveRageBase	19457	-	-	5	5	-	-	-	0	0	-	-	-	Araxxi/Strategies	Enrage mechanic	37145092	Letting Araxxor cleave his minions (5% rage plus 5% rage for each minion cleaved).	-
+const:cleaveRagePerMinion	19457	-	-	5	5	-	-	-	0	0	-	-	-	Araxxi/Strategies	Enrage mechanic	37145092	Letting Araxxor cleave his minions (5% rage plus 5% rage for each minion cleaved).	-
+const:eggBombTargets	19457	-	-	5	5	-	-	-	0	0	-	-	-	Araxxi/Strategies	Special attacks (Egg bomb)	37145092	The explosive can hit up to five targets around the player in a 5x5 AoE	-
+const:eggRageBase	19457	-	-	1	1	-	-	-	0	0	-	-	-	Araxxi/Strategies	Enrage mechanic	37145092	Luring Araxxor's explosive to eggs and destroying them (1% rage plus 1% rage for each egg destroyed).	-
+const:eggRagePerEgg	19457	-	-	1	1	-	-	-	0	0	-	-	-	Araxxi/Strategies	Enrage mechanic	37145092	Luring Araxxor's explosive to eggs and destroying them (1% rage plus 1% rage for each egg destroyed).	-
+const:eggDropRing	19457	-	-	3	3	-	-	-	0	0	-	-	-	Araxxi/Strategies	Special attacks (Egg bomb)	37145092	Spiders drop three eggs on the ground near Araxxor	APX-araxxor-egg-ring
+const:minionSpawnInterval	19457	-	-	1	1	-	-	-	0	0	-	-	-	Araxxor	Update history (1 October 2018)	37182351	Spiders spawns on path 1 of Araxxor will now spawn faster when on phase 2. This now works the same as it does whilst Araxxor is on phase 3	APX-araxxor-minion-interval
+const:acidicSpiderWalk	19470	-	-	1	1	-	-	-	0	0	-	-	-	Araxxi/Strategies	Special attacks (Bomb spider)	37145092	it can move at walk or run speed, and the speed it has is random	-
+const:acidicSpiderRun	19470	-	-	2	2	-	-	-	0	0	-	-	-	Araxxi/Strategies	Special attacks (Bomb spider)	37145092	it can move at walk or run speed, and the speed it has is random	-
+const:acidicSpiderBlastRadius	19470	-	-	1	1	-	-	-	0	0	-	-	-	Araxxi/Strategies	Special attacks (Bomb spider)	37145092	once the bar has filled yellow the spider will detonate, dealing 32,000 hard typeless damage to the player if they are in range	APX-araxxor-blast-range
+const:carrierAbsorbRange	19471	-	-	0	0	-	-	-	0	0	-	-	-	Araxxi/Strategies	Special attacks (Highly acidic spider)	37145092	Luring the spider and leading them under Araxxor will cause Araxxor to absorb the spider	-
+const:fumesDelayTicks	19457	-	-	5	5	-	-	-	0	0	-	-	-	Broken ramp	description	35700688	If the player does not jump down shortly after, noxious fumes from the area will do small typeless damage to them.	APX-araxxor-fumes-delay
+const:fumesIntervalTicks	19457	-	-	2	2	-	-	-	0	0	-	-	-	Araxxi/Strategies	Phase 2 (Acid path)	37145092	noxious fumes will deal increasingly hard typeless damage to you	APX-araxxor-fumes-interval
+const:fumesStepLp	19457	-	-	250	250	-	-	-	0	0	-	-	-	Araxxi/Strategies	Phase 2 (Acid path)	37145092	The damage increases by 250 each time it hits you.	-
+const:cowardiceTicks	19457	-	-	10	10	-	-	-	0	0	-	-	-	950 cache boss guide	struct 33557 (Beasts 24975 p4831 enum 9786)	37182351	If Araxxor cannot attack his target for too long, the spiders above will hurt them for him, draining their run energy.	APX-araxxor-cowardice
+const:cowardiceLp	19457	-	-	100	100	-	-	-	0	0	-	-	-	950 cache boss guide	struct 33557 (Beasts 24975 p4831 enum 9786)	37182351	the spiders above will hurt them for him	APX-araxxor-cowardice
+const:cowardiceRunEnergy	19457	-	-	10	10	-	-	-	0	0	-	-	-	950 cache boss guide	struct 33557 (Beasts 24975 p4831 enum 9786)	37182351	draining their run energy	APX-araxxor-cowardice
+const:araxxiCleaveWeight	19464	-	-	2	2	-	-	-	0	0	-	-	-	Araxxi/Strategies	Araxxi's special attacks	37145092	Araxxi will most commonly use the cleave attack compared to cobwebs or cocoons.	APX-araxxor-araxxi-weights
+const:araxxiWebWeight	19464	-	-	1	1	-	-	-	0	0	-	-	-	Araxxi/Strategies	Araxxi's special attacks	37145092	Araxxi will most commonly use the cleave attack compared to cobwebs or cocoons.	APX-araxxor-araxxi-weights
+const:araxxiCocoonWeight	19464	-	-	1	1	-	-	-	0	0	-	-	-	Araxxi/Strategies	Araxxi's special attacks	37145092	Araxxi will most commonly use the cleave attack compared to cobwebs or cocoons.	APX-araxxor-araxxi-weights
+const:araxxiAcid25Weight	19464	-	-	1	1	-	-	-	0	0	-	-	-	Araxxi/Strategies	Araxxi's special attacks	37145092	Araxxi can absorb between 25 to 75 units of acid at a time, though she most commonly does so in batches of 50 units.	APX-araxxor-acid-batches
+const:araxxiAcid50Weight	19464	-	-	2	2	-	-	-	0	0	-	-	-	Araxxi/Strategies	Araxxi's special attacks	37145092	Araxxi can absorb between 25 to 75 units of acid at a time, though she most commonly does so in batches of 50 units.	APX-araxxor-acid-batches
+const:araxxiAcid75Weight	19464	-	-	1	1	-	-	-	0	0	-	-	-	Araxxi/Strategies	Araxxi's special attacks	37145092	Araxxi can absorb between 25 to 75 units of acid at a time, though she most commonly does so in batches of 50 units.	APX-araxxor-acid-batches

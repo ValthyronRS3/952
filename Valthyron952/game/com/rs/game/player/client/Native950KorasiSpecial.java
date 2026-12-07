@@ -1,0 +1,18 @@
+package com.rs.game.player.client;
+import com.rs.game.*;import com.rs.game.npc.NPC;import com.rs.game.player.Player;import com.rs.network.protocol.modern950.Native950Actions;import java.util.*;
+/** Actual native adrenaline-meter input; only the quest/Tower encounter currently admits Disrupt. */
+final class Native950KorasiSpecial {
+ static boolean handle(Player p,Native950Actions.InterfaceAction a){if(a.interfaceId()!=1430||a.componentId()!=57)return false;Native950MeleeCombat c=p.getNative950Combat();NPC target=c==null?null:c.engagedTarget(p);Native950BossFight f=target==null?null:Native950BossCombat.fight(target);Native950PestQueenEncounter e=owner(f);if(e==null)return false;
+  if(a.option()!=1||a.slot()!=-1||a.itemId()!=-1)return true;if(!Native950ActionBar.mounted(p)||p.isDead()||p.hasFinished()||!p.isActive()||p.isLocked()||p.getNextWorldTile()!=null)return true;
+  if(!Native950PestQueenEncounter.korasi(p.getEquipment().getWeaponId())){p.sendMessage("Wield Korasi's sword to use Disrupt.");return true;}String no=Native950BossStatus.attackRefusal(p);if(no==null)no=Native950BossPlayer.abilityRefusal(p,Native950BossPlayer.AbilityClass.ALL);if(no!=null){p.sendMessage(no);return true;}
+  if(Native950Abilities.globalBlocked(p)){p.sendMessage("You are still recovering from your last ability.");return true;}if(Native950Abilities.adrenaline(p)<600){p.sendMessage("Disrupt requires60% adrenaline.");return true;}if(!c.abilityReach(p,target)){p.sendMessage("Move closer to use Disrupt.");return true;}Native950AbilityLoadout load=c.abilityLoadout(p,target);if(load==null||load.style!=0)return true;
+  Native950OffensiveAbilities.cancel(p);Native950Abilities.setAdrenaline(p,Native950Abilities.adrenaline(p)-600);Native950Abilities.startGlobal(p);Native950Abilities.combatMark(p);Native950BossPresentation.animate(p,14788,f.battle());Native950BossPresentation.graphic(p,1729,f.battle());if(target==e.fight.npc())e.interrupt(p);
+  List<NPC> targets=new ArrayList<NPC>();targets.add(target);for(NPC n:e.defilers)if(n!=target&&near(target,n,1))targets.add(n);if(target!=e.fight.npc()&&near(target,e.fight.npc(),1))targets.add(e.fight.npc());int count=0;
+  Native950EclipsedSoul.takeCriticals();
+  for(NPC n:targets){if(++count>10)break;if(n.isDead()||n.hasFinished())continue;Native950AbilityLoadout against=c.abilityLoadout(p,n);if(against==null)continue;int before=Native950EclipsedSoul.pendingCriticals();int damage=Native950OffensiveAbilities.hit(load.base,against.chance,c.rolls.unit(),c.rolls.unit(),.10+Native950EclipsedSoul.criticalBonus(p)+Native950CombatRings.criticalChance(p,n),load.critLevel,230,270,Native950OffensiveAbilities.berserk(p)>0?2:1,load.prayer,c.rolls.round(),Native950Hexes.criticalDamageBonus(n,2)+Native950RangedMagicAbilityExpansion.criticalDamageBonus(p,2)+Native950CombatRings.criticalDamage(p,n),load.precise);c.abilityHit(p,n,damage,false,Hit.HitLook.MAGIC_DAMAGE,2,null,Native950EclipsedSoul.pendingCriticals()>before);}
+  Native950AbilityExpansion.critical(p,load.style,Native950EclipsedSoul.takeCriticals());
+  p.sendMessage("You unleash Disrupt.");return true;
+ }
+ static Native950PestQueenEncounter owner(Native950BossFight f){if(f==null)return null;Native950BossEncounter e=f.encounter();return e instanceof Native950PestQueenEncounter?(Native950PestQueenEncounter)e:e instanceof Native950PestQueenEncounter.Defiler?((Native950PestQueenEncounter.Defiler)e).owner:null;}
+ static boolean near(NPC a,NPC b,int gap){return a.getPlane()==b.getPlane()&&a.getX()<=b.getX()+b.getSize()-1+gap&&b.getX()<=a.getX()+a.getSize()-1+gap&&a.getY()<=b.getY()+b.getSize()-1+gap&&b.getY()<=a.getY()+a.getSize()-1+gap;}
+}

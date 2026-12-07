@@ -1,0 +1,55 @@
+// script 21091  args int=2 str=0 callers=20257
+0000 getvarbit                    15742208 ; varbit 61493
+0001 switch                       0
+0002 branch                       48
+0003 iload                        0
+0004 gosub                        20943
+0005 push                         1
+0006 branch_eq                    1
+0007 branch                       20
+0008 iload                        1
+0009 switch                       1
+0010 branch                       9
+0011 push                         36470
+0012 return                       0
+0013 branch                       14
+0014 push                         36438
+0015 return                       0
+0016 branch                       11
+0017 push                         36454
+0018 return                       0
+0019 branch                       8
+0020 push                         "Unexpected $relic_pos. Expected 0-2 but received : "
+0021 iload                        1
+0022 push                         10
+0023 op947_2b5                    0
+0024 op947_267                    2
+0025 op947_164                    0
+0026 push                         36438
+0027 return                       0
+0028 iload                        1
+0029 switch                       2
+0030 branch                       9
+0031 push                         36462
+0032 return                       0
+0033 branch                       14
+0034 push                         36430
+0035 return                       0
+0036 branch                       11
+0037 push                         36446
+0038 return                       0
+0039 branch                       8
+0040 push                         "Unexpected $relic_pos. Expected 0-2 but received : "
+0041 iload                        1
+0042 push                         10
+0043 op947_2b5                    0
+0044 op947_267                    2
+0045 op947_164                    0
+0046 push                         36430
+0047 return                       0
+0048 branch                       2
+0049 push                         36422
+0050 return                       0
+0051 push                         -1
+0052 return                       0
+SWITCHES [{"0":47,"1":1},{"0":1,"1":4,"2":7},{"0":1,"1":4,"2":7}]

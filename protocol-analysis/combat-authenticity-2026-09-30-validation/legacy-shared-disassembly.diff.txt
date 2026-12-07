@@ -1,0 +1,383 @@
+--- baseline
+
++++ final
+
+@@ -1018,22 +1018,26 @@
+
+ 
+   public boolean isFreezeImmune();
+     Code:
+          0: aload_0
+          1: getfield      #CP                 // Field freezeImmune:Z
+-         4: ifne          24
++         4: ifne          34
+          7: aload_0
+          8: instanceof    #CP                 // class com/rs/game/player/Player
+-        11: ifeq          28
++        11: ifeq          38
+         14: aload_0
+         15: checkcast     #CP                 // class com/rs/game/player/Player
+         18: invokestatic  #CP                 // Method com/rs/game/player/client/Native950DefensiveAbilities.freedomImmune:(Lcom/rs/game/player/Player;)Z
+-        21: ifeq          28
+-        24: iconst_1
+-        25: goto          29
+-        28: iconst_0
+-        29: ireturn
++        21: ifne          34
++        24: aload_0
++        25: checkcast     #CP                 // class com/rs/game/player/Player
++        28: invokestatic  #CP                 // Method com/rs/game/player/client/Native950ConstitutionRestoration.stunBindImmune:(Lcom/rs/game/player/Player;)Z
++        31: ifeq          38
++        34: iconst_1
++        35: goto          39
++        38: iconst_0
++        39: ireturn
+ 
+   public void setFreezeImmune(boolean);
+     Code:
+          0: aload_0
+          1: iload_1
+@@ -1882,11 +1886,11 @@
+
+         22: aload_0
+         23: invokevirtual #CP                 // Method getSize:()I
+         26: istore        4
+         28: aload_0
+         29: invokevirtual #CP                 // Method getMapRegionsIds:()Ljava/util/concurrent/CopyOnWriteArrayList;
+-        32: invokevirtual #CP                 // Method java/util/concurrent/CopyOnWriteArrayList.iterator:()Ljava/util/Iterator;
++        32: invokevirtual #CP                // Method java/util/concurrent/CopyOnWriteArrayList.iterator:()Ljava/util/Iterator;
+         35: astore        5
+         37: aload         5
+         39: invokeinterface #CP,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+         44: ifeq          365
+         47: aload         5
+@@ -4446,11 +4450,11 @@
+
+ 
+   public void playSound(int, int);
+     Code:
+          0: aload_0
+          1: invokevirtual #CP                 // Method getMapRegionsIds:()Ljava/util/concurrent/CopyOnWriteArrayList;
+-         4: invokevirtual #CP                 // Method java/util/concurrent/CopyOnWriteArrayList.iterator:()Ljava/util/Iterator;
++         4: invokevirtual #CP                // Method java/util/concurrent/CopyOnWriteArrayList.iterator:()Ljava/util/Iterator;
+          7: astore_3
+          8: aload_3
+          9: invokeinterface #CP,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+         14: ifeq          135
+         17: aload_3
+@@ -5593,62 +5597,64 @@
+
+        120: return
+ 
+   public void resetMasks();
+     Code:
+          0: aload_0
+-         1: aconst_null
+-         2: putfield      #CP                // Field nextAnimation:Lcom/rs/game/Animation;
+-         5: aload_0
+-         6: aconst_null
+-         7: putfield      #CP                // Field nextGraphics1:Lcom/rs/game/Graphics;
+-        10: aload_0
+-        11: aconst_null
+-        12: putfield      #CP                // Field nextGraphics2:Lcom/rs/game/Graphics;
+-        15: aload_0
+-        16: aconst_null
+-        17: putfield      #CP                // Field nextGraphics3:Lcom/rs/game/Graphics;
+-        20: aload_0
+-        21: aconst_null
+-        22: putfield      #CP                // Field nextGraphics4:Lcom/rs/game/Graphics;
+-        25: aload_0
+-        26: getfield      #CP                // Field nextWalkDirection:I
+-        29: iconst_m1
+-        30: if_icmpne     38
+-        33: aload_0
+-        34: aconst_null
+-        35: putfield      #CP                // Field nextFaceWorldTile:Lcom/rs/game/Rectangle;
+-        38: aload_0
+-        39: aconst_null
+-        40: putfield      #CP                // Field nextForceMovement:Lcom/rs/game/ForceMovement;
+-        43: aload_0
+-        44: aconst_null
+-        45: putfield      #CP                // Field nextNative950ForceMovement:Lcom/rs/game/player/client/Native950ForceMovement$Plan;
+-        48: aload_0
+-        49: lconst_0
+-        50: putfield      #CP                // Field nextNative950ForceMaskGeneration:J
+-        53: aload_0
+-        54: lconst_0
+-        55: putfield      #CP                // Field native950ForceArrivalGeneration:J
+-        58: aload_0
+-        59: aconst_null
+-        60: putfield      #CP                // Field nextForceTalk:Lcom/rs/game/ForceTalk;
+-        63: aload_0
+-        64: bipush        -2
+-        66: putfield      #CP                 // Field nextFaceEntity:I
+-        69: aload_0
+-        70: aconst_null
+-        71: putfield      #CP                // Field nextColour:Lcom/rs/game/Colour;
+-        74: aload_0
+-        75: iconst_0
+-        76: putfield      #CP                // Field needTargetInformationUpdate:Z
+-        79: aload_0
+-        80: getfield      #CP                // Field nextHits:Ljava/util/ArrayList;
+-        83: invokevirtual #CP                // Method java/util/ArrayList.clear:()V
+-        86: aload_0
+-        87: getfield      #CP                // Field nextHitBars:Ljava/util/ArrayList;
+-        90: invokevirtual #CP                // Method java/util/ArrayList.clear:()V
+-        93: return
++         1: invokestatic  #CP                // Method com/rs/game/player/client/Native950CombatGraphics.clear:(Lcom/rs/game/Entity;)V
++         4: aload_0
++         5: aconst_null
++         6: putfield      #CP                // Field nextAnimation:Lcom/rs/game/Animation;
++         9: aload_0
++        10: aconst_null
++        11: putfield      #CP                // Field nextGraphics1:Lcom/rs/game/Graphics;
++        14: aload_0
++        15: aconst_null
++        16: putfield      #CP                // Field nextGraphics2:Lcom/rs/game/Graphics;
++        19: aload_0
++        20: aconst_null
++        21: putfield      #CP                // Field nextGraphics3:Lcom/rs/game/Graphics;
++        24: aload_0
++        25: aconst_null
++        26: putfield      #CP                // Field nextGraphics4:Lcom/rs/game/Graphics;
++        29: aload_0
++        30: getfield      #CP                // Field nextWalkDirection:I
++        33: iconst_m1
++        34: if_icmpne     42
++        37: aload_0
++        38: aconst_null
++        39: putfield      #CP                // Field nextFaceWorldTile:Lcom/rs/game/Rectangle;
++        42: aload_0
++        43: aconst_null
++        44: putfield      #CP                // Field nextForceMovement:Lcom/rs/game/ForceMovement;
++        47: aload_0
++        48: aconst_null
++        49: putfield      #CP                // Field nextNative950ForceMovement:Lcom/rs/game/player/client/Native950ForceMovement$Plan;
++        52: aload_0
++        53: lconst_0
++        54: putfield      #CP                // Field nextNative950ForceMaskGeneration:J
++        57: aload_0
++        58: lconst_0
++        59: putfield      #CP                // Field native950ForceArrivalGeneration:J
++        62: aload_0
++        63: aconst_null
++        64: putfield      #CP                // Field nextForceTalk:Lcom/rs/game/ForceTalk;
++        67: aload_0
++        68: bipush        -2
++        70: putfield      #CP                 // Field nextFaceEntity:I
++        73: aload_0
++        74: aconst_null
++        75: putfield      #CP                // Field nextColour:Lcom/rs/game/Colour;
++        78: aload_0
++        79: iconst_0
++        80: putfield      #CP                // Field needTargetInformationUpdate:Z
++        83: aload_0
++        84: getfield      #CP                // Field nextHits:Ljava/util/ArrayList;
++        87: invokevirtual #CP                // Method java/util/ArrayList.clear:()V
++        90: aload_0
++        91: getfield      #CP                // Field nextHitBars:Ljava/util/ArrayList;
++        94: invokevirtual #CP                // Method java/util/ArrayList.clear:()V
++        97: return
+ 
+   public void resetReceivedDamage();
+     Code:
+          0: aload_0
+          1: getfield      #CP                 // Field receivedDamage:Ljava/util/Map;
+@@ -6113,66 +6119,73 @@
+
+         86: aload         6
+         88: iload_2
+         89: iload_3
+         90: invokestatic  #CP                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+         93: aastore
+-        94: goto          189
++        94: goto          206
+         97: iconst_1
+         98: istore        7
+        100: aload_1
+        101: instanceof    #CP                 // class com/rs/game/player/Player
+-       104: ifeq          130
++       104: ifeq          147
+        107: aload_1
+        108: checkcast     #CP                 // class com/rs/game/player/Player
+-       111: invokevirtual #CP                // Method com/rs/game/player/Player.getInventionManager:()Lcom/rs/game/player/InventionManager;
+-       114: getstatic     #CP                // Field com/rs/game/player/actions/invention/InventionConstants$Perks.FLANKING:Lcom/rs/game/player/actions/invention/InventionConstants$Perks;
+-       117: invokevirtual #CP                // Method com/rs/game/player/InventionManager.hasPerk:(Lcom/rs/game/player/actions/invention/InventionConstants$Perks;)Lcom/rs/game/player/actions/invention/InventionData$Perk;
+-       120: astore        8
+-       122: aload         8
+-       124: ifnull        130
+-       127: iconst_2
+-       128: istore        7
+-       130: aload         6
+-       132: iload_2
+-       133: aaload
+-       134: invokevirtual #CP                 // Method java/lang/Integer.intValue:()I
+-       137: iload         7
+-       139: iadd
+-       140: iload         4
+-       142: if_icmpge     149
+-       145: iconst_1
+-       146: goto          150
+-       149: iconst_0
+-       150: istore        5
+-       152: aload         6
+-       154: iload_2
+-       155: aload         6
+-       157: iload_2
+-       158: aaload
+-       159: invokevirtual #CP                 // Method java/lang/Integer.intValue:()I
+-       162: iload         7
+-       164: iadd
+-       165: iload         4
+-       167: if_icmplt     175
+-       170: iload         4
+-       172: goto          185
+-       175: aload         6
+-       177: iload_2
+-       178: aaload
+-       179: invokevirtual #CP                 // Method java/lang/Integer.intValue:()I
+-       182: iload         7
+-       184: iadd
+-       185: invokestatic  #CP                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+-       188: aastore
+-       189: aload_0
+-       190: getfield      #CP                // Field prayerDebuffs:Ljava/util/Map;
+-       193: aload_1
+-       194: aload         6
+-       196: invokeinterface #CP,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+-       201: pop
+-       202: iload         5
+-       204: ireturn
++       111: invokevirtual #CP                // Method com/rs/game/player/Player.isNative950:()Z
++       114: ifeq          124
++       117: aload_0
++       118: instanceof    #CP                 // class com/rs/game/npc/NPC
++       121: ifne          147
++       124: aload_1
++       125: checkcast     #CP                 // class com/rs/game/player/Player
++       128: invokevirtual #CP                // Method com/rs/game/player/Player.getInventionManager:()Lcom/rs/game/player/InventionManager;
++       131: getstatic     #CP                // Field com/rs/game/player/actions/invention/InventionConstants$Perks.FLANKING:Lcom/rs/game/player/actions/invention/InventionConstants$Perks;
++       134: invokevirtual #CP                // Method com/rs/game/player/InventionManager.hasPerk:(Lcom/rs/game/player/actions/invention/InventionConstants$Perks;)Lcom/rs/game/player/actions/invention/InventionData$Perk;
++       137: astore        8
++       139: aload         8
++       141: ifnull        147
++       144: iconst_2
++       145: istore        7
++       147: aload         6
++       149: iload_2
++       150: aaload
++       151: invokevirtual #CP                 // Method java/lang/Integer.intValue:()I
++       154: iload         7
++       156: iadd
++       157: iload         4
++       159: if_icmpge     166
++       162: iconst_1
++       163: goto          167
++       166: iconst_0
++       167: istore        5
++       169: aload         6
++       171: iload_2
++       172: aload         6
++       174: iload_2
++       175: aaload
++       176: invokevirtual #CP                 // Method java/lang/Integer.intValue:()I
++       179: iload         7
++       181: iadd
++       182: iload         4
++       184: if_icmplt     192
++       187: iload         4
++       189: goto          202
++       192: aload         6
++       194: iload_2
++       195: aaload
++       196: invokevirtual #CP                 // Method java/lang/Integer.intValue:()I
++       199: iload         7
++       201: iadd
++       202: invokestatic  #CP                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
++       205: aastore
++       206: aload_0
++       207: getfield      #CP                // Field prayerDebuffs:Ljava/util/Map;
++       210: aload_1
++       211: aload         6
++       213: invokeinterface #CP,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
++       218: pop
++       219: iload         5
++       221: ireturn
+ 
+   public int getPrayerDebuff(int);
+     Code:
+          0: aload_0
+          1: getfield      #CP                // Field prayerDebuffs:Ljava/util/Map;
+@@ -13337,11 +13350,14 @@
+
+         25: invokestatic  #CP                // Method com/rs/game/player/client/Native950Powerbursts.maxHitpointsBonus:(Lcom/rs/game/player/Player;)I
+         28: iadd
+         29: aload_0
+         30: invokestatic  #CP                // Method com/rs/game/player/client/Native950ArchaeologyRelicEffects.maxHitpointsBonus:(Lcom/rs/game/player/Player;)I
+         33: iadd
+-        34: ireturn
++        34: aload_0
++        35: invokestatic  #CP                // Method com/rs/game/player/client/Native950Fortitude.maxHitpointsBonus:(Lcom/rs/game/player/Player;)I
++        38: iadd
++        39: ireturn
+ 
+   public double getMeleePrayerMultiplier();
+     Code:
+          0: iconst_5
+          1: invokestatic  #CP                // Method com/rs/utils/Utils.random:(I)I
+@@ -14538,11 +14554,11 @@
+
+        283: aload_2
+        284: instanceof    #CP                // class com/rs/game/npc/NPC
+        287: ifeq          343
+        290: aload_1
+        291: invokevirtual #CP                // Method com/rs/game/Hit.getLook:()Lcom/rs/game/Hit$HitLook;
+-       294: getstatic     #CP                // Field com/rs/game/Hit$HitLook.MELEE_DAMAGE:Lcom/rs/game/Hit$HitLook;
++       294: getstatic     #CP               // Field com/rs/game/Hit$HitLook.MELEE_DAMAGE:Lcom/rs/game/Hit$HitLook;
+        297: if_acmpeq     320
+        300: aload_1
+        301: invokevirtual #CP                // Method com/rs/game/Hit.getLook:()Lcom/rs/game/Hit$HitLook;
+        304: getstatic     #CP               // Field com/rs/game/Hit$HitLook.RANGE_DAMAGE:Lcom/rs/game/Hit$HitLook;
+        307: if_acmpeq     320
+@@ -14570,11 +14586,11 @@
+
+        357: aload_1
+        358: invokevirtual #CP                // Method com/rs/game/Hit.getDamage:()I
+        361: ifle          425
+        364: aload_1
+        365: invokevirtual #CP                // Method com/rs/game/Hit.getLook:()Lcom/rs/game/Hit$HitLook;
+-       368: getstatic     #CP                // Field com/rs/game/Hit$HitLook.MELEE_DAMAGE:Lcom/rs/game/Hit$HitLook;
++       368: getstatic     #CP               // Field com/rs/game/Hit$HitLook.MELEE_DAMAGE:Lcom/rs/game/Hit$HitLook;
+        371: if_acmpeq     394
+        374: aload_1
+        375: invokevirtual #CP                // Method com/rs/game/Hit.getLook:()Lcom/rs/game/Hit$HitLook;
+        378: getstatic     #CP               // Field com/rs/game/Hit$HitLook.RANGE_DAMAGE:Lcom/rs/game/Hit$HitLook;
+        381: if_acmpeq     394
+@@ -14793,11 +14809,11 @@
+
+        849: aload_0
+        850: ldc2_w        #CP               // long 28l
+        853: invokevirtual #CP               // Method setBloodDelay:(J)V
+        856: aload_1
+        857: invokevirtual #CP                // Method com/rs/game/Hit.getLook:()Lcom/rs/game/Hit$HitLook;
+-       860: getstatic     #CP                // Field com/rs/game/Hit$HitLook.MELEE_DAMAGE:Lcom/rs/game/Hit$HitLook;
++       860: getstatic     #CP               // Field com/rs/game/Hit$HitLook.MELEE_DAMAGE:Lcom/rs/game/Hit$HitLook;
+        863: if_acmpeq     887
+        866: aload_1
+        867: invokevirtual #CP                // Method com/rs/game/Hit.getLook:()Lcom/rs/game/Hit$HitLook;
+        870: getstatic     #CP               // Field com/rs/game/Hit$HitLook.RANGE_DAMAGE:Lcom/rs/game/Hit$HitLook;
+        873: if_acmpeq     887
+@@ -15198,11 +15214,11 @@
+
+       1719: invokespecial #CP               // Method com/rs/game/Animation."<init>":(I)V
+       1722: invokevirtual #CP               // Method setNextAnimation:(Lcom/rs/game/Animation;)V
+       1725: goto          1882
+       1728: aload_1
+       1729: invokevirtual #CP                // Method com/rs/game/Hit.getLook:()Lcom/rs/game/Hit$HitLook;
+-      1732: getstatic     #CP                // Field com/rs/game/Hit$HitLook.MELEE_DAMAGE:Lcom/rs/game/Hit$HitLook;
++      1732: getstatic     #CP               // Field com/rs/game/Hit$HitLook.MELEE_DAMAGE:Lcom/rs/game/Hit$HitLook;
+       1735: if_acmpne     1882
+       1738: iload         8
+       1740: ifne          1882
+       1743: aload_0
+       1744: getfield      #CP                // Field prayer:Lcom/rs/game/player/Prayer;

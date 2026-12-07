@@ -1,0 +1,21 @@
+# Countryside rows that place a character a single-NPC authored owner already places, at a different tile.
+# Measured 21 September 2026 over resources/native950/world-*-npcs-950.tsv against the anchor constants
+# in Native950Transports/Canoes/CharterShips/KaramjaFerry/MagicCarpets/Tutorial/IngredientGuides/
+# SheepShearer/WitchsPotion/VampyreSlayer/WarriorsGuild/RestlessGhost/AgilityCourses.
+#
+# Only ids whose cache name is a single named character are listed. Rat 47 (129 countryside rows) and
+# Trader Crewmember 4650-4656 (4 rows) are generic creatures with many legitimate instances and are not
+# duplicates of anything; they are excluded.
+#
+# block	id	name	countryside tile	owner tile	chebyshev distance
+world-5-6	4288	Ajjat	2851,3549,0	2857,3543,0	6
+world-5-6	4289	Kamfreena	2844,3535,2	2843,3534,2	1
+world-6-6	456	Father Aereck	3246,3205,0	3244,3205,0	2
+world-6-6	458	Father Urhney	3208,3150,0	3147,3175,0	61
+world-6-6	3806	Millie Miller	3167,3306,0	3169,3306,0	2
+#
+# Judgement call, listed but not counted above: world-5-6 adds six more Warriors' Guild cyclopes
+# (4291 2866,3540,2 / 4292 2872,3548,2 / 6078 2855,3531,2 / 6079 2851,3536,2 / 6080 2851,3531,2 /
+# 6081 2842,3546,2) at tiles the guild does not pin. Cyclopes are plural in retail, so these are not
+# necessarily wrong, but they carry wander 5 while the guild's own six carry its combat profile and
+# wander 0.

@@ -1,0 +1,50 @@
+// 8293
+0000 iload                        0
+0001 iload                        1
+0002 gosub                        12423
+0003 push                         0
+0004 branch_eq                    1
+0005 branch                       6
+0006 getvarbit                    486144 ; varbit 1899
+0007 push                         1
+0008 branch_eq                    1
+0009 branch                       2
+0010 push                         1
+0011 return                       0
+0012 getvarbit                    4463616 ; varbit 17436
+0013 push                         0
+0014 op947_ab                     1
+0015 branch                       2
+0016 push                         1
+0017 return                       0
+0018 getvarbit                    4865024 ; varbit 19004
+0019 push                         1
+0020 branch_eq                    5
+0021 iload                        0
+0022 gosub                        8285
+0023 push                         0
+0024 branch_eq                    1
+0025 branch                       2
+0026 push                         1
+0027 return                       0
+0028 push                         96797366
+0029 push                         517
+0030 op947_444                    0
+0031 push                         1
+0032 branch_eq                    1
+0033 branch                       10
+0034 iload                        0
+0035 push                         0
+0036 branch_eq                    1
+0037 branch                       6
+0038 iload                        1
+0039 push                         3
+0040 branch_eq                    1
+0041 branch                       2
+0042 push                         1
+0043 return                       0
+0044 push                         0
+0045 return                       0
+0046 push                         0
+0047 return                       0
+SWITCHES []

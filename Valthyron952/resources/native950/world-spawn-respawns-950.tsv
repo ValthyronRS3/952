@@ -1,0 +1,26 @@
+# Per-spawn respawn rates published by the RS3 wiki, for revision 950 (roadmap #14).
+#
+# The wiki's {{ItemSpawnLine}} template has NO respawn parameter (Template:ItemSpawnLine/doc lists
+# name, loc, mem, requirements, mapID, plane and the coordinates), and [[Item spawns]] says only
+# that "The rate at which an item reappears is dependent on the item". The few numbers the wiki does
+# publish are prose on the item's own page. Every row below quotes that sentence and names a spawn
+# line data/items/worldSpawns.json actually holds; a rate that cites a spawn this table does not
+# place (Grapes' 43.5 s Phoenix Gang Hideout line, mapID=31; Boots of lightness' "exactly 58 seconds",
+# mapID=636; Flour's 30 s, mapID=520 - the harvest took surface lines only), an ambiguous one
+# (Vial, "The respawn rate is two every two minutes" - the table does hold those four Entrana and
+# Mort'ton rows, but that sentence does not say whether each vial or the pair takes two minutes),
+# a hedged one (Jug, "The average spawn time is about 45 seconds" over five named spawn lines "and
+# some other kitchens"), and a SHOP restock rate (Cheese 55 s, Tinderbox 9 min 10 s) are
+# deliberately absent - see reports/r3-spawns3-2026-09-21.md.
+#
+# ticks = round(seconds / 0.6), the engine's 600 ms tick; Native950WorldSpawns refuses any row whose
+# ticks are not that, whose tile no spawn row uses, or that repeats a tile.
+#
+# itemId	x	y	plane	seconds	ticks	wikiPage	quote
+185	2467	3176	0	49	82	Super antipoison	A one-dose vial of this potion can be found on the floor of a worn-down house in the small goblin settlement north-east of the Observatory ... It respawns once every 49 seconds. (the page's only ItemSpawnLine, mapID=28, 2467,3176)
+231	2906	3297	0	10	17	Snape grass	The snape grass in Hobgoblin Peninsula location spawns every 10 seconds.
+231	2907	3295	0	10	17	Snape grass	The snape grass in Hobgoblin Peninsula location spawns every 10 seconds.
+231	2917	3274	0	10	17	Snape grass	The snape grass in Hobgoblin Peninsula location spawns every 10 seconds.
+970	2724	3367	0	45	75	Papyrus	It also spawns every 45 seconds on the desk in Radimus Erkle's office (the Legends' Guild spawn line).
+1171	3204	3515	0	29	48	Wooden shield	found north of the Varrock city wall where it respawns every 29 seconds
+1987	3144	3450	2	45	75	Grapes	Grapes can be found at two respawning locations: in the Phoenix Gang Hideout (every 43.5 seconds) and in the Cooks' Guild (every 45 seconds).

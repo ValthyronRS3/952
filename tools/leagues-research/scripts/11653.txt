@@ -1,0 +1,89 @@
+// script 11653  args int=0 str=0 callers=11546,11547
+0000 push                         0
+0001 istore                       0
+0002 push                         4
+0003 istore                       1
+0004 push                         0
+0005 istore                       2
+0006 push                         94502940
+0007 op947_5a2                    0
+0008 push                         1
+0009 branch_eq                    1
+0010 branch                       72
+0011 op947_6dc                    0
+0012 istore                       0
+0013 push                         0
+0014 iload                        2
+0015 iload                        1
+0016 iload                        0
+0017 push                         "Nominate a <col=FFFFFF>DIFFERENT</col> account to receive your League rewards for this league onwards."
+0018 gosub                        19613
+0019 istore                       1
+0020 istore                       2
+0021 push                         1
+0022 push                         1
+0023 push                         0
+0024 op947_761                    0
+0025 push                         0
+0026 iload                        2
+0027 iload                        1
+0028 iload                        0
+0029 push                         "You may ONLY do this ONCE per league."
+0030 gosub                        19615
+0031 istore                       1
+0032 istore                       2
+0033 getvar                       35687168 ; varp 139403
+0034 op947_25f                    0
+0035 push                         0
+0036 branch_eq                    1
+0037 branch                       15
+0038 push                         0
+0039 iload                        2
+0040 iload                        1
+0041 iload                        0
+0042 push                         "Current nominated account name was '<col=FFFFFF>"
+0043 op947_3d8                    0
+0044 push                         "</col>'."
+0045 op947_267                    3
+0046 gosub                        19615
+0047 istore                       1
+0048 istore                       2
+0049 op947_3d8                    0
+0050 push                         94502941
+0051 op947_3c8                    0
+0052 branch                       14
+0053 push                         0
+0054 iload                        2
+0055 iload                        1
+0056 iload                        0
+0057 push                         "Current nominated account name was '<col=FFFFFF>"
+0058 getvar                       35687168 ; varp 139403
+0059 push                         "</col>'."
+0060 op947_267                    3
+0061 gosub                        19615
+0062 istore                       1
+0063 istore                       2
+0064 getvar                       35687168 ; varp 139403
+0065 push                         94502941
+0066 op947_3c8                    0
+0067 push                         0
+0068 iload                        2
+0069 iload                        1
+0070 iload                        0
+0071 push                         "You will NOT be able to claim previous league points from this account after doing this."
+0072 gosub                        19615
+0073 istore                       1
+0074 istore                       2
+0075 push                         0
+0076 iload                        2
+0077 iload                        1
+0078 iload                        0
+0079 push                         "Enter the display name of the account you wish to import rewards to for THIS league onwards."
+0080 gosub                        19615
+0081 istore                       1
+0082 istore                       2
+0083 push                         94502944
+0084 push                         94502945
+0085 gosub                        15760
+0086 return                       0
+SWITCHES []

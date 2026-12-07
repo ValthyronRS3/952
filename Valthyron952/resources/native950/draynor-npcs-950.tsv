@@ -1,0 +1,150 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 13 of 150 rows are blocked.
+#
+# 150 source rows -> 150 placed rows over 85 distinct ids (0 duplicate id+tile, 0 refused).
+#
+# NPCSPAWNS lumbridge-draynor (29 Sep 2026): hand-edited after generation against the current RS3 wiki.
+# Removed: Party Pumpkin 30625 x31 (2023 Halloween event), Hypochondriyak 26845 (Zodiyak Track event),
+# Pestilence 27310 x2 (Halloween event), Patch 16650 (2012 Christmas event dog), Joe 261 (historical,
+# Prince Ali Rescue), Pickpocket Andy/Bert/Chris/Dan/Edd 17377-17381 (Bringing Home the Bacon line-up,
+# quest-only), the second Wise Old Man 2253 (wiki map: one, at 3088,3255) and the second Ozan 7820
+# (a roaming NPC; one Draynor stop kept). See temp/npcspawns/status/lumbridge-draynor-report.md.
+# NPCSPAWNS3 merge: superseded - asgarnia-edges places the default-state 5207 "Tree" on the same 13 pins.
+# NPCSPAWNS3 misthalin-edges (29 Sep 2026): 10 Undead trees 5208 added at the Draynor Manor pins (wiki pin id 152
+# is a varbit wrapper the spawn path refuses; 5208 is its "Undead tree" child).
+922	3085	3260	0	0	Aggie	draynor
+8204	3087	3302	0	0	Babe	draynor
+2574	3087	3247	0	0	Bank guard	draynor
+4459	3090	3241	0	0	Banker	draynor
+4457	3090	3242	0	0	Banker	draynor
+4458	3090	3244	0	0	Banker	draynor
+4456	3090	3245	0	0	Banker	draynor
+2254	3087	3254	1	0	Bed	draynor
+178	3109	3216	0	5	Black Knight	draynor
+22949	3092	3284	1	0	Black Knight sergeant	draynor
+1755	3092	3261	0	0	Crow	draynor
+2252	3100	3239	0	0	Crow	draynor
+1754	3104	3255	0	0	Crow	draynor
+4571	3113	3242	0	0	Crow	draynor
+2252	3131	3251	0	0	Crow	draynor
+2252	3082	3271	0	0	Crow	draynor
+1755	3095	3274	0	0	Crow	draynor
+4571	3107	3286	0	0	Crow	draynor
+1754	3108	3265	0	0	Crow	draynor
+1754	3116	3286	0	0	Crow	draynor
+4571	3124	3271	0	0	Crow	draynor
+1755	3125	3288	0	0	Crow	draynor
+2252	3126	3276	0	0	Crow	draynor
+4570	3096	3264	0	0	Crow	draynor
+1756	3096	3283	0	0	Crow	draynor
+1756	3085	3248	0	0	Crow	draynor
+4570	3115	3270	0	0	Crow	draynor
+1756	3116	3279	0	0	Crow	draynor
+970	3081	3247	0	0	Diango	draynor
+18202	3130	3232	0	0	Elena Suerten	draynor
+288	3109	3366	2	0	Chicken	draynor
+16850	3100	3280	0	0	Evil Bob	draynor
+1761	3113	3275	0	0	Farmer	draynor
+3671	3085	3250	0	0	Fortunato	draynor
+104	3094	3356	1	5	Ghost	draynor
+5349	3098	3359	1	5	Ghost	draynor
+5350	3099	3356	1	5	Ghost	draynor
+5351	3108	3358	1	5	Ghost	draynor
+5352	3123	3357	1	5	Ghost	draynor
+59	3075	3366	0	5	Giant spider	draynor
+59	3135	3340	0	5	Giant spider	draynor
+12353	3110	3281	0	5	Goblin	draynor
+5200	3099	3370	0	0	Helda	draynor
+18563	3099	3369	0	0	Maemi	draynor
+17134	3093	3263	0	0	Relomia, Emissary of Sliske	draynor
+451	3079	3229	0	0	Gull	draynor
+450	3085	3219	0	0	Gull	draynor
+708	3073	3250	0	5	Imp	draynor
+447	3109	3237	0	5	Jail guard	draynor
+447	3120	3238	0	5	Jail guard	draynor
+447	3121	3249	0	5	Jail guard	draynor
+447	3125	3246	0	5	Jail guard	draynor
+447	3127	3248	0	5	Jail guard	draynor
+20985	3076	3258	0	0	Jambon	draynor
+15866	3123	3243	0	0	Khnum	draynor
+13172	3122	3259	0	0	Leela	draynor
+8078	3082	3298	0	0	Maggie	draynor
+4593	3092	3259	0	0	Man	draynor
+4589	3090	3267	0	0	Man	draynor
+3292	3098	3269	1	0	Maris	draynor
+2236	3083	3247	0	5	Market Guard	draynor
+2236	3083	3253	0	5	Market Guard	draynor
+2236	3080	3314	0	5	Market Guard	draynor
+2236	3083	3312	0	5	Market Guard	draynor
+3299	3077	3255	0	0	Martin the Master Gardener	draynor
+2234	3080	3250	0	0	Master Farmer	draynor
+18198	3134	3234	0	0	May Stormbrewer	draynor
+2634	3095	3252	0	0	Miss Schism	draynor
+5198	3093	3357	0	0	Ava	draynor
+755	3098	3268	0	0	Morgan	draynor
+30	3110	3253	0	0	Musician	draynor
+16873	3100	3279	0	0	Mysterious Old Man	draynor
+918	3100	3257	0	0	Ned	draynor
+4534	3100	3257	1	0	Ned's wife	draynor
+8203	3085	3301	0	0	Norman	draynor
+2233	3079	3253	0	0	Olivia	draynor
+18196	3133	3231	0	0	Orla Fairweather	draynor
+7820	3094	3276	0	0	Ozan	draynor
+18150	3112	3226	0	0	Pale wisp	draynor
+18150	3128	3220	0	0	Pale wisp	draynor
+18150	3112	3219	0	0	Pale wisp	draynor
+18150	3116	3220	0	0	Pale wisp	draynor
+18150	3111	3229	0	0	Pale wisp	draynor
+18150	3110	3230	0	0	Pale wisp	draynor
+18150	3106	3227	0	0	Pale wisp	draynor
+18150	3114	3223	0	0	Pale wisp	draynor
+2242	3077	3257	0	0	Piglet	draynor
+2242	3078	3259	0	0	Piglet	draynor
+2243	3075	3259	0	0	Piglet	draynor
+17344	3076	3258	0	0	Pigzilla	draynor
+2573	3091	3243	0	0	Pillory Guard	draynor
+4579	3092	3283	0	0	Potter	draynor
+47	3099	3366	0	5	Rat	draynor
+47	3101	3355	0	5	Rat	draynor
+47	3100	3273	0	5	Rat	draynor
+8339	3080	3240	0	5	Shady stranger	draynor
+8339	3099	3263	0	5	Shady stranger	draynor
+3291	3110	3367	0	5	Skeleton	draynor
+8436	3097	3253	0	5	Suspicious outsider	draynor
+3021	3064	3255	0	0	Tool leprechaun	draynor
+3021	3087	3352	0	0	Tool leprechaun	draynor
+6136	3079	3249	0	0	Town crier	draynor
+5207	3103	3347	0	0	Tree	draynor
+5207	3107	3337	0	0	Tree	draynor
+5207	3107	3342	0	0	Tree	draynor
+5207	3107	3344	0	0	Tree	draynor
+5207	3108	3346	0	0	Tree	draynor
+5207	3111	3339	0	0	Tree	draynor
+5207	3111	3348	0	0	Tree	draynor
+5207	3115	3344	0	0	Tree	draynor
+5207	3120	3344	0	0	Tree	draynor
+5207	3122	3335	0	0	Tree	draynor
+5207	3137	3359	0	0	Tree	draynor
+5207	3138	3352	0	0	Tree	draynor
+5207	3140	3360	0	0	Tree	draynor
+8202	3075	3299	0	0	Trogs	draynor
+8201	3082	3298	0	0	Wendy	draynor
+2253	3088	3255	0	0	Wise Old Man	draynor
+11571	3089	3255	0	0	Zenevivia	draynor
+# NPCSPAWNS3 asgarnia-edges (29 Sep 2026): Draynor Manor audit. Removed: Morgan 28501 and Ravenous skeleton 28510 (2021/2022
+# Halloween event), Victor 3553 (the Burgh de Rott Victor id; the wiki pin here is Victor (goblin) 25895, removed
+# 17 Nov 2025). Added: Helda 5200 @3099,3370 and Maemi 18563 @3099,3369 (pins 5201/18564 are morph parents of
+# these infobox ids); 13 undead trees @ the [[Undead tree]] map pins as 5207 "Tree" (pin 152 is a morph parent,
+# varbit 11411 = 0 -> 5207 in the default world, 5208 "Undead tree" only once Animal Magnetism is started). 107 -> 119 rows.

@@ -1,0 +1,47 @@
+Trial merge r2/npcwiki + r2/npcworld - evidence only, not committed to either branch.
+Run in the npcwiki worktree: git merge --no-commit --no-ff r2/npcworld ... git merge --abort.
+Baselines: r2/npcwiki 2341b62, r2/npcworld 28bb468.
+
+=== the three git conflicts and how they were resolved ===
+game/com/rs/game/player/client/Native950World.java            MAX_AUTHORED_NPCS 16383 (npcwiki) vs 8191 (npcworld) -> the larger, 16383
+tests/modern947/Native950ModernAreasTest.java                 assertEquals(16383) vs assertEquals(8191)            -> 16383
+game/com/rs/game/player/client/Native950WorldAcceptance.java  authored-source require -> Native950AuthoredSources.accounts(npc)
+                                                                 || Native950CityPopulations.isAuthoredRow(id,x,y,plane)
+
+=== one further change the merge owner must make, in r2/npcworld's own file ===
+tests/modern947/Native950CityPopulationsTest.java:232   SV_NPCS_LIMIT / 4 -> SV_NPCS_LIMIT / 2
+  (the same bound r2/npcwiki already relaxed in the two files it owns; without it that one test fails
+   with 'MAX_AUTHORED_NPCS has stopped being a ceiling against the EntityList capacity')
+
+=== results after those four edits ===
+
+-- r2/npcworld's Native950CityPopulationAcceptance (the scripted world tour) --
+PASS: all eleven wiki overlay tables verify their pins against the installed 950 cache
+PASS: Lumbridge region 12850 - all 79 table rows placed at their own tiles through the real region-load hook; all 46 authored NPCs inside the viewer's 15-tile box decoded out of the encrypted NPC_INFO frame at their exact live offsets (46 additions in the frame)
+PASS: Varrock region 12853 - all 60 table rows placed at their own tiles through the real region-load hook; all 20 authored NPCs inside the viewer's 15-tile box decoded out of the encrypted NPC_INFO frame at their exact live offsets (20 additions in the frame)
+PASS: wiki takeover - 266 legacy rows refused as wikiOverlay world-wide, all 93 safe legacy rows of region 12850 absent from the world, and the documented Cook exemption preserved
+PASS: re-entry places nothing twice (751 authored NPCs before and after a second populateRegion and a real re-announcement), and a 200-tile leave/return republishes exactly 45 NPCs with the world roster unchanged
+PASS: scripted tour of 286 regions -> 7085 authored NPCs (ceiling 16383, headroom 9298), 6383 of them placed by the eleven overlays, 15 cross-table duplicate tiles refused, 0 populator failures.
+      per area: {alkharid=72, ardougne=454, cities=4608, edgeville=62, falador=276, havenhythe=160, lumbridge=260, rellekka=122, taverley=71, varrock=214, yanille=84}
+      refusals: {duplicateTableRow=15}
+      legacy spawns.json channel over the same tour: regions=142 rows=3308 spawned=71 undecodable=0 refused=3237 byVerdict={missing=17, repurposed=1, wikiOverlay=3219}
+      tick budget with the whole corpus in the world: 30 ticks in 18001 ms = 600 ms/tick against the 600 ms cadence
+      retained heap over the tour: 120 MB for 7085 authored NPCs plus 286 loaded region maps (17 KB per authored NPC, region maps included)
+PASS Native950CityPopulationAcceptance: 44 checks. The eleven wiki overlays reach the world through the real region-load hook, publish through decoded NPC_INFO at their table tiles, take over the legacy rows in the regions they own, survive re-entry and a leave/return, and a full-corpus tour stays inside the authored ceiling.
+
+-- the countryside blocks placed through the SIBLING's production caller --
+region 9782: Native950CityPopulations.populateRegion -> 121 placed; Native950Cities holds 121 rows there; 121 authored NPCs live in the region, 121 of them a round-2 countryside row.
+region 11566: Native950CityPopulations.populateRegion -> 118 placed; Native950Cities holds 118 rows there; 118 authored NPCs live in the region, 117 of them a round-2 countryside row.
+region 12850: Native950CityPopulations.populateRegion -> 95 placed; Native950Cities holds 16 rows there; 95 authored NPCs live in the region, 16 of them a round-2 countryside row.
+
+-- this branch's own programs, in the merged tree --
+PASS world NPC tables: 96726 actual-cache checks.
+PASS cap: the authored channel refuses the 16384th NPC; the shipped population is 689 of 16383 (15694 to spare).
+PASS: native world scheduler -> actual movement -> entity frames ->950 transport commits force endpoint without duplicate movement to its recipient
+PASS: native world scheduler remained healthy; no accounts or network listeners were created
+Native950ModernAreasTest + Native950CityPopulationsTest + Native950WorldNpcTableTest + Native950NpcRemapTest: OK (35 tests)
+
+-- the defect this trial merge found, before the fix in commit 2341b62 --
+java.lang.AssertionError: The takeover left 93 of 93 legacy data rows standing in region 12850:
+  [8461 at 3219,3258, 1 at 3236,3220, 11238 at 3254,3254, 329 at 3238,3255, 46 at 3235,3252, ...]
+  at Native950CityPopulationAcceptance.takeover(Native950CityPopulationAcceptance.java:260)

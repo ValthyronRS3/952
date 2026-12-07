@@ -1,0 +1,51 @@
+# TOP50 stream `combatdata` (#10/#11): combatDefs.json rows whose maxHit is authored in DISPLAYED
+# LIFE-POINT units (the RS3 wiki max hit), unlike every other legacy row which is in engine units.
+# Native950NpcCombatCatalog converts a declared row to engine HP at one point and marks the profile
+# exactMaxHit so Native950MeleeCombat rolls it directly (0..max engine HP, shown x10 as life points)
+# instead of the classic old-HP roll that legacy rows keep.
+#
+# source: which 950 NPC client-script param holds the retail max hit x10 for the row's style
+#   641 = melee max hit x10, 643 = ranged max hit x10, 965 = magic max hit x10; "wiki" means the cache
+#   value is unusable and the authored (wiki) life-point figure is divided by ten instead.
+# paramValue: the live cache value of that param (pinned; also recorded for source=wiki rows).
+# p14/p26: cache attack speed (ticks) and combat class (1 melee, 2 ranged, 3 magic), verified at startup.
+# authoredLp: the maxHit written in data/npcs/combatDefs.json (life points); must match or the row is refused.
+# wikiMaxHit/wikiLifePoints/wikiLevel: RS3 wiki Infobox Monster fields (Bucket API infobox_monster,
+#   read 20 September 2026); wikiPage is the page#version the numbers came from.
+#
+# Cache/wiki disagreements, recorded per the pass rule (the cache value is retail for this revision):
+#   26566 Luminous snaggler: wiki max magic 2300, cache 965=12960 (1296) -> the engine uses 1296.
+#   479 Gnome troop: wiki ranged 128 and its twin 480 has 643=1280, but 479's 643 is 20 (2 life
+#   points, below the engine's 10-LP unit) -> source=wiki, 128, cache value recorded.
+#   19816/19820: the wiki infobox names only 19814/19818; these twins carry the same cache name,
+#   level and every combat param, so they cite the same page.
+#   1263 TokHaar-Mej 3825 life points is not a multiple of ten; engine hitpoints are 382 (3820).
+id	name	style	source	paramValue	p14	p26	authoredLp	wikiMaxHit	wikiLifePoints	wikiLevel	wikiPage
+26559	Feral Dinosaur	MELEE	641	12240	4	1	1224	1224	45000	160	Feral Dinosaur#Normal
+26560	Brutish dinosaur	MELEE	641	12960	4	1	1296	1296	70000	164	Brutish dinosaur
+26561	Venomous dinosaur	MELEE	641	12960	5	1	1296	1296	35000	172	Venomous dinosaur
+26562	Ripper dinosaur	MELEE	641	13680	4	1	1368	1368	65000	176	Ripper dinosaur
+26565	Devil's snare	MELEE	641	11520	4	1	1152	1152	42000	220	Devil's snare
+26563	Lampenflora	MAGE	965	12960	6	3	1296	1296	25000	216	Lampenflora
+26566	Luminous snaggler	MAGE	965	12960	4	3	2300	2300	58000	224	Luminous snaggler
+26567	Liverworts	RANGE	643	13680	4	2	1368	1368	60000	228	Liverworts
+67	Gnome	RANGE	643	1200	4	2	120	120	1500	42	Gnome#Level 42 (ranged, brown)
+68	Gnome	RANGE	643	1200	4	2	120	120	1500	42	Gnome#Level 42 (ranged, green)
+479	Gnome troop	RANGE	wiki	20	4	2	128	128	1600	44	Gnome troop#Tree Gnome Stronghold
+480	Gnome troop	RANGE	643	1280	4	2	128	128	1600	44	Gnome troop#Tree Gnome Stronghold
+1263	TokHaar-Mej	MAGE	965	5100	5	3	510	510	3825	119	TokHaar-Mej (The Brink of Extinction)
+1338	Dagannoth	RANGE	643	2200	4	2	220	220	2750	77	Dagannoth (Lighthouse)#Level 77
+1339	Dagannoth	RANGE	643	2200	4	2	220	220	2750	77	Dagannoth (Lighthouse)#Level 77
+1340	Dagannoth	RANGE	643	2200	4	2	220	220	2750	77	Dagannoth (Lighthouse)#Level 77
+2456	Dagannoth	RANGE	643	2240	4	2	224	224	2800	78	Dagannoth#Ranged (78)
+3259	Barbarian	RANGE	643	3000	4	2	300	300	2000	21	Barbarian#Aitan
+5385	Skeleton	MAGE	965	2280	4	3	228	228	2850	79	Skeleton (Tarn's Lair)#Level 79
+6773	Scabaras ranger	RANGE	643	2200	6	2	220	220	5500	77	Scabaras ranger
+6776	Scabaras locust	RANGE	643	2200	4	2	220	220	2750	77	Scabaras locust
+6778	Locust ranger	RANGE	643	2200	6	2	220	220	2750	77	Locust ranger
+15461	Young grotworm	MAGE	965	4000	4	3	400	400	1650	28	Young grotworm
+15462	Grotworm	MAGE	965	9000	4	3	900	900	7450	63	Grotworm
+19814	Cadarn ranger	RANGE	643	10838	6	2	1083	1083	10000	122	Cadarn ranger
+19816	Cadarn ranger	RANGE	643	10838	6	2	1083	1083	10000	122	Cadarn ranger
+19818	Cadarn magus	MAGE	965	10838	6	3	1083	1083	10000	122	Cadarn magus
+19820	Cadarn magus	MAGE	965	10838	6	3	1083	1083	10000	122	Cadarn magus

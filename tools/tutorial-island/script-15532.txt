@@ -1,0 +1,37 @@
+SCRIPT 15532 SWITCHES []
+0 0030 getvarbit    10218752
+1 0511 push         (0, 98)
+2 03f2              1
+3 0713 branch       2
+4 0511 push         (0, 1)
+5 0495 return       0
+6 0030 getvarbit    12555264
+7 0511 push         (0, 100)
+8 03f2              1
+9 0713 branch       2
+10 0511 push         (0, 1)
+11 0495 return       0
+12 01ca getvar       3152384
+13 0511 push         (0, 0)
+14 073d              1
+15 0713 branch       6
+16 0895 gosub        15534
+17 0511 push         (0, 0)
+18 0647 branch_eq    1
+19 0713 branch       2
+20 0511 push         (0, 1)
+21 0495 return       0
+22 035e iload        0
+23 0511 push         (0, 1)
+24 0647 branch_eq    1
+25 0713 branch       6
+26 0895 gosub        19340
+27 0511 push         (0, 1)
+28 0647 branch_eq    1
+29 0713 branch       2
+30 0511 push         (0, 1)
+31 0495 return       0
+32 0511 push         (0, 0)
+33 0495 return       0
+34 0511 push         (0, -1)
+35 0495 return       0

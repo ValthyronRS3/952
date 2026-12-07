@@ -1,0 +1,120 @@
+<onlyinclude><includeonly>:{{#if:{{{override|}}}|{{{override}}}|{{#if:{{{1|}}}|There is a {{{1}}} chance of rolling the [[rare drop table]]. {{#if:{{{srdt|}}}|There is also a {{{srdt}}} chance of rolling the [[Rare drop table#Super rare table|super rare drop table]].}}|This entity rolls the [[rare drop table]]. {{#if:{{{srdt|}}}|This entity also rolls the [[Rare drop table#Super rare table|super rare drop table]].}}}}}}<br />[[Luck#Luck enhancers|Luck-enhancing items]] are not required to access the table, but they will increase the chance of accessing the rare drop table and may also improve the loot received from it.{{Ctg|Rare drop table sources}}
+<table class="mw-collapsible mw-collapsed" style="background:none;box-shadow:none;text-align:left;">
+<tr><th class="inventory-image">[[File:Rare drop table.png|link=]] '''Rare drop table'''</th></tr>
+<tr><td>
+{{DropsTableHead|version={{{version|}}}|bucket={{{bucket|}}}}}
+{{#if:{{{1|}}}|<!--
+ Rare drop table
+-->{{DropsLine|rdt=Yes|name=Uncut dragonstone|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=8}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=8|luck=4}}|rolls={{{rolls|}}}|members=Yes}}
+{{DropsLine|rdt=Yes|name=Tooth half of a key|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=6}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=6|luck=4}}|rolls={{{rolls|}}}|members=Yes}}
+{{DropsLine|rdt=Yes|name=Loop half of a key|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=6}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=6|luck=4}}|rolls={{{rolls|}}}|members=Yes}}
+{{DropsLine|rdt=Yes|name=Huge plated rune salvage|quantity=1 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=5}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=5|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Magic logs|members=yes|quantity=65-85 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Rune arrowheads|quantity=110-140|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Soft clay|members=yes|quantity=35-45 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Small bladed orikalkum salvage|members=yes|quantity=1 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Catalytic anima stone|members=yes|quantity=35-45|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Teak plank|members=yes|quantity=45-55 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Dragon bones|members=yes|quantity=35-45 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Dragon helm|members=yes|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2|S_chance={{{srdt|0}}}|S_weight=39}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2|S_chance={{{srdt|0}}}|S_weight=39|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Dragon longsword|members=yes|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=0.5|S_chance={{{srdt|0}}}|S_weight=19.5}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=0.5|S_chance={{{srdt|0}}}|S_weight=19.5|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Off-hand dragon longsword|members=yes|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=0.5|S_chance={{{srdt|0}}}|S_weight=19.5}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=0.5|S_chance={{{srdt|0}}}|S_weight=19.5|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Molten glass|members=yes|quantity=45-55 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4}}|altrarity=0|raritynotes={{DropNote|name=removedt2|Molten glass removed from the drop table with tier 2 [[luck]].}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Runite stone spirit|members=yes|quantity=25-35|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4}}|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4|luck=2}}|altrarity2=0|raritynotes={{DropNote|name=removedt3|Runite stone spirit removed from the drop table with tier 3 [[luck]].}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Raw lobster|members=yes|quantity=135-165 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4|luck=3}}|altrarity2=0|raritynotes={{DropNote|name=removedt4|Raw lobster removed from the drop table with tier 4 [[luck]].}}|rolls={{{rolls|}}}}}<!--
+ Super rare drop table
+-->{{DropsLine|rdt=Yes|name=Shield left half|members=yes|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Dragon spear|members=yes|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=35}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=35|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Huge plated rune salvage|quantity=18-22 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Yew logs|quantity=675-825 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Super restore (4)|members=yes|quantity=45-55 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=30}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=30|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Prayer potion (4)|quantity=45-55 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=30}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=30|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Raw rocktail|members=yes|quantity=180-220 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=25}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=25|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Mahogany plank|members=yes|quantity=270-330 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Magic seed|members=yes|quantity=3-5|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Water talisman|quantity=68-82 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Battlestaff|members=yes|quantity=180-220 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Hardened dragon bones|members=yes|quantity=45-55 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Onyx bolt tips|members=yes|quantity=135-165|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Ciku seed|members=yes|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Golden dragonfruit seed|members=yes|quantity=13-17|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Uncut diamond|quantity=45-55 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=25}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=25|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Uncut dragonstone|members=yes|quantity=45-55 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Soul rune|members=yes|quantity=450-550|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Light animica stone spirit|members=yes|quantity=270-330|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Dark animica stone spirit|members=yes|quantity=270-330|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Primal stone spirit|members=yes|quantity=90-150|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=21}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=21|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Crystal key|members=yes|quantity=9-11 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=60}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=60|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=White berries|members=yes|quantity=67-85 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Ectoplasm|members=yes|quantity=270-330|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Medium spiky orikalkum salvage|members=yes|quantity=3-5 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Large blunt necronium salvage|members=yes|quantity=2 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Wine of Saradomin|members=yes|quantity=13-17 (noted)|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Starbloom flower seed|members=yes|quantity=5-8|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=25}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=25|luck=4}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Distraction & Diversion reset token (daily)|members=yes|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10|luck=4}}|rolls={{{rolls|}}}|gemw=no}}
+{{DropsLine|rdt=Yes|name=Distraction & Diversion reset token (weekly)|members=yes|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10|luck=4}}|rolls={{{rolls|}}}|gemw=no}}
+{{DropsLine|rdt=Yes|name=Distraction & Diversion reset token (monthly)|members=yes|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10|luck=4}}|rolls={{{rolls|}}}|gemw=no}}
+{{DropsLine|rdt=Yes|name=Vecna skull|members=yes|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8|luck=4}}|altrarity=0|raritynotes={{DropNote|Vecna skull requires tier 4 [[luck]]. Without it, coins are dropped instead.}}|rolls={{{rolls|}}}}}<!--
+ Hazelmere rolls
+-->{{DropsLine|rdt=Yes|name=Cheese+tom batta|members=yes|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|H_weight=10}}|altraritydash=-|altrarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|H_weight=10|luck=3}}|altrarity2=0|approx=Yes|raritynotes={{DropNote|Cheese+tom batta dropped only without tier 4 [[luck]]. Indicates a roll for Hazelmere's signet ring and Blurberry Special.}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Blurberry Special|members=yes|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|H_weight=9|luck=4}}|altrarity=0|approx=Yes|raritynotes={{DropNote|Blurberry Special requires tier 4 [[luck]]. Indicates a failed 1/10 roll for Hazelmere's signet ring.}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Hazelmere's signet ring|members=yes|quantity=1|rarity={{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|H_weight=1|luck=4}}|altrarity=0|approx=Yes|raritynotes={{DropNote|Hazelmere's signet ring requires tier 4 [[luck]].}}|rolls={{{rolls|}}}}}<!--
+-->|<!--
+ Rare drop table
+-->{{DropsLine|rdt=Yes|name=Uncut dragonstone|quantity=1|rarity=Very rare|rolls={{{rolls|}}}|members=Yes}}
+{{DropsLine|rdt=Yes|name=Tooth half of a key|quantity=1|rarity=Very rare|rolls={{{rolls|}}}|members=Yes}}
+{{DropsLine|rdt=Yes|name=Loop half of a key|quantity=1|rarity=Very rare|rolls={{{rolls|}}}|members=Yes}}
+{{DropsLine|rdt=Yes|name=Huge plated rune salvage|quantity=1 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Magic logs|members=yes|quantity=65-85 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Rune arrowheads|quantity=110-140|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Soft clay|members=yes|quantity=35-45 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Small bladed orikalkum salvage|members=yes|quantity=1 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Catalytic anima stone|members=yes|quantity=35-45|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Teak plank|members=yes|quantity=45-55 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Dragon bones|members=yes|quantity=35-45 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Dragon helm|members=yes|quantity=1|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Dragon longsword|members=yes|quantity=1|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Off-hand dragon longsword|members=yes|quantity=1|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Molten glass|members=yes|quantity=45-55 (noted)|rarity=Very rare|raritynotes={{DropNote|name=removedt2|Molten glass removed from the drop table with tier 2 [[luck]].}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Runite stone spirit|members=yes|quantity=27-33|rarity=Very rare|raritynotes={{DropNote|name=removedt3|Runite stone spirit removed from the drop table with tier 3 [[luck]].}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Raw lobster|members=yes|quantity=135-165 (noted)|rarity=Very rare|raritynotes={{DropNote|name=removedt4|Raw lobster removed from the drop table with tier 4 [[luck]].}}|rolls={{{rolls|}}}}}<!--
+ Super rare drop table
+-->{{DropsLine|rdt=Yes|name=Shield left half|members=yes|quantity=1|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Dragon spear|members=yes|quantity=1|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Huge plated rune salvage|quantity=18-22 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Yew logs|quantity=675-825 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Super restore (4)|members=yes|quantity=45-55 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Prayer potion (4)|quantity=45-55 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Raw rocktail|members=yes|quantity=180-220 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Mahogany plank|members=yes|quantity=270-330 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Magic seed|members=yes|quantity=3-5|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Water talisman|quantity=68-82 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Battlestaff|members=yes|quantity=180-220 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Hardened dragon bones|members=yes|quantity=45-55 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Onyx bolt tips|members=yes|quantity=135-165|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Ciku seed|members=yes|quantity=1|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Golden dragonfruit seed|members=yes|quantity=13-17|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Uncut diamond|quantity=45-55 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Uncut dragonstone|members=yes|quantity=45-55 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Soul rune|members=yes|quantity=450-550|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Light animica stone spirit|members=yes|quantity=270-330|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Dark animica stone spirit|members=yes|quantity=270-330|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Primal stone spirit|members=yes|quantity=90-150|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Crystal key|members=yes|quantity=9-11 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=White berries|members=yes|quantity=67-85 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Ectoplasm|members=yes|quantity=270-330|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Medium spiky orikalkum salvage|members=yes|quantity=3-5 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Large blunt necronium salvage|members=yes|quantity=2 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Wine of Saradomin|members=yes|quantity=13-17 (noted)|rarity=Very rare|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Starbloom flower seed|members=yes|quantity=5-8|rarity=Very rare|rolls={{{rolls|}}}|gemw=no}}
+{{DropsLine|rdt=Yes|name=Distraction & Diversion reset token (daily)|members=yes|quantity=1|rarity=Very rare|rolls={{{rolls|}}}|gemw=no}}
+{{DropsLine|rdt=Yes|name=Distraction & Diversion reset token (weekly)|members=yes|quantity=1|rarity=Very rare|rolls={{{rolls|}}}|gemw=no}}
+{{DropsLine|rdt=Yes|name=Distraction & Diversion reset token (monthly)|members=yes|quantity=1|rarity=Very rare|rolls={{{rolls|}}}|gemw=no}}
+{{DropsLine|rdt=Yes|name=Vecna skull|members=yes|quantity=1|rarity=Very rare|raritynotes={{DropNote|Vecna skull requires tier 4 [[luck]]. Without it, coins are dropped instead.}}|rolls={{{rolls|}}}}}<!--
+ Hazelmere rolls
+-->{{DropsLine|rdt=Yes|name=Cheese+tom batta|members=yes|quantity=1|rarity=Very rare|raritynotes={{DropNote|Cheese+tom batta dropped only without tier 4 [[luck]]. Indicates a roll for either Hazelmere's signet ring or a Blurberry Special.}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Blurberry Special|members=yes|quantity=1|rarity=Very rare|raritynotes={{DropNote|Blurberry Special requires tier 4 [[luck]]. Indicates a failed 1/10 roll for Hazelmere's signet ring.}}|rolls={{{rolls|}}}}}
+{{DropsLine|rdt=Yes|name=Hazelmere's signet ring|members=yes|quantity=1|rarity=Very rare|raritynotes={{DropNote|Hazelmere's signet ring requires tier 4 [[luck]].}}|rolls={{{rolls|}}}}}}}
+{{DropsTableBottom}}</td></tr>
+</table></includeonly></onlyinclude>
+{{/doc}}

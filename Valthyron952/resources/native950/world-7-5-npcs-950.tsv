@@ -1,0 +1,247 @@
+# world-7-5: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 3584..4095, y 2560..3071.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 214 rows over 53 distinct ids and 9 regions; 14 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 3649..3849, y 2872..3066.
+# Wiki pages this block draws from, most pins first:
+#   [[Pirate (Mos Le'Harmless)]] x50; [[Crab (NPC)]] x48; [[Jungle horror]] x36; [[Giant mosquito]] x22
+#   [[Monkey (Mos Le'Harmless)]] x11; [[Snake (Mos Le'Harmless)]] x11; [[Monkey (Trouble Brewing)]] x5
+#   [[Zombie pirate (Harmony Island)]] x5; [[Pirate impling]] x3; [[Rat]] x3
+7825	3666	2992	1	0	50 Ships Mufassah	world-7-5
+3509	3667	2984	0	0	Bard Roberts	world-7-5
+7857	3668	2995	1	0	Brass Hand Harry	world-7-5
+3161	3673	2970	0	0	Charley	world-7-5
+4346	3658	3054	0	0	Crab	world-7-5
+4346	3670	3051	0	0	Crab	world-7-5
+4346	3672	3060	0	0	Crab	world-7-5
+4346	3685	3055	0	0	Crab	world-7-5
+4346	3689	3046	0	0	Crab	world-7-5
+4346	3694	3056	0	0	Crab	world-7-5
+4346	3697	3062	0	0	Crab	world-7-5
+4346	3710	3057	0	0	Crab	world-7-5
+4346	3718	3054	0	0	Crab	world-7-5
+4346	3726	3063	0	0	Crab	world-7-5
+4346	3728	3059	0	0	Crab	world-7-5
+4346	3735	3058	0	0	Crab	world-7-5
+4346	3737	3052	0	0	Crab	world-7-5
+4346	3737	3062	0	0	Crab	world-7-5
+4346	3741	3056	0	0	Crab	world-7-5
+4346	3742	3066	0	0	Crab	world-7-5
+4346	3754	2976	0	0	Crab	world-7-5
+4346	3755	3047	0	0	Crab	world-7-5
+4346	3756	3056	0	0	Crab	world-7-5
+4346	3758	2981	0	0	Crab	world-7-5
+4346	3758	3062	0	0	Crab	world-7-5
+4346	3759	2959	0	0	Crab	world-7-5
+4346	3764	2952	0	0	Crab	world-7-5
+4346	3764	3042	0	0	Crab	world-7-5
+4346	3764	3053	0	0	Crab	world-7-5
+4346	3764	3059	0	0	Crab	world-7-5
+4346	3769	3047	0	0	Crab	world-7-5
+4346	3771	2986	0	0	Crab	world-7-5
+4346	3772	2956	0	0	Crab	world-7-5
+4346	3772	3061	0	0	Crab	world-7-5
+4346	3777	3056	0	0	Crab	world-7-5
+4346	3785	3053	0	0	Crab	world-7-5
+4346	3791	3042	0	0	Crab	world-7-5
+4346	3791	3048	0	0	Crab	world-7-5
+4346	3798	3051	0	0	Crab	world-7-5
+4346	3803	3049	0	0	Crab	world-7-5
+4346	3808	3045	0	0	Crab	world-7-5
+4346	3809	3038	0	0	Crab	world-7-5
+4346	3812	3057	0	0	Crab	world-7-5
+4346	3816	3062	0	0	Crab	world-7-5
+4346	3817	3043	0	0	Crab	world-7-5
+4346	3827	3038	0	0	Crab	world-7-5
+4346	3828	3051	0	0	Crab	world-7-5
+4346	3830	3066	0	0	Crab	world-7-5
+4346	3831	3023	0	0	Crab	world-7-5
+4346	3831	3030	0	0	Crab	world-7-5
+4346	3834	3057	0	0	Crab	world-7-5
+4346	3838	3029	0	0	Crab	world-7-5
+4361	3801	3015	0	0	Fancy Dan	world-7-5
+6668	3668	2984	0	0	Flippers McGraw	world-7-5
+4347	3674	3044	0	5	Giant mosquito	world-7-5
+4347	3675	3042	0	5	Giant mosquito	world-7-5
+4347	3676	3045	0	5	Giant mosquito	world-7-5
+4347	3677	3042	0	5	Giant mosquito	world-7-5
+4347	3683	3044	0	5	Giant mosquito	world-7-5
+4347	3685	3044	0	5	Giant mosquito	world-7-5
+4347	3685	3046	0	5	Giant mosquito	world-7-5
+4347	3687	3052	0	5	Giant mosquito	world-7-5
+4347	3688	3051	0	5	Giant mosquito	world-7-5
+4347	3691	3052	0	5	Giant mosquito	world-7-5
+4347	3693	3048	0	5	Giant mosquito	world-7-5
+4347	3729	3045	0	5	Giant mosquito	world-7-5
+4347	3730	3044	0	5	Giant mosquito	world-7-5
+4347	3730	3047	0	5	Giant mosquito	world-7-5
+4347	3734	3045	0	5	Giant mosquito	world-7-5
+4347	3735	3045	0	5	Giant mosquito	world-7-5
+4347	3736	3050	0	5	Giant mosquito	world-7-5
+4347	3741	3053	0	5	Giant mosquito	world-7-5
+4347	3742	3053	0	5	Giant mosquito	world-7-5
+4347	3766	3036	0	5	Giant mosquito	world-7-5
+4347	3766	3037	0	5	Giant mosquito	world-7-5
+4347	3766	3045	0	5	Giant mosquito	world-7-5
+4362	3812	3021	0	0	Honest Jimmy	world-7-5
+25288	3849	3014	0	0	Hooded pirate	world-7-5
+3163	3666	2990	0	0	Joe	world-7-5
+4352	3670	3021	0	5	Jungle horror	world-7-5
+4352	3670	3026	0	5	Jungle horror	world-7-5
+4352	3673	3018	0	5	Jungle horror	world-7-5
+4352	3674	3027	0	5	Jungle horror	world-7-5
+4352	3675	3021	0	5	Jungle horror	world-7-5
+4352	3677	3025	0	5	Jungle horror	world-7-5
+4352	3686	3030	0	5	Jungle horror	world-7-5
+4352	3687	3020	0	5	Jungle horror	world-7-5
+4352	3694	3040	0	5	Jungle horror	world-7-5
+4352	3696	3043	0	5	Jungle horror	world-7-5
+4352	3697	3011	0	5	Jungle horror	world-7-5
+4352	3698	3008	0	5	Jungle horror	world-7-5
+4352	3700	3042	0	5	Jungle horror	world-7-5
+4352	3701	3021	0	5	Jungle horror	world-7-5
+4352	3701	3033	0	5	Jungle horror	world-7-5
+4352	3702	3008	0	5	Jungle horror	world-7-5
+4352	3702	3035	0	5	Jungle horror	world-7-5
+4352	3703	3011	0	5	Jungle horror	world-7-5
+4352	3714	3037	0	5	Jungle horror	world-7-5
+4352	3717	3036	0	5	Jungle horror	world-7-5
+4352	3722	3040	0	5	Jungle horror	world-7-5
+4352	3732	3037	0	5	Jungle horror	world-7-5
+4352	3736	3042	0	5	Jungle horror	world-7-5
+4352	3741	3037	0	5	Jungle horror	world-7-5
+4352	3741	3042	0	5	Jungle horror	world-7-5
+4352	3744	2947	0	5	Jungle horror	world-7-5
+4352	3749	3050	0	5	Jungle horror	world-7-5
+4352	3764	3046	0	5	Jungle horror	world-7-5
+4352	3765	3044	0	5	Jungle horror	world-7-5
+4352	3766	3050	0	5	Jungle horror	world-7-5
+4352	3767	3049	0	5	Jungle horror	world-7-5
+4352	3769	3053	0	5	Jungle horror	world-7-5
+4352	3771	3052	0	5	Jungle horror	world-7-5
+4352	3773	3042	0	5	Jungle horror	world-7-5
+4352	3775	3053	0	5	Jungle horror	world-7-5
+4352	3786	3037	0	5	Jungle horror	world-7-5
+3164	3663	2980	0	0	Mama	world-7-5
+3166	3695	2978	0	0	Mike	world-7-5
+4344	3667	3009	0	5	Monkey	world-7-5
+4344	3668	3018	0	5	Monkey	world-7-5
+4344	3693	3036	0	5	Monkey	world-7-5
+4344	3702	3038	0	5	Monkey	world-7-5
+4344	3712	3043	0	5	Monkey	world-7-5
+4344	3724	2953	0	5	Monkey	world-7-5
+4344	3738	2953	0	5	Monkey	world-7-5
+4344	3748	3048	0	5	Monkey	world-7-5
+4344	3774	3039	0	5	Monkey	world-7-5
+4363	3785	2974	0	0	Monkey	world-7-5
+4363	3806	2975	0	0	Monkey	world-7-5
+4363	3810	2972	0	0	Monkey	world-7-5
+4363	3812	2976	0	0	Monkey	world-7-5
+4363	3832	2974	0	0	Monkey	world-7-5
+4344	3832	3056	0	5	Monkey	world-7-5
+4344	3834	3021	0	5	Monkey	world-7-5
+4373	3822	2954	0	0	Parrot	world-7-5
+4374	3822	3005	0	0	Parrot	world-7-5
+4359	3677	2978	0	0	Patchy	world-7-5
+3177	3649	3004	0	0	Pirate	world-7-5
+3178	3653	3006	0	0	Pirate	world-7-5
+3170	3655	2973	0	0	Pirate	world-7-5
+3172	3656	2960	0	0	Pirate	world-7-5
+3172	3656	2992	0	0	Pirate	world-7-5
+3167	3658	2952	0	0	Pirate	world-7-5
+3179	3660	3005	0	0	Pirate	world-7-5
+3170	3663	2978	0	0	Pirate	world-7-5
+3175	3664	2992	0	0	Pirate	world-7-5
+3167	3664	2995	0	0	Pirate	world-7-5
+3169	3665	2983	0	0	Pirate	world-7-5
+3176	3665	2990	0	0	Pirate	world-7-5
+3173	3665	2995	0	0	Pirate	world-7-5
+3180	3665	3006	0	0	Pirate	world-7-5
+3172	3666	2976	0	0	Pirate	world-7-5
+3172	3666	2977	0	0	Pirate	world-7-5
+3169	3666	2983	0	0	Pirate	world-7-5
+3176	3667	2963	0	0	Pirate	world-7-5
+3171	3667	2993	0	0	Pirate	world-7-5
+3168	3668	2994	0	0	Pirate	world-7-5
+3168	3670	2979	0	0	Pirate	world-7-5
+3170	3670	2983	0	0	Pirate	world-7-5
+3174	3670	2983	0	0	Pirate	world-7-5
+3174	3671	2978	0	0	Pirate	world-7-5
+3167	3672	2967	0	0	Pirate	world-7-5
+3181	3673	3006	0	0	Pirate	world-7-5
+3167	3675	2954	0	0	Pirate	world-7-5
+3174	3675	2988	0	0	Pirate	world-7-5
+3175	3676	2949	0	0	Pirate	world-7-5
+3171	3676	2991	0	0	Pirate	world-7-5
+3168	3678	2957	0	0	Pirate	world-7-5
+3175	3678	3003	0	0	Pirate	world-7-5
+3173	3679	2950	0	0	Pirate	world-7-5
+3172	3682	2947	0	0	Pirate	world-7-5
+3182	3682	3006	0	0	Pirate	world-7-5
+3171	3683	2954	0	0	Pirate	world-7-5
+3175	3683	2971	0	0	Pirate	world-7-5
+3171	3684	2949	0	0	Pirate	world-7-5
+3176	3686	2955	0	0	Pirate	world-7-5
+3183	3688	3006	0	0	Pirate	world-7-5
+3168	3690	2979	0	0	Pirate	world-7-5
+3169	3691	2977	0	0	Pirate	world-7-5
+3168	3691	2984	0	0	Pirate	world-7-5
+3184	3692	3005	0	0	Pirate	world-7-5
+3167	3695	2950	0	0	Pirate	world-7-5
+3167	3695	2969	0	0	Pirate	world-7-5
+3171	3697	2990	0	0	Pirate	world-7-5
+3173	3698	2997	0	0	Pirate	world-7-5
+3185	3701	3006	0	0	Pirate	world-7-5
+3186	3710	3004	0	0	Pirate	world-7-5
+7867	3786	2975	0	0	Pirate impling	world-7-5
+7867	3809	2977	0	0	Pirate impling	world-7-5
+7867	3835	2976	0	0	Pirate impling	world-7-5
+47	3679	2949	0	5	Rat	world-7-5
+47	3682	2948	0	5	Rat	world-7-5
+47	3688	2947	0	5	Rat	world-7-5
+4360	3824	3015	0	0	San Fan	world-7-5
+4343	3722	3048	0	5	Snake	world-7-5
+4343	3730	2954	0	5	Snake	world-7-5
+4343	3744	3048	0	5	Snake	world-7-5
+4343	3746	2950	0	5	Snake	world-7-5
+4343	3752	2946	0	5	Snake	world-7-5
+4343	3753	3038	0	5	Snake	world-7-5
+4343	3792	3033	0	5	Snake	world-7-5
+4343	3805	3028	0	5	Snake	world-7-5
+4343	3821	3033	0	5	Snake	world-7-5
+4343	3828	3058	0	5	Snake	world-7-5
+4343	3836	3014	0	5	Snake	world-7-5
+6667	3666	2984	0	0	Stanky Morgan	world-7-5
+21056	3818	3021	0	0	Stanley Limelight	world-7-5
+4652	3671	2930	0	0	Trader Crewmember	world-7-5
+4655	3672	2930	0	0	Trader Crewmember	world-7-5
+5656	3794	2873	0	5	Zombie pirate	world-7-5
+5661	3794	2874	2	5	Zombie pirate	world-7-5
+5647	3803	2872	1	5	Zombie pirate	world-7-5
+5658	3804	2873	0	5	Zombie pirate	world-7-5
+5659	3805	2874	1	5	Zombie pirate	world-7-5
+# NPCSPAWNS3 apeatoll-pirates: Smith 3162 @3689,2954 removed here - Native950BBarrelchest authors him on that tile (anchor dialogue).
+# NPCSPAWNS3 apeatoll-pirates: Mos Le'Harmless bank (3 Bankers, wiki pins) and Sir Tendeth at The Other Inn
+# (wrapper 14318 varbit 11610 default -> 14319; he dies during Ritual of the Mahjarrat).
+3198	3682	2981	0	0	Banker	world-7-5
+3199	3682	2982	0	0	Banker	world-7-5
+3198	3682	2983	0	0	Banker	world-7-5
+14319	3667	2978	0	0	Sir Tendeth	world-7-5

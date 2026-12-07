@@ -1,0 +1,22 @@
+SWITCHES []
+0 035e iload        0
+1 0895 gosub        10405
+2 0592 istore       2
+3 035e iload        2
+4 0511 push         (0, -1)
+5 0647 branch_eq    1
+6 0713 branch       1
+7 0495 return       0
+8 035e iload        2
+9 0511 push         (0, 3513)
+10 0540              0
+11 0592 istore       3
+12 035e iload        3
+13 0511 push         (0, -1)
+14 0647 branch_eq    1
+15 0713 branch       1
+16 0495 return       0
+17 035e iload        1
+18 035e iload        3
+19 00e4              0
+20 0495 return       0

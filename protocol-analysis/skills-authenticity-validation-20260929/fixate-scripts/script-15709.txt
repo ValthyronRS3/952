@@ -1,0 +1,23 @@
+SCRIPT 15709 SWITCHES [{744: 1, 906: 4}]
+0 0006              0
+1 0592 istore       1
+2 0006              0
+3 051a switch       0
+4 0713 branch       6
+5 0511 push         (0, 48759142)
+6 0495 return       0
+7 0713 branch       12
+8 0511 push         (0, 59375786)
+9 0495 return       0
+10 0713 branch       9
+11 035e iload        0
+12 0511 push         (0, 1)
+13 0647 branch_eq    1
+14 0713 branch       3
+15 0511 push         (0, 96797492)
+16 0495 return       0
+17 0713 branch       2
+18 0511 push         (0, 96796719)
+19 0495 return       0
+20 0511 push         (0, -1)
+21 0495 return       0

@@ -1,0 +1,166 @@
+{{Otheruses|Herblore skill in Daemonheim|list of potions used in Daemonheim|Dungeoneering/Potions|potion recipes unlocked through Dungeoneering|Unreadable page|the juju potion|Perfect juju dungeoneering potion}}
+[[File:Water trough in Daemonheim.png|thumb|A [[water trough]], found in Daemonheim. [[Vial (Dungeoneering)|Vial]]s can be used with these to fill them with water.]]
+'''[[Herblore]]''' in [[Daemonheim]] is only accessible to [[members]] in high complexity floors. To make a potion, players must have at least level 3 Herblore.
+
+Players are able to bind one potion to a special potion slot and use it in upcoming dungeons, similar to other bound items.
+
+All Daemonheim potions are 1-dose only, and some boost multiple skills at once.
+
+All skill-based obstacles can use a potion-boosted skill level to pass them (e.g. "You need a mining level of 103 to mine this rock...."). For [[Dungeoneering/Doors#Skill doors|skill doors]], [[Portent of passage|portents of passage]] can be used instead of potions.
+
+==Quick reference==
+{{Dungeoneering potions quick reference}}
+
+==Level boosts==
+The highest level to which a player can boost to while using a potion for [[Defence]] is 116, [[Attack]], [[Strength]], [[Magic]], [[Ranged]], and [[Necromancy]] is 141, while non-combat skills cap at 99, 110, and 120 can only be boosted to level 110, 122, and 133 respectively. Neither [[Prayer]] nor [[Summoning]] can be boosted at all. Players are able to make potions which require level 99 Herblore at level 89 by first making a naturalist's potion (boost to 96), then by making a strong naturalist's potion (boost to 100), then making the level 99 potion (strong survivalist's potion).
+
+For all boosts, the percentage is applied, then the flat amount, and then this number is rounded down to the nearest integer.
+<span class="jcJSOnly">The following calculator shows the boost outcome for each potion type.</span>
+
+{|class="wikitable jcJSOnly"
+|Level in skill
+|class="jcInput"|name=level|type=int|value=1|range=1,120|sublist=calcboost
+|-
+|Skill type
+|class="jcInput"|name=type|type=radio|range=Non-combat,Defence/Attack/Strength/Magic/Ranged/Necromancy,Rejuvenation|sublist=type,calcboost
+|-
+| Potion strength
+|class="jcInput"|name=effect|type=output
+|-
+| Tier 1 (weak)
+|class="jcInput"|name=weak|type=output
+|-
+| Tier 2 (regular)
+|class="jcInput"|name=regular|type=output
+|-
+| Tier 3 (strong)
+|class="jcInput"|name=strong|type=output
+|}
+
+<div class="jcSub">init|
+letarray(effects,"Boosted level","Boosted level","Points restored") 
+letarray(base_weak,3,1,40)
+letarray(base_regular,4,2,70)
+letarray(base_strong,6,3,100)
+letarray(coeff_weak,0.02,0.08,0.8)
+letarray(coeff_regular,0.04,0.12,1.5)
+letarray(coeff_strong,0.06,0.15,2.2)
+let(effect,effects_0)
+</div>
+
+<div class="jcSub">type|
+let(effect,effects_$type)
+</div>
+
+<div class="jcSub">calcboost|
+let(weak,floor(base_weak_$type+coeff_weak_$type*level)+(type<2)*level)
+let(regular,floor(base_regular_$type+coeff_regular_$type*level)+(type<2)*level) 
+let(strong,floor(base_strong_$type+coeff_strong_$type*level)+(type<2)*level)
+</div>
+
+==Opening doors==
+[[File:Herblore door.png|thumb|left|150px|A door requiring Herblore to be opened.]]
+In order to open a [[liquid lock door]], a player must "mix an ancient mixture" to open the door which will be automatically performed by the player character when attempting to "add-compound" on the door.
+
+While trying to add compounds to the liquid lock door, the attempt can fail, dealing roughly 1/3 of the player's total life points. If successfully passed, the player earns Herblore experience equal to the required level multiplied by 5 plus 10.
+
+Examining the door will reveal the level requirement to unlock it.
+{{Clear}}
+
+==Herbs==
+Grimy herbs can be obtaining from killing the [[Dungeoneering/Monsters|monsters]] or planting seeds by [[Dungeoneering/Farming|Farming]].
+
+The process of cleaning a herb is exactly the same as outside of Daemonheim: find a grimy herb and, if players have the [[Herblore]] level to clean it, simply clean it in the backpack.
+
+<!-- Edit at Template:Dungeoneering Herbs table -->
+{{Dungeoneering Herbs table|farming=y}}
+
+==Potions==
+As with cleaning herbs, making potions in [[Daemonheim]] is very similar to making potions in the rest of ''[[RuneScape]]''. Players will need a clean herb, a secondary ingredient, and a [[vial of water (Dungeoneering)|vial of water]] in which to make a potion.
+
+Empty [[Vial (Dungeoneering)|vial]]s can be bought from the [[Smuggler]] or received as occasional drops. Then players can fill with water from any [[water trough]] around Daemonheim or by using the lunar spell [[Humidify]].
+
+The [[scroll of cleansing]] does not take effect when making potions in Daemonheim.
+
+===Unfinished potions===
+No experience would grant when making unfinished potions.
+{| class="wikitable sortable sticky-header align-center-3"
+! colspan="2" | Potion
+! {{sc|Herblore}} level
+! colspan="2" | Herb
+|-
+| {{plinkt|Sagewort potion (unfinished)|txt=Sagewort}}
+| 3
+| {{plinkt|Clean sagewort}}
+|-
+| {{plinkt|Valerian potion (unfinished)|txt=Valerian}}
+| 4
+| {{plinkt|Clean valerian}}
+|-
+| {{plinkt|Aloe potion (unfinished)|txt=Aloe}}
+| 8
+| {{plinkt|Clean aloe}}
+|-
+| {{plinkt|Wormwood potion (unfinished)|txt=Wormwood}}
+| 34
+| {{plinkt|Clean wormwood leaf}}
+|-
+| {{plinkt|Magebane potion (unfinished)|txt=Magebane}}
+| 37
+| {{plinkt|Clean magebane}}
+|-
+| {{plinkt|Featherfoil potion (unfinished)|txt=Featherfoil}}
+| 41
+| {{plinkt|Clean featherfoil}}
+|-
+| {{plinkt|Winter's grip potion (unfinished)|txt=Winter's grip}}
+| 67
+| {{plinkt|Clean winter's grip}}
+|-
+| {{plinkt|Lycopus potion (unfinished)|txt=Lycopus}}
+| 70
+| {{plinkt|Clean lycopus}}
+|-
+| {{plinkt|Buckthorn potion (unfinished)|txt=Buckthorn}}
+| 74
+| {{plinkt|Clean buckthorn}}
+|}
+
+===Secondary ingredients===
+The secondary ingredients are [[void dust]], [[twisted root]], [[misshapen claw]], [[firebreath whiskey]], and [[red moss]], and can either be bought from the [[Smuggler]] for 1,000 [[rusty coins]] or can be received as occasional drops from monsters. Completing the [[elite Daemonheim achievements]] will give a 10% discount when buying the items from the Smuggler.
+
+{| class="wikitable sortable sticky-header align-center-3"
+! colspan="2" | Item
+! Price
+|-
+| {{plinkt|Void dust}}
+| {{Currencies|rusty coins|1000}}
+|-
+| {{plinkt|Twisted root}}
+| {{Currencies|rusty coins|1000}}
+|-
+| {{plinkt|Misshapen claw}}
+| {{Currencies|rusty coins|1000}}
+|-
+| {{plinkt|Firebreath whiskey}}
+| {{Currencies|rusty coins|1000}}
+|-
+| {{plinkt|Red moss}}
+| {{Currencies|rusty coins|1000}}
+|}
+
+===Finished potions===
+{{Dungeoneering potions table}}
+
+==Gallery==
+<gallery mode="packed" heights="190">
+File:Herblore (Dungeoneering).png|A player making potions.
+</gallery>
+
+==Trivia==
+* Initially, using a [[naturalist's potion]] to boost [[Herblore]] did not allow a player to produce higher level potions. For example, attempting to make a strong melee potion at level 72 would yield this message: "You need a Herblore level of 73 to make this potion." Using a [[weak naturalist's potion]] would boost the player to 77/72 Herblore, but would still yield the same message. This was fixed with the update on [[21 April]] [[2010]].
+* All herbs within Daemonheim, except for magebane, are based off plants in the real world.
+* The interface that pops up upon attempting to clean herbs incorrectly states the action as "Mix".
+{{Dungeoneering}}
+{{Dungeoneering Herblore}}
+[[Category:Dungeoneering skills|Herblore]]

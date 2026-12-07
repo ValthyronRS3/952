@@ -1,0 +1,79 @@
+[
+  {
+    "struct": 50228,
+    "params": {
+      "2794": "Eclipsed Soul",
+      "2793": 91,
+      "2806": 7,
+      "2807": 75,
+      "2808": "You need a Strength, Ranged, Magic, Necromancy and Prayer level of 75 (requires an Eclipsed Soul Codex).",
+      "6743": 2,
+      "6744": 75,
+      "6745": 4,
+      "6746": 75,
+      "6747": 6,
+      "6748": 75,
+      "6749": 28,
+      "6750": 75,
+      "2802": 34199,
+      "8120": 34221,
+      "735": 34199,
+      "736": 34200,
+      "2795": "Increases <col=ffffff>Critical Strike Chance</col> by <col=ffffff>4%</col> and heals you for <col=ffffff>10%</col> of your max lifepoints over <col=ffffff>6 seconds</col> each time you critically strike.",
+      "2945": 15,
+      "2809": 1,
+      "3394": 0,
+      "6670": 27,
+      "8109": 0,
+      "8114": 11,
+      "8115": 60,
+      "8112": 1
+    },
+    "sha256": "4e51c26155995e4b624e3335a142fd91eeae335a1f7421de63dff4a15e919a69",
+    "scripts": {
+      "4252": {
+        "start": 1107,
+        "body": [
+          "035e iload        2",
+          "0195 setvar       35550464",
+          "0713 branch       163"
+        ]
+      },
+      "11073": {
+        "start": 1217,
+        "body": [
+          "01ca getvar       35550464",
+          "0495 return       0",
+          "0713 branch       149"
+        ]
+      }
+    }
+  },
+  {
+    "struct": 32272,
+    "params": {
+      "2794": "Fortitude",
+      "2793": 65,
+      "2806": 7,
+      "2807": 94,
+      "2808": "You need a Prayer level of at least 94 and to have completed The Light Within to use Fortitude.",
+      "2802": 26047,
+      "8120": 3760,
+      "735": 26047,
+      "736": 26084,
+      "2795": "Boosts Defence by <col=ffffff>15%</col>, increases damage reduction by <col=ffffff>3%</col>, increases accuracy of defensive abilities by <col=ffffff>10%</col>, and lifepoints by <col=ffffff>10</col> (or <col=ffffff>1</col> in Classic mode) per Constitution level. Doubles base regeneration, and allows regeneration in combat.",
+      "2945": 30,
+      "2947": 1,
+      "2809": 1,
+      "3394": 0,
+      "5315": 1,
+      "1054": 1,
+      "6670": 28,
+      "8109": 0,
+      "8114": 10,
+      "8115": 60
+    },
+    "sha256": "9b952380b19db57562feaef67fae7399af1a91ac015276eead8128d50a8c3e68",
+    "scripts": {}
+  }
+]

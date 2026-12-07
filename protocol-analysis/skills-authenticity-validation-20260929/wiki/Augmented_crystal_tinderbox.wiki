@@ -1,0 +1,117 @@
+{{Variant|augmented}}
+{{Infobox Item
+|version1 = charged
+|version2 = uncharged
+|name1 = Augmented crystal tinderbox
+|name2 = Augmented crystal tinderbox (uncharged)
+|image = [[File:Augmented crystal tinderbox.png]]
+|image2 = [[File:Augmented crystal tinderbox (uncharged).png]]
+|release = [[6 February]] [[2017]]
+|update = Invention: Hammer & Tinderbox - 15-Year Veteran Cape
+|members = Yes
+|quest = No
+|tradeable = No
+|stacksinbank = No
+|gimstorage = Yes
+|equipable = Yes
+|stackable = No
+|destroy = You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.
+|disassembly = Yes
+|actions = Wield, Check, Use, Disassemble, Examine
+|actions_equipped = Remove, Check, Examine
+|actions_bank1 = Wield
+|actions_bank2 = N/A
+|value = 0
+|alchable = No
+|kept = always
+|examine = An augmented firemaking tinderbox.
+|weight = 1
+|id1 = 39657
+|id2 = 39658
+|calcvalue = {#expr: {CVP¦Crystal tinderbox} +{GEP¦Augmentor} }
+}}
+[[File:Augmented crystal tinderbox detail.png|left|80px]]
+The '''augmented crystal tinderbox''' is an enhanced Firemaking tool that can be researched along with the [[pyro-matic]] in the [[Invention]] skill which requires level 22 [[Invention]]. It contains 2 [[tool gizmo]] slots. They are made by using an [[augmentor]] on a [[crystal tinderbox]].
+
+Augmented crystal tinderboxes gain [[item level|item experience]] at a rate of 6.5% of the base experience of normal Firemaking actions performed while wielding it. [[Protean log]]s give half the tool experience to pyro-matics compared to skilling with regular materials. The tinderbox will gain experience if wielded while woodcutting with the [[Always Adze]] [[relic power]] active. However, since both hatchets and this tinderbox are main-hand items, only one can gain item experience at a time. 
+
+Augmented crystal tinderboxes retain the passive effect of the unaugmented crystal tinderbox: quintupled chance of spawning a [[fire spirit]] while using it.
+
+{{Augmented degrade|level=70|slot=tool}}
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = charged
+|requirements = None
+|class = none
+|slot = weapon
+|invslot = tool
+|tier = n/a
+|invtier = 70
+|type = prevents attack
+|damage = 0.0
+|accuracy = 0
+|style = n/a
+|attack_range = 1
+|speed = 4
+|image = Augmented crystal tinderbox equipped.png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 
+|skill1 = Invention
+|skill1lvl = 22
+|skill1boostable = 
+|skill1exp = 
+|discovery = Augmentor, Pyro-matic
+|mat1 = Crystal tinderbox
+|mat1cost = calcvalue
+|mat2 = Augmentor
+|output1 = Augmented crystal tinderbox
+|output1cost = no
+}}
+
+==Usage cost==
+{{Usage Cost Divine Charge|slot=tool|tier=70}}
+
+==Perks==
+{{Main|Optimal skilling perk setup}}
+
+==Disassembly==
+{{Disassembly
+|category = crystal tool
+|level = 70
+|augmented = true
+|calcvalue = {#expr: {CVP¦Crystal tinderbox} +{GEP¦Augmentor} }
+}}
+
+{{Augmented levelling|70|crystal=yes}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Update:Winter Patch Week - This Week In RuneScape|date=15 December 2025}}
+** Removed all visuals of invention cogs from augmented items.
+
+* {{UL|type=patch|update=QoL Mini Strike & Advent Calendar - This Week In RuneScape|date=28 November 2022}}
+** Crystal tools' tooltips now accurately reflect their effects.
+
+* {{UL|type=ninja|update=Scattershot Ninja Strike - This Week In RuneScape|date=18 July 2022}}
+** [[Bladed Dive]] can now be used with the following items, when wielded with [[laceration boots]] or an appropriate off-hand item:
+*** Augmented tools: [[Augmented crystal hammer|crystal hammer]], [[Augmented crystal hatchet|crystal hatchet]], [[Augmented crystal pickaxe|crystal pickaxe]], crystal tinderbox, [[Augmented dragon hatchet|dragon hatchet]], [[Augmented dragon pickaxe|dragon pickaxe]], [[Augmented Imcando pickaxe|Imcando pickaxe]] and [[Augmented inferno adze|inferno adze]].
+*** Crystal tools: [[Crystal chime (Prifddinas)|chime]], [[Crystal chisel|chisel]], [[Crystal hammer|hammer]], [[Crystal hatchet|hatchet]], [[Crystal knife|knife]], [[Crystal pickaxe|pickaxe]], [[Crystal saw (Prifddinas)|saw]] and [[Crystal tinderbox|tinderbox]].
+*** [[Hammer-tron]], [[Pyro-matic]] and the [[Fishing rod-o-matic#uncharged|uncharged fishing rod-o-matic]].
+*** Enhanced tools: [[Enhanced fishing rod-o-matic|fishing rod-o-matic]], [[Enhanced hammer-tron|hammer-tron]] and [[Enhanced pyro-matic|pyro-matic]].
+*** [[Sculpting chisel]]s: [[Sculpting chisel (Bandos)|Bandos]], [[Sculpting chisel (Guthix)|Guthix]], [[Sculpting chisel (Saradomin)|Saradomin]], [[Sculpting chisel (Seren)|Seren]] and [[Sculpting chisel (Zamorak)|Zamorak]].
+** Catalyst fragments ([[Combined Catalyst fragment|combined]], [[Farmer's Catalyst fragment|farmer's]], [[Hunter's Catalyst fragment|hunter's]] and [[Runecrafter's Catalyst fragment|runecrafter's]]) from Sliske's Endgame now count as an off-hand item for Bladed Dive, similar to other skilling off-hands.
+
+* {{UL|type=update|update=Invention: Hammer & Tinderbox - 15-Year Veteran Cape|date=6 February 2017}}
+** Added to game.
+}}
+
+==Trivia==
+* Previously, the augmented crystal tinderbox cost 150 [[inspiration]] to unlock.
+
+{{Augmented tools}}
+{{Crystal equipment}}

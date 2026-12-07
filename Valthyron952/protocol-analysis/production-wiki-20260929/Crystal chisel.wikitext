@@ -1,0 +1,176 @@
+﻿{{Infobox Item
+|version1 = new
+|version2 = used
+|name = Crystal chisel
+|image1 = [[File:Crystal chisel.png]]
+|image2 = [[File:Crystal chisel (used).png]]
+|release = [[10 November]] [[2014]]
+|update = Prifddinas - Lost City of the Elves - Part 2
+|members = Yes
+|quest = No
+|tradeable = No
+|stacksinbank2 = No
+|equipable = Yes
+|gimstorage = Yes
+|stackable = No
+|disassembly = Yes
+|actions = Wield, Check charges, Destroy
+|actions_equipped = Check charges	
+|value = 0
+|alchable = No
+|destroy = You cannot reclaim this tool. You will need to create a new one at singing bowl in the Ithell district in Prifddinas.
+|kept = always
+|examine = A Crafting chisel fashioned from crystal. (2% chance to receive an extra cut gem. Excludes onyx and hydrix.)
+|weight = 1
+|id1 = 32642
+|id2 = 32643
+|calcvalue = {#expr:{GEP¦Crystal tool seed}+1500}
+}}
+{{Synced switch
+|version1 = [[File:Crystal chisel detail.png|left|100px]]
+|version2 = [[File:Crystal chisel (used) detail.png|left|100px]]
+}}
+The '''crystal chisel''' is a degradable [[chisel]] that is made by [[Crystal Singing]] with a [[crystal tool seed]] and 150 [[harmonic dust]]. This requires 80 [[Smithing]] and gives 300 Smithing experience. Alternatively; [[Ilfeen]], [[Eluned]], [[Islwyn]] or [[Rhodri Dail]] can be paid 1,500 - 7,500 [[coins]] to turn a crystal tool seed into a crystal chisel, without any harmonic dust or 80 Smithing.
+
+The chisel gives a 2% chance of receiving an additional [[gem]] of the type that are cut while using the chisel. Despite the tooltip saying it only applies to [[sapphire]], [[emerald]], [[ruby]], [[diamond]] and [[dragonstone]], it also works on [[opal]], [[jade]] and [[red topaz]]. Despite the examine text saying only [[onyx]] and [[hydrix]] are excluded, [[moonstone]] is also excluded. The chisel will consume 3.57% charge or 1.78% while in Prifddinas per gem created, so it will create 28 or 56 gems before reverting back to a crystal tool seed. If there is no room in the inventory for the extra gem, it will be sent to the bank. The tool seed can be recharged by Ilfeen, Eluned, Islwyn or Rhodri Dail for a cost that starts at 7,500 coins but decreases by 1,500 every enchant, to a minimum of 1,500 coins.
+
+When used with a [[Crafting cape]], the first uncut gem the crafting cape triggers on can trigger the [[portable crafter]] and crystal chisel effects, however, any additional uncut gems that are cut by the capes perk lose out on the chance to be saved by a portable crafter and duplicated by a crystal chisel.
+
+Like the other crystal tools, the chisel doubles the chance of getting Crafting [[golden rock (Crafting)|golden rocks]] and [[strange rock (Crafting)|strange rocks]] from the [[Shattered Heart]] [[Distractions and Diversions|Distraction and Diversion]], except when cutting gems, which do not yield rocks.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = None
+|class = none
+|slot = weapon
+|tier = n/a
+|type = prevents attack
+|degrades = Yes
+|damage = 0.0
+|accuracy = 0
+|style = n/a
+|attack_range = 1
+|speed = 4
+|image = Crystal chisel equipped.png
+}}
+
+==Creation==
+{{Switch infobox
+|text1 = Crafting
+|item1 = {{Infobox Recipe
+|members = Yes
+|facility = Singing bowl (Ithell district)
+|skill1 = Smithing
+|skill1lvl = 80
+|skill1boostable = 
+|skill1exp = 300.0
+|quest = Completion of [[The Eyes of Glouphrie]] and [[Plague's End]]
+|mat1 = Crystal tool seed
+|mat2 = Harmonic dust
+|mat2qty = 150
+|mat2cost = no
+|output1 = Crystal chisel
+|output1cost = No
+}}
+|text2 = Assist NPC
+|item2 = {{Infobox Recipe
+|method = Assist NPC
+|members = Yes
+|facility = Ilfeen, Eluned, Islwyn, Rhodri Dail
+|skill = No
+|skill1lvl = 80
+|skill1exp = 300.0
+|quest = Completion of [[Roving Elves]]
+|mat1 = Crystal tool seed
+|mat2 = Coins
+|mat2qty = 1500
+|mat2pnote = Cost from fifth re-enchantment onwards. Initial enchantment is {{NoCoins|7,500|c}}, decreasing with each re-enchantment.
+|output1 = Crystal chisel
+|output1cost = No
+}}
+}}
+
+==Value==
+{| class="wikitable"
+!rowspan="2" |Gem
+!colspan="2" |Total Value of Savings (at 1,500 gp per charge)
+|-
+!Outside of Prifddinas
+!In Prifddinas
+|-
+|{{plink|Opal}}
+|{{Coins|{{GEP|Opal|28}}-1500}}
+|{{Coins|{{GEP|Opal|56}}-1500}}
+|-
+|{{plink|Jade}}
+|{{Coins|{{GEP|Jade|28}}-1500}}
+|{{Coins|{{GEP|Jade|56}}-1500}}
+|-
+|{{plink|Red topaz}}
+|{{Coins|{{GEP|Red topaz|28}}-1500}}
+|{{Coins|{{GEP|Red topaz|56}}-1500}}
+|-
+|{{plink|Sapphire}}
+|{{Coins|{{GEP|Sapphire|28}}-1500}}
+|{{Coins|{{GEP|Sapphire|56}}-1500}}
+|-
+|{{plink|Emerald}}
+|{{Coins|{{GEP|Emerald|28}}-1500}}
+|{{Coins|{{GEP|Emerald|56}}-1500}}
+|-
+|{{plink|Ruby}}
+|{{Coins|{{GEP|Ruby|28}}-1500}}
+|{{Coins|{{GEP|Ruby|56}}-1500}}
+|-
+|{{plink|Diamond}}
+|{{Coins|{{GEP|Diamond|28}}-1500}}
+|{{Coins|{{GEP|Diamond|56}}-1500}}
+|-
+|{{plink|Dragonstone}}
+|{{Coins|{{GEP|Dragonstone|28}}-1500}}
+|{{Coins|{{GEP|Dragonstone|56}}-1500}}
+|}
+
+==Disassembly==
+{{Disassembly
+|level = 100
+|category=crystal tool
+|calcvalue={#expr:{GEP¦Crystal tool seed}+1500}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=QoL Mini Strike & Advent Calendar - This Week In RuneScape|date=28 November 2022}}
+** Crystal tools' tooltips now accurately reflect their effects.
+
+* {{UL|type=ninja|update=Scattershot Ninja Strike - This Week In RuneScape|date=18 July 2022}}
+** [[Bladed Dive]] can now be used with the following items, when wielded with [[laceration boots]] or an appropriate off-hand item:
+*** Augmented tools: [[Augmented crystal hammer|crystal hammer]], [[Augmented crystal hatchet|crystal hatchet]], [[Augmented crystal pickaxe|crystal pickaxe]], [[Augmented crystal tinderbox|crystal tinderbox]], [[Augmented dragon hatchet|dragon hatchet]], [[Augmented dragon pickaxe|dragon pickaxe]], [[Augmented Imcando pickaxe|Imcando pickaxe]] and [[Augmented inferno adze|inferno adze]].
+*** Crystal tools: [[Crystal chime (Prifddinas)|chime]], chisel, [[Crystal hammer|hammer]], [[Crystal hatchet|hatchet]], [[Crystal knife|knife]], [[Crystal pickaxe|pickaxe]], [[Crystal saw (Prifddinas)|saw]] and [[Crystal tinderbox|tinderbox]].
+*** [[Hammer-tron]], [[Pyro-matic]] and the [[Fishing rod-o-matic#uncharged|uncharged fishing rod-o-matic]].
+*** Enhanced tools: [[Enhanced fishing rod-o-matic|fishing rod-o-matic]], [[Enhanced hammer-tron|hammer-tron]] and [[Enhanced pyro-matic|pyro-matic]].
+*** [[Sculpting chisel]]s: [[Sculpting chisel (Bandos)|Bandos]], [[Sculpting chisel (Guthix)|Guthix]], [[Sculpting chisel (Saradomin)|Saradomin]], [[Sculpting chisel (Seren)|Seren]] and [[Sculpting chisel (Zamorak)|Zamorak]].
+** Catalyst fragments ([[Combined Catalyst fragment|combined]], [[Farmer's Catalyst fragment|farmer's]], [[Hunter's Catalyst fragment|hunter's]] and [[Runecrafter's Catalyst fragment|runecrafter's]]) from Sliske's Endgame now count as an off-hand item for Bladed Dive, similar to other skilling off-hands.
+
+* {{UL|type=patch|update=This Week In RuneScape - 12/10/20#Patch Notes|date=12 October 2020}}
+** The Crystal Chisel will no longer overlap with off-hand weapons when held in the off-hand slot.
+
+* {{UL|type=patch|update=Patch Notes (14 January 2019)|date=14 January 2019}}
+** Players cutting gems into bolt tips with the crystal chisel will now have the animation correctly reflect that the player is using the crystal chisel rather than their toolbelted chisel.
+
+* {{UL|type=ninja|update=Patch Notes (24 August 2015)|date=24 August 2015}}
+** Crystal tools no longer report an incorrect remaining charge.
+
+* {{UL|type=patch|update=Patch Notes (10 August 2015)|date=10 August 2015}}
+** Crystal chisels are no longer held in the off-hand and are put away when sheathed.
+
+* {{UL|type=ninja|update=Patch Notes (5 January 2015)|date=5 January 2015}}
+** The harmonic dust cost to create crystal tools at a singing bowl and Eluned's coin fee to create or recharge crystal tools has been greatly reduced.
+
+* {{UL|type=update|update=Prifddinas - Lost City of the Elves - Part 2|date=10 November 2014}}
+** Added to game.
+}}
+
+{{Crystal equipment}}
+[[Category:Prifddinas]]

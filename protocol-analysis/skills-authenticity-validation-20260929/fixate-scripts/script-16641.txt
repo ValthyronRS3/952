@@ -1,0 +1,41 @@
+SCRIPT 16641 SWITCHES [{1: 1, 2: 2, 3: 29}]
+0 0511 push         (0, 0)
+1 035e iload        0
+2 00e4              0
+3 0511 push         (2, '')
+4 0717 sstore       0
+5 0030 getvarbit    12038144
+6 051a switch       0
+7 0713 branch       31
+8 0713 branch       30
+9 0511 push         (2, 'You can excavate at this location.')
+10 0717 sstore       0
+11 0511 push         (0, 65273864)
+12 05a2              0
+13 0511 push         (0, 1)
+14 0647 branch_eq    1
+15 0713 branch       15
+16 0511 push         (0, 104784)
+17 0098              0
+18 0511 push         (0, -85)
+19 0511 push         (0, -200)
+20 0511 push         (0, 1340)
+21 0511 push         (0, 1872)
+22 0511 push         (0, 1596)
+23 0511 push         (0, 450)
+24 0112              0
+25 0511 push         (0, 8799)
+26 025a sload        0
+27 0511 push         (0, 65273864)
+28 0511 push         (0, -1)
+29 0511 push         (2, 'sii')
+30 0321              0
+31 0511 push         (0, 1)
+32 0511 push         (2, 'Excavate')
+33 0511 push         (0, 65273856)
+34 0113              0
+35 0713 branch       3
+36 0511 push         (0, 1)
+37 0511 push         (0, 65273856)
+38 00e4              0
+39 0495 return       0

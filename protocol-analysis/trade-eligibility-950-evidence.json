@@ -1,0 +1,24 @@
+{
+  "definitions": 63414,
+  "positiveOpcode65": 7233,
+  "ordinaryBases": 6248,
+  "reciprocalNotes": 5425,
+  "eligible": 11673,
+  "pins": 11686,
+  "policy": "Positive raw opcode65 plus ordinary Drop, no template except exact reciprocal certificate799, no nonzero31/59/1047/3757/3758/3759 markers, no dungeon identities, valid named strict definition; pinned995 Coins exception; no instance state and valid quantity. This conservative subset deliberately does not assert completeness of retail trading.",
+  "legacy": "ItemConstants.isTradeable910 ends with a permissive default after custom name/ID exceptions. Its ID/name policy is not used for current950 transfer authorization.",
+  "native": {
+    "binarySha256": "fc7492548627a4068e88a7a45ba4f0be93004adf246bb4b174b24ae588768b36",
+    "opcode65Writer": "0x14036f4ca writes ObjType+0x219=true; Java legacy field unnoted",
+    "writerHex": "41c6861902000001e94f0d0000",
+    "templateCopy": "0x14037356b copies ObjType+0x219 from linked source",
+    "copyHex": "0fb68819020000888b19020000"
+  },
+  "sources": [
+    "https://runescape.wiki/w/Trading#Tradeability",
+    "https://runescape.wiki/w/Bond_price"
+  ],
+  "auditSha256": "f2a1f625f2837a9d4c99ea1a0a5adde6ceafcf78e658f300e33086b1f5c9e79d",
+  "manifestSha256": "0ebc235883c0305cccf705742e2654726ed621e7b348af7d9d94ad9c207a7207",
+  "note": "flag178 and opcode69 are audited but never used as trade permission. Marker31 is not assumed to universally mean quest/untradeable; conservative exclusion also omits some otherwise tradeable special-disposal rows."
+}

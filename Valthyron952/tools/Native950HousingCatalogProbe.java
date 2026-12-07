@@ -1,0 +1,25 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.*;import java.nio.file.*;import java.nio.charset.StandardCharsets;import java.util.*;import java.security.MessageDigest;
+/** Read-only export of modern furniture DB identities and exact room floor masks. */
+public final class Native950HousingCatalogProbe {
+ static final class Raw { int table; Object[][] data; }
+ static Raw read(int id) {byte[] b=Cache.STORE.getIndexes()[2].getFile(41,id);Raw r=new Raw();if(b==null)return r;
+ com.rs.network.io.InputStream s=new com.rs.network.io.InputStream(b,true);int op;
+ while((op=s.readUnsignedByte())!=0){if(op==4){int shift=0,v;do{v=s.readUnsignedByte();r.table|=(v&127)<<shift;shift+=7;}while((v&128)!=0);if(r.table!=369&&r.table!=370)return r;}
+ else if(op==3){r.data=new Object[s.readUnsignedByte()][];int col;while((col=s.readUnsignedByte())!=255){int[] types=new int[s.readUnsignedByte()];for(int i=0;i<types.length;i++)types[i]=s.readUnsignedSmart();int count=s.readUnsignedSmart();Object[] a=new Object[count*types.length];for(int i=0;i<a.length;i++){int t=types[i%types.length];if(t==209)a[i]=s.readInt();else{ParamTypeDefinitions.ScriptVarType v=ParamTypeDefinitions.ScriptVarType.getScriptVarTypeById(t);if(v==null)throw new IllegalArgumentException("Unknown type "+t+" row "+id);a[i]=v.getBaseType().decode(s);}}r.data[col]=a;}}
+ else throw new IllegalArgumentException("Unknown DB opcode "+op+" row "+id);}
+ if(s.getRemaining()!=0)throw new IllegalArgumentException("DB row trailing bytes "+id);return r;}
+
+ static Object[] c(Raw r,int n){return r.data==null||n>=r.data.length||r.data[n]==null?new Object[0]:r.data[n];}
+ static int n(Raw r,int col,int fallback){Object[] a=c(r,col);return a.length==1&&a[0] instanceof Integer?(Integer)a[0]:fallback;}
+ static String s(Raw r,int col){Object[] a=c(r,col);return a.length==1&&a[0] instanceof String?(String)a[0]:"";}
+ static String csv(Object[] a){StringBuilder b=new StringBuilder();for(Object v:a){if(b.length()>0)b.append(',');b.append(v);}return b.toString();}
+ static String hash(byte[] raw)throws Exception{StringBuilder b=new StringBuilder();for(byte v:MessageDigest.getInstance("SHA-256").digest(raw))b.append(String.format("%02x",v&255));return b.toString();}
+ static void pin(Map<String,String> pins,String k,int i,int g,int f)throws Exception{byte[] raw=Cache.STORE.getIndexes()[i].getFile(g,f);if(raw==null)throw new IllegalStateException(k);pins.put(k,hash(raw));}
+ public static void main(String[] a)throws Exception{Cache.initFlatReadOnly(Paths.get(a[0]));Path dir=Paths.get(a[1]);Map<String,String> pins=new TreeMap<>();StringBuilder furniture=new StringBuilder("# row\tnativeId\titemId\tobjectId\tshape\twidth\theight\tcategory\tsubcategory\tlimit\tlevel\toutdoorsOnly\ttutorial\tname\n"),rooms=new StringBuilder("# row\tkind\tlevel\tprice\textent\tname\tfloorRectangles\twallSegments\tdiagonalWalls\touterCorners\tinnerCorners\tdiagonalCorners\tdoorways\tfloorModels\tstairs\n");int count=0;
+ for(int id=18480;id<=Cache.STORE.getIndexes()[2].getLastFileId(41);id++){Raw r;try{r=read(id);}catch(RuntimeException e){System.out.println("BADROW "+id+" "+e);continue;}int item=n(r,4,-1),loc=n(r,2,-1),shape=n(r,3,-1),nativeId=n(r,0,-1);if(r.table!=370||item<1||loc<0||loc>200000||nativeId<0||nativeId>1000||shape<0||shape>22||s(r,1).isEmpty())continue;ObjectDefinitions d=ObjectDefinitions.getObjectDefinitions(loc);
+ furniture.append(id).append('\t').append(nativeId).append('\t').append(item).append('\t').append(loc).append('\t').append(shape).append('\t').append(d.sizeX).append('\t').append(d.sizeY).append('\t').append(n(r,5,0)).append('\t').append(n(r,6,0)).append('\t').append(n(r,8,0)).append('\t').append(n(r,9,1)).append('\t').append(n(r,13,0)).append('\t').append(n(r,25,0)).append('\t').append(s(r,1)).append('\n');
+ pin(pins,"row."+id,2,41,id);pin(pins,"item."+item,19,item>>>8,item&255);pin(pins,"object."+loc,16,loc>>>8,loc&255);count++;}
+ for(int id=19127;id<=19138;id++){Raw r=read(id);rooms.append(id).append('\t').append(n(r,0,0)).append('\t').append(n(r,2,0)).append('\t').append(n(r,3,0)).append('\t').append(n(r,8,0)).append('\t').append(s(r,1));for(int col:new int[]{14,9,10,11,12,13,15,16,17})rooms.append('\t').append(csv(c(r,col)));rooms.append('\n');pin(pins,"row."+id,2,41,id);}
+ Files.write(dir.resolve("housing-furniture-950.tsv"),furniture.toString().getBytes(StandardCharsets.UTF_8));Files.write(dir.resolve("housing-rooms-950.tsv"),rooms.toString().getBytes(StandardCharsets.UTF_8));StringBuilder ps=new StringBuilder("# Modern housing DB row/item/loc identity SHA-256 pins.\n");for(Map.Entry<String,String> e:pins.entrySet())ps.append(e.getKey()).append('=').append(e.getValue()).append('\n');Files.write(dir.resolve("housing-catalog-950.properties"),ps.toString().getBytes(StandardCharsets.UTF_8));System.out.println("furniture="+count+" rooms=12 pins="+pins.size());}
+}

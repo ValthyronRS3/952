@@ -1,0 +1,130 @@
+SCRIPT 1977 SWITCHES [{1: 1, 2: 4, 3: 9, 4: 12, 5: 17, 6: 22, 7: 27, 8: 32, 9: 35, 10: 38, 11: 41, 12: 44}, {1: 1, 2: 4, 3: 7, 4: 12, 5: 17, 6: 20, 7: 23, 8: 26}]
+0 0511 push         (2, 'Tutorial:<br>Welcome to the Guards team!')
+1 0717 sstore       0
+2 0511 push         (0, 0)
+3 0592 istore       2
+4 0030 getvarbit    5542144
+5 0511 push         (0, 0)
+6 0647 branch_eq    1
+7 0713 branch       49
+8 0030 getvarbit    5540352
+9 051a switch       0
+10 0713 branch       45
+11 0511 push         (2, 'Tutorial - Robbers:<br><br>Welcome to the island, fresh with opportunity.<br>Your goal as a robber is to infiltrate the town, locate the bank and bring as many loot bags to the boat as possible while avoiding the guards!')
+12 0717 sstore       0
+13 0713 branch       42
+14 0511 push         (2, 'Tutorial - Robbers:<br><br>To help you sneak around the island, you can take the form of any citizen - just click on any of them to do so.<br>Try this now.')
+15 0717 sstore       0
+16 0511 push         (0, 1)
+17 0592 istore       2
+18 0713 branch       37
+19 0511 push         (2, "Tutorial - Robbers:<br><br>Now you are disguised, it'll be harder for guards to spot you - especially if you act like the citizens do.")
+20 0717 sstore       0
+21 0713 branch       34
+22 0511 push         (2, 'Tutorial - Robbers:<br><br>Ultimately, your goal is to locate the bank and take some loot.<br>Follow the trail there now.')
+23 0717 sstore       0
+24 0511 push         (0, 1)
+25 0592 istore       2
+26 0713 branch       29
+27 0511 push         (2, "Tutorial - Robbers:<br><br>This is the bank - plenty of loot ripe for the taking, so let's grab some now.")
+28 0717 sstore       0
+29 0511 push         (0, 1)
+30 0592 istore       2
+31 0713 branch       24
+32 0511 push         (2, "Tutorial - Robbers:<br><br>Now that you have loot, you can no longer change form, so you're easier for the guards to spot.<br>Follow the trail to the boat to offload this loot as quickly as possible.")
+33 0717 sstore       0
+34 0511 push         (0, 1)
+35 0592 istore       2
+36 0713 branch       19
+37 0511 push         (2, 'Tutorial - Robbers:<br><br>Speak to Liara to offload your loot.<br><br>If the boat is too well guarded, additional drop-off points can be found around the map.')
+38 0717 sstore       0
+39 0511 push         (0, 1)
+40 0592 istore       2
+41 0713 branch       14
+42 0511 push         (2, "Tutorial - Robbers:<br><br>If the robbers offload enough loot, they'll win.<br>If the guards arrest all of the robbers, last 20 minutes stopping loot capture, or confiscate enough loot from robbers, they win.")
+43 0717 sstore       0
+44 0713 branch       11
+45 0511 push         (2, "Tutorial - Robbers:<br><br>If a guard spots you correctly, you'll have to evade capture.<br>If you fail to evade, you'll be arrested on the spot.")
+46 0717 sstore       0
+47 0713 branch       8
+48 0511 push         (2, "Tutorial - Robbers:<br><br>If you get arrested two times, you'll be sent to jail.")
+49 0717 sstore       0
+50 0713 branch       5
+51 0511 push         (2, "Tutorial - Robbers:<br><br>There are a few ways to escape from jail.<br><br>However, if you don't make it out in time, you'll be converted to the guard team to catch the remaining robbers!")
+52 0717 sstore       0
+53 0713 branch       2
+54 0511 push         (2, 'Tutorial - Robbers:<br><br>And those are the basics!<br>There are perks to being on each side that can be unlocked from the rewards shop, as well as random events, where townsfolk need your help.<br>For now, click to exit!')
+55 0717 sstore       0
+56 0713 branch       30
+57 0030 getvarbit    5540352
+58 051a switch       1
+59 0713 branch       27
+60 0511 push         (2, 'Tutorial - Guards:<br><br>Welcome to the island - yours to defend.<br>Your goal as a guard is to prevent the robbers from getting away with too much loot.')
+61 0717 sstore       0
+62 0713 branch       24
+63 0511 push         (2, 'Tutorial - Guards:<br><br>To help, there are various things you can do. The main ability you have is the ability to accuse.')
+64 0717 sstore       0
+65 0713 branch       21
+66 0511 push         (2, 'Tutorial - Guards:<br><br>If you think someone is a robber, you can click on them to accuse them.<br><br>Try this now.')
+67 0717 sstore       0
+68 0511 push         (0, 1)
+69 0592 istore       2
+70 0713 branch       16
+71 0511 push         (2, 'Tutorial - Guards:<br><br>If you are right, the robber will be identified and you can run in for the arrest<br><br>Try arresting someone now.')
+72 0717 sstore       0
+73 0511 push         (0, 1)
+74 0592 istore       2
+75 0713 branch       11
+76 0511 push         (2, "Tutorial - Guards:<br><br>After a robber has been arrested twice, any further arrests will put them in jail. If they don't get out of jail, they'll join the guards' team!")
+77 0717 sstore       0
+78 0713 branch       8
+79 0511 push         (2, "Tutorial - Guards:<br><br>If all the robbers are caught and converted to guards or the robbers don't get enough loot within 20 minutes, the guard team wins.")
+80 0717 sstore       0
+81 0713 branch       5
+82 0511 push         (2, 'Tutorial - Guards:<br><br>Be careful though! If you falsely accuse three citizens, Internal Affairs will show up and jail you for 30 seconds for bad form!')
+83 0717 sstore       0
+84 0713 branch       2
+85 0511 push         (2, 'Tutorial - Guards:<br><br>And those are the basics!<br>Visit the reward shop for perks that can be unlocked. There are also random events, where townsfolk need your help.<br>For now, click to exit!')
+86 0717 sstore       0
+87 0511 push         (0, 26)
+88 035e iload        1
+89 0158              0
+90 0511 push         (0, 500)
+91 0511 push         (0, 30)
+92 025a sload        0
+93 035e iload        1
+94 087a              0
+95 035e iload        1
+96 0823              0
+97 0326              0
+98 0511 push         (0, 15)
+99 051e multiply     0
+100 01f9 max          0
+101 04d3 min          0
+102 0592 istore       3
+103 035e iload        3
+104 0511 push         (0, 85)
+105 001d add          0
+106 0592 istore       3
+107 035e iload        2
+108 0511 push         (0, 1)
+109 0647 branch_eq    1
+110 0713 branch       4
+111 0511 push         (0, 1)
+112 0511 push         (0, 67895310)
+113 00e4              0
+114 0713 branch       3
+115 0511 push         (0, 0)
+116 0511 push         (0, 67895310)
+117 00e4              0
+118 035e iload        0
+119 087a              0
+120 035e iload        3
+121 0511 push         (0, 0)
+122 0511 push         (0, 0)
+123 035e iload        0
+124 0055              0
+125 025a sload        0
+126 035e iload        1
+127 03c8              0
+128 0495 return       0

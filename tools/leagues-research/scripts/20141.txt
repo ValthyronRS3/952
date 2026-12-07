@@ -1,0 +1,49 @@
+// script 20141 args int=2 str=0
+0000 iload                        0
+0001 gosub                        20140
+0002 istore                       2
+0003 iload                        1
+0004 push                         1
+0005 branch_eq                    1
+0006 branch                       36
+0007 getvarbit                    15742208 ; varbit 61493
+0008 push                         0
+0009 branch_eq                    1
+0010 branch                       32
+0011 getvarbit                    14965760 ; varbit 58460
+0012 push                         1
+0013 branch_eq                    1
+0014 branch                       12
+0015 iload                        0
+0016 push                         0
+0017 op947_454                    1
+0018 branch                       8
+0019 iload                        0
+0020 push                         2
+0021 op947_73d                    1
+0022 branch                       4
+0023 iload                        2
+0024 push                         1
+0025 add                          0
+0026 istore                       2
+0027 getvarbit                    15773952 ; varbit 61617
+0028 push                         1
+0029 branch_eq                    1
+0030 branch                       12
+0031 iload                        0
+0032 push                         0
+0033 op947_454                    1
+0034 branch                       8
+0035 iload                        0
+0036 push                         4
+0037 op947_73d                    1
+0038 branch                       4
+0039 iload                        2
+0040 push                         1
+0041 add                          0
+0042 istore                       2
+0043 iload                        2
+0044 return                       0
+0045 push                         0
+0046 return                       0
+SWITCHES []

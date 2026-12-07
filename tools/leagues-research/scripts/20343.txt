@@ -1,0 +1,22 @@
+// script 20343 args int=2 str=0
+0000 push                         96797478
+0001 op947_308                    0
+0002 push                         0
+0003 branch_eq                    1
+0004 branch                       1
+0005 gosub                        8179
+0006 getvarbit                    6955264 ; varbit 27169
+0007 push                         1
+0008 branch_eq                    1
+0009 branch                       6
+0010 iload                        0
+0011 push                         3
+0012 branch_eq                    1
+0013 branch                       2
+0014 push                         2
+0015 istore                       1
+0016 iload                        0
+0017 iload                        1
+0018 gosub                        8287
+0019 return                       0
+SWITCHES []

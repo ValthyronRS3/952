@@ -1,0 +1,102 @@
+[
+  {
+    "script": 2660,
+    "pc": 498,
+    "target": 43909,
+    "context": [
+      "0713 branch       3",
+      "0511 push         (0, 0)",
+      "0592 istore       3",
+      "0713 branch       2",
+      "0511 push         (0, 1)",
+      "0592 istore       3",
+      "0713 branch       411",
+      "035e iload        0",
+      "0511 push         (0, 43909)",
+      "0647 branch_eq    1",
+      "0713 branch       10",
+      "0895 gosub        14970",
+      "0511 push         (0, 1)",
+      "0647 branch_eq    1",
+      "0713 branch       3",
+      "0511 push         (0, 1)",
+      "0592 istore       3",
+      "0713 branch       2"
+    ]
+  },
+  {
+    "script": 6995,
+    "pc": 627,
+    "target": 43909,
+    "context": [
+      "0592 istore       10",
+      "035e iload        20",
+      "0511 push         (0, 32942)",
+      "0647 branch_eq    7",
+      "035e iload        20",
+      "0511 push         (0, 32943)",
+      "0647 branch_eq    4",
+      "035e iload        20",
+      "0511 push         (0, 43909)",
+      "0647 branch_eq    1",
+      "0713 branch       3",
+      "0511 push         (2, 'Activate')",
+      "0717 sstore       1",
+      "0713 branch       2",
+      "0511 push         (2, 'Cast')",
+      "0717 sstore       1",
+      "0511 push         (0, 1)",
+      "0592 istore       41"
+    ]
+  },
+  {
+    "script": 8426,
+    "pc": 1526,
+    "target": 43909,
+    "context": [
+      "035e iload        19",
+      "0511 push         (0, 14874)",
+      "0647 branch_eq    1",
+      "0713 branch       3",
+      "01ca getvar       811520",
+      "0511 push         (0, 32943)",
+      "0647 branch_eq    11",
+      "035e iload        19",
+      "0511 push         (0, 43909)",
+      "0647 branch_eq    8",
+      "035e iload        19",
+      "0511 push         (0, 14874)",
+      "0647 branch_eq    1",
+      "0713 branch       22",
+      "01ca getvar       811520",
+      "0511 push         (0, 43909)",
+      "0647 branch_eq    1",
+      "0713 branch       18"
+    ]
+  },
+  {
+    "script": 8426,
+    "pc": 1533,
+    "target": 43909,
+    "context": [
+      "035e iload        19",
+      "0511 push         (0, 43909)",
+      "0647 branch_eq    8",
+      "035e iload        19",
+      "0511 push         (0, 14874)",
+      "0647 branch_eq    1",
+      "0713 branch       22",
+      "01ca getvar       811520",
+      "0511 push         (0, 43909)",
+      "0647 branch_eq    1",
+      "0713 branch       18",
+      "0511 push         (2, 'Activate')",
+      "0439              0",
+      "0511 push         (0, 7049)",
+      "0511 push         (0, -2147483645)",
+      "0511 push         (0, -2147483643)",
+      "0511 push         (2, 'ii')",
+      "01c2              0"
+    ]
+  }
+]

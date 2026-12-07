@@ -1,0 +1,1403 @@
+{
+  "description": "Ordinary source-verified dye mixing and exact selected-item recolours. Facility recipes, loyalty/treasure dyes and stateful pouch/amulet transformations excluded.",
+  "sources": [
+    {
+      "url": "https://runescape.wiki/w/Cape_(red)",
+      "sha256": "f64b82c3cd16011780b73cd7f455e4266c0ca48ce636ebe56f16ff881edd4cc0"
+    },
+    {
+      "url": "https://runescape.wiki/w/Cape_(yellow)",
+      "sha256": "267123b1aaad13e98fc9d230b5bcb182bda6d6cec891ef4e0af0b9047b8be437"
+    },
+    {
+      "url": "https://runescape.wiki/w/Cape_(blue)",
+      "sha256": "19a7da353cff6136203686195cb90d599913e87f281bb860f1de9e611c733d51"
+    },
+    {
+      "url": "https://runescape.wiki/w/Cape_(orange)",
+      "sha256": "cc851522f66c9c71976f1c746300106e1a396a4b872a5c3ad6897a9f54bfabfe"
+    },
+    {
+      "url": "https://runescape.wiki/w/Cape_(green)",
+      "sha256": "6c165154afa3cd797afab88ced7ceff828044d2b4da21dfbd0333efe45b5411d"
+    },
+    {
+      "url": "https://runescape.wiki/w/Cape_(purple)",
+      "sha256": "100ae614c4af0a3fc2fe1c49a170c6e21aaa48585f706dac6bcad6a5646c2ce2"
+    },
+    {
+      "url": "https://runescape.wiki/w/Cape_(pink)",
+      "sha256": "e69299284643bfd79d12303ddcfbaa6d02de99d6328f800d983857296aa6ea71"
+    },
+    {
+      "url": "https://runescape.wiki/w/Cape_(black)",
+      "sha256": "b843a0eb3b97d3936ad1f28d4d512e95344f4ce9bc1a8ad69e1bdeb41f79a283"
+    },
+    {
+      "url": "https://runescape.wiki/w/Red_goblin_mail",
+      "sha256": "0c175077e4492888134b9476f41cc89688189eb124f7f1c32b2493c62c8a57cb"
+    },
+    {
+      "url": "https://runescape.wiki/w/Yellow_goblin_mail",
+      "sha256": "64f3cd5229f5594a29e04ca16257f739b615c062c827b0d212007778eee70f4e"
+    },
+    {
+      "url": "https://runescape.wiki/w/Blue_goblin_mail",
+      "sha256": "e4abd76c787a6c03080b9affc3283ca859f36f5b40bf5783ef6b43d108b34650"
+    },
+    {
+      "url": "https://runescape.wiki/w/Orange_goblin_mail",
+      "sha256": "7ee668c3a6a383f5959e38de39ddd7c4835742525a53a37e31d21753758ba8d4"
+    },
+    {
+      "url": "https://runescape.wiki/w/Green_goblin_mail",
+      "sha256": "ec3ef5d02c62be14d65884c19e2e5944f2a3a9ca0dfdb7cc71e6ee0eef435683"
+    },
+    {
+      "url": "https://runescape.wiki/w/Purple_goblin_mail",
+      "sha256": "21f68e4248098870be369eabb824ee39fa0f54b3aeb58ceafb01fb08a08b3032"
+    },
+    {
+      "url": "https://runescape.wiki/w/Pink_goblin_mail",
+      "sha256": "7c2ee1a540632447ac9e39f2c1d3b2ab5cef9ae01c608a2ac5007880ffce20d6"
+    },
+    {
+      "url": "https://runescape.wiki/w/Black_goblin_mail",
+      "sha256": "c9a37c9ec655ed74c883ebf4f74fd463121bec98a5dbeae9ee6fd428260cb0ab"
+    },
+    {
+      "url": "https://runescape.wiki/w/White_goblin_mail",
+      "sha256": "b48f1d2d016ce68a1e805e3fc3a671021541d89c2ff2538074233ee90a2598e6"
+    },
+    {
+      "url": "https://runescape.wiki/w/Orange_dye",
+      "sha256": "597309d77b9f5444ed592d99e1e6c8e70af4ad105f95689dfb064bb529f37dee"
+    },
+    {
+      "url": "https://runescape.wiki/w/Green_dye",
+      "sha256": "1d9802cbfe9301ab4678660251a5a799b4d7e638cd3c3212863c934147a300f3"
+    },
+    {
+      "url": "https://runescape.wiki/w/Purple_dye",
+      "sha256": "203e9d818883bf527bd433b3e825ef3c5f9049b9ab4931650e11d6dbaafd88df"
+    },
+    {
+      "url": "https://runescape.wiki/w/Brown_dye",
+      "sha256": "e4162237acc423b37004633e01e47b3c420f8d92ca8a2f19b19e7dc40a773227"
+    },
+    {
+      "url": "https://runescape.wiki/w/Wizard_hat",
+      "sha256": "402eec64f4f8a39d8ab85d6bf7e26953b6f4374cdb7b0c77298dd6c371c1f4a8"
+    },
+    {
+      "url": "https://runescape.wiki/w/Black_wizard_hat",
+      "sha256": "fa5c1269a9c587dcacf92b0c11822147200b5238abb9ebe46ba697bac393c1a5"
+    },
+    {
+      "url": "https://runescape.wiki/w/Wizard_robe_top",
+      "sha256": "351d5fed27f8d3bce40bf2300368f4919343190e7d59b852556277e776564fc5"
+    },
+    {
+      "url": "https://runescape.wiki/w/Black_wizard_robe_top",
+      "sha256": "4a25ff45b2786991a9e7b10cc3c225f52d090c952463c5e7b3b2f0565c65983f"
+    }
+  ],
+  "excluded": [
+    {
+      "product": "White goblin mail",
+      "reason": "Requires facility or tool",
+      "facility": "Aggie",
+      "tool": null
+    },
+    {
+      "product": "Wizard hat",
+      "reason": "Requires facility or tool",
+      "facility": null,
+      "tool": "Needle"
+    },
+    {
+      "product": "Black wizard hat",
+      "reason": "Requires facility or tool",
+      "facility": null,
+      "tool": "Needle"
+    },
+    {
+      "product": "Wizard robe top",
+      "reason": "Requires facility or tool",
+      "facility": null,
+      "tool": "Needle"
+    },
+    {
+      "product": "Black wizard robe top",
+      "reason": "Requires facility or tool",
+      "facility": null,
+      "tool": "Needle"
+    }
+  ],
+  "rows": [
+    {
+      "input": [
+        1019,
+        1763
+      ],
+      "output": [
+        1007
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(red)",
+      "names": [
+        "Cape (black)",
+        "Red dye",
+        "Cape (red)"
+      ]
+    },
+    {
+      "input": [
+        1021,
+        1763
+      ],
+      "output": [
+        1007
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(red)",
+      "names": [
+        "Cape (blue)",
+        "Red dye",
+        "Cape (red)"
+      ]
+    },
+    {
+      "input": [
+        1027,
+        1763
+      ],
+      "output": [
+        1007
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(red)",
+      "names": [
+        "Cape (green)",
+        "Red dye",
+        "Cape (red)"
+      ]
+    },
+    {
+      "input": [
+        1031,
+        1763
+      ],
+      "output": [
+        1007
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(red)",
+      "names": [
+        "Cape (orange)",
+        "Red dye",
+        "Cape (red)"
+      ]
+    },
+    {
+      "input": [
+        6959,
+        1763
+      ],
+      "output": [
+        1007
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(red)",
+      "names": [
+        "Cape (pink)",
+        "Red dye",
+        "Cape (red)"
+      ]
+    },
+    {
+      "input": [
+        1029,
+        1763
+      ],
+      "output": [
+        1007
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(red)",
+      "names": [
+        "Cape (purple)",
+        "Red dye",
+        "Cape (red)"
+      ]
+    },
+    {
+      "input": [
+        1023,
+        1763
+      ],
+      "output": [
+        1007
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(red)",
+      "names": [
+        "Cape (yellow)",
+        "Red dye",
+        "Cape (red)"
+      ]
+    },
+    {
+      "input": [
+        1019,
+        1765
+      ],
+      "output": [
+        1023
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(yellow)",
+      "names": [
+        "Cape (black)",
+        "Yellow dye",
+        "Cape (yellow)"
+      ]
+    },
+    {
+      "input": [
+        1021,
+        1765
+      ],
+      "output": [
+        1023
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(yellow)",
+      "names": [
+        "Cape (blue)",
+        "Yellow dye",
+        "Cape (yellow)"
+      ]
+    },
+    {
+      "input": [
+        1027,
+        1765
+      ],
+      "output": [
+        1023
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(yellow)",
+      "names": [
+        "Cape (green)",
+        "Yellow dye",
+        "Cape (yellow)"
+      ]
+    },
+    {
+      "input": [
+        1031,
+        1765
+      ],
+      "output": [
+        1023
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(yellow)",
+      "names": [
+        "Cape (orange)",
+        "Yellow dye",
+        "Cape (yellow)"
+      ]
+    },
+    {
+      "input": [
+        6959,
+        1765
+      ],
+      "output": [
+        1023
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(yellow)",
+      "names": [
+        "Cape (pink)",
+        "Yellow dye",
+        "Cape (yellow)"
+      ]
+    },
+    {
+      "input": [
+        1029,
+        1765
+      ],
+      "output": [
+        1023
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(yellow)",
+      "names": [
+        "Cape (purple)",
+        "Yellow dye",
+        "Cape (yellow)"
+      ]
+    },
+    {
+      "input": [
+        1007,
+        1765
+      ],
+      "output": [
+        1023
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(yellow)",
+      "names": [
+        "Cape (red)",
+        "Yellow dye",
+        "Cape (yellow)"
+      ]
+    },
+    {
+      "input": [
+        1019,
+        1767
+      ],
+      "output": [
+        1021
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(blue)",
+      "names": [
+        "Cape (black)",
+        "Blue dye",
+        "Cape (blue)"
+      ]
+    },
+    {
+      "input": [
+        1027,
+        1767
+      ],
+      "output": [
+        1021
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(blue)",
+      "names": [
+        "Cape (green)",
+        "Blue dye",
+        "Cape (blue)"
+      ]
+    },
+    {
+      "input": [
+        1031,
+        1767
+      ],
+      "output": [
+        1021
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(blue)",
+      "names": [
+        "Cape (orange)",
+        "Blue dye",
+        "Cape (blue)"
+      ]
+    },
+    {
+      "input": [
+        6959,
+        1767
+      ],
+      "output": [
+        1021
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(blue)",
+      "names": [
+        "Cape (pink)",
+        "Blue dye",
+        "Cape (blue)"
+      ]
+    },
+    {
+      "input": [
+        1029,
+        1767
+      ],
+      "output": [
+        1021
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(blue)",
+      "names": [
+        "Cape (purple)",
+        "Blue dye",
+        "Cape (blue)"
+      ]
+    },
+    {
+      "input": [
+        1007,
+        1767
+      ],
+      "output": [
+        1021
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(blue)",
+      "names": [
+        "Cape (red)",
+        "Blue dye",
+        "Cape (blue)"
+      ]
+    },
+    {
+      "input": [
+        1023,
+        1767
+      ],
+      "output": [
+        1021
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(blue)",
+      "names": [
+        "Cape (yellow)",
+        "Blue dye",
+        "Cape (blue)"
+      ]
+    },
+    {
+      "input": [
+        1019,
+        1769
+      ],
+      "output": [
+        1031
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(orange)",
+      "names": [
+        "Cape (black)",
+        "Orange dye",
+        "Cape (orange)"
+      ]
+    },
+    {
+      "input": [
+        1021,
+        1769
+      ],
+      "output": [
+        1031
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(orange)",
+      "names": [
+        "Cape (blue)",
+        "Orange dye",
+        "Cape (orange)"
+      ]
+    },
+    {
+      "input": [
+        1027,
+        1769
+      ],
+      "output": [
+        1031
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(orange)",
+      "names": [
+        "Cape (green)",
+        "Orange dye",
+        "Cape (orange)"
+      ]
+    },
+    {
+      "input": [
+        6959,
+        1769
+      ],
+      "output": [
+        1031
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(orange)",
+      "names": [
+        "Cape (pink)",
+        "Orange dye",
+        "Cape (orange)"
+      ]
+    },
+    {
+      "input": [
+        1029,
+        1769
+      ],
+      "output": [
+        1031
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(orange)",
+      "names": [
+        "Cape (purple)",
+        "Orange dye",
+        "Cape (orange)"
+      ]
+    },
+    {
+      "input": [
+        1007,
+        1769
+      ],
+      "output": [
+        1031
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(orange)",
+      "names": [
+        "Cape (red)",
+        "Orange dye",
+        "Cape (orange)"
+      ]
+    },
+    {
+      "input": [
+        1023,
+        1769
+      ],
+      "output": [
+        1031
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(orange)",
+      "names": [
+        "Cape (yellow)",
+        "Orange dye",
+        "Cape (orange)"
+      ]
+    },
+    {
+      "input": [
+        1019,
+        1771
+      ],
+      "output": [
+        1027
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(green)",
+      "names": [
+        "Cape (black)",
+        "Green dye",
+        "Cape (green)"
+      ]
+    },
+    {
+      "input": [
+        1021,
+        1771
+      ],
+      "output": [
+        1027
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(green)",
+      "names": [
+        "Cape (blue)",
+        "Green dye",
+        "Cape (green)"
+      ]
+    },
+    {
+      "input": [
+        1031,
+        1771
+      ],
+      "output": [
+        1027
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(green)",
+      "names": [
+        "Cape (orange)",
+        "Green dye",
+        "Cape (green)"
+      ]
+    },
+    {
+      "input": [
+        6959,
+        1771
+      ],
+      "output": [
+        1027
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(green)",
+      "names": [
+        "Cape (pink)",
+        "Green dye",
+        "Cape (green)"
+      ]
+    },
+    {
+      "input": [
+        1029,
+        1771
+      ],
+      "output": [
+        1027
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(green)",
+      "names": [
+        "Cape (purple)",
+        "Green dye",
+        "Cape (green)"
+      ]
+    },
+    {
+      "input": [
+        1007,
+        1771
+      ],
+      "output": [
+        1027
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(green)",
+      "names": [
+        "Cape (red)",
+        "Green dye",
+        "Cape (green)"
+      ]
+    },
+    {
+      "input": [
+        1023,
+        1771
+      ],
+      "output": [
+        1027
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(green)",
+      "names": [
+        "Cape (yellow)",
+        "Green dye",
+        "Cape (green)"
+      ]
+    },
+    {
+      "input": [
+        1019,
+        1773
+      ],
+      "output": [
+        1029
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(purple)",
+      "names": [
+        "Cape (black)",
+        "Purple dye",
+        "Cape (purple)"
+      ]
+    },
+    {
+      "input": [
+        1021,
+        1773
+      ],
+      "output": [
+        1029
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(purple)",
+      "names": [
+        "Cape (blue)",
+        "Purple dye",
+        "Cape (purple)"
+      ]
+    },
+    {
+      "input": [
+        1027,
+        1773
+      ],
+      "output": [
+        1029
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(purple)",
+      "names": [
+        "Cape (green)",
+        "Purple dye",
+        "Cape (purple)"
+      ]
+    },
+    {
+      "input": [
+        1031,
+        1773
+      ],
+      "output": [
+        1029
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(purple)",
+      "names": [
+        "Cape (orange)",
+        "Purple dye",
+        "Cape (purple)"
+      ]
+    },
+    {
+      "input": [
+        6959,
+        1773
+      ],
+      "output": [
+        1029
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(purple)",
+      "names": [
+        "Cape (pink)",
+        "Purple dye",
+        "Cape (purple)"
+      ]
+    },
+    {
+      "input": [
+        1007,
+        1773
+      ],
+      "output": [
+        1029
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(purple)",
+      "names": [
+        "Cape (red)",
+        "Purple dye",
+        "Cape (purple)"
+      ]
+    },
+    {
+      "input": [
+        1023,
+        1773
+      ],
+      "output": [
+        1029
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(purple)",
+      "names": [
+        "Cape (yellow)",
+        "Purple dye",
+        "Cape (purple)"
+      ]
+    },
+    {
+      "input": [
+        1019,
+        6955
+      ],
+      "output": [
+        6959
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(pink)",
+      "names": [
+        "Cape (black)",
+        "Pink dye",
+        "Cape (pink)"
+      ]
+    },
+    {
+      "input": [
+        1021,
+        6955
+      ],
+      "output": [
+        6959
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(pink)",
+      "names": [
+        "Cape (blue)",
+        "Pink dye",
+        "Cape (pink)"
+      ]
+    },
+    {
+      "input": [
+        1027,
+        6955
+      ],
+      "output": [
+        6959
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(pink)",
+      "names": [
+        "Cape (green)",
+        "Pink dye",
+        "Cape (pink)"
+      ]
+    },
+    {
+      "input": [
+        1031,
+        6955
+      ],
+      "output": [
+        6959
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(pink)",
+      "names": [
+        "Cape (orange)",
+        "Pink dye",
+        "Cape (pink)"
+      ]
+    },
+    {
+      "input": [
+        1029,
+        6955
+      ],
+      "output": [
+        6959
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(pink)",
+      "names": [
+        "Cape (purple)",
+        "Pink dye",
+        "Cape (pink)"
+      ]
+    },
+    {
+      "input": [
+        1007,
+        6955
+      ],
+      "output": [
+        6959
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(pink)",
+      "names": [
+        "Cape (red)",
+        "Pink dye",
+        "Cape (pink)"
+      ]
+    },
+    {
+      "input": [
+        1023,
+        6955
+      ],
+      "output": [
+        6959
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(pink)",
+      "names": [
+        "Cape (yellow)",
+        "Pink dye",
+        "Cape (pink)"
+      ]
+    },
+    {
+      "input": [
+        1021,
+        4622
+      ],
+      "output": [
+        1019,
+        229
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(black)",
+      "names": [
+        "Cape (blue)",
+        "Black mushroom ink",
+        "Cape (black)",
+        "Vial"
+      ]
+    },
+    {
+      "input": [
+        1027,
+        4622
+      ],
+      "output": [
+        1019,
+        229
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(black)",
+      "names": [
+        "Cape (green)",
+        "Black mushroom ink",
+        "Cape (black)",
+        "Vial"
+      ]
+    },
+    {
+      "input": [
+        1031,
+        4622
+      ],
+      "output": [
+        1019,
+        229
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(black)",
+      "names": [
+        "Cape (orange)",
+        "Black mushroom ink",
+        "Cape (black)",
+        "Vial"
+      ]
+    },
+    {
+      "input": [
+        6959,
+        4622
+      ],
+      "output": [
+        1019,
+        229
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(black)",
+      "names": [
+        "Cape (pink)",
+        "Black mushroom ink",
+        "Cape (black)",
+        "Vial"
+      ]
+    },
+    {
+      "input": [
+        1029,
+        4622
+      ],
+      "output": [
+        1019,
+        229
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(black)",
+      "names": [
+        "Cape (purple)",
+        "Black mushroom ink",
+        "Cape (black)",
+        "Vial"
+      ]
+    },
+    {
+      "input": [
+        1007,
+        4622
+      ],
+      "output": [
+        1019,
+        229
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(black)",
+      "names": [
+        "Cape (red)",
+        "Black mushroom ink",
+        "Cape (black)",
+        "Vial"
+      ]
+    },
+    {
+      "input": [
+        1023,
+        4622
+      ],
+      "output": [
+        1019,
+        229
+      ],
+      "xp": 2.5,
+      "source": "https://runescape.wiki/w/Cape_(black)",
+      "names": [
+        "Cape (yellow)",
+        "Black mushroom ink",
+        "Cape (black)",
+        "Vial"
+      ]
+    },
+    {
+      "input": [
+        288,
+        1763
+      ],
+      "output": [
+        9054
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Red_goblin_mail",
+      "names": [
+        "Goblin mail",
+        "Red dye",
+        "Red goblin mail"
+      ]
+    },
+    {
+      "input": [
+        288,
+        1765
+      ],
+      "output": [
+        9056
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Yellow_goblin_mail",
+      "names": [
+        "Goblin mail",
+        "Yellow dye",
+        "Yellow goblin mail"
+      ]
+    },
+    {
+      "input": [
+        288,
+        1767
+      ],
+      "output": [
+        287
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Blue_goblin_mail",
+      "names": [
+        "Goblin mail",
+        "Blue dye",
+        "Blue goblin mail"
+      ]
+    },
+    {
+      "input": [
+        288,
+        1769
+      ],
+      "output": [
+        286
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Orange_goblin_mail",
+      "names": [
+        "Goblin mail",
+        "Orange dye",
+        "Orange goblin mail"
+      ]
+    },
+    {
+      "input": [
+        288,
+        1771
+      ],
+      "output": [
+        9057
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Green_goblin_mail",
+      "names": [
+        "Goblin mail",
+        "Green dye",
+        "Green goblin mail"
+      ]
+    },
+    {
+      "input": [
+        288,
+        1773
+      ],
+      "output": [
+        9058
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Purple_goblin_mail",
+      "names": [
+        "Goblin mail",
+        "Purple dye",
+        "Purple goblin mail"
+      ]
+    },
+    {
+      "input": [
+        288,
+        6955
+      ],
+      "output": [
+        9059
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Pink_goblin_mail",
+      "names": [
+        "Goblin mail",
+        "Pink dye",
+        "Pink goblin mail"
+      ]
+    },
+    {
+      "input": [
+        288,
+        4622
+      ],
+      "output": [
+        9055
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Black_goblin_mail",
+      "names": [
+        "Goblin mail",
+        "Black mushroom ink",
+        "Black goblin mail"
+      ]
+    },
+    {
+      "input": [
+        1763,
+        1765
+      ],
+      "output": [
+        1769
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Orange_dye",
+      "names": [
+        "Red dye",
+        "Yellow dye",
+        "Orange dye"
+      ]
+    },
+    {
+      "input": [
+        1767,
+        1765
+      ],
+      "output": [
+        1771
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Green_dye",
+      "names": [
+        "Blue dye",
+        "Yellow dye",
+        "Green dye"
+      ]
+    },
+    {
+      "input": [
+        1767,
+        1763
+      ],
+      "output": [
+        1773
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Purple_dye",
+      "names": [
+        "Blue dye",
+        "Red dye",
+        "Purple dye"
+      ]
+    },
+    {
+      "input": [
+        1769,
+        1767
+      ],
+      "output": [
+        57170
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Brown_dye",
+      "names": [
+        "Orange dye",
+        "Blue dye",
+        "Brown dye"
+      ]
+    },
+    {
+      "input": [
+        1763,
+        1771
+      ],
+      "output": [
+        57170
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Brown_dye",
+      "names": [
+        "Red dye",
+        "Green dye",
+        "Brown dye"
+      ]
+    },
+    {
+      "input": [
+        1765,
+        1773
+      ],
+      "output": [
+        57170
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Brown_dye",
+      "names": [
+        "Yellow dye",
+        "Purple dye",
+        "Brown dye"
+      ]
+    },
+    {
+      "input": [
+        1017,
+        1767
+      ],
+      "output": [
+        579
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Wizard_hat",
+      "names": [
+        "Black wizard hat",
+        "Blue dye",
+        "Wizard hat"
+      ]
+    },
+    {
+      "input": [
+        579,
+        4622
+      ],
+      "output": [
+        1017
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Black_wizard_hat",
+      "names": [
+        "Wizard hat",
+        "Black mushroom ink",
+        "Black wizard hat"
+      ]
+    },
+    {
+      "input": [
+        581,
+        1767
+      ],
+      "output": [
+        577
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Wizard_robe_top",
+      "names": [
+        "Black wizard robe top",
+        "Blue dye",
+        "Wizard robe top"
+      ]
+    },
+    {
+      "input": [
+        577,
+        4622
+      ],
+      "output": [
+        581
+      ],
+      "xp": 0.0,
+      "source": "https://runescape.wiki/w/Black_wizard_robe_top",
+      "names": [
+        "Wizard robe top",
+        "Black mushroom ink",
+        "Black wizard robe top"
+      ]
+    }
+  ],
+  "pins": {
+    "229": "502194e6cfc52968e291f927cfd5c5ee7849b83ca1e75d79fdf0c0708db367c8",
+    "286": "d8b885ccdbb4cf88adf17c0489c00690f3e8720ed0108bc09d37039a3024d221",
+    "287": "b11460cfd607b157db2c2403b150878b5cd0a60e153f3d5e2382403911bbffa3",
+    "288": "8caa1047cd114fc426dcb479c33390b5ee0a58836d857715ba5c8c9f36146b4b",
+    "577": "e020bfa6ad1273ce49f61773b90af68a51c776c556c778aab4bfbc2c6104344a",
+    "579": "f498e9c07044bfec5487488356c7c32e0b6f9d4c3a26293c84032348659b497c",
+    "581": "acfd1469063f563b9dc28491f6fb1fbe2112f6dbcf61560340f1360aef20656a",
+    "1007": "23b190f55de34271932a3215dbd83ee2e0d4f382e399b298718779b305476932",
+    "1017": "cc0de1415363d189b4566ad597a439e632cf10fa54ff7354aab8ab90c644ebe2",
+    "1019": "c1c4cac904b7b6611ccae722ea6b307d1922bd331a252fe82660271936d62a67",
+    "1021": "8a7742053c41ad75ffe85038f7e5cc14329808b204b1155cc32a68459c2c1f20",
+    "1023": "be4176b7849a3386c441510d1acfaea1f9b43544f92658626e5bf165317ae3c8",
+    "1027": "958e777674c21d2ab5717a76ed7173169a38bdd7ac8e979eea5301884bde4956",
+    "1029": "3c7e1c9af5ddf67911f50becea7a536afb426ff83e73a7b59b9e6ebd09b5f4c4",
+    "1031": "440870fd2a666370f5357cadf349a1bc09f9f58eb686342d03aa873b6e38920b",
+    "1763": "6905217b7ddb4171f30144b722e0629e2ff813e2f74ebeaa52360e18b09cf974",
+    "1765": "da50ebb75913fbbe1dbd6d246ee4b5b17ce2db83ef40fa0111ad9318e3ea5617",
+    "1767": "e5ad7f7d25e00d652af2d6c06489d81263a4dd28b23cf88b958d3f9bf092350c",
+    "1769": "3ea359c9a5813733f8f371c45a7eaaa5ca993df9101663eb85dc4988e8a17e23",
+    "1771": "b46db25f1008532716ce502a87499ba0add760945aad036a677f22bce24dc98a",
+    "1773": "3d3a16ff2bc4c59e0db1803d1cd0df339ec69211910f27f7d1429f21ad430138",
+    "4622": "6b63dad12f387badebc3f9213ce617b9e8f7fe2b5b218b00c568e3658925e334",
+    "6955": "93a5a082c73ac1ea920ecaf65eb64281ee030dde89a6a503b5023dfe1ef9411c",
+    "6959": "f20e4f8abfb9104b0da4b5fd2b5d580c76a45d027d4dc96fa5dcc2fb3340c052",
+    "9054": "5f91595acf99bdfd7a305b8c7bbaacf3f5c00e32c824ba85bab30510e32acf9c",
+    "9055": "3690f76ac00a0c3e1489c7e07d41f09db22e3df6cbb3d826b668f8f019029062",
+    "9056": "dc456e06e9f55b58f4596f20e85bd03f31d572ee3709b7048a568138ae0637e9",
+    "9057": "790242a790f143201dc2e114a152153daf62b673f3317db017161f8abd36435a",
+    "9058": "90bdb57db7f8146f3d0ff153e2fa5e47f4eda114fc798c89349ddc412d9b164e",
+    "9059": "d3a212a5fc024d69a4410d45354702e5462c60ac39d58ccfc779a8cce380adad",
+    "57170": "ea15799947a5c2e8327792206b836bc2126fc971842d38256dc566324f73c461"
+  },
+  "identities": {
+    "229": "Vial",
+    "286": "Orange goblin mail",
+    "287": "Blue goblin mail",
+    "288": "Goblin mail",
+    "577": "Wizard robe top",
+    "579": "Wizard hat",
+    "581": "Black wizard robe top",
+    "1007": "Cape",
+    "1017": "Black wizard hat",
+    "1019": "Cape",
+    "1021": "Cape",
+    "1023": "Cape",
+    "1027": "Cape",
+    "1029": "Cape",
+    "1031": "Cape",
+    "1763": "Red dye",
+    "1765": "Yellow dye",
+    "1767": "Blue dye",
+    "1769": "Orange dye",
+    "1771": "Green dye",
+    "1773": "Purple dye",
+    "4622": "Black mushroom ink",
+    "6955": "Pink dye",
+    "6959": "Cape",
+    "9054": "Red goblin mail",
+    "9055": "Black goblin mail",
+    "9056": "Yellow goblin mail",
+    "9057": "Green goblin mail",
+    "9058": "Purple goblin mail",
+    "9059": "Pink goblin mail",
+    "57170": "Brown dye"
+  }
+}

@@ -1,0 +1,141 @@
+{{Infobox Item
+|name = Noxious essence
+|image = [[File:Noxious essence.png]]
+|release = [[9 December]] [[2024]]
+|update = 110 Woodcutting and Fletching Launching Today! - This Week In RuneScape
+|members = Yes
+|quest = No
+|restriction = surface
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|disassembly = No
+|noteable = Yes
+|value = 5000
+|alchable = No
+|destroy = Drop
+|options = Craft, Use, Drop, Examine
+|kept = reclaimable
+|exchange = gemw
+|examine = Essence extracted from noxious weapons.
+|weight = 0.453
+|leagueRegion = Morytania
+|id = 58219
+<!-- GE price is wildly inaccurate; until that changes, calculate a value that is at least within the realm of being useful -->
+|calcvalue = {#expr:{GEPMin¦Noxious scythe¦Noxious longbow¦Noxious staff} / 2 round 0}
+}}
+[[File:Noxious essence detail.png|left|x100px]]
+'''Noxious essence''' is an [[Items|item]] used in the creation of a [[masterwork bow]]. It is made by breaking down any undyed and intact [[Noxious weaponry|noxious weapons]] on a [[dragonkin anvil]] at the [[dragon forge]], a process which requires level 99 [[Smithing]]; new, partially degraded, and augmented can all be used. In total, two units of essence are required to make one masterwork bow.
+
+A partially degraded weapon below 50% will give a single noxious essence. Repairing the weapons before breaking them down at the anvil avoids a loss of 50% of the potential essence. Breaking down an augmented weapon destroys it without returning any Invention [[experience]], [[gizmo]]s, or the [[augmentor]]. Regardless of the weapon type, a fully repaired version will give two units of essence.  
+
+==Cost analysis==
+The table listed below shows the amount of essence that is obtained from noxious weapons, and the best value way obtain 2 essence.
+{{essence|noxious}}
+
+==Creation==
+{{Switch infobox
+|text1 = Scythe
+|item1 = {{Infobox Recipe
+|method = Scythe
+|members = Yes
+|ticks = 0
+|facility = Dragonkin anvil
+|skill1 = Smithing
+|skill1lvl = 99
+|skill1boostable = Yes
+|skill1exp = 0
+|mat1 = Noxious scythe
+|output1 = Noxious essence
+|output1qty = 2
+}}
+|text2 = Longbow
+|item2 = {{Infobox Recipe
+|method = Longbow
+|members = Yes
+|ticks = 0
+|facility = Dragonkin anvil
+|skill1 = Smithing
+|skill1lvl = 99
+|skill1boostable = Yes
+|skill1exp = 0
+|mat1 = Noxious longbow
+|output1 = Noxious essence
+|output1qty = 2
+}}
+|text3 = Staff
+|item3 = {{Infobox Recipe
+|method = Staff
+|members = Yes
+|ticks = 0
+|facility = Dragonkin anvil
+|skill1 = Smithing
+|skill1lvl = 99
+|skill1boostable = Yes
+|skill1exp = 0
+|mat1 = Noxious staff
+|output1 = Noxious essence
+|output1qty = 2
+}}
+|text4 = Augmented scythe
+|item4 = {{Infobox Recipe
+|method = Augmented scythe
+|members = Yes
+|ticks = 0
+|facility = Dragonkin anvil
+|skill1 = Smithing
+|skill1lvl = 99
+|skill1boostable = Yes
+|skill1exp = 0
+|mat1 = Augmented noxious scythe
+|mat1cost = calcvalue
+|output1 = Noxious essence
+|output1qty = 2
+}}
+|text5 = Augmented longbow
+|item5 = {{Infobox Recipe
+|method = Augmented longbow
+|members = Yes
+|ticks = 0
+|facility = Dragonkin anvil
+|skill1 = Smithing
+|skill1lvl = 99
+|skill1boostable = Yes
+|skill1exp = 0
+|mat1 = Augmented noxious longbow
+|mat1cost = calcvalue
+|output1 = Noxious essence
+|output1qty = 2
+}}
+|text6 = Augmented staff
+|item6 = {{Infobox Recipe
+|method = Augmented staff
+|members = Yes
+|ticks = 0
+|facility = Dragonkin anvil
+|skill1 = Smithing
+|skill1lvl = 99
+|skill1boostable = Yes
+|skill1exp = 0
+|mat1 = Augmented noxious staff
+|mat1cost = calcvalue
+|output1 = Noxious essence
+|output1qty = 2
+}}
+}}
+
+==Products==
+{{Uses material list}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=110 Woodcutting and Fletching Launching Today! - This Week In RuneScape|date=9 December 2024}}
+** Added to game.
+}}
+
+{{Equipment essence}}
+{{Masterwork ranged equipment}}
+[[pt:Essência nociva]]

@@ -1,0 +1,47 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 1 of 30 rows are blocked.
+#
+# 30 source rows -> 30 placed rows over 30 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS2 keldagrim-barbarian: Dororan 2863 at 3083,3417 removed (wiki version 2, "Listening",
+# a Gunnar's Ground in-quest state; the unstarted world has only the sitting Dororan 1175) - 29 rows.
+3253	3075	3445	0	5	Barbarian	barbarian
+3255	3076	3414	0	5	Barbarian	barbarian
+3262	3077	3422	0	5	Barbarian	barbarian
+3252	3078	3419	0	5	Barbarian	barbarian
+3249	3078	3436	0	5	Barbarian	barbarian
+3260	3078	3440	0	5	Barbarian	barbarian
+3259	3078	3442	0	5	Barbarian	barbarian
+3247	3079	3409	0	5	Barbarian	barbarian
+3248	3079	3437	0	5	Barbarian	barbarian
+3246	3079	3444	0	5	Barbarian	barbarian
+3251	3080	3423	0	5	Barbarian	barbarian
+3250	3083	3429	0	5	Barbarian	barbarian
+3261	3084	3426	0	5	Barbarian	barbarian
+3256	3085	3409	0	5	Barbarian	barbarian
+3263	3086	3419	0	5	Barbarian	barbarian
+3258	3086	3440	0	5	Barbarian	barbarian
+3257	3096	3432	0	5	Barbarian	barbarian
+2877	3078	3444	0	0	Chieftain Gunthor	barbarian
+1175	3098	3422	0	0	Dororan	barbarian
+4376	3083	3423	0	0	Litara	barbarian
+2865	3081	3415	0	0	Gudrun	barbarian
+3090	3081	3444	0	5	Haakon the Champion	barbarian
+3254	3096	3428	2	0	Hunding	barbarian
+2873	3079	3414	0	0	Kjell	barbarian
+538	3076	3429	0	0	Peksa	barbarian
+3329	3113	3413	0	0	Sigurd	barbarian
+1793	3084	3408	0	0	Tassie Slipcast	barbarian
+89	3090	3450	0	5	Unicorn	barbarian
+13462	3084	3421	0	0	Wolf hunter	barbarian

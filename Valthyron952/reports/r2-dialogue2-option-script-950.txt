@@ -1,0 +1,49 @@
+===== script 5589 (192 bytes) sha256=80a1d5c25dcb40dd79145e063c23ad5050caa69863af7fb36f056b344100436f
+035e iload        0
+025a sload        1
+025a sload        2
+025a sload        3
+025a sload        4
+025a sload        5
+0511 push         (0, 77856776)
+0511 push         (0, 77856781)
+0511 push         (0, 77856786)
+0511 push         (0, 77856791)
+0511 push         (0, 77856796)
+0511 push         (0, 77856774)
+0511 push         (0, 77856801)
+0511 push         (0, 77856803)
+0511 push         (0, 77856805)
+0511 push         (0, 77856807)
+0511 push         (0, 21303)
+0511 push         (0, 3505)
+0540              0
+0895 gosub        3882
+0511 push         (0, 77856769)
+0511 push         (0, 77856771)
+0511 push         (0, 77856770)
+025a sload        0
+0511 push         (0, 23001)
+0895 gosub        9554
+0495 return       0
+interface 1188 components=41
+  1188:8 type=0 font=-1 base=100x18 pos=0,0 parent=77856768 hidden=false text=''
+  1188:13 type=0 font=-1 base=100x18 pos=0,0 parent=77856768 hidden=false text=''
+  1188:28 type=0 font=-1 base=100x18 pos=0,0 parent=77856768 hidden=false text=''
+  1188:33 type=4 font=26 base=0x0 pos=0,0 parent=77856785 hidden=false text=''
+  1188:40 type=4 font=26 base=25x0 pos=0,0 parent=77856800 hidden=false text='5.'
+script 5589 bytes=192
+script 3882 bytes=2019
+script 9554 bytes=2576
+
+Reading (component hashes are (interface << 16) | component; 1188 << 16 = 77856768):
+  77856776=1188:8, 77856781=1188:13, 77856786=1188:18, 77856791=1188:23, 77856796=1188:28
+  -> the five clickable option layers (base 100x18, parent 1188:0), which is exactly the set
+     Native950Dialogues.acceptsResponse bounds with componentId = 8 + 5*index.
+  77856774=1188:6, 77856801=1188:33, 77856803=1188:35, 77856805=1188:37, 77856807=1188:39
+  -> the five label text components (type 4, font 26), numbered "1." to "5." by their siblings
+     1188:7/34/36/38/40.
+  Script 5589 loads exactly one int (iload 0 = the option count) and six strings (sload 0 = the
+  page title, consumed by the second gosub with 23001; sload 1..5 = the five labels). There is no
+  sixth option row in interface 1188 and no sixth sload in 5589, so five options per page is the
+  CLIENT's limit; Native950Transcripts.MAX_OPTIONS = 5 is that limit and cannot be raised.

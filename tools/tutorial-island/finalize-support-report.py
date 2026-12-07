@@ -1,0 +1,3 @@
+from pathlib import Path
+import json
+r=Path(r'C:\Users\developer\Desktop\950RevTest');p=r/'tools/tutorial-island/admission-stage/published-manifest.json';j=json.loads(p.read_text());j['files']=list({e['file']:e for e in j['files']}.values());p.write_text(json.dumps(j,indent=2));p=r/'tools/tutorial-island/support-audit.md';t=p.read_text(encoding='utf-8-sig').replace('Current giant-rat page is archived','[Current giant-rat page](https://runescape.wiki/w/Giant_rat_(Tutorial_Island)), revision37146604, fetched2026-09-30T23:36:56Z, is archived').replace('Current RS3 Wiki transcript revision36711384','[Current RS3 Wiki transcript](https://runescape.wiki/w/Transcript:Tutorial_Island), revision36711384,');p.write_text(t,encoding='utf-8')

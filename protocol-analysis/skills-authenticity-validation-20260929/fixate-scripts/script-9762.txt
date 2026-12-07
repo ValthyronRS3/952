@@ -1,0 +1,66 @@
+SCRIPT 9762 SWITCHES [{1: 1, 2: 36, 3: 39, 4: 48}, {9: 15, 10: 24}, {8: 1}]
+0 0511 push         (2, 'Not available')
+1 0717 sstore       0
+2 035e iload        1
+3 051a switch       0
+4 0713 branch       49
+5 035e iload        0
+6 051a switch       1
+7 035e iload        0
+8 0511 push         (0, 1)
+9 001d add          0
+10 0511 push         (0, 10)
+11 02b5              0
+12 0511 push         (2, ': ')
+13 0267              2
+14 0511 push         (0, 0)
+15 0511 push         (0, 36)
+16 0511 push         (0, 2535)
+17 035e iload        0
+18 067c              0
+19 0129              0
+20 0717 sstore       0
+21 0713 branch       17
+22 0511 push         (2, '0: ')
+23 0511 push         (0, 0)
+24 0511 push         (0, 36)
+25 0511 push         (0, 2535)
+26 035e iload        0
+27 067c              0
+28 0129              0
+29 0717 sstore       0
+30 0713 branch       8
+31 0511 push         (2, 'M: ')
+32 0511 push         (0, 0)
+33 0511 push         (0, 36)
+34 0511 push         (0, 2535)
+35 035e iload        0
+36 067c              0
+37 0129              0
+38 0717 sstore       0
+39 0713 branch       14
+40 0511 push         (2, 'There is no spirit tree planted here.')
+41 0717 sstore       0
+42 0713 branch       11
+43 035e iload        0
+44 051a switch       2
+45 0713 branch       3
+46 0511 push         (2, "You have not unlocked this destination.<br>You need to make partial progress through 'The Path of Glouphrie' quest")
+47 0717 sstore       0
+48 0713 branch       2
+49 0511 push         (2, 'You have not unlocked this destination.')
+50 0717 sstore       0
+51 0713 branch       2
+52 0511 push         (2, 'You are currently at this tree.')
+53 0717 sstore       0
+54 0511 push         (0, 0)
+55 0511 push         (0, 9)
+56 0511 push         (0, 8839)
+57 035e iload        0
+58 067c              0
+59 0592 istore       2
+60 025a sload        0
+61 035e iload        2
+62 0511 push         (0, -1)
+63 0895 gosub        8800
+64 0495 return       0

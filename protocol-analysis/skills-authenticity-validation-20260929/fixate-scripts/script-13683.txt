@@ -1,0 +1,26 @@
+SCRIPT 13683 SWITCHES []
+0 0511 push         (2, 'null')
+1 0717 sstore       0
+2 0511 push         (2, '<col=f5b241>Currently have:</col> <col=ffffff>')
+3 0511 push         (0, 93)
+4 035e iload        0
+5 0895 gosub        2515
+6 0511 push         (0, 1)
+7 06a4              0
+8 0511 push         (2, '</col>')
+9 0267              3
+10 0717 sstore       0
+11 035e iload        1
+12 0511 push         (0, 1)
+13 0647 branch_eq    1
+14 0713 branch       6
+15 025a sload        0
+16 0511 push         (2, ' ')
+17 035e iload        0
+18 086b              0
+19 0267              3
+20 0717 sstore       0
+21 025a sload        0
+22 0495 return       0
+23 0511 push         (2, '')
+24 0495 return       0

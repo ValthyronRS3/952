@@ -1,0 +1,231 @@
+{{Infobox Item
+|name = Charge pack
+|image = [[File:Charge pack.png]]
+|release = [[25 January]] [[2016]]
+|update = New Skill - Invention
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|actions = Add to tool belt, Destroy
+|value = 1
+|alchable = No
+|destroy = You cannot destroy this item until you complete the Invention tutorial.
+|kept = alwaysinclwild
+|examine = Added to your tool belt, provides power to all equipped Invention devices.
+|weight = 0.01
+|id = 36389
+}}
+[[File:Charge pack detail.png|left|100px]]
+The '''charge pack''' acts as a universal battery for [[Augmentation|augmented items]].
+
+It is the first invention the player makes in the [[Invention tutorial]] and is added to the [[tool belt]]. It therefore cannot be dropped and is always kept on death even if the player is [[Skull (status)|skulled]] and dies with it. It is half-charged at 100,000 when players create it. A [[divine charge]] can be used to add 3,000 charge. Each unit of charge costs {{NoCoins|{{GEP|Divine charge}}/3000|c}} when using charges bought at Grand Exchange guide price.
+
+==Charge drain==
+{{HasCalculator|Calculator:Charge drain}}
+[[File:Check invention interface.png|thumb|300px|Inspecting an augmented item]]
+Most augmented items (whether or not they have [[gizmo]]s) no longer use the [[equipment degradation]] system, and instead drain charge from the central charge pool each second of combat (this applies even to items that did not degrade before augmentation). This rate depends on the item that has been augmented, and can be reduced by researching charge drain reduction. Some augmented items (such as those from the [[trimmed masterwork armour]]) still degrade normally instead of using charges from the universal charge pack.
+
+The current drain rate for an augmented item is displayed in the ''Check'' right-click option. This shows both the drain rate of the item checked and the total drain rate of all worn augmented items.
+
+During combat with augmented items (or skilling with a relevant augmented tool), charge is drained similarly to how [[equipment degradation|non-augmented degradable items degrade]]. Each hit dealt or taken (ability or otherwise), or each skilling action, {{Ticks|6}} of charges are drained at once, with a 6-tick cooldown before more can be drained. This means that charges can be wasted easily; for example, an [[imp]] killed in one tick will still drain 6 ticks of charges.
+
+On death, any augmented equipment that is not protected will drain two hours worth of drain rate when it is recovered from a [[gravestone]]; e.g. if a 1 charge/second drain weapon is not protected, it drains 7200 charges on recovery. No charges are lost if the player pays [[Death]] to retrieve their augmented equipment.
+
+Even if the charge pack depletes, augmented equipment still retains its [[gizmo]]s and experience and can still be equipped. However, most augmented items no longer offer any bonuses without charges, get [[Equipment tier|tier 1]] stats, all [[perks]] become inactive, and weapons that use the charge pack, such as the [[augmented Zaros godsword]], have their [[Weapon Special Attack|special attack]] become unusable. [[Conduit]]s will no longer function as one, rendering abilities like [[Soul Sap]] unusable. Augmented items do not level up without charges.
+
+An example of augmented equipment that still degrades is the [[augmented tectonic robe top]].
+
+==Drain reduction==
+The charge drain rate of an augmented item depends primarily on the item's tier and slot, but it is reduced by several factors:
+* [[Charge drain reduction]] researches reduce charge drain of all items
+* Items level 5 and higher drain charge 10% slower
+* Items level 14 and higher drain charge 12.5% slower
+* Items level 18 and higher drain charge 15% slower
+* Items with the [[Efficient]] perk or its [[Enhanced Efficient|enhanced version]] drain charge 6% or 9% slower per rank, respectively
+* The [[Invention cape]] or its [[Invention cape (t)|trimmed variant]] provides a 2% drain reduction when worn.
+Charge drain rate is displayed to two decimal places but is actually calculated to at least 3 or 4 and rounded down when displayed.
+
+===Formula===
+The charges drained per second <math>D</math> follows:
+:<math>D = \frac{T - 60}{8.0} \times S \times R \times L \times E \times P</math>
+Where:
+* <math>T</math> is the applied tier of a [[equipment tier|tier]] <math>t</math> item. Tier 70 and above items will use their equipment tier for the calculation; any item below tier 70 will use 67.
+::<math>T =
+\begin{cases}
+67 & \text{if } t < 70 \\
+t & \text{if } t \ge 70 \\
+\end{cases}
+</math>
+* <math>S</math> is the slot modifier:
+::<math>S =
+\begin{cases}
+1.50 & \text{2-handed} \\
+1.00 & \text{1-handed main-hand} \\
+1.00 & \text{body- and leg- slot} \\
+0.50 & \text{off-hand}\\
+0.25 & \text{tools}
+\end{cases}
+</math>
+* <math>R</math> is the charge drain reduction modifier for current research:
+::{| class="wikitable align-center-1 align-center-2 align-right-3"
+! Level !! [[Charge drain reduction|Reduction]] !! <math>R</math>
+|-
+| {{NA}} || {{NA}} || 1.00
+|-
+| 34 || 1 || 0.99
+|-
+| 49 || 2 || 0.97
+|-
+| 64 || 3 || 0.95
+|-
+| 69 || 4 || 0.93
+|-
+| 78 || 5 || 0.91
+|-
+| 83 || 6 || 0.88
+|-
+| 91 || 7 || 0.86
+|-
+| 95 || 8 || 0.83
+|-
+| 105 || 9 || 0.80
+|}
+* <math>L</math> is the [[equipment level]] modifier from the item's level <math>I</math>
+
+::<math>L =
+\begin{cases}
+1 & \text{if } I < 5 \\
+0.9 & \text{if } 5 \le I < 14 \\
+0.875 & \text{if } 14 \le I < 18 \\
+0.85 & \text{if } I \ge 18
+\end{cases}
+</math>
+* <math>E</math> is the [[Efficient]]/[[Enhanced Efficient]] modifier. For a rank <math>r</math> efficient perk (if multiple gizmos contain efficient on a single item, only use the highest ranked)
+::<math>E =
+\begin{cases}
+1 - (0.06 \times r) & \text{Efficient} \\
+1 - (0.09 \times r) & \text{Enhanced Efficient} \\
+1 & \text{No efficient perk}
+\end{cases}
+</math>
+* <math>P</math> is the [[invention cape]] [[Invention cape (t)|(trimmed)]] perk
+::<math>P =
+\begin{cases}
+0.98 & \text{When worn} \\
+1 & \text{When not worn}
+\end{cases}
+</math>
+
+==Research==
+The level requirement for this research can be boosted for example by using an [[invention potion]], a [[super invention potion]], or an [[extreme invention]].
+
+===Maximum charge improvement===
+This set of [[maximum charge improvement]] research increases the maximum number of charges that can be stored in the charge pack.
+{| class="wikitable align-center-1 align-right-5"
+! Level !! Research!! Max charge !! Divine charges to<br>fill from empty !! Cost to<br>fill from empty
+|-
+| 1 || Charge pack || 200,000 || {{#expr:200000/3000 round 1}} || {{Coins|{{GEP|Divine charge|{{#expr:200000/3000}}}} round 0}}
+|-
+| 22 || Maximum charge improvement 1 || 250,000 || {{#expr:250000/3000 round 1}} || {{Coins|{{GEP|Divine charge|{{#expr:250000/3000}}}} round 0}}
+|-
+| 40 || Maximum charge improvement 2 || 300,000 || {{#expr:300000/3000 round 1}} || {{Coins|{{GEP|Divine charge|{{#expr:300000/3000}}}} round 0}}
+|-
+| 64 || Maximum charge improvement 3 || 350,000 || {{#expr:350000/3000 round 1}} || {{Coins|{{GEP|Divine charge|{{#expr:350000/3000}}}} round 0}}
+|-
+| 87 || Maximum charge improvement 4 || 400,000 || {{#expr:400000/3000 round 1}} || {{Coins|{{GEP|Divine charge|{{#expr:400000/3000}}}} round 0}}
+|-
+| 95 || Maximum charge improvement 5 || 500,000 || {{#expr:500000/3000 round 1}} || {{Coins|{{GEP|Divine charge|{{#expr:500000/3000}}}} round 0}}
+|}
+
+===Charge drain reduction===
+This set of [[charge drain reduction]] research decreases the drain rate of augmented items by a flat rate. See [[#Formula|below]] for the full formula.
+{| class="wikitable align-center-1 align-center-3 align-center-4"
+! Level !! Research !! Reduction !! Drain rate
+|-
+| {{NA}} || {{NA}} || 0% || 100%
+|-
+| 34 || Charge drain reduction 1 || 1% || 99%
+|-
+| 49 || Charge drain reduction 2 || 3% || 97%
+|-
+| 64 || Charge drain reduction 3 || 5% || 95%
+|-
+| 69 || Charge drain reduction 4 || 7% || 93%
+|-
+| 78 || Charge drain reduction 5 || 9% || 91%
+|-
+| 83 || Charge drain reduction 6 || 12% || 88%
+|-
+| 91 || Charge drain reduction 7 || 14% || 86%
+|-
+| 95 || Charge drain reduction 8 || 17% || 83%
+|-
+| 105 || Charge drain reduction 9 || 20% || 80%
+|}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|facility = Inventor's workbench
+|skill1 = Invention
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 420
+|discovery = Charge pack
+|mat1 = Simple parts
+|mat1qty = 100
+|mat1cost = mat
+|mat2 = Cover parts
+|mat2qty = 100
+|mat2cost = mat
+|output1 = Charge pack
+|output1cost = no
+}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Update history==
+{{UH|* {{UL|type=ninja|update=Forinthry Frontier, Ninja Strike, Game Jam! - This Week In RuneScape|date=27 February 2023}}
+** Changed all occurrences of 'toolbelt' in text to 'tool belt' for consistency.
+
+* {{UL|type=patch|update=Patch Notes (4 May 2020)|date=4 May 2020}}
+** Fixed an issue that was causing empty charge pack messages to appear whilst excavating without an augmented item.
+
+* {{UL|type=patch|update=Patch Notes (12 August 2019)|date=12 August 2019}}
+** Poison damage no longer reduces your Invention charge kit.
+
+* {{UL|type=patch|update=Patch Notes (20 August 2018)|date=20 August 2018}}
+** Fixed a grammatical error when the charge pack runs out of charge.
+
+* {{UL|type=hotfix|update=Patch Notes (25 September 2017)|date=18 September 2017}}
+** A message about having no charge now only appears if a player has unlocked Invention.
+
+* {{UL|type=patch|update=Patch Notes (17 July 2017)|date=17 July 2017}}
+** Messages that mentioned 'less than 500 runes' or 'less than 60 minutes of charge' have been tweaked to now say 'fewer than'.
+
+* {{UL|type=patch|update=Patch Notes (6 March 2017)|date=6 March 2017}}
+** Two warning messages have been added if you have less than 30 or 60 minutes of charge remaining in your charge pack.
+** If you enter a boss instance with less than an hour remaining on your charge pack you'll see a warning message.
+
+* {{UL|type=patch|update=Patch Notes (22 February 2016)|date=22 February 2016}}
+** The charge drain-rate when viewed via the charge pack on the tool belt will now display correctly.
+** The charge drain rate of augmented weapons has been adjusted as follows:
+*** Main-hand weapon - 100% drain rate
+*** Off-hand weapon - 50% drain rate
+*** 2-handed weapon - 150% drain rate
+
+* {{UL|type=patch|update=Patch Notes (8 February 2016)|date=8 February 2016}}
+** The check invention UI for augmented equipment now correctly displays drain rates per second rather than per game tick. This might look like the drain rate has increased but it is only a display change and not a numerical increase to drain rates. The "Time left" field was always correct, this hasn't changed.
+
+* {{UL|type=update|update=New Skill - Invention|date=25 January 2016}}
+** Added to game.
+}}
+
+{{Invention}}
+{{Devices}}
+[[pt:Bateria de carga]]

@@ -1,0 +1,117 @@
+SCRIPT 10585
+0 035e iload        0
+1 0005              0
+2 035e iload        0
+3 0511 push         (0, 5)
+4 0511 push         (0, 0)
+5 0691              0
+6 035e iload        0
+7 087a              0
+8 035e iload        0
+9 054e              0
+10 04d3 min          0
+11 0592 istore       3
+12 0511 push         (0, 18967)
+13 0834              0
+14 035e iload        3
+15 035e iload        3
+16 0511 push         (0, 0)
+17 0511 push         (0, 0)
+18 08c3              0
+19 0511 push         (0, 0)
+20 0511 push         (0, 0)
+21 0511 push         (0, 1)
+22 0511 push         (0, 1)
+23 0828              0
+24 0511 push         (0, 255)
+25 0716              0
+26 0511 push         (0, 3994)
+27 0511 push         (0, 255)
+28 03c6              0
+29 0511 push         (0, 0)
+30 0511 push         (0, 1872)
+31 0730              0
+32 0389              0
+33 0511 push         (0, 65536)
+34 0511 push         (0, 1872)
+35 0585 divide       0
+36 00c2              0
+37 051e multiply     0
+38 0114              0
+39 0511 push         (0, 9526)
+40 0511 push         (0, -2147483645)
+41 0511 push         (2, 'i')
+42 000f              0
+43 0495 return       0
+SWITCHES []
+SCRIPT 6568
+0 035e iload        0
+1 0511 push         (0, -1)
+2 0647 branch_eq    1
+3 0713 branch       1
+4 0495 return       0
+5 0511 push         (0, 0)
+6 035e iload        0
+7 00e4              0
+8 035e iload        0
+9 0511 push         (0, 0)
+10 0895 gosub        13116
+11 0495 return       0
+SWITCHES []
+SCRIPT 6505
+0 035e iload        0
+1 0511 push         (0, 255)
+2 0895 gosub        13116
+3 0495 return       0
+SWITCHES []
+SCRIPT 13899
+0 035e iload        0
+1 0511 push         (0, -1)
+2 0647 branch_eq    1
+3 0713 branch       1
+4 0495 return       0
+5 0511 push         (2, 'Regenerate')
+6 0717 sstore       0
+7 0511 push         (2, 'Cure Poison')
+8 0717 sstore       1
+9 0030 getvarbit    6955008 varbit=27168
+10 0511 push         (0, 1)
+11 0647 branch_eq    13
+12 0030 getvarbit    928256 varbit=3626
+13 0511 push         (0, 1)
+14 0647 branch_eq    1
+15 0713 branch       13
+16 0511 push         (0, 2903)
+17 0895 gosub        14608
+18 0511 push         (0, 0)
+19 0647 branch_eq    1
+20 0713 branch       8
+21 0895 gosub        16800
+22 0511 push         (0, 0)
+23 0647 branch_eq    1
+24 0713 branch       4
+25 025a sload        1
+26 0717 sstore       0
+27 0511 push         (2, '')
+28 0717 sstore       1
+29 0511 push         (0, 1)
+30 025a sload        0
+31 035e iload        0
+32 0113              0
+33 0511 push         (0, 2)
+34 025a sload        1
+35 035e iload        0
+36 0113              0
+37 035e iload        1
+38 0511 push         (0, -1)
+39 0412 branch_ne    1
+40 0713 branch       7
+41 0511 push         (0, 8799)
+42 025a sload        0
+43 0511 push         (0, -2147483645)
+44 0511 push         (0, -2147483643)
+45 0511 push         (2, 'sii')
+46 035e iload        1
+47 054b              0
+48 0495 return       0
+SWITCHES []

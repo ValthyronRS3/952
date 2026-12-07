@@ -1,0 +1,53 @@
+// script 20131 args int=2 str=0
+0000 iload                        1
+0001 op947_6c8                    0
+0002 switch                       0
+0003 branch                       18
+0004 push                         "Complete the quest: "
+0005 iload                        1
+0006 op947_348                    0
+0007 push                         "."
+0008 op947_267                    3
+0009 return                       0
+0010 branch                       11
+0011 iload                        1
+0012 op947_62f                    0
+0013 push                         10265
+0014 branch_eq                    1
+0015 branch                       6
+0016 push                         "Solve the Archaeology mystery: "
+0017 iload                        1
+0018 op947_348                    0
+0019 push                         "."
+0020 op947_267                    3
+0021 return                       0
+0022 iload                        1
+0023 op947_7c3                    0
+0024 push                         4766
+0025 branch_eq                    1
+0026 branch                       19
+0027 iload                        0
+0028 push                         1368144
+0029 push                         0
+0030 db_getfield                  0
+0031 push                         7
+0032 branch_eq                    1
+0033 branch                       12
+0034 push                         "Complete the task set: "
+0035 push                         41
+0036 push                         36
+0037 push                         3482
+0038 iload                        1
+0039 push                         0
+0040 op947_570                    0
+0041 op947_6c8                    0
+0042 op947_67c                    0
+0043 push                         "."
+0044 op947_267                    3
+0045 return                       0
+0046 iload                        1
+0047 gosub                        15321
+0048 return                       0
+0049 push                         ""
+0050 return                       0
+SWITCHES [{"4747":1,"4748":1,"4882":8,"4883":8,"4884":8,"4885":8,"4886":8,"4887":8}]

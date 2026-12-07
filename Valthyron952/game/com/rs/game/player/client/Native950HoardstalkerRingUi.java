@@ -1,0 +1,52 @@
+package com.rs.game.player.client;
+import com.rs.game.*;import com.rs.game.item.Item;import com.rs.game.player.*;import com.rs.network.packet.PacketRepository;import com.rs.network.protocol.modern950.Native950Actions.InterfaceAction;import com.rs.network.protocol.modern950.Native950Packets;import java.util.*;
+/** Actual1412 Hoardstalker ring selector. Cache6386/3537 author the21 rows and exact eligibility readers. */
+public final class Native950HoardstalkerRingUi {
+ static final int FACE=1412,EMPTY=31436,FULL=28581,SHOP_STRUCT=32442;
+ static final int[] KEYS={0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,18,1000,1001,1002};
+ static final int[] INDEX={0,1,2,3,4,5,6,7,8,9,10,11,12,14,15,16,18,17,13,-1,-1};
+ static final int[] BITS={2458,2459,2460,2461,2462,2463,2464,2465,2466,2467,2468,2469,2470,2471,22569,25871,25872,43691,508,42344,41302};
+ private static final Object KEY=new Object(),BUSY=new Object();
+ private Native950HoardstalkerRingUi(){}
+ static void verify(){Native950QuestPinFile.verify("/native950/hoardstalker-ui-950.properties");Native950DgResourceDungeons.verify();com.rs.cache.loaders.rs3.RS3ClientScriptMap e=com.rs.cache.loaders.rs3.RS3ClientScriptMap.getMap(3537);if(e.getSize()!=KEYS.length)throw new IllegalStateException("Hoardstalker row count changed");for(int i=0;i<KEYS.length;i++)if(e.getIntValue(i)!=KEYS[i])throw new IllegalStateException("Hoardstalker row changed");}
+ public static boolean handles(int id,String option){return id>=28581&&id<=28588&&"Rub".equalsIgnoreCase(option);}
+ static Item selected(Player p,int slot){return slot>=100&&slot-100<Native950Containers.EQUIPMENT_SIZE?p.getEquipment().getItem(slot-100):slot>=0&&slot<28?p.getInventory().getItem(slot):null;}
+ static boolean charged(Item i){try{return i!=null&&i.getId()>=28581&&i.getId()<=28588&&i.getAmount()==1&&Native950ItemState.capture(i).isEmpty();}catch(RuntimeException e){return false;}}
+ static boolean ready(Player p){return Native950InventionScreens.live(p)&&Native950Production.Recipe.ready(p)&&Native950Runecrafting.stationary(p)&&!p.isStunned()&&Native950Instances.of(p)==null&&!Native950Dungeoneering.interrupted(p)&&Native950MagicTeleports.refusal(p)==null;}
+ static final class View {final int slot;final Item ring;final WorldTile origin;final Object channel,controller;final int id;Native950InventionScreens.Central central;int settle=2;long shown;
+ View(Player p,int s){slot=s;ring=selected(p,s);id=ring.getId();origin=new WorldTile(p);channel=p.getRealChannel();controller=p.getControlerManager().getControler();}}
+ static View view(Player p){Object x=p==null?null:p.getTemporaryAttributtes().get(KEY);return x instanceof View?(View)x:null;}
+ static boolean source(Player p,View v){return ready(p)&&origin(p,v)&&selected(p,v.slot)==v.ring&&charged(v.ring)&&v.ring.getId()==v.id;}
+ static boolean origin(Player p,View v){return v.origin.matches(p)&&v.channel==p.getRealChannel()&&v.controller==p.getControlerManager().getControler();}
+ static boolean owns(Player p,View v){return v.central==Native950InventionScreens.central(p)&&Native950InventionScreens.isOpen(p,FACE);}
+ static boolean current(Player p,View v){return v!=null&&view(p)==v&&owns(p,v)&&source(p,v);}
+ static int bit(Player p,int id){return p.getVarsManager().getBitValue(id);}
+ static boolean cannon(Player p){for(Item i:p.getInventory().items.getItems())if(i!=null&&i.getDefinitions().getCSOpcode(4341,0)>0)return true;for(Item i:p.getEquipment().getItems().getItems())if(i!=null&&i.getDefinitions().getCSOpcode(4341,0)>0)return true;return false;}
+ static boolean eligible(Player p,int row){if(row<0||row>=INDEX.length||INDEX[row]<0)return false;int index=INDEX[row];Native950DgResourceDungeons.Row r=Native950DgResourceDungeons.rows().get(index);if(!Native950Dungeoneering.progress(p).resourceDungeonClaimed(index)||Native950DgResourceDungeons.refusal(p,r)!=null)return false;
+  if(KEYS[row]==5&&Native950QuestRegistry.status(p,50)!=2)return false;
+  if(KEYS[row]==6&&p.getSkills().getLevelForXp(Skills.MINING)<60)return false;
+  if(KEYS[row]==10&&(bit(p,15344)<10||cannon(p)))return false;
+  if(KEYS[row]==18&&bit(p,9663)==0)return false;return true;}
+ static long signature(Player p){long s=Native950Dungeoneering.progress(p).resourceDungeonsClaimed();for(int row=0;row<KEYS.length;row++)s=s*31+(eligible(p,row)?1:0);return s;}
+ public static boolean open(Player p,int slot){if(p==null||p.getTemporaryAttributtes().containsKey(BUSY)||!ready(p)||!charged(selected(p,slot)))return false;verify();View v=new View(p,slot);p.getTemporaryAttributtes().put(BUSY,Boolean.TRUE);try{Native950InventionScreens.Central prior=Native950InventionScreens.central(p);p.stopAll();if(!source(p,v)||p.getDialogueManager().hasDialogue()||p.getActionManager().getAction()!=null||!Native950InventionScreens.centralFree(p)||Native950InventionScreens.central(p)!=null&&Native950InventionScreens.central(p)!=prior)return false;
+  publishVars(p);Native950InventionScreens.openCentral(p,FACE,512,352);v.central=Native950InventionScreens.central(p);p.getTemporaryAttributtes().put(KEY,v);render(p,v);return true;
+ }finally{p.getTemporaryAttributtes().remove(BUSY);}}
+ static void publishVars(Player p){for(int i=0;i<BITS.length;i++)Native950ArchaeologyUi.varbit(p,BITS[i],INDEX[i]>=0&&Native950Dungeoneering.progress(p).resourceDungeonClaimed(INDEX[i])?1:0);Native950ArchaeologyUi.varp(p,2353,Math.min(10,Native950QuestProgress.stage(p,50)));}
+ static void render(Player p,View v){publishVars(p);send(p,Native950Packets.runClientScript(11,FACE<<16|4));send(p,Native950Packets.runClientScript(11,FACE<<16|5));send(p,Native950Packets.runClientScript(6386));for(int i=0;i<KEYS.length;i++)send(p,Native950Packets.interfaceEvents(FACE,4,i,i,eligible(p,i)?2:0));send(p,Native950Packets.interfaceEvents(FACE,8,-1,-1,2));v.shown=signature(p);}
+ public static boolean handle(Player p,InterfaceAction a){View v=view(p);if(v==null||a.interfaceId()!=FACE)return false;if(!owns(p,v)){close(p);return false;}if(!current(p,v)){close(p);return true;}if(a.option()!=1||a.itemId()!=-1||p.getTemporaryAttributtes().containsKey(BUSY))return true;if(a.componentId()==8&&a.slot()==-1){close(p);return true;}if(a.componentId()!=4||a.slot()<0||a.slot()>=KEYS.length||!eligible(p,a.slot()))return true;
+ p.getTemporaryAttributtes().put(BUSY,Boolean.TRUE);try{if(!p.getControlerManager().processButtonClick(FACE,4,a.slot(),-1,PacketRepository.ACTION_BUTTON1_PACKET)||!current(p,v))return true;travel(p,v,a.slot());return true;}finally{p.getTemporaryAttributtes().remove(BUSY);}}
+ static boolean travel(Player p,View v,int row){if(!current(p,v)||!eligible(p,row))return false;Native950DgResourceDungeons.Door door=Native950DgResourceDungeons.rows().get(INDEX[row]).inside;WorldTile target=Native950DgResourceDungeons.landing(door);if(target==null)return false;Native950Containers c=Native950Skilling.containers(p);if(c==null||!c.ownsInventory(p))return false;Native950Containers.EquipmentChange tx=c.prepareStateCheck();Item next=new Item(v.id==28588?EMPTY:v.id+1,1);if(v.slot>=100)tx.nextEquipment[v.slot-100]=next;else tx.nextInventory[v.slot]=next;
+ if(!p.getControlerManager().processItemTeleport(new WorldTile(target))||!current(p,v)||!eligible(p,row))return false;
+ if(v.slot<100&&(!p.getControlerManager().canDeleteInventoryItem(v.id,1)||!p.getControlerManager().canAddInventoryItem(next.getId(),1)))return false;if(!current(p,v)||!eligible(p,row))return false;
+ p.stopAll();if(!source(p,v)||!eligible(p,row)||p.getActionManager().getAction()!=null||p.getDialogueManager().hasDialogue()||!Native950InventionScreens.centralFree(p)||Native950InventionScreens.central(p)!=null&&Native950InventionScreens.central(p)!=v.central||door.object()==null||!World.isFloorFree(target.getPlane(),target.getX(),target.getY()))return false;
+ if(tx.commit().moved==0)return false;p.resetWalkSteps();p.setRouteEvent(null);p.setNextWorldTile(target);if(v.slot>=100)p.getEquipment().refresh(v.slot-100);else p.getInventory().refresh(v.slot);p.sendMessage(next.getId()==EMPTY?"Your hoardstalker ring has run out of charges.":"Your hoardstalker ring has "+(28589-next.getId())+" charges remaining.");return true;}
+ public static void close(Player p){View v=view(p);if(v==null)return;p.getTemporaryAttributtes().remove(KEY);if(owns(p,v))Native950InventionScreens.closeCentral(p,FACE);}
+ public static void tick(Player p){View v=view(p);if(v==null)return;if(!current(p,v)){close(p);return;}if(signature(p)!=v.shown||v.settle>0&&--v.settle==0)render(p,v);}
+ static int rechargeCost(Player p){return Native950DgRewardsShop.warpedDiscount(p)?9300:10000;}
+ static int emptySlot(Player p){for(int i=0;i<28;i++){Item item=p.getInventory().getItem(i);try{if(item!=null&&item.getId()==EMPTY&&item.getAmount()==1&&Native950ItemState.capture(item).isEmpty())return i;}catch(RuntimeException invalid){/* Corrupt item state cannot enter a recharge exchange. */}}return -1;}
+ static int rechargeStatus(Player p){return emptySlot(p)<0?2:Native950Dungeoneering.tokens(p)<rechargeCost(p)?3:0;}
+ static boolean recharge(Player p,java.util.function.BooleanSupplier current){verify();int slot=emptySlot(p),tokens=Native950Dungeoneering.tokens(p),price=rechargeCost(p);if(slot<0||tokens<price||!current.getAsBoolean())return false;Item old=p.getInventory().getItem(slot);Object channel=p.getRealChannel(),controller=p.getControlerManager().getControler();WorldTile origin=new WorldTile(p);Native950Containers c=Native950Skilling.containers(p);if(c==null)return false;Native950Containers.EquipmentChange tx=c.prepareItemExchange(new int[]{slot},new int[]{EMPTY},new int[]{1},new Item[]{new Item(FULL)});if(tx.result.moved==0)return false;
+ if(!p.getControlerManager().canDeleteInventoryItem(EMPTY,1)||!p.getControlerManager().canAddInventoryItem(FULL,1)||!current.getAsBoolean()||p.getRealChannel()!=channel||p.getControlerManager().getControler()!=controller||!origin.matches(p)||p.getInventory().getItem(slot)!=old||!Native950ItemState.capture(old).isEmpty()||Native950Dungeoneering.tokens(p)!=tokens||rechargeCost(p)!=price)return false;
+ if(tx.commit().moved==0)return false;if(!Native950Dungeoneering.changeTokens(p,-price))throw new IllegalStateException("Validated ring recharge debit failed");p.getInventory().refresh();p.sendMessage("Your hoardstalker ring is recharged.");return true;}
+ static void send(Player p,Native950Packets.Packet packet){Native950InventionScreens.send(p,packet);}
+}

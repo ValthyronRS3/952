@@ -1,0 +1,35 @@
+SCRIPT 14777 SWITCHES [{42991649: 1, 42991659: 4, 42991654: 7, 42991675: 10}]
+0 0511 push         (0, 0)
+1 0592 istore       2
+2 035e iload        0
+3 051a switch       0
+4 0713 branch       11
+5 0030 getvarbit    9059072
+6 0592 istore       2
+7 0713 branch       8
+8 0030 getvarbit    9488640
+9 0592 istore       2
+10 0713 branch       5
+11 0030 getvarbit    9527552
+12 0592 istore       2
+13 0713 branch       2
+14 0030 getvarbit    9527808
+15 0592 istore       2
+16 035e iload        2
+17 0511 push         (0, 1)
+18 0647 branch_eq    1
+19 0713 branch       7
+20 0511 push         (0, 0)
+21 035e iload        0
+22 00e4              0
+23 0511 push         (0, 1)
+24 035e iload        1
+25 00e4              0
+26 0713 branch       6
+27 0511 push         (0, 1)
+28 035e iload        0
+29 00e4              0
+30 0511 push         (0, 0)
+31 035e iload        1
+32 00e4              0
+33 0495 return       0

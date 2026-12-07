@@ -1,0 +1,41 @@
+0000 0511 push         (0, 0)
+0001 0592 istore       2
+0002 0511 push         (0, 21301)
+0003 0511 push         (0, 3503)
+0004 0540              0
+0005 0592 istore       3
+0006 035e iload        3
+0007 0308              0
+0008 0511 push         (0, 0)
+0009 0647 branch_eq    1
+0010 0713 branch       25
+0011 035e iload        0
+0012 0030 getvarbit    4862464
+0013 0647 branch_eq    1
+0014 0713 branch       15
+0015 035e iload        1
+0016 0511 push         (0, -1)
+0017 0647 branch_eq    1
+0018 0713 branch       3
+0019 0511 push         (0, 1)
+0020 0592 istore       2
+0021 0713 branch       7
+0022 035e iload        1
+0023 0030 getvarbit    4862464
+0024 0895 gosub        441
+0025 0647 branch_eq    1
+0026 0713 branch       2
+0027 0511 push         (0, 1)
+0028 0495 return       0
+0029 0713 branch       6
+0030 035e iload        0
+0031 0511 push         (0, -1)
+0032 0647 branch_eq    1
+0033 0713 branch       2
+0034 0511 push         (0, 1)
+0035 0592 istore       2
+0036 035e iload        2
+0037 0495 return       0
+0038 0511 push         (0, -1)
+0039 0495 return       0
+SWITCHES []

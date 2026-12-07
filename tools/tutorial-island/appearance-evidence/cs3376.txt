@@ -1,0 +1,218 @@
+0000 035e iload        6
+0001 0511 push         (0, -1)
+0002 0647 branch_eq    7
+0003 035e iload        0
+0004 0511 push         (0, -1)
+0005 0647 branch_eq    4
+0006 035e iload        1
+0007 0511 push         (0, -1)
+0008 0647 branch_eq    1
+0009 0713 branch       3
+0010 035e iload        3
+0011 035e iload        5
+0012 0495 return       0
+0013 035e iload        8
+0014 0511 push         (0, -1)
+0015 0647 branch_eq    1
+0016 0713 branch       13
+0017 035e iload        6
+0018 08ac              0
+0019 0511 push         (0, 1)
+0020 0730              0
+0021 0592 istore       8
+0022 035e iload        6
+0023 0511 push         (0, 13254)
+0024 0647 branch_eq    1
+0025 0713 branch       4
+0026 02d1              0
+0027 0511 push         (0, 1)
+0028 0730              0
+0029 0592 istore       8
+0030 035e iload        9
+0031 0511 push         (0, -1)
+0032 0647 branch_eq    4
+0033 035e iload        9
+0034 035e iload        8
+0035 00ab              1
+0036 0713 branch       2
+0037 0511 push         (0, 0)
+0038 0592 istore       9
+0039 0511 push         (2, '')
+0040 0717 sstore       2
+0041 025a sload        1
+0042 025f              0
+0043 0511 push         (0, 0)
+0044 0647 branch_eq    1
+0045 0713 branch       55
+0046 035e iload        6
+0047 051a switch       0
+0048 0713 branch       16
+0049 035e iload        9
+0050 0895 gosub        2693
+0051 0895 gosub        12292
+0052 0717 sstore       2
+0053 0713 branch       46
+0054 035e iload        6
+0055 035e iload        9
+0056 0895 gosub        16005
+0057 0717 sstore       2
+0058 0713 branch       41
+0059 0511 push         (2, 'Custom presets')
+0060 0717 sstore       2
+0061 0713 branch       38
+0062 0511 push         (2, 'Select exterior style')
+0063 0717 sstore       2
+0064 0713 branch       35
+0065 0511 push         (0, 26)
+0066 0511 push         (0, 15492)
+0067 035e iload        6
+0068 0207              0
+0069 0511 push         (0, 1)
+0070 0647 branch_eq    1
+0071 0713 branch       21
+0072 0511 push         (0, 0)
+0073 0511 push         (0, 73)
+0074 035e iload        6
+0075 035e iload        9
+0076 067c              0
+0077 0511 push         (0, -1)
+0078 0647 branch_eq    1
+0079 0713 branch       3
+0080 0511 push         (2, 'Select a Path')
+0081 0717 sstore       2
+0082 0713 branch       9
+0083 0511 push         (0, 0)
+0084 0511 push         (0, 73)
+0085 035e iload        6
+0086 035e iload        9
+0087 067c              0
+0088 0511 push         (0, 8073)
+0089 0540              0
+0090 0895 gosub        12292
+0091 0717 sstore       2
+0092 0713 branch       7
+0093 0511 push         (0, 0)
+0094 0511 push         (0, 36)
+0095 035e iload        6
+0096 035e iload        9
+0097 067c              0
+0098 0895 gosub        12292
+0099 0717 sstore       2
+0100 0713 branch       2
+0101 025a sload        1
+0102 0717 sstore       2
+0103 0511 push         (0, 0)
+0104 0592 istore       13
+0105 025a sload        2
+0106 025f              0
+0107 0511 push         (0, 0)
+0108 0647 branch_eq    1
+0109 0713 branch       2
+0110 0511 push         (2, 'Select an element')
+0111 0717 sstore       2
+0112 035e iload        0
+0113 07b2              0
+0114 0511 push         (0, 3)
+0115 001d add          0
+0116 0592 istore       14
+0117 035e iload        10
+0118 0511 push         (0, 0)
+0119 0647 branch_eq    1
+0120 0713 branch       33
+0121 035e iload        1
+0122 0105              0
+0123 035e iload        1
+0124 0514              0
+0125 035e iload        12
+0126 0511 push         (0, 0)
+0127 0647 branch_eq    1
+0128 0713 branch       18
+0129 0511 push         (0, 1)
+0130 0511 push         (2, 'View options')
+0131 035e iload        1
+0132 0113              0
+0133 0511 push         (0, 10434)
+0134 035e iload        1
+0135 0511 push         (0, -1)
+0136 035e iload        0
+0137 035e iload        14
+0138 035e iload        6
+0139 035e iload        7
+0140 035e iload        8
+0141 035e iload        9
+0142 035e iload        10
+0143 035e iload        11
+0144 0511 push         (2, 'iiiiiiiiii')
+0145 035e iload        1
+0146 07f2              0
+0147 035e iload        0
+0148 0511 push         (0, -1)
+0149 0511 push         (0, 28619)
+0150 025a sload        2
+0151 035e iload        12
+0152 0895 gosub        13971
+0153 0713 branch       51
+0154 035e iload        10
+0155 0511 push         (0, 1)
+0156 0647 branch_eq    1
+0157 0713 branch       47
+0158 035e iload        1
+0159 0511 push         (0, 4)
+0160 035e iload        5
+0161 0691              0
+0162 035e iload        4
+0163 0511 push         (0, 24)
+0164 0511 push         (0, 0)
+0165 0511 push         (0, 0)
+0166 08c3              0
+0167 035e iload        2
+0168 035e iload        3
+0169 0511 push         (0, 0)
+0170 0511 push         (0, 0)
+0171 0828              0
+0172 034b              0
+0173 06bf              0
+0174 035e iload        12
+0175 0511 push         (0, 0)
+0176 0647 branch_eq    1
+0177 0713 branch       16
+0178 0511 push         (0, 1)
+0179 0511 push         (2, 'View options')
+0180 083c              0
+0181 0511 push         (0, 10434)
+0182 0511 push         (0, -2147483645)
+0183 0511 push         (0, -2147483643)
+0184 035e iload        0
+0185 035e iload        14
+0186 035e iload        6
+0187 035e iload        7
+0188 035e iload        8
+0189 035e iload        9
+0190 035e iload        10
+0191 035e iload        11
+0192 0511 push         (2, 'iiiiiiiiii')
+0193 006a              0
+0194 035e iload        0
+0195 0511 push         (0, -1)
+0196 0511 push         (0, 28619)
+0197 035e iload        2
+0198 035e iload        3
+0199 035e iload        4
+0200 0511 push         (0, -1)
+0201 035e iload        12
+0202 025a sload        2
+0203 0895 gosub        13980
+0204 07ca              0
+0205 035e iload        3
+0206 0511 push         (0, 24)
+0207 001d add          0
+0208 0511 push         (0, 4)
+0209 001d add          0
+0210 035e iload        5
+0211 0511 push         (0, 1)
+0212 001d add          0
+0213 0495 return       0
+0214 0511 push         (0, 0)
+0215 0511 push         (0, 0)
+0216 0495 return       0
+SWITCHES [{13254: 1, 10322: 6, 15425: 6, 15426: 6, 16692: 11, 12628: 14}]

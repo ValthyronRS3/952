@@ -1,0 +1,11 @@
+# r7 reach: Native950ReachAcceptance (branch source) compiled against a full javac of git archive 1d5f4a1
+# (temp/top50/out/r7-reach-base), one JVM per phase. Every phase FAILS at baseline:
+[bank] Caused by: java.lang.AssertionError: Bank on the Varrock West banker did not open the bank: [You can't reach that.] at 3182,3444
+[booth] Caused by: java.lang.AssertionError: Bank on booth 782 did not open the bank: [That object action is not available yet.]
+[banker] Caused by: java.lang.AssertionError: Talk to on the banker opened no dialogue: [You can't reach that.]
+[exchange] Caused by: java.lang.AssertionError: The Grand Exchange clerk was refused: [You cannot reach that NPC.]
+[legacy] Caused by: java.lang.AssertionError: The legacy handler refused the counter: [You can't reach that.] at 2949,3220
+[hans] Caused by: java.lang.AssertionError: Hans's Buy veteran capes still hits the diagnostic gate: [This diagnostic NPC's interaction has not been ported yet.]
+[signpost] Caused by: java.lang.AssertionError: The signpost answered 'not available yet': [That object action is not available yet.]
+[logs] Caused by: java.lang.AssertionError: Missing log line "NPC action index=1 id=553 name=Banker option=1 (Bank)" in:
+[pins] Caused by: java.lang.AssertionError: Native950Bankers is missing

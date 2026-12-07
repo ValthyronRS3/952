@@ -1,0 +1,17 @@
+{{Dialogue|item}}
+
+==Using on an animal==
+* {{tselect|Which trait would you like to re-roll?}}
+** {{topt|[Trait 1]}}
+*** {{tcond|If the player is carrying more re-rollers:}}
+**** {{tselect|Are you happy with [New trait]?}}
+***** {{topt|Yes}}
+****** {{tact|end}}
+***** {{topt|No (re-roll)}}
+****** {{tact|initial}}
+** {{topt|cond=If the animal has a second trait:|[Trait 2]}}
+*** {{tact|above}}
+** {{topt|cond=If the animal has a third trait:|[Trait 3]}}
+*** {{tact|above}}
+** {{topt|Cancel re-roll.}}
+*** {{tact|end}}

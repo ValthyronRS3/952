@@ -1,0 +1,1258 @@
+{{External|os|dw}}
+{{Otheruses|def=no|a list of all requirements and unlockables within the Farming skill|Farming/Level up table}}
+{{Confuse|Player-owned farm}}
+{{Has skill guide|members=Farming training|iron=Ironman Mode/Strategies/Farming}}
+[[File:Farming detail.png|left]]
+{{Infobox Skill
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|type = Gathering
+|max = 120
+|maxf2p = 5
+}}
+{{Listen
+|filename = Farming Level Up! (1-49).ogg
+|align    = right
+|desc     = 
+|title    = Farming level up jingle (1-49)
+}}
+{{Listen
+|filename = Farming Level Up! (50-120).ogg
+|align    = right
+|desc     = 
+|title    = Farming level up jingle (50-120)
+}}
+'''Farming''' is a members' gathering [[skill]], through which players grow crops by planting [[seeds]] at [[farming patches]]. Different types of seeds can be planted at corresponding types of farming patches, which are found throughout ''[[RuneScape]]''. Before a farming patch can be used, players must often clear away any [[weeds]] that have grown in it with a [[rake]], which can be placed on the [[tool belt]] or used from the inventory. Weeds will grow in any farming patch that does not have a crop planted in it, unless the player has requested that their farming patches be kept weed free after unlocking the ability to do this by completing the [[A Fairy Tale III - Battle at Ork's Rift]] quest.
+
+After being planted, crops will grow in real time; it is not necessary to be logged in or to remain at farming patches for crops to grow, so players may carry out other in-game activities after planting their crops. If a player with a Farming level of less than 15 stands idly by a farming patch for an extended period of time, they will be reminded by the [[farming patch spirit]] that they can leave their crops unattended. After a period of time, if they have not become diseased during the course of their growth, crops will become fully grown. Players can check the health of the crops to gain Farming experience and/or harvest from them to obtain produce.
+
+{{Skill minimum rank|Farming}} {{Skill 99s|Farming}} {{Skill 120s|date=yes|Farming}}
+==Mechanics==
+===Growth cycles===
+Crops do not grow continuously; each plant has a discrete set of growth stages. Plants can only advance to their next growth stage during periodically repeating 5-minute periods called growth stage windows. Regardless of the seed, growth stage windows last 5 minutes. The frequency of growth stage windows occurring is determined by the type of seed (e.g. spirit trees' growth stages take 320 minutes, which includes a 5-minute growth window followed by 315 minutes of inactivity, repeated multiple times). In comparison, hops' growth stages last 10 minutes, including 5 minutes of inactivity and a 5-minute growth stage window.
+
+The cycles of growth stages all start at midnight UTC and repeat indefinitely until the next midnight when they begin again (the 320-minute cycle for spirit trees repeats on the second midnight). The following tables list the start times for the growth stage windows, each lasting 5 minutes. Every seed has a growth stage window from 12:00 AM to 12:05 AM.
+
+{| class="wikitable"
+! Cycle length
+! Start times (UTC)
+|-
+| 5 minutes
+| All times ending in :00, :05, :10, :15, :20, :25, :30, :35, :40, :45, :50, :55
+|-
+| 10 minutes
+| All times ending in :00, :10, :20, :30, :40, :50
+|-
+| 20 minutes
+| All times ending in :00, :20, :40
+|-
+| 40 minutes
+| 12:00, 12:40, 1:20, 2:00, 2:40, 3:20, 4:00, 4:40, 5:20, 6:00, 6:40, 7:20, 8:00, 8:40, 9:20, 10:00, 10:40, 11:20. All times apply to both AM/PM.
+|-
+| 80 minutes
+| 12:00, 1:20, 2:40, 4:00, 5:20, 6:40, 8:00, 9:20, 10:40. All times apply to both AM/PM.
+|-
+| 160 minutes
+| 12:00 AM, 2:40 AM, 5:20 AM, 8:00 AM, 10:40 AM, 1:20 PM, 4:00 PM, 6:40 PM, 9:20 PM
+|-
+| 320 minutes
+| Day 1: 12:00 AM, 5:20 AM, 10:40 AM, 4:00 PM, 9:20 PM<br>Day 2: 2:40 AM, 8:00 AM, 1:20 PM, 6:40 PM
+|-
+| 640 minutes
+| Day 1: 12:00 AM, 10:40 AM, 9:20 PM<br>Day 2: 8:00 AM, 6:40 PM<br>Day 3: 5:20 AM, 4:00 PM<br>Day 4: 2:40 AM, 1:20 PM
+|}
+
+The following is a schematic representation of the smallest unit of the growth stage windows. The green blocks represent growth stage windows, and the red blocks represent units of time in which plants cannot grow.
+
+[[File:Timeline Farming.png]]
+
+====Skipping growth cycles====
+The [[Rapid Growth]] spell enables a growth stage to be skipped for [[Tree patch|trees]], [[Fruit tree patch|fruit trees]], and [[Herb patch|herbs]]. It can only be cast once per day per patch. This can be increased to two by wearing the [[tree farmer outfit]] or [[master farmer outfit]]. This spell cannot be cast on a diseased patch.
+
+[[Liquid patch bomb]]s or [[patch bomb]]s are items which can be used on any fully grown farming patch, except for [[Spirit Tree Patch|spirit trees]], clearing any farming patch instantly, then receiving the produce from that patch as bank notes, along with the experience and consuming the liquid patch bomb in the process.
+
+The [[ultra-growth potion]]s are potions dropped by the [[Giant mole]] in hard mode. It can be used on certain tree patches, all fruit tree patches, and the [[calquat patch]], that are healthy trees, to skip their growth ahead 2 stages.
+
+The [[supreme growth potions]] are single-use items that can be used on farming patches to quickly grow them to their harvestable stage.
+
+===Growth ticks===
+Plants do not grow automatically during or at the start of an active growth window. Instead a growth tick event for the player must be processed within the growth window to update the plant. Generally, the player reaches a growth tick every 500 [[game ticks]], once every 5 minutes.
+
+There is an offset which is different per player, and persists through logins. To determine this offset, note the time when a slow crop grows, and compare with the next time listed. Then apply the difference to every time in the growth window.
+
+The fact that growth ticks occur every 5 minutes means that a growth tick will fall into each growth window. An exception is that the first growth tick occurs 500 game ticks after the player logs in, logs out, or switches world. Growth ticks are reset when these action occur, meaning that nothing can grow for 5 minutes afterwards. This may cause players who are constantly switching worlds to miss growth stage windows due to resetting the growth tick timer. Many other Farming events also occur with growth ticks. These include weeds and wood/fruit tree seedlings. These grow at any growth tick, so they may be treated as running on a growth stage window with a cycle period of 5 minutes.
+
+Crops will immediately advance a growth stage upon reaching the first growth tick that falls within their growth stage window. Thus, the first growth stage is typically accomplished less than the full time between two growth stage windows for that crop. For example, herb seeds have 20-minute growth cycles. Suppose a player logs in at 6:32 and plants a seed at 6:35. A growth window for herbs will occur from 6:40 to 6:45, and the player will reach a growth tick every five minutes after logging in, at 6:37, 6:42, et cetera. Thus, assuming the player does not log out after planting the herb, they will advance a growth stage when the tick falls within the growth stage window. Nothing happens at 6:37, as it is not within a window, but the herbs will advance a growth stage at 6:42, as it is a tick within a window. The herbs will only have spent 7 minutes in the first growth stage instead of the stated 20.
+
+===Harvest lives===
+Once fully grown, farming patches can be harvested for their respective crops; the size of the crop yield depends on several factors, including the type of patch and seed. Fruit trees, bushes, flowers, cactus, and mushrooms have predetermined harvest yields (though the yield can be increased with harvest buffs); herb, allotment, hops, and cave nightshade patches have initial yields (also prior to the application of harvest buffs) that are determined by the "harvest lives" system.
+
+Each herb, allotment, hops, and cave nightshade patch begins with 3 "lives". This number increases with the tier of compost used: normal [[compost]] adds 1 life, [[supercompost]] adds 2 lives, and [[ultracompost]] adds 3. Herb patches can add even more lives through use of the [[plant power]] upgrade, purchased from [[Sydekix's Shop of Balance]]. This upgrade allows players to plant multiple herb seeds at once; planting 2 seeds at once grants 2 additional lives, 4 seeds at once grants 5 additional lives, 7 seeds grants 9 additional lives, and 10 seeds grants 12 additional lives. The table below shows the relationship between base lives, compost, and plant power.
+{{anchor|HarvestLives}}
+{| class="wikitable"
+|+ Harvest life modifiers
+! Compost
+! 1 seed
+! 2 seeds
+! 4 seeds
+! 7 seeds
+! 10 seeds
+|-
+| None
+| 3
+| 5
+| 8
+| 12
+| 15
+|-
+| [[Compost]]
+| 4
+| 6
+| 9
+| 13
+| 16
+|-
+| [[Supercompost]]
+| 5
+| 7
+| 10
+| 14
+| 17
+|-
+| [[Ultracompost]]
+| 6
+| 8
+| 11
+| 15
+| 18
+|-
+|}
+
+These harvest lives equate to a minimum possible yield of produce, as it is impossible to harvest fewer crops from a patch than it has harvest lives. Harvest yields above the minimum, however, are theoretically unbounded; the system governing loss of harvest lives is based on random rolls, and harvest lives are not necessarily always lost after harvest events. 
+
+===Low/high pairs===
+Every harvest action on a crop with harvest lives rolls a 256-sided die against a value known as a "stat roll," which is determined by the player's farming level and a crop attribute known as the "low/high pair." This pair of numbers is predefined for every crop, and generally results in higher-level crops giving more produce, though this is not always the case. The player's farming level is used to interpolate a value between the two numbers of the pair, according to an interpolation function described in the next section.
+
+If the roll "hits" — that is, if an integer drawn uniformly at random from the interval <math>[0, 255]</math> is less than or equal to the stat roll value — the crop yields produce and maintains its current harvest lives. If the roll "misses" — similarly, if the random integer is greater than the stat value — the crop yields produce, but loses a harvest life. When all harvest lives are lost, the crop is depleted and the patch cleared. 
+
+For example, consider a player with 50 farming harvesting a potato in a patch treated with supercompost. Assume for now that the player has no harvest bonuses. Potatoes have 3 base lives, plus 2 more for supercompost, giving 5 harvest lives total. Potato seeds have low/high values 101 and 180, and the player's farming level of 50 gives a stat roll number of 140. Thus, every time the player picks a potato, a 256-sided die roll is made. If the result is less than or equal to 140, the player picks a potato and no harvest lives are lost. If the result is greater than 140, the player picks a potato, but a harvest life is lost. After 5 rolls greater than 140, the crop is depleted and the patch is cleared.
+
+====Modifiers====
+Currently, three items can affect low/high pair values: [[magic secateurs]], an [[amulet of nature]], and a [[ring of whispers]]. 
+
+Magic secateurs, whether equipped, in the inventory, or on the toolbelt, give a flat 10% bonus to both the low and high values for every crop, rounded down. Potatoes, to return to our example, would thus have a low value of <math>\lfloor 101*(1 + 0.1)\rfloor=111</math> and a high value of <math>\lfloor 180*(1+ 0.1)\rfloor =198</math>. A player with a farming level of 50 harvesting potatoes with magic secateurs would have a stat roll number of 154, about a 9.92% increase in the player's chance of not losing a harvest life on each harvest. Thus, though the secateurs apply a 10% increase to one of the numbers in the farming calculation, they do not in general provide a 10% boost to yield. 
+
+Amulets of nature work similarly, but they provide a lesser bonus of just 8%, and only to the high value of the pair. Amulets of nature do not stack with magic secateurs; only the largest magnitude boost to low/high values are applied. 
+
+A ring of whispers, when equipped, increases other low/high pair bonuses by 1%, additively; magic secateurs paired with a ring of whispers give an 11% bonus to low/high pair values, and an amulet of nature paired with a ring of whispers gives a 9% bonus to the high value of the pair. A summary of these bonuses, coupled with a graph of potato harvest yields with the different bonuses and at all possible farming levels, is shown below.
+
+{{anchor|Modifiers}}
+{| class="wikitable"
+|+ Low/high pair modifiers
+! Items
+! Low
+! High
+|-
+| [[Amulet of nature|Amulet]]
+| +0%
+| +8%
+|-
+| Amulet and [[ring of whispers|ring]]
+| +0%
+| +9%
+|-
+| [[Magic secateurs|Secateurs]]
+| +10%
+| +10%
+|-
+| Secateurs and ring
+| +11%
+| +11%
+|-
+|}
+
+{{Farming_yield_calculator/GraphOnly|seed=Potato seed}}
+
+Also of note, though the effect does not change low/high pair values, are harvest life saving rolls. These are a unique feature provided only by the [[crop farmer outfit]] and the [[master farmer outfit]], giving, respectively, a 5% and a 10% chance to not lose a harvest life when a roll is failed (except for when there is one harvest life remaining - if that roll is failed, the life is always lost). {{CiteReddit|author=Mod Sponge|url=https://www.reddit.com/r/runescape/comments/yz69y7/comment/ix7gx98|title=Master Farmer outfit doesn't give extra herb chance on harvests|quote=What it's actually doing when you harvest from a herb patch is giving you a 10% chance to not lose a herb life. So each time you pick a herb you either succeed or fail a herb life roll. [...] If you fail a herb life roll whilst wearing the outfit however, you then get a second 1/10 or 1/20 chance to save the life (depending on outfit tier) [...]|date=21 November 2022|archiveurl=https://archive.vn/oGS3z|archivedate=11 December 2022}} This effect is covered in more detail in the section [[#Determining yield|determining yield]] below.
+
+{{anchor|FarmingOutfits}}
+{| class="wikitable"
+|+ Harvest life save rolls
+! Outfit
+! Save chance 
+|-
+| [[Crop farmer outfit|Crop farmer]]
+| +5%
+|-
+| [[Master farmer outfit|Master farmer]]
+| +10%
+|-
+|}
+
+===Determining yield===
+====StatRandom====
+Harvest life and low/high values together allow calculation of expected base harvest yield (before harvest buffs, which can be applied after yield calculations without losing precision) for every combination of crop, player, and multipliers. The first step in calculation is to determine the "stat roll" value, which is dependent on low/high pairs and player farming level. The base function governing this value, which is commonly referred to as <math>\text{StatRandom}</math>, is as follows:
+
+<math>
+\begin{align}
+\text{StatRandom} = \frac{\lfloor\text{low}\cdot(99-\text{level})\rfloor}{98} + \frac{\lfloor\text{high}\cdot(\text{level}-1)\rfloor}{98}\,
+\end{align}
+</math>
+
+Where:
+* <math>\text{level}</math> is the minimum of the {{SCP|Farming}} Farming level and 99{{CiteDiscord|author=Mod Sponge|url=https://discord.com/channels/177206626514632704/1209098201047769089/1263149476361797772|quote=Essentially anything above 99 with the stat random still uses 99 (so no higher chance to save herbs at 120 then at 99).|date=17 July 2024|name=|archiveurl=https://reldo.runescape.wiki/i/27962836#chat-messages-1209098201047769089-1263149476361797772|archivedate=8 March 2026}}, and
+* <math>\text{low}</math> and <math>\text{high}</math> are the low/high pair values of a particular crop, after modifiers.
+
+Modifiers can be added directly to the function by introducing variables <math>\text{m}_{low}</math> and <math>\text{m}_{high}</math>, which are respectively the sum of modifiers affecting the low and high pair values. These variables are multipliers, not modifiers, and as such take on values greater than 1; using magic secateurs, for example, provides a +10% modifier, resulting in a multiplier of 1.1. Combined with the above <math>\text{StatRandom}</math>:
+
+<math>
+\begin{align}
+\text{StatRandom} = \frac{\lfloor\lfloor\text{low}\cdot\text{m}_{low}\rfloor\cdot(99-\text{level})\rfloor}{98} + \frac{\lfloor\lfloor\text{high}\cdot\text{m}_{high}\rfloor\cdot(\text{level}-1)\rfloor}{98}\,.
+\end{align}
+</math>
+
+Due to the interaction of several different integer division operations, this interpolation function is not {{wp|monotonic function|monotonic}}; in short, it does not only increase or stay the same. We can see evidence of this when looking at, for example, the yield curve for [[torstol seed]]s: 
+
+{{Farming yield calculator/GraphOnly|seed=Torstol seed}}
+
+Note that there are points where the expected yield actually '''decreases''' at higher levels. The overall result of this effect is minor, on the order of less than a tenth of an herb as can be observed from the scale of the <math>y</math>-axis, but it does require consideration when attempting to maximize produce yield.
+
+====Distribution====
+Once the <math>\text{StatRandom}</math> value for a given crop and player has been determined, the harvest life system can be described directly using a {{wp|negative binomial distribution}}. This distribution models the number of failures observed in a sequence of independent, identical {{wp|Bernoulli trials}} before a certain number of successes are seen. 
+
+Indeed, <math>\text{StatRandom}</math> rolls are done in sequence (every time a harvest roll is made), are independent (the chance of losing a harvest life does not depend on any previous or following rolls), are almost always identical (the rolls have the same probability of success), and are Bernoulli trials (rolls can be exactly one of two outcomes: success or failure). Rolls are almost always identical because it is technically possible to construct situations where some of a sequence of rolls have different chances of successes; this could occur when gaining a farming level during harvesting, unequipping a piece of a farming outfit, or removing a low/high pair value modifier, but these situations do not generally occur and are outside of the scope of this article. 
+
+The chance of success, which is in this case defined as the chance of not losing a harvest life on a particular harvest roll, depends on <math>\text{StatRandom}</math> and the total space of 256 possibilities, and is given as <math>\text{ChanceToSave}</math> below. In this equation, the numerator contains a <math>+1</math> to account for the roll being made between 0 and 255 in actuality, correcting an {{wp|off-by-one error}}:
+
+<math>
+\text{ChanceToSave}=\frac{\text{StatRandom}+1}{256}\,.
+</math>
+
+====Expected value====
+However, because the negative binomial counts the number of ''failures'' before a predefined number of ''successes'', and because the result of interest the number of ''harvests'' before a predefined number of ''harvest lives'' are lost, the definitions of success and failure need to be interchanged such that a success is a ''loss'' of a harvest life, and a failure is a harvest with no loss. Because the probability is described by a Bernoulli variable, the probability of failure is simply <math>1-\text{ChanceToSave}</math>. A negative binomial distribution is defined by the number of successes to be observed (denoted <math>r</math>) and the probability of success <math>p</math>. 
+
+The expected value of the distribution, equivalent to the expected number of failures seen before <math>r</math> successes that occur with probability <math>p</math>, is given by <math>\frac{r\cdot(1-p)}{p}\,.</math> This describes only expected ''failures'', although produce is obtained even when successes occur. This is fixed by adding <math>r</math>, the number of successes, which simplifies to <math>\frac{r}{p}\,,</math> where <math>r</math> is the number of harvest lives and <math>p</math> is the chance of losing a harvest life on harvest. Substituting these definitions, and subtracting <math>p</math> from 1 to give the more natural chance of success, the following expected yield is obtained:
+
+<math>
+\text{ExpectedYield}=\frac{\text{HarvestLives}}{1-\text{ChanceToSave}}\,.
+</math>
+
+====Full formulation====
+The effect of the crop and master farmer outfits can also be included in this formulation. Because the outfit harvest life save rolls can happen for any life ''except'' the last life, a distribution more general than the negative binomial is required. Indeed, the presence of the farming outfits necessitates usage of a {{wp|discrete phase-type distribution}}; fortunately, this is in practice analogous to a combination of two different negative binomial distributions, and has expected value as shown below, with the inclusion of parameter <math>p_\text{outfit}</math>, describing the chance of the outfit successfully saving a harvest life. Including previous derivations:
+
+<math>
+\begin{align}
+\text{StatRandom} &=& \frac{\lfloor\lfloor\text{low}\cdot\text{m}_{low}\rfloor\cdot(99-\text{level})\rfloor}{98} + \frac{\lfloor\lfloor\text{high}\cdot\text{m}_{high}\rfloor\cdot(\text{level}-1)\rfloor}{98}\,,\\
+\text{ChanceToSave} &=& \frac{\text{StatRandom}+1}{256}\,,\\
+\text{ExpectedYield} &=& \frac{\text{HarvestLives}-1}{(1-\text{ChanceToSave})(1-\text{p}_{outfit})} + \frac{1}{(1-\text{ChanceToSave})}\,,\\
+\end{align}
+</math>
+
+where <math>\text{low}</math> and <math>\text{high}</math> are defined by crop, <math>\text{level}</math> is the minimum of the player's farming level and 99, <math>\text{m}_{low}</math> and <math>\text{m}_{high}</math> are determined by bonuses given in the [[#Modifiers|modifiers]] table, <math>\text{HarvestLives}</math> is given by the [[#HarvestLives|harvest lives]] table, and <math>\text{p}_{outfit}</math> is given by the [[#FarmingOutfit|farming outfit]] table. This is the full calculation done in all harvest yield calculators.
+
+{{Farming yield calculator|seed=Guam seed|outfit=y|plant_power=y|compost=y}}
+
+===Disease===
+[[File:Farming Patch death.png|left|200px]]
+[[File:Diseased plant.png|250px|right]]
+[[File:Dead herb.png|250px|right]]
+Occasionally crops can become diseased. This can happen instead of the crop advancing a growth stage when they reach a growth tick that falls within a growth stage window. A diseased plant cannot advance a growth stage until it is cured; it will remain diseased. Even if cured, a plant which has been diseased cannot advance a growth stage until the next growth tick that falls in a growth stage window, meaning that the plant will take at least one extra cycle to grow.
+
+The [[Remote Farm]] Lunar spell, which is unlocked as a reward from playing [[Livid Farm]], and [[remote farm device]], an Invention machine, can be used to view plants' status as well as to cure any diseased farming patch. An [[amulet of farming]] or [[amulet of nature]] can be attuned to a specific farming patch and will alert the player if a plant growing in the patch becomes diseased. Both amulets may also be rubbed to check whether or not a plant is still healthy. The amulet of nature offers players unlimited teleports to the patch it's bound to.
+
+====Recovering====
+Diseased [[Herb patch|herb]], [[flower patch|flower]], [[Allotment patch|allotment]], [[Hops patch|hops]], [[Nightshade patch|nightshade]], [[Cactus patch|cactus]], [[mushroom patch]], [[Jade vine patch|jade vine]], and [[Vine herb patch|vine herb]] patches can be treated with [[plant cure]] to restore the crop to health. Diseased trees and bushes can be restored by pruning them with [[secateurs]]. The [[farmer's Catalyst fragment]] may be used on herb patches for free and additionally produces [[shadow-infused herb]]s. Players who have access to [[Lunar spells]] may alternatively use the [[Cure Plant]] spell to treat diseased plants.
+{{clear}}
+
+==Disease protection==
+===Compost===
+Treating a farming patch with a bucket of [[compost]], [[supercompost]] or [[ultracompost]] before or after planting a crop reduces the chance of it becoming diseased during all growth cycles. The [[Fertile Soil]] spell can also be used to treat a patch with supercompost.
+
+===Watering===
+Watering [[Allotment patch|allotment]], [[flower patch|flower]], and [[Hops patch|hops]] patches with a [[watering can]] greatly reduce the risk of disease occurring at the end of that growth cycle. During the next growth cycle, the plant goes from being watered back to normal and is at risk of becoming diseased unless it is watered again. Planting [[Sprinkler MK1]], which requires level 50 [[Invention]] and unlock blueprint in the [[Dwarven technology tree]] will keep the adjacent allotment patches watered. [[Master farmer outfit]] will water [[Hop patch|hop]], [[Flower patch|flower]], [[Allotment patch|allotment]] patches automatically once it is planted.
+
+===Payment to gardeners===
+Players can pay the [[G.A.G.|gardeners]] found at [[Cactus patch|cactus]], [[Tree patch|tree]], [[Fruit tree patch|fruit tree]], [[Bush patch|bush]], [[Allotment patch|allotment]], [[Hops patch|hops]], [[Spirit Tree Patch|spirit tree]], [[Jade vine patch|jade vine]], [[Calquat tree patch|calquat tree]], [[Elder tree patch|elder tree]], [[Vine herb patch|vine herb]] and [[Vine bush patch|vine bush]] patches to prevent plants growing in these patches from getting diseased. The payments required are typically produce from crops and are different for each type of plant. Payment is required each time that the player plants a new plant in a patch. Noted payments are accepted. It is not possible to protect [[Nightshade patch|nightshade]] or [[mushroom patch]]es in this way, as gardeners are not present at these locations. Additionally, gardeners cannot be paid to take care of [[Herb patch|herb]] or [[flower patch]]es.
+
+===Immunity===
+The [[evil turnip patch]] and special [[Herb patch (Trollheim)|herb patch]] at [[Trollheim]] are immune from disease, as well as [[poison ivy bush]]es, [[Harmony pillar]] and [[money tree patch]]. The [[mushroom patch]] in [[Canifis]] and the [[City of Um]] will not become diseased if the player has completed [[medium Morytania achievements]] and [[hard Underworld achievements]] respectively. Similarly, the [[Herb patch (Wilderness)|herb patch]] in the [[Wilderness]] becomes immune to disease upon completion of [[hard Wilderness achievements]]. The cactus patch in [[Al Kharid]], [[Menaphos]], and [[Het's Oasis]] becomes immune to disease upon the completion of [[hard Desert achievements]] also.
+
+Harnessing the [[Pharm Ecology]] relic power, which requires level 81 [[Archaeology]], will prevent all herb, vine herb and mushrooms patches from becoming diseased. Applying [[herb protector]] will prevent herb and vine herb patches from disease.
+
+===Flower patch===
+Flowers are primarily used to protect crops from disease. A crop in an allotment patch will not be diseased as long as there are fully-grown flowers of the corresponding type in their adjacent flower patch.
+
+The following flowers can be grown at any flower patch to help prevent diseased crops:
+{| class="wikitable"
+! Image
+! Flower type
+! Level required
+! Effect
+|-
+| [[File:Marigolds.png]]
+| [[Marigold seed|Marigold]]
+| 2
+| Protects [[Onion (Farming)|onions]], [[Tomato (Farming)|tomatoes]] and [[Potato (Farming)|potatoes]]
+|-
+| [[File:Rosemary.png]]
+| [[Rosemary seed|Rosemary]]
+| 11
+| Protects [[Cabbages (Farming)|cabbages]] from [[Disease (Farming)|disease]]
+|-
+| [[File:Scarecrow.png]]
+| [[Scarecrow]]
+| 23
+| Protects [[Sweetcorn (Farming)|sweetcorn]] from birds
+|-
+| [[File:Nasturtiums.png]]
+| [[Nasturtium seed|Nasturtium]]
+| 24
+| Protects [[Watermelon (Farming)|watermelons]] from [[Disease (Farming)|disease]]
+|-
+| [[File:White lily.png]]
+| [[White lily seed|White lily]]
+| 52
+| Protects all [[allotment]]s
+|-
+| [[File:Starbloom flower.png]]
+| [[Starbloom flower seed|Starbloom]]
+| 100
+| Protects all allotments
+|}
+Each patch requires one seed to begin growing that flower type.
+{{Clear|left}}
+
+==Equipment==
+Various equipment is necessary to farm different types of patches all around Gielinor. This includes tools as well as useful items.
+===Tool belt===
+The following tools are automatically included on the [[tool belt]] and can be bought from most [[farming shops]].
+{| class="wikitable" 
+|-
+! colspan="2" | Item
+! Function
+|-
+| {{plinkt|Rake}}
+| Raking [[weeds]] from empty patches
+|-
+| {{plinkt|Seed dibber}}
+| Planting seeds in patches
+|-
+| {{plinkt|Spade}}
+| Harvesting patches; digging up tree stumps
+|-
+| {{plinkt|Gardening trowel}}
+| Filling [[plant pot (empty)|plant pots]] with soil; planting trees
+|-
+| {{plinkt|Secateurs}}
+| Pruning diseased trees or bushes; cutting [[willow branches]] from a fully grown willow tree
+|}
+The following tools can be added to the tool belt once they are obtained. The [[Magic secateurs]] will replace the [[secateurs]] on the tool belt, while the [[Magic watering can]] has its own slot.
+{| class="wikitable"
+|-
+! colspan="2" | Item
+! Function
+! Requirement
+|-
+| {{plinkt|Magic secateurs}}
+| Grants an increase in yield from allotment, herb and hops patches (approximately 12.5% more at 99 Farming).
+| [[A Fairy Tale I - Growing Pains]] (partial)
+|-
+| {{plinkt|Magic watering can}}
+| Used in place of a normal watering can and gives an unlimited supply of water. 
+| [[A Fairy Tale III - Battle at Ork's Rift]]
+|}
+
+===Other===
+The following tools cannot be added to the tool belt, but they can be bought from most farming shops.
+{| class="wikitable" 
+|-
+! colspan="2" | Item
+! Function
+|-
+| {{plinkt|Plant pot}}
+| Used to plant tree seeds; empty plant pots can be filled with soil by using them on a farming patch
+|-
+| {{plinkt|Watering can|pic=Watering can (8)}}
+| Watering allotment patches, flower patches, hops patches and tree seedlings. Holds 8 "charges".
+|}
+
+===Tool leprechauns===
+[[File:Farming Store interface.png|right|thumb|Tool leprechaun's storage interface]]
+[[File:Leprechaun 5a.png|left|110px]]
+[[Tool leprechaun]]s are found at nearly every [[farming patch]] in the game. Players can store and later withdraw 6 basic farming tools from them. Tool leprechauns can also be used to store a maximum of 255 empty [[bucket]]s, 255 buckets of [[compost]], 2,000 buckets of [[supercompost]], 2,000 buckets of [[ultracompost]], 255 [[plant cure]]s, 5 [[scarecrow]]s, 255 [[plank]]s and 2,000 [[liquid patch bomb]]s. Harvested produce may be used on a tool leprechaun to note it. Leprechauns will not [[note]] [[Woodcutting#Woodcutting experience|logs]] from any source. The leprechaun in south of [[Falador]] will not note [[cabbage]]s. Tool leprechauns (or [[Tool elf|elves]] in the [[Tirannwn]] region) can be paid {{coins|500}}, {{coins|1500}} or {{coins|2500}} to automatically use compost, supercompost or ultracompost on patches at maximum 60,000 times when the player is tending to them given that compost, supercompost or ultracompost is stored with them.
+{| class="wikitable"
+! colspan="12" | Tools
+|-
+| colspan="4" | [[Rake]]
+| colspan="4" | [[Seed dibber]]
+| colspan="4" | [[Spade]]
+|-
+| colspan="4" | [[Gardening trowel]]
+| colspan="4" | [[Secateurs]]
+| colspan="4" | [[Watering can]]
+|-
+! colspan="12" | Supplies
+|-
+| colspan="3" | [[Bucket]]
+| colspan="3" | [[Compost]]
+| colspan="3" | [[Supercompost]]
+| colspan="3" | [[Ultracompost]]
+|-
+| colspan="3" | [[Plant cure]]
+| colspan="3" | [[Scarecrow]]
+| colspan="3" | [[Plank]]
+| colspan="3" | [[Liquid patch bomb]]
+|}
+
+====Herblore Habitat====
+[[File:Farming potion store interface.png|right|thumb|Tool leprechaun's potion store interface]]
+Of the various [[juju potion]]s, only six types can be stored with the [[tool leprechaun (Herblore Habitat)|tool leprechaun]] at [[Herblore Habitat]], and they must be 3-dose vials. The others can only be stored in the player's bank. Six types of vines used in juju potions may also be stored with the tool leprechaun. A maximum of 30 vines and potions of each type may be stored.
+{| class="wikitable"
+! colspan="3" | Potions
+|-
+| [[Juju hunter potion|Juju hunter potion (3)]]
+| [[Juju farming potion|Juju farming potion (3)]]
+| [[Scentless potion|Scentless potion (3)]]
+|-
+| [[Saradomin's blessing|Saradomin's blessing (3)]]
+| [[Zamorak's favour|Zamorak's favour (3)]]
+| [[Guthix's gift|Guthix's gift (3)]]
+|-
+! colspan="3" | Ingredients
+|-
+| [[Corrupt vine]]
+| [[Marble vine]]
+| [[Shadow vine]]
+|-
+| [[Saradomin vine]]
+| [[Zamorak vine]]
+| [[Guthix vine]]
+|}
+{{clear}}
+
+==Farming patches==
+===Allotments===
+There are five allotments in RuneScape: south of [[Falador]], north of [[Catherby]], north-east of [[Ardougne]], north-east of [[Canifis]] and south-east of [[Wendlewick]]. Each full allotment patch contains:
+
+* 2 allotment patches
+* 1 flower patch
+* 1 herb patch
+* 1 [[compost bin]]
+
+Wielding a [[Falador shield 2]] or better while farming the farming patches at the allotment south of Falador gives 10% additional Farming experience.
+
+===Allotment===
+{{Main|Allotment patch}}
+3 allotment seeds are needed to plant in each allotment patch. If paying a gardener to protect their crops, players must pay the gardener to protect each of the allotment patches within an allotment separately. The presence of a specific '''fully grown''' flower can protect particular allotment patches from getting diseased, as an alternative to paying a gardener to protect the patch. [[White lilies]] protect all kinds of allotment patches. Fully grown allotment patches can be harvested by clicking on the fully grown crops; harvests vary between 3 and 56 crops. After a patch has been harvested, it is cleared for re-planting. An additional single allotment patch can be found on [[Harmony Island]], which can be accessed after completing the quest [[The Great Brain Robbery]]. A single allotment patch in [[Taverley]] can be used only to grow [[Potato (Farming)|potatoes]]; this patch cannot get diseased. All allotment patches start with 3 harvest lives, increased to 4 with compost and 5 with supercompost. This represents the minimum harvest. Consuming a [[harvest potion]] allows players to harvest mutated 'mega' versions of allotment produce for six minutes, and only seven types of allotment are available to do so.
+{{Allotment seeds table}}
+
+===Flower===
+{{Main|Flower Patch}}
+A single flower seed is needed to plant in a flower patch. [[Marigold (Farming)|Marigold]], [[Rosemary (Farming)|rosemary]], and [[Nasturtium (Farming)|nasturtium]] flower plants yield three flowers when harvested, which also clears the patch. There is an additional flower patch in the [[Wilderness]] that may only be used to grow [[Limpwurt plant|limpwurts]]. Multiple [[marigolds]], [[rosemary]], and [[nasturtiums]] can be harvested with higher level Farming; 6 are harvested per patch at level 35, 9 at level 55, and 12 at level 65.
+{{Flower seeds table}}
+
+===Herb===
+{{Main|Herb patch}}
+A herb seed can be planted in a herb patch. The number of herb seeds planted at once is generally 1, but can increase to 2, 4, 7, or 10 depending on a player's [[plant power]] rank. Harvesting yields a minimum of three herbs; this lower bound is affected by tier of compost, farmer outfit, and number of seeds planted. The [[juju farming potion]] gives a 33% increase in expected herb yield, and the [[Bountiful Harvest 2]] upgrade further increases expected yield by 7%. Each allotment location has an herb patch, and additional normal herb patches can be found in the [[Crwys district]] of [[Prifddinas]] and in the [[Garden of Kharid]]. Two special herb patches exist: the [[Herb patch (Trollheim)|Trollheim patch]] is permanently disease-free, and is available after completion of [[My Arm's Big Adventure]], and the [[Herb patch (Wilderness)|Wilderness herb patch]] is the only patch where [[bloodweed seed]]s can be planted, and becomes permanently immune to disease after completion of the [[Hard Wilderness achievements]]. The [[Pharm Ecology]] relic power also provides a passive disease prevention effect to all herb patches.
+{{Herb seeds table|bloodweed=yes}}
+
+===Hops===
+{{Main|Hops Patch}}
+{{see also|Seeds#Hops}}
+{{see also|Farming/Patch locations#Hops patches}}
+There are four hops patches: north of [[Lumbridge]], north of [[McGrubor's Wood]], [[Yanille]] and [[Entrana]]. 4 hop seeds, or 3 [[jute seed]]s, are needed to plant in each hops patch. Harvests will be a minimum of 3 [[hops]]. After a hops patch has been harvested it will be cleared for re-planting.
+{{Hops seeds table}}
+
+===Bush===
+{{Main|Bush Patch}}
+{{see also|Seeds#Bushes}}
+There are 5 Bush Patches: west of the [[Champions' Guild]], [[Rimmington]], south of [[Ardougne]], south-west of [[Etceteria]] and in the [[Crwys]] district of [[Prifddinas]]. One bush seed is needed to plant a bush. All bushes except poison ivy are susceptible to disease. When fully grown, the player can check the health of the bush and then harvest berries or other produce as explained below in the table. Unless a bush is dug up it will continue to regrow berries over time, though the player can only check the health of the bushes once. The exception to this are [[barberry bush]]es, which do not re-grow their produce once harvested. [[Giant ent]] will increase yields when harvesting bushes, while [[Wolpertinger]] will give double yield when harvesting from bushes.
+{{Bush seeds table}}
+
+===Trees===
+{{Main|Tree patch}}
+{{see also|Seeds#Trees}}
+{{see also|Farming/Patch locations#Tree patches}}
+There are 8 tree patches: at [[Lumbridge]], [[Varrock Castle]], [[Falador Park]], [[Taverley]], [[Gnome Stronghold]], [[Woodcutters' Grove]], [[Dalia's Tree Nursery]], and in the [[Trahaearn]] district of [[Prifddinas]]. Before a tree seed can be planted it must be used on a [[plant pot]] filled with soil to create a [[seedling]]. The seedling then needs to be watered. After a few minutes, the seedling will turn into a [[sapling]], which can be planted in a [[tree patch]]. Most trees take several hours to mature once planted in the patch.
+
+After checking a tree's health players have the option to cut it down using a [[Hatchets|hatchet]] or [[skillchompa]] to receive logs, where the fully grown tree will act similarly to the trees that are used in the [[Woodcutting]] skill. As with natural trees, when chopping there is a chance of the farmed tree dropping [[bird's nest]]s. Once a tree is cut down it will leave a tree stump, which be left to respawn or dug up to gain tree roots and empty the patch.  If a player cuts down a farmed tree and logs out before the tree regrows, it will remain a stump.  As an alternative to chopping the tree themselves, players who do not wish to cut down and dig up a tree can simply use the right-click “clear” option on the tree to instantly remove it. This is faster and more convenient, but no logs or tree roots will be received. Gardeners can also instantly remove a tree if they are paid {{coins|200}}.
+
+Player grown trees and non-player grown (natural) trees are not identical, and there are some differences between the two. For example, players may instantly re-grow a farmed tree using the [[Hydra]]'s special ability and a [[Hydra scroll (Regrowth)]]. On the other hand, certain bonus actions do not work on player grown trees, namely that the [[beaver]] [[familiar]]'s multichop ability cannot be used on these types of trees and neither will the leprechaun's magic of decreasing the probability of a tree falling down after completing the [[Evil Tree]] Distraction and Diversion.
+{{Tree seeds table}}
+
+===Fruit tree===
+{{Main|Fruit Tree Patch}}
+{{see also|Seeds#Fruit trees}}
+There are 8 [[fruit tree patch]]es: at [[Gnome Stronghold]], east of [[Catherby]], west of [[Tree Gnome Village (location)|Tree Gnome Village]], [[Brimhaven]], [[Lletya]], [[Herblore Habitat]], [[Dalia's Tree Nursery]], and in the [[Meilyr]] clan district of [[Prifddinas]]. Before a fruit tree seed can be planted it must be used on a [[plant pot]] filled with soil to create a [[seedling]]. The seedling then needs to be watered. After a few minutes, the seedling will turn into a [[sapling]], which can be planted in a tree patch. Once a fruit tree is fully grown the player may check its health and harvest it to receive 6 fruit. A fruit tree will continue to grow fruit over time, unless it is cut down and its stump dug up, with a new fruit regenerating every 45 minutes. Fruit trees from [[apple tree]]s to [[Palm tree (Farming)|palm tree]]s take 16 hours (6 phases of 160 minutes each) to grow, and fruit trees from [[Ciku tree|ciku]] to [[Carambola tree|carambola]] take around 13.5 hours (5 phases of 160 minutes each) to grow. [[Giant ent]] will increase yields when harvesting fruit trees.
+{{Fruit tree seeds table}}
+
+===Cactus===
+{{Main|Cactus patch}}
+{{see also|Seeds#Cactus}}
+{{see also|Farming/Patch locations#Cactus patches}}
+There is a [[cactus patch]] in [[Al Kharid]], another in [[Menaphos]], a third on northern [[Anachronia]] just south-west of the northern [[totem]] location, and a fourth one south of [[Het's Oasis]]. Cacti grown in these locations will regenerate their produce over time, creating a new crop every 20 minutes. After completion of the [[Hard Desert achievements]] the cactus patches in Al Kharid, Menaphos and Het's Oasis will no longer get diseased and will give double [[cactus spine]]s and [[potato cactus]] when harvesting from a [[Cactus (Farming)|cactus]] or [[Potato cactus (Farming)|potato cactus]]. [[Giant ent]] will increase yields when harvesting cacti.
+{{Cactus seeds table}}
+
+===Mushroom===
+{{Main|Mushroom patch}}
+{{see also|Seeds#Mushroom}}
+There are three [[mushroom patch]]es: one in [[Canifis]], one in [[Tirannwn]] (requires completion of the [[Medium Tirannwn achievements]]) and one in [[City of Um|the City of Um]] (requires 80 [[Necromancy]]). After completing the [[Medium Morytania achievements]] the Canifis mushroom patch will no longer get diseased. A single spore is needed to plant in a mushroom patch. After completion of the [[Elite Morytania achievements]], the harvest from mushroom patches is doubled. The player-owned farm perk [[Player-owned farm#Perks|"uncapped potential"]] from [[Zygomite (player-owned farm)|elder zygomites]] does apply here for an extra 7% chance of harvesting an additional mushroom (or 10% for the tier 2 perk).
+{{Mushroom seeds table}}
+
+===Special patches===
+{{see also|Seeds#Special}}
+{{see also|Farming/Patch locations#Special patches|Farming/Patch locations#Spirit tree patches}}
+The following plants may only be grown in their specific patches. [[Giant ent]] will increase yields when harvesting from the [[nightshade patch]]. 
+{| class="wikitable" style="text-align:center;"
+|-
+! {{scm|Farming}} level
+! Seed
+! Patch
+! Produce
+! Pay
+|-
+| 42
+| [[File:Evil turnip seed 5.png]]<br>[[Evil turnip seed]]
+| [[Evil turnip patch]]
+| [[File:Evil turnip.png]]<br>[[Evil turnip]]
+| class="table-na" | Immune to disease
+|-
+| 53
+| [[File:Jade vine seed.png]]<br>[[Jade vine seed]]<ref group="S">Quest requirement: [[Back to my Roots]]</ref>
+| [[Jade vine patch]]
+| [[Wild jade vine]]
+| [[File:Wildblood hops.png]]<br>10 [[Wildblood hops]]
+|-
+| 63
+| [[File:Cave nightshade seed 5.png]]<br>[[Cave nightshade seed]]
+| [[Nightshade patch]]
+| [[File:Cave nightshade.png]]<br>[[Cave nightshade]]
+| No protections
+|-
+| 72
+| [[File:Calquat tree seed 5.png]]<br>[[Calquat tree seed]]
+| [[Calquat patch]]
+| [[File:Calquat fruit.png]]<br>[[Calquat fruit]]s
+| [[File:Poison ivy berries.png]]<br>8 [[Poison ivy berries]]
+|-
+| 83
+| [[File:Spirit seed 5.png]]<br>[[Spirit seed]]
+| [[Spirit Tree Patch]]
+| {{plinkp|Spirit tree|pic=Spirit tree icon}}<br>[[Spirit tree]]
+| [[File:Monkey nuts.png]] [[File:Monkey bar.png]] [[File:Ground tooth.png]]<br>5 [[monkey nuts]], 1 [[monkey bar]], and 1 [[ground tooth]]
+|-
+| 90
+| [[File:Elder seed 5.png]]<br>[[Elder seed]]
+| [[Elder tree patch]]
+| [[File:Elder logs.png]]<br>[[Elder logs]]
+| [[File:Morchella mushroom.png]]<br>25 [[Morchella mushroom]]
+|-
+| 94
+| [[File:Crystal acorn 5.png]]<br>[[Crystal acorn]]
+| [[Crystal tree patch]]
+| [[File:Crystal tree blossom.png]]<br>[[Crystal tree blossom]]
+| class="table-na" | Immune to disease
+|-
+| 119
+| [[File:Money tree seed 5.png]]<br>[[Money tree seed]]
+| [[Money tree patch]]
+| [[File:Money tree cash bag.png]]<br>[[Money tree cash bag]]
+| class="table-na" | Immune to disease
+|-
+| {{Unknown}}
+| [[File:Heedi's eternal magic sapling.png]]<br>[[Heedi's eternal magic sapling]]<ref group="S">Received from [[Heedi]] after [[The Lute of Love]] achievement</ref>
+| [[Empty tree plot]]
+| [[File:Eternal magic logs.png]]<br>[[Eternal magic logs]]
+| class="table-na" | Immune to disease
+|}
+<references group="S" />
+
+===Herblore Habitat===
+{{see also|Herblore Habitat/Farming|Seeds#Herblore Habitat}}
+Players can use their Farming skill to plant at the patches within [[Herblore Habitat]]. This contains patches for growing [[blossom seed|vine blossoms]], [[vine herb seed|vine herbs]] and [[vine bush seed|vine bushes]] as well as a regular fruit tree patch.
+====Vine flower====
+{| class="wikitable" style="text-align:center;"
+|-
+! {{scm|Farming}} level
+! Seed
+! Produce
+|-
+| 54
+| [[File:Red blossom seed 5.png]]<br>
+[[Red blossom seed]]
+| [[File:Red vine blossom.png]]<br>
+[[Red vine blossom]]
+|-
+| 54
+| [[File:Blue blossom seed 5.png]]<br>
+[[Blue blossom seed]]
+| [[File:Blue vine blossom.png]]<br>
+[[Blue vine blossom]]
+|-
+| 54
+| [[File:Green blossom seed 5.png]]<br>
+[[Green blossom seed]]
+| [[File:Green vine blossom.png]]<br>
+[[Green vine blossom]]
+|}
+
+====Vine herb====
+{| class="wikitable" style="text-align:center;"
+|-
+! {{scm|Farming}} level
+! Seed
+! Produce
+! Pay
+|-
+| 58
+| [[File:Erzille seed 5.png]]<br>
+[[Erzille seed]]
+| [[File:Grimy erzille.png]]<br>
+[[Grimy erzille]]
+| [[File:Green vine blossom.png]]<br>
+3 [[Green vine blossom]]
+|-
+| 65
+| [[File:Argway seed 5.png]]<br>
+[[Argway seed]]
+| [[File:Grimy argway.png]]<br>
+[[Grimy argway]]
+| [[File:Red vine blossom.png]]<br>
+4 [[Red vine blossom]]
+|-
+| 70
+| [[File:Ugune seed 5.png]]<br>
+[[Ugune seed]]
+| [[File:Grimy ugune.png]]<br>
+[[Grimy ugune]]
+| [[File:Blue vine blossom.png]]<br>
+3 [[Blue vine blossom]]
+|-
+| 76
+| [[File:Shengo seed 5.png]]<br>
+[[Shengo seed]]
+| [[File:Grimy shengo.png]]<br>
+[[Grimy shengo]]
+| [[File:Lergberries.png]]<br>
+5 [[Lergberries]]
+|-
+| 80
+| [[File:Samaden seed 5.png]]<br>
+[[Samaden seed]]
+| [[File:Grimy samaden.png]]<br>
+[[Grimy samaden]]
+| [[File:Kalferberries.png]]<br>
+5 [[Kalferberries]]
+|}
+====Vine bush====
+{| class="wikitable" style="text-align:center;"
+|-
+!{{scm|Farming}} level
+!Seed
+!Produce
+!Pay
+|-
+|61
+|[[File:Lergberry seed 5.png]]<br>[[Lergberry seed]]
+|[[File:Lergberries.png]]<br>[[Lergberries]]
+|[[File:Red vine blossom.png]]<br> 3 [[Red vine blossom]]
+|-
+|77
+|[[File:Kalferberry seed 5.png]]<br>[[Kalferberry seed]]
+|[[File:Kalferberries.png]]<br>[[Kalferberries]]
+|[[File:Lergberries.png]]<br> 3 [[Lergberries]]
+|}
+
+===The Arc===
+====Mushrooms====
+{{Main|Mushroom cluster}}
+At level 90 Farming, players can forage for [[Wushanko mushrooms]] on named islands within [[the Arc]], and at level 94 Farming, players can forage for Wushanko mushrooms on the [[Uncharted Isles]]. 41.7 Farming experience is awarded per harvest. The player-owned farm perk [[Player-owned farm#Perks|"uncapped potential"]] from [[Zygomite (player-owned farm)|elder zygomites]] does apply here for an extra 7% chance of foraging an additional mushroom (or 10% for the tier 2 perk).
+
+{| class="wikitable"
+! [[Uncharted Isles]]
+! [[Goshima]]
+! [[The Islands That Once Were Turtles]]
+|-
+|
+* {{plink|Blushroom}}
+* {{plink|Honeyfungus}}
+* {{plink|Sporcini}}
+* {{plink|Inky cap}}
+* {{plink|Arc puffball}}
+* {{plink|Summertwirl}}
+* {{plink|Russula}}
+| valign="top" |
+* {{plink|Wushroom}}
+* {{plink|Immorel}}
+* {{plink|Corpsebloom}}
+* {{plink|Snufftruffle}}
+* {{plink|Buttercap}}
+| valign="top" |
+* {{plink|Wushroom}}
+* {{plink|Lactarius}}
+* {{plink|Paraspore}}
+* {{plink|Purple bellow}}
+* {{plink|Toastool}}
+|}
+
+====Berries====
+{{Main|Berry planter}}
+At level 86 Farming, players can grow and cross-pollinate most berries in the [[berry planter]] on the island of [[Tuai Leit]]. The following berries can be grown:
+{| class="wikitable"
+|-
+! colspan = "4" | Bush
+|-
+| {{plink|Exuberry}}<ref group="arc">Can also be foraged from [[exuberry bush]]es on the [[Uncharted Isles]].</ref>
+| {{plink|Fireberry}}
+| {{plink|Blisterberry}}
+| {{plink|Cocoaberry}}
+|-
+| {{plink|Rumberry}}<ref group="arc">Can also be foraged from [[rumberry bush]]es on Tuai Leit.</ref>
+| {{plink|Stoneberry}}<ref group="arc" name="exc">Can only be obtained from [[Treasure chest (Uncharted Isles)|treasure chests]] on the [[Uncharted Isles]] or as drop from [[Eastern mercenary|Eastern mercenaries]] in the [[Temple of Aminishi]].</ref>
+| {{plink|Mournberry}}
+| {{plink|Gloomberry}}
+|-
+|
+| {{plink|Stormberry}}<ref group="arc" name="exc"/>
+| {{plink|Musaberry}}
+| {{plink|Jitterberry}}
+|-
+|
+|
+| {{plink|Rosaberry}}
+| {{plink|Meloberry}}
+|-
+|
+|
+|
+| {{plink|Smoulderberry}}
+|-
+| 
+|
+|
+| {{plink|Sourberry}}
+|-
+| 
+|
+|
+| {{plink|Squiffberry}}
+|}
+<references group="arc" />
+
+===Combat===
+These seeds can be planted in specific patches and grown into fightable [[monster]]s for [[combat]] experience. [[Jade vine seed]] can be planted on [[jade vine patch]] in [[Ardougne]], players may choose to prune it for Farming experience, but not earning [[slayer]] experience. Vile bloom seed, such as [[devil's snare seed]]s, [[luminous snaggler seed]]s, [[lampenflora seed]]s and [[liverwort seed]]s can be planted on [[fertile soil patch]] in [[Anachronia]], killing them the players may also earn Farming experience.
+
+{| class="wikitable sortable" style="text-align:center"
+! rowspan="2" | Level
+! rowspan="2" | Seed
+! rowspan="2" | Produce
+! rowspan="2" | Pay
+|-
+| 53
+| {{plink|Jade vine seed}}
+| [[Wild jade vine]] for [[Slayer]] or Farming experience
+| 10 x {{plink|Wildblood hops}}
+|-
+| 70
+| {{plink|Devil's snare seed}}
+| [[Devil's snare]] for combat
+| {{na}}
+|-
+| 75
+| {{plink|Luminous snaggler seed}}
+| [[Luminous snaggler]] for combat
+| {{na}}
+|-
+| 82
+| {{plink|Lampenflora seed}}
+| [[Lampenflora]] for combat
+| {{na}}
+|-
+| 90
+| {{plink|Liverwort seed}}
+| [[Liverwort]] for combat
+| {{na}}
+|}
+
+==Player-owned farm==
+{{Main|Player-owned farm}}
+
+==Anachronia Dinosaur Farm==
+{{Main|Anachronia Dinosaur Farm}}
+
+==Het's Oasis==
+{{Main|Het's Oasis#Farming}}
+
+==Temporary boosts==
+{{Main|Temporary skill boost}}
+[[File:Farming Emote.gif|frame|A player wearing a [[Farming cape]] and performing the Skillcape emote]]
+
+{| class="wikitable sortable"
+! Boost
+! Level<br>increase
+! class="unsortable" | Skill<br>reqs
+! style="width: 63%" class="unsortable" | Notes
+|-
+| {{plink|Dreadfowl|pic=Dreadfowl pouch}}
+| 1
+| {{Sc|Summoning|4}}
+| Speak to [[Dreadfowl]].
+|-
+| {{plink|Compost mound|pic=Compost mound pouch}}
+| 1 + 2%
+| {{Sc|Summoning|28}}
+| Speak to [[Compost mound]]. The maximum boost is 3 at level 100 Farming.
+|-
+| {{plink|Stranger plant|pic=Stranger plant pouch}}
+| 1 + 4%
+| {{Sc|Summoning|64}}
+| Speak to [[Stranger plant]]. The maximum boost is 5 at level 100 Farming.
+|-
+| {{plink|Cider}}
+| 1
+| 
+| Heals 140 life points, reduces [[Attack]] and [[Strength]] by 2.
+|-
+| {{plink|Mature cider}}
+| 2
+| 
+| Heals 170 life points, reduces [[Attack]] and [[Strength]] by 5.
+|-
+| {{plink|Cocoaberry}}
+| 2
+| {{Sc|Farming|86}}
+| Requires access to [[The Arc]]. Reduces [[Defence]] by 1 level.
+|-
+| {{plink|Garden pie}}
+| 3
+| 
+| Heals 425 life points per bite.
+|-
+| {{plink|Pork pie}}
+| 5
+| 
+| Heals 1350 [[life points]] and restores 50 [[Summoning points]]. Unlike most pies, only has one bite.
+|-
+| {{plink|Pigswill}}
+| 3
+| 
+| Heals 1100 life points, increases Farming by 3 and reduces [[Attack]] and [[Strength]] by 3.
+|-
+| {{plink|Mature pigswill}}
+| 4
+| 
+| Heals 880 life points, increases Farming by 4, [[Summoning]] by 3, and reduces [[Attack]] and [[Strength]] by 3.
+|-
+| {{plink|Spicy stew}}
+| -6 to 6
+| 
+| Must have 1 to 3 doses of [[brown spice]]; the more doses, the higher the possible boost. Can drain your resource skills, including Farming. Requires completion of [[Recipe for Disaster: Freeing Evil Dave]] quest. Completion of [[Evil Dave's Big Day Out]] quest guarantees a positive boost.
+|-
+| {{plink|Advanced pulse core}}
+| 8
+| 
+| Numerous cores may be needed to achieve a boost to gatherer skills. You do not need to use any cores, and can just be near another player consuming cores to receive the boost.
+|-
+| {{plink|Farming cape}}
+| 1
+| {{Sc|Farming|99}}
+| Operate the cape. Infinite uses.
+|-
+| {{plink|Farming master cape}}
+| 1
+| {{Sc|Farming|120}}
+| Operate the cape. Infinite uses.
+|}
+;Notes
+* None of the boosts are stackable with each other.
+* A percentage boost is always rounded down.
+* If players do not have the required Farming level when they harvest a crop, they will not receive experience. Thus, if a player plans to harvest a crop they do not have the required Farming level for, they should re-boost their stats. However, a player can check the health of a tree and receive experience even without the required level.
+
+==Urns==
+{{Main|Urns}}
+{| class="wikitable align-center-1 align-center-3 align-center-4 align-center-5"
+! colspan="2" | Urn
+! Crafting<br>level
+! Teleport<br>experience
+! With enhancer
+! Accepts
+! Price<ref group="notes" name="Urn cost2">Cost of [[(nr)]], or (no rune), version of urns</ref>
+! Coins/XP
+|-
+| {{Plinkp|Cracked farming urn}}
+| [[Cracked farming urn]]
+| 5
+| 220
+| 275
+| Check health and gathering up to and including level 12
+| {{Coins|{{GEPrice|Cracked farming urn (no rune)}}}}
+| {{Coins|{{GEPrice|Cracked farming urn (no rune)}}/220}}
+|-
+| {{Plinkp|Fragile farming urn}}
+| [[Fragile farming urn]]
+| 18
+| 500
+| 625
+| Check health and gathering up to and including level 30
+| {{Coins|{{GEPrice|Fragile farming urn (no rune)}}}}
+| {{Coins|{{GEPrice|Fragile farming urn (no rune)}}/500}}
+|-
+| {{plinkp|Plain farming urn}}
+| [[Plain farming urn]]
+| 40
+| 900
+| 1125
+| Check health and gathering up to and including level 53
+| {{Coins|{{GEPrice|Plain farming urn (no rune)}}}}
+| {{Coins|{{GEPrice|Plain farming urn (no rune)}}/900}}
+|-
+| {{Plinkp|Strong farming urn}}
+| [[Strong farming urn]]
+| 58
+| 1100
+| 1375
+| Check health and gathering up to and including level 72
+| {{Coins|{{GEPrice|Strong farming urn (no rune)}}}}
+| {{Coins|{{GEPrice|Strong farming urn (no rune)}}/1100}}
+|-
+| {{Plinkp|Decorated farming urn}}
+| [[Decorated farming urn]]
+| 84
+| 1400
+| 1750
+| Check health and gathering up to and including level 120
+| {{Coins|{{GEPrice|Decorated farming urn (no rune)}}}}
+| {{Coins|{{GEPrice|Decorated farming urn (no rune)}}/1400}}
+|-
+| {{Plinkp|Exquisite farming urn}}
+| [[Exquisite farming urn]]
+| 110
+| 2825
+| 3531.2
+| Check health and gathering up to and including level 120
+| {{Coins|{{GEPrice|Exquisite farming urn (no rune)}}}}
+| {{Coins|{{GEPrice|Exquisite farming urn (no rune)}}/2825}}
+|}
+{{Reflist|group=notes}}
+
+==Useful items==
+===Yield and experience boost===
+* A [[giant ent]] is a [[summoning familiar]] that adds, on average, 0.5 extra produce from harvesting [[cactus patches]], [[fruit tree patches]], [[nightshade patch]], and [[bush patches]]. You do not receive additional experience for the additional yielded items.
+* A [[wolpertinger]] is a summoning familiar that will double the yield and experience from harvesting bushes.
+* A [[juju farming potion]] adds a 33% chance to pick an extra herb, giving an average 33% boost to herb yields. You do not receive additional experience for the additional yielded items.
+* [[Dwarven harvester]] in resource mode doubles harvested produce but gives no XP; XP mode gives players double Farming XP but no items.
+* [[Bountiful Harvest 2]] provides a 7% chance of increased crop yields.
+* [[Tirannwn quiver 3]], [[perfect plus potion]] or [[perfect juju farming potion]] provide chance to get more [[harmony moss]].
+* [[Tirannwn quiver 4]] doubles [[crystal tree blossom]]s harvested from a [[Crystal tree (Farming)|player-grown crystal tree]].
+* [[Farming urn]], [[urn enhancer]] and [[torstol incense sticks]] can be used to gain additional Farming experience.
+* [[Brassica primer]] boosts the experience gained from checking the health of and harvesting farming patches by 10%.
+* [[Flower harvester]] ranks are unlocked at Farming levels 35-65. They multiply the number of flowers gained from [[marigolds]], [[nasturtiums]], and [[rosemary]].
+* [[Sydekix's Shop of Balance#Upgrades|Bountiful Harvest]] provides a 50% chance to gain an additional item per harvest from bushes, grape vines, fruit trees, and cacti.
+
+===Seed saving===
+* [[Amulet of bountiful harvest]] is an [[amulet]] that allows a chance to conserve seeds when planting in an [[allotment patch]]- it is not considered very useful as it usually costs more than the seeds it saves.
+* [[Scroll of life]] is a scroll that will permanently allow the player the ability of, when harvesting non-tree non-flower patches, have a 10% chance of receiving seeds back. There is also a 5% chance of getting a seed back from a stump. This requires a Farming level of 25 and a [[Dungeoneering]] level of 25 to use.
+* The [[Modified farmer's hat]] grants a 2% chance of saving seeds when sowing.
+
+===Disease protection===
+* [[Herb protector]] is an item that can be used on a [[herb patch]] to ensure that there is no chance of the planted herb becoming diseased.
+* [[Sprinkler MK1]] is an item that can be used on a [[flower patch]] to keep the adjacent allotment patches watered.
+* [[Farmer's Catalyst fragment]] (or [[Combined Catalyst fragment|combined]]) is an item that can be worn and acts as an unlimited source of [[Plant cure]] for herb patches.
+* [[Pharm Ecology|Pharm ecology]] is a relic power that prevents [[Herb patch|herb patches]] and [[Mushroom patch|mushroom patches]] from disease.
+
+===Teleportation===
+* [[Wilderness sword 1]] gives free teleports to the [[Wilderness herb patch]].
+* [[Explorer's ring 3]] gives free teleports to the [[Falador allotment]].
+* [[Ardougne cloak 1]] gives free [[Kandarin monastery teleport|teleports]] to the [[bush patch]] outside [[Kandarin Monastery]].
+* [[Ardougne cloak 2]] or [[Skills necklace]] gives free teleports to the [[Manor farm allotment]].
+* [[Tirannwn quiver 1]] gives free teleports to the [[fruit tree patch]] in [[Lletya]].
+* [[Tirannwn quiver 3]] gives free teleports to the [[Tirannwn]] [[mushroom patch]].
+* [[Crystal teleport seed]] or [[Attuned crystal teleport seed]] teleports players to [[Crwys Clan]], [[Meilyr Clan]], [[Trahaearn Clan]] and [[Lletya]].
+* [[Juju teleport spiritbag]] or [[witchdoctor mask]] teleports players to [[Herblore Habitat]].
+* [[Arc journal]] gives free teleports to [[Port Sarim]], near [[Quartermaster Gully]] and [[Monk of Entrana]].
+* [[Big Book o' Piracy]] gives teleports to [[Harmony Island]] [[allotment patch]].
+* [[Spirit tree re-rooter]] acts as a portable [[spirit tree]] usable anywhere and can travel to any spirit tree locations; it therefore gives a helpful teleport to the [[bush patch]] on [[Etceteria]] from the inventory.
+* [[Portable fairy ring]] acts as a portable [[fairy ring]] usable anywhere and can travel to any fairy ring locations; it therefore gives a helpful teleport to the [[mushroom patch]] and [[Morytania allotment]] in [[Canifis]] from the inventory.
+* [[Ectophial]] gives free teleports to the [[Ectofuntus]] near [[Morytania allotment]].
+* [[Modified farmer's hat]] gives free teleports to the [[Morytania allotment]].
+* [[Modified botanist's mask]] gives free teleports to the [[Catherby allotment]].
+* [[Rimmington tablet]] gives teleports to [[Rimmington]] [[bush patch]].
+* [[Master quest cape]] or [[Combat bracelet]] gives free teleports to the [[bush patch]] near [[Champions' Guild]].
+* [[Imperial district teleport]] or [[Sceptre of the gods]] gives teleports to [[Imperial District]] [[cactus patch]].
+* [[Ring of Wealth]], [[Ring of Fortune]] or [[Luck of the Dwarves]] gives free teleports to the [[Miscellania]], provides a way to the [[Etceteria]] [[bush patch]], other than fairy ring and spirit tree.
+* [[Grace of the elves]] gives teleports to various [[Skill portal|attuned locations]] like [[Anachronia Dinosaur Farm]], [[Jadinko Lair]] near Herblore Habitat, or [[Menaphos VIP skilling area]] near Imperial District cactus patch, or gains convenient access to fairy ring, or spirit tree through [[Tree Gnome Stronghold]].
+* [[Nature's sentinel outfit]] or its variants for various teleports.
+* [[Amulet of nature]] grants unlimited teleports to any one farming patch, useful for patches like most [[hops patch]]es or the [[nightshade patch]] which are distant from their nearest teleport options.
+
+===Quality of life===
+* [[Farming cape]] (or [[Farming master cape]]) to utilise the associated perk for a chance to instantly harvest all remaining resources from a crop. [[Farming master cape]] notes the harvested crops automatically.
+* A [[Patch bomb]] allows the player to instantly harvest and note an entire patch.
+* [[Herb bag]] and [[Seed bag]] are used to save [[inventory space]] which store [[grimy herbs]] and [[seeds]].
+* [[Greater runic staff]] charged with [[Remote Farm]] and/or [[Fertile Soil]]. Players can have 2 staves in their inventory and switch between each one depending on what is required.
+* [[Supreme growth potions]] rapid-grows the plant to become ready for harvest.
+* [[Sydekix's Shop of Balance#Upgrades|Speedy Growth]] makes herb patches skip their first growth cycle, reducing their total growth time by 20 minutes.
+
+===Farmer's outfit===
+* The [[Master farmer outfit]], [[Animal farmer outfit|animal]], [[Crop farmer outfit|crop]] and [[tree farmer outfit]]s offers a range of various benefits.
+
+==Cape of Accomplishment==
+The [[Farming cape]] can be bought from [[Martin the Master Gardener]] for 99,000 coins upon achieving level 99 in Farming. The [[Farming master cape]] can be bought from [[Martin the Master Gardener]] for 120,000 coins upon achieving level 120 in Farming.
+The Farming cape's perk provides a chance to instantly harvest and note all remaining resources from a crop (stacks with juju farming potion and [[Bountiful Harvest 2]]). The Farming master cape automatically treats Farming patches with supercompost in addition to previous perk.
+
+==Skilling pet (Brains)==
+[[File:Brains chathead.png|left|100px]]
+{{Main|Brains}}
+Like all skills, there is a [[skilling pet]] obtainable from training this skill. The pet for the Farming skill is called Brains.
+{{Clear|left}}
+
+==Quests with a Farming requirement==
+{{list|c=2
+|{{Quest skill requirement|Farming|icon=yes}}
+}}
+
+==Quests for Farming experience==
+{{Main|Quest experience rewards#Farming}}
+<!-- Edit at Template:Farming Experience Rewards table -->
+{{Farming Experience Rewards table}}
+
+==Gallery==
+<gallery mode="packed" heights="150">
+Fruit Trees concept art.jpg|Concept art of the fruit trees released with {{UD|The Ranch Out of Time: Farming and Herblore 120}}
+Fruit Bushes concept art.jpg|Concept art of fruit bushes released with {{UD|The Ranch Out of Time: Farming and Herblore 120}}
+</gallery>
+
+==Achievements==
+{{Main|Farming achievements}}
+Most of the achievements in the Farming subcategory of the [[Skills achievements]] are related to the [[player-owned farm]], 10 of which are hidden achievements.
+
+* {{Achievement|Smartest Harvest}}
+* {{Achievement|Gotta Patch 'Em All}}
+* {{Achievement|Herb Your Enthusiasm}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Game Jam Farming Strike - This Week In RuneScape|date=6 May 2025}}
+** Existing grapevine seeds and grapevines have been renamed to [[godly grapevine seed]]s and [[godly grapevines]] respectively.
+** Added a new low-level [[grapevine seed]] that can be obtained from various low- to mid-level monsters to grow existing [[grapes]].
+** [[Reeds (Farming)|Reeds]] and godly grapevines are no longer more likely to get diseased when watered.
+** When clearing grapevines or godly grapevines, the frame will no longer be removed.
+** Players can now use [[compost]] on a [[Hops Patch|hops patch]] that already has a [[Vine frame|frame]] in it.
+** Fixed an issue with godly grapevines sometimes not rewarding the correct godly grapevine when using a specific type of compost.
+** Added tooltips to the [[magic secateurs]] and the [[amulet of nature|nature amulet]].
+*** Adjusted how different farming boosting items interact with each other. This includes magic secateurs, the nature amulet, the [[Ring of Whispers|ring of whispers]] and the [[harvest potion]].
+**** E.g. previously the Ring of whispers had no effect on farming output unless another boost was also equipped.
+** Fixed a bug where players couldn't get multiple [[ranarr seed]]s from [[managing Miscellania]].
+** Players no longer require a [[Farming reputation|Farming Reputation]] of 4,000 to unlock the ability to grow a 4th [[Spirit Tree (Farming)|spirit tree]].
+*** Farming 114 is the only requirement to do so.
+** Achieving a reputation of 4,000 now instead unlocks an increased chance of getting unchecked animals.
+** The '[[Flower harvester|Flower Harvester]]' unlock levels have been reduced to levels 35, 55 and 65 respectively.
+** Players will now always harvest a minimum of 3 flowers ([[nasturtium]], [[rosemary]], [[marigolds]]).
+** The grandmaster tier of the 'Flower Harvester' unlock has been removed.
+** The 'Everlasting Incense' unlock from the [[Sydekix's Shop of Balance|Garden of Kharid]] has been replaced by the new unlock called 'Makes-cense'.
+*** 'Makes-cense' provides a 10% chance to make an extra [[incense sticks|incense stick]] when adding the herb.
+*** By default, incense sticks and prayer powders are no longer cleared upon death.
+** Rebalanced some XP:
+*** The [[Cave nightshade (Farming)|cave nightshade]] XP has been reduced, but the harvest quantity has been increased.
+*** The [[jade vine|jadevine]] XP has been increased.
+** Made various improvements to the Farming code. This is more of an internal thing but seriously Sponge is doing the lords work.
+** [[Seeds#Herbs|Herb seeds]], [[Herbs#Clean versus grimy|grimy herbs, clean herbs]], [[unfinished potions]], as well as [[Herb patch|herb farming patches]] have been recoloured to be more consistent. It should be much easier from now to tell them apart! Thanks to everyone who has given feedback via social media.
+** Generic names and examines of herb patches (such as "Herbs", "Some herbs are growing in this patch" and "Fully grown herbs") have been replaced by whatever players have planted in the respective patches (for example "[[Avantoe]]", "Avantoe is growing in this patch" and "Fully grown avantoe").
+*** Note: Diseased herbs are still all using the same models, but have had their generic texts replaced, too. For example, instead of "Diseased herbs" and "These herbs have become diseased" they will now mention the herb's name, i.e. "[[Dwarf weed]] (diseased)" and "Some diseased dwarf weed. You can cure it by using a plant cure on it".
+** The right-click "Guide" option should now be available at all herb patches and will consistently open the Farming skillguide with the "Herbs" filter active.
+** The right-click option "Clear" is now consistently available whenever a herb is fully grown, and removes the crops instead of harvesting them.
+** Players now have a chance of 1/60 to receive [[harmony moss]] from the [[Herb patch (Trollheim)|Trollheim farming patch]] if they're using a [[perfect juju farming potion]].
+** Unfinished herb potions have been renamed from 'Herb potion (unf)' to 'Herb potion (unfinished)'.
+** The tooltip of the perfect juju farming potion has been amended and now mentions a varying chance to receive harmony moss when harvesting from regular farming patches. The chances are as follows:
+*** 1/40 chance from [[tree patch]]es
+*** 1/20 chance from [[fruit tree patch]]es
+*** 1/81 chance from [[allotment patch]]es
+*** 1/32 chance from [[hops patch]]es
+*** 1/24 chance from [[bush patch]]es
+*** 1/3 chance from [[spirit tree patch]]es
+*** 1/90 chance from [[flower patch]]es
+*** 1/5 chance from [[mushroom patch]]es
+*** 1/24 chance from [[cactus patch]]es
+*** 1/5 chance from the [[nightshade patch]]
+*** 1/60 chance from [[herb patch]]es
+*** Guaranteed from the [[elder tree patch]]
+** The examine options of seeds have been made more consistent and will now mention the Farming level required to plant them.
+** Some typos related to herbs and seeds have been fixed.
+
+* {{UL|type=patch|update=Chill Beach Week - This Week In RuneScape|date=1 July 2024}}
+** Removed a skill check so that clearing a Farming patch should now be faster and more consistent for lower-level players.
+
+* {{UL|type=patch|update=Prepping For Fort Forinthry - This Week In RuneScape|date=6 February 2023}}
+** Fixed an issue causing items in the player's backpack to disappear after curing a farming patch.
+
+* {{UL|type=patch|update=Max FSW XP & DXP LIVE Continues! - This Week In RuneScape|date=14 November 2022}}
+** When using an Ent Familiar the player should have a 50% chance to increase Farming yield by one.
+
+* {{UL|type=update|update=Garden of Kharid & DXP: LIVE Friday! - This Week In RuneScape|date=7 November 2022}}
+** The contents of the patches will no longer die. Instead, the diseased patch will remain in this state until cured.
+** [[Farmer's Catalyst fragment]] will cure diseased patches when worn, and will grant [[shadow-infused herb]]s whenever a patch is cured with it.
+** [[Miraculous treatment (historical)|Miraculous treatment]] will be replaced with a [[liquid patch bomb]], which works the same as regular [[patch bomb]]s but will be made with [[Invention]].
+** [[Compost Bin]]s will access a single compost mound which holds up to 1,000 of each processed compost type and up to 1,000 of each unprocessed type.
+** The bins will process three units of compost every five minutes.
+** All Compost Bins will be graphically updated.
+** The [[Compost potion|Super Compost Potion]] now converts 15 [[compost]] (starting with unprocessed compost) to processed [[supercompost]].
+** [[Compost mound]]'s familiar scroll, [[Compost Mound scroll (Generate Compost)|Generate Compost]], will places 15 compost into the Compost Bin, with a 10% chance to get supercompost. Cast the special on any Bin to use it.
+** [[Player-owned farm]] bull perk will offer a 1 in 5 or 1 in 3 chance to prevent half of the compost being processed from being consumed. This chance rounds down.
+** Belladonna patch will be renamed the [[nightshade patch]].
+** Belladonna seeds will be renamed to cave nightshade seeds.
+** The patch will be updated to work in a similar manner to herb patches, granting a minimum of three produce, and working with compost and other buffs.
+
+* {{UL|type=ninja|update=Scattershot Ninja Strike - This Week In RuneScape|date=18 July 2022}}
+** Leprechauns now confirm successful noting of produce by using items with an infobox.
+** Leprechauns and Farmers now remain in place rather than wandering about the farm.
+** Farmers now offer items for sale in a Shop rather than through dialogue.
+** Farmers now have Pay as their left-click option.
+
+* {{UL|type=update|update=This Week In RuneScape: The Croesus Front|date=27 September 2021}}
+** The XP curve for lamps and stars now scales to 120 for [[Archaeology]], [[Dungeoneering]], [[Slayer]], Farming, [[Herblore]], and [[Invention]].
+
+* {{UL|type=patch|update=This Week In RuneScape: Improvements, Fixes & Senntisten Archaeology|date=9 August 2021}}
+** The latest fruit trees will no longer give players Double XP when the [[Farming cape]] is equipped.
+
+* {{UL|type=patch|update=This Week In RuneScape (13/07/20)#Fixes|date=13 July 2020}}
+** Harvesting a single Farming patch will no longer produce the message "The patch bomb has no effect on produce in this state."
+ 
+* {{UL|type=patch|update=Patch Notes (6 January 2020)|date=6 January 2020}}
+** The Farming [[Challenge System|daily challenge]] now states all of its requirements correctly.
+
+* {{UL|type=patch|update=Patch Notes (9 December 2019)|date=9 December 2019}}
+** Typo has been corrected when trying to harvest crop you don't have the level for.
+** The Castle Wars tickets obtained from farming requests are now added directly to your currency pouch. An option to add the previously defective castle wars tickets to your currency pouch has been added.
+** Adjusted the soil in the Falador tree patch so that it looks consistently level.
+
+* {{UL|type=update|update=Game Update: The Ranch Out of Time, Farming 120, Herblore 120 & Yak Track|date=25 November 2019}}
+** Farming's level cap has been increased to 120. Several new crops were introduced.
+
+* {{UL|type=patch|update=Patch Notes (16 September 2019)|date=16 September 2019}}
+** Removed a short delay when checking berry bushes.
+
+* {{UL|type=patch|update=Patch Notes (22 July 2019)|date=22 July 2019}}
+** An issue resulting in trees being chopped down when the player has a lower farming level than required has been fixed.
+
+* {{UL|type=patch|update=Patch Notes (1 April 2019)|date=1 April 2019}}
+** Implemented low level Farming skill audio improvements.
+
+* {{UL|type=patch|update=Patch Notes (1 October 2018)|date=1 October 2018}}
+** The farming skill guide will now correctly show farming fragment rates at level 120.
+
+* {{UL|type=ninja|update=Patch Notes (6 February 2017)|date=6 February 2017}}
+** You can now add compost to a patch after planting something.
+
+* {{UL|type=patch|update=Patch Notes (19 September 2016)|date=19 September 2016}}
+** Fixed an issue allowing [[Ironmen]] to prune other players' plants.
+
+* {{UL|type=ninja|update=Patch Notes (18 July 2016)|date=18 July 2016}}
+** Removed the delay when checking the health of a fruit tree.
+
+* {{UL|type=ninja|update=Patch Notes (1 February 2016)|date=1 February 2016}}
+** Graphically updated fruit trees grown with the Farming skill.
+
+* {{UL|type=ninja|update=Patch Notes (1 February 2016)|date=1 February 2016}}
+** [[Bucket]]s and [[plant pot]]s may now be automatically discarded when farming with new skilling options in Esc -> Gameplay -> Misc [[Settings]].
+
+* {{UL|type=ninja|update=Patch Notes (2 November 2015)|date=2 November 2015}}
+** The harvesting animation is now smoother.
+
+* {{UL|type=ninja|update=Patch Notes (23 February 2015)|date=23 February 2015}}
+** Farming patch locations and their borders have been updated.
+
+* {{UL|type=patch|update=Patch Notes (16 February 2015)|date=16 February 2015}}
+** Farmer payments for elder trees are now shown in the Farming skill guide.
+
+* {{UL|type=ninja|update=Patch Notes (19 January 2015)|date=19 January 2015}}
+** Players will now receive a message in their chatbox when a gardener agrees to look after a patch.
+
+* {{UL|type=patch|update=Patch Notes (6 October 2014)|date=6 October 2014}}
+** Elves tending farming patches will no longer perform an unconvincing impersonation of a leprechaun when the player claims Evil Tree rewards.
+
+* {{UL|type=patch|update=Patch Notes (14 August 2012)|date=14 August 2012}}
+** The animation for picking herbs no longer jerks.
+
+* {{UL|type=patch|update=Patch Notes (13 March 2012)|date=13 March 2012}}
+** The animation for picking herbs from a Farming spot has been updated.
+
+* {{UL|type=patch|update=Patch Notes (26 July 2011)|date=26 July 2011}}
+** Chopping a fruit tree using a Dwarven Army Axe now uses the correct axe animation.
+
+* {{UL|type=patch|update=Patch Notes (9 November 2010)|date=9 November 2010}}
+** Water on allotments now looks similar in any graphical mode.
+
+* {{UL|type=patch|update=Patch Notes (21 September 2010)|date=21 September 2010}}
+** Adjusted the models used for watered farming patches to stop them flickering.
+
+* {{UL|type=patch|update=Patch Notes (25 May 2010)|date=25 May 2010}}
+** Updated a large amount of the older Farming code.
+** You will now get consistent messages when watering fruit or tree saplings.
+
+* {{UL|type=update|update=Slayer Challenges|date=21 April 2010}}
+** Farming patches now have a clear option for various dead crops, as well as a rake option for weeds.
+
+* {{UL|type=patch|update=Patch Notes (3 December 2009)|date=3 December 2009}}
+** Flattened out a herb farming patch.
+
+* {{UL|type=patch|update=Patch Notes (7 October 2009)|date=7 October 2009}}
+** Improved farmers’ animations with rakes and spades to be smoother.
+ 
+* {{UL|type=patch|update=Patch Notes (21 July 2009)|date=21 July 2009}}
+** Removed a sound when checking the health of a cactus.
+
+* {{UL|type=patch|update=Patch Notes (3 March 2009)|date=3 March 2009}}
+** The Farming Skillguide appeared to be missing its ‘Milestones’ section.
+
+*{{UL|type=update|update=Herbal_Remedies|date=10 September 2007}}
+** Herb farming now results in growing grimy herbs.
+
+* {{UL|update=Farming|date=11 July 2005}}
+** '''Farming''' skill added to game.
+** Today we have introduced the long-awaited and much-discussed new skill for members - the Farming skill!
+** The Farming skill allows you to grow a wide range of resources from seed to harvest, for use in the Cooking, Herblore and Crafting skills, as well as simply growing your own food. The skill centres around a new addition to the world of RuneScape - the Farming patch. There are a number of different types of patch - vegetable, tree and herb patches being some of these - and are located right across the world map, indicated by a new spade icon. You may find that the patches are rather overgrown with weeds to start with, so keep your rake handy.
+** You will only see the crops you have grown yourself in the farming patches. You won't see other people's. Otherwise the farming patches would always be full of other people's crops and you wouldn't be able to grow anything.
+** There are four main areas where you can get started: near Falador, Catherby, Ardougne and Port Phasmatys. There are Farming shops close by each of these areas, which stock all the tools that you will need to start cultivating your crops. If the shops run out of stock there are gardeners near these patches that you can buy some of the tools from. The gardeners are also more than pleased to give out Farming advice, being experts in their field.
+** We have filled the Farming skill up with many types of crop for you to grow, and details of these and their skill-level requirements can be found by clicking on the in-game skill guide, and also on the manual page.
+** Good luck, tend to your patches, and don't get your fingers shut in the compost bin!
+}}
+
+==Trivia==
+[[File:Login server old3.png|thumb|width=310x310|The login page when the Farming skill came out]]
+{{listen
+|filename = Ground_Scape.ogg
+|align    = right
+|title    = Farming login music - Ground Scape
+|desc     = 
+}}
+* Following the [[Update:Garden of Kharid & DXP: LIVE Friday! - This Week In RuneScape|7 November 2022 update]], crops can no longer die.
+* For a few weeks before the Farming [[skill]] was released in [[July]] [[2005]], all [[herb seed]]s were simply named 'herb seeds' and different types of seeds would form different stacks in players' inventories and banks.
+* Within the first several days upon release of the Farming Skill, players would plant seeds followed by quickly digging them up and replanting to gain quick Farming experience at a low level. Jagex realised this and later removed it from the game. The update only allowed players to dig up an allotment once it was fully grown, diseased, or dead.
+* When planting plants in your house garden (or Formal Garden) you will get the same amount of Farming experience as well as Construction experience. These plants cannot be planted anywhere but the [[player-owned house]].
+* When you have planted something in a Member's server and did not harvest your yields and then you return to free-to-play, your plants will still be there even though you cannot harvest them.
+* If the player chooses to pay a farmer to look after their crops, and have both noted and unnoted forms in inventory, the farmer would always take the unnoted ones.
+* When Farming was released, the login screen was changed temporarily. Vines hung from the top of the screen covering most of the wall, and some ivy was growing along the floor. The pillars were replaced with curved trees.
+* In ''[[Old School RuneScape]]'', logouts and world-hopping no longer makes a growth tick never happen after the [[osrsw:Update:Farming Timer Rework & Skilling QoL|Farming Timer Rework & Skilling QoL update]]. In ''[[RuneScape]]'', the issue still exists.
+* Farming was the first skill in the game to change the login screen for its update.
+* Farming patches act in various ways in [[free-to-play]]:
+** [[Allotment patch]]es, [[Flower Patch]]es (except [[Flower patch (Wilderness)]]) and [[Hops Patch]]es can be used normally.
+** [[Herb patch]]es can be weeded and composted, but nothing can be planted in them ([[guam seed]] is the lowest level at 9 and f2p is capped at 5). The [[Evil turnip patch]] can be weeded but nothing can be planted.
+** [[Tree patch]]es and [[Bush Patch]]es show a pop up saying only members can interact with them. The only reachable [[Mushroom patch]] in free-to-play is in the [[City of Um]] and requires 80 [[Necromancy]], and it uses its own message preventing free players or members without 80 Necromancy from interacting with it.
+** The [[Flower patch (Wilderness)]], [[Cactus patch]]es, [[Spirit Tree Patch]]es, and the [[Nightshade patch]] are not even clickable as a piece of scenery or examined.
+** The [[Fruit Tree Patch]] in [[Dalia's Tree Nursery]] requires the members-only [[The Lute of Love]] task to interact. The one in [[Catherby]] can be right-clicked, but as it is in a members-only area, does not yield even an examine text.
+
+==See also==
+* [[Seeds]]
+* [[Farming/Patch locations]]
+* [[Farming/Experience table]], a list of all Farming experience sources
+* [[Farming/Level up table]], a list of all requirements and unlockables within the Farming skill
+* [[Grand Exchange Market Watch/Farming]]
+* [[Calculators#Farming|Farming Calculators]]
+* [[Quest experience rewards#Farming|Quest experience rewards - Farming]]
+
+==References==
+{{reflist}}
+
+{{Farming}}
+{{Skills}}
+[[pt:Agricultura]]

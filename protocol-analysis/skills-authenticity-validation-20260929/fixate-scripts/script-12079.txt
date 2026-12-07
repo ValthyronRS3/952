@@ -1,0 +1,48 @@
+SCRIPT 12079 SWITCHES []
+0 035e iload        0
+1 0511 push         (0, -1)
+2 0647 branch_eq    1
+3 0713 branch       2
+4 0511 push         (2, '')
+5 0495 return       0
+6 035e iload        0
+7 0511 push         (0, 32880)
+8 072a              0
+9 0592 istore       3
+10 035e iload        0
+11 0511 push         (0, 32784)
+12 0511 push         (0, 0)
+13 07a3              0
+14 0717 sstore       0
+15 035e iload        3
+16 0511 push         (0, 2)
+17 03f2              1
+18 0713 branch       3
+19 025a sload        0
+20 0495 return       0
+21 0713 branch       23
+22 035e iload        1
+23 035e iload        2
+24 0454              1
+25 0713 branch       8
+26 025a sload        0
+27 0511 push         (2, ' ')
+28 035e iload        1
+29 0511 push         (0, 10)
+30 02b5              0
+31 0267              3
+32 0495 return       0
+33 0713 branch       11
+34 025a sload        0
+35 0511 push         (2, ' ')
+36 035e iload        1
+37 0511 push         (0, 10)
+38 02b5              0
+39 0511 push         (2, '-')
+40 035e iload        2
+41 0511 push         (0, 10)
+42 02b5              0
+43 0267              5
+44 0495 return       0
+45 0511 push         (2, '')
+46 0495 return       0

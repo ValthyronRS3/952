@@ -1,0 +1,35 @@
+{
+  "cache": "paired read-only cache index 5",
+  "observed_problem": "Private houses copied only source chunks (507,273) through (512,278); all surrounding dynamic chunks were SKIP.",
+  "complete_scene": {
+    "source_tile": [3904, 1984],
+    "size_tiles": [320, 320],
+    "source_squares_inclusive": [[61, 31], [65, 35]],
+    "planes_preserved": [0, 1, 2, 3],
+    "non_ocean_terrain_bounds_inclusive": [[3958, 2020], [4164, 2258]],
+    "mountain_peak_tile": [4031, 2241],
+    "mountain_peak_height": 504,
+    "ocean_overlay": 112,
+    "ocean_perimeter_tiles": 1276,
+    "raw_locations_by_plane": {"0": 22983, "1": 109},
+    "effective_location_slots_outside_personal_plot": 20335
+  },
+  "personal_plot": {
+    "source_tile": [4056, 2184],
+    "scene_offset": [152, 200],
+    "size_tiles": [48, 48],
+    "durable_room_and_furniture_coordinates": "Unchanged, relative to the same north plot.",
+    "scope": "Replace only the north plot objects; retain authored terrain, coastline, mountain, other empty plots and hub scenery. Only the north plot is editable."
+  },
+  "user_coordinate": {
+    "tile": [4063, 2145, 0],
+    "setting": "Homestead central hub outside the five build plots",
+    "nearby_portal": {"object": 139140, "name": "Homestead portal", "tile": [4072, 2151, 0]},
+    "nearby_plot_sign": {"object": 139141, "name": "Plot 1", "tile": [4062, 2154, 0]}
+  },
+  "verification": "Decoded all 25 map archives with tools/map950.py; checked all 102400 ground tiles for coastline bounds and perimeter, and all loc records. Native950HousingSceneAcceptance independently checks all 6400 palette entries, preserved source object slots, cross-square room/furniture overlay, unsupported upper floors, Alfred arrival and rebuild timing.",
+  "baseline_backup": {
+    "directory": "implementation-backup/housing-fixes-20261001/scenery",
+    "source": "Existing temp/npcspawns3/wt/wilderness snapshot; compared line diffs and confirmed that differences are solely this change's hunks, preserving all later room/portal/staircase fixes."
+  }
+}

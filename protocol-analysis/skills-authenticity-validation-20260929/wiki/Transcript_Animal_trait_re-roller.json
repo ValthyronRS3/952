@@ -1,0 +1,12 @@
+{
+  "source": "https://runescape.wiki/w/Transcript%3AAnimal_trait_re-roller",
+  "fetchedAt": "2026-09-30T11:33:03.624Z",
+  "parse": {
+    "title": "Transcript:Animal trait re-roller",
+    "pageid": 681439,
+    "revid": 36452527,
+    "wikitext": {
+      "*": "{{Dialogue|item}}\n\n==Using on an animal==\n* {{tselect|Which trait would you like to re-roll?}}\n** {{topt|[Trait 1]}}\n*** {{tcond|If the player is carrying more re-rollers:}}\n**** {{tselect|Are you happy with [New trait]?}}\n***** {{topt|Yes}}\n****** {{tact|end}}\n***** {{topt|No (re-roll)}}\n****** {{tact|initial}}\n** {{topt|cond=If the animal has a second trait:|[Trait 2]}}\n*** {{tact|above}}\n** {{topt|cond=If the animal has a third trait:|[Trait 3]}}\n*** {{tact|above}}\n** {{topt|Cancel re-roll.}}\n*** {{tact|end}}"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+SCRIPT 9761 SWITCHES []
+0 0511 push         (0, 17603)
+1 0592 istore       2
+2 035e iload        1
+3 0511 push         (0, 1)
+4 0647 branch_eq    1
+5 0713 branch       2
+6 0511 push         (0, 17602)
+7 0592 istore       2
+8 0511 push         (0, 0)
+9 0511 push         (0, 9)
+10 0511 push         (0, 8839)
+11 035e iload        0
+12 067c              0
+13 0592 istore       3
+14 035e iload        2
+15 035e iload        3
+16 033b              0
+17 0495 return       0

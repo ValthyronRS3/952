@@ -1,0 +1,79 @@
+SWITCHES []
+0 035e iload        3
+1 08ac              0
+2 0592 istore       4
+3 035e iload        0
+4 0511 push         (0, 2)
+5 0647 branch_eq    1
+6 0713 branch       9
+7 035e iload        1
+8 0895 gosub        20666
+9 0592 istore       4
+10 035e iload        4
+11 0511 push         (0, 0)
+12 073d              1
+13 0713 branch       1
+14 0495 return       0
+15 0713 branch       5
+16 035e iload        4
+17 0511 push         (0, 1)
+18 073d              1
+19 0713 branch       1
+20 0495 return       0
+21 0511 push         (0, -1)
+22 0592 istore       5
+23 035e iload        5
+24 0511 push         (0, 1)
+25 001d add          0
+26 0511 push         (0, 10)
+27 02b5              0
+28 0717 sstore       0
+29 035e iload        5
+30 0511 push         (0, 1)
+31 001d add          0
+32 0592 istore       5
+33 035e iload        5
+34 035e iload        4
+35 03f2              1
+36 0713 branch       37
+37 035e iload        1
+38 035e iload        5
+39 0895 gosub        20665
+40 0717 sstore       0
+41 0511 push         (0, 97976345)
+42 035e iload        5
+43 0511 push         (0, 0)
+44 0511 push         (0, 0)
+45 0511 push         (0, 1)
+46 0511 push         (0, 1)
+47 0511 push         (0, 25)
+48 0511 push         (0, 25)
+49 0511 push         (0, 0)
+50 0511 push         (0, 0)
+51 0511 push         (0, 4479)
+52 025a sload        0
+53 0895 gosub        7852
+54 0511 push         (0, 1)
+55 06cb              0
+56 035e iload        5
+57 0511 push         (0, 0)
+58 0647 branch_eq    1
+59 0713 branch       2
+60 0511 push         (0, 1)
+61 05a1              0
+62 0511 push         (0, 1)
+63 0511 push         (2, 'Select')
+64 083c              0
+65 0511 push         (0, 19716)
+66 035e iload        0
+67 035e iload        1
+68 035e iload        2
+69 035e iload        5
+70 035e iload        4
+71 0511 push         (2, 'iiiii')
+72 006a              0
+73 0713 branch       -45
+74 0511 push         (0, 0)
+75 0511 push         (0, 97976345)
+76 00e4              0
+77 0495 return       0

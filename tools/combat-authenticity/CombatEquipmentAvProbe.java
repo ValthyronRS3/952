@@ -1,0 +1,3 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.ItemDefinitions;import com.rs.cache.loaders.rs3.RS3ClientScriptMap;import java.nio.file.Paths;import java.util.*;
+public final class CombatEquipmentAvProbe{public static void main(String[]args)throws Exception{Cache.initFlatReadOnly(Paths.get(args[0]));int augmented=Native950InventionItems.augmentedId(4151);for(int id:new int[]{4151,augmented,14632,36619,36620}){ItemDefinitions d=Native950CacheItems.definition(id);int profile=d.getCSOpcode(686,-1);System.out.println("ITEM "+id+" "+d.name+" profile="+profile+" anticipation="+RS3ClientScriptMap.getMap(6698).getValue(profile)+" params="+(d.clientScriptData==null?null:new TreeMap<Integer,Object>(d.clientScriptData)));}System.exit(0);}}

@@ -1,0 +1,99 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 2 of 80 rows are blocked.
+#
+# 80 source rows -> 80 placed rows over 26 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS2 shilo-taibwowannai (29 Sep 2026, hand edit): the Tai Bwo Wannai Trio stall keepers stand in the
+# village only after the quest (wrappers 2484/2486/2488 are invisible at state 0 -> 1164/1166/15784). Default
+# world = before the quest: Tamayu 1167 stays at Tai Bwo Wannai mine 2844,3042 (stall duplicate removed),
+# Tiadeche 1163 is placed by musapoint at 2912,3118 (stall duplicate removed), Tinsay 1165 moved to his
+# pre-quest Cairn Isle pin 2764,2976 (wiki map1, wrapper 2485 -> 1165).
+41	2780	3064	0	5	Chicken	taibwowannai
+1017	2788	3061	0	5	Chicken	taibwowannai
+1017	2805	3064	0	5	Chicken	taibwowannai
+41	2808	3067	0	5	Chicken	taibwowannai
+2523	2759	3096	0	0	Fanellaman	taibwowannai
+8041	2795	3104	0	0	Imiago	taibwowannai
+2520	2794	3065	0	0	Gabooty	taibwowannai
+13100	2787	3013	0	5	Hobgoblin	taibwowannai
+13100	2791	3012	0	5	Hobgoblin	taibwowannai
+13100	2794	3012	0	5	Hobgoblin	taibwowannai
+2526	2799	3047	0	0	Jagbakoba	taibwowannai
+560	2766	3122	0	0	Jiminua	taibwowannai
+62	2810	2987	0	5	Jungle spider	taibwowannai
+62	2812	2999	0	5	Jungle spider	taibwowannai
+62	2814	2996	0	5	Jungle spider	taibwowannai
+62	2780	3029	0	5	Jungle spider	taibwowannai
+62	2780	3031	0	5	Jungle spider	taibwowannai
+62	2777	3116	0	5	Jungle spider	taibwowannai
+62	2796	3104	0	5	Jungle spider	taibwowannai
+62	2796	3116	0	5	Jungle spider	taibwowannai
+62	2797	3112	0	5	Jungle spider	taibwowannai
+62	2798	3107	0	5	Jungle spider	taibwowannai
+62	2799	3115	0	5	Jungle spider	taibwowannai
+62	2844	3061	0	5	Jungle spider	taibwowannai
+62	2850	3063	0	5	Jungle spider	taibwowannai
+62	2853	3054	0	5	Jungle spider	taibwowannai
+62	2855	3085	0	5	Jungle spider	taibwowannai
+62	2855	3089	0	5	Jungle spider	taibwowannai
+62	2857	3085	0	5	Jungle spider	taibwowannai
+62	2858	3083	0	5	Jungle spider	taibwowannai
+62	2858	3092	0	5	Jungle spider	taibwowannai
+62	2861	3082	0	5	Jungle spider	taibwowannai
+62	2861	3088	0	5	Jungle spider	taibwowannai
+62	2862	3081	0	5	Jungle spider	taibwowannai
+62	2864	3084	0	5	Jungle spider	taibwowannai
+62	2864	3088	0	5	Jungle spider	taibwowannai
+62	2866	3081	0	5	Jungle spider	taibwowannai
+62	2867	3086	0	5	Jungle spider	taibwowannai
+62	2868	3084	0	5	Jungle spider	taibwowannai
+2514	2799	3084	0	0	Karaday	taibwowannai
+2511	2786	3074	1	0	Layleen	taibwowannai
+2508	2794	3076	0	0	Mamma Bufetta	taibwowannai
+132	2787	3002	0	5	Monkey	taibwowannai
+132	2790	2997	0	5	Monkey	taibwowannai
+132	2792	2994	0	5	Monkey	taibwowannai
+132	2794	3000	0	5	Monkey	taibwowannai
+132	2796	2993	0	5	Monkey	taibwowannai
+132	2799	2996	0	5	Monkey	taibwowannai
+132	2829	3029	0	5	Monkey	taibwowannai
+132	2832	3029	0	5	Monkey	taibwowannai
+132	2833	3027	0	5	Monkey	taibwowannai
+132	2834	3035	0	5	Monkey	taibwowannai
+132	2837	3029	0	5	Monkey	taibwowannai
+132	2837	3034	0	5	Monkey	taibwowannai
+132	2868	3017	0	5	Monkey	taibwowannai
+132	2868	3021	0	5	Monkey	taibwowannai
+132	2869	3015	0	5	Monkey	taibwowannai
+132	2871	3018	0	5	Monkey	taibwowannai
+132	2871	3023	0	5	Monkey	taibwowannai
+132	2873	3021	0	5	Monkey	taibwowannai
+2529	2816	3083	0	0	Murcaily	taibwowannai
+8719	2771	3131	0	0	Drummer	taibwowannai
+3471	2753	3081	0	0	Ogre boat	taibwowannai
+2532	2782	3094	0	0	Rionasta	taibwowannai
+2517	2790	3100	0	0	Safta Doc	taibwowannai
+5567	2835	3053	0	0	Scout	taibwowannai
+2505	2794	3076	1	0	Sharimika	taibwowannai
+1162	2780	3087	1	0	Timfraku	taibwowannai
+1167	2844	3042	0	0	Tamayu	taibwowannai
+1165	2764	2976	0	0	Tinsay	taibwowannai
+740	2809	3086	0	0	Trufitus	taibwowannai
+191	2771	3014	0	5	Wandering warrior	taibwowannai
+191	2773	3017	0	5	Wandering warrior	taibwowannai
+191	2777	3068	0	5	Wandering warrior	taibwowannai
+191	2801	3067	0	5	Wandering warrior	taibwowannai
+191	2842	3017	0	5	Wandering warrior	taibwowannai
+191	2850	3057	0	5	Wandering warrior	taibwowannai
+191	2852	3053	0	5	Wandering warrior	taibwowannai

@@ -1,0 +1,3913 @@
+{
+  "date": "2026-10-07",
+  "profile": "traditional native 950.1 clients",
+  "cacheOpenRs2Id": 2721,
+  "cacheIncluded": false,
+  "unrealEngineIncluded": false,
+  "unitTests": {
+    "tests": 3836,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "suites": 444
+  },
+  "gameplayAcceptance": {
+    "total": 198,
+    "passed": 193,
+    "failed": 5,
+    "initialRuns": [
+      {
+        "program": "Native950AchievementAodAcceptance",
+        "exit": 0,
+        "seconds": 140.18,
+        "summary": [
+          "PASS Native950AchievementAodAcceptance: 1103 checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementCanoesAcceptance",
+        "exit": 0,
+        "seconds": 16.3,
+        "summary": [
+          "PASS Native950AchievementCanoesAcceptance: 59 checks and existing 44-trip regression"
+        ]
+      },
+      {
+        "program": "Native950AchievementCarpetAcceptance",
+        "exit": 0,
+        "seconds": 12.59,
+        "summary": [
+          "PASS Native950AchievementCarpetAcceptance 134 checks, 59 encrypted inputs,2 codec relogs,20 directed paid routes"
+        ]
+      },
+      {
+        "program": "Native950AchievementHeartSpeedAcceptance",
+        "exit": 0,
+        "seconds": 83.38,
+        "summary": [
+          "PASS Native950AchievementHeartSpeedAcceptance 676 checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementImpactAcceptance",
+        "exit": 0,
+        "seconds": 24.6,
+        "summary": [
+          "PASS Native950AchievementImpactAcceptance 49 checks plus 63 authentic route checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementKalphiteKingAcceptance",
+        "exit": 0,
+        "seconds": 90.98,
+        "summary": [
+          "PASS Native950AchievementKalphiteKingAcceptance: 193 checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementKbdKingAcceptance",
+        "exit": 0,
+        "seconds": 45.03,
+        "summary": [
+          "PASS Native950AchievementKbdKingAcceptance: 58 checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementMoleEntryAcceptance",
+        "exit": 0,
+        "seconds": 40.77,
+        "summary": [
+          "PASS Native950AchievementMoleEntryAcceptance 104 checks,60 encrypted inputs,four full-codec relogs,normal/hard solo/group and genuine rejoin"
+        ]
+      },
+      {
+        "program": "Native950AchievementNexMasteryAcceptance",
+        "exit": 0,
+        "seconds": 53.62,
+        "summary": [
+          "PASS Native950AchievementNexMasteryAcceptance: 826 checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementQuestsAcceptance",
+        "exit": 1,
+        "seconds": 12.08,
+        "summary": [],
+        "failureTail": [
+          "Caused by: java.lang.ClassNotFoundException: com.rs.game.tasks.WorldTasksManager",
+          "\t... 3 more",
+          "[Valthyron952] World operation failed: java.lang.NoClassDefFoundError: com/rs/game/tasks/WorldTasksManager",
+          "java.lang.NoClassDefFoundError: com/rs/game/tasks/WorldTasksManager",
+          "\tat com.rs.game.player.client.Native950World.pumpSchedulers(Native950World.java:1564)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1373)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)",
+          "Caused by: java.lang.ClassNotFoundException: com.rs.game.tasks.WorldTasksManager",
+          "\t... 3 more",
+          "[Valthyron952] World operation failed: java.lang.NoClassDefFoundError: com/rs/game/tasks/WorldTasksManager",
+          "java.lang.NoClassDefFoundError: com/rs/game/tasks/WorldTasksManager",
+          "\tat com.rs.game.player.client.Native950World.pumpSchedulers(Native950World.java:1564)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1373)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)",
+          "Caused by: java.lang.ClassNotFoundException: com.rs.game.tasks.WorldTasksManager",
+          "\t... 3 more"
+        ]
+      },
+      {
+        "program": "Native950AchievementSmallCookingAcceptance",
+        "exit": 0,
+        "seconds": 18.23,
+        "summary": [
+          "PASS Native950AchievementSmallCookingAcceptance: 14 checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementVoragoAcceptance",
+        "exit": 0,
+        "seconds": 131.62,
+        "summary": [
+          "PASS Native950AchievementVoragoAcceptance: 789 checks"
+        ]
+      },
+      {
+        "program": "Native950AgilityAcceptance",
+        "exit": 0,
+        "seconds": 11.19,
+        "summary": [
+          "PASS obstacle 43526 stage=0 end=[ 2552, 3549, 0 ]",
+          "PASS obstacle 1747 stage=-1 end=[ 2532, 3546, 1 ]",
+          "PASS obstacle 65362 stage=-1 end=[ 3004, 3937, 0 ]",
+          "PASS: basic Barbarian and Wilderness complete collision-routed laps, entrance/exit gates, platform descent, current950 pipe endpoints and level/cancel gates",
+          "PASS: seven actual950 Gnome obstacles, collision approach, balance/crawl BAS, stair planes, ordered Gnome/Barbarian/Wilderness lap XP, all19 expanded directions, cancellation and unlock/run restoration"
+        ]
+      },
+      {
+        "program": "Native950AgilityFourthPassAcceptance",
+        "exit": 0,
+        "seconds": 22.72,
+        "summary": [
+          "PASS Het's Oasis lap 2045 base experience, masonry children and the 1%-per-fail lap bonus",
+          "PASS 103 Agility shortcut objects, 155 routed directions, 673.5999999999985 base experience",
+          "PASS failure engine: damage, fall into the pit, no experience, lap position retained for the retry",
+          "PASS run-energy rates and the live Player drain hook",
+          "PASS: Gnome 130, Barbarian 350+10, Wilderness 571.4+15, Burthorpe 139.2, advanced Gnome 1773, advanced Barbarian 1930, Hefin 1200, Anachronia 28000 and Het's Oasis 2045 laps, 46 shortcut crossings, level gates, failure engine and run-energy rates"
+        ]
+      },
+      {
+        "program": "Native950AgilitySkills11Acceptance",
+        "exit": 0,
+        "seconds": 17.27,
+        "summary": [
+          "PASS Brimhaven Agility Arena: 200-coin fee, 56 crossings (796.0 XP), cracked plank, floor spikes 24 and level 20, tickets, physical lamp exchange",
+          "PASS agile legs after 250 perfect advanced Gnome laps",
+          "PASS nimble outfit 6% and brawling gloves (Agility) 50%",
+          "PASS run orb Toggle Rest: 40% in 10 ticks resting vs 11% standing at level 99",
+          "PASS: SKILLS11 agility - shortcut census, Ape Atoll 615, Werewolf 750, Agility Pyramid 1500, Brimhaven Agility Arena, agile legs, nimble/brawling boosts"
+        ]
+      },
+      {
+        "program": "Native950AgilitySkills11P2Acceptance",
+        "exit": 0,
+        "seconds": 16.88,
+        "summary": [
+          "PASS serenity posts: level 75 gate, 9.9 per 2 ticks matched, 0.99 unmatched, 19.3 at 99",
+          "PASS toys: toy mouse 3, clockwork suit 12.5 (level 30, pays on a failed catch), silverhawk charge 121.0 XP at 50",
+          "PASS insignia +10%/+5% on lap bonuses (Ape Atoll lap 635.5), pyramid leave warning, Simon 1,000",
+          "PASS Agility cape: Cap'n Izzy Talk to, 99 required, 99,000 / 92,000 with a ring of charos (a), cape + hood",
+          "PASS: SKILLS11P2 agility"
+        ]
+      },
+      {
+        "program": "Native950AgilitySkills15Acceptance",
+        "exit": 0,
+        "seconds": 13.39,
+        "summary": [
+          "PASS burthorpe: lap 139.2 and the first-lap transcript line",
+          "PASS hefin: HUD 1550 + varbits, exact moves, tower-top landing, velocity auto-traverse, shortcuts, window leap, rewards creature",
+          "PASS shortcuts: 31 new crossings (Yanille rocks/ledge/monkey bars, Edgeville crevice, Cairn Isle and Death Plateau rocks), 311.0 XP, level gate",
+          "PASS incense: a failure saved by the toadflax incense predicate",
+          "PASS: SKILLS15 agility (93 checks)"
+        ]
+      },
+      {
+        "program": "Native950AgilitySkullballAcceptance",
+        "exit": 0,
+        "seconds": 13.73,
+        "summary": [
+          "PASS boss refuses without a ring of charos",
+          "PASS full game: 10 goals + final hole by encrypted Tap/Kick/Shoot clicks, 1,200 XP under 3 minutes",
+          "PASS slow game: 1,000 XP at three minutes or above",
+          "PASS expiry: the ball disappears after 8 minutes",
+          "PASS: SKILLS15 Werewolf Skullball (62 checks)"
+        ]
+      },
+      {
+        "program": "Native950AodAcceptance",
+        "exit": 0,
+        "seconds": 23.0,
+        "summary": [
+          "PASS Native950AodAcceptance: 65 checks"
+        ]
+      },
+      {
+        "program": "Native950ArcPass2Acceptance",
+        "exit": 0,
+        "seconds": 23.38,
+        "summary": [
+          "PASS: island - three islets by voyage size, the wiki's chest rates, chests stay open, claimed island keeps its islet/chest/daily stocks, customisations (Place, Recolour, Take, tortle portals, house), Boni's portal gate, new claim loses them, flag Take",
+          "PASS: bank chest - the Arc chest's Collect (collection box 109) and Load Last Preset from reach the booth services",
+          "PASS: birds - island rotation windows (Snatcher Monday, Ibis/Wigglebill Tuesday), Inspect, skill birds (Limpkin, Pecker via native bamboo) for 10 minutes, uncharted Macaw on its days, Odd Billy's conversations and Iago",
+          "PASS: wobbegong - the spot's 100 counted down by the native Fishing catches",
+          "PASS Native950ArcPass2Acceptance: 460 checks"
+        ]
+      },
+      {
+        "program": "Native950AreaLootAcceptance",
+        "exit": 0,
+        "seconds": 10.84,
+        "summary": [
+          "PASS: encrypted ground Take -> visible loot host706 -> button21 -> inventory; replay refused",
+          "PASS: area loot - loot window 1622 (Loot all / Loot custom) bound; 7-tile radius; most valuable first; slot take; Loot all; single item keeps the ordinary Take; full backpack stops Loot all; inv 773 + 1477:706 packets"
+        ]
+      },
+      {
+        "program": "Native950BAmascutAcceptance",
+        "exit": 0,
+        "seconds": 45.19,
+        "summary": [
+          "PASS Native950BAmascutAcceptance: 152 checks"
+        ]
+      },
+      {
+        "program": "Native950BAmascutAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 22.49,
+        "summary": [
+          "PASS Native950BAmascutAuthenticityAcceptance: 93 checks"
+        ]
+      },
+      {
+        "program": "Native950BAmascutVisualsAcceptance",
+        "exit": 0,
+        "seconds": 23.09,
+        "summary": [
+          "PASS Native950BAmascutVisualsAcceptance: 189 checks"
+        ]
+      },
+      {
+        "program": "Native950BAraxxorAcceptance",
+        "exit": 0,
+        "seconds": 36.51,
+        "summary": [
+          "PASS Native950BAraxxorAcceptance: 110 checks"
+        ]
+      },
+      {
+        "program": "Native950BAraxxorAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 23.46,
+        "summary": [
+          "PASS Native950BAraxxorAuthenticityAcceptance: 61 checks"
+        ]
+      },
+      {
+        "program": "Native950BAraxxorVisualsAcceptance",
+        "exit": 0,
+        "seconds": 26.99,
+        "summary": [
+          "PASS Native950BAraxxorVisualsAcceptance: 76 checks"
+        ]
+      },
+      {
+        "program": "Native950BArchGlacorAcceptance",
+        "exit": 0,
+        "seconds": 20.41,
+        "summary": [
+          "PASS Native950BArchGlacorAcceptance 241 checks"
+        ]
+      },
+      {
+        "program": "Native950BArchGlacorAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 26.47,
+        "summary": [
+          "PASS Native950BArchGlacorAuthenticityAcceptance: 58 checks"
+        ]
+      },
+      {
+        "program": "Native950BArchGlacorHardAcceptance",
+        "exit": 0,
+        "seconds": 23.01,
+        "summary": [
+          "PASS Native950BArchGlacorHardAcceptance 174 checks"
+        ]
+      },
+      {
+        "program": "Native950BCorporealBeastAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 24.34,
+        "summary": [
+          "PASS Native950BCorporealBeastAuthenticityAcceptance: 43 checks"
+        ]
+      },
+      {
+        "program": "Native950BDagannothKingsAcceptance",
+        "exit": 0,
+        "seconds": 21.66,
+        "summary": [
+          "PASS Native950BDagannothKingsAcceptance: 58 checks. Encrypted public ladder, two Attack inputs on one Supreme, per-King style immunities including Necromancy, independent HP, private three-King lair and encrypted exit; cache pins and 950 frames decoded. Spinolyps and exact secondary target/flight geometry are declared limits."
+        ]
+      },
+      {
+        "program": "Native950BDagannothKingsAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 30.57,
+        "summary": [
+          "PASS Native950BDagannothKingsAuthenticityAcceptance: 16 checks"
+        ]
+      },
+      {
+        "program": "Native950BDragonkinLaboratoryAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 34.43,
+        "summary": [
+          "PASS Native950BDragonkinLaboratoryAuthenticityAcceptance: 44 checks, 15 scenarios"
+        ]
+      },
+      {
+        "program": "Native950BFleshHatcherMhekarnahzAcceptance",
+        "exit": 0,
+        "seconds": 35.01,
+        "summary": [
+          "PASS Native950BFleshHatcherMhekarnahzAcceptance: 116 checks"
+        ]
+      },
+      {
+        "program": "Native950BFleshHatcherMhekarnahzAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 19.81,
+        "summary": [
+          "PASS Native950BFleshHatcherMhekarnahzAuthenticityAcceptance: 13 checks"
+        ]
+      },
+      {
+        "program": "Native950BGregorovicAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 22.19,
+        "summary": [
+          "PASS scenario: 'I'm so lonely.' while the arena is empty and someone waits in the lobby (Gregorovic, Trivia)",
+          "PASS scenario: a spirit of mania speeds up the attack cycle (Spirit of mania)",
+          "PASS scenario: his poison lasts 18 s, strikes every 10 s and on re-application, with 'You have been poisoned!' (Poison; Gregorovic UH 24 Feb 2020)",
+          "PASS scenario: Venomblood still negates his poison (wiki Venomblood; regression guard - master's framework poison honoured it, the rewritten 18 s poison must too)",
+          "PASS Native950BGregorovicAuthenticityAcceptance: 27 checks, 7 scenarios"
+        ]
+      },
+      {
+        "program": "Native950BGwd1Acceptance",
+        "exit": 0,
+        "seconds": 27.88,
+        "summary": [
+          "PASS Native950BGwd1Acceptance 135 checks"
+        ]
+      },
+      {
+        "program": "Native950BGwdGeneralAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 26.36,
+        "summary": [
+          "PASS  K5 hard-mode spikes: red notice",
+          "PASS  R1 Graardor's lore book is per-player scenery (75466 / varbit 15169): Take once, never shown to an owner, no ground book",
+          "PASS  P1 ;;nxt boss gwdfx plays the generals' effects on the live boss (live-check tooling)",
+          "PASS  H1 no boss hook failures",
+          "PASS Native950BGwdGeneralAuthenticityAcceptance 24 scenarios, 162 checks"
+        ]
+      },
+      {
+        "program": "Native950BHeartAcceptance",
+        "exit": 0,
+        "seconds": 30.99,
+        "summary": [
+          "PASS Native950BHeartAcceptance 134 checks"
+        ]
+      },
+      {
+        "program": "Native950BHeartAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 35.3,
+        "summary": [
+          "PASS Native950BHeartAuthenticityAcceptance: 127 checks"
+        ]
+      },
+      {
+        "program": "Native950BHeartVisualsAcceptance",
+        "exit": 0,
+        "seconds": 27.06,
+        "summary": [
+          "PASS Native950BHeartVisualsAcceptance: 195 checks; Helwyr, Vindicta & Gorvek, Twin Furies and Gregorovic sequences, spots, tile spots, projectiles and loc animations decoded on their ticks; no presentation refusals."
+        ]
+      },
+      {
+        "program": "Native950BHermodAcceptance",
+        "exit": 0,
+        "seconds": 27.45,
+        "summary": [
+          "PASS Native950BHermodAcceptance: 73 checks; gondola, doorway instance, immunities, rotation, Obliterate dodge/hit, phantoms, kill+KC+own loot, respawn, group join+scaling, exit, rejoin, shared doorway with Rasial."
+        ]
+      },
+      {
+        "program": "Native950BHermodAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 19.59,
+        "summary": [
+          "PASS scenario: music: \"The Spirit of War\" (track 1572, archive 81806) plays in Hermod's instance",
+          "PASS scenario: immune: melee, ranged and magic hits show the \"Immune\" hitsplat (hitmark 324), Necromancy lands",
+          "PASS scenario: smash lines: overhead and in the chatbox as \"Hermod: <line>\" in #893143 / #9f9",
+          "PASS Native950BHermodAuthenticityAcceptance: 11 checks"
+        ]
+      },
+      {
+        "program": "Native950BHermodVisualsAcceptance",
+        "exit": 0,
+        "seconds": 20.92,
+        "summary": [
+          "PASS Native950BHermodVisualsAcceptance: 53 checks; basic 20943 (+2 t), Obliterate 21654 + floor 7833/7835 on the aimed tile, summon 21652, phantom 37372, death 21650 on their ticks; no presentation refusals; hermodfx preview."
+        ]
+      },
+      {
+        "program": "Native950BKalphiteKingAcceptance",
+        "exit": 0,
+        "seconds": 22.69,
+        "summary": [
+          "PASS Native950BKalphiteKingAcceptance: 53 checks"
+        ]
+      },
+      {
+        "program": "Native950BKalphiteKingAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 19.54,
+        "summary": [
+          "PASS Native950BKalphiteKingAuthenticityAcceptance: 23 checks"
+        ]
+      },
+      {
+        "program": "Native950BKalphiteQueenAcceptance",
+        "exit": 0,
+        "seconds": 30.0,
+        "summary": [
+          "PASS Native950BKalphiteQueenAcceptance: 75 checks; encrypted ropes and public/private entrances, real phase transition and immunity matrix, final kill credit, independent Exiled identity, mapped exits and 950 decoded packets."
+        ]
+      },
+      {
+        "program": "Native950BKerapacAcceptance",
+        "exit": 0,
+        "seconds": 24.08,
+        "summary": [
+          "PASS Native950BKerapacAcceptance: 126 checks"
+        ]
+      },
+      {
+        "program": "Native950BKerapacAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 19.23,
+        "summary": [
+          "PASS Native950BKerapacAuthenticityAcceptance: 31 checks"
+        ]
+      },
+      {
+        "program": "Native950BKerapacVisualsAcceptance",
+        "exit": 0,
+        "seconds": 40.94,
+        "summary": [
+          "PASS Native950BKerapacVisualsAcceptance: 215 checks"
+        ]
+      },
+      {
+        "program": "Native950BKezalamAcceptance",
+        "exit": 0,
+        "seconds": 24.44,
+        "summary": [
+          "PASS Native950BKezalamAcceptance: 278 checks"
+        ]
+      },
+      {
+        "program": "Native950BKezalamAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 20.99,
+        "summary": [
+          "PASS Native950BKezalamAuthenticityAcceptance: 26 checks"
+        ]
+      },
+      {
+        "program": "Native950BKreeArraAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 18.99,
+        "summary": [
+          "PASS Native950BKreeArraAuthenticityAcceptance: 9 checks"
+        ]
+      },
+      {
+        "program": "Native950BLegionesAcceptance",
+        "exit": 0,
+        "seconds": 19.14,
+        "summary": [
+          "PASS Native950BLegionesAcceptance: 153 checks; six encrypted entrances, exact key debits, wiki profiles, damage gates, threshold mechanics, shared KC, restart and copied exits."
+        ]
+      },
+      {
+        "program": "Native950BLegionesAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 17.54,
+        "summary": [
+          "PASS Native950BLegionesAuthenticityAcceptance: 24 checks"
+        ]
+      },
+      {
+        "program": "Native950BNakatraAcceptance",
+        "exit": 0,
+        "seconds": 24.3,
+        "summary": [
+          "PASS Native950BNakatraAcceptance: 128 checks"
+        ]
+      },
+      {
+        "program": "Native950BNakatraAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 17.84,
+        "summary": [
+          "PASS Native950BNakatraAuthenticityAcceptance: 63 checks"
+        ]
+      },
+      {
+        "program": "Native950BNakatraVisualsAcceptance",
+        "exit": 0,
+        "seconds": 18.98,
+        "summary": [
+          "PASS Native950BNakatraVisualsAcceptance: 151 checks"
+        ]
+      },
+      {
+        "program": "Native950BNexAngelOfDeathAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 19.83,
+        "summary": [
+          "PASS Native950BNexAngelOfDeathAuthenticityAcceptance: 76 checks"
+        ]
+      },
+      {
+        "program": "Native950BNexAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 23.05,
+        "summary": [
+          "PASS Native950BNexAuthenticityAcceptance: 69 checks"
+        ]
+      },
+      {
+        "program": "Native950BQueenBlackDragonAcceptance",
+        "exit": 0,
+        "seconds": 17.5,
+        "summary": [
+          "PASS Native950BQueenBlackDragonAcceptance: 50 checks"
+        ]
+      },
+      {
+        "program": "Native950BQueenBlackDragonAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 19.57,
+        "summary": [
+          "PASS Native950BQueenBlackDragonAuthenticityAcceptance: 32 checks"
+        ]
+      },
+      {
+        "program": "Native950BRakshaAcceptance",
+        "exit": 0,
+        "seconds": 30.33,
+        "summary": [
+          "PASS Native950BRakshaAcceptance: 67 checks"
+        ]
+      },
+      {
+        "program": "Native950BRakshaAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 17.56,
+        "summary": [
+          "PASS Native950BRakshaAuthenticityAcceptance: 8 checks"
+        ]
+      },
+      {
+        "program": "Native950BRakshaVisualsAcceptance",
+        "exit": 0,
+        "seconds": 18.26,
+        "summary": [
+          "PASS Native950BRakshaVisualsAcceptance: 74 checks"
+        ]
+      },
+      {
+        "program": "Native950BRasialAcceptance",
+        "exit": 0,
+        "seconds": 25.45,
+        "summary": [
+          "PASS Native950BRasialAcceptance: 67 checks"
+        ]
+      },
+      {
+        "program": "Native950BRasialAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 22.73,
+        "summary": [
+          "PASS scenario: phase 2 line: chatbox \"Rasial: You've come a long way...\" in #2EE295/#99FF99 with voice 56034; conjure line with 56043",
+          "PASS scenario: Shadow Step: standing still is punished with a 2.4 s (4-tick) overhead block and its debuff",
+          "PASS scenario: phase 4 eruptions: Necromancy damage halved by Protect from Necromancy",
+          "PASS scenario: respawn: after the kill a fresh Rasial appears once the Fast spawn speed (50 s = 83 ticks) has passed",
+          "PASS Native950BRasialAuthenticityAcceptance: 38 checks"
+        ]
+      },
+      {
+        "program": "Native950BRasialVisualsAcceptance",
+        "exit": 0,
+        "seconds": 22.52,
+        "summary": [
+          "PASS Native950BRasialVisualsAcceptance: 121 checks"
+        ]
+      },
+      {
+        "program": "Native950BRiseOfTheSixAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 18.43,
+        "summary": [
+          "PASS Native950BRiseOfTheSixAuthenticityAcceptance: 149 checks"
+        ]
+      },
+      {
+        "program": "Native950BSolakAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 22.28,
+        "summary": [
+          "PASS Native950BSolakAuthenticityAcceptance: 64 checks"
+        ]
+      },
+      {
+        "program": "Native950BTelosAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 23.7,
+        "summary": [
+          "PASS scenario: a volcanic golem cannot stun in its first three seconds (wiki Volcanic anima-golem)",
+          "PASS scenario: after the kill a teleport opens the Trove of Telos until the loot is claimed (wiki Telos, Drop mechanics)",
+          "PASS scenario: Soothsayer Sybil speaks her transcript: Talk to, Reset enrage at 0%, the bugged Claim loot (Transcript:Soothsayer Sybil)",
+          "PASS scenario: the streak-cap message is red and GOLD shows in #FAB402 (Transcript:Telos, the Warden; Telos, Drop mechanics)",
+          "PASS Native950BTelosAuthenticityAcceptance: 204 checks, 25 scenarios"
+        ]
+      },
+      {
+        "program": "Native950BTelosVisualsAcceptance",
+        "exit": 0,
+        "seconds": 19.6,
+        "summary": [
+          "PASS Native950BTelosVisualsAcceptance: 119 checks"
+        ]
+      },
+      {
+        "program": "Native950BTempleOfAminishiAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 28.81,
+        "summary": [
+          "PASS Native950BTempleOfAminishiAuthenticityAcceptance: 49 checks, 16 scenarios"
+        ]
+      },
+      {
+        "program": "Native950BTheMagisterAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 24.12,
+        "summary": [
+          "PASS Native950BTheMagisterAuthenticityAcceptance: 38 checks"
+        ]
+      },
+      {
+        "program": "Native950BTheShadowReefAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 26.24,
+        "summary": [
+          "PASS Native950BTheShadowReefAuthenticityAcceptance: 40 checks, 18 scenarios"
+        ]
+      },
+      {
+        "program": "Native950BTztokJadAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 18.48,
+        "summary": [
+          "PASS scenario: TzHaar-Mej-Jal opens wave 1 with his chathead line (Transcript:TzHaar-Mej-Jal)",
+          "PASS scenario: wave 63: 'Look out, here comes TzTok-Jad!' is Mej-Jal's chathead line, not a chat message",
+          "PASS scenario: defeating TzTok-Jad: Mej-Jal's reward line once the player is outside",
+          "PASS scenario: leaving through the exit with Tokkul: 'Well done in the cave, here take Tokkul as reward.'",
+          "PASS Native950BTztokJadAuthenticityAcceptance: 19 checks, 4 scenarios"
+        ]
+      },
+      {
+        "program": "Native950BVoragoAcceptance",
+        "exit": 0,
+        "seconds": 28.35,
+        "summary": [
+          "PASS Native950BVoragoAcceptance: 155 checks"
+        ]
+      },
+      {
+        "program": "Native950BVoragoAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 28.41,
+        "summary": [
+          "PASS Native950BVoragoAuthenticityAcceptance: 48 checks"
+        ]
+      },
+      {
+        "program": "Native950BVoragoVisualsAcceptance",
+        "exit": 0,
+        "seconds": 21.66,
+        "summary": [
+          "PASS Native950BVoragoVisualsAcceptance: 159 checks"
+        ]
+      },
+      {
+        "program": "Native950BZamorakAcceptance",
+        "exit": 0,
+        "seconds": 23.23,
+        "summary": [
+          "PASS Native950BZamorakAcceptance: 219 checks"
+        ]
+      },
+      {
+        "program": "Native950BZamorakAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 18.49,
+        "summary": [
+          "PASS Native950BZamorakAuthenticityAcceptance: 82 checks"
+        ]
+      },
+      {
+        "program": "Native950BZemouregalVorkathAcceptance",
+        "exit": 0,
+        "seconds": 18.87,
+        "summary": [
+          "PASS scenario: phase 3 without the ballista: the Ice Barrage lands",
+          "PASS scenario: unclaimed loot blocks a new battle until claimed at the statue",
+          "PASS scenario: group: a late joiner scales the bosses but is not eligible for a chest",
+          "PASS scenario: story mode: all three places of power, story health",
+          "PASS Native950BZemouregalVorkathAcceptance: 80 checks"
+        ]
+      },
+      {
+        "program": "Native950BZemouregalVorkathAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 15.16,
+        "summary": [
+          "PASS scenario: 100 combined kills: the #0f0 nexus message is repeated in a #0f0 pop-up (CS2 1211)",
+          "PASS scenario: Sofia's Quick leave with unclaimed loot: the #EB2F2F message is repeated in a pop-up",
+          "PASS scenario: statue transcript: \"Claim your loot before continuing.\", \"You find a casket next to the statue.\", \"You do not have a battle to rejoin.\"",
+          "PASS scenario: statue Join instance: \"Enter the name of a player in a battle you wish to join.\"; a name without a battle: \"That player is offline, or has privacy mode enabled.\"",
+          "PASS Native950BZemouregalVorkathAuthenticityAcceptance: 52 checks"
+        ]
+      },
+      {
+        "program": "Native950BossCorpChaosAcceptance",
+        "exit": 0,
+        "seconds": 14.87,
+        "summary": [
+          "PASS native Corp/Chaos: 28 checks; encrypted entrances, attack/death, authored profiles and special effects"
+        ]
+      },
+      {
+        "program": "Native950BossInstanceWindowAcceptance",
+        "exit": 0,
+        "seconds": 15.84,
+        "summary": [
+          "PASS Native950BossInstanceWindowAcceptance: 67 checks; 1591 defaults, rows, prompts, protection, PIN join, preferences, rejoin, hard-mode struct"
+        ]
+      },
+      {
+        "program": "Native950BossKingBlackDragonAcceptance",
+        "exit": 0,
+        "seconds": 17.78,
+        "summary": [
+          "PASS native KBD module: 42 checks; real encrypted public/private entry, adopted profile, breath wire output, instance exit/rejoin and death rewards"
+        ]
+      },
+      {
+        "program": "Native950BossMoleAcceptance",
+        "exit": 0,
+        "seconds": 18.76,
+        "summary": [
+          "PASS native Mole: 87 checks; encrypted mode choice, full lair, five digs, chamber specials, normal/hard drops, respawn and rejoin"
+        ]
+      },
+      {
+        "program": "Native950BotsAcceptance",
+        "exit": 0,
+        "seconds": 22.84,
+        "summary": [
+          "PASS Native950BotsAcceptance: 94 checks; native lifecycle, scripts, movement, containers, visibility, chat, slots and cleanup"
+        ]
+      },
+      {
+        "program": "Native950CanoesAcceptance",
+        "exit": 0,
+        "seconds": 9.89,
+        "summary": [
+          "PASS:31 actual cache pins, four current stations/instructors and distinct varp1042 slices; all44 permitted type/destination trips through encrypted chop/shape (Pick a canoe 52)/float/paddle (Select a Destination 53), published levels/base XP/range, tool and temporary-loan modes, full backpack, no instant XP or repeat reward, cancellation/controller/stale morphology/missing destination/familiar guards, one-way Wilderness confirmation."
+        ]
+      },
+      {
+        "program": "Native950CharterShipsAcceptance",
+        "exit": 0,
+        "seconds": 8.6,
+        "summary": [
+          "PASS:15 actual cache pins; five current charter piers and idempotent crew population; 18 encrypted directional routes chosen on the charter map (95, no chat port list); confirmation fares, purse/backpack/split funding, worn activated-ring discount, re-quoted discount, bedsheet/insufficient funds/negative purse/full backpack/metadata/controller/stale/missing landmark guards; paths from every landing."
+        ]
+      },
+      {
+        "program": "Native950ClassicBossPresentationAcceptance",
+        "exit": 0,
+        "seconds": 4.73,
+        "summary": [
+          "PASS Native950ClassicBossPresentationAcceptance: 2089 checks; 25 modules inventoried; 1561 embedded sound references / 891 unique archives available"
+        ]
+      },
+      {
+        "program": "Native950ConstructionSkills11P2Acceptance",
+        "exit": 0,
+        "seconds": 11.03,
+        "summary": [
+          "PASS Construction skills11 pass 2: 123 checks."
+        ]
+      },
+      {
+        "program": "Native950CookingFourthPassAcceptance",
+        "exit": 0,
+        "seconds": 5.91,
+        "summary": [
+          "PASS: wikiPass portable range deploys from the backpack, cooks as a range for +21% XP",
+          "PASS: wikiPass cooking urns - base XP, level limit, fill at 2,000, leftover, teleport 400 XP",
+          "PASS: wikiPass eating - bacon, pork pie, dinosaur meats, undead chicken, turkey, minced meat",
+          "PASS: wikiPass - wiki XP/ticks/stations/charts, Cook's Assistant range gate, prep cadence and rows, Sous chef's outfit, duplicate food, portable range, cooking urns and the new foods",
+          "PASS: fourth-pass Cooking tables, stations, burn model, churn, cheese, wine and eating"
+        ]
+      },
+      {
+        "program": "Native950CookingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 10.89,
+        "summary": [
+          "PASS Native950CookingSkills15Acceptance: 158 checks."
+        ]
+      },
+      {
+        "program": "Native950CooksAssistantAcceptance",
+        "exit": 0,
+        "seconds": 8.85,
+        "summary": [
+          "PASS: Cook's Assistant end to end - 266 assertions over cache pins, the quest definition's own reward table, the wiki dialogue, atomic hand-overs, the completion gate, the Cook-o-matic 25 unlock, the journal, the Adventures summary and the save round trip."
+        ]
+      },
+      {
+        "program": "Native950CraftingNecklaceAcceptance",
+        "exit": 0,
+        "seconds": 8.47,
+        "summary": [
+          "PASS: 15 Shark's tooth necklace Crafting checks, including native Craft and item pair, exact ingredients/XP, needle and cape, and failure conservation"
+        ]
+      },
+      {
+        "program": "Native950CraftingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 11.66,
+        "summary": [
+          "PASS: SKILLS15 crafting 84 checks"
+        ]
+      },
+      {
+        "program": "Native950CraftingSummoningAcceptance",
+        "exit": 0,
+        "seconds": 6.58,
+        "summary": [
+          "PASS: current950 prerequisites/ingredients override stale910 enum rows; true unstrung symbols and empty light orbs",
+          "PASS: thread spools of five and four, opal crush roll and its level-50 override, Runecrafting-gated books, tanner prices with 0 XP, urn form/fire/rune chain",
+          "PASS: every admitted recipe runs its actual material exchange once, retains tools, awards original Skills XP, and stops at the selected amount",
+          "PASS: no rewards after cancellation, removed station, movement away, missing shards, or insufficient skill; real object-option contracts",
+          "PASS: 735 Crafting and 184 Summoning recipes; 8230 original engine ticks, 19380 decoded native frames, 619 stat updates. No account save, listener, or authentication."
+        ]
+      },
+      {
+        "program": "Native950CurrencyPouchAcceptance",
+        "exit": 0,
+        "seconds": 8.46,
+        "summary": [
+          "PASS Native950CurrencyPouchAcceptance 71 checks"
+        ]
+      },
+      {
+        "program": "Native950DefensiveAcceptance",
+        "exit": 0,
+        "seconds": 15.64,
+        "summary": [
+          "PASS Native950UtilityAcceptance 38 checks",
+          "PASS Native950DefensiveAcceptance 71 checks"
+        ]
+      },
+      {
+        "program": "Native950DivinationChronicleOfferingAcceptance",
+        "exit": 0,
+        "seconds": 7.26,
+        "summary": [
+          "PASS: 54 May chronicle checks: native NPC/skill/dialogue, bank custody, exact quest rates, cap/placeholder and all refusal conservation"
+        ]
+      },
+      {
+        "program": "Native950DivinationChroniclesAcceptance",
+        "exit": 0,
+        "seconds": 8.41,
+        "summary": [
+          "PASS: 87 chronicle checks: real normal/Elder captures, private/public ownership, Hunter modifiers/Ace, native Offer-X and29skill selector, bounded lore and capped atomic rift charge"
+        ]
+      },
+      {
+        "program": "Native950DivinationFourthPassAcceptance",
+        "exit": 0,
+        "seconds": 6.86,
+        "summary": [
+          "PASS: 13 Elder Halls wisps spawn from divination-elder-spawns-950.tsv when region 16994 loads, once only, wandering five tiles",
+          "PASS: rift Empower/Check power/Progress; 30 regular or15 enhanced chronicle fragments fill a rift, overflow spawns the tier's enriched wisp and loses the excess charge; the published per-level chronicle XP table; backpack Offer-1/Offer-All; capture inside6 seconds yields an enhanced fragment and Hunter XP",
+          "PASS: skill-progress version5 appends one tail byte for the Elder boon, round-trips exactly, and still reads a version-4 payload with the Elder slot cleared",
+          "PASS: all13 ;;nxt divination tiles are walkable and beside their colony's rift",
+          "PASS: Divination boosts - cape +30s once per spring, Memory Overflow buff and expiry, divination/elder outfit procs, Diviner's outfit XP"
+        ]
+      },
+      {
+        "program": "Native950DivinationHeadwearAcceptance",
+        "exit": 0,
+        "seconds": 9.3,
+        "summary": [
+          "PASS modified Diviner headwear: 51 checks; native assembly, daily and outfit teleports, quest destinations, v1/v2/v3 saves, exact ownership, weaving savings/XP and atomic refusals."
+        ]
+      },
+      {
+        "program": "Native950DivinationOverflowAcceptance",
+        "exit": 0,
+        "seconds": 7.24,
+        "summary": [
+          "PASS Memory Overflow native display: 17 checks; actual rift Empower, nearby recipients, exact ten-minute timer, refresh, remount and expiry."
+        ]
+      },
+      {
+        "program": "Native950DivinationSkills15Acceptance",
+        "exit": 0,
+        "seconds": 8.98,
+        "summary": [
+          "PASS Divination SKILLS15: 73 checks"
+        ]
+      },
+      {
+        "program": "Native950DndPass2Acceptance",
+        "exit": 0,
+        "seconds": 10.99,
+        "summary": [
+          "PASS Native950DndPass2Acceptance: 251 checks; module row 190 loaded, 27 activities, cache pins verified; retail D&D tracker: 1344 status varbits (reset clocks, Big Chinchompa, Tears, Agoroth, circus, penguins, champions) + Track/Untrack to the Activity Tracker (type 6); Wisps of the Grove (Lost Grove map, standstone arrival, Teelee jar + per-player toadstool varbits 30285-30289, wisp multilocs on 30284, Catch/Tap/Check, elixir, cradle medium-lamp Hunter+Farming XP, weekly, token, death); Goebie Supply Runs (world window / portal to Mazcab, 00:05 + 12:05 UTC 20-minute runs, 250-supply rock 97811, 10 a day, Quercy's skill-pair XP s x (L^2/2 - L + 50), flag, run end, tracker 28796); Herby Werby (Anachronia cave map, 11 clusters incl. the never-corrupting east cluster, 7 routed zygomites, Take herb / Pick / Burn, wiki per-level XP, 30-second penalty, 100-point weekly cap, potent herbs, reward shop, small lamps, ancient seed, herb bag, tracker 44349/44351); Effigy Incubator (statue door on varbit 15817, laboratory, calibration, monthly lever session, hotspots, casings, workbench 2,500 XP, hatch doubling (47801), charged effigies, XP filling incl. urn priority and the D&D exclusion, crack, effigy/dragonkin lamps, points, shop); Troll Invasion repair mode (Start-repairing, placed gatehouse parts, walls/barricades/oil/ballista with the wiki success chart, Defence troll kills, retail HUD interface 500 on varcs 1540-1547, 1,500-troll/10-minute end, reward fraction); Jadinko hunting (marasamaw plant trap kind + 13 jadinko rows in the Hunter engine, juju-potioned vine blossoms, weekly collection, Papa Mambo 2L^2-4L+200 XP + witchdoctor pieces, god bonus, tracker 16096/16101-16113/16127); Guthixian Cache (rift varbit 52328 raised by real conversions -> 93489 Enter cache; room 5766-5816 plane 2; HUD 1545 varbits; memories, swipes, immunity, Cres + subdue, subdue all, wisps/weave/throw, logout, exit XP = points x enum 9394, outfit)"
+        ]
+      },
+      {
+        "program": "Native950DruidicRitualAcceptance",
+        "exit": 0,
+        "seconds": 9.17,
+        "summary": [
+          "PASS Druidic Ritual: 563 checks, 167 encrypted inputs, 21669 decoded frames, 16 complete in-memory save/relog rounds; actual map, varbits, items, dialogue and exactly-once reward"
+        ]
+      },
+      {
+        "program": "Native950FarmingCompostingAcceptance",
+        "exit": 0,
+        "seconds": 8.03,
+        "summary": [
+          "PASS: 40 automatic composting checks, encrypted Compost/quantity/confirmation/refund/preferences, patch transitions and persistence"
+        ]
+      },
+      {
+        "program": "Native950FarmingConstructionAcceptance",
+        "exit": 0,
+        "seconds": 5.16,
+        "summary": [
+          "PASS Farming/Construction: 102 crops, 597 furniture recipes, 11211 engine ticks, 18386 checks. No account save or network listener."
+        ]
+      },
+      {
+        "program": "Native950FarmingFourthPassAcceptance",
+        "exit": 0,
+        "seconds": 5.17,
+        "summary": [
+          "PASS Farming fourth pass: 102 crops, 76 patches, 2351 checks, XP rate 1.0. No account save, listener or authentication."
+        ]
+      },
+      {
+        "program": "Native950FarmingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 11.35,
+        "summary": [
+          "PASS: 59 SKILLS15 farming checks: raking chance + floor weed, Gather-Branches, Guide -> Farming skill guide (Herbs filter), compost/sapling/pot sequences, instant fruit-tree check, nightshade gloves, vine frames, Havenhythe patches + bogwart/mourning lily, achievement-reward protections and doubled mushrooms, farming urn teleport sequences, seedlings as backpack actions, gardener Pay/Talk to transcripts (directional Pay, weeding service, tree removal), Plant Power + frame flags through the real save codec."
+        ]
+      },
+      {
+        "program": "Native950FiremakingBeaconsRoaldAcceptance",
+        "exit": 0,
+        "seconds": 7.71,
+        "summary": [
+          "PASS King Roald III beacon rewards (SKILLS15 coordinator): 145 checks, 64 encrypted inputs, 0 in-memory save/relog rounds, 59 dialogue lines, 0 negative controls; King Roald's beacon topic in the chooser, reward tour, ring hand-over at six beacons, lost-ring spare, details sub-menu"
+        ]
+      },
+      {
+        "program": "Native950FiremakingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 13.0,
+        "summary": [
+          "PASS: 94 SKILLS15 Firemaking checks (incense burning, buff bar, persistence, Tarromin, messages)"
+        ]
+      },
+      {
+        "program": "Native950FishingCookingAcceptance",
+        "exit": 0,
+        "seconds": 4.7,
+        "summary": [
+          "PASS:stopped fishing callback, controller change and combat cannot grant catches or XP",
+          "PASS: 151 fishing methods, 49 cooking recipes admitted by actual950 assets (59 catches, 151 spot rows, 167 spawn rows in 43 regions)",
+          "PASS: crayfish, big net, great white toggle, bare-handed, barbarian rod, karambwan vessel, Menaphos, Piscatoris, Prifddinas, minnow, shoals and wielded tool substitutes",
+          "PASS: version-5 Fishing flag byte captures, encodes, decodes, restores and stays bounded",
+          "PASS: paired950 Fishing/Cooking assets, originalActionManager catches/consumption/XP, no-tool/bait/level/full-bag checks, cooking full-bag exchange and scene cancellation"
+        ]
+      },
+      {
+        "program": "Native950FishingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 11.82,
+        "summary": [
+          "PASS: 149 SKILLS15 Fishing checks (sequences, chat, big fish, skillchompas, Deep Sea Fishing boosts and hub, ghostly sole)"
+        ]
+      },
+      {
+        "program": "Native950FishingSkills15WireAcceptance",
+        "exit": 0,
+        "seconds": 14.01,
+        "summary": [
+          "PASS Native950FishingSkills15WireAcceptance: 6 checks"
+        ]
+      },
+      {
+        "program": "Native950FletchingFenmoorAcceptance",
+        "exit": 0,
+        "seconds": 10.34,
+        "summary": [
+          "PASS: SKILLS15 Fenmoor Totems 17 checks"
+        ]
+      },
+      {
+        "program": "Native950FletchingFourthPassAcceptance",
+        "exit": 0,
+        "seconds": 13.63,
+        "summary": [
+          "PASS: broad ammunition is bought, persisted and rechecked; The Knight's Sword enforced, three unimplemented quest requirements stay documented",
+          "PASS: 60-batch bound, full-backpack stop, walking cancellation and retained materials",
+          "PASS: all 260 ungated Fletching rows complete one real atomic batch and keep their tool; 6 blurite rows refuse without The Knight's Sword",
+          "PASS: wiki pass - 6 new records, XP corrections, Knight's Sword gate, crystal knife (double shafts, strung bows, 56 charges -> tool seed) and the Fletching cape's extra ammunition bundle",
+          "PASS: fourth-pass Fletching, 277 cache-driven rows on the real router and ActionManager; no account file, listener or authentication."
+        ]
+      },
+      {
+        "program": "Native950FletchingLogCardsAcceptance",
+        "exit": 0,
+        "seconds": 9.55,
+        "summary": [
+          "PASS: log Craft chooser cards 18 checks"
+        ]
+      },
+      {
+        "program": "Native950FletchingNativeSelectionAcceptance",
+        "exit": 0,
+        "seconds": 9.27,
+        "summary": [
+          "PASS: native Fletching selection 39 checks"
+        ]
+      },
+      {
+        "program": "Native950FletchingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 9.65,
+        "summary": [
+          "PASS: SKILLS15 Fletching 103 checks"
+        ]
+      },
+      {
+        "program": "Native950FletchingWoodShavingsAcceptance",
+        "exit": 0,
+        "seconds": 13.25,
+        "summary": [
+          "PASS: 346 native wood-shaving checks (eleven materials, earned gate, exact cadence,7929 and ordinary/portable paths)"
+        ]
+      },
+      {
+        "program": "Native950ForgeUiAcceptance",
+        "exit": 0,
+        "seconds": 10.9,
+        "summary": [
+          "PASS: all 971 smithing and 23 smelting recipes have real cache UI paths; 1560 encrypted response frames decoded",
+          "PASS: native950 forge tree coverage, encrypted material/product/upgrade/quantity/Start/Close controls, toolbelt hammer, large-modal isolation, stale packets and station reach."
+        ]
+      },
+      {
+        "program": "Native950GlacyteCoreAcceptance",
+        "exit": 0,
+        "seconds": 14.32,
+        "summary": [
+          "PASS Native950GlacyteCoreAcceptance 22 checks"
+        ]
+      },
+      {
+        "program": "Native950GlidersAcceptance",
+        "exit": 0,
+        "seconds": 5.4,
+        "summary": [
+          "PASS: gnome gliders - 9 wiki stops (Kai-Undri with the Arc), arrivals free on the 950 map (Grand Tree plane 3, White Wolf Mountain and Prifddinas plane 1), 8 departing pilots with the cache Glider option, Digsite arrival-only, pilots 17126/6563 placed, flights Al Kharid -> Grand Tree -> Prifddinas on the Gnome Glider Map (138, no chat options), quest-gated stops shown again"
+        ]
+      },
+      {
+        "program": "Native950GoblinDiplomacyAcceptance",
+        "exit": 0,
+        "seconds": 12.78,
+        "summary": [
+          "PASS Goblin Diplomacy: 758 checks, 225 encrypted inputs, 27935 decoded frames, 22 complete in-memory save/relog rounds; actual map crates, Aggie/Wyson dyes, three handovers on varbit 9363, private Grubfoot, saved pending gold bar + 200 Crafting lamp exactly once, strict saved states"
+        ]
+      },
+      {
+        "program": "Native950HerbloreAcceptance",
+        "exit": 0,
+        "seconds": 14.47,
+        "summary": [
+          "PASS: walking cancels a Make-all batch after the completed steps only",
+          "PASS: manual decanting (combine, refuse a full target, split, fill a flask, merge flasks and crystal flasks, Empty)",
+          "PASS: an empty vial used on a pinned water source fills one vial of water per tick for no experience",
+          "PASS: Herblore experience reaches the existing character save snapshot",
+          "PASS: Herblore fourth pass; no account file, listener or authentication."
+        ]
+      },
+      {
+        "program": "Native950HerbloreSkills11Acceptance",
+        "exit": 0,
+        "seconds": 11.9,
+        "summary": [
+          "PASS: Herblore skills11 - 68 checks: barbarian mixes (wiki level/XP/heal), weapon poison Apply + Poisonous tiers + 1/8 proc DoT, NPC decanting (Bob Barter vials/noted/flasks/conversions, Zahur), botanist outfit, scroll of cleansing, Herblore cape, portable well, juju mining/fishing effects."
+        ]
+      },
+      {
+        "program": "Native950HerbloreSkills11P2Acceptance",
+        "exit": 0,
+        "seconds": 13.5,
+        "summary": [
+          "PASS: Herblore skills11 pass 2 - 130 checks: wiki recipe completeness (antisanguines, Relicym's balm, Sanfew chain, Guthix balance 3-dose/25+25 XP, renewal 1243 XP), Herblore master cape batches, Wasteless Herblore speed-up + tar exclusion, weapon poison relog/death/cinderbane gloves, decanting extras (mixes, powerbursts, kegs, ogre flasks, GE fee, Bob Barter GE spawn), juju extras (perfect fishing baron shark, perfect mining stamina, juju cooking/gumbo), Flash Powder Factory (entry, reagents, charge, mixer score, catalyst, obstacle, Brian points, reward shop, mask add-on)."
+        ]
+      },
+      {
+        "program": "Native950HerbloreSkills15Acceptance",
+        "exit": 0,
+        "seconds": 14.22,
+        "summary": [
+          "PASS doses (56)",
+          "PASS workbench + Granny Rowan (97)",
+          "PASS Zahur (114)",
+          "PASS imp repellent / troll potion (118)",
+          "PASS Herblore SKILLS15: 119 checks."
+        ]
+      },
+      {
+        "program": "Native950HousingPohAcceptance",
+        "exit": 0,
+        "seconds": 14.99,
+        "summary": [
+          "PASS: 123 POH pass-2 checks; portals/exit/default exit, remove mode, stairs, doorways, floor styles and furniture functions via encrypted input."
+        ]
+      },
+      {
+        "program": "Native950HunterPenguinsAcceptance",
+        "exit": 0,
+        "seconds": 9.77,
+        "summary": [
+          "PASS: 361 Penguin Hunter checks: actual actors, quest/level gates, native three-method traps, correct exclusive loot and stable/unstable proteans"
+        ]
+      },
+      {
+        "program": "Native950HunterSkills15Acceptance",
+        "exit": 0,
+        "seconds": 10.2,
+        "summary": [
+          "PASS Hunter SKILLS15: 239 checks (penguin gate, trap sequences, Penguin Hunter area, Puro-Puro, yellow salamander, trap trigger locs)"
+        ]
+      },
+      {
+        "program": "Native950HunterTrapsAcceptance",
+        "exit": 0,
+        "seconds": 5.08,
+        "summary": [
+          "PASS: world tick - only qualified adjacent creatures spring a trap, the level gate holds inside the tick, out-of-range creatures are ignored and traps collapse on their lifetime",
+          "PASS: falconry - glove in the weapon slot, both-hands-free rule, 43/57/69 gates, exact 42 XP, fur and bones, respawn and controller veto",
+          "PASS: barehanded butterfly catching - net-sheathed selection, 80 Hunter and 75 Agility gates, 276 Hunter and 50 Agility XP, no jar and no item",
+          "PASS: Hunter boosts - Ring of Vitur, trapper/volcanic outfits (success, extra trap, double loot), Hunter's outfit and yaktwee stick XP; shared trap allowance across trap kinds",
+          "PASS: bird snaring, box trapping, deadfall trapping, net trapping, falconry and barehanded butterfly catching on actual 950 identities; lay gates, trap caps, materials, bait spend, catch/XP/rewards, reset/dismantle, ownership, collapse, cancellation and controller veto"
+        ]
+      },
+      {
+        "program": "Native950InventionRoutingAcceptance",
+        "exit": 1,
+        "seconds": 11.65,
+        "summary": [
+          "PASS encrypted inventory Weave operation1 -> native choice -> boon cost/unlock/XP/output/snapshot/10percent effect; stale selection and duplicate response refusal; Summon operation1 -> pouch removal/owned950 familiar/lifetime/snapshot/logout cleanup",
+          "PASS native1708 Discover catalogue/cancel, native1370/1371 Manufacture approach/product/quantity, automatic60-batch disassembly and forged/stale refusal"
+        ],
+        "failureTail": [
+          "[Valthyron952] Interface action 1371:20 option=1 slot=0 item=-1",
+          "[Valthyron952] Dialogue input 1370:30 slot=-1 -> production menu",
+          "PASS native1708 Discover catalogue/cancel, native1370/1371 Manufacture approach/product/quantity, automatic60-batch disassembly and forged/stale refusal",
+          "[Valthyron952] Object action id=116393 option=1 (Excavate) tile=3213,3255",
+          "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: Encrypted level1 excavation did not produce damaged artefact",
+          "\tat java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)",
+          "\tat com.rs.game.player.client.Native950InventionRoutingAcceptance.main(Native950InventionRoutingAcceptance.java:35)",
+          "Caused by: java.lang.AssertionError: Encrypted level1 excavation did not produce damaged artefact",
+          "\tat com.rs.game.player.client.Native950InventionRoutingAcceptance.require(Native950InventionRoutingAcceptance.java:275)",
+          "\tat com.rs.game.player.client.Native950InventionRoutingAcceptance.check(Native950InventionRoutingAcceptance.java:86)",
+          "\tat com.rs.game.player.client.Native950InventionRoutingAcceptance.lambda$main$0(Native950InventionRoutingAcceptance.java:33)",
+          "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:467)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1369)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+        ]
+      },
+      {
+        "program": "Native950JewelleryTeleportsAcceptance",
+        "exit": 0,
+        "seconds": 11.13,
+        "summary": [
+          "PASS Native950JewelleryTeleportsAcceptance 256 checks / 137 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950KingQueenLifecycleAcceptance",
+        "exit": 0,
+        "seconds": 21.58,
+        "summary": [
+          "PASS KK/QBD lifecycle: 62 native checks"
+        ]
+      },
+      {
+        "program": "Native950MagicCarpetsAcceptance",
+        "exit": 0,
+        "seconds": 9.42,
+        "summary": [
+          "PASS:9 actual cache pins; five clear current carpet stops and idempotent population; 20 encrypted directed Talk1/Travel3 routes on the Magic Carpet Network window (1928, no chat options); 1000gp ordinary/500gp activated ring, purse/backpack/split payment, full backpack and untouched metadata, live fare refresh, close/controller/lock/walk/removed or remote NPC/missing rug/insufficient funds refusals; all arrival paths."
+        ]
+      },
+      {
+        "program": "Native950MasterworkBowChainAcceptance",
+        "exit": 0,
+        "seconds": 33.07,
+        "summary": [
+          "PASS: 866 whole masterwork bow chain checks from Wiki raw materials, earned achievement, exact native stages and bank custody"
+        ]
+      },
+      {
+        "program": "Native950MiningFourthPassAcceptance",
+        "exit": 0,
+        "seconds": 12.76,
+        "summary": [
+          "PASS: concentrated coal deposit (70, 500/140, x0.80) yields five coal per ore",
+          "PASS: 32 wall-shaped (type 0) veins admitted with their rock's statistics",
+          "PASS: dwarven army axe uses bronze statistics, is refused by the tool belt and adds a fixed 3 experience per strike on copper and tin only",
+          "PASS: Mining equipment - golden suit 6% (Varrock armour as its top), Varrock armour double-ore tiers, golem/corehammer crits, Ring of Whispers, rockertunity +1s, glory and Ring of Wealth geodes; real swing paid +6%",
+          "PASS: 86 fourth-pass mining checks over 658 engine ticks; no account save, listener or authentication"
+        ]
+      },
+      {
+        "program": "Native950MiningSandstoneAcceptance",
+        "exit": 0,
+        "seconds": 12.05,
+        "summary": [
+          "PASS: 57 sandstone map, encrypted interaction, level, unlimited yield and insignia checks"
+        ]
+      },
+      {
+        "program": "Native950MiningSkills15Acceptance",
+        "exit": 0,
+        "seconds": 10.18,
+        "summary": [
+          "PASS scenario: solid crystal: crystal armour raises the fragments per cut",
+          "PASS scenario: moulding guard: calcified fungus, enriched form at 92",
+          "PASS scenario: sealed clue scrolls (soft cap 25) and Tagga's deathspore tips",
+          "PASS scenario: Lava Flow Mine: entrance, Jaak, gauges, flow XP, nymph bar, suit, gilding, boilers, exit",
+          "PASS: 83 mining SKILLS15 checks (hitsplats, effects, prospect, new rocks, secondary drops, Lava Flow Mine)"
+        ]
+      },
+      {
+        "program": "Native950MoleShieldAcceptance",
+        "exit": 0,
+        "seconds": 37.97,
+        "summary": [
+          "PASS Native950MoleShieldAcceptance: 85 own checks"
+        ]
+      },
+      {
+        "program": "Native950NexAcceptance",
+        "exit": 0,
+        "seconds": 18.76,
+        "summary": [
+          "PASS Native950NexAcceptance: 90 checks"
+        ]
+      },
+      {
+        "program": "Native950PofRetailAcceptance",
+        "exit": 0,
+        "seconds": 9.86,
+        "summary": [
+          "PASS Native950PofRetailAcceptance: 4656 checks"
+        ]
+      },
+      {
+        "program": "Native950PrifddinasAcceptance",
+        "exit": 0,
+        "seconds": 11.72,
+        "summary": [
+          "PASS Prifddinas: 71 native district checks"
+        ]
+      },
+      {
+        "program": "Native950ProductionAcceptance",
+        "exit": 0,
+        "seconds": 10.62,
+        "summary": [
+          "PASS: two stack inputs atomically produce original15-item arrow batches",
+          "PASS: cache-backed gem recipe preserves original level gate, chisel and Crafting XP",
+          "PASS: Clean -> unfinished potion -> attack potion, original XP and zero-XP ingredient grinding",
+          "PASS: resulting skills reach existing character save snapshot and native inventory synchronization",
+          "PASS: 751 pinned recipes, 132 original engine ticks, 1990 decoded encrypted950 frames; no account file, listener or authentication"
+        ]
+      },
+      {
+        "program": "Native950ProductionProgressAcceptance",
+        "exit": 0,
+        "seconds": 9.07,
+        "summary": [
+          "PASS native Make-X progress window: 28 checks; 1251 opens with product/total/remaining/ticks, first product after the recipe's ticks, per-product remaining + XP tenths, closes when done, Cancel stops the run."
+        ]
+      },
+      {
+        "program": "Native950ProductionThirdPassAcceptance",
+        "exit": 0,
+        "seconds": 10.51,
+        "summary": [
+          "PASS: all 134 third-pass ordinary recipes; tar, bolt tips, staves, advanced glass, food preparation/baking, mixed-nail construction, workbench limits and smelting timing",
+          "PASS: third-pass production routes, 1930 ticks, 7952 decoded encrypted950 frames; no account write, listener or authentication."
+        ]
+      },
+      {
+        "program": "Native950QBarCrawlAcceptance",
+        "exit": 0,
+        "seconds": 13.9,
+        "summary": [
+          "PASS Bar Crawl (miniquest): 1071 checks, 267 encrypted inputs, 18 in-memory save/relog rounds, 198 dialogue lines, 3 negative controls; guard start (money, decline, forced requirement refusal, Accept), card Read, all ten bars in Quick-guide order with backpack/pouch/mixed payments and every drink's effect, too-poor and vetoed payments, lost and banked card, Zembo shared with Pirate's Treasure, the bartenders' own conversations before/during/after, outpost gate refused before and passed after completion (outward always), completion with a full backpack, relog after every signature"
+        ]
+      },
+      {
+        "program": "Native950QBiohazardAcceptance",
+        "exit": 0,
+        "seconds": 23.42,
+        "summary": [
+          "PASS Biohazard: 2084 checks, 656 encrypted inputs, 24 in-memory save/relog rounds, 476 dialogue lines, 9 negative controls; Elena (Plague City gate, decline, requirement gate, Accept), Jerico, cupboard bird feed (held/banked), pigeon cage, Omart, the fence and the pigeons, Omart's rope ladder + Kilron both ways, rotten apple via the fence into the stew, Nurse Sarah, box gown (full backpack), HQ door (locked / no gown / doctor), inner door + stairs + upstairs door walked, mourner talk -> fight -> key, cage gate + key, crate, lodestone home, Elena's vials (full backpack), sample destroyed by a teleport + replaced, chemist (sample confiscated twice, touch paper, again), errand boys right/wrong/twice, Varrock gate search confiscating a vial, inn returns (full backpack drop), Guidor's wife + door (priest gown), Guidor (missing paper, test), Elena, King Lathas with XP locked (owed, claimed), 3 QP, gate + camp unlocks, post-quest lines, Plague City's Edmond, 6 malformed rows, relog after every stage"
+        ]
+      },
+      {
+        "program": "Native950QElementalWorkshopIAcceptance",
+        "exit": 0,
+        "seconds": 14.95,
+        "summary": [
+          "PASS Elemental Workshop I: 1088 checks, 132 encrypted inputs, 19 in-memory save/relog rounds, 17 dialogue lines, 5 negative controls; bookcase (no space/found/carried/lost key), Cut-open refused before the start, wall shut without the key; Read: Not Right Now, walked-away answer, requirement gate, Accept (varp 2675 bit 1 = client status script 2193's 'started'), book text; Cut-open (+ full backpack drop, knife); wall opened with the key and walked through both ways, stairs down/up (navigation rows), first-descent remark once; controls/lever (gates reset, wheel starts, stale control form refused); leather once, needle, empty crate; bellows lever before fix, fix refused without thread/needle, fixed, stale Fix form refused, pumping; rock mined into a private earth elemental (hidden rock for its owner only) killed through native combat, ore + rock dropped; stone bowl, lava trough, furnace lit, coal refused, ore smelted with 4 coal (+7.5 XP); workbench refused without book/hammer, vetoed smith all-or-nothing, shield completes the quest (bit 20, 0 -> 1 QP, 5,000 Crafting + 5,000 Smithing XP); shield wield refused before, worn after; post-quest storage (bowl, thread), second elemental/bar/shield without the book; XP-locked completion owed then paid once; not-hot-enough furnace; malformed rows; 7 item boxes answered with 1189:20"
+        ]
+      },
+      {
+        "program": "Native950QGunnarsGroundAcceptance",
+        "exit": 0,
+        "seconds": 10.61,
+        "summary": [
+          "PASS Gunnar's Ground: 1589 checks, 567 encrypted inputs, 21 in-memory save/relog rounds, 481 dialogue lines, 3 negative controls; every Quick-guide step through real inputs (Jeffery's chooser, Engrave with the tool-belt chisel, Gunthor, the poem game, the recital scene), the per-viewer village and manor, the completion and give-or-pend, the lamp, Dororan's jewellery and achievement 2163, the shared owners"
+        ]
+      },
+      {
+        "program": "Native950QMurderMysteryAcceptance",
+        "exit": 0,
+        "seconds": 11.11,
+        "summary": [
+          "PASS Murder Mystery: 1430 checks, 395 encrypted inputs, 16 in-memory save/relog rounds, 286 dialogue lines, 3 negative controls; Bob: crime scene, red thread, Bob/Carol/David barrels via the real stairs, flour + flypaper prints, gossip, salesman, the beehive lie, completion with 2,000 coins + 1,406 Crafting XP; Elizabeth: blue thread lost and re-found, fountain lie, partial-evidence answers, a vetoed reward owed then claimed once; malformed rows held; the default murderer pick spans the suspects"
+        ]
+      },
+      {
+        "program": "Native950QNecromancyAcceptance",
+        "exit": 0,
+        "seconds": 11.5,
+        "summary": [
+          "PASS Necromancy!: 1210 checks, 404 encrypted inputs, 18 in-memory save/relog rounds, 354 dialogue lines, 7 negative controls; every Quick-guide step of Necromancy! through real inputs: the white portal's offer and the sword, Death's office, Rasial's visit, four mounds, the bones, four candles, two Commune I glyphs, the Elemental I repair, the makeshift communion, the Well of Souls, the death guard, both ghost trolls through native combat, Conjure Skeleton Warrior, the skull lantern, the ectoplasm and the completion; vetoed and full-backpack hand-overs, the owed reward, post-quest Ted and Sostratus, and the veteran rule"
+        ]
+      },
+      {
+        "program": "Native950QSeaSlugAcceptance",
+        "exit": 0,
+        "seconds": 16.46,
+        "summary": [
+          "PASS Sea Slug: 1219 checks, 357 encrypted inputs, 17 in-memory save/relog rounds, 256 dialogue lines, 6 negative controls; every Quick-guide step walked on the platform in wiki order; edge rows: torch dropped with a full backpack, walked-away paste hand-over, owed reward claimed once, malformed rows"
+        ]
+      },
+      {
+        "program": "Native950QShieldOfArravAcceptance",
+        "exit": 1,
+        "seconds": 14.3,
+        "summary": [],
+        "failureTail": [
+          "[Valthyron952] Melee hit 82 -> 32769 damage=0 hp=100",
+          "[Valthyron952] Melee hit 32769 -> 82 damage=0 hp=1",
+          "[Valthyron952] Melee hit 82 -> 32769 damage=0 hp=100",
+          "[Valthyron952] Melee hit 32769 -> 82 damage=0 hp=1",
+          "[Valthyron952] Melee hit 82 -> 32769 damage=0 hp=100",
+          "[Valthyron952] Melee hit 32769 -> 82 damage=1 hp=0",
+          "[Valthyron952] Melee death npc=82 id=645 respawnIn=61 ticks",
+          "FAIL Shield of Arrav: java.lang.AssertionError: Take picked up 1 x 761 (Intel report): backpack 0 -> 0, still on the ground true",
+          "java.lang.AssertionError: Take picked up 1 x 761 (Intel report): backpack 0 -> 0, still on the ground true",
+          "\tat com.rs.game.player.client.Native950QuestAcceptanceKit.check(Native950QuestAcceptanceKit.java:893)",
+          "\tat com.rs.game.player.client.Native950QuestAcceptanceKit.pickup(Native950QuestAcceptanceKit.java:794)",
+          "\tat com.rs.game.player.client.Native950QShieldOfArravAcceptance.lambda$main$10(Native950QShieldOfArravAcceptance.java:170)",
+          "\tat com.rs.game.player.client.Native950QuestAcceptanceKit.lambda$main$1(Native950QuestAcceptanceKit.java:144)",
+          "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:467)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1369)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+        ]
+      },
+      {
+        "program": "Native950QTheBloodPactAcceptance",
+        "exit": 0,
+        "seconds": 16.28,
+        "summary": [
+          "PASS The Blood Pact: 964 checks, 236 encrypted inputs, 12 in-memory save/relog rounds, 175 dialogue lines, 7 negative controls; every Quick-guide step of The Blood Pact through real inputs: Xenia's offer and questions, the entrance scene, Xenia following below, Kayle's arrow and the bronze dagger, Kayle defeated and killed, the chargebow, the tomb door, Caitlin defeated across the chasm, the winch, Caitlin spared, the staff, the west stairs, Reese challenged, defeated and killed, Ilona untied, the finale's swords and the full-backpack lamp, the lamp's 500 XP, post-quest Xenia and Wizard Ilona, the inscription shortcut, relogs, refusals and malformed rows"
+        ]
+      },
+      {
+        "program": "Native950QTheDigSiteAcceptance",
+        "exit": 0,
+        "seconds": 13.23,
+        "summary": [
+          "PASS The Dig Site and museum pendants: 956 checks, 252 encrypted inputs, 18 in-memory save/relog rounds, 111 dialogue lines, 0 negative controls"
+        ]
+      },
+      {
+        "program": "Native950QWaterfallQuestAcceptance",
+        "exit": 0,
+        "seconds": 39.92,
+        "summary": [
+          "PASS Waterfall Quest: 1630 checks, 300 encrypted inputs, 17 in-memory save/relog rounds, 121 dialogue lines, 9 negative controls; every Quick-guide step of Waterfall Quest through real inputs from Almera to the Chalice of Eternity, Hudon over the river, Golrie's cell, Glarial's tomb gate on combat items, the rope route, 18 pillar runes, the floods and the owed treasure"
+        ]
+      },
+      {
+        "program": "Native950QWitchsHouseAcceptance",
+        "exit": 0,
+        "seconds": 17.57,
+        "summary": [
+          "PASS Witch's House: 1081 checks, 170 encrypted inputs, 14 in-memory save/relog rounds, 51 dialogue lines, 2 negative controls; Harvey's start and refusals, the plant's key and the front door, the cellar's crates (RNG pinned), the electrified gate (bare, armoured, leather), the cupboard's magnet, cheese on the drawn mouse-hole form, the magnet on the mouse, the garden door, Nora catching a player in front of her (shed key lost) and the hedge route behind her back, the fountain's key, the shed, the four shapeshifter forms through native combat (glare, relog restart), the ball kept through a catch, completion with 6,325 Constitution XP, the XP-locked owed claim, post-quest Harvey and re-locked doors, malformed rows"
+        ]
+      },
+      {
+        "program": "Native950RestlessGhostAcceptance",
+        "exit": 0,
+        "seconds": 10.39,
+        "summary": [
+          "PASS Restless Ghost: 205 checks, 103 encrypted inputs, 17363 decoded frames, 13 complete save/relogin rounds; ordinary quest, personal ghost, hostile warlock, pending rewards, exact125lamp+5x200basePrayerXP(existing7xrate)/1QP."
+        ]
+      },
+      {
+        "program": "Native950RingDuellingAcceptance",
+        "exit": 0,
+        "seconds": 8.52,
+        "summary": [
+          "PASS Native950RingDuellingAcceptance 118 checks / 76 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950RotsAcceptance",
+        "exit": 0,
+        "seconds": 15.41,
+        "summary": [
+          "PASS Native950RotsAcceptance: 174 checks"
+        ]
+      },
+      {
+        "program": "Native950RunecraftingDivinationAcceptance",
+        "exit": 0,
+        "seconds": 5.61,
+        "summary": [
+          "PASS:12 paired950 boon recipes, 25 cache energy alternatives, exact costs, level gates, duplicate prevention, cancelled/stale/modified stack rejection, controller refusal and10percent conversion boost",
+          "PASS:stopped altar/harvest/conversion callbacks, controller replacement and combat cannot grant rewards or retain wisp pause",
+          "PASS: 15 ordinary rune altars (incl. Time and Ourania); 13 actual-map altar entrances/exits; the 14 keyless Abyss rifts; every talisman/tiara/staff/omni/wicked-hood/elemental key; 13 cache-read tiara bindings; 6 pouch families with capacity, one-type storage, degradation and repair; the soul charger and altar; 6 combination runes with the binding necklace; the level 99-126 multiplier boundaries; the version-5 save block; 13 Divination tiers (12 colonies plus Elder); all3 conversion modes; original action/XP; fullbag, overflow, controller, approach, stale target and movement cancellation checks"
+        ]
+      },
+      {
+        "program": "Native950RunecraftingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 9.31,
+        "summary": [
+          "PASS: 247 SKILLS15 runecrafting checks (crafting sounds, soul text, diary/cloak bonuses, exalted essence, runic attuner, wicked hood UI/teleports/debuff, tablets, Locate, Abyss outer ring, Elriss rewards, rune ethereal body)"
+        ]
+      },
+      {
+        "program": "Native950SessionAdmissionAcceptance",
+        "exit": 0,
+        "seconds": 16.63,
+        "summary": [
+          "PASS: a returning profile replays 95 framed packets / 381 payload bytes behind the login burst, including varp 2163=21",
+          "PASS: two new profiles produce a byte-identical admission burst (5224 bytes)",
+          "PASS: every quest complete still replays 95 packets / 381 payload bytes - 5x inside the 512 packet / 65536 byte bound",
+          "PASS: an unattached facade write is a hard error while unattachedFatal is on",
+          "PASS: native 950 admission never writes an unframed packet, for a new or a restored profile"
+        ]
+      },
+      {
+        "program": "Native950SheepShearerAcceptance",
+        "exit": 0,
+        "seconds": 10.2,
+        "summary": [
+          "PASS Sheep Shearer: 342 checks, 160 encrypted inputs, 33007 decoded frames, 26 full in-memory save/relog rounds; current white-wool gathering/spinning, partial deliveries, 300XP/60+1940coins exactly once, zeroQP."
+        ]
+      },
+      {
+        "program": "Native950ShopSafetyAcceptance",
+        "exit": 1,
+        "seconds": 13.06,
+        "summary": [],
+        "failureTail": [
+          "[Valthyron952] Shop sell: backpack slot 3 (Iron hatchet x1), amount 1",
+          "[Valthyron952] Write of closeInterface failed after being counted as sent: io.netty.channel.StacklessClosedChannelException",
+          "[Valthyron952] Write of sendHideIComponent failed after being counted as sent: io.netty.channel.StacklessClosedChannelException",
+          "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: a month away leaves every shelf at base and saves nothing",
+          "\tat java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.main(Native950ShopSafetyAcceptance.java:19)",
+          "Caused by: java.lang.AssertionError: a month away leaves every shelf at base and saves nothing",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.check(Native950ShopSafetyAcceptance.java:16)",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.shelvesPersist(Native950ShopSafetyAcceptance.java:334)",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.run(Native950ShopSafetyAcceptance.java:299)",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.lambda$main$0(Native950ShopSafetyAcceptance.java:19)",
+          "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:467)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1369)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+        ]
+      },
+      {
+        "program": "Native950SkillcapePerksAcceptance",
+        "exit": 0,
+        "seconds": 11.91,
+        "summary": [
+          "PASS Skillcape perks: 195 checks; 85 encrypted inputs;64 current variants (Cooking/Agility/Fletching/Divination/Thieving/Firemaking/Farming/Crafting)/3 excluded lookalikes/68 pins; equipped Cooking/Agility, real Make-X/course actions and ownership negatives."
+        ]
+      },
+      {
+        "program": "Native950SlayerTarnAcceptance",
+        "exit": 0,
+        "seconds": 11.39,
+        "summary": [
+          "PASS: nine pinned terror dogs with combat profiles; encrypted ring Rub/fourth choice and two passages; quest and charge guards; beginTick Prayer drain, zero floor, exit reset."
+        ]
+      },
+      {
+        "program": "Native950SmeltingAcceptance",
+        "exit": 0,
+        "seconds": 10.47,
+        "summary": [
+          "PASS: all seventeen recipe identities, exact current ore quantities, output batches and post-rework ingredients",
+          "PASS: actual furnace collision approach, original ActionManager, cancellation, level/material gates, all17 furnace exchanges and XP, replacement cancels work",
+          "PASS: 233 original engine skill ticks, 1680 parsed encrypted950 frames; no account save, listener or authentication"
+        ]
+      },
+      {
+        "program": "Native950SmithingAcceptance",
+        "exit": 0,
+        "seconds": 7.31,
+        "summary": [
+          "PASS: retail initial heat, 10-heat strikes, x2/x1.6/x1.3/x1 multipliers and the +1 base progress milestone",
+          "PASS: forge Heat reheats a live project in 6/4/2 ticks, Begin Project at a forge starts at full heat and an anvil resumes it",
+          "PASS: burial anvil station gating, burial item destruction, burial XP and the +5% burial set bonus",
+          "PASS: real anvil collision/options, original action cadence and heat/work, movement/removal/cancellation/level/tool guards",
+          "PASS:971 paired950 anvil recipes, all atomic material/output/XP exchanges, ten metal-family action loops plus upgrades; 6064 engine ticks, 19310 encrypted native frames, 3078 stat updates, 6116 gauge updates/removals. No save/listener/authentication."
+        ]
+      },
+      {
+        "program": "Native950SmithingArmourAcceptance",
+        "exit": 0,
+        "seconds": 19.46,
+        "summary": [
+          "PASS: native masterwork armour Smithing 83 checks"
+        ]
+      },
+      {
+        "program": "Native950SmithingSkills11Acceptance",
+        "exit": 0,
+        "seconds": 6.17,
+        "summary": [
+          "PASS: double bar chance 10% at 57 (rune) / 103 (primal x5) to the metal bank with the wiki messages, no XP, helmet +1%, Varrock armour tiers",
+          "PASS: ring of forging - 1 iron ore per bar, 140 account-wide charges (tag 145), disintegrates on the last",
+          "PASS: blacksmith's outfit +6% (gauntlets count), smelting gauntlets deposit to the metal bank, Smithing cape +5 base progress after reheating, autoheater 30% for 5 coal",
+          "PASS: Blast Furnace on the Keldagrim objects - no coal, belt/pedals/coke/stove/pump/cool/take, 50 XP per rune bar, dispenser multiloc varbit 3622, red zone 20% LP, 2,500 (1,250) coin fee under 60",
+          "PASS: SKILLS11 smithing - 2209 engine ticks, 5643 encrypted native frames."
+        ]
+      },
+      {
+        "program": "Native950SmithingSkills11P2Acceptance",
+        "exit": 0,
+        "seconds": 7.37,
+        "summary": [
+          "PASS: Artisans' Workshop - respect 1% per 10,000 XP on completion (capped, masterwork components excluded), per-player burst pipes (varbits 43053-43058, 2 x level XP, +50 Repair expert, Quick repairs), Egil's rewards, Solemn Smith +1% burial sets, luminite injector +1 base progress",
+          "PASS: Blast Furnace extras - Agility 3.6/cycle, Firemaking 5/spadeful, Strength 2.4/tick, drive belt/pipe breakage (9103/9117 drawn) with 50 Crafting XP repairs, foreman's fee, Ordan unnoting",
+          "PASS: death destroys an unfinished smithing item (never kept, not reclaimable)",
+          "PASS: armour spikes - Smithing-level damage, x2 shield, x1.5 defender (wiki table), melee-only and melee torso/legs conditions",
+          "PASS: SKILLS11P2 smithing - 5831 engine ticks, 13913 encrypted native frames."
+        ]
+      },
+      {
+        "program": "Native950SmithingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 11.77,
+        "summary": [
+          "PASS instant anvil rows: godsword blade 100, dragon sq 75, dragonfire 2,000, divine spirit shield 1,800 (90 Prayer), malevolent helm 500",
+          "PASS tuned bane: revenant alternatives, no material bonus",
+          "PASS barbarian anvil: 12 spear/hasta rows only, bronze spear 15 XP",
+          "PASS furnace: blurite bar (Knight's Sword) and obsidian bar rows",
+          "PASS SKILLS15 smithing special products and stations: 147 checks, 44 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950SmithingSkills15BfAcceptance",
+        "exit": 0,
+        "seconds": 12.33,
+        "summary": [
+          "PASS SKILLS15 Blast Furnace: 27 checks, 23 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950SmithingSkills15CoreAcceptance",
+        "exit": 0,
+        "seconds": 11.38,
+        "summary": [
+          "PASS Orthen furnace core: Superheat Form free, Furnace Core +5% Smithing XP from Breakdown",
+          "PASS amulet of the expert: +4 progress per burial strike, one charge each",
+          "PASS Dragonkin anvil: three rows, dragon platebody through interface 37",
+          "PASS SKILLS15 smithing equipment and Dragon Forge: 19 checks, 4 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950SmithingSkills15WorkshopAcceptance",
+        "exit": 0,
+        "seconds": 15.08,
+        "summary": [
+          "PASS rewards: Swordsmith I, Golden/Royale Cannon prerequisites, Sword Polishing Kit on native 1594",
+          "PASS achievements: Work on Your Artisan I/II from the cache completion variables",
+          "PASS Egil: transcript conversation and cannon exchange",
+          "PASS ceremonial swords: Lige's order, interface 1074, perfect sword rating and offer, polishing kit, shattering",
+          "PASS SKILLS15 Artisans' Workshop: 35 checks, 64 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950SmithingWorkshopUiAcceptance",
+        "exit": 0,
+        "seconds": 13.33,
+        "summary": [
+          "PASS native Artisans Workshop reward shop: 137 checks, 101 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950SolakAcceptance",
+        "exit": 0,
+        "seconds": 28.03,
+        "summary": [
+          "PASS Native950SolakAcceptance: 95 checks"
+        ]
+      },
+      {
+        "program": "Native950SupportGlovesAcceptance",
+        "exit": 0,
+        "seconds": 12.6,
+        "summary": [
+          "PASS: 67 support brawling glove checks: native menus/combine, per-pair custody, legacy migration, three skill award paths, Anachronia drops and silverhawk exclusion"
+        ]
+      },
+      {
+        "program": "Native950TargetHudAcceptance",
+        "exit": 1,
+        "seconds": 13.36,
+        "summary": [],
+        "failureTail": [
+          "[Valthyron952] M3 skills slot opens interface 1466 (binding 'skills')",
+          "[Valthyron952] UI bindings: varp 2160 has no 950 binding (not declared in the binding table); rejected",
+          "[Valthyron952] Dropped sendConfig(2160, 1): writer rejected varp 2160: id is not bound in the 947 table",
+          "[Valthyron952] Melee target player=1 npc=1 id=12353",
+          "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: encrypted Smoke Cloud publishes the authored selected-target icon bit",
+          "\tat java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)",
+          "\tat com.rs.game.player.client.Native950TargetHudAcceptance.main(Native950TargetHudAcceptance.java:28)",
+          "Caused by: java.lang.AssertionError: encrypted Smoke Cloud publishes the authored selected-target icon bit",
+          "\tat com.rs.game.player.client.Native950TargetHudAcceptance.check(Native950TargetHudAcceptance.java:23)",
+          "\tat com.rs.game.player.client.Native950TargetHudAcceptance.run(Native950TargetHudAcceptance.java:80)",
+          "\tat com.rs.game.player.client.Native950TargetHudAcceptance.lambda$main$0(Native950TargetHudAcceptance.java:28)",
+          "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:467)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1369)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+        ]
+      },
+      {
+        "program": "Native950ThievingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 15.39,
+        "summary": [
+          "PASS Native950ThievingSkills15Acceptance: 231 checks"
+        ]
+      },
+      {
+        "program": "Native950TutorialAcceptance",
+        "exit": 0,
+        "seconds": 11.52,
+        "summary": [
+          "PASS: optional saved Lumbridge tutorial, 80 checks: actual guide/ground, encrypted start/pause/skip/resume, successful normal-tree/fire/copper+tin/furnace/Cook quest gates, checkpoint and unknown-tag retention, malformed and stale dialogue refusals; no tutorial XP/items/quest state fabricated."
+        ]
+      },
+      {
+        "program": "Native950VampyreSlayerAcceptance",
+        "exit": 0,
+        "seconds": 20.69,
+        "summary": [
+          "PASS Vampyre Slayer: 594 checks, 207 encrypted inputs, 25356 decoded frames, 19 complete in-memory save/relog rounds; Morgan/Harlow/bartender, garlic drawers, private Count Draynor staked through the native death chain on varbit 9655, saved pending 4,825 combat lamp with level-10 skill choice, strict saved states"
+        ]
+      },
+      {
+        "program": "Native950WitchsPotionAcceptance",
+        "exit": 0,
+        "seconds": 15.75,
+        "summary": [
+          "PASS Witch's Potion: 242 checks, 127 encrypted inputs, 11808 decoded frames, 8 complete in-memory save/relogin rounds; ordinary four-ingredient gathering, atomic handover, personal cauldron, exact325MagicXP/zeroQP."
+        ]
+      },
+      {
+        "program": "Native950WoodcuttingAcceptance",
+        "exit": 0,
+        "seconds": 15.83,
+        "summary": [
+          "PASS: bird's nest tables, ground drop and Search reward exchange",
+          "PASS: wood box fill, per-log capacity, inspect and bank-only empty",
+          "PASS: version-5 wood box save block round trip and bounded validation",
+          "PASS: woodcutting boosts - lumberjack 1%/5%, sentinel 1.05/1.07 + nests, ring, fyrtorch, brooch, headband tiers; real chop with headband 4 + 3 lumberjack pieces gave 2 logs and 51.5 XP",
+          "PASS Woodcutting: 30 families, 283 verified locs, 25 hatchets, 30241 checks."
+        ]
+      },
+      {
+        "program": "Native950WoodcuttingBoxTooltipAcceptance",
+        "exit": 0,
+        "seconds": 14.76,
+        "summary": [
+          "PASS native wood-box hover: 59 checks; container937, Fill/Inspect, Grove, notes, spirits, bank, legacy overflow and relog"
+        ]
+      },
+      {
+        "program": "Native950WoodcuttingLevelXpAcceptance",
+        "exit": 0,
+        "seconds": 11.62,
+        "summary": [
+          "PASS: 62 eternal level XP checks: real encrypted receipts,103 threshold, boosts, urns, outfit, burning, juju and chainaxe"
+        ]
+      },
+      {
+        "program": "Native950WoodcuttingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 12.04,
+        "summary": [
+          "PASS: 230 SKILLS15 woodcutting checks (encrypted chops, wiki texts + pop-ups, tertiary drops, new trees, Grove multilocs, nests, Identify, Grove elder)"
+        ]
+      },
+      {
+        "program": "Native950WoodcuttingTimedAcceptance",
+        "exit": 0,
+        "seconds": 10.97,
+        "summary": [
+          "PASS: 68 eternal timed-tree checks: encrypted shared chops, Refined30s/cap5, exact rates, powered ownership and replacement lifecycle"
+        ]
+      },
+      {
+        "program": "Native950WorldSpawnsAcceptance",
+        "exit": 0,
+        "seconds": 76.52,
+        "summary": [
+          "PASS: 129 assertions - world item spawns seeded through the real region drain, published as decoded OBJ_ADD/OBJ_DEL frames, taken with encrypted OPOBJ3, refused when replayed/unpublished/full, respawned after exactly 100 ticks (direct and live), no duplicates on return or re-announcement, thread-confined, the Lumbridge dagger taken from beside Sigmund's drawers; Cook's Assistant completed from an empty backpack with a spawned bucket, real dairy cow, spawned egg, real wheat, Mill Lane hopper/controls, spawned empty pot and flour bin; and the wiki's Havenhythe canvas rows seeded at their corrected tiles through a real region entry and taken with encrypted OPOBJ3, the wiki's 29 s Varrock wooden shield respawning after 48 ticks instead of 100, and a beer glass taken from the far side of the counter it stands on."
+        ]
+      },
+      {
+        "program": "Native950WorldnavAcceptance",
+        "exit": 1,
+        "seconds": 11.01,
+        "summary": [
+          "PASS: Wilderness wall with warning",
+          "PASS: Grand Exchange spirit tree",
+          "PASS: prized dairy cow",
+          "PASS: Cooks' Guild linked mill",
+          "PASS: flax, potato and cabbage pickables"
+        ],
+        "failureTail": [
+          "[Valthyron952] Dialogue input 1186:8 slot=-1 -> Continue (Journey)",
+          "[Valthyron952] Interface action 1145:0 option=1 slot=-1 item=-1",
+          "PASS: Grand Exchange spirit tree",
+          "[Valthyron952] Object action id=137437 option=1 (Milk) tile=3263,3277",
+          "PASS: prized dairy cow",
+          "[Valthyron952] Object action id=24072 option=1 (Operate) tile=3141,3453",
+          "[Valthyron952] Object action id=24070 option=1 (Take-flour) tile=3140,3449",
+          "PASS: Cooks' Guild linked mill",
+          "[Valthyron952] Object action id=2646 option=2 (Pick) tile=2741,3451",
+          "[Valthyron952] Interaction rejected: You don't have enough inventory space",
+          "[Valthyron952] Object action id=2646 option=2 (Pick) tile=2741,3451",
+          "[Valthyron952] Object action id=312 option=2 (Pick) tile=3143,3278",
+          "[Valthyron952] Object action id=1161 option=2 (Pick) tile=3066,3287",
+          "PASS: flax, potato and cabbage pickables",
+          "FAIL: worldnav 45 checks, 43 encrypted inputs, 1 failed",
+          "FAILED: fairy ring DIS and an invalid code: java.lang.AssertionError: the Zanaris ring did not open the code choice"
+        ]
+      },
+      {
+        "program": "Native950ZoneEffectsRouteAcceptance",
+        "exit": 0,
+        "seconds": 6.7,
+        "summary": [
+          "PASS native zone effects route: 22 checks; legacy tile spot animations and loc animations reach native clients as MAP_ANIM/LOC_ANIM when admitted, unadmitted ids are dropped (allow-list rows: 7 spots, 0 sequences)."
+        ]
+      }
+    ],
+    "rechecks": [
+      {
+        "program": "Native950AchievementQuestsAcceptance",
+        "exit": 0,
+        "seconds": 5.69,
+        "summary": [
+          "PASS: 36 quest achievement mappings, 288 canonical-state/persistence checks"
+        ]
+      },
+      {
+        "program": "Native950InventionRoutingAcceptance",
+        "exit": 1,
+        "seconds": 9.27,
+        "summary": [
+          "PASS encrypted inventory Weave operation1 -> native choice -> boon cost/unlock/XP/output/snapshot/10percent effect; stale selection and duplicate response refusal; Summon operation1 -> pouch removal/owned950 familiar/lifetime/snapshot/logout cleanup",
+          "PASS native1708 Discover catalogue/cancel, native1370/1371 Manufacture approach/product/quantity, automatic60-batch disassembly and forged/stale refusal"
+        ],
+        "failureTail": [
+          "[Valthyron952] Interface action 1371:20 option=1 slot=0 item=-1",
+          "[Valthyron952] Dialogue input 1370:30 slot=-1 -> production menu",
+          "PASS native1708 Discover catalogue/cancel, native1370/1371 Manufacture approach/product/quantity, automatic60-batch disassembly and forged/stale refusal",
+          "[Valthyron952] Object action id=116393 option=1 (Excavate) tile=3213,3255",
+          "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: Encrypted level1 excavation did not produce damaged artefact",
+          "\tat java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)",
+          "\tat com.rs.game.player.client.Native950InventionRoutingAcceptance.main(Native950InventionRoutingAcceptance.java:35)",
+          "Caused by: java.lang.AssertionError: Encrypted level1 excavation did not produce damaged artefact",
+          "\tat com.rs.game.player.client.Native950InventionRoutingAcceptance.require(Native950InventionRoutingAcceptance.java:275)",
+          "\tat com.rs.game.player.client.Native950InventionRoutingAcceptance.check(Native950InventionRoutingAcceptance.java:86)",
+          "\tat com.rs.game.player.client.Native950InventionRoutingAcceptance.lambda$main$0(Native950InventionRoutingAcceptance.java:33)",
+          "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:467)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1369)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+        ]
+      },
+      {
+        "program": "Native950QShieldOfArravAcceptance",
+        "exit": 1,
+        "seconds": 9.9,
+        "summary": [],
+        "failureTail": [
+          "[Valthyron952] Melee hit 32769 -> 82 damage=0 hp=1",
+          "[Valthyron952] Melee hit 32769 -> 82 damage=0 hp=1",
+          "[Valthyron952] Melee hit 82 -> 32769 damage=0 hp=100",
+          "[Valthyron952] Melee hit 32769 -> 82 damage=0 hp=1",
+          "[Valthyron952] Melee hit 82 -> 32769 damage=0 hp=100",
+          "[Valthyron952] Melee hit 32769 -> 82 damage=1 hp=0",
+          "[Valthyron952] Melee death npc=82 id=645 respawnIn=61 ticks",
+          "FAIL Shield of Arrav: java.lang.AssertionError: Take picked up 1 x 761 (Intel report): backpack 0 -> 0, still on the ground true",
+          "java.lang.AssertionError: Take picked up 1 x 761 (Intel report): backpack 0 -> 0, still on the ground true",
+          "\tat com.rs.game.player.client.Native950QuestAcceptanceKit.check(Native950QuestAcceptanceKit.java:893)",
+          "\tat com.rs.game.player.client.Native950QuestAcceptanceKit.pickup(Native950QuestAcceptanceKit.java:794)",
+          "\tat com.rs.game.player.client.Native950QShieldOfArravAcceptance.lambda$main$10(Native950QShieldOfArravAcceptance.java:170)",
+          "\tat com.rs.game.player.client.Native950QuestAcceptanceKit.lambda$main$1(Native950QuestAcceptanceKit.java:144)",
+          "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:467)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1369)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+        ]
+      },
+      {
+        "program": "Native950ShopSafetyAcceptance",
+        "exit": 1,
+        "seconds": 8.59,
+        "summary": [],
+        "failureTail": [
+          "[Valthyron952] Shop sell: backpack slot 3 (Iron hatchet x1), amount 1",
+          "[Valthyron952] Write of closeInterface failed after being counted as sent: io.netty.channel.StacklessClosedChannelException",
+          "[Valthyron952] Write of sendHideIComponent failed after being counted as sent: io.netty.channel.StacklessClosedChannelException",
+          "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: a month away leaves every shelf at base and saves nothing",
+          "\tat java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.main(Native950ShopSafetyAcceptance.java:19)",
+          "Caused by: java.lang.AssertionError: a month away leaves every shelf at base and saves nothing",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.check(Native950ShopSafetyAcceptance.java:16)",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.shelvesPersist(Native950ShopSafetyAcceptance.java:334)",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.run(Native950ShopSafetyAcceptance.java:299)",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.lambda$main$0(Native950ShopSafetyAcceptance.java:19)",
+          "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:467)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1369)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+        ]
+      },
+      {
+        "program": "Native950TargetHudAcceptance",
+        "exit": 1,
+        "seconds": 6.21,
+        "summary": [],
+        "failureTail": [
+          "[Valthyron952] M3 skills slot opens interface 1466 (binding 'skills')",
+          "[Valthyron952] UI bindings: varp 2160 has no 950 binding (not declared in the binding table); rejected",
+          "[Valthyron952] Dropped sendConfig(2160, 1): writer rejected varp 2160: id is not bound in the 947 table",
+          "[Valthyron952] Melee target player=1 npc=1 id=12353",
+          "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: encrypted Smoke Cloud publishes the authored selected-target icon bit",
+          "\tat java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)",
+          "\tat com.rs.game.player.client.Native950TargetHudAcceptance.main(Native950TargetHudAcceptance.java:28)",
+          "Caused by: java.lang.AssertionError: encrypted Smoke Cloud publishes the authored selected-target icon bit",
+          "\tat com.rs.game.player.client.Native950TargetHudAcceptance.check(Native950TargetHudAcceptance.java:23)",
+          "\tat com.rs.game.player.client.Native950TargetHudAcceptance.run(Native950TargetHudAcceptance.java:80)",
+          "\tat com.rs.game.player.client.Native950TargetHudAcceptance.lambda$main$0(Native950TargetHudAcceptance.java:28)",
+          "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:467)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1369)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+        ]
+      },
+      {
+        "program": "Native950WorldnavAcceptance",
+        "exit": 1,
+        "seconds": 7.75,
+        "summary": [
+          "PASS: Wilderness wall with warning",
+          "PASS: Grand Exchange spirit tree",
+          "PASS: prized dairy cow",
+          "PASS: Cooks' Guild linked mill",
+          "PASS: flax, potato and cabbage pickables"
+        ],
+        "failureTail": [
+          "[Valthyron952] Dialogue input 1186:8 slot=-1 -> Continue (Journey)",
+          "[Valthyron952] Interface action 1145:0 option=1 slot=-1 item=-1",
+          "PASS: Grand Exchange spirit tree",
+          "[Valthyron952] Object action id=137437 option=1 (Milk) tile=3263,3277",
+          "PASS: prized dairy cow",
+          "[Valthyron952] Object action id=24072 option=1 (Operate) tile=3141,3453",
+          "[Valthyron952] Object action id=24070 option=1 (Take-flour) tile=3140,3449",
+          "PASS: Cooks' Guild linked mill",
+          "[Valthyron952] Object action id=2646 option=2 (Pick) tile=2741,3451",
+          "[Valthyron952] Interaction rejected: You don't have enough inventory space",
+          "[Valthyron952] Object action id=2646 option=2 (Pick) tile=2741,3451",
+          "[Valthyron952] Object action id=312 option=2 (Pick) tile=3143,3278",
+          "[Valthyron952] Object action id=1161 option=2 (Pick) tile=3066,3287",
+          "PASS: flax, potato and cabbage pickables",
+          "FAIL: worldnav 45 checks, 43 encrypted inputs, 1 failed",
+          "FAILED: fairy ring DIS and an invalid code: java.lang.AssertionError: the Zanaris ring did not open the code choice"
+        ]
+      },
+      {
+        "program": "Native950AchievementQuestsAcceptance",
+        "exit": 0,
+        "seconds": 12.69,
+        "summary": [
+          "PASS: 36 quest achievement mappings, 288 canonical-state/persistence checks"
+        ],
+        "retryReason": "Initial run overlapped an identical runtime jar deployment; isolated frozen-jar retry."
+      }
+    ],
+    "finalResults": [
+      {
+        "program": "Native950AchievementAodAcceptance",
+        "exit": 0,
+        "seconds": 140.18,
+        "summary": [
+          "PASS Native950AchievementAodAcceptance: 1103 checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementCanoesAcceptance",
+        "exit": 0,
+        "seconds": 16.3,
+        "summary": [
+          "PASS Native950AchievementCanoesAcceptance: 59 checks and existing 44-trip regression"
+        ]
+      },
+      {
+        "program": "Native950AchievementCarpetAcceptance",
+        "exit": 0,
+        "seconds": 12.59,
+        "summary": [
+          "PASS Native950AchievementCarpetAcceptance 134 checks, 59 encrypted inputs,2 codec relogs,20 directed paid routes"
+        ]
+      },
+      {
+        "program": "Native950AchievementHeartSpeedAcceptance",
+        "exit": 0,
+        "seconds": 83.38,
+        "summary": [
+          "PASS Native950AchievementHeartSpeedAcceptance 676 checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementImpactAcceptance",
+        "exit": 0,
+        "seconds": 24.6,
+        "summary": [
+          "PASS Native950AchievementImpactAcceptance 49 checks plus 63 authentic route checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementKalphiteKingAcceptance",
+        "exit": 0,
+        "seconds": 90.98,
+        "summary": [
+          "PASS Native950AchievementKalphiteKingAcceptance: 193 checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementKbdKingAcceptance",
+        "exit": 0,
+        "seconds": 45.03,
+        "summary": [
+          "PASS Native950AchievementKbdKingAcceptance: 58 checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementMoleEntryAcceptance",
+        "exit": 0,
+        "seconds": 40.77,
+        "summary": [
+          "PASS Native950AchievementMoleEntryAcceptance 104 checks,60 encrypted inputs,four full-codec relogs,normal/hard solo/group and genuine rejoin"
+        ]
+      },
+      {
+        "program": "Native950AchievementNexMasteryAcceptance",
+        "exit": 0,
+        "seconds": 53.62,
+        "summary": [
+          "PASS Native950AchievementNexMasteryAcceptance: 826 checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementQuestsAcceptance",
+        "exit": 0,
+        "seconds": 12.69,
+        "summary": [
+          "PASS: 36 quest achievement mappings, 288 canonical-state/persistence checks"
+        ],
+        "retryReason": "Initial run overlapped an identical runtime jar deployment; isolated frozen-jar retry."
+      },
+      {
+        "program": "Native950AchievementSmallCookingAcceptance",
+        "exit": 0,
+        "seconds": 18.23,
+        "summary": [
+          "PASS Native950AchievementSmallCookingAcceptance: 14 checks"
+        ]
+      },
+      {
+        "program": "Native950AchievementVoragoAcceptance",
+        "exit": 0,
+        "seconds": 131.62,
+        "summary": [
+          "PASS Native950AchievementVoragoAcceptance: 789 checks"
+        ]
+      },
+      {
+        "program": "Native950AgilityAcceptance",
+        "exit": 0,
+        "seconds": 11.19,
+        "summary": [
+          "PASS obstacle 43526 stage=0 end=[ 2552, 3549, 0 ]",
+          "PASS obstacle 1747 stage=-1 end=[ 2532, 3546, 1 ]",
+          "PASS obstacle 65362 stage=-1 end=[ 3004, 3937, 0 ]",
+          "PASS: basic Barbarian and Wilderness complete collision-routed laps, entrance/exit gates, platform descent, current950 pipe endpoints and level/cancel gates",
+          "PASS: seven actual950 Gnome obstacles, collision approach, balance/crawl BAS, stair planes, ordered Gnome/Barbarian/Wilderness lap XP, all19 expanded directions, cancellation and unlock/run restoration"
+        ]
+      },
+      {
+        "program": "Native950AgilityFourthPassAcceptance",
+        "exit": 0,
+        "seconds": 22.72,
+        "summary": [
+          "PASS Het's Oasis lap 2045 base experience, masonry children and the 1%-per-fail lap bonus",
+          "PASS 103 Agility shortcut objects, 155 routed directions, 673.5999999999985 base experience",
+          "PASS failure engine: damage, fall into the pit, no experience, lap position retained for the retry",
+          "PASS run-energy rates and the live Player drain hook",
+          "PASS: Gnome 130, Barbarian 350+10, Wilderness 571.4+15, Burthorpe 139.2, advanced Gnome 1773, advanced Barbarian 1930, Hefin 1200, Anachronia 28000 and Het's Oasis 2045 laps, 46 shortcut crossings, level gates, failure engine and run-energy rates"
+        ]
+      },
+      {
+        "program": "Native950AgilitySkills11Acceptance",
+        "exit": 0,
+        "seconds": 17.27,
+        "summary": [
+          "PASS Brimhaven Agility Arena: 200-coin fee, 56 crossings (796.0 XP), cracked plank, floor spikes 24 and level 20, tickets, physical lamp exchange",
+          "PASS agile legs after 250 perfect advanced Gnome laps",
+          "PASS nimble outfit 6% and brawling gloves (Agility) 50%",
+          "PASS run orb Toggle Rest: 40% in 10 ticks resting vs 11% standing at level 99",
+          "PASS: SKILLS11 agility - shortcut census, Ape Atoll 615, Werewolf 750, Agility Pyramid 1500, Brimhaven Agility Arena, agile legs, nimble/brawling boosts"
+        ]
+      },
+      {
+        "program": "Native950AgilitySkills11P2Acceptance",
+        "exit": 0,
+        "seconds": 16.88,
+        "summary": [
+          "PASS serenity posts: level 75 gate, 9.9 per 2 ticks matched, 0.99 unmatched, 19.3 at 99",
+          "PASS toys: toy mouse 3, clockwork suit 12.5 (level 30, pays on a failed catch), silverhawk charge 121.0 XP at 50",
+          "PASS insignia +10%/+5% on lap bonuses (Ape Atoll lap 635.5), pyramid leave warning, Simon 1,000",
+          "PASS Agility cape: Cap'n Izzy Talk to, 99 required, 99,000 / 92,000 with a ring of charos (a), cape + hood",
+          "PASS: SKILLS11P2 agility"
+        ]
+      },
+      {
+        "program": "Native950AgilitySkills15Acceptance",
+        "exit": 0,
+        "seconds": 13.39,
+        "summary": [
+          "PASS burthorpe: lap 139.2 and the first-lap transcript line",
+          "PASS hefin: HUD 1550 + varbits, exact moves, tower-top landing, velocity auto-traverse, shortcuts, window leap, rewards creature",
+          "PASS shortcuts: 31 new crossings (Yanille rocks/ledge/monkey bars, Edgeville crevice, Cairn Isle and Death Plateau rocks), 311.0 XP, level gate",
+          "PASS incense: a failure saved by the toadflax incense predicate",
+          "PASS: SKILLS15 agility (93 checks)"
+        ]
+      },
+      {
+        "program": "Native950AgilitySkullballAcceptance",
+        "exit": 0,
+        "seconds": 13.73,
+        "summary": [
+          "PASS boss refuses without a ring of charos",
+          "PASS full game: 10 goals + final hole by encrypted Tap/Kick/Shoot clicks, 1,200 XP under 3 minutes",
+          "PASS slow game: 1,000 XP at three minutes or above",
+          "PASS expiry: the ball disappears after 8 minutes",
+          "PASS: SKILLS15 Werewolf Skullball (62 checks)"
+        ]
+      },
+      {
+        "program": "Native950AodAcceptance",
+        "exit": 0,
+        "seconds": 23.0,
+        "summary": [
+          "PASS Native950AodAcceptance: 65 checks"
+        ]
+      },
+      {
+        "program": "Native950ArcPass2Acceptance",
+        "exit": 0,
+        "seconds": 23.38,
+        "summary": [
+          "PASS: island - three islets by voyage size, the wiki's chest rates, chests stay open, claimed island keeps its islet/chest/daily stocks, customisations (Place, Recolour, Take, tortle portals, house), Boni's portal gate, new claim loses them, flag Take",
+          "PASS: bank chest - the Arc chest's Collect (collection box 109) and Load Last Preset from reach the booth services",
+          "PASS: birds - island rotation windows (Snatcher Monday, Ibis/Wigglebill Tuesday), Inspect, skill birds (Limpkin, Pecker via native bamboo) for 10 minutes, uncharted Macaw on its days, Odd Billy's conversations and Iago",
+          "PASS: wobbegong - the spot's 100 counted down by the native Fishing catches",
+          "PASS Native950ArcPass2Acceptance: 460 checks"
+        ]
+      },
+      {
+        "program": "Native950AreaLootAcceptance",
+        "exit": 0,
+        "seconds": 10.84,
+        "summary": [
+          "PASS: encrypted ground Take -> visible loot host706 -> button21 -> inventory; replay refused",
+          "PASS: area loot - loot window 1622 (Loot all / Loot custom) bound; 7-tile radius; most valuable first; slot take; Loot all; single item keeps the ordinary Take; full backpack stops Loot all; inv 773 + 1477:706 packets"
+        ]
+      },
+      {
+        "program": "Native950BAmascutAcceptance",
+        "exit": 0,
+        "seconds": 45.19,
+        "summary": [
+          "PASS Native950BAmascutAcceptance: 152 checks"
+        ]
+      },
+      {
+        "program": "Native950BAmascutAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 22.49,
+        "summary": [
+          "PASS Native950BAmascutAuthenticityAcceptance: 93 checks"
+        ]
+      },
+      {
+        "program": "Native950BAmascutVisualsAcceptance",
+        "exit": 0,
+        "seconds": 23.09,
+        "summary": [
+          "PASS Native950BAmascutVisualsAcceptance: 189 checks"
+        ]
+      },
+      {
+        "program": "Native950BAraxxorAcceptance",
+        "exit": 0,
+        "seconds": 36.51,
+        "summary": [
+          "PASS Native950BAraxxorAcceptance: 110 checks"
+        ]
+      },
+      {
+        "program": "Native950BAraxxorAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 23.46,
+        "summary": [
+          "PASS Native950BAraxxorAuthenticityAcceptance: 61 checks"
+        ]
+      },
+      {
+        "program": "Native950BAraxxorVisualsAcceptance",
+        "exit": 0,
+        "seconds": 26.99,
+        "summary": [
+          "PASS Native950BAraxxorVisualsAcceptance: 76 checks"
+        ]
+      },
+      {
+        "program": "Native950BArchGlacorAcceptance",
+        "exit": 0,
+        "seconds": 20.41,
+        "summary": [
+          "PASS Native950BArchGlacorAcceptance 241 checks"
+        ]
+      },
+      {
+        "program": "Native950BArchGlacorAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 26.47,
+        "summary": [
+          "PASS Native950BArchGlacorAuthenticityAcceptance: 58 checks"
+        ]
+      },
+      {
+        "program": "Native950BArchGlacorHardAcceptance",
+        "exit": 0,
+        "seconds": 23.01,
+        "summary": [
+          "PASS Native950BArchGlacorHardAcceptance 174 checks"
+        ]
+      },
+      {
+        "program": "Native950BCorporealBeastAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 24.34,
+        "summary": [
+          "PASS Native950BCorporealBeastAuthenticityAcceptance: 43 checks"
+        ]
+      },
+      {
+        "program": "Native950BDagannothKingsAcceptance",
+        "exit": 0,
+        "seconds": 21.66,
+        "summary": [
+          "PASS Native950BDagannothKingsAcceptance: 58 checks. Encrypted public ladder, two Attack inputs on one Supreme, per-King style immunities including Necromancy, independent HP, private three-King lair and encrypted exit; cache pins and 950 frames decoded. Spinolyps and exact secondary target/flight geometry are declared limits."
+        ]
+      },
+      {
+        "program": "Native950BDagannothKingsAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 30.57,
+        "summary": [
+          "PASS Native950BDagannothKingsAuthenticityAcceptance: 16 checks"
+        ]
+      },
+      {
+        "program": "Native950BDragonkinLaboratoryAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 34.43,
+        "summary": [
+          "PASS Native950BDragonkinLaboratoryAuthenticityAcceptance: 44 checks, 15 scenarios"
+        ]
+      },
+      {
+        "program": "Native950BFleshHatcherMhekarnahzAcceptance",
+        "exit": 0,
+        "seconds": 35.01,
+        "summary": [
+          "PASS Native950BFleshHatcherMhekarnahzAcceptance: 116 checks"
+        ]
+      },
+      {
+        "program": "Native950BFleshHatcherMhekarnahzAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 19.81,
+        "summary": [
+          "PASS Native950BFleshHatcherMhekarnahzAuthenticityAcceptance: 13 checks"
+        ]
+      },
+      {
+        "program": "Native950BGregorovicAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 22.19,
+        "summary": [
+          "PASS scenario: 'I'm so lonely.' while the arena is empty and someone waits in the lobby (Gregorovic, Trivia)",
+          "PASS scenario: a spirit of mania speeds up the attack cycle (Spirit of mania)",
+          "PASS scenario: his poison lasts 18 s, strikes every 10 s and on re-application, with 'You have been poisoned!' (Poison; Gregorovic UH 24 Feb 2020)",
+          "PASS scenario: Venomblood still negates his poison (wiki Venomblood; regression guard - master's framework poison honoured it, the rewritten 18 s poison must too)",
+          "PASS Native950BGregorovicAuthenticityAcceptance: 27 checks, 7 scenarios"
+        ]
+      },
+      {
+        "program": "Native950BGwd1Acceptance",
+        "exit": 0,
+        "seconds": 27.88,
+        "summary": [
+          "PASS Native950BGwd1Acceptance 135 checks"
+        ]
+      },
+      {
+        "program": "Native950BGwdGeneralAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 26.36,
+        "summary": [
+          "PASS  K5 hard-mode spikes: red notice",
+          "PASS  R1 Graardor's lore book is per-player scenery (75466 / varbit 15169): Take once, never shown to an owner, no ground book",
+          "PASS  P1 ;;nxt boss gwdfx plays the generals' effects on the live boss (live-check tooling)",
+          "PASS  H1 no boss hook failures",
+          "PASS Native950BGwdGeneralAuthenticityAcceptance 24 scenarios, 162 checks"
+        ]
+      },
+      {
+        "program": "Native950BHeartAcceptance",
+        "exit": 0,
+        "seconds": 30.99,
+        "summary": [
+          "PASS Native950BHeartAcceptance 134 checks"
+        ]
+      },
+      {
+        "program": "Native950BHeartAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 35.3,
+        "summary": [
+          "PASS Native950BHeartAuthenticityAcceptance: 127 checks"
+        ]
+      },
+      {
+        "program": "Native950BHeartVisualsAcceptance",
+        "exit": 0,
+        "seconds": 27.06,
+        "summary": [
+          "PASS Native950BHeartVisualsAcceptance: 195 checks; Helwyr, Vindicta & Gorvek, Twin Furies and Gregorovic sequences, spots, tile spots, projectiles and loc animations decoded on their ticks; no presentation refusals."
+        ]
+      },
+      {
+        "program": "Native950BHermodAcceptance",
+        "exit": 0,
+        "seconds": 27.45,
+        "summary": [
+          "PASS Native950BHermodAcceptance: 73 checks; gondola, doorway instance, immunities, rotation, Obliterate dodge/hit, phantoms, kill+KC+own loot, respawn, group join+scaling, exit, rejoin, shared doorway with Rasial."
+        ]
+      },
+      {
+        "program": "Native950BHermodAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 19.59,
+        "summary": [
+          "PASS scenario: music: \"The Spirit of War\" (track 1572, archive 81806) plays in Hermod's instance",
+          "PASS scenario: immune: melee, ranged and magic hits show the \"Immune\" hitsplat (hitmark 324), Necromancy lands",
+          "PASS scenario: smash lines: overhead and in the chatbox as \"Hermod: <line>\" in #893143 / #9f9",
+          "PASS Native950BHermodAuthenticityAcceptance: 11 checks"
+        ]
+      },
+      {
+        "program": "Native950BHermodVisualsAcceptance",
+        "exit": 0,
+        "seconds": 20.92,
+        "summary": [
+          "PASS Native950BHermodVisualsAcceptance: 53 checks; basic 20943 (+2 t), Obliterate 21654 + floor 7833/7835 on the aimed tile, summon 21652, phantom 37372, death 21650 on their ticks; no presentation refusals; hermodfx preview."
+        ]
+      },
+      {
+        "program": "Native950BKalphiteKingAcceptance",
+        "exit": 0,
+        "seconds": 22.69,
+        "summary": [
+          "PASS Native950BKalphiteKingAcceptance: 53 checks"
+        ]
+      },
+      {
+        "program": "Native950BKalphiteKingAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 19.54,
+        "summary": [
+          "PASS Native950BKalphiteKingAuthenticityAcceptance: 23 checks"
+        ]
+      },
+      {
+        "program": "Native950BKalphiteQueenAcceptance",
+        "exit": 0,
+        "seconds": 30.0,
+        "summary": [
+          "PASS Native950BKalphiteQueenAcceptance: 75 checks; encrypted ropes and public/private entrances, real phase transition and immunity matrix, final kill credit, independent Exiled identity, mapped exits and 950 decoded packets."
+        ]
+      },
+      {
+        "program": "Native950BKerapacAcceptance",
+        "exit": 0,
+        "seconds": 24.08,
+        "summary": [
+          "PASS Native950BKerapacAcceptance: 126 checks"
+        ]
+      },
+      {
+        "program": "Native950BKerapacAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 19.23,
+        "summary": [
+          "PASS Native950BKerapacAuthenticityAcceptance: 31 checks"
+        ]
+      },
+      {
+        "program": "Native950BKerapacVisualsAcceptance",
+        "exit": 0,
+        "seconds": 40.94,
+        "summary": [
+          "PASS Native950BKerapacVisualsAcceptance: 215 checks"
+        ]
+      },
+      {
+        "program": "Native950BKezalamAcceptance",
+        "exit": 0,
+        "seconds": 24.44,
+        "summary": [
+          "PASS Native950BKezalamAcceptance: 278 checks"
+        ]
+      },
+      {
+        "program": "Native950BKezalamAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 20.99,
+        "summary": [
+          "PASS Native950BKezalamAuthenticityAcceptance: 26 checks"
+        ]
+      },
+      {
+        "program": "Native950BKreeArraAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 18.99,
+        "summary": [
+          "PASS Native950BKreeArraAuthenticityAcceptance: 9 checks"
+        ]
+      },
+      {
+        "program": "Native950BLegionesAcceptance",
+        "exit": 0,
+        "seconds": 19.14,
+        "summary": [
+          "PASS Native950BLegionesAcceptance: 153 checks; six encrypted entrances, exact key debits, wiki profiles, damage gates, threshold mechanics, shared KC, restart and copied exits."
+        ]
+      },
+      {
+        "program": "Native950BLegionesAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 17.54,
+        "summary": [
+          "PASS Native950BLegionesAuthenticityAcceptance: 24 checks"
+        ]
+      },
+      {
+        "program": "Native950BNakatraAcceptance",
+        "exit": 0,
+        "seconds": 24.3,
+        "summary": [
+          "PASS Native950BNakatraAcceptance: 128 checks"
+        ]
+      },
+      {
+        "program": "Native950BNakatraAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 17.84,
+        "summary": [
+          "PASS Native950BNakatraAuthenticityAcceptance: 63 checks"
+        ]
+      },
+      {
+        "program": "Native950BNakatraVisualsAcceptance",
+        "exit": 0,
+        "seconds": 18.98,
+        "summary": [
+          "PASS Native950BNakatraVisualsAcceptance: 151 checks"
+        ]
+      },
+      {
+        "program": "Native950BNexAngelOfDeathAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 19.83,
+        "summary": [
+          "PASS Native950BNexAngelOfDeathAuthenticityAcceptance: 76 checks"
+        ]
+      },
+      {
+        "program": "Native950BNexAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 23.05,
+        "summary": [
+          "PASS Native950BNexAuthenticityAcceptance: 69 checks"
+        ]
+      },
+      {
+        "program": "Native950BQueenBlackDragonAcceptance",
+        "exit": 0,
+        "seconds": 17.5,
+        "summary": [
+          "PASS Native950BQueenBlackDragonAcceptance: 50 checks"
+        ]
+      },
+      {
+        "program": "Native950BQueenBlackDragonAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 19.57,
+        "summary": [
+          "PASS Native950BQueenBlackDragonAuthenticityAcceptance: 32 checks"
+        ]
+      },
+      {
+        "program": "Native950BRakshaAcceptance",
+        "exit": 0,
+        "seconds": 30.33,
+        "summary": [
+          "PASS Native950BRakshaAcceptance: 67 checks"
+        ]
+      },
+      {
+        "program": "Native950BRakshaAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 17.56,
+        "summary": [
+          "PASS Native950BRakshaAuthenticityAcceptance: 8 checks"
+        ]
+      },
+      {
+        "program": "Native950BRakshaVisualsAcceptance",
+        "exit": 0,
+        "seconds": 18.26,
+        "summary": [
+          "PASS Native950BRakshaVisualsAcceptance: 74 checks"
+        ]
+      },
+      {
+        "program": "Native950BRasialAcceptance",
+        "exit": 0,
+        "seconds": 25.45,
+        "summary": [
+          "PASS Native950BRasialAcceptance: 67 checks"
+        ]
+      },
+      {
+        "program": "Native950BRasialAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 22.73,
+        "summary": [
+          "PASS scenario: phase 2 line: chatbox \"Rasial: You've come a long way...\" in #2EE295/#99FF99 with voice 56034; conjure line with 56043",
+          "PASS scenario: Shadow Step: standing still is punished with a 2.4 s (4-tick) overhead block and its debuff",
+          "PASS scenario: phase 4 eruptions: Necromancy damage halved by Protect from Necromancy",
+          "PASS scenario: respawn: after the kill a fresh Rasial appears once the Fast spawn speed (50 s = 83 ticks) has passed",
+          "PASS Native950BRasialAuthenticityAcceptance: 38 checks"
+        ]
+      },
+      {
+        "program": "Native950BRasialVisualsAcceptance",
+        "exit": 0,
+        "seconds": 22.52,
+        "summary": [
+          "PASS Native950BRasialVisualsAcceptance: 121 checks"
+        ]
+      },
+      {
+        "program": "Native950BRiseOfTheSixAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 18.43,
+        "summary": [
+          "PASS Native950BRiseOfTheSixAuthenticityAcceptance: 149 checks"
+        ]
+      },
+      {
+        "program": "Native950BSolakAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 22.28,
+        "summary": [
+          "PASS Native950BSolakAuthenticityAcceptance: 64 checks"
+        ]
+      },
+      {
+        "program": "Native950BTelosAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 23.7,
+        "summary": [
+          "PASS scenario: a volcanic golem cannot stun in its first three seconds (wiki Volcanic anima-golem)",
+          "PASS scenario: after the kill a teleport opens the Trove of Telos until the loot is claimed (wiki Telos, Drop mechanics)",
+          "PASS scenario: Soothsayer Sybil speaks her transcript: Talk to, Reset enrage at 0%, the bugged Claim loot (Transcript:Soothsayer Sybil)",
+          "PASS scenario: the streak-cap message is red and GOLD shows in #FAB402 (Transcript:Telos, the Warden; Telos, Drop mechanics)",
+          "PASS Native950BTelosAuthenticityAcceptance: 204 checks, 25 scenarios"
+        ]
+      },
+      {
+        "program": "Native950BTelosVisualsAcceptance",
+        "exit": 0,
+        "seconds": 19.6,
+        "summary": [
+          "PASS Native950BTelosVisualsAcceptance: 119 checks"
+        ]
+      },
+      {
+        "program": "Native950BTempleOfAminishiAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 28.81,
+        "summary": [
+          "PASS Native950BTempleOfAminishiAuthenticityAcceptance: 49 checks, 16 scenarios"
+        ]
+      },
+      {
+        "program": "Native950BTheMagisterAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 24.12,
+        "summary": [
+          "PASS Native950BTheMagisterAuthenticityAcceptance: 38 checks"
+        ]
+      },
+      {
+        "program": "Native950BTheShadowReefAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 26.24,
+        "summary": [
+          "PASS Native950BTheShadowReefAuthenticityAcceptance: 40 checks, 18 scenarios"
+        ]
+      },
+      {
+        "program": "Native950BTztokJadAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 18.48,
+        "summary": [
+          "PASS scenario: TzHaar-Mej-Jal opens wave 1 with his chathead line (Transcript:TzHaar-Mej-Jal)",
+          "PASS scenario: wave 63: 'Look out, here comes TzTok-Jad!' is Mej-Jal's chathead line, not a chat message",
+          "PASS scenario: defeating TzTok-Jad: Mej-Jal's reward line once the player is outside",
+          "PASS scenario: leaving through the exit with Tokkul: 'Well done in the cave, here take Tokkul as reward.'",
+          "PASS Native950BTztokJadAuthenticityAcceptance: 19 checks, 4 scenarios"
+        ]
+      },
+      {
+        "program": "Native950BVoragoAcceptance",
+        "exit": 0,
+        "seconds": 28.35,
+        "summary": [
+          "PASS Native950BVoragoAcceptance: 155 checks"
+        ]
+      },
+      {
+        "program": "Native950BVoragoAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 28.41,
+        "summary": [
+          "PASS Native950BVoragoAuthenticityAcceptance: 48 checks"
+        ]
+      },
+      {
+        "program": "Native950BVoragoVisualsAcceptance",
+        "exit": 0,
+        "seconds": 21.66,
+        "summary": [
+          "PASS Native950BVoragoVisualsAcceptance: 159 checks"
+        ]
+      },
+      {
+        "program": "Native950BZamorakAcceptance",
+        "exit": 0,
+        "seconds": 23.23,
+        "summary": [
+          "PASS Native950BZamorakAcceptance: 219 checks"
+        ]
+      },
+      {
+        "program": "Native950BZamorakAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 18.49,
+        "summary": [
+          "PASS Native950BZamorakAuthenticityAcceptance: 82 checks"
+        ]
+      },
+      {
+        "program": "Native950BZemouregalVorkathAcceptance",
+        "exit": 0,
+        "seconds": 18.87,
+        "summary": [
+          "PASS scenario: phase 3 without the ballista: the Ice Barrage lands",
+          "PASS scenario: unclaimed loot blocks a new battle until claimed at the statue",
+          "PASS scenario: group: a late joiner scales the bosses but is not eligible for a chest",
+          "PASS scenario: story mode: all three places of power, story health",
+          "PASS Native950BZemouregalVorkathAcceptance: 80 checks"
+        ]
+      },
+      {
+        "program": "Native950BZemouregalVorkathAuthenticityAcceptance",
+        "exit": 0,
+        "seconds": 15.16,
+        "summary": [
+          "PASS scenario: 100 combined kills: the #0f0 nexus message is repeated in a #0f0 pop-up (CS2 1211)",
+          "PASS scenario: Sofia's Quick leave with unclaimed loot: the #EB2F2F message is repeated in a pop-up",
+          "PASS scenario: statue transcript: \"Claim your loot before continuing.\", \"You find a casket next to the statue.\", \"You do not have a battle to rejoin.\"",
+          "PASS scenario: statue Join instance: \"Enter the name of a player in a battle you wish to join.\"; a name without a battle: \"That player is offline, or has privacy mode enabled.\"",
+          "PASS Native950BZemouregalVorkathAuthenticityAcceptance: 52 checks"
+        ]
+      },
+      {
+        "program": "Native950BossCorpChaosAcceptance",
+        "exit": 0,
+        "seconds": 14.87,
+        "summary": [
+          "PASS native Corp/Chaos: 28 checks; encrypted entrances, attack/death, authored profiles and special effects"
+        ]
+      },
+      {
+        "program": "Native950BossInstanceWindowAcceptance",
+        "exit": 0,
+        "seconds": 15.84,
+        "summary": [
+          "PASS Native950BossInstanceWindowAcceptance: 67 checks; 1591 defaults, rows, prompts, protection, PIN join, preferences, rejoin, hard-mode struct"
+        ]
+      },
+      {
+        "program": "Native950BossKingBlackDragonAcceptance",
+        "exit": 0,
+        "seconds": 17.78,
+        "summary": [
+          "PASS native KBD module: 42 checks; real encrypted public/private entry, adopted profile, breath wire output, instance exit/rejoin and death rewards"
+        ]
+      },
+      {
+        "program": "Native950BossMoleAcceptance",
+        "exit": 0,
+        "seconds": 18.76,
+        "summary": [
+          "PASS native Mole: 87 checks; encrypted mode choice, full lair, five digs, chamber specials, normal/hard drops, respawn and rejoin"
+        ]
+      },
+      {
+        "program": "Native950BotsAcceptance",
+        "exit": 0,
+        "seconds": 22.84,
+        "summary": [
+          "PASS Native950BotsAcceptance: 94 checks; native lifecycle, scripts, movement, containers, visibility, chat, slots and cleanup"
+        ]
+      },
+      {
+        "program": "Native950CanoesAcceptance",
+        "exit": 0,
+        "seconds": 9.89,
+        "summary": [
+          "PASS:31 actual cache pins, four current stations/instructors and distinct varp1042 slices; all44 permitted type/destination trips through encrypted chop/shape (Pick a canoe 52)/float/paddle (Select a Destination 53), published levels/base XP/range, tool and temporary-loan modes, full backpack, no instant XP or repeat reward, cancellation/controller/stale morphology/missing destination/familiar guards, one-way Wilderness confirmation."
+        ]
+      },
+      {
+        "program": "Native950CharterShipsAcceptance",
+        "exit": 0,
+        "seconds": 8.6,
+        "summary": [
+          "PASS:15 actual cache pins; five current charter piers and idempotent crew population; 18 encrypted directional routes chosen on the charter map (95, no chat port list); confirmation fares, purse/backpack/split funding, worn activated-ring discount, re-quoted discount, bedsheet/insufficient funds/negative purse/full backpack/metadata/controller/stale/missing landmark guards; paths from every landing."
+        ]
+      },
+      {
+        "program": "Native950ClassicBossPresentationAcceptance",
+        "exit": 0,
+        "seconds": 4.73,
+        "summary": [
+          "PASS Native950ClassicBossPresentationAcceptance: 2089 checks; 25 modules inventoried; 1561 embedded sound references / 891 unique archives available"
+        ]
+      },
+      {
+        "program": "Native950ConstructionSkills11P2Acceptance",
+        "exit": 0,
+        "seconds": 11.03,
+        "summary": [
+          "PASS Construction skills11 pass 2: 123 checks."
+        ]
+      },
+      {
+        "program": "Native950CookingFourthPassAcceptance",
+        "exit": 0,
+        "seconds": 5.91,
+        "summary": [
+          "PASS: wikiPass portable range deploys from the backpack, cooks as a range for +21% XP",
+          "PASS: wikiPass cooking urns - base XP, level limit, fill at 2,000, leftover, teleport 400 XP",
+          "PASS: wikiPass eating - bacon, pork pie, dinosaur meats, undead chicken, turkey, minced meat",
+          "PASS: wikiPass - wiki XP/ticks/stations/charts, Cook's Assistant range gate, prep cadence and rows, Sous chef's outfit, duplicate food, portable range, cooking urns and the new foods",
+          "PASS: fourth-pass Cooking tables, stations, burn model, churn, cheese, wine and eating"
+        ]
+      },
+      {
+        "program": "Native950CookingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 10.89,
+        "summary": [
+          "PASS Native950CookingSkills15Acceptance: 158 checks."
+        ]
+      },
+      {
+        "program": "Native950CooksAssistantAcceptance",
+        "exit": 0,
+        "seconds": 8.85,
+        "summary": [
+          "PASS: Cook's Assistant end to end - 266 assertions over cache pins, the quest definition's own reward table, the wiki dialogue, atomic hand-overs, the completion gate, the Cook-o-matic 25 unlock, the journal, the Adventures summary and the save round trip."
+        ]
+      },
+      {
+        "program": "Native950CraftingNecklaceAcceptance",
+        "exit": 0,
+        "seconds": 8.47,
+        "summary": [
+          "PASS: 15 Shark's tooth necklace Crafting checks, including native Craft and item pair, exact ingredients/XP, needle and cape, and failure conservation"
+        ]
+      },
+      {
+        "program": "Native950CraftingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 11.66,
+        "summary": [
+          "PASS: SKILLS15 crafting 84 checks"
+        ]
+      },
+      {
+        "program": "Native950CraftingSummoningAcceptance",
+        "exit": 0,
+        "seconds": 6.58,
+        "summary": [
+          "PASS: current950 prerequisites/ingredients override stale910 enum rows; true unstrung symbols and empty light orbs",
+          "PASS: thread spools of five and four, opal crush roll and its level-50 override, Runecrafting-gated books, tanner prices with 0 XP, urn form/fire/rune chain",
+          "PASS: every admitted recipe runs its actual material exchange once, retains tools, awards original Skills XP, and stops at the selected amount",
+          "PASS: no rewards after cancellation, removed station, movement away, missing shards, or insufficient skill; real object-option contracts",
+          "PASS: 735 Crafting and 184 Summoning recipes; 8230 original engine ticks, 19380 decoded native frames, 619 stat updates. No account save, listener, or authentication."
+        ]
+      },
+      {
+        "program": "Native950CurrencyPouchAcceptance",
+        "exit": 0,
+        "seconds": 8.46,
+        "summary": [
+          "PASS Native950CurrencyPouchAcceptance 71 checks"
+        ]
+      },
+      {
+        "program": "Native950DefensiveAcceptance",
+        "exit": 0,
+        "seconds": 15.64,
+        "summary": [
+          "PASS Native950UtilityAcceptance 38 checks",
+          "PASS Native950DefensiveAcceptance 71 checks"
+        ]
+      },
+      {
+        "program": "Native950DivinationChronicleOfferingAcceptance",
+        "exit": 0,
+        "seconds": 7.26,
+        "summary": [
+          "PASS: 54 May chronicle checks: native NPC/skill/dialogue, bank custody, exact quest rates, cap/placeholder and all refusal conservation"
+        ]
+      },
+      {
+        "program": "Native950DivinationChroniclesAcceptance",
+        "exit": 0,
+        "seconds": 8.41,
+        "summary": [
+          "PASS: 87 chronicle checks: real normal/Elder captures, private/public ownership, Hunter modifiers/Ace, native Offer-X and29skill selector, bounded lore and capped atomic rift charge"
+        ]
+      },
+      {
+        "program": "Native950DivinationFourthPassAcceptance",
+        "exit": 0,
+        "seconds": 6.86,
+        "summary": [
+          "PASS: 13 Elder Halls wisps spawn from divination-elder-spawns-950.tsv when region 16994 loads, once only, wandering five tiles",
+          "PASS: rift Empower/Check power/Progress; 30 regular or15 enhanced chronicle fragments fill a rift, overflow spawns the tier's enriched wisp and loses the excess charge; the published per-level chronicle XP table; backpack Offer-1/Offer-All; capture inside6 seconds yields an enhanced fragment and Hunter XP",
+          "PASS: skill-progress version5 appends one tail byte for the Elder boon, round-trips exactly, and still reads a version-4 payload with the Elder slot cleared",
+          "PASS: all13 ;;nxt divination tiles are walkable and beside their colony's rift",
+          "PASS: Divination boosts - cape +30s once per spring, Memory Overflow buff and expiry, divination/elder outfit procs, Diviner's outfit XP"
+        ]
+      },
+      {
+        "program": "Native950DivinationHeadwearAcceptance",
+        "exit": 0,
+        "seconds": 9.3,
+        "summary": [
+          "PASS modified Diviner headwear: 51 checks; native assembly, daily and outfit teleports, quest destinations, v1/v2/v3 saves, exact ownership, weaving savings/XP and atomic refusals."
+        ]
+      },
+      {
+        "program": "Native950DivinationOverflowAcceptance",
+        "exit": 0,
+        "seconds": 7.24,
+        "summary": [
+          "PASS Memory Overflow native display: 17 checks; actual rift Empower, nearby recipients, exact ten-minute timer, refresh, remount and expiry."
+        ]
+      },
+      {
+        "program": "Native950DivinationSkills15Acceptance",
+        "exit": 0,
+        "seconds": 8.98,
+        "summary": [
+          "PASS Divination SKILLS15: 73 checks"
+        ]
+      },
+      {
+        "program": "Native950DndPass2Acceptance",
+        "exit": 0,
+        "seconds": 10.99,
+        "summary": [
+          "PASS Native950DndPass2Acceptance: 251 checks; module row 190 loaded, 27 activities, cache pins verified; retail D&D tracker: 1344 status varbits (reset clocks, Big Chinchompa, Tears, Agoroth, circus, penguins, champions) + Track/Untrack to the Activity Tracker (type 6); Wisps of the Grove (Lost Grove map, standstone arrival, Teelee jar + per-player toadstool varbits 30285-30289, wisp multilocs on 30284, Catch/Tap/Check, elixir, cradle medium-lamp Hunter+Farming XP, weekly, token, death); Goebie Supply Runs (world window / portal to Mazcab, 00:05 + 12:05 UTC 20-minute runs, 250-supply rock 97811, 10 a day, Quercy's skill-pair XP s x (L^2/2 - L + 50), flag, run end, tracker 28796); Herby Werby (Anachronia cave map, 11 clusters incl. the never-corrupting east cluster, 7 routed zygomites, Take herb / Pick / Burn, wiki per-level XP, 30-second penalty, 100-point weekly cap, potent herbs, reward shop, small lamps, ancient seed, herb bag, tracker 44349/44351); Effigy Incubator (statue door on varbit 15817, laboratory, calibration, monthly lever session, hotspots, casings, workbench 2,500 XP, hatch doubling (47801), charged effigies, XP filling incl. urn priority and the D&D exclusion, crack, effigy/dragonkin lamps, points, shop); Troll Invasion repair mode (Start-repairing, placed gatehouse parts, walls/barricades/oil/ballista with the wiki success chart, Defence troll kills, retail HUD interface 500 on varcs 1540-1547, 1,500-troll/10-minute end, reward fraction); Jadinko hunting (marasamaw plant trap kind + 13 jadinko rows in the Hunter engine, juju-potioned vine blossoms, weekly collection, Papa Mambo 2L^2-4L+200 XP + witchdoctor pieces, god bonus, tracker 16096/16101-16113/16127); Guthixian Cache (rift varbit 52328 raised by real conversions -> 93489 Enter cache; room 5766-5816 plane 2; HUD 1545 varbits; memories, swipes, immunity, Cres + subdue, subdue all, wisps/weave/throw, logout, exit XP = points x enum 9394, outfit)"
+        ]
+      },
+      {
+        "program": "Native950DruidicRitualAcceptance",
+        "exit": 0,
+        "seconds": 9.17,
+        "summary": [
+          "PASS Druidic Ritual: 563 checks, 167 encrypted inputs, 21669 decoded frames, 16 complete in-memory save/relog rounds; actual map, varbits, items, dialogue and exactly-once reward"
+        ]
+      },
+      {
+        "program": "Native950FarmingCompostingAcceptance",
+        "exit": 0,
+        "seconds": 8.03,
+        "summary": [
+          "PASS: 40 automatic composting checks, encrypted Compost/quantity/confirmation/refund/preferences, patch transitions and persistence"
+        ]
+      },
+      {
+        "program": "Native950FarmingConstructionAcceptance",
+        "exit": 0,
+        "seconds": 5.16,
+        "summary": [
+          "PASS Farming/Construction: 102 crops, 597 furniture recipes, 11211 engine ticks, 18386 checks. No account save or network listener."
+        ]
+      },
+      {
+        "program": "Native950FarmingFourthPassAcceptance",
+        "exit": 0,
+        "seconds": 5.17,
+        "summary": [
+          "PASS Farming fourth pass: 102 crops, 76 patches, 2351 checks, XP rate 1.0. No account save, listener or authentication."
+        ]
+      },
+      {
+        "program": "Native950FarmingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 11.35,
+        "summary": [
+          "PASS: 59 SKILLS15 farming checks: raking chance + floor weed, Gather-Branches, Guide -> Farming skill guide (Herbs filter), compost/sapling/pot sequences, instant fruit-tree check, nightshade gloves, vine frames, Havenhythe patches + bogwart/mourning lily, achievement-reward protections and doubled mushrooms, farming urn teleport sequences, seedlings as backpack actions, gardener Pay/Talk to transcripts (directional Pay, weeding service, tree removal), Plant Power + frame flags through the real save codec."
+        ]
+      },
+      {
+        "program": "Native950FiremakingBeaconsRoaldAcceptance",
+        "exit": 0,
+        "seconds": 7.71,
+        "summary": [
+          "PASS King Roald III beacon rewards (SKILLS15 coordinator): 145 checks, 64 encrypted inputs, 0 in-memory save/relog rounds, 59 dialogue lines, 0 negative controls; King Roald's beacon topic in the chooser, reward tour, ring hand-over at six beacons, lost-ring spare, details sub-menu"
+        ]
+      },
+      {
+        "program": "Native950FiremakingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 13.0,
+        "summary": [
+          "PASS: 94 SKILLS15 Firemaking checks (incense burning, buff bar, persistence, Tarromin, messages)"
+        ]
+      },
+      {
+        "program": "Native950FishingCookingAcceptance",
+        "exit": 0,
+        "seconds": 4.7,
+        "summary": [
+          "PASS:stopped fishing callback, controller change and combat cannot grant catches or XP",
+          "PASS: 151 fishing methods, 49 cooking recipes admitted by actual950 assets (59 catches, 151 spot rows, 167 spawn rows in 43 regions)",
+          "PASS: crayfish, big net, great white toggle, bare-handed, barbarian rod, karambwan vessel, Menaphos, Piscatoris, Prifddinas, minnow, shoals and wielded tool substitutes",
+          "PASS: version-5 Fishing flag byte captures, encodes, decodes, restores and stays bounded",
+          "PASS: paired950 Fishing/Cooking assets, originalActionManager catches/consumption/XP, no-tool/bait/level/full-bag checks, cooking full-bag exchange and scene cancellation"
+        ]
+      },
+      {
+        "program": "Native950FishingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 11.82,
+        "summary": [
+          "PASS: 149 SKILLS15 Fishing checks (sequences, chat, big fish, skillchompas, Deep Sea Fishing boosts and hub, ghostly sole)"
+        ]
+      },
+      {
+        "program": "Native950FishingSkills15WireAcceptance",
+        "exit": 0,
+        "seconds": 14.01,
+        "summary": [
+          "PASS Native950FishingSkills15WireAcceptance: 6 checks"
+        ]
+      },
+      {
+        "program": "Native950FletchingFenmoorAcceptance",
+        "exit": 0,
+        "seconds": 10.34,
+        "summary": [
+          "PASS: SKILLS15 Fenmoor Totems 17 checks"
+        ]
+      },
+      {
+        "program": "Native950FletchingFourthPassAcceptance",
+        "exit": 0,
+        "seconds": 13.63,
+        "summary": [
+          "PASS: broad ammunition is bought, persisted and rechecked; The Knight's Sword enforced, three unimplemented quest requirements stay documented",
+          "PASS: 60-batch bound, full-backpack stop, walking cancellation and retained materials",
+          "PASS: all 260 ungated Fletching rows complete one real atomic batch and keep their tool; 6 blurite rows refuse without The Knight's Sword",
+          "PASS: wiki pass - 6 new records, XP corrections, Knight's Sword gate, crystal knife (double shafts, strung bows, 56 charges -> tool seed) and the Fletching cape's extra ammunition bundle",
+          "PASS: fourth-pass Fletching, 277 cache-driven rows on the real router and ActionManager; no account file, listener or authentication."
+        ]
+      },
+      {
+        "program": "Native950FletchingLogCardsAcceptance",
+        "exit": 0,
+        "seconds": 9.55,
+        "summary": [
+          "PASS: log Craft chooser cards 18 checks"
+        ]
+      },
+      {
+        "program": "Native950FletchingNativeSelectionAcceptance",
+        "exit": 0,
+        "seconds": 9.27,
+        "summary": [
+          "PASS: native Fletching selection 39 checks"
+        ]
+      },
+      {
+        "program": "Native950FletchingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 9.65,
+        "summary": [
+          "PASS: SKILLS15 Fletching 103 checks"
+        ]
+      },
+      {
+        "program": "Native950FletchingWoodShavingsAcceptance",
+        "exit": 0,
+        "seconds": 13.25,
+        "summary": [
+          "PASS: 346 native wood-shaving checks (eleven materials, earned gate, exact cadence,7929 and ordinary/portable paths)"
+        ]
+      },
+      {
+        "program": "Native950ForgeUiAcceptance",
+        "exit": 0,
+        "seconds": 10.9,
+        "summary": [
+          "PASS: all 971 smithing and 23 smelting recipes have real cache UI paths; 1560 encrypted response frames decoded",
+          "PASS: native950 forge tree coverage, encrypted material/product/upgrade/quantity/Start/Close controls, toolbelt hammer, large-modal isolation, stale packets and station reach."
+        ]
+      },
+      {
+        "program": "Native950GlacyteCoreAcceptance",
+        "exit": 0,
+        "seconds": 14.32,
+        "summary": [
+          "PASS Native950GlacyteCoreAcceptance 22 checks"
+        ]
+      },
+      {
+        "program": "Native950GlidersAcceptance",
+        "exit": 0,
+        "seconds": 5.4,
+        "summary": [
+          "PASS: gnome gliders - 9 wiki stops (Kai-Undri with the Arc), arrivals free on the 950 map (Grand Tree plane 3, White Wolf Mountain and Prifddinas plane 1), 8 departing pilots with the cache Glider option, Digsite arrival-only, pilots 17126/6563 placed, flights Al Kharid -> Grand Tree -> Prifddinas on the Gnome Glider Map (138, no chat options), quest-gated stops shown again"
+        ]
+      },
+      {
+        "program": "Native950GoblinDiplomacyAcceptance",
+        "exit": 0,
+        "seconds": 12.78,
+        "summary": [
+          "PASS Goblin Diplomacy: 758 checks, 225 encrypted inputs, 27935 decoded frames, 22 complete in-memory save/relog rounds; actual map crates, Aggie/Wyson dyes, three handovers on varbit 9363, private Grubfoot, saved pending gold bar + 200 Crafting lamp exactly once, strict saved states"
+        ]
+      },
+      {
+        "program": "Native950HerbloreAcceptance",
+        "exit": 0,
+        "seconds": 14.47,
+        "summary": [
+          "PASS: walking cancels a Make-all batch after the completed steps only",
+          "PASS: manual decanting (combine, refuse a full target, split, fill a flask, merge flasks and crystal flasks, Empty)",
+          "PASS: an empty vial used on a pinned water source fills one vial of water per tick for no experience",
+          "PASS: Herblore experience reaches the existing character save snapshot",
+          "PASS: Herblore fourth pass; no account file, listener or authentication."
+        ]
+      },
+      {
+        "program": "Native950HerbloreSkills11Acceptance",
+        "exit": 0,
+        "seconds": 11.9,
+        "summary": [
+          "PASS: Herblore skills11 - 68 checks: barbarian mixes (wiki level/XP/heal), weapon poison Apply + Poisonous tiers + 1/8 proc DoT, NPC decanting (Bob Barter vials/noted/flasks/conversions, Zahur), botanist outfit, scroll of cleansing, Herblore cape, portable well, juju mining/fishing effects."
+        ]
+      },
+      {
+        "program": "Native950HerbloreSkills11P2Acceptance",
+        "exit": 0,
+        "seconds": 13.5,
+        "summary": [
+          "PASS: Herblore skills11 pass 2 - 130 checks: wiki recipe completeness (antisanguines, Relicym's balm, Sanfew chain, Guthix balance 3-dose/25+25 XP, renewal 1243 XP), Herblore master cape batches, Wasteless Herblore speed-up + tar exclusion, weapon poison relog/death/cinderbane gloves, decanting extras (mixes, powerbursts, kegs, ogre flasks, GE fee, Bob Barter GE spawn), juju extras (perfect fishing baron shark, perfect mining stamina, juju cooking/gumbo), Flash Powder Factory (entry, reagents, charge, mixer score, catalyst, obstacle, Brian points, reward shop, mask add-on)."
+        ]
+      },
+      {
+        "program": "Native950HerbloreSkills15Acceptance",
+        "exit": 0,
+        "seconds": 14.22,
+        "summary": [
+          "PASS doses (56)",
+          "PASS workbench + Granny Rowan (97)",
+          "PASS Zahur (114)",
+          "PASS imp repellent / troll potion (118)",
+          "PASS Herblore SKILLS15: 119 checks."
+        ]
+      },
+      {
+        "program": "Native950HousingPohAcceptance",
+        "exit": 0,
+        "seconds": 14.99,
+        "summary": [
+          "PASS: 123 POH pass-2 checks; portals/exit/default exit, remove mode, stairs, doorways, floor styles and furniture functions via encrypted input."
+        ]
+      },
+      {
+        "program": "Native950HunterPenguinsAcceptance",
+        "exit": 0,
+        "seconds": 9.77,
+        "summary": [
+          "PASS: 361 Penguin Hunter checks: actual actors, quest/level gates, native three-method traps, correct exclusive loot and stable/unstable proteans"
+        ]
+      },
+      {
+        "program": "Native950HunterSkills15Acceptance",
+        "exit": 0,
+        "seconds": 10.2,
+        "summary": [
+          "PASS Hunter SKILLS15: 239 checks (penguin gate, trap sequences, Penguin Hunter area, Puro-Puro, yellow salamander, trap trigger locs)"
+        ]
+      },
+      {
+        "program": "Native950HunterTrapsAcceptance",
+        "exit": 0,
+        "seconds": 5.08,
+        "summary": [
+          "PASS: world tick - only qualified adjacent creatures spring a trap, the level gate holds inside the tick, out-of-range creatures are ignored and traps collapse on their lifetime",
+          "PASS: falconry - glove in the weapon slot, both-hands-free rule, 43/57/69 gates, exact 42 XP, fur and bones, respawn and controller veto",
+          "PASS: barehanded butterfly catching - net-sheathed selection, 80 Hunter and 75 Agility gates, 276 Hunter and 50 Agility XP, no jar and no item",
+          "PASS: Hunter boosts - Ring of Vitur, trapper/volcanic outfits (success, extra trap, double loot), Hunter's outfit and yaktwee stick XP; shared trap allowance across trap kinds",
+          "PASS: bird snaring, box trapping, deadfall trapping, net trapping, falconry and barehanded butterfly catching on actual 950 identities; lay gates, trap caps, materials, bait spend, catch/XP/rewards, reset/dismantle, ownership, collapse, cancellation and controller veto"
+        ]
+      },
+      {
+        "program": "Native950InventionRoutingAcceptance",
+        "exit": 1,
+        "seconds": 9.27,
+        "summary": [
+          "PASS encrypted inventory Weave operation1 -> native choice -> boon cost/unlock/XP/output/snapshot/10percent effect; stale selection and duplicate response refusal; Summon operation1 -> pouch removal/owned950 familiar/lifetime/snapshot/logout cleanup",
+          "PASS native1708 Discover catalogue/cancel, native1370/1371 Manufacture approach/product/quantity, automatic60-batch disassembly and forged/stale refusal"
+        ],
+        "failureTail": [
+          "[Valthyron952] Interface action 1371:20 option=1 slot=0 item=-1",
+          "[Valthyron952] Dialogue input 1370:30 slot=-1 -> production menu",
+          "PASS native1708 Discover catalogue/cancel, native1370/1371 Manufacture approach/product/quantity, automatic60-batch disassembly and forged/stale refusal",
+          "[Valthyron952] Object action id=116393 option=1 (Excavate) tile=3213,3255",
+          "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: Encrypted level1 excavation did not produce damaged artefact",
+          "\tat java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)",
+          "\tat com.rs.game.player.client.Native950InventionRoutingAcceptance.main(Native950InventionRoutingAcceptance.java:35)",
+          "Caused by: java.lang.AssertionError: Encrypted level1 excavation did not produce damaged artefact",
+          "\tat com.rs.game.player.client.Native950InventionRoutingAcceptance.require(Native950InventionRoutingAcceptance.java:275)",
+          "\tat com.rs.game.player.client.Native950InventionRoutingAcceptance.check(Native950InventionRoutingAcceptance.java:86)",
+          "\tat com.rs.game.player.client.Native950InventionRoutingAcceptance.lambda$main$0(Native950InventionRoutingAcceptance.java:33)",
+          "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:467)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1369)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+        ]
+      },
+      {
+        "program": "Native950JewelleryTeleportsAcceptance",
+        "exit": 0,
+        "seconds": 11.13,
+        "summary": [
+          "PASS Native950JewelleryTeleportsAcceptance 256 checks / 137 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950KingQueenLifecycleAcceptance",
+        "exit": 0,
+        "seconds": 21.58,
+        "summary": [
+          "PASS KK/QBD lifecycle: 62 native checks"
+        ]
+      },
+      {
+        "program": "Native950MagicCarpetsAcceptance",
+        "exit": 0,
+        "seconds": 9.42,
+        "summary": [
+          "PASS:9 actual cache pins; five clear current carpet stops and idempotent population; 20 encrypted directed Talk1/Travel3 routes on the Magic Carpet Network window (1928, no chat options); 1000gp ordinary/500gp activated ring, purse/backpack/split payment, full backpack and untouched metadata, live fare refresh, close/controller/lock/walk/removed or remote NPC/missing rug/insufficient funds refusals; all arrival paths."
+        ]
+      },
+      {
+        "program": "Native950MasterworkBowChainAcceptance",
+        "exit": 0,
+        "seconds": 33.07,
+        "summary": [
+          "PASS: 866 whole masterwork bow chain checks from Wiki raw materials, earned achievement, exact native stages and bank custody"
+        ]
+      },
+      {
+        "program": "Native950MiningFourthPassAcceptance",
+        "exit": 0,
+        "seconds": 12.76,
+        "summary": [
+          "PASS: concentrated coal deposit (70, 500/140, x0.80) yields five coal per ore",
+          "PASS: 32 wall-shaped (type 0) veins admitted with their rock's statistics",
+          "PASS: dwarven army axe uses bronze statistics, is refused by the tool belt and adds a fixed 3 experience per strike on copper and tin only",
+          "PASS: Mining equipment - golden suit 6% (Varrock armour as its top), Varrock armour double-ore tiers, golem/corehammer crits, Ring of Whispers, rockertunity +1s, glory and Ring of Wealth geodes; real swing paid +6%",
+          "PASS: 86 fourth-pass mining checks over 658 engine ticks; no account save, listener or authentication"
+        ]
+      },
+      {
+        "program": "Native950MiningSandstoneAcceptance",
+        "exit": 0,
+        "seconds": 12.05,
+        "summary": [
+          "PASS: 57 sandstone map, encrypted interaction, level, unlimited yield and insignia checks"
+        ]
+      },
+      {
+        "program": "Native950MiningSkills15Acceptance",
+        "exit": 0,
+        "seconds": 10.18,
+        "summary": [
+          "PASS scenario: solid crystal: crystal armour raises the fragments per cut",
+          "PASS scenario: moulding guard: calcified fungus, enriched form at 92",
+          "PASS scenario: sealed clue scrolls (soft cap 25) and Tagga's deathspore tips",
+          "PASS scenario: Lava Flow Mine: entrance, Jaak, gauges, flow XP, nymph bar, suit, gilding, boilers, exit",
+          "PASS: 83 mining SKILLS15 checks (hitsplats, effects, prospect, new rocks, secondary drops, Lava Flow Mine)"
+        ]
+      },
+      {
+        "program": "Native950MoleShieldAcceptance",
+        "exit": 0,
+        "seconds": 37.97,
+        "summary": [
+          "PASS Native950MoleShieldAcceptance: 85 own checks"
+        ]
+      },
+      {
+        "program": "Native950NexAcceptance",
+        "exit": 0,
+        "seconds": 18.76,
+        "summary": [
+          "PASS Native950NexAcceptance: 90 checks"
+        ]
+      },
+      {
+        "program": "Native950PofRetailAcceptance",
+        "exit": 0,
+        "seconds": 9.86,
+        "summary": [
+          "PASS Native950PofRetailAcceptance: 4656 checks"
+        ]
+      },
+      {
+        "program": "Native950PrifddinasAcceptance",
+        "exit": 0,
+        "seconds": 11.72,
+        "summary": [
+          "PASS Prifddinas: 71 native district checks"
+        ]
+      },
+      {
+        "program": "Native950ProductionAcceptance",
+        "exit": 0,
+        "seconds": 10.62,
+        "summary": [
+          "PASS: two stack inputs atomically produce original15-item arrow batches",
+          "PASS: cache-backed gem recipe preserves original level gate, chisel and Crafting XP",
+          "PASS: Clean -> unfinished potion -> attack potion, original XP and zero-XP ingredient grinding",
+          "PASS: resulting skills reach existing character save snapshot and native inventory synchronization",
+          "PASS: 751 pinned recipes, 132 original engine ticks, 1990 decoded encrypted950 frames; no account file, listener or authentication"
+        ]
+      },
+      {
+        "program": "Native950ProductionProgressAcceptance",
+        "exit": 0,
+        "seconds": 9.07,
+        "summary": [
+          "PASS native Make-X progress window: 28 checks; 1251 opens with product/total/remaining/ticks, first product after the recipe's ticks, per-product remaining + XP tenths, closes when done, Cancel stops the run."
+        ]
+      },
+      {
+        "program": "Native950ProductionThirdPassAcceptance",
+        "exit": 0,
+        "seconds": 10.51,
+        "summary": [
+          "PASS: all 134 third-pass ordinary recipes; tar, bolt tips, staves, advanced glass, food preparation/baking, mixed-nail construction, workbench limits and smelting timing",
+          "PASS: third-pass production routes, 1930 ticks, 7952 decoded encrypted950 frames; no account write, listener or authentication."
+        ]
+      },
+      {
+        "program": "Native950QBarCrawlAcceptance",
+        "exit": 0,
+        "seconds": 13.9,
+        "summary": [
+          "PASS Bar Crawl (miniquest): 1071 checks, 267 encrypted inputs, 18 in-memory save/relog rounds, 198 dialogue lines, 3 negative controls; guard start (money, decline, forced requirement refusal, Accept), card Read, all ten bars in Quick-guide order with backpack/pouch/mixed payments and every drink's effect, too-poor and vetoed payments, lost and banked card, Zembo shared with Pirate's Treasure, the bartenders' own conversations before/during/after, outpost gate refused before and passed after completion (outward always), completion with a full backpack, relog after every signature"
+        ]
+      },
+      {
+        "program": "Native950QBiohazardAcceptance",
+        "exit": 0,
+        "seconds": 23.42,
+        "summary": [
+          "PASS Biohazard: 2084 checks, 656 encrypted inputs, 24 in-memory save/relog rounds, 476 dialogue lines, 9 negative controls; Elena (Plague City gate, decline, requirement gate, Accept), Jerico, cupboard bird feed (held/banked), pigeon cage, Omart, the fence and the pigeons, Omart's rope ladder + Kilron both ways, rotten apple via the fence into the stew, Nurse Sarah, box gown (full backpack), HQ door (locked / no gown / doctor), inner door + stairs + upstairs door walked, mourner talk -> fight -> key, cage gate + key, crate, lodestone home, Elena's vials (full backpack), sample destroyed by a teleport + replaced, chemist (sample confiscated twice, touch paper, again), errand boys right/wrong/twice, Varrock gate search confiscating a vial, inn returns (full backpack drop), Guidor's wife + door (priest gown), Guidor (missing paper, test), Elena, King Lathas with XP locked (owed, claimed), 3 QP, gate + camp unlocks, post-quest lines, Plague City's Edmond, 6 malformed rows, relog after every stage"
+        ]
+      },
+      {
+        "program": "Native950QElementalWorkshopIAcceptance",
+        "exit": 0,
+        "seconds": 14.95,
+        "summary": [
+          "PASS Elemental Workshop I: 1088 checks, 132 encrypted inputs, 19 in-memory save/relog rounds, 17 dialogue lines, 5 negative controls; bookcase (no space/found/carried/lost key), Cut-open refused before the start, wall shut without the key; Read: Not Right Now, walked-away answer, requirement gate, Accept (varp 2675 bit 1 = client status script 2193's 'started'), book text; Cut-open (+ full backpack drop, knife); wall opened with the key and walked through both ways, stairs down/up (navigation rows), first-descent remark once; controls/lever (gates reset, wheel starts, stale control form refused); leather once, needle, empty crate; bellows lever before fix, fix refused without thread/needle, fixed, stale Fix form refused, pumping; rock mined into a private earth elemental (hidden rock for its owner only) killed through native combat, ore + rock dropped; stone bowl, lava trough, furnace lit, coal refused, ore smelted with 4 coal (+7.5 XP); workbench refused without book/hammer, vetoed smith all-or-nothing, shield completes the quest (bit 20, 0 -> 1 QP, 5,000 Crafting + 5,000 Smithing XP); shield wield refused before, worn after; post-quest storage (bowl, thread), second elemental/bar/shield without the book; XP-locked completion owed then paid once; not-hot-enough furnace; malformed rows; 7 item boxes answered with 1189:20"
+        ]
+      },
+      {
+        "program": "Native950QGunnarsGroundAcceptance",
+        "exit": 0,
+        "seconds": 10.61,
+        "summary": [
+          "PASS Gunnar's Ground: 1589 checks, 567 encrypted inputs, 21 in-memory save/relog rounds, 481 dialogue lines, 3 negative controls; every Quick-guide step through real inputs (Jeffery's chooser, Engrave with the tool-belt chisel, Gunthor, the poem game, the recital scene), the per-viewer village and manor, the completion and give-or-pend, the lamp, Dororan's jewellery and achievement 2163, the shared owners"
+        ]
+      },
+      {
+        "program": "Native950QMurderMysteryAcceptance",
+        "exit": 0,
+        "seconds": 11.11,
+        "summary": [
+          "PASS Murder Mystery: 1430 checks, 395 encrypted inputs, 16 in-memory save/relog rounds, 286 dialogue lines, 3 negative controls; Bob: crime scene, red thread, Bob/Carol/David barrels via the real stairs, flour + flypaper prints, gossip, salesman, the beehive lie, completion with 2,000 coins + 1,406 Crafting XP; Elizabeth: blue thread lost and re-found, fountain lie, partial-evidence answers, a vetoed reward owed then claimed once; malformed rows held; the default murderer pick spans the suspects"
+        ]
+      },
+      {
+        "program": "Native950QNecromancyAcceptance",
+        "exit": 0,
+        "seconds": 11.5,
+        "summary": [
+          "PASS Necromancy!: 1210 checks, 404 encrypted inputs, 18 in-memory save/relog rounds, 354 dialogue lines, 7 negative controls; every Quick-guide step of Necromancy! through real inputs: the white portal's offer and the sword, Death's office, Rasial's visit, four mounds, the bones, four candles, two Commune I glyphs, the Elemental I repair, the makeshift communion, the Well of Souls, the death guard, both ghost trolls through native combat, Conjure Skeleton Warrior, the skull lantern, the ectoplasm and the completion; vetoed and full-backpack hand-overs, the owed reward, post-quest Ted and Sostratus, and the veteran rule"
+        ]
+      },
+      {
+        "program": "Native950QSeaSlugAcceptance",
+        "exit": 0,
+        "seconds": 16.46,
+        "summary": [
+          "PASS Sea Slug: 1219 checks, 357 encrypted inputs, 17 in-memory save/relog rounds, 256 dialogue lines, 6 negative controls; every Quick-guide step walked on the platform in wiki order; edge rows: torch dropped with a full backpack, walked-away paste hand-over, owed reward claimed once, malformed rows"
+        ]
+      },
+      {
+        "program": "Native950QShieldOfArravAcceptance",
+        "exit": 1,
+        "seconds": 9.9,
+        "summary": [],
+        "failureTail": [
+          "[Valthyron952] Melee hit 32769 -> 82 damage=0 hp=1",
+          "[Valthyron952] Melee hit 32769 -> 82 damage=0 hp=1",
+          "[Valthyron952] Melee hit 82 -> 32769 damage=0 hp=100",
+          "[Valthyron952] Melee hit 32769 -> 82 damage=0 hp=1",
+          "[Valthyron952] Melee hit 82 -> 32769 damage=0 hp=100",
+          "[Valthyron952] Melee hit 32769 -> 82 damage=1 hp=0",
+          "[Valthyron952] Melee death npc=82 id=645 respawnIn=61 ticks",
+          "FAIL Shield of Arrav: java.lang.AssertionError: Take picked up 1 x 761 (Intel report): backpack 0 -> 0, still on the ground true",
+          "java.lang.AssertionError: Take picked up 1 x 761 (Intel report): backpack 0 -> 0, still on the ground true",
+          "\tat com.rs.game.player.client.Native950QuestAcceptanceKit.check(Native950QuestAcceptanceKit.java:893)",
+          "\tat com.rs.game.player.client.Native950QuestAcceptanceKit.pickup(Native950QuestAcceptanceKit.java:794)",
+          "\tat com.rs.game.player.client.Native950QShieldOfArravAcceptance.lambda$main$10(Native950QShieldOfArravAcceptance.java:170)",
+          "\tat com.rs.game.player.client.Native950QuestAcceptanceKit.lambda$main$1(Native950QuestAcceptanceKit.java:144)",
+          "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:467)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1369)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+        ]
+      },
+      {
+        "program": "Native950QTheBloodPactAcceptance",
+        "exit": 0,
+        "seconds": 16.28,
+        "summary": [
+          "PASS The Blood Pact: 964 checks, 236 encrypted inputs, 12 in-memory save/relog rounds, 175 dialogue lines, 7 negative controls; every Quick-guide step of The Blood Pact through real inputs: Xenia's offer and questions, the entrance scene, Xenia following below, Kayle's arrow and the bronze dagger, Kayle defeated and killed, the chargebow, the tomb door, Caitlin defeated across the chasm, the winch, Caitlin spared, the staff, the west stairs, Reese challenged, defeated and killed, Ilona untied, the finale's swords and the full-backpack lamp, the lamp's 500 XP, post-quest Xenia and Wizard Ilona, the inscription shortcut, relogs, refusals and malformed rows"
+        ]
+      },
+      {
+        "program": "Native950QTheDigSiteAcceptance",
+        "exit": 0,
+        "seconds": 13.23,
+        "summary": [
+          "PASS The Dig Site and museum pendants: 956 checks, 252 encrypted inputs, 18 in-memory save/relog rounds, 111 dialogue lines, 0 negative controls"
+        ]
+      },
+      {
+        "program": "Native950QWaterfallQuestAcceptance",
+        "exit": 0,
+        "seconds": 39.92,
+        "summary": [
+          "PASS Waterfall Quest: 1630 checks, 300 encrypted inputs, 17 in-memory save/relog rounds, 121 dialogue lines, 9 negative controls; every Quick-guide step of Waterfall Quest through real inputs from Almera to the Chalice of Eternity, Hudon over the river, Golrie's cell, Glarial's tomb gate on combat items, the rope route, 18 pillar runes, the floods and the owed treasure"
+        ]
+      },
+      {
+        "program": "Native950QWitchsHouseAcceptance",
+        "exit": 0,
+        "seconds": 17.57,
+        "summary": [
+          "PASS Witch's House: 1081 checks, 170 encrypted inputs, 14 in-memory save/relog rounds, 51 dialogue lines, 2 negative controls; Harvey's start and refusals, the plant's key and the front door, the cellar's crates (RNG pinned), the electrified gate (bare, armoured, leather), the cupboard's magnet, cheese on the drawn mouse-hole form, the magnet on the mouse, the garden door, Nora catching a player in front of her (shed key lost) and the hedge route behind her back, the fountain's key, the shed, the four shapeshifter forms through native combat (glare, relog restart), the ball kept through a catch, completion with 6,325 Constitution XP, the XP-locked owed claim, post-quest Harvey and re-locked doors, malformed rows"
+        ]
+      },
+      {
+        "program": "Native950RestlessGhostAcceptance",
+        "exit": 0,
+        "seconds": 10.39,
+        "summary": [
+          "PASS Restless Ghost: 205 checks, 103 encrypted inputs, 17363 decoded frames, 13 complete save/relogin rounds; ordinary quest, personal ghost, hostile warlock, pending rewards, exact125lamp+5x200basePrayerXP(existing7xrate)/1QP."
+        ]
+      },
+      {
+        "program": "Native950RingDuellingAcceptance",
+        "exit": 0,
+        "seconds": 8.52,
+        "summary": [
+          "PASS Native950RingDuellingAcceptance 118 checks / 76 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950RotsAcceptance",
+        "exit": 0,
+        "seconds": 15.41,
+        "summary": [
+          "PASS Native950RotsAcceptance: 174 checks"
+        ]
+      },
+      {
+        "program": "Native950RunecraftingDivinationAcceptance",
+        "exit": 0,
+        "seconds": 5.61,
+        "summary": [
+          "PASS:12 paired950 boon recipes, 25 cache energy alternatives, exact costs, level gates, duplicate prevention, cancelled/stale/modified stack rejection, controller refusal and10percent conversion boost",
+          "PASS:stopped altar/harvest/conversion callbacks, controller replacement and combat cannot grant rewards or retain wisp pause",
+          "PASS: 15 ordinary rune altars (incl. Time and Ourania); 13 actual-map altar entrances/exits; the 14 keyless Abyss rifts; every talisman/tiara/staff/omni/wicked-hood/elemental key; 13 cache-read tiara bindings; 6 pouch families with capacity, one-type storage, degradation and repair; the soul charger and altar; 6 combination runes with the binding necklace; the level 99-126 multiplier boundaries; the version-5 save block; 13 Divination tiers (12 colonies plus Elder); all3 conversion modes; original action/XP; fullbag, overflow, controller, approach, stale target and movement cancellation checks"
+        ]
+      },
+      {
+        "program": "Native950RunecraftingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 9.31,
+        "summary": [
+          "PASS: 247 SKILLS15 runecrafting checks (crafting sounds, soul text, diary/cloak bonuses, exalted essence, runic attuner, wicked hood UI/teleports/debuff, tablets, Locate, Abyss outer ring, Elriss rewards, rune ethereal body)"
+        ]
+      },
+      {
+        "program": "Native950SessionAdmissionAcceptance",
+        "exit": 0,
+        "seconds": 16.63,
+        "summary": [
+          "PASS: a returning profile replays 95 framed packets / 381 payload bytes behind the login burst, including varp 2163=21",
+          "PASS: two new profiles produce a byte-identical admission burst (5224 bytes)",
+          "PASS: every quest complete still replays 95 packets / 381 payload bytes - 5x inside the 512 packet / 65536 byte bound",
+          "PASS: an unattached facade write is a hard error while unattachedFatal is on",
+          "PASS: native 950 admission never writes an unframed packet, for a new or a restored profile"
+        ]
+      },
+      {
+        "program": "Native950SheepShearerAcceptance",
+        "exit": 0,
+        "seconds": 10.2,
+        "summary": [
+          "PASS Sheep Shearer: 342 checks, 160 encrypted inputs, 33007 decoded frames, 26 full in-memory save/relog rounds; current white-wool gathering/spinning, partial deliveries, 300XP/60+1940coins exactly once, zeroQP."
+        ]
+      },
+      {
+        "program": "Native950ShopSafetyAcceptance",
+        "exit": 1,
+        "seconds": 8.59,
+        "summary": [],
+        "failureTail": [
+          "[Valthyron952] Shop sell: backpack slot 3 (Iron hatchet x1), amount 1",
+          "[Valthyron952] Write of closeInterface failed after being counted as sent: io.netty.channel.StacklessClosedChannelException",
+          "[Valthyron952] Write of sendHideIComponent failed after being counted as sent: io.netty.channel.StacklessClosedChannelException",
+          "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: a month away leaves every shelf at base and saves nothing",
+          "\tat java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.main(Native950ShopSafetyAcceptance.java:19)",
+          "Caused by: java.lang.AssertionError: a month away leaves every shelf at base and saves nothing",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.check(Native950ShopSafetyAcceptance.java:16)",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.shelvesPersist(Native950ShopSafetyAcceptance.java:334)",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.run(Native950ShopSafetyAcceptance.java:299)",
+          "\tat com.rs.game.player.client.Native950ShopSafetyAcceptance.lambda$main$0(Native950ShopSafetyAcceptance.java:19)",
+          "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:467)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1369)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+        ]
+      },
+      {
+        "program": "Native950SkillcapePerksAcceptance",
+        "exit": 0,
+        "seconds": 11.91,
+        "summary": [
+          "PASS Skillcape perks: 195 checks; 85 encrypted inputs;64 current variants (Cooking/Agility/Fletching/Divination/Thieving/Firemaking/Farming/Crafting)/3 excluded lookalikes/68 pins; equipped Cooking/Agility, real Make-X/course actions and ownership negatives."
+        ]
+      },
+      {
+        "program": "Native950SlayerTarnAcceptance",
+        "exit": 0,
+        "seconds": 11.39,
+        "summary": [
+          "PASS: nine pinned terror dogs with combat profiles; encrypted ring Rub/fourth choice and two passages; quest and charge guards; beginTick Prayer drain, zero floor, exit reset."
+        ]
+      },
+      {
+        "program": "Native950SmeltingAcceptance",
+        "exit": 0,
+        "seconds": 10.47,
+        "summary": [
+          "PASS: all seventeen recipe identities, exact current ore quantities, output batches and post-rework ingredients",
+          "PASS: actual furnace collision approach, original ActionManager, cancellation, level/material gates, all17 furnace exchanges and XP, replacement cancels work",
+          "PASS: 233 original engine skill ticks, 1680 parsed encrypted950 frames; no account save, listener or authentication"
+        ]
+      },
+      {
+        "program": "Native950SmithingAcceptance",
+        "exit": 0,
+        "seconds": 7.31,
+        "summary": [
+          "PASS: retail initial heat, 10-heat strikes, x2/x1.6/x1.3/x1 multipliers and the +1 base progress milestone",
+          "PASS: forge Heat reheats a live project in 6/4/2 ticks, Begin Project at a forge starts at full heat and an anvil resumes it",
+          "PASS: burial anvil station gating, burial item destruction, burial XP and the +5% burial set bonus",
+          "PASS: real anvil collision/options, original action cadence and heat/work, movement/removal/cancellation/level/tool guards",
+          "PASS:971 paired950 anvil recipes, all atomic material/output/XP exchanges, ten metal-family action loops plus upgrades; 6064 engine ticks, 19310 encrypted native frames, 3078 stat updates, 6116 gauge updates/removals. No save/listener/authentication."
+        ]
+      },
+      {
+        "program": "Native950SmithingArmourAcceptance",
+        "exit": 0,
+        "seconds": 19.46,
+        "summary": [
+          "PASS: native masterwork armour Smithing 83 checks"
+        ]
+      },
+      {
+        "program": "Native950SmithingSkills11Acceptance",
+        "exit": 0,
+        "seconds": 6.17,
+        "summary": [
+          "PASS: double bar chance 10% at 57 (rune) / 103 (primal x5) to the metal bank with the wiki messages, no XP, helmet +1%, Varrock armour tiers",
+          "PASS: ring of forging - 1 iron ore per bar, 140 account-wide charges (tag 145), disintegrates on the last",
+          "PASS: blacksmith's outfit +6% (gauntlets count), smelting gauntlets deposit to the metal bank, Smithing cape +5 base progress after reheating, autoheater 30% for 5 coal",
+          "PASS: Blast Furnace on the Keldagrim objects - no coal, belt/pedals/coke/stove/pump/cool/take, 50 XP per rune bar, dispenser multiloc varbit 3622, red zone 20% LP, 2,500 (1,250) coin fee under 60",
+          "PASS: SKILLS11 smithing - 2209 engine ticks, 5643 encrypted native frames."
+        ]
+      },
+      {
+        "program": "Native950SmithingSkills11P2Acceptance",
+        "exit": 0,
+        "seconds": 7.37,
+        "summary": [
+          "PASS: Artisans' Workshop - respect 1% per 10,000 XP on completion (capped, masterwork components excluded), per-player burst pipes (varbits 43053-43058, 2 x level XP, +50 Repair expert, Quick repairs), Egil's rewards, Solemn Smith +1% burial sets, luminite injector +1 base progress",
+          "PASS: Blast Furnace extras - Agility 3.6/cycle, Firemaking 5/spadeful, Strength 2.4/tick, drive belt/pipe breakage (9103/9117 drawn) with 50 Crafting XP repairs, foreman's fee, Ordan unnoting",
+          "PASS: death destroys an unfinished smithing item (never kept, not reclaimable)",
+          "PASS: armour spikes - Smithing-level damage, x2 shield, x1.5 defender (wiki table), melee-only and melee torso/legs conditions",
+          "PASS: SKILLS11P2 smithing - 5831 engine ticks, 13913 encrypted native frames."
+        ]
+      },
+      {
+        "program": "Native950SmithingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 11.77,
+        "summary": [
+          "PASS instant anvil rows: godsword blade 100, dragon sq 75, dragonfire 2,000, divine spirit shield 1,800 (90 Prayer), malevolent helm 500",
+          "PASS tuned bane: revenant alternatives, no material bonus",
+          "PASS barbarian anvil: 12 spear/hasta rows only, bronze spear 15 XP",
+          "PASS furnace: blurite bar (Knight's Sword) and obsidian bar rows",
+          "PASS SKILLS15 smithing special products and stations: 147 checks, 44 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950SmithingSkills15BfAcceptance",
+        "exit": 0,
+        "seconds": 12.33,
+        "summary": [
+          "PASS SKILLS15 Blast Furnace: 27 checks, 23 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950SmithingSkills15CoreAcceptance",
+        "exit": 0,
+        "seconds": 11.38,
+        "summary": [
+          "PASS Orthen furnace core: Superheat Form free, Furnace Core +5% Smithing XP from Breakdown",
+          "PASS amulet of the expert: +4 progress per burial strike, one charge each",
+          "PASS Dragonkin anvil: three rows, dragon platebody through interface 37",
+          "PASS SKILLS15 smithing equipment and Dragon Forge: 19 checks, 4 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950SmithingSkills15WorkshopAcceptance",
+        "exit": 0,
+        "seconds": 15.08,
+        "summary": [
+          "PASS rewards: Swordsmith I, Golden/Royale Cannon prerequisites, Sword Polishing Kit on native 1594",
+          "PASS achievements: Work on Your Artisan I/II from the cache completion variables",
+          "PASS Egil: transcript conversation and cannon exchange",
+          "PASS ceremonial swords: Lige's order, interface 1074, perfect sword rating and offer, polishing kit, shattering",
+          "PASS SKILLS15 Artisans' Workshop: 35 checks, 64 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950SmithingWorkshopUiAcceptance",
+        "exit": 0,
+        "seconds": 13.33,
+        "summary": [
+          "PASS native Artisans Workshop reward shop: 137 checks, 101 encrypted inputs"
+        ]
+      },
+      {
+        "program": "Native950SolakAcceptance",
+        "exit": 0,
+        "seconds": 28.03,
+        "summary": [
+          "PASS Native950SolakAcceptance: 95 checks"
+        ]
+      },
+      {
+        "program": "Native950SupportGlovesAcceptance",
+        "exit": 0,
+        "seconds": 12.6,
+        "summary": [
+          "PASS: 67 support brawling glove checks: native menus/combine, per-pair custody, legacy migration, three skill award paths, Anachronia drops and silverhawk exclusion"
+        ]
+      },
+      {
+        "program": "Native950TargetHudAcceptance",
+        "exit": 1,
+        "seconds": 6.21,
+        "summary": [],
+        "failureTail": [
+          "[Valthyron952] M3 skills slot opens interface 1466 (binding 'skills')",
+          "[Valthyron952] UI bindings: varp 2160 has no 950 binding (not declared in the binding table); rejected",
+          "[Valthyron952] Dropped sendConfig(2160, 1): writer rejected varp 2160: id is not bound in the 947 table",
+          "[Valthyron952] Melee target player=1 npc=1 id=12353",
+          "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: encrypted Smoke Cloud publishes the authored selected-target icon bit",
+          "\tat java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440)",
+          "\tat java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)",
+          "\tat com.rs.game.player.client.Native950TargetHudAcceptance.main(Native950TargetHudAcceptance.java:28)",
+          "Caused by: java.lang.AssertionError: encrypted Smoke Cloud publishes the authored selected-target icon bit",
+          "\tat com.rs.game.player.client.Native950TargetHudAcceptance.check(Native950TargetHudAcceptance.java:23)",
+          "\tat com.rs.game.player.client.Native950TargetHudAcceptance.run(Native950TargetHudAcceptance.java:80)",
+          "\tat com.rs.game.player.client.Native950TargetHudAcceptance.lambda$main$0(Native950TargetHudAcceptance.java:28)",
+          "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:467)",
+          "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1369)",
+          "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+        ]
+      },
+      {
+        "program": "Native950ThievingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 15.39,
+        "summary": [
+          "PASS Native950ThievingSkills15Acceptance: 231 checks"
+        ]
+      },
+      {
+        "program": "Native950TutorialAcceptance",
+        "exit": 0,
+        "seconds": 11.52,
+        "summary": [
+          "PASS: optional saved Lumbridge tutorial, 80 checks: actual guide/ground, encrypted start/pause/skip/resume, successful normal-tree/fire/copper+tin/furnace/Cook quest gates, checkpoint and unknown-tag retention, malformed and stale dialogue refusals; no tutorial XP/items/quest state fabricated."
+        ]
+      },
+      {
+        "program": "Native950VampyreSlayerAcceptance",
+        "exit": 0,
+        "seconds": 20.69,
+        "summary": [
+          "PASS Vampyre Slayer: 594 checks, 207 encrypted inputs, 25356 decoded frames, 19 complete in-memory save/relog rounds; Morgan/Harlow/bartender, garlic drawers, private Count Draynor staked through the native death chain on varbit 9655, saved pending 4,825 combat lamp with level-10 skill choice, strict saved states"
+        ]
+      },
+      {
+        "program": "Native950WitchsPotionAcceptance",
+        "exit": 0,
+        "seconds": 15.75,
+        "summary": [
+          "PASS Witch's Potion: 242 checks, 127 encrypted inputs, 11808 decoded frames, 8 complete in-memory save/relogin rounds; ordinary four-ingredient gathering, atomic handover, personal cauldron, exact325MagicXP/zeroQP."
+        ]
+      },
+      {
+        "program": "Native950WoodcuttingAcceptance",
+        "exit": 0,
+        "seconds": 15.83,
+        "summary": [
+          "PASS: bird's nest tables, ground drop and Search reward exchange",
+          "PASS: wood box fill, per-log capacity, inspect and bank-only empty",
+          "PASS: version-5 wood box save block round trip and bounded validation",
+          "PASS: woodcutting boosts - lumberjack 1%/5%, sentinel 1.05/1.07 + nests, ring, fyrtorch, brooch, headband tiers; real chop with headband 4 + 3 lumberjack pieces gave 2 logs and 51.5 XP",
+          "PASS Woodcutting: 30 families, 283 verified locs, 25 hatchets, 30241 checks."
+        ]
+      },
+      {
+        "program": "Native950WoodcuttingBoxTooltipAcceptance",
+        "exit": 0,
+        "seconds": 14.76,
+        "summary": [
+          "PASS native wood-box hover: 59 checks; container937, Fill/Inspect, Grove, notes, spirits, bank, legacy overflow and relog"
+        ]
+      },
+      {
+        "program": "Native950WoodcuttingLevelXpAcceptance",
+        "exit": 0,
+        "seconds": 11.62,
+        "summary": [
+          "PASS: 62 eternal level XP checks: real encrypted receipts,103 threshold, boosts, urns, outfit, burning, juju and chainaxe"
+        ]
+      },
+      {
+        "program": "Native950WoodcuttingSkills15Acceptance",
+        "exit": 0,
+        "seconds": 12.04,
+        "summary": [
+          "PASS: 230 SKILLS15 woodcutting checks (encrypted chops, wiki texts + pop-ups, tertiary drops, new trees, Grove multilocs, nests, Identify, Grove elder)"
+        ]
+      },
+      {
+        "program": "Native950WoodcuttingTimedAcceptance",
+        "exit": 0,
+        "seconds": 10.97,
+        "summary": [
+          "PASS: 68 eternal timed-tree checks: encrypted shared chops, Refined30s/cap5, exact rates, powered ownership and replacement lifecycle"
+        ]
+      },
+      {
+        "program": "Native950WorldSpawnsAcceptance",
+        "exit": 0,
+        "seconds": 76.52,
+        "summary": [
+          "PASS: 129 assertions - world item spawns seeded through the real region drain, published as decoded OBJ_ADD/OBJ_DEL frames, taken with encrypted OPOBJ3, refused when replayed/unpublished/full, respawned after exactly 100 ticks (direct and live), no duplicates on return or re-announcement, thread-confined, the Lumbridge dagger taken from beside Sigmund's drawers; Cook's Assistant completed from an empty backpack with a spawned bucket, real dairy cow, spawned egg, real wheat, Mill Lane hopper/controls, spawned empty pot and flour bin; and the wiki's Havenhythe canvas rows seeded at their corrected tiles through a real region entry and taken with encrypted OPOBJ3, the wiki's 29 s Varrock wooden shield respawning after 48 ticks instead of 100, and a beer glass taken from the far side of the counter it stands on."
+        ]
+      },
+      {
+        "program": "Native950WorldnavAcceptance",
+        "exit": 1,
+        "seconds": 7.75,
+        "summary": [
+          "PASS: Wilderness wall with warning",
+          "PASS: Grand Exchange spirit tree",
+          "PASS: prized dairy cow",
+          "PASS: Cooks' Guild linked mill",
+          "PASS: flax, potato and cabbage pickables"
+        ],
+        "failureTail": [
+          "[Valthyron952] Dialogue input 1186:8 slot=-1 -> Continue (Journey)",
+          "[Valthyron952] Interface action 1145:0 option=1 slot=-1 item=-1",
+          "PASS: Grand Exchange spirit tree",
+          "[Valthyron952] Object action id=137437 option=1 (Milk) tile=3263,3277",
+          "PASS: prized dairy cow",
+          "[Valthyron952] Object action id=24072 option=1 (Operate) tile=3141,3453",
+          "[Valthyron952] Object action id=24070 option=1 (Take-flour) tile=3140,3449",
+          "PASS: Cooks' Guild linked mill",
+          "[Valthyron952] Object action id=2646 option=2 (Pick) tile=2741,3451",
+          "[Valthyron952] Interaction rejected: You don't have enough inventory space",
+          "[Valthyron952] Object action id=2646 option=2 (Pick) tile=2741,3451",
+          "[Valthyron952] Object action id=312 option=2 (Pick) tile=3143,3278",
+          "[Valthyron952] Object action id=1161 option=2 (Pick) tile=3066,3287",
+          "PASS: flax, potato and cabbage pickables",
+          "FAIL: worldnav 45 checks, 43 encrypted inputs, 1 failed",
+          "FAILED: fairy ring DIS and an invalid code: java.lang.AssertionError: the Zanaris ring did not open the code choice"
+        ]
+      },
+      {
+        "program": "Native950ZoneEffectsRouteAcceptance",
+        "exit": 0,
+        "seconds": 6.7,
+        "summary": [
+          "PASS native zone effects route: 22 checks; legacy tile spot animations and loc animations reach native clients as MAP_ANIM/LOC_ANIM when admitted, unadmitted ids are dropped (allow-list rows: 7 spots, 0 sequences)."
+        ]
+      }
+    ],
+    "developmentComparison": [
+      {
+        "program": "Native950InventionRoutingAcceptance",
+        "devExit": 1,
+        "devFirstAssertion": "Encrypted level1 excavation did not produce damaged artefact",
+        "devJarSha256": "1E8A61E11B3A62A2D883BDA74C632DEAADBA9EA9581B8DD922423F97B9E45AFE",
+        "historicalBaseline": "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: Encrypted level1 excavation did not produce damaged artefact",
+        "historicalBaselineMatched": true,
+        "seconds": 9.7,
+        "log": "<validation>\\dev-comparisons\\Native950InventionRoutingAcceptance\\result.log",
+        "workingDirectory": "<validation>\\dev-comparisons\\Native950InventionRoutingAcceptance",
+        "gameplayData": "<package>\\Valthyron952\\data",
+        "devAssertionDetail": "Encrypted level1 excavation did not produce damaged artefact",
+        "releaseAssertionDetail": "Encrypted level1 excavation did not produce damaged artefact",
+        "releaseMatchesDevelopment": true
+      },
+      {
+        "program": "Native950ShopSafetyAcceptance",
+        "devExit": 1,
+        "devFirstAssertion": "a month away leaves every shelf at base and saves nothing",
+        "devJarSha256": "1E8A61E11B3A62A2D883BDA74C632DEAADBA9EA9581B8DD922423F97B9E45AFE",
+        "historicalBaseline": "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: a month away leaves every shelf at base and saves nothing",
+        "historicalBaselineMatched": true,
+        "seconds": 10.04,
+        "log": "<validation>\\dev-comparisons\\Native950ShopSafetyAcceptance\\result.log",
+        "workingDirectory": "<validation>\\dev-comparisons\\Native950ShopSafetyAcceptance",
+        "gameplayData": "<package>\\Valthyron952\\data",
+        "devAssertionDetail": "a month away leaves every shelf at base and saves nothing",
+        "releaseAssertionDetail": "a month away leaves every shelf at base and saves nothing",
+        "releaseMatchesDevelopment": true
+      },
+      {
+        "program": "Native950QShieldOfArravAcceptance",
+        "devExit": 1,
+        "devFirstAssertion": "Take picked up 1 x 761 (Intel report): backpack 0 -> 0, still on the ground true",
+        "devJarSha256": "1E8A61E11B3A62A2D883BDA74C632DEAADBA9EA9581B8DD922423F97B9E45AFE",
+        "historicalBaseline": "FAIL Shield of Arrav: java.lang.AssertionError: Take picked up 1 x 761 (Intel report): backpack 0 -> 0, still on the ground true",
+        "historicalBaselineMatched": true,
+        "seconds": 9.5,
+        "log": "<validation>\\dev-comparisons\\Native950QShieldOfArravAcceptance\\result.log",
+        "workingDirectory": "<validation>\\dev-comparisons\\Native950QShieldOfArravAcceptance",
+        "gameplayData": "<package>\\Valthyron952\\data",
+        "devAssertionDetail": "Take picked up 1 x 761 (Intel report): backpack 0 -> 0, still on the ground true",
+        "releaseAssertionDetail": "Take picked up 1 x 761 (Intel report): backpack 0 -> 0, still on the ground true",
+        "releaseMatchesDevelopment": true
+      },
+      {
+        "program": "Native950TargetHudAcceptance",
+        "devExit": 1,
+        "devFirstAssertion": "encrypted Smoke Cloud publishes the authored selected-target icon bit",
+        "devJarSha256": "1E8A61E11B3A62A2D883BDA74C632DEAADBA9EA9581B8DD922423F97B9E45AFE",
+        "historicalBaseline": "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: encrypted Smoke Cloud publishes the authored selected-target icon bit",
+        "historicalBaselineMatched": true,
+        "seconds": 8.62,
+        "log": "<validation>\\dev-comparisons\\Native950TargetHudAcceptance\\result.log",
+        "workingDirectory": "<validation>\\dev-comparisons\\Native950TargetHudAcceptance",
+        "gameplayData": "<package>\\Valthyron952\\data",
+        "devAssertionDetail": "encrypted Smoke Cloud publishes the authored selected-target icon bit",
+        "releaseAssertionDetail": "encrypted Smoke Cloud publishes the authored selected-target icon bit",
+        "releaseMatchesDevelopment": true
+      },
+      {
+        "program": "Native950WorldnavAcceptance",
+        "devExit": 1,
+        "devFirstAssertion": "FAIL: fairy ring DIS and an invalid code",
+        "devJarSha256": "1E8A61E11B3A62A2D883BDA74C632DEAADBA9EA9581B8DD922423F97B9E45AFE",
+        "historicalBaseline": "FAIL: fairy ring DIS and an invalid code",
+        "historicalBaselineMatched": true,
+        "seconds": 9.06,
+        "log": "<validation>\\dev-comparisons\\Native950WorldnavAcceptance\\result.log",
+        "workingDirectory": "<validation>\\dev-comparisons\\Native950WorldnavAcceptance",
+        "gameplayData": "<package>\\Valthyron952\\data",
+        "devAssertionDetail": "the Zanaris ring did not open the code choice",
+        "releaseAssertionDetail": "the Zanaris ring did not open the code choice",
+        "releaseMatchesDevelopment": true
+      }
+    ]
+  },
+  "nativeClientInitializerChecks": 26,
+  "pairedCachePreflightPassed": true,
+  "nativeAdmissionChecks": 23,
+  "protocolCheckGroups": 21,
+  "js5HttpPayloadChecks": 5145,
+  "fullFrontendSourceBuild": {
+    "javaSources": 2,
+    "kotlinSources": 337
+  },
+  "freshOverrideFiles": 41,
+  "engineSha256": "4ffad52bb8fa34ece4794bd89ea387c523fa92d444cf7f2d1e1009ac3ea9abbf",
+  "frontendSha256": "cdaea3fddd498c6325926eaf386206a3e1f1f5df42f37a0e1a9c034034f1162c",
+  "liveGraphicalPlaytest": false,
+  "limitations": [
+    "Selected changed and related gameplay programs were run, not the entire historical acceptance corpus.",
+    "No live graphical gameplay session was run.",
+    "See the component licensing document for unchanged redistribution caveats."
+  ]
+}

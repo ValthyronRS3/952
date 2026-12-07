@@ -1,0 +1,27 @@
+# Firemaking fourth pass (950): one row per burnable log. Source: RuneScape Wiki (Bonfire, Fire, Firemaking, item pages), cache identities by probe.
+# itemId	name	level	lightXp	bonfireXp	bonfireXp99	bonfireTicks	fireObjectId	burnSeconds	boostMinutes	bonfireGfx	lightOption	members	notes
+1511	Logs	1	40	50	0	11	70755	120	6	3098	2	no	Logs page: bonfire 50 XP, 11 ticks per log; Fire page id1
+2862	Achey tree logs	1	40	50	0	11	70756	120	6	3098	2	yes	burn time not listed; same as Logs (approximation)
+1521	Oak logs	15	60	85	0	7	70757	140	12	3099	2	no	Oak logs page: 7 ticks
+1519	Willow logs	30	90	105	0	7	70758	170	18	3101	2	no	Willow logs page: 7 ticks
+6333	Teak logs	35	105	120	0	6	70759	190	24	3099	2	no	Teak logs page: 6 ticks
+10810	Arctic pine logs	42	125	130	0	6	70760	200	30	3099	1	yes	inventory options [Light] only; 6 ticks inferred (Bonfire: 6 ticks maple and higher)
+1517	Maple logs	45	135	141	175	6	70761	210	36	3100	2	no	bonfire 141 at 45 to 175 at 99 (Bonfire 5-player column 182/1.04)
+40285	Acadia logs	47	140	180	0	6	114143	230	38	3099	2	no	Acadia logs page Firemaking info bonfirexp 180 (item page wins; the Bonfire table's 167.6 conflicts)
+6332	Mahogany logs	50	157.5	180	0	6	70762	240	42	3099	2	no
+12581	Eucalyptus logs	58	193.5	195	0	6	70763	270	48	3099	2	yes	6 ticks inferred
+1515	Yew logs	60	202.5	220	259.8	6	70764	300	54	3111	2	no	bonfire 220 at 60 to 259.8 at 99 (Bonfire 5-player column 270.2/1.04)
+1513	Magic logs	75	303.8	309.5	0	6	70765	330	60	3135	2	no
+40338	Corrupted magic logs	75	319	335.2	0	6	70765	330	30	3135	2	yes	burn time not listed: uses magic 330 s; boost 30 min (Bonfire table, arctic pine row)
+21600	Blisterwood logs	76	303.5	309.5	0	6	70766	330	60	3135	2	yes	Blisterwood logs page Firemaking info xp 303.5 (item page wins; Firemaking table/Fire recipe 303.8); bonfire 309.5 from the Bonfire table
+13567	Cursed magic logs	75	303.8	309.5	0	6	70771	330	60	3137	2	yes	level 75 (Cursed magic logs page, Level up table, Fire recipe; the Firemaking table says 82); white flame fire 70771; burn time not listed: uses magic 330 s
+29556	Elder logs	90	434.3	449	0	6	87548	360	66	3136	2	yes	Elder logs page 434.3 (Firemaking table says 450)
+37759	Driftwood	92	454	563.5	0	6	70755	120	66	3098	2	yes	inventory options [null,Light,...,Destroy]; fire is a log fire; burn time not listed: uses Logs 120 s; cancelling turns it into 37902
+58250	Eternal magic logs	100	552	553	0	6	131890	390	72	3135	2	yes
+7404	Red logs	1	50	50	0	11	70769	120	6	3098	2	yes	Gnomish firelighter product; bonfire XP not listed: uses Logs (approximation)
+7405	Green logs	1	50	50	0	11	70768	120	6	3098	2	yes	Gnomish firelighter product; bonfire XP not listed: uses Logs (approximation)
+7406	Blue logs	1	50	50	0	11	70767	120	6	3098	2	yes	Gnomish firelighter product; bonfire XP not listed: uses Logs (approximation)
+10329	Purple logs	1	50	50	0	11	70770	120	6	3098	2	yes	Gnomish firelighter product; bonfire XP not listed: uses Logs (approximation)
+10328	White logs	1	50	50	0	11	70771	120	6	3098	2	yes	Gnomish firelighter product; bonfire XP not listed: uses Logs (approximation)
+13756	Cursed willow logs	47	90	105	0	7	70771	170	18	3101	2	yes	Summer's End quest logs: level 47, 90 XP, white flame; bonfire XP not listed: uses willow (approximation)
+37902	Driftwood (damaged)	92	454	563.5	0	6	70755	120	66	3098	2	yes	cancelled Driftwood light attempt (Driftwood page); inventory options [Light,Destroy]; same level/XP as Driftwood

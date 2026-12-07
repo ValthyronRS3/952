@@ -1,0 +1,14 @@
+# Stream npccombat (round 6): legacy data/npcs/spawns.json rows that must never become NPCs, each
+# with its reason. Read by Native950SpawnSuppressions, consulted through
+# Native950CityPopulations.suppresses for every legacy row before it is placed.
+#
+# A row is keyed by identity AND tile. The loader requires spawns.json to hold exactly that row
+# (same id, same tile) and no second row of the same id in the same map region, so the stand-down
+# can never widen to a row it was not written for; the identity is SHA-256 pinned in
+# npccombat-950.properties and its cache name re-checked.
+#
+# npcId	x	y	plane	cacheName	reason
+8461	3219	3258	0	Turael	development spawn: retail Turael stands only in Burthorpe (slayer-masters-950.tsv 2890,3548; RS3 wiki Turael); Lumbridge's master is Jacquelyn
+961	2281	3303	1	Surgeon General Tafani	npcspawns prifddinas-lletya: 910 leftover inside the Prifddinas Max Guild; RS3 wiki Surgeon General Tafani stands only in Al Kharid (3294,3218)
+19828	2241	3345	1	Haf	npcspawns prifddinas-lletya: duplicate of the Prifddinas table's Haf (2238,3345,1, RS3 wiki Haf pin); this legacy row sits one map square east so the per-region takeover missed it
+20267	2174	3385	1	Manifest shadow	npcspawns prifddinas-lletya: fifth Manifest shadow; the RS3 wiki pins four (all in the Prifddinas table) and this legacy row sits in the neighbouring map square

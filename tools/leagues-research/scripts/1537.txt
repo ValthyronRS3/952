@@ -1,0 +1,64 @@
+// script 1537  args int=1 str=0 callers=
+0000 push                         "Tutorial text"
+0001 sstore                       0
+0002 push                         "New Island!"
+0003 sstore                       1
+0004 iload                        0
+0005 switch                       0
+0006 branch                       20
+0007 push                         "Lightning Storm"
+0008 sstore                       1
+0009 push                         "<col=DC7800>To gain Anima Mundi energy from this island you can:<br><br><col=B4DCFF>-Construct lightning collectors<br><br><col=96C8FF>-Defeat lightning and hand in electric charge<br><br><col=B4DCFF>-Lure Sentient lightning to the core<br><br><col=96C8FF>-Intercept lightning strikes and divert their energy to the central spark."
+0010 sstore                       0
+0011 branch                       16
+0012 push                         "Overgrown Remnants"
+0013 sstore                       1
+0014 push                         "<col=DC7800>To gain Anima Mundi energy from this land you can:<br><br><col=B4DCFF>-Use herbs to nuture the roots. Herbs can be obtained from woodcutting obstacles or defeating out of control vines.<br><br><col=96C8FF>-When a nutured root meets a pod, it will grow and form a flower. Handing a flower seed into the core plant will unleash Anima."
+0015 sstore                       0
+0016 branch                       11
+0017 push                         "Lost Souls"
+0018 sstore                       1
+0019 push                         "<col=DC7800>To gain Anima Mundi energy from this land you can:<br><br><col=B4DCFF>-Use Holy fire to defeat corrupted growths.<br><br>OR:<br><br><col=96C8FF>-Collect a relic from the altar to visit the underworld to find the lost soul to return to the altar.<br><br><col=B4DCFF>-Enter the underworld to ferry tormented souls back to the real world. Defeat them to take control of their spirit and guide them to the next world."
+0020 sstore                       0
+0021 branch                       6
+0022 push                         "Broken Land"
+0023 sstore                       1
+0024 push                         "<col=DC7800>To gain Anima Mundi energy from this land you can:<br><br><col=B4DCFF>-Siphon it directly from activated runestones in the land. You may only travel in a clockwise direction.<br><br><col=B4DCFF>-One person randomly obtains a gatestone every 30 seconds and can be teleported to if you wish."
+0025 sstore                       0
+0026 branch                       1
+0027 return                       0
+0028 sload                        1
+0029 push                         1179655
+0030 op947_3c8                    0
+0031 sload                        0
+0032 push                         1179656
+0033 op947_3c8                    0
+0034 push                         25
+0035 push                         14
+0036 sload                        0
+0037 push                         340
+0038 push                         26
+0039 op947_326                    0
+0040 multiply                     0
+0041 add                          0
+0042 istore                       1
+0043 push                         0
+0044 iload                        1
+0045 push                         20
+0046 op947_730                    0
+0047 push                         1
+0048 push                         2
+0049 push                         1179655
+0050 op947_7c5                    0
+0051 push                         1179670
+0052 op947_54e                    0
+0053 push                         0
+0054 branch_ne                    1
+0055 branch                       5
+0056 push                         1539
+0057 iload                        1
+0058 push                         "i"
+0059 push                         1179662
+0060 op947_56b                    0
+0061 return                       0
+SWITCHES [{"0":1,"1":6,"2":11,"3":16}]

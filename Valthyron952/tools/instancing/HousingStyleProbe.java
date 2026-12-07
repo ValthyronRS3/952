@@ -1,0 +1,3 @@
+package com.rs.tools.instancing;
+import com.rs.cache.Cache;import com.rs.cache.loaders.*;import com.rs.cache.loaders.rs3.*;import java.nio.file.Paths;import java.util.*;
+public class HousingStyleProbe{public static void main(String[] a)throws Exception{Cache.initFlatReadOnly(Paths.get(a[0]));for(int id=0;id<23000;id++){RS3ClientScriptMap m=RS3ClientScriptMap.getMap(id);if(m.getValues()==null)continue;boolean found=false;for(Object v:m.getValues().values())if(v instanceof Integer&&((Integer)v>=137475&&(Integer)v<=137534||(Integer)v>=138970&&(Integer)v<=139002))found=true;if(found)System.out.println("ENUM "+id+" key="+m.keyType+" val="+m.valueType+" "+new TreeMap<>(m.getValues()));}System.exit(0);}}

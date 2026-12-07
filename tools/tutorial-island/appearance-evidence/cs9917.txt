@@ -1,0 +1,231 @@
+0000 035e iload        0
+0001 051a switch       0
+0002 0713 branch       223
+0003 035e iload        1
+0004 0511 push         (0, 0)
+0005 0647 branch_eq    1
+0006 0713 branch       4
+0007 0511 push         (2, '<col=ff0000>Off')
+0008 0511 push         (0, 8978649)
+0009 03c8              0
+0010 0713 branch       15
+0011 035e iload        1
+0012 0511 push         (0, 1)
+0013 0647 branch_eq    1
+0014 0713 branch       4
+0015 0511 push         (2, '<col=ffff00>Filter')
+0016 0511 push         (0, 8978649)
+0017 03c8              0
+0018 0713 branch       7
+0019 035e iload        1
+0020 0511 push         (0, 2)
+0021 0647 branch_eq    1
+0022 0713 branch       3
+0023 0511 push         (2, '<col=00ff00>All')
+0024 0511 push         (0, 8978649)
+0025 03c8              0
+0026 0713 branch       199
+0027 035e iload        1
+0028 0511 push         (0, 0)
+0029 0647 branch_eq    1
+0030 0713 branch       4
+0031 0511 push         (2, '<col=ff0000>Off')
+0032 0511 push         (0, 8978654)
+0033 03c8              0
+0034 0713 branch       23
+0035 035e iload        1
+0036 0511 push         (0, 1)
+0037 0647 branch_eq    1
+0038 0713 branch       4
+0039 0511 push         (2, '<col=ffff00>Friends')
+0040 0511 push         (0, 8978654)
+0041 03c8              0
+0042 0713 branch       15
+0043 035e iload        1
+0044 0511 push         (0, 2)
+0045 0647 branch_eq    1
+0046 0713 branch       4
+0047 0511 push         (2, '<col=00ff00>On')
+0048 0511 push         (0, 8978654)
+0049 03c8              0
+0050 0713 branch       7
+0051 035e iload        1
+0052 0511 push         (0, 3)
+0053 0647 branch_eq    1
+0054 0713 branch       3
+0055 0511 push         (2, '<col=00ffff>Hide')
+0056 0511 push         (0, 8978654)
+0057 03c8              0
+0058 0713 branch       167
+0059 035e iload        1
+0060 0511 push         (0, 0)
+0061 0647 branch_eq    1
+0062 0713 branch       4
+0063 0511 push         (2, '<col=ff0000>Off')
+0064 0511 push         (0, 8978659)
+0065 03c8              0
+0066 0713 branch       15
+0067 035e iload        1
+0068 0511 push         (0, 1)
+0069 0647 branch_eq    1
+0070 0713 branch       4
+0071 0511 push         (2, '<col=ffff00>Friends')
+0072 0511 push         (0, 8978659)
+0073 03c8              0
+0074 0713 branch       7
+0075 035e iload        1
+0076 0511 push         (0, 2)
+0077 0647 branch_eq    1
+0078 0713 branch       3
+0079 0511 push         (2, '<col=00ff00>On')
+0080 0511 push         (0, 8978659)
+0081 03c8              0
+0082 0713 branch       143
+0083 035e iload        1
+0084 0511 push         (0, 0)
+0085 0647 branch_eq    1
+0086 0713 branch       4
+0087 0511 push         (2, '<col=ff0000>Off')
+0088 0511 push         (0, 8978664)
+0089 03c8              0
+0090 0713 branch       15
+0091 035e iload        1
+0092 0511 push         (0, 1)
+0093 0647 branch_eq    1
+0094 0713 branch       4
+0095 0511 push         (2, '<col=ffff00>Friends')
+0096 0511 push         (0, 8978664)
+0097 03c8              0
+0098 0713 branch       7
+0099 035e iload        1
+0100 0511 push         (0, 2)
+0101 0647 branch_eq    1
+0102 0713 branch       3
+0103 0511 push         (2, '<col=00ff00>On')
+0104 0511 push         (0, 8978664)
+0105 03c8              0
+0106 0713 branch       119
+0107 035e iload        1
+0108 0511 push         (0, 0)
+0109 0647 branch_eq    1
+0110 0713 branch       4
+0111 0511 push         (2, '<col=ff0000>Off')
+0112 0511 push         (0, 8978669)
+0113 03c8              0
+0114 0713 branch       15
+0115 035e iload        1
+0116 0511 push         (0, 1)
+0117 0647 branch_eq    1
+0118 0713 branch       4
+0119 0511 push         (2, '<col=ffff00>Friends')
+0120 0511 push         (0, 8978669)
+0121 03c8              0
+0122 0713 branch       7
+0123 035e iload        1
+0124 0511 push         (0, 2)
+0125 0647 branch_eq    1
+0126 0713 branch       3
+0127 0511 push         (2, '<col=00ff00>On')
+0128 0511 push         (0, 8978669)
+0129 03c8              0
+0130 0713 branch       95
+0131 035e iload        1
+0132 0511 push         (0, 0)
+0133 0647 branch_eq    1
+0134 0713 branch       4
+0135 0511 push         (2, '<col=ff0000>Off')
+0136 0511 push         (0, 8978674)
+0137 03c8              0
+0138 0713 branch       15
+0139 035e iload        1
+0140 0511 push         (0, 1)
+0141 0647 branch_eq    1
+0142 0713 branch       4
+0143 0511 push         (2, '<col=ffff00>Friends')
+0144 0511 push         (0, 8978674)
+0145 03c8              0
+0146 0713 branch       7
+0147 035e iload        1
+0148 0511 push         (0, 2)
+0149 0647 branch_eq    1
+0150 0713 branch       3
+0151 0511 push         (2, '<col=00ff00>On')
+0152 0511 push         (0, 8978674)
+0153 03c8              0
+0154 0713 branch       71
+0155 035e iload        1
+0156 0511 push         (0, 0)
+0157 0647 branch_eq    1
+0158 0713 branch       4
+0159 0511 push         (2, '<col=ff0000>Off')
+0160 0511 push         (0, 8978679)
+0161 03c8              0
+0162 0713 branch       15
+0163 035e iload        1
+0164 0511 push         (0, 1)
+0165 0647 branch_eq    1
+0166 0713 branch       4
+0167 0511 push         (2, '<col=ffff00>Friends')
+0168 0511 push         (0, 8978679)
+0169 03c8              0
+0170 0713 branch       7
+0171 035e iload        1
+0172 0511 push         (0, 2)
+0173 0647 branch_eq    1
+0174 0713 branch       3
+0175 0511 push         (2, '<col=00ff00>On')
+0176 0511 push         (0, 8978679)
+0177 03c8              0
+0178 0713 branch       47
+0179 035e iload        1
+0180 0511 push         (0, 0)
+0181 0647 branch_eq    1
+0182 0713 branch       4
+0183 0511 push         (2, '<col=ff0000>Off')
+0184 0511 push         (0, 8978684)
+0185 03c8              0
+0186 0713 branch       15
+0187 035e iload        1
+0188 0511 push         (0, 1)
+0189 0647 branch_eq    1
+0190 0713 branch       4
+0191 0511 push         (2, '<col=ffff00>Team')
+0192 0511 push         (0, 8978684)
+0193 03c8              0
+0194 0713 branch       7
+0195 035e iload        1
+0196 0511 push         (0, 2)
+0197 0647 branch_eq    1
+0198 0713 branch       3
+0199 0511 push         (2, '<col=00ff00>On')
+0200 0511 push         (0, 8978684)
+0201 03c8              0
+0202 0713 branch       23
+0203 035e iload        1
+0204 0511 push         (0, 0)
+0205 0647 branch_eq    1
+0206 0713 branch       4
+0207 0511 push         (2, '<col=ff0000>Off')
+0208 0511 push         (0, 8978694)
+0209 03c8              0
+0210 0713 branch       15
+0211 035e iload        1
+0212 0511 push         (0, 1)
+0213 0647 branch_eq    1
+0214 0713 branch       4
+0215 0511 push         (2, '<col=ffff00>Notifications Only')
+0216 0511 push         (0, 8978694)
+0217 03c8              0
+0218 0713 branch       7
+0219 035e iload        1
+0220 0511 push         (0, 2)
+0221 0647 branch_eq    1
+0222 0713 branch       3
+0223 0511 push         (2, '<col=00ff00>On')
+0224 0511 push         (0, 8978694)
+0225 03c8              0
+0226 0511 push         (2, 'null')
+0227 0495 return       0
+0228 0511 push         (2, '')
+0229 0495 return       0
+SWITCHES [{0: 1, 1: 25, 2: 57, 3: 81, 4: 105, 5: 129, 6: 153, 15: 177, 16: 201}]

@@ -1,0 +1,77 @@
+baselineTask() explicitly excludes 37 families: ABERRANT_SPECTRES, AQUANITES, AVIANSIE, BANSHEES, BASILISKS, CAVE_HORROR, CAVE_SLIME, COCKATRICES, CORRUPTED_CREATURES, DESERT_LIZARDS, DESERT_STRYKEWYRMS, DUST_DEVILS, EDIMMUS, GARGOYLES, GELATINOUS_ABOMINATION, GLACORS, HARPIE_BUG_SWARMS, ICE_STRYKEWYRMS, JUNGLE_STRYKEWYRMS, KALGERION_DEMONS, KILLERWATTS, KURASKS, LAVA_STRYKEWYRMS, LIVING_WYVERNS, MOLANISKS, MUSPAH, NIGHTMARE_CREATURES, NIHIL, ROCK_SLUGS, SKELETAL_WYVERNS, SOUL_DEVOURERS, TORMENTED_DEMON, TORMENTED_DEMONS, TUROTH, VOLCANIC_CREATURES, WALL_BEASTS, WARPED_TERRORBIRDS
+
+A) ASSIGNABLE TODAY (57 families) - name, slayerReq, first live npc, engineHp, currentBaseXp=hp/10
+   ABYSSAL_DEMONS           req=85  Abyssal demon                id=1615   hp=850    xp=85
+   AIRUT                    req=92  Airut                        id=18621  hp=5000   xp=500
+   ANKOUS                   req=1   Ankou                        id=4381   hp=600    xp=60
+   BATS                     req=1   Bat                          id=412    hp=80     xp=8
+   BEARS                    req=1   Bear cub                     id=1326   hp=200    xp=20
+   BIRDS                    req=1   Chicken                      id=41     hp=30     xp=3
+   BLACK_DRAGONS            req=1   Baby black dragon            id=3376   hp=800    xp=80
+   BLOODVELD                req=50  Bloodveld                    id=1618   hp=1200   xp=120
+   BLUE_DRAGONS             req=1   Baby blue dragon             id=52     hp=160    xp=16
+   CAVE_CRAWLERS            req=10  Cave crawler                 id=1600   hp=220    xp=22
+   COWS                     req=1   Cow                          id=81     hp=150    xp=15
+   CRAWLING_HANDS           req=5   Crawling hand                id=1648   hp=20     xp=2
+   CRYSTAL_SHAPESHIFTERS    req=80  Crystal shapeshifter         id=21630  hp=3000   xp=300
+   CYCLOPS                  req=1   Cyclops                      id=4291   hp=750    xp=75
+   DAGANNOTH                req=1   Dagannoth rex                id=2883   hp=3500   xp=350
+   DARK_BEASTS              req=90  Dark beast                   id=2783   hp=850    xp=85
+   DOGS                     req=1   Wild dog                     id=1593   hp=620    xp=62
+   DWARVES                  req=1   Dwarf                        id=118    hp=160    xp=16
+   EARTH_WARRIORS           req=1   Earth warrior                id=124    hp=540    xp=54
+   FIRE_GIANTS              req=1   Fire giant                   id=110    hp=1110   xp=111
+   GANODERMIC_CREATURES     req=95  Ganodermic beast             id=14696  hp=1250   xp=125
+   GHOSTS                   req=1   Ghost                        id=103    hp=250    xp=25
+   GHOULS                   req=1   Ghoul                        id=1218   hp=500    xp=50
+   GOBLINS                  req=1   Goblin                       id=3264   hp=64     xp=6
+   GORAK                    req=1   Gorak                        id=6218   hp=1000   xp=100
+   GREATER_DEMONS           req=1   Greater demon                id=83     hp=600    xp=60
+   GRIFOLAPINES             req=88  Grifolapine                  id=14688  hp=740    xp=74
+   GRIFOLAROOS              req=82  Grifolaroo                   id=14700  hp=770    xp=77
+   HELLHOUNDS               req=1   Hellhound                    id=49     hp=330    xp=33
+   HILL_GIANTS              req=1   Hill giant                   id=117    hp=320    xp=32
+   HOBGOBLINS               req=1   Hobgoblin                    id=6275   hp=450    xp=45
+   ICEFIENDS                req=1   Icefiend                     id=3406   hp=450    xp=45
+   ICE_GIANTS               req=1   Ice giant                    id=111    hp=700    xp=70
+   ICE_WARRIORS             req=1   Ice warrior                  id=125    hp=590    xp=59
+   JELLY                    req=52  Jelly                        id=1637   hp=450    xp=45
+   KALPHITE                 req=1   Kalphite worker              id=1153   hp=400    xp=40
+   LESSER_DEMONS            req=1   Lesser demon                 id=82     hp=500    xp=50
+   LIVING_ROCK_CREATURES    req=1   Living rock protector        id=8832   hp=2000   xp=200
+   MOSS_GIANTS              req=1   Moss giant                   id=112    hp=600    xp=60
+   MUTATED_JADINKO          req=80  Mutated jadinko baby         id=13820  hp=335    xp=33
+   NECHRYAELS               req=80  Nechryael                    id=1613   hp=800    xp=80
+   OGRES                    req=1   Ogre                         id=115    hp=600    xp=60
+   PYREFIENDS               req=30  Pyrefiend                    id=1633   hp=220    xp=22
+   RED_DRAGONS              req=1   Baby red dragon              id=1589   hp=170    xp=17
+   RIPPER_DEMONS            req=96  Ripper demon                 id=21994  hp=3356   xp=335
+   SCABARITES               req=1   Locust lancer                id=6777   hp=910    xp=91
+   SCORPIONS                req=1   Scorpion                     id=107    hp=170    xp=17
+   SHADOW_WARRIORS          req=1   Shadow warrior               id=158    hp=670    xp=67
+   SKELETONS                req=1   Skeleton                     id=90     hp=55     xp=5
+   SPIDERS                  req=1   Giant spider                 id=59     hp=67     xp=6
+   SPIRITUAL_WARRIORS       req=68  Spiritual warrior            id=6219   hp=700    xp=70
+   TROLLS                   req=1   Troll general                id=1115   hp=1500   xp=150
+   TZHAAR                   req=1   TzHaar-Ket                   id=2611   hp=1400   xp=140
+   VAMPYRES                 req=1   Vampyre                      id=6214   hp=700    xp=70
+   WEREWOLVES               req=1   Werewolf                     id=6212   hp=850    xp=85
+   WOLVES                   req=1   White wolf                   id=97     hp=450    xp=45
+   ZOMBIES                  req=1   Zombie                       id=73     hp=220    xp=22
+
+B) PLAYABLE BUT SUPPRESSED by baselineTask() (12 families)
+   AVIANSIE                 req=1   Spiritual ranger             id=6276   hp=700    xp=70
+   BANSHEES                 req=15  Banshee                      id=1612   hp=135    xp=13
+   BASILISKS                req=40  Basilisk                     id=1616   hp=400    xp=40
+   COCKATRICES              req=25  Cockatrice                   id=1620   hp=200    xp=20
+   CORRUPTED_CREATURES      req=1   Corrupted scorpion           id=24592  hp=900    xp=90
+   DESERT_LIZARDS           req=22  Desert lizard                id=2804   hp=250    xp=25
+   DUST_DEVILS              req=65  Dust devil                   id=1624   hp=1050   xp=105
+   GARGOYLES                req=75  Gargoyle                     id=1610   hp=670    xp=67
+   HARPIE_BUG_SWARMS        req=33  Harpie bug swarm             id=3153   hp=250    xp=25
+   KURASKS                  req=70  Kurask                       id=1608   hp=560    xp=56
+   SOUL_DEVOURERS           req=1   Salawa akh                   id=24599  hp=1000   xp=100
+   TUROTH                   req=55  Turoth                       id=1623   hp=215    xp=21
+
+C) NO LIVE SPAWNED+MELEE-ELIGIBLE NPC (66 families)
+   ABERRANT_SPECTRES(60), ADAMANT_DRAGONS(1), AQUANITES(78), ASCENSION_MEMBERS(81), AUTOMATONS(67), BLACK_DEMONS(1), BRINE_RATS(47), BRONZE_DRAGONS(1), CAMEL_WARRIORS(96), CATABLEPONS(1), CAVE_BUGS(7), CAVE_HORROR(58), CAVE_SLIME(17), CELESTIAL_DRAGONS(1), CHAOS_GIANTS(1), CROCODILES(1), DESERT_STRYKEWYRMS(77), EDIMMUS(90), ELVES(1), FEVER_SPIDERS(42), FLESH_CRAWLERS(1), FUNGAL_MAGI(1), GELATINOUS_ABOMINATION(1), GEMSTONE_DRAGONS(95), GLACORS(1), GREEN_DRAGONS(1), GROTWORMS(1), ICE_STRYKEWYRMS(93), INFERNAL_MAGES(45), IRON_DRAGONS(1), JUNGLE_HORROR(1), JUNGLE_STRYKEWYRMS(73), KALGERION_DEMONS(90), KILLERWATTS(37), LAVA_STRYKEWYRMS(94), LIVING_WYVERNS(96), MINOTAURS(1), MITHRIL_DRAGONS(1), MOGRES(32), MOLANISKS(39), MONKEYS(1), MUSPAH(76), MUTATED_ZYGOMITES(57), NIGHTMARE_CREATURES(80), NIHIL(76), OTHERWORDLY_BEINGS(1), PIGS(1), ROCK_SLUGS(20), RUNE_DRAGONS(1), SEA_SNAKES(50), SHADES(1), SHADOW_CREATURES(1), SKELETAL_WYVERNS(72), SPIRITUAL_MAGES(83), STEEL_DRAGONS(1), SUQAH(1), TERROR_DOGS(40), TORMENTED_DEMON(80), TORMENTED_DEMONS(1), VINE_CRAWLER(99), VOLCANIC_CREATURES(1), VYREWATCH(1), WALL_BEASTS(35), WARPED_TERRORBIRDS(56), WARPED_TORTOISES(56), WATERFIENDS(1)

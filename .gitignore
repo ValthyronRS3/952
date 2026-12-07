@@ -1,0 +1,36 @@
+/cache/*
+!/cache/PUT-CACHE-HERE.txt
+/client-state/
+/players/
+/server-home/
+/logs/
+/temp/
+/build/
+/Valthyron952/build/
+/Valthyron952/.gradle/
+/OpenNXT/build/
+*.pid.json
+/server-settings.properties
+
+/.gradle-valthyron/caches/
+/.gradle-valthyron/native/
+/.gradle-valthyron/notifications/
+
+# Local release/development artifacts
+/*.7z
+/*.zip
+/backups/
+/outputs/
+/.claude/
+/.codex/
+/Valthyron952/build-bank-qol/
+/Valthyron952/.gradle-bank-qol/
+**/__pycache__/
+
+# Too large for GitHub (100 MB per-file limit) - kept locally only
+/client-state-952/
+/runtime/java25/
+
+# TLS private keys for the live server addresses - never publish
+/OpenNXT/data/tls/31.214.141.202.pfx
+/OpenNXT/data/tls/87.237.52.10.pfx

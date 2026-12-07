@@ -1,0 +1,17 @@
+# Stream npccombat (round 6): Slayer task categories that further creature families credit.
+# Loaded by Native950SlayerAssets.creditingCategories / credits; used for kill credit and for the
+# placed-and-admitted pool (Native950PlacedCreatureIndex.populatedCategories).
+#
+# Abyssal demons (settled from the 950 cache, 22 Sep 2026):
+#   - cache enum 1563 names BOTH 42 "Abyssal Demons" and 180 "Abyssal demons";
+#   - NPC param 50 (the Slayer family) is 42 on every abyssal demon (1615, 21502, 22496, 29342) and 180
+#     on the Abyss variants only (beast 28781/29351, savage 28782/29352, lord 28783/29353);
+#   - no cache enum relates the two ids (tools: SlayerCategoryEnumProbe, every enum 0-39999);
+#   - every master's Module:Slayer assignments row "Abyssal demons" is category 180;
+#   - RS3 wiki "Abyssal demon": the Abyss variants "may be fought instead when assigned abyssal demons
+#     as a slayer task"; "Abyssal beast" slayercat = "Abyssal beasts, Abyssal demons, Demons".
+# So 180 is the ASSIGNMENT and 42 is the family of the creature it names: an abyssal demon (42) kill
+# credits a 180 task. Without this row no abyssal demon kill could ever credit the task.
+#
+# taskCategory	creatureCategory	evidence
+180	42	cache NPC param 50 = 42 on abyssal demons 1615/21502/22496/29342; masters assign 180; wiki Abyssal demon

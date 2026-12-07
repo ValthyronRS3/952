@@ -1,0 +1,36 @@
+SCRIPT 10584 SHA256 d305fa02b14ba98d1d99deccb2fbee9638fa959446bc9b7d7c27d34702301c50
+0 035e iload        0
+1 035e iload        1
+2 035e iload        2
+3 0895 gosub        10585
+4 0495 return       0
+SWITCHES []
+SCRIPT 10590 SHA256 f0606e4dd2f461b8ef817c0bd33c4d01cc62f8e2155a894ea79dbfc065d16fac
+0 0030 getvarbit    6384384 varbit=24939
+1 0511 push         (0, 1)
+2 0647 branch_eq    1
+3 0713 branch       14
+4 0030 getvarbit    928256 varbit=3626
+5 0511 push         (0, 0)
+6 0647 branch_eq    8
+7 0511 push         (0, 2903)
+8 0895 gosub        14608
+9 0511 push         (0, 1)
+10 0647 branch_eq    4
+11 0895 gosub        16800
+12 0511 push         (0, 1)
+13 0647 branch_eq    1
+14 0713 branch       3
+15 035e iload        0
+16 0895 gosub        6568
+17 0713 branch       2
+18 035e iload        0
+19 0895 gosub        6505
+20 0495 return       0
+SWITCHES []
+SCRIPT 11338 SHA256 d852b9365f812f665b8ad657e663fae7b9006545abc021467aee9eab7fb40cec
+0 035e iload        0
+1 035e iload        1
+2 0895 gosub        13899
+3 0495 return       0
+SWITCHES []

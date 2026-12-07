@@ -1,0 +1,88 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 7 of 72 rows are blocked.
+#
+# 72 source rows -> 72 placed rows over 49 distinct ids (0 duplicate id+tile, 0 refused).
+#
+# NPCSPAWNS alkharid-pollnivneach (29 Sep 2026): hand-edited against the current RS3 wiki - Hassan 923->15910,
+# Osman 924->15908 (varbit wrappers 24649/15907 resolved at default state), removed upstairs Osman (Jack of Spades state),
+# both Ozan rows (quest-state temporary locations, 7820 is the Daemonheim variant), Patch (2012 Christmas event) and the
+# duplicate Captain Daerkin pin. 72 -> 67 rows.
+524	3317	3184	0	0	Shopkeeper	alkharid
+18	3283	3170	0	5	Al Kharid warrior	alkharid
+18	3284	3166	0	5	Al Kharid warrior	alkharid
+18	3284	3174	0	5	Al Kharid warrior	alkharid
+18	3288	3168	0	5	Al Kharid warrior	alkharid
+18	3291	3169	0	5	Al Kharid warrior	alkharid
+18	3295	3168	0	5	Al Kharid warrior	alkharid
+18	3301	3166	0	5	Al Kharid warrior	alkharid
+18	3301	3170	0	5	Al Kharid warrior	alkharid
+18	3301	3174	0	5	Al Kharid warrior	alkharid
+2809	3274	3168	0	0	Al the Camel	alkharid
+15811	3292	3148	0	0	Emir Ali Mirza	alkharid
+1862	3303	3211	0	0	Ali Morrisane	alkharid
+2814	3284	3201	0	0	Alice the Camel	alkharid
+5532	3321	3139	0	0	Apprentice	alkharid
+15748	3317	3205	0	0	Ayesha	alkharid
+496	3268	3170	0	0	Banker	alkharid
+496	3269	3170	0	0	Banker	alkharid
+496	3270	3170	0	0	Banker	alkharid
+496	3271	3170	0	0	Banker	alkharid
+496	3272	3170	0	0	Banker	alkharid
+4595	3315	3157	0	3	Captain Daerkin	alkharid
+3809	3283	3212	0	0	Captain Dalbur	alkharid
+15924	3290	3164	2	0	Cat	alkharid
+545	3321	3194	0	0	Dommik	alkharid
+2824	3275	3195	0	0	Ellis	alkharid
+2810	3311	3208	0	0	Elly the Camel	alkharid
+15913	3292	3160	1	0	Emir Shah	alkharid
+3670	3313	3213	0	0	Estocada	alkharid
+9159	3301	3208	0	0	Faruq	alkharid
+2899	3271	3158	0	0	Father Reen	alkharid
+26825	3295	3193	0	0	Fayez the Guard	alkharid
+9709	3273	3179	0	0	Fremennik warrior	alkharid
+540	3288	3207	0	0	Gem trader	alkharid
+15910	3294	3149	0	0	Grand Vizier Hassan	alkharid
+962	3294	3218	0	0	Jaraah	alkharid
+543	3269	3183	0	0	Karim	alkharid
+15813	3291	3149	0	0	Khoochak	alkharid
+542	3316	3175	0	0	Louie Legs	alkharid
+1	3284	3199	0	5	Man	alkharid
+2	3294	3196	0	5	Man	alkharid
+3	3302	3199	0	5	Man	alkharid
+16	3275	3189	0	5	Man	alkharid
+3	3298	3206	0	5	Man	alkharid
+16	3293	3205	0	5	Man	alkharid
+957	3312	3214	0	0	Mubariz	alkharid
+26822	3302	3190	0	0	Musa the Smith	alkharid
+8707	3291	3214	0	0	Musician	alkharid
+961	3294	3218	0	0	Surgeon General Tafani	alkharid
+2811	3291	3209	0	0	Ollie the Camel	alkharid
+15908	3290	3157	0	0	Osman	alkharid
+15901	3292	3164	0	0	Palace guard	alkharid
+15901	3309	3171	0	0	Palace guard	alkharid
+15901	3310	3170	0	0	Palace guard	alkharid
+15901	3310	3172	0	0	Palace guard	alkharid
+15901	3311	3171	0	0	Palace guard	alkharid
+26823	3306	3197	0	0	Raheem the Farmer	alkharid
+544	3318	3166	0	0	Ranael	alkharid
+525	3317	3182	0	0	Shop assistant	alkharid
+539	3299	3207	0	0	Silk trader	alkharid
+5531	3320	3138	1	0	Sorceress	alkharid
+61	3319	3139	0	5	Spider	alkharid
+61	3322	3141	0	5	Spider	alkharid
+61	3324	3138	0	5	Spider	alkharid
+7564	3318	3203	0	0	Tool leprechaun	alkharid
+26824	3300	3198	0	0	Zeid the Tailor	alkharid
+541	3288	3190	0	0	Zeke	alkharid

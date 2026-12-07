@@ -1,0 +1,63 @@
+0000 0030 getvarbit    9465600
+0001 0511 push         (0, 1)
+0002 0647 branch_eq    1
+0003 0713 branch       1
+0004 0495 return       0
+0005 035e iload        0
+0006 0511 push         (0, 2)
+0007 0109              0
+0008 0511 push         (0, 1)
+0009 0647 branch_eq    1
+0010 0713 branch       1
+0011 050a              0
+0012 035e iload        1
+0013 0511 push         (0, 2)
+0014 0109              0
+0015 0511 push         (0, 1)
+0016 0647 branch_eq    1
+0017 0713 branch       1
+0018 050a              0
+0019 035e iload        2
+0020 0895 gosub        6578
+0021 0511 push         (0, 0)
+0022 0647 branch_eq    1
+0023 0713 branch       13
+0024 035e iload        0
+0025 035e iload        1
+0026 0511 push         (0, 34828)
+0027 0511 push         (0, 16)
+0028 0511 push         (0, 2)
+0029 0511 push         (0, 2)
+0030 0511 push         (0, 1)
+0031 0511 push         (2, 'Collapse Buttons')
+0032 0511 push         (2, 'Collapse Buttons')
+0033 0511 push         (2, '')
+0034 0895 gosub        11606
+0035 07ca              0
+0036 0713 branch       12
+0037 035e iload        0
+0038 035e iload        1
+0039 0511 push         (0, 24245)
+0040 0511 push         (0, 16)
+0041 0511 push         (0, 2)
+0042 0511 push         (0, 2)
+0043 0511 push         (0, 1)
+0044 0511 push         (2, 'Expand Buttons')
+0045 0511 push         (2, 'Expand Buttons')
+0046 0511 push         (2, '')
+0047 0895 gosub        11606
+0048 07ca              0
+0049 035e iload        1
+0050 0511 push         (0, 2)
+0051 0109              0
+0052 0511 push         (0, 1)
+0053 0647 branch_eq    1
+0054 0713 branch       6
+0055 0511 push         (0, 10494)
+0056 035e iload        0
+0057 035e iload        1
+0058 035e iload        2
+0059 0511 push         (2, 'iii')
+0060 006a              0
+0061 0495 return       0
+SWITCHES []

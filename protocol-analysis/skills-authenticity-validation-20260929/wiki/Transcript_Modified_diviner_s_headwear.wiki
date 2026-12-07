@@ -1,0 +1,30 @@
+{{dialogue|item}}
+
+==Teleport==
+===With charges remaining===
+====Before completing The World Wakes====
+<!-- this was here before and presumably this is where the teleport goes before you unlock access to Guthix's shrine -->
+* {{tselect|Teleport to the divination camp?}}
+** {{topt|Yes, teleport. ([1-3] remaining)}}
+*** {{Qact|The player is teleported to [[May Stormbrewer]] by the divination camp west of the [[Lumbridge Crater]].}}
+*** {{RSFont|You have [0-2] teleport[s] left to use today.}}
+** {{topt|No thanks.}}
+*** {{tact|end}}
+====After completing The World Wakes====
+* {{tselect|Teleport to Guthix's Shrine?}}
+** {{topt|Yes, teleport ([1-3] remaining)}}
+*** {{qact|The player is teleported to [[Guthixian ruins|Guthix's Shrine]].}}
+** {{topt|No thanks.}}
+*** {{tact|end}}
+===With no charges remaining===
+* {{RSFont|You have used up all your teleports with this item for today. They will automatically recharge tomorrow.}}
+
+==Receive items==
+===Before having claimed on a given day===
+====Before the Memorial to Guthix tutorial and with more than 27 chronicles====
+* {{RSFont|You have too many chronicles to do this. Hand some in and try again.}}
+====Otherwise====
+* {{tact|receives=1 or 3 [[chronicle fragment]]s}}
+* {{RSFont|Your items have been placed in your inventory.}}
+===After having claimed on a given day===
+* {{RSFont|You have already been granted as many items as you can for today.}}

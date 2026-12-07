@@ -1,0 +1,51 @@
+# Stream projectiles (TOP50 #10): per-creature attack projectiles, and for a spell-cast
+# creature the impact graphic that goes with it.
+#
+# A row ships only where at least TWO INDEPENDENT sources say the same number, and the
+# assignment is determinate - the creature must have exactly one attack whose graphic this
+# revision publishes, or the row is refused rather than guessed between two candidates.
+#
+#   cache (item)   - the 950 cache publishes the projectile graphic on a NAMED item, in RS3
+#                    parameter 2940 (the parameter the inherited engine already reads as the
+#                    projectile in content/com/rs/game/player/combat/PlayerCombat.java:508 for
+#                    ammunition and :1731 for a spell).
+#   cache (struct) - the 950 cache publishes it on a NAMED spell struct (cache index 22) in the
+#                    same parameter 2940, with the spell's own name in 2794, its impact graphic
+#                    in 2933 and its cast graphic in 2920. This is the route for a caster: a
+#                    magic creature's projectile is its spell's.
+#   wiki           - the RS3 wiki states, in prose on the creature's own page, which weapon,
+#                    ammunition or SPELL the creature attacks with. The quoted sentence is in
+#                    the row. A drop table does not count: what a creature drops is not what it
+#                    fires.
+#   authored       - the inherited 910-era data/npcs/combatDefs.json row carries the same number.
+#
+# Every id in the row (creature, carrier, projectile graphic, impact graphic) is SHA-256 pinned
+# in projectiles-950.properties against its raw cache definition and re-read at startup.
+#
+# Creatures with anything less keep landing hits with no projectile. The refusals and the whole
+# elimination trail are in reports/r3-projectiles-2026-09-21.md and
+# reports/r4-projectiles2-2026-09-21.md.
+#
+# Stone-circle dark wizards 8871-8873 were refused in that trail because the wiki names two spell
+# pairs and does not say which id casts which. The drawn weapon, read by npcanim2, is the missing
+# discriminator: 8871 and 8872 wear a Staff of water, 8873 a Staff of earth. Within each pair only
+# one spell publishes parameter 2940 (Confuse 103, Weaken 106); Water Strike and Earth Strike
+# publish none. 8874 stays off this table: it is the necromancy variant (combat class 17, drawn
+# Death guard) and "basic Necromancy attacks" name no spell struct.
+#
+# npcId	npcName	projectile	carrierKind	carrierId	carrierName	impact	cast	wikiPage	wikiSentence
+2028	Karil the Tainted	27	item	4740	Bolt rack	-	-	Karil the Tainted	He attacks with ranged using his 2-handed crossbow and bolt racks.
+2709	Fire wizard	106	struct	14745	Weaken	107	-	Fire wizard	When engaged in combat, the fire wizard can cast Fire Strike and a pre-EoC version of Weaken.
+2710	Water wizard	106	struct	14745	Weaken	107	-	Water wizard	When engaged in combat, the water wizard can cast Water Strike and a pre-EoC version of Weaken.
+2711	Earth wizard	106	struct	14745	Weaken	107	-	Earth wizard	When engaged in combat, the earth wizard can cast Earth Strike and a pre-EoC version of Weaken.
+2712	Air wizard	106	struct	14745	Weaken	107	-	Air wizard	When engaged in combat, the air wizard can cast Air Strike and a pre-EoC version of Weaken.
+3242	Dark wizard	109	struct	14749	Curse	110	-	Dark wizard	The wizards in the Dark Wizards' Tower can cast Water Strike, Fire Strike, and a pre-EoC version of Curse.
+3243	Dark wizard	109	struct	14749	Curse	110	-	Dark wizard	The wizards in the Dark Wizards' Tower can cast Water Strike, Fire Strike, and a pre-EoC version of Curse.
+3244	Dark wizard	109	struct	14749	Curse	110	-	Dark wizard	The wizards in the Dark Wizards' Tower can cast Water Strike, Fire Strike, and a pre-EoC version of Curse.
+3245	Dark wizard	109	struct	14749	Curse	110	-	Dark wizard	The wizards in the Dark Wizards' Tower can cast Water Strike, Fire Strike, and a pre-EoC version of Curse.
+3814	Gnome Archer	10	item	882	Bronze arrow	-	-	Gnome Archer	They appear to wield a shortbow which fires bronze arrows using ranged.
+8776	Chaos dwarf hand cannoneer	2143	item	15243	Hand cannon shot	-	-	Chaos dwarf hand cannoneer	A chaos dwarf hand cannoneer is a chaos dwarf toting a hand cannon. These are the only monsters in the game that drop the weapon and its ammo, hand cannon shots.
+8777	Chaos dwarf hand cannoneer	2143	item	15243	Hand cannon shot	-	-	Chaos dwarf hand cannoneer	A chaos dwarf hand cannoneer is a chaos dwarf toting a hand cannon. These are the only monsters in the game that drop the weapon and its ammo, hand cannon shots.
+12044	Skeletal archer	2487	item	16477	Sagittarian arrows	-	-	Skeletal archer	He appears to be wearing a Sagittarian armour set, along with a sagittarian longbow and arrows.
+12045	Skeletal archer	2487	item	16477	Sagittarian arrows	-	-	Skeletal archer	He appears to be wearing a Sagittarian armour set, along with a sagittarian longbow and arrows.
+12046	Skeletal archer	2487	item	16477	Sagittarian arrows	-	-	Skeletal archer	He appears to be wearing a Sagittarian armour set, along with a sagittarian longbow and arrows.

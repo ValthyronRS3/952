@@ -1,0 +1,77 @@
+# world-4-9: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 2048..2559, y 4608..5119.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 50 rows over 27 distinct ids and 5 regions; 3 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 2120..2518, y 4633..5115.
+# Wiki pages this block draws from, most pins first:
+#   [[Disciple of Iban]] x13; [[Fever spider]] x11; [[Brewer]] x8; [[Zombie swab]] x6; [[Druidess]] x2
+#   [[50% Luke]] x1; [[Arzinian Being of Bordanzan]] x1; [[Captain Braindeath]] x1; [[Captain Donnie]] x1
+#   [[Davey]] x1
+4349	2120	5098	0	0	50% Luke	world-4-9
+1859	2367	4960	3	0	Arzinian Being of Bordanzan	world-4-9
+2858	2148	5096	1	0	Brewer	world-4-9
+2851	2149	5093	1	0	Brewer	world-4-9
+2852	2151	5094	1	0	Brewer	world-4-9
+2857	2152	5096	1	0	Brewer	world-4-9
+2853	2154	5094	1	0	Brewer	world-4-9
+2854	2158	5094	1	0	Brewer	world-4-9
+2855	2158	5096	1	0	Brewer	world-4-9
+2856	2160	5094	1	0	Brewer	world-4-9
+2827	2145	5109	1	0	Captain Braindeath	world-4-9
+4350	2152	5076	0	0	Captain Donnie	world-4-9
+2829	2134	5096	1	0	Davey	world-4-9
+1002	2149	4646	1	5	Disciple of Iban	world-4-9
+1002	2150	4648	1	5	Disciple of Iban	world-4-9
+1002	2153	4646	1	5	Disciple of Iban	world-4-9
+1002	2153	4649	1	5	Disciple of Iban	world-4-9
+1002	2156	4646	1	5	Disciple of Iban	world-4-9
+1002	2157	4649	1	5	Disciple of Iban	world-4-9
+1002	2159	4635	1	5	Disciple of Iban	world-4-9
+1002	2159	4642	1	5	Disciple of Iban	world-4-9
+1002	2159	4646	1	5	Disciple of Iban	world-4-9
+1002	2159	4650	1	5	Disciple of Iban	world-4-9
+1002	2160	4662	1	5	Disciple of Iban	world-4-9
+1002	2163	4653	1	5	Disciple of Iban	world-4-9
+1002	2163	4660	1	5	Disciple of Iban	world-4-9
+26641	2195	4953	0	0	Druidess	world-4-9
+26641	2204	4973	1	0	Druidess	world-4-9
+2850	2140	5093	0	5	Fever spider	world-4-9
+2850	2142	5097	0	5	Fever spider	world-4-9
+2850	2142	5103	0	5	Fever spider	world-4-9
+2850	2143	5094	0	5	Fever spider	world-4-9
+2850	2146	5098	0	5	Fever spider	world-4-9
+2850	2148	5103	0	5	Fever spider	world-4-9
+2850	2151	5094	0	5	Fever spider	world-4-9
+2850	2154	5101	0	5	Fever spider	world-4-9
+2850	2157	5098	0	5	Fever spider	world-4-9
+2850	2159	5104	0	5	Fever spider	world-4-9
+2850	2160	5094	0	5	Fever spider	world-4-9
+1335	2518	4633	0	0	Jossik	world-4-9
+2826	2162	5115	1	0	Pirate Pete	world-4-9
+1358	2207	4958	0	0	Rachael	world-4-9
+1357	2201	4942	0	0	Sam	world-4-9
+26649	2204	4969	1	0	Shady Character	world-4-9
+25301	2144	5071	0	5	Zombie swab	world-4-9
+25298	2147	5071	0	5	Zombie swab	world-4-9
+25297	2152	5073	0	5	Zombie swab	world-4-9
+25299	2153	5071	0	5	Zombie swab	world-4-9
+25300	2158	5071	0	5	Zombie swab	world-4-9
+25302	2161	5071	0	5	Zombie swab	world-4-9

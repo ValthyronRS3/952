@@ -1,0 +1,11 @@
+SCRIPT 12120 SWITCHES []
+0 0030 getvarbit    7752704
+1 0511 push         (0, 1)
+2 0647 branch_eq    1
+3 0713 branch       2
+4 0511 push         (2, 'You have already completed Wisps of the Grove DnD this week.')
+5 0495 return       0
+6 0511 push         (2, 'You can currently aid Teelee to please the tree spirits.')
+7 0495 return       0
+8 0511 push         (2, '')
+9 0495 return       0

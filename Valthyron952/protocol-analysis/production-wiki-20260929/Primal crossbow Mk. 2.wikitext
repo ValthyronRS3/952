@@ -1,0 +1,84 @@
+{{Variant|msoh=true|mk=5}}
+{{Infobox Item
+|name = Primal crossbow Mk. 2
+|image = [[File:Primal crossbow Mk. 2.png]]
+|release = [[9 December]] [[2024]]
+|update = 110 Woodcutting and Fletching Launching Today! - This Week In RuneScape
+|members = Yes
+|quest = No
+|restriction = surface
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|value = 1
+|destroy = Drop
+|options = Use, Drop, Examine
+|kept = reclaimable
+|examine = It has been disassembled and is in the process of being upgraded.
+|weight = 8.200
+|calcvalue = {#expr:{CVP¦Primal crossbow Mk. 1}+{GEP¦Eternal magic logs¦4} }
+|id = 58049
+}}
+[[File:Primal crossbow Mk. 2 detail.png|left|x100px]]
+A '''primal crossbow Mk. 2''' is a non-equipable and non-tradeable [[Items|item]] that can be created with level 103 [[Fletching]] by upgrading a [[primal crossbow Mk. 1]] with 4 sets of [[eternal magic logs]]. The item can be further upgraded into a [[primal crossbow Mk. 3]] with 8 more sets of eternal magic logs.
+
+The upgrade must be started at a [[fletching workbench]], but the [[unfinished fletching item]] may be fletched anywhere.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|facility = Fletching workbench
+|ticks = 243
+|ticksnote = 3 ticks (1.8s) to create an [[unfinished fletching item]] and 240 ticks (144s) to finish it
+|skill1 = Fletching
+|skill1lvl = 103
+|skill1boostable = yes
+|skill1exp = 4200.0
+|mat1 = Primal crossbow Mk. 1
+|mat1cost = calcvalue
+|mat2 = Eternal magic logs
+|mat2qty = 4
+|output1 = Primal crossbow Mk. 2
+|output1cost = No
+|instructions =
+# Use a [[fletching workbench]] to create an [[unfinished fletching item]].
+# Fletch the unfinished fletching item.
+# The final item will be received after a total of 1,200 progress is completed in batches of 20, with the Fletching experience split evenly across each batch.
+}}
+
+===Upgrades===
+{{Primal crossbow upgrades}}
+
+==Products==
+{{Uses material list}}
+
+==Disassembly==
+{{Disassembly research offcut and manufactured}}
+{{Disassembly
+|special=manufactured
+|alwaysgivesaspecialmaterial=
+|level = 99
+|category = primal crossbow + 2
+|calcvalue = {#expr:{{GEP|Primal crossbow}} + {{GEP|Eternal magic logs|6}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=January Patch Week - This Week In RuneScape|date=20 January 2025}}
+** Mk. 2–4 eternal ranged equipment can now be disassembled in similar ratios to primal melee upgradeable equipment.
+*** Number of materials increased from 2 to 32.
+*** Base junk chance reduced from 98.9% to 0%.
+
+* {{UL|type=patch|update=Beneath Scabaras' Sands Quest Launch - This Week In RuneScape|date=13 January 2025}}
+** Players no longer require an unnoted eternal magic log in the backpack to create upgraded versions of eternal magic shortbows and primal crossbows.
+
+* {{UL|type=patch|update=Shooting Star Refresh - This Week In RuneScape|date=16 December 2024}}
+** Upgraded eternal/primal fletched weapons can no longer be made or worked on with a portable fletcher, and require a fletching workbench as intended.
+
+* {{UL|type=update|update=110 Woodcutting and Fletching Launching Today! - This Week In RuneScape|date=9 December 2024}}
+** Added to game.
+}}
+
+{{Primal equipment}}
+{{Eternal magic equipment}}

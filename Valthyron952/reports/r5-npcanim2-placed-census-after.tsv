@@ -1,0 +1,1519 @@
+# stream npcanim2: every PLACED attackable creature, ranked by placement count, with the
+# attack sequence the engine would actually play today (effectiveAttack, -1 = stands rigid),
+# and both cache routes to a weapon family: parameter 2816 and the creature's worn models.
+# placed ids of every kind: 5527   placed attackable: 1513
+# of those the catalogue gives a profile: 965   animating today: 390 (4052 placements)   silent: 575 (4837 placements)
+placements	npcId	name	style	effectiveAttack	paramStruct	paramAttack	paramBlock	modelStructs	modelAttacks	modelCarriers	refusal
+240	47	Rat	MELEE	-1	-	-	-	-	-	-	
+126	62	Jungle spider	MELEE	-1	-	-	-	-	-	-	
+107	46	Duck	MELEE	-1	-	-	-	-	-	-	
+102	1994	Jackal	MELEE	-1	-	-	-	-	-	-	
+96	2693	Duck	MELEE	-1	-	-	-	-	-	-	
+94	95	Wolf	-	-1	-	-	-	-	-	-	missing authored combat row
+91	118	Dwarf	MELEE	99	-	-	-	-	-	-	
+88	61	Spider	-	-1	-	-	-	-	-	-	invalid authored combat stats
+86	63	Deadly red spider	MELEE	5327	-	-	-	-	-	-	
+76	107	Scorpion	MELEE	-1	-	-	-	-	-	-	
+75	4352	Jungle horror	MELEE	-1	-	-	-	-	-	-	
+74	49	Hellhound	MELEE	6562	-	-	-	-	-	-	
+70	132	Monkey	-	-1	-	-	-	-	-	-	missing authored combat row
+68	168	Gnome woman	MELEE	-1	-	-	-	-	-	-	
+67	1615	Abyssal demon	MELEE	24431	-	-	-	-	-	-	
+64	163	Gnome guard	-	-1	-	-	-	-	-	-	missing authored combat row
+59	59	Giant spider	MELEE	5327	-	-	-	-	-	-	
+59	78	Giant bat	MELEE	23639	-	-	-	-	-	-	
+57	178	Black Knight	MELEE	390	-	-	-	[14923]	[37385]	[Black longsword#1297@model73799]	
+55	67	Gnome	RANGED	-1	-	-	-	-	-	-	
+55	1227	Myre Blamish Snail	MELEE	-1	-	-	-	-	-	-	
+55	1993	Crocodile	-	-1	-	-	-	-	-	-	invalid authored combat stats
+54	5080	Carnivorous chinchompa	-	-1	-	-	-	-	-	-	missing authored combat row
+53	14698	Ganodermic runt	MELEE	15477	-	-	-	-	-	-	
+52	6213	Werewolf	MELEE	6536	-	-	-	-	-	-	
+52	28782	Abyssal savage	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+51	128	Snake	-	-1	-	-	-	-	-	-	missing authored combat row
+50	134	Poison spider	MELEE	5327	-	-	-	-	-	-	
+50	169	Gnome woman	MELEE	-1	-	-	-	-	-	-	
+49	17144	Rorarius	MAGIC	20261	-	-	-	-	-	-	
+48	23	Knight of Ardougne	MELEE	422	-	-	-	-	-	-	
+48	81	Cow	MELEE	-1	-	-	-	-	-	-	
+47	6255	Spiritual warrior	MELEE	12311	-	-	-	-	-	-	
+47	14696	Ganodermic beast	MELEE	15466	-	-	-	-	-	-	
+46	164	Gnome guard	-	-1	-	-	-	-	-	-	missing authored combat row
+46	26662	Rabbit	-	-1	-	-	-	-	-	-	missing authored combat row
+45	66	Gnome	-	-1	-	-	-	-	-	-	missing authored combat row
+45	708	Imp	-	-1	-	-	-	-	-	-	missing authored combat row
+45	5361	Waterfiend	RANGED	-1	-	-	-	-	-	-	
+44	117	Hill giant	MELEE	4652	-	-	-	-	-	-	
+44	1610	Gargoyle	MELEE	24657	-	-	-	-	-	-	
+44	5079	Chinchompa	-	-1	-	-	-	-	-	-	missing authored combat row
+43	41	Chicken	MELEE	5387	-	-	-	-	-	-	
+41	191	Wandering warrior	-	-1	-	-	-	[14931]	[37379]	[Bronze spear (p)#1251@model540]	unverified legacy NPC identity
+40	8324	Elite Black Knight	MELEE	37372	-	-	-	[14930]	[37372]	[Black 2h sword#1313@model74535]	
+40	22007	Acheron mammoth	MELEE	27818	32676	-	-	-	-	-	
+39	1591	Iron dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+39	4347	Giant mosquito	MELEE	-1	-	-	-	-	-	-	
+39	6257	Spiritual mage	MAGIC	811	-	-	-	-	-	-	
+39	17145	Gladius	MAGIC	20246	-	-	-	-	-	-	
+39	17147	Scutarius	MAGIC	20245	-	-	-	-	-	-	
+39	29357	Hellhound	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+38	48	Oomlie bird	MELEE	-1	-	-	-	-	-	-	
+38	1017	Chicken	MELEE	5387	-	-	-	-	-	-	
+38	1218	Ghoul	MELEE	-1	-	-	-	-	-	-	
+37	131	Penguin	-	-1	-	-	-	-	-	-	missing authored combat row
+37	1593	Wild dog	MELEE	6562	-	-	-	-	-	-	
+37	1995	Locust	MELEE	-1	-	-	-	-	-	-	
+36	8599	Jelly	MELEE	8569	-	-	-	-	-	-	
+36	19442	Azure skillchompa	-	-1	-	-	-	-	-	-	missing authored combat row
+36	19443	Crimson skillchompa	-	-1	-	-	-	-	-	-	missing authored combat row
+35	60	Giant spider	MELEE	5327	-	-	-	-	-	-	
+35	68	Gnome	RANGED	-1	-	-	-	-	-	-	
+35	15461	Young grotworm	MAGIC	-1	-	-	-	-	-	-	
+34	181	Chaos druid	MELEE	-1	-	-	-	-	-	-	
+34	1019	Fire elemental	MELEE	-1	-	-	-	-	-	-	
+34	1874	Desert snake	MELEE	-1	-	-	-	-	-	-	
+34	2265	Abyssal walker	MELEE	-1	-	-	-	-	-	-	
+34	2808	Small lizard	MELEE	-1	-	-	-	-	-	-	
+34	3419	Ogre	MELEE	-1	-	-	-	-	-	-	
+34	6779	Crocodile	-	-1	-	-	-	-	-	-	invalid authored combat stats
+33	133	Black unicorn	MELEE	6376	-	-	-	-	-	-	
+33	1592	Steel dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+33	14690	Fungal mage	MAGIC	15507	-	-	-	-	-	-	
+33	19441	Viridian skillchompa	-	-1	-	-	-	-	-	-	missing authored combat row
+32	1219	Leech	MELEE	-1	-	-	-	-	-	-	
+32	1997	Plague frog	MELEE	-1	-	-	-	-	-	-	
+32	6256	Spiritual ranger	RANGED	426	-	-	-	-	-	-	
+31	840	Ugthanki	MELEE	-1	-	-	-	-	-	-	
+31	1476	Bird	-	-1	-	-	-	-	-	-	missing authored combat row
+31	2263	Abyssal leech	MELEE	-1	-	-	-	-	-	-	
+31	14301	Glacor	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+31	14692	Fungal rodent	MELEE	15514	-	-	-	-	-	-	
+31	14700	Grifolaroo	MELEE	15491	-	-	-	-	-	-	
+31	19440	Cobalt skillchompa	-	-1	-	-	-	-	-	-	missing authored combat row
+30	90	Skeleton	MELEE	17929	-	-	-	-	-	-	
+30	1832	Cave bug	MELEE	-1	-	-	-	-	-	-	
+30	8598	Pyrefiend	MELEE	-1	-	-	-	-	-	-	
+30	15462	Grotworm	MAGIC	-1	-	-	-	-	-	-	
+30	22470	Seren archer	RANGED	37462	-	-	-	[14940]	[37462]	[Crystal bow#32228@model97324]	
+29	108	Poison Scorpion	MELEE	-1	-	-	-	-	-	-	
+29	412	Bat	MELEE	-1	-	-	-	-	-	-	
+29	2249	Gnome	-	-1	-	-	-	-	-	-	missing authored combat row
+29	2455	Dagannoth	-	-1	-	-	-	-	-	-	missing authored stat row
+29	6215	Bloodveld	MELEE	17434	-	-	-	-	-	-	
+29	7914	Corpse spider	MELEE	-1	-	-	-	-	-	-	
+28	84	Black demon	MAGIC	17459	-	-	-	-	-	-	
+28	127	Magic axe	MELEE	-1	-	-	-	-	-	-	
+28	19109	Celestial dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+28	20910	New Varrock guard	-	-1	14923	37385	18292	-	-	-	missing authored combat row
+27	92	Skeleton	MELEE	17931	14923	37385	18292	-	-	-	
+27	1587	Moss giant	MELEE	4667	-	-	-	-	-	-	
+27	1613	Nechryael	MELEE	23827	-	-	-	-	-	-	
+27	4355	Cave horror	-	-1	-	-	-	-	-	-	missing authored combat row
+27	6383	Giant wasp	MELEE	-1	-	-	-	-	-	-	
+27	13456	Ancient warrior	MELEE	7041	-	-	-	-	-	-	
+26	35	Soldier	-	-1	-	-	-	-	-	-	missing authored combat row
+26	55	Blue dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+26	105	Grizzly bear	MELEE	4925	-	-	-	-	-	-	
+26	1831	Cave slime	MELEE	-1	-	-	-	-	-	-	
+26	3153	Harpie Bug Swarm	MELEE	-1	-	-	-	-	-	-	
+26	6214	Vampyre	MELEE	6016	-	-	-	-	-	-	
+26	6276	Spiritual ranger	MELEE	17424	-	-	-	-	-	-	
+26	6278	Spiritual mage	MAGIC	17428	-	-	-	-	-	-	
+26	6379	Giant ant worker	MELEE	-1	-	-	-	-	-	-	
+26	13457	Ancient ranger	RANGED	426	-	-	-	-	-	-	
+26	21994	Ripper Demon	MELEE	27769	-	-	-	-	-	-	
+26	22472	Seren mage	MAGIC	-1	14937	18321	18294	[14937]	[18321]	[Crystal staff#32210@model98985]	
+26	24807	Crystal skillchompa	-	-1	-	-	-	-	-	-	missing authored combat row
+26	25286	Unspeakable horror	-	-1	-	-	-	-	-	-	missing authored combat row
+25	115	Ogre	MELEE	-1	-	-	-	-	-	-	
+25	179	Black Knight	MELEE	390	-	-	-	[14923]	[37385]	[Black longsword#1297@model73799]	
+25	839	Desert wolf	MELEE	-1	-	-	-	-	-	-	
+25	1229	Ochre Blamish Snail	-	-1	-	-	-	-	-	-	missing authored combat row
+25	1752	Mounted terrorbird gnome	MELEE	-1	-	-	-	-	-	-	
+25	2803	Lizard	-	-1	-	-	-	-	-	-	missing authored combat row
+25	28781	Abyssal beast	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+24	82	Lesser demon	MELEE	19616	-	-	-	-	-	-	
+24	1829	Big frog	MELEE	-1	-	-	-	-	-	-	
+24	5919	Guard	MELEE	37378	-	-	-	[14922]	[37378]	[Bronze sword#1277@model74312]	
+24	6254	Saradomin priest	MAGIC	-1	-	-	-	-	-	-	
+24	6268	Jogre	MELEE	17505	-	-	-	-	-	-	
+24	9066	Icefiend	-	-1	-	-	-	-	-	-	missing authored combat row
+24	15463	Mature grotworm	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+24	22471	Seren warrior	MELEE	37374	-	-	-	[14921]	[37374]	[Crystal dagger#32222@model98971, Off-hand crystal dagger#32225@model98972]	
+23	89	Unicorn	MELEE	6376	-	-	-	-	-	-	
+23	1223	Feral vampyre	-	-1	-	-	-	-	-	-	missing authored combat row
+23	6275	Hobgoblin	MELEE	17500	-	-	-	-	-	-	
+23	8832	Living rock protector	MELEE	12204	-	-	-	-	-	-	
+23	13100	Hobgoblin	-	-1	-	-	-	-	-	-	missing authored combat row
+23	14688	Grifolapine	MELEE	15487	-	-	-	-	-	-	
+23	21135	Adamant dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+22	86	Giant rat	MELEE	14859	-	-	-	-	-	-	
+22	186	Thug	-	-1	-	-	-	-	-	-	missing authored combat row
+22	1479	Snake	-	-1	-	-	-	-	-	-	missing authored combat row
+22	1612	Banshee	MELEE	9449	-	-	-	-	-	-	
+22	6218	Gorak	MELEE	17481	-	-	-	-	-	-	
+22	6221	Spiritual mage	MAGIC	811	-	-	-	-	-	-	
+22	10186	Earth warrior	MELEE	23833	-	-	-	-	-	-	
+22	28348	Glacyte	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+21	110	Fire giant	MELEE	4667	-	-	-	-	-	-	
+21	977	Blessed spider	-	-1	-	-	-	-	-	-	missing authored combat row
+21	2456	Dagannoth	RANGED	-1	-	-	-	-	-	-	
+21	3451	Ogre	MELEE	-1	-	-	-	-	-	-	
+21	6051	Desert wolf	MELEE	-1	-	-	-	-	-	-	
+21	6380	Giant ant soldier	MELEE	-1	-	-	-	-	-	-	
+21	31433	Profane Scabarite	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+21	32646	Juvenile boulder crab	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+20	20	Paladin	MELEE	-1	-	-	-	-	-	-	
+20	99	Guard dog	-	-1	-	-	-	-	-	-	missing authored combat row
+20	106	Black bear	MELEE	-1	-	-	-	-	-	-	
+20	143	Jungle Wolf	MELEE	-1	-	-	-	-	-	-	
+20	1192	Rabbit	MELEE	-1	-	-	-	-	-	-	
+20	3675	Vulture	MELEE	-1	-	-	-	-	-	-	
+20	4343	Snake	-	-1	-	-	-	-	-	-	missing authored combat row
+20	6219	Spiritual warrior	MELEE	14740	-	-	-	-	-	-	
+20	6277	Spiritual warrior	MELEE	17429	-	-	-	-	-	-	
+20	7786	Mighty banshee	MELEE	9449	-	-	-	-	-	-	
+20	13095	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+20	22001	Camel Warrior	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+20	22498	Ancient warrior	MELEE	37369	-	-	-	[14933]	[37369]	[Gorgonite maul#16965@model56294]	
+20	24171	Onyx dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+20	25124	Seeker	-	-1	-	-	-	-	-	-	missing authored combat row
+20	25125	Soulgazer	-	-1	-	-	-	-	-	-	missing authored combat row
+19	74	Zombie	MELEE	-1	-	-	-	-	-	-	
+19	83	Greater demon	MELEE	-1	-	-	-	-	-	-	
+19	1194	Rabbit	MELEE	-1	-	-	-	-	-	-	
+19	1458	Monkey Archer	RANGED	-1	-	-	-	-	-	-	
+19	1473	Spider	-	-1	-	-	-	-	-	-	invalid authored combat stats
+19	1624	Dust devil	MELEE	-1	-	-	-	-	-	-	
+19	6050	Desert wolf	MELEE	-1	-	-	-	-	-	-	
+19	7078	Ogress champion	MELEE	-1	-	-	-	-	-	-	
+19	8164	Armoured zombie	MELEE	26135	-	-	-	-	-	-	
+19	26836	Jungle dweller	-	-1	-	-	-	[14931]	[37379]	[Bronze spear (p)#1251@model540]	unverified legacy NPC identity
+18	39	Shipyard worker	MELEE	-1	-	-	-	-	-	-	
+18	93	Skeleton	MELEE	26048	-	-	-	-	-	-	
+18	103	Ghost	MELEE	-1	-	-	-	-	-	-	
+18	125	Ice warrior	MELEE	-1	-	-	-	-	-	-	
+18	1478	Jungle spider	MELEE	-1	-	-	-	-	-	-	
+18	1582	Fire giant	MELEE	4667	-	-	-	-	-	-	
+18	2264	Abyssal guardian	MELEE	-1	-	-	-	-	-	-	
+18	4344	Monkey	-	-1	-	-	-	-	-	-	missing authored combat row
+18	4345	Albino bat	MELEE	-1	-	-	-	-	-	-	
+18	5250	Scarab mage	MAGIC	-1	-	-	-	-	-	-	
+18	6212	Werewolf	MELEE	6536	-	-	-	-	-	-	
+18	6259	Knight of Saradomin	MELEE	-1	-	-	-	-	-	-	
+18	9382	Dungeon spider	MELEE	5319	-	-	-	-	-	-	
+18	10217	Icefiend	RANGED	-1	-	-	-	-	-	-	
+18	10235	Ice warrior	MELEE	18241	-	-	-	-	-	-	
+18	10465	Ice elemental	MELEE	11639	-	-	-	-	-	-	
+18	10827	Ghost	MAGIC	5532	-	-	-	-	-	-	
+18	13458	Blood reaver	MAGIC	7004	-	-	-	-	-	-	
+18	22481	Skeleton	MELEE	26048	-	-	-	-	-	-	
+18	22500	Ancient mage	MAGIC	-1	-	-	-	[14938, 19415]	[18269, 18344]	[Virtus book#25664@model74905, Virtus wand#25654@model75065]	
+18	24172	Hydrix dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+18	24830	Vinecrawler	RANGED	31097	-	-	-	-	-	-	
+18	29342	Abyssal demon	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+17	2251	Gnome	-	-1	-	-	-	-	-	-	missing authored combat row
+17	6112	Duckling	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+17	7081	Ogress	MELEE	-1	-	-	-	-	-	-	
+17	8312	Elite Dark Warrior	MELEE	-1	-	-	-	-	-	-	
+17	8320	Elite Dark Mage	MAGIC	-1	-	-	-	-	-	-	
+17	8833	Living rock striker	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+17	17146	Capsarius	MAGIC	20254	-	-	-	-	-	-	
+17	22496	Abyssal demon	MELEE	24431	-	-	-	-	-	-	
+16	53	Red dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+16	88	Dungeon rat	MELEE	14859	-	-	-	-	-	-	
+16	112	Moss giant	MELEE	4667	-	-	-	-	-	-	
+16	144	King Scorpion	MELEE	-1	-	-	-	-	-	-	
+16	159	Gnome child	-	-1	-	-	-	-	-	-	missing authored combat row
+16	256	Khazard Guard	MELEE	-1	-	-	-	-	-	-	
+16	1477	Scorpion	-	-1	-	-	-	-	-	-	missing authored combat row
+16	1931	Bandit	MELEE	422	-	-	-	-	-	-	
+16	2246	Khazard trooper	MELEE	37379	-	-	-	[14931]	[37379]	[Bronze spear (p)#1251@model540]	
+16	5252	Locust rider	-	-1	-	-	-	-	-	-	missing authored combat row
+16	6211	Imp	MELEE	169	-	-	-	-	-	-	
+16	13246	Hobgoblin	-	-1	-	-	-	-	-	-	missing authored combat row
+16	15309	Skeleton	MELEE	26048	-	-	-	-	-	-	
+16	24832	Moss golem	MELEE	31085	-	-	-	-	-	-	
+15	1	Man	MELEE	422	-	-	-	-	-	-	
+15	91	Skeleton	MELEE	17929	-	-	-	-	-	-	
+15	119	Chaos dwarf	MELEE	-1	-	-	-	-	-	-	
+15	124	Earth warrior	MELEE	-1	-	-	-	-	-	-	
+15	1265	Rock crab	MELEE	-1	-	-	-	-	-	-	
+15	2682	Rat	MELEE	-1	-	-	-	-	-	-	
+15	5527	Ice troll female	RANGED	-1	-	-	-	-	-	-	
+15	8316	Elite Dark Ranger	RANGED	-1	-	-	-	-	-	-	
+15	8658	Ogre	MELEE	-1	-	-	-	-	-	-	
+15	12353	Goblin	MELEE	6184	-	-	-	-	-	-	
+15	27733	Swamp frog	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+15	31856	Hedgehog	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+14	13	Wizard	MAGIC	-1	-	-	-	-	-	-	
+14	189	Monk of Zamorak	-	-1	-	-	-	-	-	-	invalid authored combat stats
+14	1106	Mountain troll	MELEE	-1	-	-	-	-	-	-	
+14	1230	Bruise Blamish Snail	MELEE	-1	-	-	-	-	-	-	
+14	1318	Warrior	-	-1	-	-	-	-	-	-	missing authored combat row
+14	1319	Fox	MELEE	-1	-	-	-	-	-	-	
+14	2250	Gnome	-	-1	-	-	-	-	-	-	missing authored combat row
+14	2310	Calf	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+14	2783	Dark beast	MELEE	2731	-	-	-	-	-	-	
+14	7079	Ogress warrior	MELEE	-1	-	-	-	-	-	-	
+14	7080	Ogress warrior	MELEE	-1	-	-	-	-	-	-	
+14	7082	Ogress	MELEE	-1	-	-	-	-	-	-	
+14	19875	Iorwerth scout	-	-1	14921	37374	18292	[14921]	[37374]	[Crystal dagger#32222@model98971, Off-hand crystal dagger#32225@model98972]	missing authored combat row
+14	20499	Giant spider	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+14	21632	Crystal Shapeshifter	MAGIC	27155	-	-	-	-	-	-	
+14	22473	Wolf	MELEE	23578	-	-	-	-	-	-	
+14	22499	Ancient ranger	RANGED	-1	-	-	-	-	-	-	
+14	22544	Ravenous ghoul	-	-1	-	-	-	-	-	-	missing authored combat row
+14	22566	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+14	26565	Devil's snare	MELEE	-1	-	-	-	-	-	-	
+14	28587	TzekHaar-Hur	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+13	58	Shadow spider	MELEE	-1	-	-	-	-	-	-	
+13	96	Adolescent White wolf	MELEE	-1	-	-	-	-	-	-	
+13	97	White wolf	MELEE	-1	-	-	-	-	-	-	
+13	190	Monk of Zamorak	-	-1	-	-	-	-	-	-	invalid authored combat stats
+13	941	Green dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+13	1002	Disciple of Iban	MELEE	-1	-	-	-	-	-	-	
+13	1107	Mountain troll	MELEE	-1	-	-	-	-	-	-	
+13	1109	Mountain troll	MELEE	-1	-	-	-	-	-	-	
+13	1193	Rabbit	MELEE	-1	-	-	-	-	-	-	
+13	1976	Shadow Hound	MELEE	-1	-	-	-	-	-	-	
+13	5525	Ice troll runt	MELEE	-1	-	-	-	-	-	-	
+13	5529	Yak	MELEE	-1	-	-	-	-	-	-	
+13	18622	Airut	RANGED	22153	-	-	-	-	-	-	
+13	20500	Giant rat	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+13	22497	Nechryael	MELEE	23827	-	-	-	-	-	-	
+13	22559	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+13	26841	Rabbit	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+13	29346	Dark beast	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+12	73	Zombie	MELEE	-1	-	-	-	-	-	-	
+12	87	Giant rat	MELEE	14859	-	-	-	-	-	-	
+12	113	Jogre	MELEE	-1	-	-	-	-	-	-	
+12	1110	Mountain troll	MELEE	-1	-	-	-	-	-	-	
+12	1111	Mountain troll	MELEE	-1	-	-	-	-	-	-	
+12	1330	Fenris wolf	MELEE	-1	-	-	-	-	-	-	
+12	1457	Monkey Archer	RANGED	-1	-	-	-	-	-	-	
+12	1955	Ice wolf	MELEE	-1	-	-	-	-	-	-	
+12	5332	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+12	5334	Skeleton	MELEE	-1	-	-	-	-	-	-	
+12	5338	Skeleton	-	-1	14925	37367	18292	-	-	-	missing authored combat row
+12	5526	Ice troll male	MELEE	-1	-	-	-	-	-	-	
+12	6115	Seagull	MELEE	-1	-	-	-	-	-	-	
+12	6258	Knight of Saradomin	MELEE	-1	-	-	-	-	-	-	
+12	6269	Cyclops	MELEE	17472	-	-	-	-	-	-	
+12	6270	Cyclops	MELEE	17472	-	-	-	-	-	-	
+12	6273	Ork	MELEE	17476	-	-	-	-	-	-	
+12	6274	Ork	MELEE	17476	-	-	-	-	-	-	
+12	7727	Monk	-	-1	-	-	-	-	-	-	missing authored combat row
+12	9172	Aquanite	MAGIC	-1	-	-	-	-	-	-	
+12	11736	Skeletal minion	MELEE	26048	-	-	-	-	-	-	
+12	13459	Ancient mage	MAGIC	1979	-	-	-	-	-	-	
+12	19814	Cadarn ranger	RANGED	37462	14940	37462	18295	[14940]	[37462]	[Crystal bow#32228@model97324]	
+12	19816	Cadarn ranger	RANGED	37462	14940	37462	18295	[14940]	[37462]	[Crystal bow#32228@model97324]	
+12	21630	Crystal Shapeshifter	MELEE	27154	-	-	-	-	-	-	
+12	21631	Crystal Shapeshifter	RANGED	27151	14940	37462	18295	-	-	-	
+12	22487	Hellhound	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+12	22488	Black Knight	MELEE	37367	14925	37367	18292	[14925]	[37367]	[Black mace#1426@model74825]	
+12	24170	Dragonstone dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+12	24595	Corrupted dust devil	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+12	24831	Bulbous crawler	MELEE	31110	-	-	-	-	-	-	
+11	8	Thief	MELEE	-1	-	-	-	-	-	-	
+11	138	Terrorbird	MELEE	-1	-	-	-	-	-	-	
+11	1228	Blood Blamish Snail	MELEE	-1	-	-	-	-	-	-	
+11	1231	Bark Blamish Snail	-	-1	-	-	-	-	-	-	missing authored combat row
+11	1952	Ice wolf	MELEE	-1	-	-	-	-	-	-	
+11	2850	Fever spider	MELEE	-1	-	-	-	-	-	-	
+11	3851	Skeleton Mage	MAGIC	-1	-	-	-	-	-	-	
+11	4291	Cyclops	MELEE	30269	-	-	-	-	-	-	
+11	4382	Ankou	MELEE	-1	-	-	-	-	-	-	
+11	4690	Hill giant	MELEE	4667	-	-	-	-	-	-	
+11	5251	Locust rider	-	-1	-	-	-	-	-	-	missing authored combat row
+11	5337	Skeleton	-	-1	14923	37385	18292	-	-	-	missing authored combat row
+11	6376	Jungle spider	MELEE	-1	-	-	-	-	-	-	
+11	6773	Scabaras ranger	RANGED	-1	-	-	-	-	-	-	
+11	7716	null	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+11	18621	Airut	MELEE	22169	-	-	-	-	-	-	
+11	21136	Rune dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+11	22478	Necromancer	-	-1	14937	18321	18294	[14937]	[18321]	[Shade mystic mud staff#21505@model79987]	missing authored stat row
+11	22486	Bloodveld	MELEE	17434	-	-	-	-	-	-	
+11	22489	Black Knight	MELEE	37379	14931	37379	18298	[14931]	[37379]	[Black spear#4580@model80153]	
+11	22558	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+11	23075	Arhat	-	-1	-	-	-	-	-	-	missing authored combat row
+11	24592	Corrupted scorpion	MELEE	23627	-	-	-	-	-	-	
+11	26149	Crassian scout	MELEE	23349	-	-	-	-	-	-	
+11	26563	Lampenflora	MAGIC	-1	-	-	-	-	-	-	
+10	32	Guard	MELEE	-1	-	-	-	-	-	-	
+10	51	Frost dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+10	52	Baby blue dragon	MELEE	-1	-	-	-	-	-	-	
+10	1020	Earth elemental	MELEE	-1	-	-	-	-	-	-	
+10	1154	Kalphite Soldier	MELEE	19439	-	-	-	-	-	-	
+10	1401	Chicken	MELEE	5387	-	-	-	-	-	-	
+10	1631	Rock slug	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+10	1633	Pyrefiend	MELEE	-1	-	-	-	-	-	-	
+10	1711	H.A.M. Guard	MELEE	-1	-	-	-	-	-	-	
+10	1903	null	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+10	1904	Menaphite Thug	MELEE	37367	-	-	-	[14925]	[37367]	[Oak-blackjack#4599@model6099]	
+10	1926	Bandit	MELEE	422	-	-	-	-	-	-	
+10	1951	Ice wolf	MELEE	-1	-	-	-	-	-	-	
+10	1954	Ice wolf	MELEE	-1	-	-	-	-	-	-	
+10	2033	Giant crypt rat	MELEE	14859	-	-	-	-	-	-	
+10	2034	Crypt spider	MELEE	6249	-	-	-	-	-	-	
+10	2248	Gnome troop	RANGED	-1	-	-	-	-	-	-	
+10	2314	Chicken	MELEE	5387	-	-	-	-	-	-	
+10	3406	Icefiend	MELEE	-1	-	-	-	-	-	-	
+10	3449	Jogre	MELEE	-1	-	-	-	-	-	-	
+10	3939	Sea Snake Young	MELEE	-1	-	-	-	-	-	-	
+10	4695	Lesser demon	MELEE	19616	-	-	-	-	-	-	
+10	4697	Lesser demon	MELEE	19616	-	-	-	-	-	-	
+10	4706	Moss giant	MELEE	4667	-	-	-	-	-	-	
+10	5311	Zombie	MELEE	-1	-	-	-	-	-	-	
+10	5333	Skeleton	MELEE	-1	-	-	-	-	-	-	
+10	5339	Skeleton	-	-1	14925	37367	18292	-	-	-	missing authored combat row
+10	5751	Molanisk	MELEE	-1	-	-	-	-	-	-	
+10	6210	Hellhound	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+10	6271	Ork	MELEE	17476	-	-	-	-	-	-	
+10	6382	Pernicious parrot	MELEE	-1	-	-	-	-	-	-	
+10	6774	Scabaras lancer	MELEE	-1	-	-	-	-	-	-	
+10	11234	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+10	18373	Chaos Giant	-	-1	-	-	-	-	-	-	missing authored combat row
+10	19818	Cadarn magus	MAGIC	18321	14937	18321	18294	[14937]	[18321]	[Crystal staff#32210@model98985]	
+10	19879	Iorwerth guard	-	-1	14932	37373	18294	[14932]	[37373]	[Crystal halberd#32219@model97326]	missing authored combat row
+10	22479	Wight ranger	RANGED	-1	-	-	-	-	-	-	
+10	22480	Wight	MELEE	-1	-	-	-	-	-	-	
+10	23800	White Knight	-	-1	14930	37372	18293	-	-	-	missing authored combat row
+10	24598	Corrupted worker	MELEE	22037	-	-	-	-	-	-	
+10	26559	Feral Dinosaur	MELEE	-1	-	-	-	-	-	-	
+10	26842	Rabbit	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+10	28349	Glacyte	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+10	32798	Sanguine crawler	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+9	3	Man	MELEE	422	-	-	-	-	-	-	
+9	9	Guard	MELEE	37385	14923	37385	18292	-	-	-	
+9	15	Warrior woman	-	-1	-	-	-	-	-	-	missing authored combat row
+9	18	Al Kharid warrior	MELEE	-1	-	-	-	-	-	-	
+9	38	Shipyard worker	MELEE	-1	-	-	-	-	-	-	
+9	109	Pit Scorpion	MELEE	-1	-	-	-	-	-	-	
+9	354	Woman	-	-1	-	-	-	-	-	-	missing authored combat row
+9	491	Ghost	MELEE	-1	-	-	-	-	-	-	
+9	709	Imp	-	-1	-	-	-	-	-	-	missing authored combat row
+9	1108	Mountain troll	MELEE	-1	-	-	-	-	-	-	
+9	1112	Mountain troll	MELEE	-1	-	-	-	-	-	-	
+9	1153	Kalphite Worker	MELEE	19487	-	-	-	-	-	-	
+9	1258	Afflicted	-	-1	-	-	-	-	-	-	missing authored combat row
+9	1329	Foal	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+9	1459	Monkey Guard	MELEE	-1	-	-	-	-	-	-	
+9	1475	Bird	-	-1	-	-	-	-	-	-	missing authored combat row
+9	1590	Bronze dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+9	1880	Bandit	-	-1	-	-	-	-	-	-	missing authored combat row
+9	2031	Bloodworm	MELEE	2070	-	-	-	-	-	-	
+9	2247	Gnome troop	RANGED	-1	-	-	-	-	-	-	
+9	4527	Suqah	-	-1	-	-	-	-	-	-	missing authored combat row
+9	4699	Greater demon	MELEE	-1	-	-	-	-	-	-	
+9	4931	Goat	MELEE	-1	-	-	-	-	-	-	
+9	6377	Jungle spider	MELEE	-1	-	-	-	-	-	-	
+9	6378	Tenacious toucan	MELEE	-1	-	-	-	-	-	-	
+9	7994	Ghostly warrior	MELEE	-1	-	-	-	-	-	-	
+9	11232	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+9	11236	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+9	11240	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+9	12355	Goblin	MELEE	6184	-	-	-	-	-	-	
+9	22531	Ghoul	-	-1	-	-	-	-	-	-	missing authored combat row
+9	23696	Nightmare	-	-1	-	-	-	-	-	-	missing authored combat row
+9	24593	Corrupted scarab	MELEE	30698	-	-	-	-	-	-	
+9	24600	Feline akh	MELEE	27636	-	-	-	-	-	-	
+9	24603	Gorilla akh	MELEE	27686	-	-	-	-	-	-	
+9	26561	Venomous dinosaur	MELEE	-1	-	-	-	-	-	-	
+9	28172	Nodon guard	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+9	30877	Ram	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+8	79	Death wing	MELEE	4915	-	-	-	-	-	-	
+8	180	Highwayman	MELEE	-1	-	-	-	-	-	-	
+8	195	Bandit Brawler	-	-1	14933	37369	18294	[14933]	[37369]	[Granite maul#4153@model5410]	missing authored combat row
+8	1198	Dire Wolf	-	-1	-	-	-	-	-	-	missing authored combat row
+8	1220	Feral vampyre	-	-1	-	-	-	-	-	-	missing authored combat row
+8	1233	Blood Blamish Snail	MELEE	-1	-	-	-	-	-	-	
+8	1262	Afflicted	-	-1	-	-	-	-	-	-	missing authored combat row
+8	1589	Baby red dragon	MELEE	-1	-	-	-	-	-	-	
+8	1619	Bloodveld	MELEE	9130	-	-	-	-	-	-	
+8	1634	Pyrefiend	MELEE	-1	-	-	-	-	-	-	
+8	1698	Tortured soul	MELEE	-1	-	-	-	-	-	-	
+8	1710	H.A.M. Guard	MELEE	-1	-	-	-	-	-	-	
+8	1956	Ice wolf	MELEE	-1	-	-	-	-	-	-	
+8	2313	Chicken	MELEE	5387	-	-	-	-	-	-	
+8	2801	Ogre	MELEE	-1	-	-	-	-	-	-	
+8	3424	Crab	MELEE	-1	-	-	-	-	-	-	
+8	3450	Jogre	MELEE	-1	-	-	-	-	-	-	
+8	4400	Giant spider	MELEE	5327	-	-	-	-	-	-	
+8	4689	Hill giant	MELEE	4667	-	-	-	-	-	-	
+8	4694	Lesser demon	MELEE	19616	-	-	-	-	-	-	
+8	4926	Giant rat	MELEE	5327	-	-	-	-	-	-	
+8	5340	Skeleton	-	-1	14923	37385	18292	-	-	-	missing authored combat row
+8	5362	Brutal green dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+8	5627	Sorebones	-	-1	-	-	-	-	-	-	missing authored combat row
+8	6113	Duck	MELEE	747	-	-	-	-	-	-	
+8	6216	Pyrefiend	MELEE	-1	-	-	-	-	-	-	
+8	6235	Aviansie	RANGED	17446	-	-	-	-	-	-	
+8	6243	Aviansie	RANGED	17446	-	-	-	-	-	-	
+8	6272	Ork	MELEE	17476	-	-	-	-	-	-	
+8	6282	Goblin	MELEE	6184	-	-	-	-	-	-	
+8	7105	Chaos druid	MELEE	-1	-	-	-	-	-	-	
+8	19820	Cadarn magus	MAGIC	18321	14937	18321	18294	[14937]	[18321]	[Crystal staff#32210@model98985]	
+8	20265	Truthful shadow	-	-1	-	-	-	-	-	-	missing authored combat row
+8	20266	Blissful shadow	-	-1	-	-	-	-	-	-	missing authored combat row
+8	20267	Manifest shadow	-	-1	-	-	-	-	-	-	missing authored combat row
+8	20501	Giant rat	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+8	20911	New Varrock guard captain	-	-1	14923	37385	18292	-	-	-	missing authored combat row
+8	20928	Zombie cow	-	-1	-	-	-	-	-	-	missing authored combat row
+8	22490	Chaos dwarf	MELEE	21341	-	-	-	-	-	-	
+8	22567	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+8	24599	Salawa akh	MELEE	-1	-	-	-	-	-	-	
+8	24602	Crocodile akh	MELEE	30639	-	-	-	-	-	-	
+8	26144	Crassian warrior	RANGED	23333	-	-	-	-	-	-	
+8	26566	Luminous snaggler	MAGIC	-1	-	-	-	-	-	-	
+8	26567	Liverworts	RANGED	-1	-	-	-	-	-	-	
+8	28173	Nodon hunter	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+8	28174	Nodon artificer	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+8	28178	Siege engine	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+8	30019	Risen ghost	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+8	30870	Chick	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+7	75	Zombie	MELEE	-1	-	-	-	-	-	-	
+7	158	Shadow warrior	MELEE	-1	-	-	-	-	-	-	
+7	196	Guard Bandit	-	-1	-	-	-	-	-	-	missing authored combat row
+7	281	Monk	-	-1	-	-	-	-	-	-	missing authored combat row
+7	353	Woman	-	-1	-	-	-	-	-	-	missing authored combat row
+7	479	Gnome troop	RANGED	-1	-	-	-	-	-	-	
+7	799	Pirate Guard	MELEE	-1	-	-	-	-	-	-	
+7	912	Battle mage	MAGIC	18321	-	-	-	[14937]	[18321]	[Infernal staff#28738@model87746]	
+7	1021	Air elemental	MELEE	-1	-	-	-	-	-	-	
+7	1022	Water elemental	MELEE	-1	-	-	-	-	-	-	
+7	1257	Afflicted	-	-1	-	-	-	-	-	-	missing authored combat row
+7	1339	Dagannoth	RANGED	-1	-	-	-	-	-	-	
+7	1620	Cockatrice	MELEE	7762	-	-	-	-	-	-	
+7	1632	Rock slug	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+7	1636	Pyrefiend	MELEE	-1	-	-	-	-	-	-	
+7	2315	Chicken	MELEE	5387	-	-	-	-	-	-	
+7	2807	Small lizard	MELEE	-1	-	-	-	-	-	-	
+7	3531	Vampyre Juvenile	MELEE	-1	-	-	-	-	-	-	
+7	3586	Hellhound	MELEE	6562	-	-	-	-	-	-	
+7	3940	Sea Snake Hatchling	MELEE	-1	-	-	-	-	-	-	
+7	4381	Ankou	MELEE	-1	-	-	-	-	-	-	
+7	4691	Hill giant	MELEE	4667	-	-	-	-	-	-	
+7	4696	Lesser demon	MELEE	19616	-	-	-	-	-	-	
+7	5391	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+7	5475	Ice troll female	RANGED	-1	-	-	-	-	-	-	
+7	5528	Ice troll grunt	-	-1	-	-	-	-	-	-	missing authored combat row
+7	5994	Mouse	-	-1	-	-	-	-	-	-	missing authored combat row
+7	6047	Wolf	-	-1	-	-	-	-	-	-	missing authored combat row
+7	7528	Khazard Guard	MELEE	-1	-	-	-	-	-	-	
+7	7622	Vampyre Juvinate	-	-1	-	-	-	-	-	-	missing authored combat row
+7	7823	Wall beast	-	-1	-	-	-	-	-	-	missing authored combat row
+7	8777	Chaos dwarf hand cannoneer	RANGED	12141	-	-	-	-	-	-	
+7	8781	Black Guard crossbowdwarf	RANGED	12173	-	-	-	-	-	-	
+7	11238	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+7	12357	Goblin	MELEE	6184	-	-	-	-	-	-	
+7	13820	Mutated jadinko baby	MELEE	3009	-	-	-	-	-	-	
+7	16883	Jungle spider	-	-1	-	-	-	-	-	-	missing authored combat row
+7	20290	Edimmu	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+7	20916	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+7	21982	White Knight	-	-1	14930	37372	18293	-	-	-	missing authored combat row
+7	24594	Corrupted lizard	RANGED	30708	-	-	-	-	-	-	
+7	24601	Scarab akh	MELEE	30698	-	-	-	-	-	-	
+7	26154	Crassian scuttler	-	-1	-	-	-	-	-	-	unverified attack animation binding
+7	32765	Volatile chinchompa	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+6	27	Archer	-	-1	-	-	-	-	-	-	missing authored combat row
+6	126	Otherworldly being	MELEE	-1	-	-	-	-	-	-	
+6	352	Woman	-	-1	-	-	-	-	-	-	missing authored combat row
+6	369	null	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+6	447	Jail guard	MELEE	-1	-	-	-	-	-	-	
+6	480	Gnome troop	RANGED	-1	-	-	-	-	-	-	
+6	1105	Thrower Troll	RANGED	-1	-	-	-	-	-	-	
+6	1155	Kalphite Guardian	MELEE	19473	-	-	-	-	-	-	
+6	1183	Elf warrior	MELEE	18224	-	-	-	[14940]	[37462]	[Crystal bow#32228@model97324]	
+6	1184	Elf warrior	MELEE	18222	-	-	-	[14932]	[37373]	[Crystal halberd#32219@model97326]	
+6	1239	Bedabin nomad fighter	-	-1	-	-	-	[14924]	[37385]	[Iron scimitar#1323@model74967]	missing authored combat row
+6	1320	Bunny	-	-1	-	-	-	-	-	-	invalid cache combat parameter
+6	1326	Bear cub	MELEE	-1	-	-	-	-	-	-	
+6	1327	Bear cub	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+6	1456	Monkey Archer	RANGED	-1	-	-	-	-	-	-	
+6	1588	Moss giant	MELEE	4667	-	-	-	-	-	-	
+6	1604	Aberrant spectre	MAGIC	9466	-	-	-	-	-	-	
+6	1618	Bloodveld	MELEE	9130	-	-	-	-	-	-	
+6	1637	Jelly	MELEE	8569	-	-	-	-	-	-	
+6	1639	Jelly	MELEE	8569	-	-	-	-	-	-	
+6	1648	Crawling hand	MELEE	9125	-	-	-	-	-	-	
+6	1692	Undead chicken	MELEE	-1	-	-	-	-	-	-	
+6	1828	Giant frog	MELEE	-1	-	-	-	-	-	-	
+6	1953	Ice wolf	MELEE	-1	-	-	-	-	-	-	
+6	2035	Giant crypt spider	MELEE	5327	-	-	-	-	-	-	
+6	2547	Chaos druid	MELEE	-1	-	-	-	-	-	-	
+6	2609	TzHaar-Xil	MELEE	-1	-	-	-	-	-	-	
+6	2611	TzHaar-Ket	MELEE	-1	-	-	-	-	-	-	
+6	2614	TzHaar-Ket	MELEE	-1	-	-	-	-	-	-	
+6	2615	TzHaar-Ket	MELEE	-1	-	-	-	-	-	-	
+6	2685	Hobgoblin	-	-1	-	-	-	-	-	-	missing authored combat row
+6	3264	Goblin	MELEE	6184	-	-	-	-	-	-	
+6	3422	Mudskipper	MELEE	-1	-	-	-	-	-	-	
+6	4481	Goblin	MELEE	6184	-	-	-	-	-	-	
+6	4483	Goblin	MELEE	6184	-	-	-	-	-	-	
+6	4492	Goblin	MELEE	6184	-	-	-	-	-	-	
+6	4681	Blue dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+6	4693	Hill giant	MELEE	4667	-	-	-	-	-	-	
+6	4698	Greater demon	MELEE	-1	-	-	-	-	-	-	
+6	4700	Greater demon	MELEE	-1	-	-	-	-	-	-	
+6	4927	Giant rat	MELEE	5327	-	-	-	-	-	-	
+6	5313	Zombie	MELEE	-1	-	-	-	-	-	-	
+6	5345	Ghost	MELEE	-1	-	-	-	-	-	-	
+6	5521	Ice troll runt	MELEE	-1	-	-	-	-	-	-	
+6	5628	Sorebones	-	-1	-	-	-	-	-	-	missing authored combat row
+6	5750	Cave bug	MELEE	-1	-	-	-	-	-	-	
+6	5920	Guard	MELEE	37378	-	-	-	[14922]	[37378]	[Bronze sword#1277@model74312]	
+6	5995	Mouse	-	-1	-	-	-	-	-	-	missing authored combat row
+6	6114	Drake	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+6	6116	Seagull	MELEE	-1	-	-	-	-	-	-	
+6	6220	Spiritual ranger	RANGED	426	-	-	-	-	-	-	
+6	6229	Spiritual warrior	MELEE	17444	-	-	-	-	-	-	
+6	6231	Spiritual mage	MAGIC	17445	-	-	-	-	-	-	
+6	6239	Aviansie	RANGED	17446	-	-	-	-	-	-	
+6	6240	Aviansie	RANGED	17446	-	-	-	-	-	-	
+6	6246	Aviansie	RANGED	17446	-	-	-	-	-	-	
+6	6279	Goblin	MELEE	6184	-	-	-	-	-	-	
+6	6280	Goblin	MELEE	6184	-	-	-	-	-	-	
+6	6281	Goblin	MELEE	6184	-	-	-	-	-	-	
+6	6283	Goblin	MELEE	6184	-	-	-	-	-	-	
+6	6346	Pirate	MELEE	-1	-	-	-	-	-	-	
+6	6348	Pirate	MELEE	-1	-	-	-	-	-	-	
+6	6761	Dried zombie	MELEE	-1	-	-	-	-	-	-	
+6	6762	Dried zombie	MELEE	-1	-	-	-	-	-	-	
+6	6763	Dried zombie	MELEE	-1	-	-	-	-	-	-	
+6	6764	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+6	6772	Scarab larva	-	-1	-	-	-	-	-	-	missing authored combat row
+6	7640	Skeletal hand	MELEE	-1	-	-	-	-	-	-	
+6	7641	Zombie hand	MELEE	-1	-	-	-	-	-	-	
+6	7691	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+6	8772	Black Guard	MELEE	99	-	-	-	-	-	-	
+6	8829	Giant rat	MELEE	5327	-	-	-	-	-	-	
+6	14084	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+6	14094	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+6	16208	Spellwisp	-	-1	-	-	-	-	-	-	missing authored combat row
+6	19877	Iorwerth guard	-	-1	14932	37373	18294	[14932]	[37373]	[Crystal halberd#32219@model97326]	missing authored combat row
+6	22491	Chaos dwarf	MELEE	21341	-	-	-	-	-	-	
+6	23805	White Knight	-	-1	14930	37372	18293	-	-	-	missing authored combat row
+6	26562	Ripper dinosaur	MELEE	-1	-	-	-	-	-	-	
+6	26864	Rabbit	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+6	28588	TzekHaar-Xil	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+6	28590	TzekHaar-Mej	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+6	28783	Abyssal lord	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+6	30023	Armoured phantom	-	-1	14932	37373	18294	[14932]	[37373]	[Misthalin halberd#51376@model121556]	unverified legacy NPC identity
+6	32653	Wolf	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+5	7	Farmer	MELEE	-1	-	-	-	-	-	-	
+5	139	Terrorbird	MELEE	-1	-	-	-	-	-	-	
+5	361	Woman	-	-1	-	-	-	-	-	-	missing authored combat row
+5	363	Woman	-	-1	-	-	-	-	-	-	missing authored combat row
+5	446	Giant rat	MELEE	5327	-	-	-	-	-	-	
+5	493	Grave scorpion	MELEE	-1	-	-	-	-	-	-	
+5	852	Ogre chieftain	MELEE	-1	-	-	-	-	-	-	
+5	877	Tower guard	-	-1	-	-	-	-	-	-	missing authored combat row
+5	913	Battle mage	MAGIC	18321	-	-	-	[14937]	[18321]	[Icyenic staff#28737@model87743]	
+5	914	Battle mage	MAGIC	-1	-	-	-	-	-	-	
+5	1261	Afflicted	-	-1	-	-	-	-	-	-	missing authored combat row
+5	1317	Market Guard	-	-1	-	-	-	[14923]	[37385]	[Fremennik blade#3757@model4236]	missing authored combat row
+5	1321	Bunny	MELEE	-1	-	-	-	-	-	-	
+5	1328	Foal	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+5	1402	Chicken	MELEE	5387	-	-	-	-	-	-	
+5	1606	Aberrant spectre	MAGIC	9466	-	-	-	-	-	-	
+5	1635	Pyrefiend	MELEE	-1	-	-	-	-	-	-	
+5	1638	Jelly	MELEE	8569	-	-	-	-	-	-	
+5	1712	H.A.M. Guard	MELEE	-1	-	-	-	-	-	-	
+5	2032	Crypt rat	MELEE	240	-	-	-	-	-	-	
+5	2602	TzHaar-Hur	MELEE	-1	-	-	-	-	-	-	
+5	2607	TzHaar-Xil	MELEE	-1	-	-	-	-	-	-	
+5	2805	Desert lizard	MELEE	-1	-	-	-	-	-	-	
+5	3783	Frog	MELEE	-1	-	-	-	-	-	-	
+5	3819	Tortoise	-	-1	-	-	-	-	-	-	missing authored combat row
+5	4292	Cyclops	MELEE	30269	-	-	-	-	-	-	
+5	4686	Ice giant	MELEE	-1	-	-	-	-	-	-	
+5	4692	Hill giant	MELEE	4667	-	-	-	-	-	-	
+5	4701	Greater demon	MELEE	-1	-	-	-	-	-	-	
+5	4930	Goat	MELEE	-1	-	-	-	-	-	-	
+5	4933	Goat	MELEE	-1	-	-	-	-	-	-	
+5	5312	Zombie	MELEE	-1	-	-	-	-	-	-	
+5	5363	Mithril dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+5	5474	Ice troll male	MELEE	-1	-	-	-	-	-	-	
+5	5926	Thief	MELEE	-1	-	-	-	-	-	-	
+5	6078	Cyclops	MELEE	30270	-	-	-	-	-	-	
+5	6781	Scabaras mage	MAGIC	-1	-	-	-	-	-	-	
+5	7860	Gull	-	-1	-	-	-	-	-	-	missing authored combat row
+5	8339	Shady stranger	-	-1	-	-	-	-	-	-	missing authored combat row
+5	8349	Tormented demon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+5	8637	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+5	8783	Black Guard berserker	MELEE	99	-	-	-	-	-	-	
+5	13821	Mutated jadinko guard	MELEE	3214	-	-	-	-	-	-	
+5	13822	Mutated jadinko male	MELEE	3214	-	-	-	-	-	-	
+5	14973	Kal'gerion demon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+5	18014	Black Knight	-	-1	-	-	-	[14923]	[37385]	[Black longsword#1297@model73799]	missing authored combat row
+5	21812	Wyvern	-	-1	-	-	-	-	-	-	missing authored combat row
+5	22557	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+5	22568	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+5	24604	Imperial warrior akh	MELEE	-1	14922	37378	18292	-	-	-	
+5	26560	Brutish dinosaur	MELEE	-1	-	-	-	-	-	-	
+5	28591	TzekHaar-Kih	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+5	29360	Greater demon ash lord	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+5	30017	Fetid zombie	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+4	4	Woman	MELEE	422	-	-	-	-	-	-	
+4	5	Woman	MELEE	422	-	-	-	-	-	-	
+4	21	Hero	MELEE	-1	-	-	-	-	-	-	
+4	34	Watchman	-	-1	-	-	-	-	-	-	missing authored combat row
+4	111	Ice giant	MELEE	4672	-	-	-	-	-	-	
+4	175	Mugger	MELEE	-1	-	-	-	-	-	-	
+4	206	Guard	-	-1	-	-	-	-	-	-	missing authored combat row
+4	237	Renegade Knight	MELEE	-1	-	-	-	-	-	-	
+4	351	Man	-	-1	-	-	-	-	-	-	missing authored combat row
+4	360	Woman	-	-1	-	-	-	-	-	-	missing authored combat row
+4	362	Woman	-	-1	-	-	-	-	-	-	missing authored combat row
+4	504	Undead one	MELEE	-1	-	-	-	-	-	-	
+4	505	Undead one	MELEE	-1	-	-	-	-	-	-	
+4	1095	Rock	-	-1	-	-	-	-	-	-	missing authored combat row
+4	1138	Mountain troll	MELEE	-1	-	-	-	-	-	-	
+4	1157	Kalphite Guardian	MELEE	19473	-	-	-	-	-	-	
+4	1195	Grizzly bear	MELEE	-1	-	-	-	-	-	-	
+4	1196	Grizzly bear cub	MELEE	-1	-	-	-	-	-	-	
+4	1204	Tyras guard	MELEE	-1	-	-	-	-	-	-	
+4	1338	Dagannoth	RANGED	-1	-	-	-	-	-	-	
+4	1404	Rabbit	MELEE	-1	-	-	-	-	-	-	
+4	1601	Cave crawler	MELEE	-1	-	-	-	-	-	-	
+4	1602	Cave crawler	MELEE	-1	-	-	-	-	-	-	
+4	1603	Cave crawler	MELEE	-1	-	-	-	-	-	-	
+4	1605	Aberrant spectre	MAGIC	9466	-	-	-	-	-	-	
+4	1607	Aberrant spectre	MAGIC	9466	-	-	-	-	-	-	
+4	1608	Kurask	MELEE	24441	-	-	-	-	-	-	
+4	1616	Basilisk	MELEE	-1	-	-	-	-	-	-	
+4	1617	Basilisk	MELEE	-1	-	-	-	-	-	-	
+4	1643	Infernal Mage	MAGIC	-1	-	-	-	-	-	-	
+4	1644	Infernal Mage	MAGIC	23995	-	-	-	-	-	-	
+4	1645	Infernal Mage	MAGIC	23995	-	-	-	-	-	-	
+4	1646	Infernal Mage	MAGIC	23995	-	-	-	-	-	-	
+4	1691	Undead cow	MELEE	-1	-	-	-	-	-	-	
+4	1751	Terrorbird	MELEE	-1	-	-	-	-	-	-	
+4	2036	Skeleton	MELEE	26048	-	-	-	-	-	-	
+4	2037	Skeleton	MELEE	26048	-	-	-	-	-	-	
+4	2050	Skogre	MELEE	-1	-	-	-	-	-	-	
+4	2236	Market Guard	MELEE	-1	-	-	-	-	-	-	
+4	2595	TzHaar-Mej	MELEE	-1	-	-	-	-	-	-	
+4	2601	TzHaar-Hur	MELEE	-1	-	-	-	-	-	-	
+4	2605	TzHaar-Xil	MELEE	-1	-	-	-	-	-	-	
+4	2606	TzHaar-Xil	MELEE	-1	-	-	-	-	-	-	
+4	2687	Hobgoblin	-	-1	-	-	-	-	-	-	missing authored combat row
+4	3232	Guard	MELEE	37462	14939	37462	18295	-	-	-	
+4	3233	Guard	MELEE	37462	14939	37462	18295	-	-	-	
+4	3376	Baby black dragon	MELEE	-1	-	-	-	-	-	-	
+4	3525	Vampyre Juvinate	MELEE	-1	-	-	-	-	-	-	
+4	3533	Vampyre Juvenile	MELEE	-1	-	-	-	-	-	-	
+4	4479	Goblin	MELEE	6184	-	-	-	-	-	-	
+4	4488	Goblin	MELEE	6184	-	-	-	-	-	-	
+4	4489	Goblin	MELEE	6184	-	-	-	-	-	-	
+4	4491	Goblin	MELEE	6184	-	-	-	-	-	-	
+4	4530	Suqah	-	-1	-	-	-	-	-	-	missing authored combat row
+4	4677	Green dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+4	4678	Green dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+4	4680	Green dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+4	4688	Moss giant	MELEE	4667	-	-	-	-	-	-	
+4	4702	Black demon	MAGIC	17459	-	-	-	-	-	-	
+4	4703	Black demon	MAGIC	17459	-	-	-	-	-	-	
+4	4775	Vampyre Juvenile	MELEE	-1	-	-	-	-	-	-	
+4	4934	Goat	MELEE	-1	-	-	-	-	-	-	
+4	4935	Billy Goat	MELEE	-1	-	-	-	-	-	-	
+4	5310	Zombie	MELEE	-1	-	-	-	-	-	-	
+4	5335	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+4	5336	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+4	5342	Ghost	MELEE	-1	-	-	-	-	-	-	
+4	5343	Ghost	MELEE	-1	-	-	-	-	-	-	
+4	5355	Undead one	MELEE	-1	-	-	-	-	-	-	
+4	5368	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+4	5387	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+4	5404	Zombie	MELEE	-1	-	-	-	-	-	-	
+4	6046	Big Wolf	MELEE	-1	-	-	-	-	-	-	
+4	6052	Ice wolf	MELEE	-1	-	-	-	-	-	-	
+4	6079	Cyclops	MELEE	30270	-	-	-	-	-	-	
+4	6174	Brigand	-	-1	-	-	-	[14925]	[37367]	[Oak-blackjack#4599@model6099]	unverified legacy NPC identity
+4	6230	Spiritual ranger	RANGED	17446	-	-	-	-	-	-	
+4	6232	Aviansie	RANGED	17446	-	-	-	-	-	-	
+4	6233	Aviansie	RANGED	17446	-	-	-	-	-	-	
+4	6234	Aviansie	RANGED	17446	-	-	-	-	-	-	
+4	6236	Aviansie	RANGED	17446	-	-	-	-	-	-	
+4	6237	Aviansie	RANGED	17446	-	-	-	-	-	-	
+4	6238	Aviansie	RANGED	17446	-	-	-	-	-	-	
+4	6241	Aviansie	RANGED	17446	-	-	-	-	-	-	
+4	6244	Aviansie	RANGED	17446	-	-	-	-	-	-	
+4	6245	Aviansie	RANGED	17446	-	-	-	-	-	-	
+4	6347	Pirate	MELEE	-1	-	-	-	-	-	-	
+4	6349	Pirate	MELEE	-1	-	-	-	-	-	-	
+4	6350	Pirate	MELEE	-1	-	-	-	-	-	-	
+4	6768	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+4	6776	Scabaras locust	RANGED	-1	-	-	-	-	-	-	
+4	7138	Dagon'hai Monk	MELEE	-1	-	-	-	-	-	-	
+4	7158	Cockroach drone	MELEE	-1	-	-	-	-	-	-	
+4	7642	Mutated bloodveld	MELEE	9130	-	-	-	-	-	-	
+4	7643	Mutated bloodveld	MELEE	9130	-	-	-	-	-	-	
+4	7692	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+4	7701	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+4	7702	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+4	12352	Giant spider	MELEE	5327	-	-	-	-	-	-	
+4	14088	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+4	14096	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+4	14974	Kal'gerion demon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+4	14975	Kal'gerion demon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+4	14976	Kal'gerion demon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+4	14977	Kal'gerion demon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+4	14998	Cow	-	-1	-	-	-	-	-	-	missing authored combat row
+4	16905	Automaton Generator	MAGIC	19819	-	-	-	-	-	-	
+4	16907	Automaton Guardian	MELEE	19808	-	-	-	-	-	-	
+4	18015	Black Knight	-	-1	-	-	-	[14923]	[37385]	[Black longsword#1297@model73799]	missing authored combat row
+4	22560	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+4	22565	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+4	23158	Bandit Brawler	-	-1	14937	18321	18294	[14937]	[18321]	[Staff of light#15486@model79923]	missing authored combat row
+4	23802	White Knight	-	-1	14930	37372	18293	-	-	-	missing authored combat row
+4	24606	Imperial ranger akh	RANGED	-1	14940	37462	18295	-	-	-	
+4	26175	Cloaked zealot	MELEE	-1	14938	18269	18292	[14938, 19415]	[18269, 18344]	[Seasinger kiba#33886@model101770, Seasinger makigai#33889@model101764]	
+4	29363	Greater demon berserker	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+3	2	Man	MELEE	422	-	-	-	-	-	-	
+3	25	Woman	MELEE	422	-	-	-	-	-	-	
+3	54	Black dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+3	160	Gnome child	-	-1	-	-	-	-	-	-	missing authored combat row
+3	161	Gnome child	-	-1	-	-	-	-	-	-	missing authored combat row
+3	255	Khazard Guard	MELEE	-1	-	-	-	-	-	-	
+3	298	Guard	MELEE	-1	-	-	-	-	-	-	
+3	453	Suit of armour	-	-1	-	-	-	-	-	-	missing authored combat row
+3	856	Gorad	MELEE	-1	-	-	-	-	-	-	
+3	862	City guard	-	-1	-	-	-	-	-	-	missing authored combat row
+3	978	Blessed giant rat	-	-1	-	-	-	-	-	-	missing authored combat row
+3	1096	Stick	MELEE	-1	-	-	-	-	-	-	
+3	1097	Pee Hat	MELEE	-1	-	-	-	-	-	-	
+3	1098	Kraka	MELEE	-1	-	-	-	-	-	-	
+3	1101	Thrower Troll	RANGED	-1	-	-	-	-	-	-	
+3	1102	Thrower Troll	RANGED	-1	-	-	-	-	-	-	
+3	1103	Thrower Troll	RANGED	-1	-	-	-	-	-	-	
+3	1104	Thrower Troll	RANGED	-1	-	-	-	-	-	-	
+3	1340	Dagannoth	RANGED	-1	-	-	-	-	-	-	
+3	1342	Dagannoth	-	-1	-	-	-	-	-	-	missing authored combat row
+3	1460	Monkey Guard	MELEE	-1	-	-	-	-	-	-	
+3	1558	Ice wolf	MELEE	-1	-	-	-	-	-	-	
+3	1585	Fire giant	MELEE	4667	-	-	-	-	-	-	
+3	1600	Cave crawler	MELEE	-1	-	-	-	-	-	-	
+3	1609	Kurask	MELEE	24441	-	-	-	-	-	-	
+3	1649	Crawling hand	MELEE	9125	-	-	-	-	-	-	
+3	1650	Crawling hand	MELEE	9125	-	-	-	-	-	-	
+3	1651	Crawling hand	MELEE	9125	-	-	-	-	-	-	
+3	1652	Crawling hand	MELEE	9125	-	-	-	-	-	-	
+3	1655	Crawling hand	MELEE	9125	-	-	-	-	-	-	
+3	1657	Crawling hand	MELEE	9125	-	-	-	-	-	-	
+3	1758	Farmer	MELEE	-1	-	-	-	-	-	-	
+3	1936	Ice troll	MELEE	-1	-	-	-	-	-	-	
+3	1937	Ice troll	-	-1	-	-	-	-	-	-	missing authored combat row
+3	1938	Ice troll	MELEE	-1	-	-	-	-	-	-	
+3	1939	Ice troll	-	-1	-	-	-	-	-	-	missing authored combat row
+3	1940	Ice troll	MELEE	-1	-	-	-	-	-	-	
+3	1941	Ice troll	MELEE	-1	-	-	-	-	-	-	
+3	1942	Ice troll	-	-1	-	-	-	-	-	-	missing authored combat row
+3	2594	TzHaar-Mej	MELEE	-1	-	-	-	-	-	-	
+3	2600	TzHaar-Hur	MELEE	-1	-	-	-	-	-	-	
+3	2608	TzHaar-Xil	MELEE	-1	-	-	-	-	-	-	
+3	2688	Hobgoblin	-	-1	-	-	-	-	-	-	missing authored combat row
+3	2804	Desert lizard	MELEE	-1	-	-	-	-	-	-	
+3	3228	Guard	MELEE	37385	14923	37385	18292	-	-	-	
+3	3229	Guard	MELEE	37467	14941	37467	18292	-	-	-	
+3	3246	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+3	3248	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+3	3250	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+3	3253	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+3	3260	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+3	3262	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+3	3309	Cow	MELEE	245	-	-	-	-	-	-	
+3	3532	Vampyre Juvenile	MELEE	-1	-	-	-	-	-	-	
+3	3676	Vulture	MELEE	-1	-	-	-	-	-	-	
+3	4272	Goblin	MELEE	6184	-	-	-	-	-	-	
+3	4273	Goblin	MELEE	6184	-	-	-	-	-	-	
+3	4275	Goblin	MELEE	6184	-	-	-	-	-	-	
+3	4386	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+3	4482	Goblin	MELEE	6184	-	-	-	-	-	-	
+3	4485	Goblin	MELEE	6184	-	-	-	-	-	-	
+3	4528	Suqah	-	-1	-	-	-	-	-	-	missing authored combat row
+3	4529	Suqah	-	-1	-	-	-	-	-	-	missing authored combat row
+3	4531	Suqah	-	-1	-	-	-	-	-	-	missing authored combat row
+3	4532	Suqah	-	-1	-	-	-	-	-	-	missing authored combat row
+3	4665	Baby blue dragon	MELEE	-1	-	-	-	-	-	-	
+3	4666	Baby blue dragon	MELEE	-1	-	-	-	-	-	-	
+3	4679	Green dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+3	4705	Black demon	MAGIC	17459	-	-	-	-	-	-	
+3	4921	Giant crypt rat	MELEE	-1	-	-	-	-	-	-	
+3	4932	Billy Goat	MELEE	-1	-	-	-	-	-	-	
+3	5308	Zombie	MELEE	-1	-	-	-	-	-	-	
+3	5309	Zombie	MELEE	-1	-	-	-	-	-	-	
+3	5341	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+3	5346	Ghost	MELEE	-1	-	-	-	-	-	-	
+3	5347	Ghost	MELEE	-1	-	-	-	-	-	-	
+3	5348	Ghost	MELEE	-1	-	-	-	-	-	-	
+3	5367	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+3	5393	Zombie	MELEE	-1	-	-	-	-	-	-	
+3	5400	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+3	5405	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+3	5473	Ice troll runt	MELEE	-1	-	-	-	-	-	-	
+3	5476	Ice troll grunt	-	-1	-	-	-	-	-	-	missing authored combat row
+3	5522	Ice troll male	MELEE	-1	-	-	-	-	-	-	
+3	5829	Rabbit	MELEE	-1	-	-	-	-	-	-	
+3	5923	Man	MELEE	422	-	-	-	-	-	-	
+3	5924	Woman	MELEE	422	-	-	-	-	-	-	
+3	5929	Thief	MELEE	-1	-	-	-	-	-	-	
+3	6080	Cyclops	MELEE	30269	-	-	-	-	-	-	
+3	6081	Cyclops	MELEE	30270	-	-	-	-	-	-	
+3	6381	Giant wasp	MELEE	-1	-	-	-	-	-	-	
+3	6780	Scabaras mage	MAGIC	-1	-	-	-	-	-	-	
+3	7693	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+3	8771	Chaos dwogre	MELEE	-1	-	-	-	-	-	-	
+3	8872	Dark wizard	MAGIC	18321	-	-	-	[14937]	[18321]	[Staff of water#1383@model79957]	
+3	12345	Man	MELEE	422	-	-	-	-	-	-	
+3	12354	Goblin	MELEE	6184	-	-	-	-	-	-	
+3	14086	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+3	14090	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+3	14092	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+3	14997	Cow	-	-1	-	-	-	-	-	-	missing authored combat row
+3	16027	Training dummy	-	-1	-	-	-	-	-	-	missing authored combat row
+3	16906	Automaton Tracer	RANGED	19820	-	-	-	-	-	-	
+3	18016	Black Knight	-	-1	-	-	-	[14923]	[37385]	[Black longsword#1297@model73799]	missing authored combat row
+3	18017	Black Knight	-	-1	-	-	-	[14923]	[37385]	[Black longsword#1297@model73799]	missing authored combat row
+3	20929	Undead chicken	-	-1	-	-	-	-	-	-	missing authored combat row
+3	23803	White Knight	-	-1	14930	37372	18293	-	-	-	missing authored combat row
+3	24596	Corrupted kalphite guardian	MELEE	19487	-	-	-	-	-	-	
+3	24597	Corrupted kalphite marauder	MAGIC	19487	-	-	-	-	-	-	
+3	24605	Imperial mage akh	MAGIC	-1	14937	18321	18294	-	-	-	
+3	26170	Armoured zombie	MELEE	22038	-	-	-	-	-	-	
+2	16	Man	MELEE	422	-	-	-	-	-	-	
+2	24	Man	MELEE	422	-	-	-	-	-	-	
+2	104	Ghost	MELEE	-1	-	-	-	-	-	-	
+2	141	Big Wolf	MELEE	-1	-	-	-	-	-	-	
+2	170	Man	MELEE	422	-	-	-	-	-	-	
+2	183	Pirate	MELEE	-1	-	-	-	-	-	-	
+2	188	Monk of Zamorak	-	-1	-	-	-	-	-	-	invalid authored combat stats
+2	201	Jailer	MELEE	-1	-	-	-	-	-	-	
+2	299	Guard	MELEE	-1	-	-	-	-	-	-	
+2	374	Ogre	MELEE	17505	-	-	-	-	-	-	
+2	475	Khazard trooper	MELEE	-1	-	-	-	-	-	-	
+2	478	Khazard commander	-	-1	-	-	-	[14931]	[37379]	[Bronze spear (p)#1251@model540]	missing authored combat row
+2	645	Jonny the beard	-	-1	-	-	-	-	-	-	invalid authored combat stats
+2	674	Foreman	-	-1	-	-	-	-	-	-	missing authored combat row
+2	745	Wormbrain	-	-1	-	-	-	-	-	-	missing authored combat row
+2	751	Berserk barbarian spirit	MELEE	-1	-	-	-	-	-	-	
+2	792	Grip	-	-1	-	-	-	-	-	-	missing authored combat row
+2	837	Shantay guard	MELEE	37378	-	-	-	[14922]	[37378]	[Steel sword#45445@model79896]	
+2	870	Enclave guard	MELEE	-1	-	-	-	-	-	-	
+2	917	Jail guard	MELEE	-1	-	-	-	-	-	-	
+2	1018	Rooster	MELEE	-1	-	-	-	-	-	-	
+2	1172	The Shaikahan	MELEE	313	-	-	-	-	-	-	
+2	1197	Grizzly bear cub	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+2	1341	Dagannoth	-	-1	-	-	-	-	-	-	missing authored combat row
+2	1343	Dagannoth	-	-1	-	-	-	-	-	-	missing authored combat row
+2	1403	Rooster	MELEE	-1	-	-	-	-	-	-	
+2	1586	Fire giant	MELEE	4667	-	-	-	-	-	-	
+2	1627	Turoth	MELEE	9476	-	-	-	-	-	-	
+2	1630	Turoth	MELEE	9476	-	-	-	-	-	-	
+2	1640	Jelly	MELEE	8569	-	-	-	-	-	-	
+2	1647	Infernal Mage	MAGIC	23995	-	-	-	-	-	-	
+2	1653	Crawling hand	MELEE	9125	-	-	-	-	-	-	
+2	1654	Crawling hand	MELEE	9125	-	-	-	-	-	-	
+2	1757	Farmer	MELEE	-1	-	-	-	-	-	-	
+2	1795	Dwarf gang member	MELEE	-1	-	-	-	-	-	-	
+2	1796	Dwarf gang member	MELEE	-1	-	-	-	-	-	-	
+2	1961	Mummy	-	-1	-	-	-	-	-	-	missing authored combat row
+2	1962	Mummy	-	-1	-	-	-	-	-	-	missing authored combat row
+2	1964	Mummy	-	-1	-	-	-	-	-	-	missing authored combat row
+2	2018	Mummy	-	-1	-	-	-	-	-	-	missing authored stat row
+2	2051	Zogre	MELEE	-1	-	-	-	-	-	-	
+2	2052	Zogre	MELEE	-1	-	-	-	-	-	-	
+2	2053	Zogre	MELEE	-1	-	-	-	-	-	-	
+2	2054	Zogre	MELEE	-1	-	-	-	-	-	-	
+2	2055	Zogre	MELEE	-1	-	-	-	-	-	-	
+2	2056	Skogre	MELEE	-1	-	-	-	-	-	-	
+2	2071	Cave goblin miner	-	-1	-	-	-	-	-	-	missing authored combat row
+2	2072	Cave goblin miner	-	-1	-	-	-	-	-	-	missing authored combat row
+2	2073	Cave goblin guard	MELEE	-1	-	-	-	-	-	-	
+2	2074	Cave goblin guard	MELEE	-1	-	-	-	-	-	-	
+2	2091	Giant rat	MELEE	5327	-	-	-	-	-	-	
+2	2256	Paladin	MELEE	-1	-	-	-	-	-	-	
+2	2312	Rooster	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+2	2596	TzHaar-Mej	MELEE	-1	-	-	-	-	-	-	
+2	2603	TzHaar-Hur	MELEE	-1	-	-	-	-	-	-	
+2	2616	TzHaar-Ket	MELEE	-1	-	-	-	-	-	-	
+2	2674	Thief	MELEE	-1	-	-	-	-	-	-	
+2	2686	Hobgoblin	-	-1	-	-	-	-	-	-	missing authored combat row
+2	2694	Duckling	-	-1	-	-	-	-	-	-	missing authored combat row
+2	2709	Fire wizard	MAGIC	18321	-	-	-	[14937]	[18321]	[Magic staff#1389@model534]	
+2	2710	Water wizard	MAGIC	18321	-	-	-	[14937]	[18321]	[Magic staff#1389@model534]	
+2	2711	Earth wizard	MAGIC	18321	-	-	-	[14937]	[18321]	[Magic staff#1389@model534]	
+2	2712	Air wizard	MAGIC	18321	-	-	-	[14937]	[18321]	[Magic staff#1389@model534]	
+2	2806	Desert lizard	MELEE	-1	-	-	-	-	-	-	
+2	3041	Tarik	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3042	Poltenip	MELEE	-1	-	-	-	-	-	-	
+2	3043	Radat	MELEE	-1	-	-	-	-	-	-	
+2	3090	Haakon the Champion	MELEE	-1	-	-	-	-	-	-	
+2	3200	Chaos Elemental	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+2	3220	Dwarf	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3221	Dwarf	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3226	Woman	MELEE	422	-	-	-	-	-	-	
+2	3230	Guard	MELEE	37380	14929	37380	18292	-	-	-	
+2	3240	Jeff	MELEE	-1	-	-	-	-	-	-	
+2	3247	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3249	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3251	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3252	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3255	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3256	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3257	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3258	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3259	Barbarian	RANGED	-1	-	-	-	-	-	-	
+2	3261	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3263	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3265	Goblin	MELEE	6184	-	-	-	-	-	-	
+2	3266	Goblin	MELEE	6184	-	-	-	-	-	-	
+2	3267	Goblin	MELEE	6184	-	-	-	-	-	-	
+2	3272	Dwarf	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3291	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+2	3407	Guard	MELEE	-1	-	-	-	-	-	-	
+2	3421	Crab	MELEE	-1	-	-	-	-	-	-	
+2	3423	Mudskipper	MELEE	-1	-	-	-	-	-	-	
+2	4263	Goblin	MELEE	6184	-	-	-	-	-	-	
+2	4264	Goblin	MELEE	6184	-	-	-	-	-	-	
+2	4265	Goblin	MELEE	6184	-	-	-	-	-	-	
+2	4270	Goblin	MELEE	6184	-	-	-	-	-	-	
+2	4271	Goblin	MELEE	6184	-	-	-	-	-	-	
+2	4274	Goblin	MELEE	6184	-	-	-	-	-	-	
+2	4276	Goblin	MELEE	6184	-	-	-	-	-	-	
+2	4447	Rabbit	-	-1	-	-	-	-	-	-	missing authored combat row
+2	4448	Rabbit	-	-1	-	-	-	-	-	-	missing authored combat row
+2	4484	Goblin	MELEE	6184	-	-	-	-	-	-	
+2	4486	Goblin	MELEE	6184	-	-	-	-	-	-	
+2	4487	Goblin	MELEE	6184	-	-	-	-	-	-	
+2	4685	Ice giant	MELEE	-1	-	-	-	-	-	-	
+2	4704	Black demon	MAGIC	17459	-	-	-	-	-	-	
+2	4774	Vampyre Juvenile	MELEE	-1	-	-	-	-	-	-	
+2	4898	Hobgoblin	-	-1	-	-	-	-	-	-	missing authored combat row
+2	4920	Giant crypt rat	MELEE	-1	-	-	-	-	-	-	
+2	4924	Giant rat	MELEE	5327	-	-	-	-	-	-	
+2	4991	Mercenary	MELEE	-1	-	-	-	-	-	-	
+2	4994	Guard	-	-1	-	-	-	-	-	-	missing authored combat row
+2	4998	Guard	-	-1	-	-	-	[14923]	[37385]	[Machete#975@model566]	missing authored combat row
+2	5000	Guard	-	-1	-	-	-	-	-	-	missing authored combat row
+2	5294	Zombie	MELEE	-1	-	-	-	-	-	-	
+2	5298	Zombie	MELEE	-1	-	-	-	-	-	-	
+2	5300	Zombie	MELEE	-1	-	-	-	-	-	-	
+2	5303	Zombie	MELEE	-1	-	-	-	-	-	-	
+2	5305	Zombie	MELEE	-1	-	-	-	-	-	-	
+2	5316	Zombie	MELEE	-1	-	-	-	-	-	-	
+2	5318	Zombie	MELEE	-1	-	-	-	-	-	-	
+2	5319	Zombie	MELEE	-1	-	-	-	-	-	-	
+2	5320	Zombie	MELEE	-1	-	-	-	-	-	-	
+2	5321	Zombie	MELEE	-1	-	-	-	-	-	-	
+2	5322	Zombie	MELEE	-1	-	-	-	-	-	-	
+2	5325	Zombie	MELEE	-1	-	-	-	-	-	-	
+2	5344	Ghost	MELEE	-1	-	-	-	-	-	-	
+2	5349	Ghost	MELEE	-1	-	-	-	-	-	-	
+2	5350	Ghost	MELEE	-1	-	-	-	-	-	-	
+2	5351	Ghost	MELEE	-1	-	-	-	-	-	-	
+2	5352	Ghost	MELEE	-1	-	-	-	-	-	-	
+2	5356	Undead one	MELEE	-1	-	-	-	-	-	-	
+2	5357	Undead one	MELEE	-1	-	-	-	-	-	-	
+2	5358	Undead one	MELEE	-1	-	-	-	-	-	-	
+2	5384	Giant skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+2	5385	Skeleton	MAGIC	-1	-	-	-	-	-	-	
+2	5389	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+2	5390	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+2	5394	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+2	5397	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+2	5398	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+2	5399	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+2	5403	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+2	5409	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+2	5523	Ice troll female	RANGED	-1	-	-	-	-	-	-	
+2	5647	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+2	5656	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+2	5658	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+2	5659	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+2	5661	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+2	5842	Outlaw	MELEE	37385	-	-	-	[14924]	[37385]	[Steel scimitar#45447@model80124]	
+2	5843	Outlaw	MELEE	37385	-	-	-	[14924]	[37385]	[Steel scimitar#45447@model80124]	
+2	5844	Outlaw	MELEE	37385	-	-	-	[14924]	[37385]	[Steel scimitar#45447@model80124]	
+2	5845	Outlaw	MELEE	37385	-	-	-	[14924]	[37385]	[Steel scimitar#45447@model80124]	
+2	5846	Outlaw	MELEE	37385	-	-	-	[14924]	[37385]	[Steel scimitar#45447@model80124]	
+2	5847	Outlaw	MELEE	37385	-	-	-	[14924]	[37385]	[Steel scimitar#45447@model80124]	
+2	5848	Outlaw	MELEE	37385	-	-	-	[14924]	[37385]	[Steel scimitar#45447@model80124]	
+2	5849	Outlaw	MELEE	37385	-	-	-	[14924]	[37385]	[Steel scimitar#45447@model80124]	
+2	5850	Outlaw	MELEE	37385	-	-	-	[14924]	[37385]	[Steel scimitar#45447@model80124]	
+2	5851	Outlaw	MELEE	37385	-	-	-	[14924]	[37385]	[Steel scimitar#45447@model80124]	
+2	5928	Thief	MELEE	-1	-	-	-	-	-	-	
+2	6026	Boris	MELEE	-1	-	-	-	-	-	-	
+2	6027	Imre	MELEE	-1	-	-	-	-	-	-	
+2	6028	Yuri	MELEE	-1	-	-	-	-	-	-	
+2	6029	Joseph	MELEE	-1	-	-	-	-	-	-	
+2	6030	Nikolai	MELEE	-1	-	-	-	-	-	-	
+2	6031	Eduard	MELEE	-1	-	-	-	-	-	-	
+2	6032	Lev	MELEE	-1	-	-	-	-	-	-	
+2	6033	Georgy	MELEE	-1	-	-	-	-	-	-	
+2	6034	Svetlana	MELEE	-1	-	-	-	-	-	-	
+2	6035	Irina	MELEE	-1	-	-	-	-	-	-	
+2	6036	Alexis	MELEE	-1	-	-	-	-	-	-	
+2	6037	Milla	MELEE	-1	-	-	-	-	-	-	
+2	6038	Galina	MELEE	-1	-	-	-	-	-	-	
+2	6039	Sofiya	MELEE	-1	-	-	-	-	-	-	
+2	6040	Ksenia	MELEE	-1	-	-	-	-	-	-	
+2	6041	Yadviga	MELEE	-1	-	-	-	-	-	-	
+2	6042	Nikita	MELEE	-1	-	-	-	-	-	-	
+2	6043	Vera	MELEE	-1	-	-	-	-	-	-	
+2	6044	Zoja	MELEE	-1	-	-	-	-	-	-	
+2	6045	Liliya	MELEE	-1	-	-	-	-	-	-	
+2	6089	Zombie rat	MELEE	-1	-	-	-	-	-	-	
+2	6090	Zombie rat	MELEE	-1	-	-	-	-	-	-	
+2	6093	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+2	6109	Mounted terrorbird gnome	MELEE	-1	-	-	-	-	-	-	
+2	6110	Mounted terrorbird gnome	MELEE	-1	-	-	-	-	-	-	
+2	6111	Mounted terrorbird gnome	MELEE	-1	-	-	-	-	-	-	
+2	6203	K'ril Tsutsaroth	MELEE	14963	-	-	-	-	-	-	
+2	6204	Tstanon Karlak	MELEE	17463	-	-	-	-	-	-	
+2	6206	Zakl'n Gritch	RANGED	17439	-	-	-	-	-	-	
+2	6208	Balfrug Kreeyath	MAGIC	17459	-	-	-	-	-	-	
+2	6222	Kree'arra	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+2	6223	Wingman Skree	MAGIC	17447	-	-	-	-	-	-	
+2	6225	Flockleader Geerin	RANGED	17446	-	-	-	-	-	-	
+2	6227	Flight Kilisa	MELEE	17443	-	-	-	-	-	-	
+2	6242	Aviansie	RANGED	17446	-	-	-	-	-	-	
+2	6247	Commander Zilyana	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+2	6248	Starlight	MELEE	17499	-	-	-	-	-	-	
+2	6250	Growler	MAGIC	17420	-	-	-	-	-	-	
+2	6252	Bree	RANGED	17486	-	-	-	-	-	-	
+2	6260	General Graardor	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+2	6261	Sergeant Strongstack	MELEE	6185	-	-	-	-	-	-	
+2	6263	Sergeant Steelwill	MAGIC	6185	-	-	-	-	-	-	
+2	6265	Sergeant Grimspike	RANGED	6185	-	-	-	-	-	-	
+2	6354	Pirate	MELEE	-1	-	-	-	-	-	-	
+2	6358	Pest Queen	MELEE	-1	-	-	-	-	-	-	
+2	6363	Zamorak warrior	MELEE	-1	-	-	-	-	-	-	
+2	6753	Mummy	-	-1	-	-	-	-	-	-	missing authored combat row
+2	6754	Mummy	-	-1	-	-	-	-	-	-	missing authored combat row
+2	6755	Mummy	-	-1	-	-	-	-	-	-	missing authored combat row
+2	6765	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+2	6766	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+2	6767	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+2	6777	Locust lancer	MELEE	-1	-	-	-	-	-	-	
+2	6778	Locust ranger	RANGED	-1	-	-	-	-	-	-	
+2	7106	Thug	-	-1	-	-	-	-	-	-	missing authored combat row
+2	7107	Thug	-	-1	-	-	-	-	-	-	missing authored combat row
+2	7108	Thug	-	-1	-	-	-	-	-	-	missing authored combat row
+2	7109	Thug	-	-1	-	-	-	-	-	-	missing authored combat row
+2	7110	Thug	-	-1	-	-	-	-	-	-	missing authored combat row
+2	7111	Thug	-	-1	-	-	-	-	-	-	missing authored combat row
+2	7112	Thug	-	-1	-	-	-	-	-	-	missing authored combat row
+2	7113	Thug	-	-1	-	-	-	-	-	-	missing authored combat row
+2	7114	Thug	-	-1	-	-	-	-	-	-	missing authored combat row
+2	7139	Dagon'hai Monk	MELEE	-1	-	-	-	-	-	-	
+2	7140	Dagon'hai Monk	MELEE	-1	-	-	-	-	-	-	
+2	7443	Highwayman	MELEE	-1	-	-	-	-	-	-	
+2	7496	Bandit looter	-	-1	-	-	-	-	-	-	missing authored combat row
+2	7694	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+2	7699	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+2	7700	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+2	7773	Fire monster	-	-1	-	-	-	-	-	-	invalid authored combat stats
+2	7877	Man	MELEE	422	-	-	-	-	-	-	
+2	7880	Woman	MELEE	422	-	-	-	-	-	-	
+2	7881	Woman	MELEE	422	-	-	-	-	-	-	
+2	8133	Corporeal Beast	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+2	8382	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+2	8383	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+2	8388	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+2	8390	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+2	8391	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+2	8392	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+2	8436	Suspicious outsider	MELEE	-1	-	-	-	-	-	-	
+2	8828	Giant rat	MELEE	5327	-	-	-	-	-	-	
+2	8871	Dark wizard	MAGIC	18321	-	-	-	[14937]	[18321]	[Staff of water#1383@model79957]	
+2	8874	Dark wizard	MAGIC	35449	-	-	-	[48358]	[35449]	[Death guard#55502@model129134]	
+2	9184	Ogre	MELEE	17505	-	-	-	-	-	-	
+2	9185	Ogre	MELEE	17505	-	-	-	-	-	-	
+2	9213	Lumbridge guardsman	-	-1	-	-	-	[14922]	[37378]	[Rune sword#13777@model79889]	unverified legacy NPC identity
+2	9234	Guard	-	-1	-	-	-	[14922]	[37378]	[Bronze sword#1277@model74312]	unverified legacy NPC identity
+2	12346	Man	MELEE	422	-	-	-	-	-	-	
+2	12347	Man	MELEE	422	-	-	-	-	-	-	
+2	13097	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+2	13465	Revenant imp	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+2	14098	Vyrewatch	-	-1	-	-	-	-	-	-	invalid authored combat stats
+2	14126	Vyrelady	MELEE	-1	-	-	-	-	-	-	
+2	14128	Vyrelord	-	-1	-	-	-	-	-	-	invalid authored combat stats
+2	14130	Vyrelord	-	-1	-	-	-	-	-	-	invalid authored combat stats
+2	14132	Vyrelord	-	-1	-	-	-	-	-	-	invalid authored combat stats
+2	14136	Vyrelord	-	-1	-	-	-	-	-	-	invalid authored combat stats
+2	14138	Vyrelord	-	-1	-	-	-	-	-	-	invalid authored combat stats
+2	14139	Vyrelady	MELEE	-1	-	-	-	-	-	-	
+2	14920	Guard	-	-1	-	-	-	-	-	-	missing authored combat row
+2	14999	Cow	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+2	15052	Chicken	-	-1	-	-	-	-	-	-	missing authored combat row
+2	15054	Chicken	-	-1	-	-	-	-	-	-	missing authored combat row
+2	16980	Guthix's Blessing	-	-1	-	-	-	-	-	-	missing authored combat row
+2	22553	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+2	23804	White Knight	-	-1	14930	37372	18293	-	-	-	missing authored combat row
+2	26157	Crassian scuttler	-	-1	-	-	-	-	-	-	unverified attack animation binding
+2	26165	Zombie	MELEE	22037	-	-	-	-	-	-	
+2	26166	Zombie	MELEE	22037	-	-	-	-	-	-	
+2	30869	Rooster	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+2	30874	Calf	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+2	32634	Badger	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	50	King Black Dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	76	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	94	Skeleton Mage	MAGIC	-1	-	-	-	-	-	-	
+1	116	Cyclops	MELEE	4652	-	-	-	-	-	-	
+1	173	Invrigar the Necromancer	MELEE	-1	-	-	-	-	-	-	
+1	182	Pirate	MELEE	-1	-	-	-	-	-	-	
+1	187	Rogue	MELEE	-1	-	-	-	-	-	-	
+1	194	Necromancer	-	-1	-	-	-	-	-	-	missing authored combat row
+1	202	Black Heather	MELEE	18321	14937	18321	18294	[14937]	[18321]	[Staff of darkness#34155@model102086]	
+1	203	Donny the Lad	MELEE	37371	14935	37371	18299	[14935]	[37371]	[Lava whip#34150@model102092]	
+1	204	Speedy Keith	MELEE	37462	14940	37462	18295	[14939]	[37462]	[Strykebow#34158@model102084]	
+1	247	Sir Mordred	MELEE	-1	-	-	-	-	-	-	
+1	272	Lucien	-	-1	-	-	-	-	-	-	missing authored combat row
+1	296	Guard	MELEE	-1	-	-	-	-	-	-	
+1	297	Guard	MELEE	-1	-	-	-	-	-	-	
+1	300	TokHaar-Hur	-	-1	-	-	-	-	-	-	missing authored combat row
+1	448	Jail guard	MELEE	-1	-	-	-	-	-	-	
+1	449	Jail guard	MELEE	-1	-	-	-	-	-	-	
+1	477	Khazard warlord	MELEE	-1	-	-	-	-	-	-	
+1	568	Moonstone shards	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	667	Chronozon	MELEE	-1	-	-	-	-	-	-	
+1	742	Elvarg	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	749	Angry barbarian spirit	MELEE	-1	-	-	-	-	-	-	
+1	750	Enraged barbarian spirit	MELEE	-1	-	-	-	-	-	-	
+1	929	Ungadulu	-	-1	-	-	-	[14937]	[18321]	[Staff of air#1381@model79931]	missing authored combat row
+1	988	Sir Jerro	MELEE	-1	-	-	-	-	-	-	
+1	989	Sir Carl	MELEE	-1	-	-	-	-	-	-	
+1	990	Sir Harry	MELEE	-1	-	-	-	-	-	-	
+1	1092	White Knight	MELEE	-1	14930	37372	18293	[14923]	[37385]	[White longsword#6607@model73814]	
+1	1115	Troll general	MELEE	-1	-	-	-	-	-	-	
+1	1116	Troll general	MELEE	-1	-	-	-	-	-	-	
+1	1117	Troll general	MELEE	-1	-	-	-	-	-	-	
+1	1118	Troll spectator	MELEE	-1	-	-	-	-	-	-	
+1	1119	Troll spectator	MELEE	-1	-	-	-	-	-	-	
+1	1120	Troll spectator	MELEE	-1	-	-	-	-	-	-	
+1	1121	Troll spectator	MELEE	-1	-	-	-	-	-	-	
+1	1122	Troll spectator	MELEE	-1	-	-	-	-	-	-	
+1	1123	Troll spectator	MELEE	-1	-	-	-	-	-	-	
+1	1124	Troll spectator	MELEE	-1	-	-	-	-	-	-	
+1	1125	Dad	MELEE	-1	-	-	-	-	-	-	
+1	1128	Twig	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1129	Berry	MELEE	-1	-	-	-	-	-	-	
+1	1130	Thrower troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1131	Thrower troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1132	Thrower troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1133	Thrower troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1134	Thrower troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1158	Kalphite Queen	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	1203	Tyras guard	MELEE	-1	-	-	-	-	-	-	
+1	1263	TokHaar-Mej	MAGIC	-1	-	-	-	-	-	-	
+1	1306	Freidir	MELEE	-1	-	-	-	-	-	-	
+1	1307	Borrokar	MELEE	-1	-	-	-	-	-	-	
+1	1308	Lanzig	MELEE	-1	-	-	-	-	-	-	
+1	1310	Freygerd	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1311	Lensa	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1312	Jennella	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1367	Skraeling	MELEE	37385	-	-	-	[14923]	[37385]	[Fremennik blade#3757@model4236]	
+1	1368	Skraeling	MELEE	-1	-	-	-	-	-	-	
+1	1380	Einar	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1382	Thorhild	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1383	Halla	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1387	Thora	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1388	Valgerd	MELEE	-1	-	-	-	-	-	-	
+1	1389	Skraeling	MELEE	-1	-	-	-	-	-	-	
+1	1390	Broddi	MELEE	-1	-	-	-	-	-	-	
+1	1391	Skraeling	MELEE	-1	-	-	-	-	-	-	
+1	1447	Padulah	MELEE	-1	-	-	-	-	-	-	
+1	1455	Monkey Guard	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1583	Fire giant	MELEE	4667	-	-	-	-	-	-	
+1	1584	Fire giant	MELEE	4667	-	-	-	-	-	-	
+1	1623	Turoth	MELEE	9476	-	-	-	-	-	-	
+1	1626	Turoth	MELEE	9476	-	-	-	-	-	-	
+1	1629	Turoth	MELEE	9476	-	-	-	-	-	-	
+1	1641	Jelly	MELEE	8569	-	-	-	-	-	-	
+1	1642	Jelly	MELEE	8569	-	-	-	-	-	-	
+1	1656	Crawling hand	MELEE	9125	-	-	-	-	-	-	
+1	1814	Camp dweller	MELEE	-1	-	-	-	-	-	-	
+1	1818	Camp dweller	-	-1	-	-	-	-	-	-	missing authored combat row
+1	1822	Cave goblin	MELEE	-1	-	-	-	-	-	-	
+1	1823	Cave goblin	MELEE	-1	-	-	-	-	-	-	
+1	1824	Cave goblin	MELEE	-1	-	-	-	-	-	-	
+1	1825	Cave goblin	MELEE	-1	-	-	-	-	-	-	
+1	1963	Mummy	-	-1	-	-	-	-	-	-	missing authored combat row
+1	2015	Mummy	-	-1	-	-	-	-	-	-	missing authored stat row
+1	2016	Mummy	-	-1	-	-	-	-	-	-	missing authored stat row
+1	2017	Mummy	-	-1	-	-	-	-	-	-	missing authored stat row
+1	2019	Mummy	-	-1	-	-	-	-	-	-	missing authored stat row
+1	2044	Zogre	MELEE	-1	-	-	-	-	-	-	
+1	2045	Zogre	MELEE	-1	-	-	-	-	-	-	
+1	2046	Zogre	MELEE	-1	-	-	-	-	-	-	
+1	2047	Zogre	MELEE	-1	-	-	-	-	-	-	
+1	2048	Zogre	MELEE	-1	-	-	-	-	-	-	
+1	2049	Zogre	MELEE	-1	-	-	-	-	-	-	
+1	2057	Skogre	MELEE	-1	-	-	-	-	-	-	
+1	2069	Cave goblin miner	-	-1	-	-	-	-	-	-	missing authored combat row
+1	2070	Cave goblin miner	-	-1	-	-	-	-	-	-	missing authored combat row
+1	2075	Cave goblin miner	-	-1	-	-	-	-	-	-	missing authored combat row
+1	2076	Cave goblin miner	-	-1	-	-	-	-	-	-	missing authored combat row
+1	2245	Khazard trooper	MELEE	-1	-	-	-	-	-	-	
+1	2359	Elf warrior	-	-1	-	-	-	[14932]	[37373]	[Crystal halberd#32219@model97326]	missing authored combat row
+1	2360	Elf warrior	-	-1	-	-	-	[14932]	[37373]	[Crystal halberd#32219@model97326]	missing authored combat row
+1	2361	Elf warrior	-	-1	-	-	-	[14940]	[37462]	[Crystal bow#32228@model97324]	missing authored combat row
+1	2362	Elf warrior	-	-1	-	-	-	[14940]	[37462]	[Crystal bow#32228@model97324]	missing authored combat row
+1	2452	Giant Rock Crab	MELEE	-1	-	-	-	-	-	-	
+1	2591	TzHaar-Mej	MELEE	-1	-	-	-	-	-	-	
+1	2592	TzHaar-Mej	MELEE	-1	-	-	-	-	-	-	
+1	2597	TzHaar-Mej	MELEE	-1	-	-	-	-	-	-	
+1	2677	Highwayman	MELEE	-1	-	-	-	-	-	-	
+1	2683	Hengel	MELEE	-1	-	-	-	-	-	-	
+1	2684	Anja	-	-1	-	-	-	-	-	-	missing authored combat row
+1	2699	Port Sarim guard	MELEE	-1	14923	37385	18292	-	-	-	
+1	2700	Port Sarim guard	MELEE	-1	14923	37385	18292	-	-	-	
+1	2701	Port Sarim guard	MELEE	-1	14923	37385	18292	-	-	-	
+1	2702	Port Sarim guard	MELEE	-1	14923	37385	18292	-	-	-	
+1	2703	Port Sarim guard	MELEE	-1	14923	37385	18292	-	-	-	
+1	2881	Dagannoth Supreme	RANGED	29372	-	-	-	-	-	-	
+1	2882	Dagannoth Prime	MAGIC	29379	-	-	-	-	-	-	
+1	2883	Dagannoth Rex	MELEE	29367	-	-	-	-	-	-	
+1	3219	Dwarf	-	-1	-	-	-	-	-	-	missing authored combat row
+1	3222	Drunken man	MELEE	-1	-	-	-	-	-	-	
+1	3223	Man	MELEE	422	-	-	-	-	-	-	
+1	3231	Guard	MELEE	37462	14939	37462	18295	-	-	-	
+1	3237	Cuffs	MELEE	-1	-	-	-	-	-	-	
+1	3238	Narf	-	-1	-	-	-	-	-	-	missing authored combat row
+1	3239	Rusty	MELEE	-1	-	-	-	-	-	-	
+1	3241	Guard	MELEE	-1	14929	37380	18292	-	-	-	
+1	3268	Dwarf	-	-1	-	-	-	-	-	-	missing authored combat row
+1	3269	Dwarf	-	-1	-	-	-	-	-	-	missing authored combat row
+1	3270	Dwarf	-	-1	-	-	-	-	-	-	missing authored combat row
+1	3271	Dwarf	-	-1	-	-	-	-	-	-	missing authored combat row
+1	3273	Dwarf	-	-1	-	-	-	-	-	-	missing authored combat row
+1	3274	Dwarf	-	-1	-	-	-	-	-	-	missing authored combat row
+1	3275	Dwarf	-	-1	-	-	-	-	-	-	missing authored combat row
+1	3276	Black Guard	-	-1	-	-	-	-	-	-	missing authored combat row
+1	3277	Black Guard	-	-1	-	-	-	-	-	-	missing authored combat row
+1	3278	Black Guard	-	-1	-	-	-	-	-	-	missing authored combat row
+1	3279	Black Guard	-	-1	-	-	-	-	-	-	missing authored combat row
+1	3408	Guard	MELEE	-1	-	-	-	-	-	-	
+1	3915	Man	MELEE	422	-	-	-	-	-	-	
+1	4260	Guard	-	-1	-	-	-	-	-	-	missing authored combat row
+1	4261	Goblin	MELEE	6184	-	-	-	-	-	-	
+1	4267	Goblin	MELEE	6184	-	-	-	-	-	-	
+1	4268	Goblin	MELEE	6184	-	-	-	-	-	-	
+1	4269	Goblin	MELEE	6184	-	-	-	-	-	-	
+1	4282	Animated Mithril Armour	MELEE	12311	-	-	-	-	-	-	
+1	4383	Ankou	MELEE	-1	-	-	-	-	-	-	
+1	4404	Minotaur	MELEE	-1	-	-	-	-	-	-	
+1	4406	Minotaur	MELEE	-1	-	-	-	-	-	-	
+1	4480	Goblin	MELEE	6184	-	-	-	-	-	-	
+1	4499	Goblin	MELEE	6184	-	-	-	-	-	-	
+1	4533	Suqah	-	-1	-	-	-	-	-	-	missing authored combat row
+1	4546	Jake	MELEE	-1	-	-	-	-	-	-	
+1	4548	Wilson	MELEE	-1	-	-	-	-	-	-	
+1	4552	Palmer	-	-1	-	-	-	-	-	-	missing authored combat row
+1	4670	Red dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	4672	Red dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	4673	Black dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	4675	Black dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	4676	Black dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	4682	Blue dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	4683	Blue dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	4941	Blessed giant rat	-	-1	-	-	-	-	-	-	missing authored combat row
+1	4989	Mercenary	MELEE	-1	-	-	-	-	-	-	
+1	4990	Mercenary	MELEE	37385	-	-	-	[14923]	[37385]	[Machete#975@model566]	
+1	4992	Mercenary	MELEE	37385	-	-	-	[14923]	[37385]	[Machete#975@model566]	
+1	4993	Guard	-	-1	-	-	-	[14923]	[37385]	[Machete#975@model566]	missing authored combat row
+1	4995	Guard	-	-1	-	-	-	[14923]	[37385]	[Machete#975@model566]	missing authored combat row
+1	4996	Guard	-	-1	-	-	-	-	-	-	missing authored combat row
+1	4997	Guard	-	-1	-	-	-	-	-	-	missing authored combat row
+1	4999	Guard	-	-1	-	-	-	[14923]	[37385]	[Machete#975@model566]	missing authored combat row
+1	5001	Guard	-	-1	-	-	-	[14923]	[37385]	[Machete#975@model566]	missing authored combat row
+1	5002	Guard	-	-1	-	-	-	[14923]	[37385]	[Machete#975@model566]	missing authored combat row
+1	5293	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5295	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5296	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5297	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5304	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5306	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5307	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5323	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5324	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5326	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5327	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5328	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5329	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5330	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5331	Zombie	MELEE	-1	-	-	-	-	-	-	
+1	5388	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+1	5396	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+1	5406	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+1	5407	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+1	5408	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+1	5410	Zombie	-	-1	-	-	-	-	-	-	missing authored combat row
+1	5452	Icelord	MELEE	-1	-	-	-	-	-	-	
+1	5453	Icelord	MELEE	-1	-	-	-	-	-	-	
+1	5454	Icelord	MELEE	-1	-	-	-	-	-	-	
+1	5455	Icelord	MELEE	-1	-	-	-	-	-	-	
+1	5629	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5630	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5631	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5632	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5633	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5634	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5635	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5636	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5637	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5638	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5639	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5640	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5641	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5642	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5644	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5646	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5649	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5650	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5651	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5653	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5655	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5657	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5660	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5662	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5664	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5665	Zombie pirate	MELEE	-1	-	-	-	-	-	-	
+1	5909	Barbarian	-	-1	-	-	-	-	-	-	missing authored combat row
+1	5927	Thief	MELEE	-1	-	-	-	-	-	-	
+1	6088	Zombie rat	MELEE	-1	-	-	-	-	-	-	
+1	6091	Skeleton	-	-1	-	-	-	-	-	-	missing authored combat row
+1	6094	Ghost	MELEE	-1	-	-	-	-	-	-	
+1	6095	Ghost	MELEE	-1	-	-	-	-	-	-	
+1	6096	Ghost	MELEE	-1	-	-	-	-	-	-	
+1	6097	Ghost	MELEE	-1	-	-	-	-	-	-	
+1	6098	Ghost	MELEE	-1	-	-	-	-	-	-	
+1	6102	Lost barbarian	MELEE	-1	-	-	-	-	-	-	
+1	6104	Skeleton brute	MELEE	-1	-	-	-	-	-	-	
+1	6105	Skeleton warlord	MELEE	-1	-	-	-	-	-	-	
+1	6108	Entranan firebird	-	-1	-	-	-	-	-	-	invalid authored combat stats
+1	6189	Black Knight	MELEE	-1	-	-	-	[14923]	[37385]	[Black longsword#1297@model73799]	
+1	6364	Zamorak warrior	MELEE	-1	-	-	-	-	-	-	
+1	6756	Mummy	-	-1	-	-	-	-	-	-	missing authored combat row
+1	7134	Bork	MELEE	8754	-	-	-	-	-	-	
+1	7137	Dagon'hai Elite	-	-1	-	-	-	-	-	-	missing authored combat row
+1	7492	Bandit looter	-	-1	-	-	-	-	-	-	missing authored combat row
+1	7493	Bandit looter	-	-1	-	-	-	-	-	-	missing authored combat row
+1	7494	Bandit looter	-	-1	-	-	-	-	-	-	missing authored combat row
+1	7495	Bandit looter	-	-1	-	-	-	-	-	-	missing authored combat row
+1	7497	Golem guard	MELEE	-1	-	-	-	-	-	-	
+1	7521	null	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	7522	null	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	7610	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+1	7611	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+1	7612	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+1	7711	Cerberus	MELEE	-1	-	-	-	-	-	-	
+1	7767	TzHaar-Hur	MELEE	-1	-	-	-	-	-	-	
+1	7768	TzHaar-Hur	MELEE	-1	-	-	-	-	-	-	
+1	7873	Man	MELEE	422	-	-	-	-	-	-	
+1	7874	Man	MELEE	422	-	-	-	-	-	-	
+1	7875	Man	MELEE	422	-	-	-	-	-	-	
+1	7878	Man	MELEE	422	-	-	-	-	-	-	
+1	7883	Woman	MELEE	422	-	-	-	-	-	-	
+1	7884	Woman	MELEE	422	-	-	-	-	-	-	
+1	8125	Tormented wraith	MELEE	-1	-	-	-	-	-	-	
+1	8377	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	8378	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	8379	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	8380	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	8381	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	8384	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	8385	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	8386	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	8387	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	8389	Undead troll	-	-1	-	-	-	-	-	-	missing authored combat row
+1	8596	Avatar of Destruction	MELEE	11197	-	-	-	-	-	-	
+1	8597	Avatar of Creation	MELEE	11202	-	-	-	-	-	-	
+1	8638	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+1	8834	Living rock patriarch	MELEE	12205	-	-	-	-	-	-	
+1	8873	Dark wizard	MAGIC	18321	-	-	-	[14937]	[18321]	[Staff of earth#1385@model79964]	
+1	11233	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+1	11235	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+1	11237	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+1	11239	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+1	11241	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+1	11984	Skeletal warrior	MELEE	7041	-	-	-	[14930]	[37372]	[Primal 2h sword (b)#16137@model134117]	
+1	12356	Goblin	MELEE	6184	-	-	-	-	-	-	
+1	13247	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+1	13248	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+1	13249	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+1	13250	Goblin	-	-1	-	-	-	-	-	-	missing authored combat row
+1	13466	Revenant goblin	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	13468	Revenant goblin	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	13469	Revenant goblin	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	13470	Revenant icefiend	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	13471	Revenant pyrefiend	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	13472	Revenant hobgoblin	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	13473	Revenant vampyre	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	13474	Revenant werewolf	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	13476	Revenant hellhound	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	13477	Revenant demon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	13478	Revenant ork	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	13479	Revenant dark beast	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	13480	Revenant knight	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	13481	Revenant dragon	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	14100	Vyrewatch guard	-	-1	-	-	-	-	-	-	missing authored combat row
+1	14120	Vyrelady	MELEE	-1	-	-	-	-	-	-	
+1	14122	Vyrelady	MELEE	-1	-	-	-	-	-	-	
+1	14124	Vyrelady	MELEE	-1	-	-	-	-	-	-	
+1	14134	Vyrelord	-	-1	-	-	-	-	-	-	invalid authored combat stats
+1	14137	Vyrelady	MELEE	-1	-	-	-	-	-	-	
+1	14694	Infested axe	-	-1	-	-	-	-	-	-	missing authored combat row
+1	14847	Melee training dummy	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	15051	Chicken	-	-1	-	-	-	-	-	-	missing authored combat row
+1	15053	Chicken	-	-1	-	-	-	-	-	-	missing authored combat row
+1	15222	Sunfreet	-	-1	-	-	-	-	-	-	missing authored combat row
+1	16207	Lesser demon	-	-1	-	-	-	-	-	-	missing authored combat row
+1	16697	Kalphite King	MELEE	19449	-	-	-	-	-	-	
+1	16858	Pheasant	-	-1	-	-	-	-	-	-	missing authored combat row
+1	16859	Pheasant	-	-1	-	-	-	-	-	-	missing authored combat row
+1	16860	Pheasant	-	-1	-	-	-	-	-	-	missing authored combat row
+1	16861	Pheasant	-	-1	-	-	-	-	-	-	missing authored combat row
+1	17551	Head Mourner	-	-1	-	-	-	[14932]	[37373]	[Crystal halberd#32219@model97326]	missing authored combat row
+1	19115	False User	-	-1	-	-	-	-	-	-	missing authored combat row
+1	19920	Forgotten necromancer	-	-1	48359	-	18292	[48358]	[35449]	[Novite guard (b)#61177@model140235]	unverified legacy NPC identity
+1	20583	Black demon	-	-1	-	-	-	-	-	-	missing authored combat row
+1	20584	Black demon	-	-1	-	-	-	-	-	-	missing authored combat row
+1	20586	Black demon	-	-1	-	-	-	-	-	-	missing authored combat row
+1	21130	Jeroen	-	-1	-	-	-	-	-	-	missing authored combat row
+1	21768	Seagull	-	-1	-	-	-	-	-	-	missing authored combat row
+1	22474	Automaton	-	-1	-	-	-	[14932]	[37373]	[Crystal halberd#32219@model97326]	missing authored stat row
+1	22484	Fallen champion	MAGIC	25984	-	-	-	[14937]	[18321]	[Noxious staff#31729@model96993]	
+1	22493	Champion of Infernus	MAGIC	19614	-	-	-	-	-	-	
+1	22494	Black Knight champion	MELEE	27598	14930	37372	18293	-	-	-	
+1	22555	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+1	22563	Vyrewatch	-	-1	-	-	-	-	-	-	missing authored combat row
+1	23131	Mugger	-	-1	-	-	-	-	-	-	missing authored combat row
+1	23806	White Knight	-	-1	14930	37372	18293	-	-	-	missing authored combat row
+1	25297	Zombie swab	-	-1	-	-	-	-	-	-	missing authored combat row
+1	25298	Zombie swab	-	-1	-	-	-	-	-	-	missing authored combat row
+1	25299	Zombie swab	-	-1	-	-	-	-	-	-	missing authored combat row
+1	25300	Zombie swab	-	-1	-	-	-	-	-	-	missing authored combat row
+1	25301	Zombie swab	-	-1	-	-	-	-	-	-	missing authored combat row
+1	25302	Zombie swab	-	-1	-	-	-	-	-	-	missing authored combat row
+1	25513	Solak, Guardian of the Grove	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	25587	The Sanctum Guardian	-	-1	-	-	-	-	-	-	special attack style requires an encounter script
+1	26050	Crassian Leviathan	MAGIC	-1	-	-	-	-	-	-	
+1	26158	Sea horror	MELEE	31515	-	-	-	-	-	-	
+1	26162	Zombie	MELEE	22037	-	-	-	-	-	-	
+1	26163	Zombie	MELEE	22037	-	-	-	-	-	-	
+1	26164	Zombie	MELEE	22037	-	-	-	-	-	-	
+1	26438	Pavosaurus rex	-	-1	-	-	-	-	-	-	no Attack option
+1	27566	Squiggles	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	27792	Pthentraken	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	27793	Orikalka	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	27794	Rathis	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	28175	Nodon engineer	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	30873	Bull	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	32616	Crab	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	32617	Crab	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	32618	Crab	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	32622	Ivar, King of Bones	-	-1	-	-	-	-	-	-	unverified legacy NPC identity
+1	32624	Silverquill, the Dreadhog	-	-1	-	-	-	-	-	-	unverified legacy NPC identity

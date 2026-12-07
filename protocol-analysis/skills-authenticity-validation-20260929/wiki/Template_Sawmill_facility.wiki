@@ -1,0 +1,116 @@
+{{#vardefine:name|{{{name|the sawmill}}}}}
+===Converting planks for fee===
+{{See also|Calculator:Construction/Plank making}}
+{| class="wikitable sortable align-center-1 align-left-2 align-center-3 align-left-4"  style="text-align:right"
+! rowspan="2" colspan="2" | Log
+! rowspan="2" colspan="2" | Plank
+! colspan="2" | Cost
+! rowspan="2" | Plank price
+! colspan="2" | Profit/Loss
+|-
+! Fee
+! Log price
+! Per plank
+! Hourly<ref group="n">Assumes 1,000 logs are turned into planks per hour.</ref>
+|-
+| {{plinkt|Logs}}
+| {{plinkt|Plank}}
+| {{Coins|100}}
+| {{Coins|{{GEP|Logs}}}}
+| {{Coins|{{GEP|Plank}}}}
+| {{Coins|{{GEP|Plank}} - ({{GEP|Logs}} + 100) round 0}}
+| {{Coins|({{GEP|Plank}} - ({{GEP|Logs}} + 100)) * 1000 round 0}}
+|-
+| {{plinkt|Oak logs}}
+| {{plinkt|Oak plank}}
+| {{Coins|250}}
+| {{Coins|{{GEP|Oak logs}}}}
+| {{Coins|{{GEP|Oak plank}}}}
+| {{Coins|{{GEP|Oak plank}} - ({{GEP|Oak logs}} + 250) round 0}}
+| {{Coins|({{GEP|Oak plank}} - ({{GEP|Oak logs}} + 250)) * 1000 round 0}}
+|-
+| {{plinkt|Willow logs}}
+| {{plinkt|Willow plank}}
+| {{Coins|250}}
+| {{Coins|{{GEP|Willow logs}}}}
+| {{Coins|{{GEP|Willow plank}}}}
+| {{Coins|{{GEP|Willow plank}} - ({{GEP|Willow logs}} + 250) round 0}}
+| {{Coins|({{GEP|Willow plank}} - ({{GEP|Willow logs}} + 250)) * 1000 round 0}}
+|-
+| {{plinkt|Teak logs}}
+| {{plinkt|Teak plank}}
+| {{Coins|500}}
+| {{Coins|{{GEP|Teak logs}}}}
+| {{Coins|{{GEP|Teak plank}}}}
+| {{Coins|{{GEP|Teak plank}} - ({{GEP|Teak logs}} + 500) round 0}}
+| {{Coins|({{GEP|Teak plank}} - ({{GEP|Teak logs}} + 500)) * 1000 round 0}}
+|-
+| {{plinkt|Maple logs}}
+| {{plinkt|Maple plank}}
+| {{Coins|500}}
+| {{Coins|{{GEP|Maple logs}}}}
+| {{Coins|{{GEP|Maple plank}}}}
+| {{Coins|{{GEP|Maple plank}} - ({{GEP|Maple logs}} + 500) round 0}}
+| {{Coins|({{GEP|Maple plank}} - ({{GEP|Maple logs}} + 500)) * 1000 round 0}}
+|-
+| {{plinkt|Acadia logs}}
+| {{plinkt|Acadia plank}}
+| {{Coins|500}}
+| {{Coins|{{GEP|Acadia logs}}}}
+| {{Coins|{{GEP|Acadia plank}}}}
+| {{Coins|{{GEP|Acadia plank}} - ({{GEP|Acadia logs}} + 500) round 0}}
+| {{Coins|({{GEP|Acadia plank}} - ({{GEP|Acadia logs}} + 500)) * 1000 round 0}}
+|-
+| {{plinkt|Mahogany logs}}
+| {{plinkt|Mahogany plank}}
+| {{Coins|1,500}}
+| {{Coins|{{GEP|Mahogany logs}}}}
+| {{Coins|{{GEP|Mahogany plank}}}}
+| {{Coins|{{GEP|Mahogany plank}} - ({{GEP|Mahogany logs}} + 1,500) round 0}}
+| {{Coins|({{GEP|Mahogany plank}} - ({{GEP|Mahogany logs}} + 1,500)) * 1000 round 0}}
+|-
+| {{plinkt|Yew logs}}
+| {{plinkt|Yew plank}}
+| {{Coins|2000}}
+| {{Coins|{{GEP|Yew logs}}}}
+| {{Coins|{{GEP|Yew plank}}}}
+| {{Coins|{{GEP|Yew plank}} - ({{GEP|Yew logs}} + 2000) round 0}}
+| {{Coins|({{GEP|Yew plank}} - ({{GEP|Yew logs}} + 2000)) * 1000 round 0}}
+|-
+| {{plinkt|Magic logs}}
+| {{plinkt|Magic plank}}
+| {{Coins|3500}}
+| {{Coins|{{GEP|Magic logs}}}}
+| {{Coins|{{GEP|Magic plank}}}}
+| {{Coins|{{GEP|Magic plank}} - ({{GEP|Magic logs}} + 3500) round 0}}
+| {{Coins|({{GEP|Magic plank}} - ({{GEP|Magic logs}} + 3500)) * 1000 round 0}}
+|-
+| {{plinkt|Elder logs}}
+| {{plinkt|Elder plank}}
+| {{Coins|5000}}
+| {{Coins|{{GEP|Elder logs}}}}
+| {{Coins|{{GEP|Elder plank}}}}
+| {{Coins|{{GEP|Elder plank}} - ({{GEP|Elder logs}} + 5000) round 0}}
+| {{Coins|({{GEP|Elder plank}} - ({{GEP|Elder logs}} + 5000)) * 1000 round 0}}
+|-
+| {{plinkt|Eternal magic logs}}
+| {{plinkt|Eternal plank}}
+| {{Coins|6000}}
+| {{Coins|{{GEP|Eternal magic logs}}}}
+| {{Coins|{{GEP|Eternal plank}}}}
+| {{Coins|{{GEP|Eternal plank}} - ({{GEP|Eternal magic logs}} + 6000) round 0}}
+| {{Coins|({{GEP|Eternal plank}} - ({{GEP|Eternal magic logs}} + 6000)) * 1000 round 0}}
+|}
+{{Reflist|group="n"}}
+
+===Converting planks with special logs===
+[[Special teak log]]s and [[special mahogany log]]s can be brought to {{#var:name}} and either sold (1,300 coins for teak logs, and 3,900 for mahogany) or exchanged for alternative conversion of regular logs in the backpack into planks without coins. The alternative conversion requires two of the same type of special log, which can be supplied as bank notes:
+
+* Two special teak logs can be used to convert up to 27 [[teak logs]] into [[teak plank]]s.
+* Two special mahogany logs can be used to convert up to 27 teak logs and/or [[mahogany logs]] into teak/[[mahogany plank]]s.
+
+If players have one of the followings, the operator will only offer to buy their special logs:
+* No teak logs and mahogany logs
+* Only one special total or one special of each type
+
+[[Category:Construction]]

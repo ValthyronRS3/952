@@ -1,0 +1,30 @@
+0000 01ca getvar       33946880
+0001 0511 push         (0, 1)
+0002 0647 branch_eq    1
+0003 0713 branch       7
+0004 0511 push         (0, 3)
+0005 04d8 current_stat 0
+0006 0511 push         (0, 100)
+0007 051e multiply     0
+0008 0511 push         (0, 0)
+0009 01f9 max          0
+0010 0495 return       0
+0011 0895 gosub        16856
+0012 0592 istore       0
+0013 0895 gosub        21118
+0014 0592 istore       1
+0015 035e iload        0
+0016 035e iload        1
+0017 001d add          0
+0018 0511 push         (0, 1000)
+0019 0895 gosub        21120
+0020 059d scale        0
+0021 0592 istore       2
+0022 0511 push         (0, 1)
+0023 035e iload        2
+0024 01f9 max          0
+0025 0895 gosub        16860
+0026 0495 return       0
+0027 0511 push         (0, 0)
+0028 0495 return       0
+SWITCHES []

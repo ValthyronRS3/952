@@ -1,0 +1,825 @@
+0000 0511 push         (0, 9029)
+0001 08ac              0
+0002 0592 istore       2
+0003 0511 push         (0, 1)
+0004 0592 istore       3
+0005 0511 push         (0, 1)
+0006 0592 istore       4
+0007 0895 gosub        13574
+0008 0592 istore       5
+0009 035e iload        5
+0010 035e iload        1
+0011 03f2              1
+0012 0713 branch       2
+0013 0511 push         (0, 0)
+0014 0495 return       0
+0015 035e iload        4
+0016 0511 push         (0, 0)
+0017 0412 branch_ne    1
+0018 0713 branch       801
+0019 035e iload        3
+0020 035e iload        2
+0021 073d              1
+0022 0713 branch       797
+0023 035e iload        3
+0024 051a switch       0
+0025 0713 branch       789
+0026 0030 getvarbit    5880064
+0027 035e iload        0
+0028 03f2              1
+0029 0713 branch       6
+0030 0030 getvarbit    7649280
+0031 0511 push         (0, 0)
+0032 0647 branch_eq    1
+0033 0713 branch       2
+0034 0511 push         (0, 0)
+0035 0592 istore       4
+0036 0713 branch       778
+0037 0030 getvarbit    5874944
+0038 035e iload        0
+0039 03f2              1
+0040 0713 branch       6
+0041 0030 getvarbit    7644160
+0042 0511 push         (0, 0)
+0043 0647 branch_eq    1
+0044 0713 branch       2
+0045 0511 push         (0, 0)
+0046 0592 istore       4
+0047 0713 branch       767
+0048 0030 getvarbit    5879808
+0049 035e iload        0
+0050 03f2              1
+0051 0713 branch       6
+0052 0030 getvarbit    7649024
+0053 0511 push         (0, 0)
+0054 0647 branch_eq    1
+0055 0713 branch       2
+0056 0511 push         (0, 0)
+0057 0592 istore       4
+0058 0713 branch       756
+0059 0030 getvarbit    5875200
+0060 035e iload        0
+0061 03f2              1
+0062 0713 branch       6
+0063 0030 getvarbit    7644416
+0064 0511 push         (0, 0)
+0065 0647 branch_eq    1
+0066 0713 branch       2
+0067 0511 push         (0, 0)
+0068 0592 istore       4
+0069 0713 branch       745
+0070 0030 getvarbit    5876736
+0071 0030 getvarbit    5876992
+0072 001d add          0
+0073 035e iload        0
+0074 03f2              1
+0075 0713 branch       10
+0076 0030 getvarbit    7645952
+0077 0511 push         (0, 0)
+0078 0647 branch_eq    1
+0079 0713 branch       6
+0080 0030 getvarbit    7646208
+0081 0511 push         (0, 0)
+0082 0647 branch_eq    1
+0083 0713 branch       2
+0084 0511 push         (0, 0)
+0085 0592 istore       4
+0086 0713 branch       728
+0087 0030 getvarbit    5875968
+0088 035e iload        0
+0089 03f2              1
+0090 0713 branch       6
+0091 0030 getvarbit    7645184
+0092 0511 push         (0, 0)
+0093 0647 branch_eq    1
+0094 0713 branch       2
+0095 0511 push         (0, 0)
+0096 0592 istore       4
+0097 0713 branch       717
+0098 0030 getvarbit    5876224
+0099 035e iload        0
+0100 03f2              1
+0101 0713 branch       6
+0102 0030 getvarbit    7645440
+0103 0511 push         (0, 0)
+0104 0647 branch_eq    1
+0105 0713 branch       2
+0106 0511 push         (0, 0)
+0107 0592 istore       4
+0108 0713 branch       706
+0109 0030 getvarbit    5877248
+0110 0030 getvarbit    5877504
+0111 001d add          0
+0112 035e iload        0
+0113 03f2              1
+0114 0713 branch       10
+0115 0030 getvarbit    7646464
+0116 0511 push         (0, 0)
+0117 0647 branch_eq    1
+0118 0713 branch       6
+0119 0030 getvarbit    7646720
+0120 0511 push         (0, 0)
+0121 0647 branch_eq    1
+0122 0713 branch       2
+0123 0511 push         (0, 0)
+0124 0592 istore       4
+0125 0713 branch       689
+0126 0030 getvarbit    5874176
+0127 0030 getvarbit    5874432
+0128 001d add          0
+0129 035e iload        0
+0130 03f2              1
+0131 0713 branch       10
+0132 0030 getvarbit    7643392
+0133 0511 push         (0, 0)
+0134 0647 branch_eq    1
+0135 0713 branch       6
+0136 0030 getvarbit    7643648
+0137 0511 push         (0, 0)
+0138 0647 branch_eq    1
+0139 0713 branch       2
+0140 0511 push         (0, 0)
+0141 0592 istore       4
+0142 0713 branch       672
+0143 0030 getvarbit    5878784
+0144 035e iload        0
+0145 03f2              1
+0146 0713 branch       6
+0147 0030 getvarbit    7648000
+0148 0511 push         (0, 0)
+0149 0647 branch_eq    1
+0150 0713 branch       2
+0151 0511 push         (0, 0)
+0152 0592 istore       4
+0153 0713 branch       661
+0154 0030 getvarbit    5879040
+0155 035e iload        0
+0156 03f2              1
+0157 0713 branch       6
+0158 0030 getvarbit    7648256
+0159 0511 push         (0, 0)
+0160 0647 branch_eq    1
+0161 0713 branch       2
+0162 0511 push         (0, 0)
+0163 0592 istore       4
+0164 0713 branch       650
+0165 0030 getvarbit    5875456
+0166 035e iload        0
+0167 03f2              1
+0168 0713 branch       6
+0169 0030 getvarbit    7644672
+0170 0511 push         (0, 0)
+0171 0647 branch_eq    1
+0172 0713 branch       2
+0173 0511 push         (0, 0)
+0174 0592 istore       4
+0175 0713 branch       639
+0176 0030 getvarbit    5874688
+0177 035e iload        0
+0178 03f2              1
+0179 0713 branch       6
+0180 0030 getvarbit    7643904
+0181 0511 push         (0, 0)
+0182 0647 branch_eq    1
+0183 0713 branch       2
+0184 0511 push         (0, 0)
+0185 0592 istore       4
+0186 0713 branch       628
+0187 0030 getvarbit    5877760
+0188 0030 getvarbit    5878016
+0189 001d add          0
+0190 035e iload        0
+0191 03f2              1
+0192 0713 branch       10
+0193 0030 getvarbit    7646976
+0194 0511 push         (0, 0)
+0195 0647 branch_eq    1
+0196 0713 branch       6
+0197 0030 getvarbit    7647232
+0198 0511 push         (0, 0)
+0199 0647 branch_eq    1
+0200 0713 branch       2
+0201 0511 push         (0, 0)
+0202 0592 istore       4
+0203 0713 branch       611
+0204 0030 getvarbit    5878272
+0205 0030 getvarbit    5878528
+0206 001d add          0
+0207 035e iload        0
+0208 03f2              1
+0209 0713 branch       10
+0210 0030 getvarbit    7647488
+0211 0511 push         (0, 0)
+0212 0647 branch_eq    1
+0213 0713 branch       6
+0214 0030 getvarbit    7647744
+0215 0511 push         (0, 0)
+0216 0647 branch_eq    1
+0217 0713 branch       2
+0218 0511 push         (0, 0)
+0219 0592 istore       4
+0220 0713 branch       594
+0221 0030 getvarbit    5879296
+0222 035e iload        0
+0223 03f2              1
+0224 0713 branch       6
+0225 0030 getvarbit    7648512
+0226 0511 push         (0, 0)
+0227 0647 branch_eq    1
+0228 0713 branch       2
+0229 0511 push         (0, 0)
+0230 0592 istore       4
+0231 0713 branch       583
+0232 0030 getvarbit    5879552
+0233 035e iload        0
+0234 03f2              1
+0235 0713 branch       6
+0236 0030 getvarbit    7648768
+0237 0511 push         (0, 0)
+0238 0647 branch_eq    1
+0239 0713 branch       2
+0240 0511 push         (0, 0)
+0241 0592 istore       4
+0242 0713 branch       572
+0243 0030 getvarbit    5876480
+0244 035e iload        0
+0245 03f2              1
+0246 0713 branch       6
+0247 0030 getvarbit    7645696
+0248 0511 push         (0, 0)
+0249 0647 branch_eq    1
+0250 0713 branch       2
+0251 0511 push         (0, 0)
+0252 0592 istore       4
+0253 0713 branch       561
+0254 0030 getvarbit    5875712
+0255 035e iload        0
+0256 03f2              1
+0257 0713 branch       6
+0258 0030 getvarbit    7644928
+0259 0511 push         (0, 0)
+0260 0647 branch_eq    1
+0261 0713 branch       2
+0262 0511 push         (0, 0)
+0263 0592 istore       4
+0264 0713 branch       550
+0265 0030 getvarbit    5880320
+0266 0030 getvarbit    5880576
+0267 001d add          0
+0268 035e iload        0
+0269 03f2              1
+0270 0713 branch       10
+0271 0030 getvarbit    7649536
+0272 0511 push         (0, 0)
+0273 0647 branch_eq    1
+0274 0713 branch       6
+0275 0030 getvarbit    7649792
+0276 0511 push         (0, 0)
+0277 0647 branch_eq    1
+0278 0713 branch       2
+0279 0511 push         (0, 0)
+0280 0592 istore       4
+0281 0713 branch       533
+0282 0030 getvarbit    7332608
+0283 035e iload        0
+0284 03f2              1
+0285 0713 branch       6
+0286 0030 getvarbit    7650048
+0287 0511 push         (0, 0)
+0288 0647 branch_eq    1
+0289 0713 branch       2
+0290 0511 push         (0, 0)
+0291 0592 istore       4
+0292 0713 branch       522
+0293 0030 getvarbit    7332864
+0294 035e iload        0
+0295 03f2              1
+0296 0713 branch       6
+0297 0030 getvarbit    7650304
+0298 0511 push         (0, 0)
+0299 0647 branch_eq    1
+0300 0713 branch       2
+0301 0511 push         (0, 0)
+0302 0592 istore       4
+0303 0713 branch       511
+0304 0030 getvarbit    7895552
+0305 0030 getvarbit    7896576
+0306 001d add          0
+0307 035e iload        0
+0308 03f2              1
+0309 0713 branch       10
+0310 0030 getvarbit    7897600
+0311 0511 push         (0, 0)
+0312 0647 branch_eq    1
+0313 0713 branch       6
+0314 0030 getvarbit    7649792
+0315 0511 push         (0, 0)
+0316 0647 branch_eq    1
+0317 0713 branch       2
+0318 0511 push         (0, 0)
+0319 0592 istore       4
+0320 0713 branch       494
+0321 0030 getvarbit    7895808
+0322 0030 getvarbit    7896832
+0323 001d add          0
+0324 035e iload        0
+0325 03f2              1
+0326 0713 branch       10
+0327 0030 getvarbit    7897856
+0328 0511 push         (0, 0)
+0329 0647 branch_eq    1
+0330 0713 branch       6
+0331 0030 getvarbit    7898880
+0332 0511 push         (0, 0)
+0333 0647 branch_eq    1
+0334 0713 branch       2
+0335 0511 push         (0, 0)
+0336 0592 istore       4
+0337 0713 branch       477
+0338 0030 getvarbit    7895296
+0339 0030 getvarbit    7896320
+0340 001d add          0
+0341 035e iload        0
+0342 03f2              1
+0343 0713 branch       10
+0344 0030 getvarbit    7897344
+0345 0511 push         (0, 0)
+0346 0647 branch_eq    1
+0347 0713 branch       6
+0348 0030 getvarbit    7898368
+0349 0511 push         (0, 0)
+0350 0647 branch_eq    1
+0351 0713 branch       2
+0352 0511 push         (0, 0)
+0353 0592 istore       4
+0354 0713 branch       460
+0355 0030 getvarbit    7895040
+0356 0030 getvarbit    7896064
+0357 001d add          0
+0358 035e iload        0
+0359 03f2              1
+0360 0713 branch       10
+0361 0030 getvarbit    7897088
+0362 0511 push         (0, 0)
+0363 0647 branch_eq    1
+0364 0713 branch       6
+0365 0030 getvarbit    7898112
+0366 0511 push         (0, 0)
+0367 0647 branch_eq    1
+0368 0713 branch       2
+0369 0511 push         (0, 0)
+0370 0592 istore       4
+0371 0713 branch       443
+0372 0030 getvarbit    8351744
+0373 035e iload        0
+0374 03f2              1
+0375 0713 branch       6
+0376 0030 getvarbit    8352000
+0377 0511 push         (0, 0)
+0378 0647 branch_eq    1
+0379 0713 branch       2
+0380 0511 push         (0, 0)
+0381 0592 istore       4
+0382 0713 branch       432
+0383 0030 getvarbit    8926464
+0384 035e iload        0
+0385 03f2              1
+0386 0713 branch       6
+0387 0030 getvarbit    8926720
+0388 0511 push         (0, 0)
+0389 0647 branch_eq    1
+0390 0713 branch       2
+0391 0511 push         (0, 0)
+0392 0592 istore       4
+0393 0713 branch       421
+0394 0030 getvarbit    9261568
+0395 035e iload        0
+0396 03f2              1
+0397 0713 branch       6
+0398 0030 getvarbit    9261824
+0399 0511 push         (0, 0)
+0400 0647 branch_eq    1
+0401 0713 branch       2
+0402 0511 push         (0, 0)
+0403 0592 istore       4
+0404 0713 branch       410
+0405 0030 getvarbit    10384896
+0406 035e iload        0
+0407 03f2              1
+0408 0713 branch       6
+0409 0030 getvarbit    10385152
+0410 0511 push         (0, 0)
+0411 0647 branch_eq    1
+0412 0713 branch       2
+0413 0511 push         (0, 0)
+0414 0592 istore       4
+0415 0713 branch       399
+0416 0030 getvarbit    10508800
+0417 0030 getvarbit    10508544
+0418 001d add          0
+0419 035e iload        0
+0420 03f2              1
+0421 0713 branch       10
+0422 0030 getvarbit    10510336
+0423 0511 push         (0, 0)
+0424 0647 branch_eq    1
+0425 0713 branch       6
+0426 0030 getvarbit    10510080
+0427 0511 push         (0, 0)
+0428 0647 branch_eq    1
+0429 0713 branch       2
+0430 0511 push         (0, 0)
+0431 0592 istore       4
+0432 0713 branch       382
+0433 0030 getvarbit    10509312
+0434 0030 getvarbit    10509056
+0435 001d add          0
+0436 035e iload        0
+0437 03f2              1
+0438 0713 branch       10
+0439 0030 getvarbit    10510848
+0440 0511 push         (0, 0)
+0441 0647 branch_eq    1
+0442 0713 branch       6
+0443 0030 getvarbit    10510592
+0444 0511 push         (0, 0)
+0445 0647 branch_eq    1
+0446 0713 branch       2
+0447 0511 push         (0, 0)
+0448 0592 istore       4
+0449 0713 branch       365
+0450 0030 getvarbit    10509824
+0451 0030 getvarbit    10509568
+0452 001d add          0
+0453 035e iload        0
+0454 03f2              1
+0455 0713 branch       10
+0456 0030 getvarbit    10511360
+0457 0511 push         (0, 0)
+0458 0647 branch_eq    1
+0459 0713 branch       6
+0460 0030 getvarbit    10511104
+0461 0511 push         (0, 0)
+0462 0647 branch_eq    1
+0463 0713 branch       2
+0464 0511 push         (0, 0)
+0465 0592 istore       4
+0466 0713 branch       348
+0467 0030 getvarbit    10611456
+0468 0030 getvarbit    10611200
+0469 001d add          0
+0470 035e iload        0
+0471 03f2              1
+0472 0713 branch       10
+0473 0030 getvarbit    10612992
+0474 0511 push         (0, 0)
+0475 0647 branch_eq    1
+0476 0713 branch       6
+0477 0030 getvarbit    10612736
+0478 0511 push         (0, 0)
+0479 0647 branch_eq    1
+0480 0713 branch       2
+0481 0511 push         (0, 0)
+0482 0592 istore       4
+0483 0713 branch       331
+0484 0030 getvarbit    10611968
+0485 0030 getvarbit    10611712
+0486 001d add          0
+0487 035e iload        0
+0488 03f2              1
+0489 0713 branch       10
+0490 0030 getvarbit    10613504
+0491 0511 push         (0, 0)
+0492 0647 branch_eq    1
+0493 0713 branch       6
+0494 0030 getvarbit    10613248
+0495 0511 push         (0, 0)
+0496 0647 branch_eq    1
+0497 0713 branch       2
+0498 0511 push         (0, 0)
+0499 0592 istore       4
+0500 0713 branch       314
+0501 0030 getvarbit    10612480
+0502 0030 getvarbit    10612224
+0503 001d add          0
+0504 035e iload        0
+0505 03f2              1
+0506 0713 branch       10
+0507 0030 getvarbit    10614016
+0508 0511 push         (0, 0)
+0509 0647 branch_eq    1
+0510 0713 branch       6
+0511 0030 getvarbit    10613760
+0512 0511 push         (0, 0)
+0513 0647 branch_eq    1
+0514 0713 branch       2
+0515 0511 push         (0, 0)
+0516 0592 istore       4
+0517 0713 branch       297
+0518 0030 getvarbit    11114496
+0519 0030 getvarbit    11114240
+0520 001d add          0
+0521 035e iload        0
+0522 03f2              1
+0523 0713 branch       10
+0524 0030 getvarbit    11116032
+0525 0511 push         (0, 0)
+0526 0647 branch_eq    1
+0527 0713 branch       6
+0528 0030 getvarbit    11115776
+0529 0511 push         (0, 0)
+0530 0647 branch_eq    1
+0531 0713 branch       2
+0532 0511 push         (0, 0)
+0533 0592 istore       4
+0534 0713 branch       280
+0535 0030 getvarbit    11115008
+0536 0030 getvarbit    11114752
+0537 001d add          0
+0538 035e iload        0
+0539 03f2              1
+0540 0713 branch       10
+0541 0030 getvarbit    11116544
+0542 0511 push         (0, 0)
+0543 0647 branch_eq    1
+0544 0713 branch       6
+0545 0030 getvarbit    11116288
+0546 0511 push         (0, 0)
+0547 0647 branch_eq    1
+0548 0713 branch       2
+0549 0511 push         (0, 0)
+0550 0592 istore       4
+0551 0713 branch       263
+0552 0030 getvarbit    11115520
+0553 0030 getvarbit    11115264
+0554 001d add          0
+0555 035e iload        0
+0556 03f2              1
+0557 0713 branch       10
+0558 0030 getvarbit    11117056
+0559 0511 push         (0, 0)
+0560 0647 branch_eq    1
+0561 0713 branch       6
+0562 0030 getvarbit    11116800
+0563 0511 push         (0, 0)
+0564 0647 branch_eq    1
+0565 0713 branch       2
+0566 0511 push         (0, 0)
+0567 0592 istore       4
+0568 0713 branch       246
+0569 0030 getvarbit    12463872
+0570 0030 getvarbit    12464128
+0571 001d add          0
+0572 035e iload        0
+0573 03f2              1
+0574 0713 branch       10
+0575 0030 getvarbit    12464384
+0576 0511 push         (0, 0)
+0577 0647 branch_eq    1
+0578 0713 branch       6
+0579 0030 getvarbit    12464640
+0580 0511 push         (0, 0)
+0581 0647 branch_eq    1
+0582 0713 branch       2
+0583 0511 push         (0, 0)
+0584 0592 istore       4
+0585 0713 branch       229
+0586 0030 getvarbit    12619520
+0587 035e iload        0
+0588 03f2              1
+0589 0713 branch       6
+0590 0030 getvarbit    12619776
+0591 0511 push         (0, 0)
+0592 0647 branch_eq    1
+0593 0713 branch       2
+0594 0511 push         (0, 0)
+0595 0592 istore       4
+0596 0713 branch       218
+0597 0030 getvarbit    12730112
+0598 0030 getvarbit    12730368
+0599 001d add          0
+0600 035e iload        0
+0601 03f2              1
+0602 0713 branch       10
+0603 0030 getvarbit    12730624
+0604 0511 push         (0, 0)
+0605 0647 branch_eq    1
+0606 0713 branch       6
+0607 0030 getvarbit    12730880
+0608 0511 push         (0, 0)
+0609 0647 branch_eq    1
+0610 0713 branch       2
+0611 0511 push         (0, 0)
+0612 0592 istore       4
+0613 0713 branch       201
+0614 0030 getvarbit    10635776
+0615 0030 getvarbit    10636032
+0616 001d add          0
+0617 035e iload        0
+0618 03f2              1
+0619 0713 branch       10
+0620 0030 getvarbit    12832000
+0621 0511 push         (0, 0)
+0622 0647 branch_eq    1
+0623 0713 branch       6
+0624 0030 getvarbit    12832256
+0625 0511 push         (0, 0)
+0626 0647 branch_eq    1
+0627 0713 branch       2
+0628 0511 push         (0, 0)
+0629 0592 istore       4
+0630 0713 branch       184
+0631 0030 getvarbit    5518848
+0632 035e iload        0
+0633 03f2              1
+0634 0713 branch       6
+0635 0030 getvarbit    5519104
+0636 0511 push         (0, 0)
+0637 0647 branch_eq    1
+0638 0713 branch       2
+0639 0511 push         (0, 0)
+0640 0592 istore       4
+0641 0713 branch       173
+0642 0030 getvarbit    12884992
+0643 0030 getvarbit    12885248
+0644 001d add          0
+0645 035e iload        0
+0646 03f2              1
+0647 0713 branch       10
+0648 0030 getvarbit    12885504
+0649 0511 push         (0, 0)
+0650 0647 branch_eq    1
+0651 0713 branch       6
+0652 0030 getvarbit    12885760
+0653 0511 push         (0, 0)
+0654 0647 branch_eq    1
+0655 0713 branch       2
+0656 0511 push         (0, 0)
+0657 0592 istore       4
+0658 0713 branch       156
+0659 0030 getvarbit    13168640
+0660 0030 getvarbit    13168896
+0661 001d add          0
+0662 035e iload        0
+0663 03f2              1
+0664 0713 branch       10
+0665 0030 getvarbit    13169152
+0666 0511 push         (0, 0)
+0667 0647 branch_eq    1
+0668 0713 branch       6
+0669 0030 getvarbit    13169408
+0670 0511 push         (0, 0)
+0671 0647 branch_eq    1
+0672 0713 branch       2
+0673 0511 push         (0, 0)
+0674 0592 istore       4
+0675 0713 branch       139
+0676 0030 getvarbit    13640448
+0677 035e iload        0
+0678 03f2              1
+0679 0713 branch       6
+0680 0030 getvarbit    13640960
+0681 0511 push         (0, 0)
+0682 0647 branch_eq    1
+0683 0713 branch       2
+0684 0511 push         (0, 0)
+0685 0592 istore       4
+0686 0713 branch       128
+0687 0030 getvarbit    13640704
+0688 035e iload        0
+0689 03f2              1
+0690 0713 branch       6
+0691 0030 getvarbit    13641216
+0692 0511 push         (0, 0)
+0693 0647 branch_eq    1
+0694 0713 branch       2
+0695 0511 push         (0, 0)
+0696 0592 istore       4
+0697 0713 branch       117
+0698 0030 getvarbit    13996544
+0699 0030 getvarbit    13996800
+0700 001d add          0
+0701 035e iload        0
+0702 03f2              1
+0703 0713 branch       10
+0704 0030 getvarbit    13997056
+0705 0511 push         (0, 0)
+0706 0647 branch_eq    1
+0707 0713 branch       6
+0708 0030 getvarbit    13997312
+0709 0511 push         (0, 0)
+0710 0647 branch_eq    1
+0711 0713 branch       2
+0712 0511 push         (0, 0)
+0713 0592 istore       4
+0714 0713 branch       100
+0715 0030 getvarbit    14266880
+0716 0030 getvarbit    14267136
+0717 001d add          0
+0718 035e iload        0
+0719 03f2              1
+0720 0713 branch       10
+0721 0030 getvarbit    14268416
+0722 0511 push         (0, 0)
+0723 0647 branch_eq    1
+0724 0713 branch       6
+0725 0030 getvarbit    14268672
+0726 0511 push         (0, 0)
+0727 0647 branch_eq    1
+0728 0713 branch       2
+0729 0511 push         (0, 0)
+0730 0592 istore       4
+0731 0713 branch       83
+0732 0030 getvarbit    14267392
+0733 0030 getvarbit    14267648
+0734 001d add          0
+0735 035e iload        0
+0736 03f2              1
+0737 0713 branch       10
+0738 0030 getvarbit    14268928
+0739 0511 push         (0, 0)
+0740 0647 branch_eq    1
+0741 0713 branch       6
+0742 0030 getvarbit    14269184
+0743 0511 push         (0, 0)
+0744 0647 branch_eq    1
+0745 0713 branch       2
+0746 0511 push         (0, 0)
+0747 0592 istore       4
+0748 0713 branch       66
+0749 0030 getvarbit    14267904
+0750 0030 getvarbit    14268160
+0751 001d add          0
+0752 035e iload        0
+0753 03f2              1
+0754 0713 branch       10
+0755 0030 getvarbit    14269440
+0756 0511 push         (0, 0)
+0757 0647 branch_eq    1
+0758 0713 branch       6
+0759 0030 getvarbit    14269696
+0760 0511 push         (0, 0)
+0761 0647 branch_eq    1
+0762 0713 branch       2
+0763 0511 push         (0, 0)
+0764 0592 istore       4
+0765 0713 branch       49
+0766 0030 getvarbit    14332672
+0767 035e iload        0
+0768 03f2              1
+0769 0713 branch       6
+0770 0030 getvarbit    14332928
+0771 0511 push         (0, 0)
+0772 0647 branch_eq    1
+0773 0713 branch       2
+0774 0511 push         (0, 0)
+0775 0592 istore       4
+0776 0713 branch       38
+0777 0030 getvarbit    14895872
+0778 0030 getvarbit    14896128
+0779 001d add          0
+0780 035e iload        0
+0781 03f2              1
+0782 0713 branch       10
+0783 0030 getvarbit    14896384
+0784 0511 push         (0, 0)
+0785 0647 branch_eq    1
+0786 0713 branch       6
+0787 0030 getvarbit    14896640
+0788 0511 push         (0, 0)
+0789 0647 branch_eq    1
+0790 0713 branch       2
+0791 0511 push         (0, 0)
+0792 0592 istore       4
+0793 0713 branch       21
+0794 0030 getvarbit    15549952
+0795 035e iload        0
+0796 03f2              1
+0797 0713 branch       6
+0798 0030 getvarbit    15550464
+0799 0511 push         (0, 0)
+0800 0647 branch_eq    1
+0801 0713 branch       2
+0802 0511 push         (0, 0)
+0803 0592 istore       4
+0804 0713 branch       10
+0805 0030 getvarbit    15550208
+0806 035e iload        0
+0807 03f2              1
+0808 0713 branch       6
+0809 0030 getvarbit    15550720
+0810 0511 push         (0, 0)
+0811 0647 branch_eq    1
+0812 0713 branch       2
+0813 0511 push         (0, 0)
+0814 0592 istore       4
+0815 035e iload        3
+0816 0511 push         (0, 1)
+0817 001d add          0
+0818 0592 istore       3
+0819 0713 branch       -805
+0820 035e iload        4
+0821 0495 return       0
+0822 0511 push         (0, 0)
+0823 0495 return       0
+SWITCHES [{1: 1, 2: 12, 3: 23, 4: 34, 5: 45, 6: 62, 7: 73, 8: 84, 9: 101, 10: 118, 11: 129, 12: 140, 13: 151, 14: 162, 15: 179, 16: 196, 17: 207, 18: 218, 19: 229, 20: 240, 21: 257, 22: 268, 26: 279, 25: 296, 23: 313, 24: 330, 27: 347, 28: 358, 29: 369, 30: 380, 31: 391, 32: 408, 33: 425, 34: 442, 35: 459, 36: 476, 37: 493, 38: 510, 39: 527, 40: 544, 41: 561, 42: 572, 43: 589, 44: 606, 45: 617, 46: 634, 47: 651, 48: 662, 49: 673, 50: 690, 51: 707, 52: 724, 53: 741, 54: 752, 56: 769, 57: 780}]

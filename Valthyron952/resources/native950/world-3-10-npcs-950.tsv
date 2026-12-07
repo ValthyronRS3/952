@@ -1,0 +1,58 @@
+# world-3-10: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 1536..2047, y 5120..5631.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 32 rows over 10 distinct ids and 4 regions; 0 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 1603..1904, y 5252..5595.
+# Wiki pages this block draws from, most pins first:
+#   [[Waterfiend]] x15; [[Greater demon]] x7; [[Hellhound]] x7; [[Ellamaria]] x1; [[Wizard Acantha]] x1
+#   [[Wizard Korvak]] x1
+8175	1904	5595	0	0	Ellamaria	world-3-10
+4700	1603	5256	0	5	Greater demon	world-3-10
+83	1609	5257	0	5	Greater demon	world-3-10
+4699	1612	5252	0	5	Greater demon	world-3-10
+4699	1613	5259	0	5	Greater demon	world-3-10
+4698	1617	5263	0	5	Greater demon	world-3-10
+4701	1620	5256	0	5	Greater demon	world-3-10
+83	1626	5257	0	5	Greater demon	world-3-10
+49	1637	5254	0	5	Hellhound	world-3-10
+49	1639	5256	0	5	Hellhound	world-3-10
+49	1640	5252	0	5	Hellhound	world-3-10
+49	1643	5257	0	5	Hellhound	world-3-10
+49	1644	5253	0	5	Hellhound	world-3-10
+49	1648	5253	0	5	Hellhound	world-3-10
+49	1648	5257	0	5	Hellhound	world-3-10
+5361	1738	5343	0	5	Waterfiend	world-3-10
+5361	1738	5348	0	5	Waterfiend	world-3-10
+5361	1738	5352	0	5	Waterfiend	world-3-10
+5361	1741	5356	0	5	Waterfiend	world-3-10
+5361	1742	5342	0	5	Waterfiend	world-3-10
+5361	1746	5340	0	5	Waterfiend	world-3-10
+5361	1747	5363	0	5	Waterfiend	world-3-10
+5361	1751	5342	0	5	Waterfiend	world-3-10
+5361	1752	5351	0	5	Waterfiend	world-3-10
+5361	1755	5355	0	5	Waterfiend	world-3-10
+5361	1755	5360	0	5	Waterfiend	world-3-10
+5361	1757	5361	0	5	Waterfiend	world-3-10
+5361	1763	5361	0	5	Waterfiend	world-3-10
+5361	1766	5363	0	5	Waterfiend	world-3-10
+5361	1767	5359	0	5	Waterfiend	world-3-10
+8031	1692	5471	2	0	Wizard Acantha	world-3-10
+8029	1701	5474	2	0	Wizard Korvak	world-3-10

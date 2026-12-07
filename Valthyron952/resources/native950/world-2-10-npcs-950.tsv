@@ -1,0 +1,91 @@
+# world-2-10: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 1024..1535, y 5120..5631.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 65 rows over 16 distinct ids and 8 regions; 9 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 1037..1398, y 5397..5564.
+# Wiki pages this block draws from, most pins first:
+#   [[Rabbit]] x14; [[Bird]] x8; [[Gull]] x7; [[Apropos (Gower Quest)]] x6; [[Commander Zilyana]] x6
+#   [[General Graardor]] x6; [[Man (Gower Quest)]] x6; [[Nex]] x6; [[Captain Haskell]] x1; [[Creature]] x1
+22863	1061	5399	1	0	Apropos	world-2-10
+22863	1113	5416	1	0	Apropos	world-2-10
+22863	1177	5416	1	0	Apropos	world-2-10
+22863	1241	5416	1	0	Apropos	world-2-10
+22863	1317	5399	1	0	Apropos	world-2-10
+22863	1381	5399	1	0	Apropos	world-2-10
+1475	1046	5547	1	5	Bird	world-2-10
+1476	1050	5542	1	5	Bird	world-2-10
+1475	1051	5550	1	5	Bird	world-2-10
+1476	1055	5538	1	5	Bird	world-2-10
+1476	1061	5547	1	5	Bird	world-2-10
+1476	1063	5543	1	5	Bird	world-2-10
+1475	1064	5544	1	5	Bird	world-2-10
+1475	1066	5546	1	5	Bird	world-2-10
+22864	1254	5397	1	0	Captain Haskell	world-2-10
+22851	1071	5398	0	0	Commander Zilyana	world-2-10
+22851	1135	5398	0	0	Commander Zilyana	world-2-10
+22851	1199	5398	0	0	Commander Zilyana	world-2-10
+22851	1263	5398	0	0	Commander Zilyana	world-2-10
+22851	1327	5398	0	0	Commander Zilyana	world-2-10
+22851	1391	5398	0	0	Commander Zilyana	world-2-10
+22862	1177	5404	0	0	Creature	world-2-10
+22850	1074	5401	1	0	General Graardor	world-2-10
+22850	1138	5401	1	0	General Graardor	world-2-10
+22850	1202	5401	1	0	General Graardor	world-2-10
+22850	1266	5401	1	0	General Graardor	world-2-10
+22850	1330	5401	1	0	General Graardor	world-2-10
+22850	1394	5401	1	0	General Graardor	world-2-10
+146	1037	5547	0	0	Gull	world-2-10
+146	1038	5562	0	0	Gull	world-2-10
+146	1061	5564	0	0	Gull	world-2-10
+146	1064	5563	0	0	Gull	world-2-10
+146	1072	5562	0	0	Gull	world-2-10
+146	1073	5536	0	0	Gull	world-2-10
+146	1077	5546	0	0	Gull	world-2-10
+22826	1256	5400	1	0	Guthix	world-2-10
+22860	1071	5416	1	0	Man	world-2-10
+22860	1135	5416	1	0	Man	world-2-10
+22860	1199	5416	1	0	Man	world-2-10
+22860	1263	5416	1	0	Man	world-2-10
+22860	1327	5416	1	0	Man	world-2-10
+22860	1391	5416	1	0	Man	world-2-10
+22865	1191	5403	0	0	Mod Raven	world-2-10
+22849	1078	5401	1	0	Nex	world-2-10
+22849	1142	5401	1	0	Nex	world-2-10
+22849	1206	5401	1	0	Nex	world-2-10
+22849	1270	5401	1	0	Nex	world-2-10
+22849	1334	5401	1	0	Nex	world-2-10
+22849	1398	5401	1	0	Nex	world-2-10
+1194	1049	5542	1	5	Rabbit	world-2-10
+1194	1049	5545	1	5	Rabbit	world-2-10
+1194	1051	5545	1	5	Rabbit	world-2-10
+1193	1053	5538	1	5	Rabbit	world-2-10
+1193	1053	5553	1	5	Rabbit	world-2-10
+1194	1053	5556	1	5	Rabbit	world-2-10
+1194	1055	5535	1	5	Rabbit	world-2-10
+1194	1057	5535	1	5	Rabbit	world-2-10
+1194	1058	5554	1	5	Rabbit	world-2-10
+1193	1059	5538	1	5	Rabbit	world-2-10
+1194	1060	5535	1	5	Rabbit	world-2-10
+1194	1062	5545	1	5	Rabbit	world-2-10
+1194	1064	5547	1	5	Rabbit	world-2-10
+1194	1065	5542	1	5	Rabbit	world-2-10
+22846	1126	5411	1	0	Sueros	world-2-10
+22800	1118	5471	0	0	Thordur	world-2-10

@@ -1,0 +1,70 @@
+{{Dialogue|scenery}}
+
+==Inspect==
+===Weedy===
+====Untreated====
+* {{RSFont|This is a herb patch. The soil has not been treated. The patch needs weeding.}}
+====Treated====
+* {{RSFont|This is a herb patch. The soil has been treated with [compost/supercompost/ultracompost]. The patch needs weeding.}}
+
+===Cleared===
+====Untreated====
+* {{RSFont|This is a herb patch. The soil has not been treated. The patch is empty and weeded.}}
+====Treated====
+* {{RSFont|This is a herb patch. The soil has been treated with [compost/supercompost/ultracompost]. The patch is empty and weeded.}}
+
+===Planted===
+====Growing====
+* {{Tcond|Untreated:}}
+** {{RSFont|This is a herb patch. It contains: {{Colour|#00BB00|[number] x [herb name] seed.}} The soil has not been treated. The patch has something growing in it.}}
+* {{Tcond|Treated:}}
+** {{RSFont|This is a herb patch. It contains: {{Colour|#00BB00|[number] x [herb name] seed.}} The soil has been treated with [compost/supercompost/ultracompost]. The patch has something growing in it.}}
+====Diseased====
+* {{Tcond|Untreated:}}
+** {{RSFont|This is a herb patch. It contains: {{Colour|#00BB00|[number] x [herb name] seed.}} The soil has not been treated. The patch is diseased and needs attending to.}}
+* {{Tcond|Treated:}}
+** {{RSFont|This is a herb patch. It contains: {{Colour|#00BB00|[number] x [herb name] seed.}} The soil has been treated with [compost/supercompost/ultracompost]. The patch is diseased and needs attending to.}}
+====Fully grown====
+* {{Tcond|Untreated:}}
+** {{RSFont|This is a herb patch. It contains: {{Colour|#00BB00|[number] x [herb name] seed.}} The soil has not been treated. The patch is fully grown.}}
+* {{Tcond|Treated:}}
+** {{RSFont|This is a herb patch. It contains: {{Colour|#00BB00|[number] x [herb name] seed.}} The soil has been treated with [compost/supercompost/ultracompost]. The patch is fully grown.}}
+
+==Guide==
+* {{Tact|(The skillguide for Farming opens with "Herbs" selected.)}}
+
+==Configure==
+* {{Tact|(The following is shown in an interface titled "SELECT AN OPTION":}}
+** {{RSFont|Default number of seeds to plant:|colour=#F0BE79}}
+*** {{Topt|1. 1 Seed (Minimum: 3 herbs)}}
+**** {{Tact|(The interface closes.)}}
+**** {{RSFont|You will now plant 1 seed by default.}}
+*** {{Topt|2. 2 Seeds (Minimum: 5 herbs)}}
+**** {{Tact|(The interface closes.)}}
+**** {{RSFont|You will now plant 2 seeds by default.}}
+*** {{Topt|3. 4 Seeds (Minimum: 8 herbs)}}
+**** {{Tact|(The interface closes.)}}
+**** {{RSFont|You will now plant 4 seeds by default.}}
+*** {{Topt|4. 7 Seeds (Minimum: 12 herbs)}}
+**** {{Tact|(The interface closes.)}}
+**** {{RSFont|You will now plant 7 seeds by default.}}
+*** {{Topt|5. 10 Seeds (Minimum: 15 herbs)}}
+**** {{Tact|(The interface closes.)}}
+**** {{RSFont|You will now plant 10 seeds by default.}}
+*** {{Topt|6. Ask me each time I plant a seed.}}
+**** {{Tact|(The interface closes.)}}
+**** {{RSFont|You will be asked how many seeds to plant each time you attempt to plant a seed.}}
+
+==Rake==
+* {{Qact|The player starts raking the herb patch.}}
+* {{Tcond|Without free backpack space:}}
+** {{Tact|The weeds drop on the ground.}}
+* {{Tcond|Witth free backpack space:}}
+** {{Tact|receives=[[weeds]]}}
+
+==Planting herb seeds==
+* {{Tact|removes=herb seeds}}
+* {{Qact|The herbs appear in the patch.}}
+* {{RSFont|You plant [number] [herb type] seeds in the herb patch.}}
+* {{Tact|(With Speedy Growth unlocked:)}}
+** {{RSFont|Your advanced druidic training allows you to skip a growth stage.}}

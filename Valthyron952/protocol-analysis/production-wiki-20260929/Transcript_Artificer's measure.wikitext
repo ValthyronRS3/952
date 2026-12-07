@@ -1,0 +1,47 @@
+﻿{{Dialogue|item}}
+
+==Tooltip==
+{{Item Tooltip|
+<poem>
+{{Colour|#EBE0BC|The scrolls of dexterity and proficiency effects have a 25% increased chance to occur.
+Whenever either dexterity or proficiency occurs, you gain 'Artificer's Focus', granting you 0.5% increased experience in Crafting and Construction for 5 minutes. This effect stacks up to 10 times.
+While glassblowing or crafting urns, you have a 5% chance to create a duplicate product.
+While training at harmonium harps, the Ithell clan blessing is always active.}}
+</poem>
+}}
+
+==Fill==
+{{tcond|If 100 gems of a given type are already stored:}}
+* {{RSFont|You can't store more of the following gem: [gem type].}}
+{{tcond|Attempting to store more gems than the artificer's measure can hold when fewer than 100 are already stored:}}
+* {{RSFont|You have reached the bag's maximum number of the following gem: [gem type].}}
+{{tcond|Attempting to store a single gem with fewer than 100 of that type stored:}} <!-- with filter off -->
+* {{RSFont|You have added the following gem to your artificer's measure: [gem type]{{sic}}}}
+{{tcond|Attempting to store multiple gems without exceeding 100 of that type stored:}} <!-- with filter off -->
+* {{RSFont|You have added the following gems to your artificer's measure: [gem type]{{sic}}}}
+
+==Empty into backpack==
+{{tcond|With only 1 available slot:}}
+* {{RSFont|You empty one gem into your inventory.}}
+{{tcond|With multiple available slots:}}
+* {{RSFont|You empty X gems into your inventory.}}
+
+==Empty into bank==
+* {{RSFont|Emptied [X] sapphire{{sic}}, [X] emeralds, [X] rubies, [X] diamonds and [X] dragonstones into your bank.}}
+
+==Withdraw==
+{{tcond|If a single gem type is stored:}}
+* {{tcond|With only 1 available slot or only 1 gem of the type stored:}}
+** {{RSFont|You take out a [gem type] out of the artificer's measure.}}
+* {{tcond|With multiple available slots and multiple of the gem type stored:}}
+** {{RSFont|You take [gems] out of the artificer's measure.}}
+{{tcond|If multiple gem types are stored:}}
+* {{tselect|Withdraw options:}}
+** {{topt|Withdraw [gems] ([gem count]).|cond=This option is shown for each stored gem type:}}
+*** {{tact|above}}
+
+==Picking up gems==
+{{tcond|When picking up a gem with fewer than 100 of that type stored:}}
+* {{RSFont|You add the gem to your artificer's measure.}}
+{{tcond|When picking up the 100th gem of a give type:}}
+* {{RSFont|You add the gem to your artificer's measure. It can hold no more: [gem type]{{sic}}|colour=red}}

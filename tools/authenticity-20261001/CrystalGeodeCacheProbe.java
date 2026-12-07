@@ -1,0 +1,2 @@
+import com.rs.cache.Cache;import com.rs.cache.loaders.ItemDefinitions;import java.nio.file.Paths;import java.util.Arrays;
+public class CrystalGeodeCacheProbe {public static void main(String[] args)throws Exception {Cache.initFlatReadOnly(Paths.get(args[0]));for(int id:new int[]{29558,4207,28547,28548,28549}){ItemDefinitions d=ItemDefinitions.getItemDefinitions(id);System.out.println(id+" "+d.getName()+" "+Arrays.toString(d.inventoryOptions)+" "+d.clientScriptData);}System.exit(0);}}

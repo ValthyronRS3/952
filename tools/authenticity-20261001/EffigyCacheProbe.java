@@ -1,0 +1,2 @@
+import com.rs.cache.Cache;import com.rs.cache.loaders.*;import java.nio.file.Paths;import java.util.Arrays;
+public class EffigyCacheProbe{public static void main(String[] args)throws Exception{Cache.initFlatReadOnly(Paths.get(args[0]));for(int id=18778;id<=18783;id++){ItemDefinitions d=ItemDefinitions.getItemDefinitions(id);System.out.println("ITEM "+id+" "+d.getName()+" "+Arrays.toString(d.inventoryOptions)+" "+d.clientScriptData);}NPCDefinitions d=NPCDefinitions.getNPCDefinitions(5931);System.out.println("NPC "+d.name+" "+Arrays.toString(d.menuOptions));System.exit(0);}}

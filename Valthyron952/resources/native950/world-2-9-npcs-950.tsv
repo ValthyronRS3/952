@@ -1,0 +1,67 @@
+# world-2-9: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 1024..1535, y 4608..5119.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 41 rows over 9 distinct ids and 3 regions; 1 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 1036..1523, y 4950..5109.
+# Wiki pages this block draws from, most pins first:
+#   [[Fish (angel fish)]] x9; [[Fish (discus)]] x9; [[Fish (paradise)]] x9; [[Fish (pearl danio)]] x9
+#   [[Bork]] x1; [[Goblin Maitre d']] x1; [[Golem guard]] x1; [[Golem's remains]] x1; [[Zarador]] x1
+19393	1282	5072	2	0	Bork	world-2-9
+6702	1036	5040	0	0	Fish	world-2-9
+6703	1037	5002	0	0	Fish	world-2-9
+6704	1037	5013	0	0	Fish	world-2-9
+6705	1037	5029	0	0	Fish	world-2-9
+6703	1038	5036	0	0	Fish	world-2-9
+6705	1041	5036	0	0	Fish	world-2-9
+6703	1042	5019	0	0	Fish	world-2-9
+6704	1042	5046	0	0	Fish	world-2-9
+6702	1043	5003	0	0	Fish	world-2-9
+6702	1043	5022	0	0	Fish	world-2-9
+6705	1044	5008	0	0	Fish	world-2-9
+6704	1044	5025	0	0	Fish	world-2-9
+6704	1051	5026	0	0	Fish	world-2-9
+6703	1051	5045	0	0	Fish	world-2-9
+6705	1052	5002	0	0	Fish	world-2-9
+6703	1054	5008	0	0	Fish	world-2-9
+6702	1054	5027	0	0	Fish	world-2-9
+6704	1054	5035	0	0	Fish	world-2-9
+6702	1056	5045	0	0	Fish	world-2-9
+6702	1057	5003	0	0	Fish	world-2-9
+6704	1057	5012	0	0	Fish	world-2-9
+6705	1057	5028	0	0	Fish	world-2-9
+6703	1059	5021	0	0	Fish	world-2-9
+6705	1060	5044	0	0	Fish	world-2-9
+6705	1066	5011	0	0	Fish	world-2-9
+6705	1066	5037	0	0	Fish	world-2-9
+6702	1068	5006	0	0	Fish	world-2-9
+6703	1068	5027	0	0	Fish	world-2-9
+6704	1070	5020	0	0	Fish	world-2-9
+6702	1071	5043	0	0	Fish	world-2-9
+6704	1072	5002	0	0	Fish	world-2-9
+6702	1073	5028	0	0	Fish	world-2-9
+6704	1073	5036	0	0	Fish	world-2-9
+6703	1074	5011	0	0	Fish	world-2-9
+6705	1074	5018	0	0	Fish	world-2-9
+6703	1077	5037	0	0	Fish	world-2-9
+19421	1302	5109	1	0	Goblin Maitre d'	world-2-9
+7497	1483	4950	0	5	Golem guard	world-2-9
+7498	1523	4957	0	0	Golem's remains	world-2-9
+19370	1316	5090	2	0	Zarador	world-2-9

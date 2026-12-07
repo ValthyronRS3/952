@@ -1,0 +1,109 @@
+{{Confuse|Gizmo dissolver}}
+{{Infobox Item
+|name = Equipment separator
+|image = [[File:Equipment separator.png]]
+|release = [[18 September]] [[2017]]
+|update = Invention Batch 2 Launch
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|gimstorage = Yes
+|stackable = Yes
+|options = Use, Destroy, Examine
+|disassembly = Yes
+|value = 10000
+|destroy = You must manufacture another one at an Invention workbench.
+|kept = reclaimable
+|examine = Separates an augmented item from its gizmos without dissolving either.
+|calcvalue = {#expr: {Matcost¦Clear¦raw} * 400 + {Matcost¦Ethereal¦raw} * 35 + {Matcost¦Precious¦raw} * 35 + {Matcost¦Protective¦raw} * 35 + {Matcost¦Undead¦raw} * 2}
+|weight = 0
+|id = 41079
+}}
+[[File:Equipment separator detail.png|left|100px]]
+The '''equipment separator''' is a [[Devices|device]] available at level 115 [[Invention]]. It can be used on [[Augmentation|augmented items]] of [[equipment level]] 15 and above to remove the [[gizmos]] from the item, without destroying either the gizmos or items. The item will remain augmented, retaining the item level and experience present on it. The separator will be the only object destroyed in the process, unless the item in question has a level over 17 or 19, where there is a 25% and 50% chance, respectively, for the separator to be saved. There is a confirmation prompt when using the separator on an augmented item.
+
+The use of a separator contrasts with other methods of modifying gizmos. Namely, using a separator removes ''all'' gizmos from the item intact—unlike a [[gizmo dissolver]], which targets just one and does ''not'' return the gizmo. Additionally, low level Invention tools could either keep the gizmos (by disassembly at item level 8 or higher, or [[equipment dissolver]]); or the item itself by using an [[augmentation dissolver]], depending on the relative value of each aspect. However, optimal combat gear usually has both: gizmos using expensive components ''and'' expensive base items, and the equipment separator gives the player the option to keep the item as well over those two methods. Thus, the equipment separator allows the player to sell the gear while upgrading (note that if the player is looking to sell the item also, an [[augmentation dissolver]] will still be required to remove the augmentation), or swap in differing gizmos tailored for different encounters without paying to recreate them.
+
+{{clear|left}}
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 3
+|facility = Inventor's workbench
+|skill1 = Invention
+|skill1lvl = 115
+|skill1boostable = Yes
+|skill1exp = 9000
+|discovery = Equipment separator
+|mat1 = Clear parts
+|mat1qty = 400
+|mat1cost = mat
+|mat2 = Ethereal components
+|mat2qty = 35
+|mat2cost = mat
+|mat3 = Precious components
+|mat3qty = 35
+|mat3cost = mat
+|mat4 = Protective components
+|mat4qty = 35
+|mat4cost = mat
+|mat5 = Undead components
+|mat5qty = 2
+|mat5cost = mat
+|output1 = Equipment separator
+|output1cost = no
+}}
+
+==Cost-effectiveness==
+With junk reduction 9, the estimated total cost of a separator is {{NoCoins|{{Calcvalue|Equipment separator}}|coins}}.
+
+Thus a separator is worth using if making a new gizmo with the same perks would cost more. Otherwise, using a [[gizmo dissolver]] and re-making the perks would be more cost-effective.
+
+Some common high-value gizmos which warrant using a separator include:
+;Combat
+* {{Perk link|Aftershock|1}} (or higher)
+* {{Perk link|Biting|3}} (or higher)
+* {{Perk link|Caroming|3}} (or higher)
+* {{Perk link|Caroming|4}} + {{perk link|Eruptive|2}} (combination gizmo)
+* {{perk link|Crackling|3}} + {{perk link|Venomblood}} (combination gizmo) (or higher)
+* {{Perk link|Devoted|4}}  + {{perk link|Impatient|4}} (combination gizmo)
+* {{Perk link|Equilibrium|4}}
+* {{Perk link|Eruptive|4}}  + {{perk link|Ruthless|3}} (combination gizmo)
+* {{Perk link|Lunging|4}}
+* {{Perk link|Planted Feet}}
+* {{Perk link|Precise|4}} + {{perk link|Eruptive|2}} (combination gizmo) (or higher)
+* {{Perk link|Relentless|5}}  + {{perk link|Crackling|4}} (combination gizmo)
+* {{Perk link|Scavenging|4}}
+
+;Skilling
+* {{Perk link|Honed|6}} + {{perk link|Prosper}} (combination gizmo)
+* {{Perk link|Fortune|3}}
+
+==Disassembly==
+{{Disassembly
+|level=1
+|category=default
+}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Gallery==
+<gallery mode="packed" heights="200">
+Equipment separator.gif|A player using an equipment separator
+</gallery>
+
+== Update history==
+{{UH|
+* {{UL|type=update|update=Shooting Star Refresh - This Week In RuneScape|date=16 December 2024}}
+** Equipment separators can now be stored in Group Ironman storage.
+
+* {{UL|type=patch|update=Patch Notes (13 January 2020)|date=13 January 2020}}
+** Fixed a typo when using an equipment separator on a non-augmented item.
+
+* {{UL|type=update|update=Invention Batch 2 Launch|date=18 September 2017}}
+** Added to game.
+}}
+
+{{Devices}}

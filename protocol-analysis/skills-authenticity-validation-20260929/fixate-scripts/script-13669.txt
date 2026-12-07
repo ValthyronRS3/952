@@ -1,0 +1,32 @@
+SCRIPT 13669 SWITCHES []
+0 0511 push         (0, 0)
+1 0592 istore       0
+2 0511 push         (0, 93)
+3 0615              0
+4 0592 istore       1
+5 035e iload        0
+6 035e iload        1
+7 03f2              1
+8 0713 branch       21
+9 01ca getvar       1861376
+10 035e iload        0
+11 0222              0
+12 0511 push         (0, 1)
+13 0647 branch_eq    1
+14 0713 branch       10
+15 0511 push         (0, 124649523)
+16 035e iload        0
+17 0109              0
+18 0511 push         (0, 1)
+19 0647 branch_eq    1
+20 0713 branch       4
+21 0511 push         (0, 2236962)
+22 008f              0
+23 0511 push         (0, 153)
+24 0716              0
+25 035e iload        0
+26 0511 push         (0, 1)
+27 001d add          0
+28 0592 istore       0
+29 0713 branch       -25
+30 0495 return       0

@@ -1,0 +1,35 @@
+# Melee ability expansion — cache950,2026-09-23
+
+The registry now covers all18 rows in enum10147. The12 established melee rows remain in Native950AbilityBook; Native950MeleeAbilityExpansion supplies Meteor Strike,Dive,Pulverise,Chaos Roar,Bladed Dive and Basic Attack. Upgrades/recasts replace a row at activation; they are not duplicate enum entries. Cache struct identity,level,kind,cost,gain,cooldown,equipment flags and animation enum are validated against the paired cache.
+
+Current RuneScape Wiki pages were fetched through the public parse API on2026-09-23 because normal page extraction was inconsistent. The March2026 combat modernisation and July2026 Dive change are relevant; old910/947 combat values and old search snippets are not authoritative for this revision.
+
+| Ability / system | Implemented behavior | Current source |
+|---|---|---|
+| Meteor Strike |220–250% primary plus8nearby;60% adrenaline;50ticks of melee-basic adrenaline×1.5 and0.45% passive per tick while melee wielded; exactly50payments; cacheweapon reach handles halberds|[Meteor Strike](https://runescape.wiki/w/Meteor_Strike)|
+| Pulverise |300–340%;60% adrenaline;two-handed melee; target damage×0.75 for50ticks; killing-blow refund50%|[Pulverise](https://runescape.wiki/w/Pulverise)|
+| Chaos Roar |100–120%;9% adrenaline;1Bloodlust; next melee ability within12ticks has damage×1.75, including complete bleeds/multi-hit/AoE, but only first channel hit|[Chaos Roar](https://runescape.wiki/w/Chaos_Roar)|
+| Dive |30Agility, no quest after20July2026; directed movement up to10tiles with actual cachecollision; nearby exact target fails if obstructed; far target uses nearest compass direction|[Dive](https://runescape.wiki/w/Dive)|
+| Bladed Dive |65Attack plus unlock; dual melee or melee with laceration boots; shares34tick cooldown with Dive; clicked ground gives movement only; attacking selected NPC damages on arrival75–95% plus8nearby,9%adrenaline; movement during global cooldown gives no damage/adrenaline|[Bladed Dive](https://runescape.wiki/w/Bladed_Dive)|
+| Greater Barge |75–95% plus5–7% per off-target tick,max10; movement up to10tiles, breaks bound and binds target11ticks; at8idle ticks enables next melee channel within10ticks to run independently|[Greater Barge](https://runescape.wiki/w/Greater_Barge)|
+| Greater Fury |120–140%; replaces same native Fury row; next melee non-bleed hit within25ticks guaranteed critical, consumed once|[Greater Fury](https://runescape.wiki/w/Greater_Fury)|
+| Greater Flurry |Current8hits at1tick spacing;4Bloodlust empowerment and missing-life scaling; extends active Berserk1tick per iteration|[Greater Flurry](https://runescape.wiki/w/Greater_Flurry)|
+| Dismember→Slaughter→Massacre |Base8×25–35% every2ticks/heal4%; second at60Attack:6×80–100% every3ticks/heal6%; third at75Attack:110–130% then6×100% every4ticks/heal12%;25%cost on recasts;40tick recast window refreshes on cast, original cooldown continues; all three DoTs coexist|[Dismember](https://runescape.wiki/w/Dismember),[Slaughter](https://runescape.wiki/w/Slaughter),[Massacre](https://runescape.wiki/w/Massacre)|
+| Overpower cape variant |Igneous Kal-Ket/Kal-Zuk changes the standard hit to2×280–340%|[Overpower](https://runescape.wiki/w/Overpower)|
+| Adaptive Strike |Existing single/dual behavior retained;two-handed hits primary plus8forward targets with independent target accuracy|[Adaptive Strike](https://runescape.wiki/w/Adaptive_Strike)|
+| Basic Attack |Placeable cache kind0 row dispatches established basic engine; no additional free hit or duplicate adrenaline|[Attack](https://runescape.wiki/w/Attack_(ability))|
+| Charged abilities |Backhand/Binding Shot/Impact gain second charge at54in their combat skill; Double Surge/Escape unlocks grant second independent cooldown; a second cast never resets first recharge|[Backhand](https://runescape.wiki/w/Backhand),[Binding Shot](https://runescape.wiki/w/Binding_Shot),[Impact](https://runescape.wiki/w/Impact),[Double Surge](https://runescape.wiki/w/Double_Surge),[Double Escape](https://runescape.wiki/w/Double_Escape)|
+
+Greater Barge retains channel classification, crits and damage modifiers, normal2026hit timings and live weapon damage while detached. Its Wiki prose has an internal5–12% typo: the tooltip, endpoint125–165%, calculated table and update history agree on5–7%, which is used here. Exact off-target tracking uses targetChanged callbacks from combat and marks all actual attacks; it does not simply infer idle time from a slow weapon's gap between attacks.
+
+Strength cape(+3baseDismember hits), Strength master cape(+3healing percentage points), and Masterwork Spear of Annihilation(+4Dismember/+3Slaughter/+3Massacre hits) use existing cache equipment data/names. Weapon switching does not retroactively alter ordinary bleed snapshots. Chaos multiplies the bleed base once; prayer,Berserk and criticals do not leak into those bleed calculations.
+
+## UI and validation
+
+Native950AbilityUnlockBindings separately derives unlocks,Greater variants and recast icons from pinned cache scripts8247,8248,15411 and11077. See `ability-unlock-bindings-2026-09-23.md`. Script parameter4030 is not used as a script id. No quest is marked complete just to colour an icon.
+
+`Native950MeleeAbilityExpansionTest` checks independent cooldown deadlines,recast timing,Chaos one-use/expiry,Meteor units/exact50payments,collision bounds/reverse walls,forward cone boundaries and off-target Barge timing. `Native950MeleeExpansionAcceptance` exercises disposable cache-backed actors through actual native combat phases and the existing bar activation route, with emitted native unlock/recast packets. It does not load real saves or claim live client rendering. The melee acceptance passed 2,213 checks across 132 actual combat ticks and 650 decoded native packets; output is in `melee-expansion-acceptance-2026-09-23.log`. The retained ability-bar regression also passed 17,794 checks, 99 encrypted inputs, and 4,870 decoded frames after its assertions were updated for independent charges, Dismember recasts, and delayed Ricochet returns. Its log is `ability-bar-expansion-regression-2026-09-23.log`. Full-suite results are recorded by the parent integration run.
+
+## Remaining fidelity limits
+
+The Wiki does not specify the precise cone angle for Adaptive Strike; the implementation uses a90-degree forward cone bounded by cacheweapon reach. This geometry is an explicit server interpretation and should be compared on screen. Invention Lunging and every max/comp-cape perk combination are not added here. Double Surge/Escape uses the default two-tick (1.2-second) second-use delay; the optional one-tick setting is not exposed yet. PvP-specific charge counts, adrenaline and exceptional movement-zone rules remain outside the current PvM combat engine. Destination selection uses the normal next tile/Attack packet after arming rather than an invented unverified client cursor script. Completely blocked far-Dive currently refuses without cooldown; Wiki describes that edge case as consuming cooldown. No completion claim should imply those details have been live-tested.

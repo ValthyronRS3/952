@@ -1,0 +1,41 @@
+{{Infobox Buff
+|name = Searing Winds
+|image = Searing Winds.png
+|release = [[16 December]] [[2025]]
+|update = Combat Styles Improvements - Ranged Beta.
+|members = No
+|displayedon = Self
+|desc = Searing Winds<br>- {{Contrast|#3B9A48|Ranged attacks}} deal an additional [number] (20% [[File:Ability damage.png|16px]]) bonus damage with each hit.
+|buffordebuff = Buff
+|cat = Offensive abilities
+|priority = 60
+|timer = Yes
+|stacks = No
+|id = 52801
+}}
+'''Searing Winds''' is a [[Buffs and debuffs|status effect]]. It adds flat damage to all ranged ability hits equal to 20% of the player's ability damage. 
+
+Searing Winds has a strong synergy with multi-hit abilities, so it is recommended to use it with [[Deadshot#with Igneous cape|Igneous Deadshot]] (8 hits), [[Rapid Fire]] (8 hits), [[Greater Ricochet]] (7 hits), [[Deadshot]] (4 hits), [[Ricochet]] (3 hits), [[Snap Shot]] (2 hits), or [[Piercing Shot]] (2 hits).
+
+In particular, each hit of [[Rapid Fire]] extends the duration of Searing Winds by 0.6 seconds. This means that Rapid Fire takes 4.8 seconds but adds 4.8 seconds to the duration.
+
+The extra damage is calculated on cast, meaning that if an ability is cast on the same tick the buff runs out, it will still benefit from the effect.
+
+==Status effect info==
+{{Infobox Buff details
+|trigger = Activating [[Galeshot]]
+|duration = 
+* 6 seconds
+* Each iteration of [[Rapid Fire]] increases the duration by 0.6 second
+** A maximum increase of {{#expr:0.6*8}} seconds per cast of Rapid Fire
+|effects = Causes each hit of Ranged abilities to be increased by 20% of ability damage
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Part 1 - Combat Style Modernisation|date=2 March 2026}}
+** Added to game.
+
+* {{UL|type=beta|update=Combat Styles Improvements - Ranged Beta.|date=16 December 2025}}
+** Added to beta.
+}}

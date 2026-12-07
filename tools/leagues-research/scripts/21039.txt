@@ -1,0 +1,23 @@
+// script 21039 args int=1 str=0
+0000 push                         1
+0001 iload                        0
+0002 op947_329                    0
+0003 sstore                       0
+0004 sload                        0
+0005 push                         ""
+0006 op947_3f                     0
+0007 push                         0
+0008 branch_eq                    1
+0009 branch                       3
+0010 push                         "Op name returned an empty string. Has the order of procs been changed? Ops should be setup first"
+0011 op947_164                    0
+0012 return                       0
+0013 push                         8799
+0014 sload                        0
+0015 iload                        0
+0016 push                         -1
+0017 push                         "sii"
+0018 iload                        0
+0019 op947_54b                    0
+0020 return                       0
+SWITCHES []

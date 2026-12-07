@@ -1,0 +1,103 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 13 of 110 rows are blocked.
+#
+# 110 source rows -> 110 placed rows over 86 distinct ids (0 duplicate id+tile, 0 refused).
+#
+# NPCSPAWNS burthorpe-taverley (29 Sep 2026): hand-edited against the current RS3 wiki - event/promo
+# NPCs removed, Council of Burthorpe wrappers resolved to their named forms, Ghommal added.
+# See temp/npcspawns/status/burthorpe-taverley-report.md.
+796	2918	3513	0	0	Achietties	burthorpe
+18203	2917	3538	0	0	Aoife Fairweather	burthorpe
+14906	2915	3540	0	0	Apprentice Clara	burthorpe
+17057	2898	3566	1	0	Armadyl	burthorpe
+14864	2929	3507	0	0	Ayleth Beaststalker	burthorpe
+1084	2921	3546	0	0	Breoca	burthorpe
+13697	2874	3565	0	0	Captain Jute	burthorpe
+14872	2914	3540	0	0	Carwen Essencebinder	burthorpe
+1089	2920	3526	0	0	Ceolburg	burthorpe
+15780	2888	3530	0	0	Challenge Mistress Fara	burthorpe
+14887	2931	3565	0	0	Chaplain Sarah	burthorpe
+1060	2918	3561	0	0	Commander Denulth	burthorpe
+26284	2892	3572	1	0	Commander Zilyana	burthorpe
+14988	2925	3560	0	0	Corporal Keymans	burthorpe
+26276	2893	3570	1	0	Doric	burthorpe
+8057	2942	3559	0	0	Doronbol	burthorpe
+14852	2925	3574	0	0	Drill Sergeant Hartman	burthorpe
+1082	2926	3551	0	0	Dunstan	burthorpe
+1072	2896	3568	0	0	Eadburg	burthorpe
+1080	2898	3564	1	0	Eohric	burthorpe
+586	2930	3550	0	0	Gaius	burthorpe
+26296	2895	3564	1	0	Glout	burthorpe
+19086	2886	3535	0	0	Gnome Banker	burthorpe
+4285	2879	3541	0	0	Ghommal	burthorpe
+1076	2897	3565	0	0	Guard	burthorpe
+1077	2899	3555	0	0	Guard	burthorpe
+4286	2866	3542	0	0	Harrallak Menarous	burthorpe
+1090	2914	3523	0	0	Hild	burthorpe
+26292	2894	3572	0	0	Icthlarin	burthorpe
+15018	2919	3525	0	0	Imperial guard	burthorpe
+15018	2921	3545	0	0	Imperial guard	burthorpe
+14877	2888	3501	0	0	Jack Oval	burthorpe
+27694	2898	3564	1	0	Juna	burthorpe
+17051	2898	3565	1	0	King Roald	burthorpe
+8484	2879	3543	0	0	Laidee Gnonock	burthorpe
+22662	2917	3561	0	0	Major Mary Rancour	burthorpe
+26304	2900	3565	1	0	Major Mary Rancour	burthorpe
+19349	2927	3530	0	0	Nora	burthorpe
+15017	2932	3571	0	0	Nurse	burthorpe
+1085	2922	3537	0	0	Ocga	burthorpe
+26302	2897	3564	1	0	Oneiromancer	burthorpe
+26278	2898	3572	1	0	Osman	burthorpe
+13974	2907	3517	1	0	Ozan	burthorpe
+1087	2915	3523	0	0	Penda	burthorpe
+26662	2885	3512	0	5	Rabbit	burthorpe
+26662	2885	3513	0	5	Rabbit	burthorpe
+26662	2886	3512	0	5	Rabbit	burthorpe
+26662	2886	3513	0	5	Rabbit	burthorpe
+26662	2886	3514	0	5	Rabbit	burthorpe
+26662	2887	3512	0	5	Rabbit	burthorpe
+26662	2887	3513	0	5	Rabbit	burthorpe
+26662	2908	3539	0	5	Rabbit	burthorpe
+26662	2909	3538	0	5	Rabbit	burthorpe
+26662	2909	3539	0	5	Rabbit	burthorpe
+26662	2909	3540	0	5	Rabbit	burthorpe
+26662	2910	3538	0	5	Rabbit	burthorpe
+26662	2910	3539	0	5	Rabbit	burthorpe
+26662	2910	3540	0	5	Rabbit	burthorpe
+26662	2899	3500	0	5	Rabbit	burthorpe
+26662	2901	3504	0	5	Rabbit	burthorpe
+26662	2902	3501	0	5	Rabbit	burthorpe
+26662	2910	3502	0	5	Rabbit	burthorpe
+26662	2913	3505	0	5	Rabbit	burthorpe
+26662	2917	3501	0	5	Rabbit	burthorpe
+26662	2917	3503	0	5	Rabbit	burthorpe
+27093	2880	3516	0	0	Raven	burthorpe
+27095	2885	3523	0	0	Raven	burthorpe
+26615	2892	3567	1	0	Seren	burthorpe
+1081	2895	3566	0	0	Servant	burthorpe
+17053	2896	3569	1	0	Sir Amik Varze	burthorpe
+9702	2907	3516	0	0	Sir Owen	burthorpe
+8461	2890	3548	0	0	Turael	burthorpe
+8462	2890	3548	0	0	Spria	burthorpe
+14414	2918	3541	0	0	Tam McGrubor	burthorpe
+22306	2898	3553	0	0	The Curator	burthorpe
+17049	2896	3572	1	0	Thok	burthorpe
+2655	2929	3539	0	0	Unferth	burthorpe
+1191	2887	3525	0	0	Vic the trader	burthorpe
+13696	2873	3553	0	0	Wall guard	burthorpe
+15019	2908	3567	0	0	Wounded Soldier	burthorpe
+15019	2933	3567	0	0	Wounded Soldier	burthorpe
+26290	2896	3570	0	0	Zanik	burthorpe
+26294	2891	3561	1	0	Zarador	burthorpe

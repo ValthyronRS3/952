@@ -1,0 +1,9 @@
+# Nomad Requiem encounter port
+
+**53 native checks pass**, including actual encrypted Zimberfizz choice, prebattle Nomad Talk-to, Attack, real clones, copied pillar cover, arcane doorway exit, safe death and one-time victory. **330 changed Java sources compile;43 BossDamage/BossCombat JUnit checks pass;45 native defensive checks pass**, including actual Kalphite King32000LP Provoke/Resonance rescue. Output: `temp/bosses/out/combat-nomad-landed`.
+
+Landed classes: Native950BNomad, Native950BNomadEncounter, Native950NomadDialogue, Native950NomadAcceptance. Data: two current profiles,25cache pins and16presentation rows under `resources/native950/bosses/nomad`. Quest actor8528, clones8529, prebattle8531 and flame-vortex9441 are owned by a solo local throne-room instance; generic combat is not used to replace the special sequence.
+
+The encounter implements current45,000LP, six-auto ordered flame vortices/Soul Blast/Mirror Image/Disintegrate cycle, actual south escape gap,4000LP mines,7500LP pillar-avoidable blast, three health-matched copies with one-tick firing distinction, walking hold and repeatedly reset all abilities during Disintegrate, first quarter-health heal, second quarter-health two-tick melee berserk, Face-me reset, safe final-fight death and reset on interrupted re-entry. Native acceptance proves Anticipation is active before Disintegrate and cleared afterwards; this fixed the shared defensive-reset path previously clearing only the eight later Defence abilities.
+
+Source provenance, contradictory source choices, access shortcut, unimplemented full quest/rewards and10LP engine precision limitation are explicit in [`LIMITATIONS.md`](../resources/native950/bosses/nomad/LIMITATIONS.md). This is not a claim that all Nomad quests or the whole historical-family scope is complete. No live process/player saves or primary checkout were modified.

@@ -1,0 +1,47 @@
+# Daemonheim melee monster families present in the 950 cache, with the RS3 wiki's
+# per-version combat level (Giant rat (Dungeoneering), Ice spider (Dungeoneering),
+# Ice warrior (Dungeoneering), Ice giant (Dungeoneering) infoboxes).
+# themes: * = every floor, otherwise a comma-separated list of theme indices from
+# dungeoneering-floors-950.tsv (0 Frozen .. 5 Warped).
+# The four reserved solo chambers are frozen rooms, and the Abandoned/Furnished/Occult/Warped
+# families in the cache (Hobgoblin 10236.., Dungeon spider 10496.., Forgotten warrior 10246..,
+# Hill giant 10706..) have no authored melee combat rows, so every floor draws from these four
+# families. That is a stated local approximation; see reports/dungeoneering.md.
+# family	tier	npcId	name	combatLevel	size	themes
+Giant_rat	0	10480	Giant rat	4	2	*
+Giant_rat	1	10481	Giant rat	14	2	*
+Giant_rat	2	10482	Giant rat	25	2	*
+Giant_rat	3	10483	Giant rat	36	2	*
+Giant_rat	4	10484	Giant rat	47	2	*
+Giant_rat	5	10485	Giant rat	58	2	*
+Giant_rat	6	10486	Giant rat	70	2	*
+Ice_spider	0	10157	Ice spider	1	1	*
+Ice_spider	1	10158	Ice spider	7	1	*
+Ice_spider	2	10159	Ice spider	14	1	*
+Ice_spider	3	10160	Ice spider	21	1	*
+Ice_spider	4	10161	Ice spider	28	1	*
+Ice_spider	5	10162	Ice spider	35	1	*
+Ice_spider	6	10163	Ice spider	42	1	*
+Ice_spider	7	10164	Ice spider	49	1	*
+Ice_spider	8	10165	Ice spider	56	1	*
+Ice_spider	9	10166	Ice spider	63	1	*
+Ice_spider	10	10167	Ice spider	70	1	*
+Ice_warrior	0	10225	Ice warrior	1	1	*
+Ice_warrior	1	10226	Ice warrior	14	1	*
+Ice_warrior	2	10227	Ice warrior	28	1	*
+Ice_warrior	3	10228	Ice warrior	42	1	*
+Ice_warrior	4	10229	Ice warrior	56	1	*
+Ice_warrior	5	10230	Ice warrior	70	1	*
+Ice_warrior	6	10231	Ice warrior	84	1	*
+Ice_warrior	7	10232	Ice warrior	98	1	*
+Ice_warrior	8	10233	Ice warrior	112	1	*
+Ice_warrior	9	10234	Ice warrior	126	1	*
+Ice_warrior	10	10235	Ice warrior	138	1	*
+Ice_giant	0	10762	Ice giant	18	2	*
+Ice_giant	1	10763	Ice giant	36	2	*
+Ice_giant	2	10764	Ice giant	54	2	*
+Ice_giant	3	10765	Ice giant	72	2	*
+Ice_giant	4	10766	Ice giant	91	2	*
+Ice_giant	5	10767	Ice giant	109	2	*
+Ice_giant	6	10768	Ice giant	127	2	*
+Ice_giant	7	10769	Ice giant	138	2	*

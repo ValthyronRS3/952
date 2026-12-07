@@ -1,0 +1,188 @@
+SCRIPT 13646 SWITCHES [{0: 1, 1: 6, 2: 11, 3: 16, 4: 21, 5: 26, 6: 31, 7: 36, 8: 41, 9: 46}, {1: 1, 2: 11, 3: 21, 4: 31, 5: 41, 6: 51, 7: 61, 8: 71, 9: 81}]
+0 0511 push         (2, '')
+1 0717 sstore       0
+2 0511 push         (2, 'Click on a skillchip icon to learn more about the task.')
+3 0717 sstore       1
+4 035e iload        0
+5 0511 push         (0, 0)
+6 0647 branch_eq    1
+7 0713 branch       7
+8 0511 push         (0, 1)
+9 0511 push         (0, 124387334)
+10 00e4              0
+11 0511 push         (0, 1)
+12 0511 push         (0, 124387337)
+13 00e4              0
+14 0713 branch       6
+15 0511 push         (0, 0)
+16 0511 push         (0, 124387334)
+17 00e4              0
+18 0511 push         (0, 0)
+19 0511 push         (0, 124387337)
+20 00e4              0
+21 035e iload        0
+22 051a switch       0
+23 0713 branch       56
+24 0511 push         (2, 'Select a chip')
+25 0717 sstore       0
+26 0511 push         (2, 'Click on a skillchip icon to learn more about the task.')
+27 0717 sstore       1
+28 0713 branch       51
+29 0511 push         (2, 'Catherby')
+30 0717 sstore       0
+31 0511 push         (2, 'Throw 8 ripe tomatoes at the JMod on Catherby Beach from the nearby bucket.')
+32 0717 sstore       1
+33 0713 branch       46
+34 0511 push         (2, 'Taverley')
+35 0717 sstore       0
+36 0511 push         (2, 'Speak to Skillchipx and help him obtain some special flour from the windmill nearby.')
+37 0717 sstore       1
+38 0713 branch       41
+39 0511 push         (2, 'Falador')
+40 0717 sstore       0
+41 0511 push         (2, 'Pickup a Cabbage from the pile north of Falador, Kick it to the 8 checkpoints in order. The first one is just to the East.')
+42 0717 sstore       1
+43 0713 branch       36
+44 0511 push         (2, 'Varrock')
+45 0717 sstore       0
+46 0511 push         (2, "Kill certain dragons or craft hides to earn points for the Dragon's Challenge, the harder the dragons the more points you'll get!")
+47 0717 sstore       1
+48 0713 branch       31
+49 0511 push         (2, 'Canifis')
+50 0717 sstore       0
+51 0511 push         (2, 'Head toward the graves north of Canifis and dig up 8 bones of convention using a spade.')
+52 0717 sstore       1
+53 0713 branch       26
+54 0511 push         (2, 'Lumbridge')
+55 0717 sstore       0
+56 0511 push         (2, 'Use the temporary Photo Booth in Lumbridge to take a selfie with a Staff of Air.')
+57 0717 sstore       1
+58 0713 branch       21
+59 0511 push         (2, 'Edgeville')
+60 0717 sstore       0
+61 0511 push         (2, 'Find 4 JMods throughout the world. Ask your friends or hunt them together!')
+62 0717 sstore       1
+63 0713 branch       16
+64 0511 push         (2, 'Ardougne')
+65 0717 sstore       0
+66 0511 push         (2, 'Find 10 special R.U.N.E.F.E.S.T. Penguins throughout Gielinor. Ask your friends or hunt them together!')
+67 0717 sstore       1
+68 0713 branch       11
+69 0511 push         (2, 'RuneFest 2017')
+70 0717 sstore       0
+71 0030 getvarbit    9608192
+72 0511 push         (0, 255)
+73 0647 branch_eq    1
+74 0713 branch       3
+75 0511 push         (2, "Congratulations! You've completed this year's RuneFest tasks for Skillchipx!")
+76 0717 sstore       1
+77 0713 branch       2
+78 0511 push         (2, 'Unlock this by completing all 8 skill chip activities.')
+79 0717 sstore       1
+80 025a sload        0
+81 0511 push         (0, 124387336)
+82 03c8              0
+83 025a sload        1
+84 0511 push         (0, 124387335)
+85 03c8              0
+86 0511 push         (0, 8091)
+87 0511 push         (0, 1)
+88 0511 push         (0, 0)
+89 0511 push         (0, 240)
+90 0547              0
+91 0895 gosub        13647
+92 0511 push         (0, 192)
+93 0592 istore       1
+94 035e iload        0
+95 051a switch       1
+96 0713 branch       89
+97 0030 getvarbit    9606144
+98 0511 push         (0, 1)
+99 0647 branch_eq    1
+100 0713 branch       2
+101 0511 push         (0, 255)
+102 0592 istore       1
+103 035e iload        1
+104 0511 push         (0, 124387353)
+105 07be              0
+106 0713 branch       79
+107 0030 getvarbit    9606400
+108 0511 push         (0, 1)
+109 0647 branch_eq    1
+110 0713 branch       2
+111 0511 push         (0, 255)
+112 0592 istore       1
+113 035e iload        1
+114 0511 push         (0, 124387354)
+115 07be              0
+116 0713 branch       69
+117 0030 getvarbit    9606656
+118 0511 push         (0, 1)
+119 0647 branch_eq    1
+120 0713 branch       2
+121 0511 push         (0, 255)
+122 0592 istore       1
+123 035e iload        1
+124 0511 push         (0, 124387355)
+125 07be              0
+126 0713 branch       59
+127 0030 getvarbit    9606912
+128 0511 push         (0, 1)
+129 0647 branch_eq    1
+130 0713 branch       2
+131 0511 push         (0, 255)
+132 0592 istore       1
+133 035e iload        1
+134 0511 push         (0, 124387356)
+135 07be              0
+136 0713 branch       49
+137 0030 getvarbit    9607168
+138 0511 push         (0, 1)
+139 0647 branch_eq    1
+140 0713 branch       2
+141 0511 push         (0, 255)
+142 0592 istore       1
+143 035e iload        1
+144 0511 push         (0, 124387357)
+145 07be              0
+146 0713 branch       39
+147 0030 getvarbit    9607424
+148 0511 push         (0, 1)
+149 0647 branch_eq    1
+150 0713 branch       2
+151 0511 push         (0, 255)
+152 0592 istore       1
+153 035e iload        1
+154 0511 push         (0, 124387358)
+155 07be              0
+156 0713 branch       29
+157 0030 getvarbit    9607680
+158 0511 push         (0, 1)
+159 0647 branch_eq    1
+160 0713 branch       2
+161 0511 push         (0, 255)
+162 0592 istore       1
+163 035e iload        1
+164 0511 push         (0, 124387359)
+165 07be              0
+166 0713 branch       19
+167 0030 getvarbit    9607936
+168 0511 push         (0, 1)
+169 0647 branch_eq    1
+170 0713 branch       2
+171 0511 push         (0, 255)
+172 0592 istore       1
+173 035e iload        1
+174 0511 push         (0, 124387360)
+175 07be              0
+176 0713 branch       9
+177 0030 getvarbit    9608192
+178 0511 push         (0, 255)
+179 0647 branch_eq    1
+180 0713 branch       2
+181 0511 push         (0, 255)
+182 0592 istore       1
+183 035e iload        1
+184 0511 push         (0, 124387361)
+185 07be              0
+186 0495 return       0

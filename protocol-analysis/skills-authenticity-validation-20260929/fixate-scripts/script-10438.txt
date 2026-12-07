@@ -1,0 +1,27 @@
+SCRIPT 10438 SWITCHES []
+0 0511 push         (2, '')
+1 0717 sstore       0
+2 035e iload        0
+3 035e iload        1
+4 0109              0
+5 0511 push         (0, 1)
+6 0647 branch_eq    1
+7 0713 branch       10
+8 045e              0
+9 0717 sstore       0
+10 035e iload        4
+11 035e iload        5
+12 0109              1
+13 0511 push         (0, 1)
+14 0647 branch_eq    1
+15 0713 branch       2
+16 025a sload        0
+17 01f1              1
+18 0895 gosub        10444
+19 035e iload        3
+20 035e iload        4
+21 035e iload        2
+22 035e iload        1
+23 025a sload        0
+24 0895 gosub        11988
+25 0495 return       0

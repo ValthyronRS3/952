@@ -1,0 +1,169 @@
+SCRIPT 10689 SWITCHES []
+0 0511 push         (0, 25)
+1 0014              0
+2 0592 istore       0
+3 0511 push         (0, 0)
+4 0592 istore       1
+5 0030 getvarbit    6540288
+6 0511 push         (0, 200)
+7 0647 branch_eq    1
+8 0713 branch       3
+9 0511 push         (0, 0)
+10 0592 istore       1
+11 0713 branch       13
+12 0511 push         (0, 200)
+13 0030 getvarbit    6540288
+14 0730              0
+15 0030 getvarbit    6539008
+16 00ab              1
+17 0713 branch       3
+18 0030 getvarbit    6539008
+19 0592 istore       1
+20 0713 branch       4
+21 0511 push         (0, 200)
+22 0030 getvarbit    6540288
+23 0730              0
+24 0592 istore       1
+25 035e iload        1
+26 0511 push         (0, 0)
+27 0511 push         (0, 0)
+28 0511 push         (0, 9394)
+29 035e iload        0
+30 067c              0
+31 051e multiply     0
+32 0592 istore       2
+33 0030 getvarbit    6539008
+34 0511 push         (0, 5)
+35 0585 divide       0
+36 0592 istore       3
+37 0511 push         (2, '<br>Daily Total: You have earned ')
+38 0030 getvarbit    6540288
+39 0511 push         (0, 10)
+40 02b5              0
+41 0511 push         (2, '/')
+42 0511 push         (0, 200)
+43 0511 push         (0, 10)
+44 02b5              0
+45 0511 push         (2, '.')
+46 0267              5
+47 0717 sstore       0
+48 0030 getvarbit    6539008
+49 0511 push         (0, 0)
+50 0647 branch_eq    1
+51 0713 branch       7
+52 0511 push         (2, "You don't have any points yet, so you won't get any Divination XP! Get going!")
+53 025a sload        0
+54 0267              2
+55 0511 push         (0, 101253130)
+56 0511 push         (0, -1)
+57 0895 gosub        8800
+58 0713 branch       108
+59 035e iload        1
+60 0511 push         (0, 0)
+61 0647 branch_eq    1
+62 0713 branch       33
+63 0030 getvarbit    6539008
+64 0511 push         (0, 5)
+65 03f2              1
+66 0713 branch       7
+67 0511 push         (2, 'You have already gained the maximum amount of XP from this activity today, so you will not receive any additional XP. However, if you gain 5 points or more, you will still receive Divination-related boosts.')
+68 025a sload        0
+69 0267              2
+70 0511 push         (0, 101253130)
+71 0511 push         (0, -1)
+72 0895 gosub        8800
+73 0713 branch       21
+74 0030 getvarbit    6539008
+75 0511 push         (0, 10)
+76 03f2              1
+77 0713 branch       7
+78 0511 push         (2, 'You have already gained the maximum amount of XP from this activity today, so you will not receive any additional XP. However, your Divination-related boosts will last for 1 minute.')
+79 025a sload        0
+80 0267              2
+81 0511 push         (0, 101253130)
+82 0511 push         (0, -1)
+83 0895 gosub        8800
+84 0713 branch       10
+85 0511 push         (2, 'You have already gained the maximum amount of XP from this activity today, so you will not receive any additional XP. However, your Divination-related boosts will last for ')
+86 035e iload        3
+87 0511 push         (0, 10)
+88 02b5              0
+89 0511 push         (2, ' minutes.')
+90 025a sload        0
+91 0267              4
+92 0511 push         (0, 101253130)
+93 0511 push         (0, -1)
+94 0895 gosub        8800
+95 0713 branch       71
+96 0030 getvarbit    6539008
+97 0511 push         (0, 5)
+98 03f2              1
+99 0713 branch       30
+100 0030 getvarbit    6539008
+101 0511 push         (0, 1)
+102 0647 branch_eq    1
+103 0713 branch       11
+104 0511 push         (2, 'For 1 point, you will be rewarded with ')
+105 035e iload        2
+106 0511 push         (0, 10)
+107 02b5              0
+108 0511 push         (2, ' Divination XP. If you gain 5 points or more, you will also receive Divination-related boosts.')
+109 025a sload        0
+110 0267              4
+111 0511 push         (0, 101253130)
+112 0511 push         (0, -1)
+113 0895 gosub        8800
+114 0713 branch       14
+115 0511 push         (2, 'For ')
+116 0030 getvarbit    6539008
+117 0511 push         (0, 10)
+118 02b5              0
+119 0511 push         (2, ' points, you will be rewarded with ')
+120 035e iload        2
+121 0511 push         (0, 10)
+122 02b5              0
+123 0511 push         (2, ' Divination XP. If you gain 5 points or more, you will also receive Divination-related boosts.')
+124 025a sload        0
+125 0267              6
+126 0511 push         (0, 101253130)
+127 0511 push         (0, -1)
+128 0895 gosub        8800
+129 0713 branch       37
+130 0030 getvarbit    6539008
+131 0511 push         (0, 10)
+132 03f2              1
+133 0713 branch       15
+134 0511 push         (2, 'For ')
+135 0030 getvarbit    6539008
+136 0511 push         (0, 10)
+137 02b5              0
+138 0511 push         (2, ' points, you will be rewarded with ')
+139 035e iload        2
+140 0511 push         (0, 10)
+141 02b5              0
+142 0511 push         (2, ' Divination XP and your Divination-related boosts will last for 1 minute.')
+143 025a sload        0
+144 0267              6
+145 0511 push         (0, 101253130)
+146 0511 push         (0, -1)
+147 0895 gosub        8800
+148 0713 branch       18
+149 0511 push         (2, 'For ')
+150 0030 getvarbit    6539008
+151 0511 push         (0, 10)
+152 02b5              0
+153 0511 push         (2, ' points, you will be rewarded with ')
+154 035e iload        2
+155 0511 push         (0, 10)
+156 02b5              0
+157 0511 push         (2, ' Divination XP, and your Divination-related boosts will last for ')
+158 035e iload        3
+159 0511 push         (0, 10)
+160 02b5              0
+161 0511 push         (2, ' minutes.')
+162 025a sload        0
+163 0267              8
+164 0511 push         (0, 101253130)
+165 0511 push         (0, -1)
+166 0895 gosub        8800
+167 0495 return       0

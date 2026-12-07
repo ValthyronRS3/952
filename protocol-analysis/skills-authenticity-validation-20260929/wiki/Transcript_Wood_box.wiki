@@ -1,0 +1,27 @@
+{{Dialogue|item}}
+
+==Fill==
+===With logs in backpack===
+* {{Tcond|With space in wood box:}}
+** {{Qact|The logs are deposited into the wood box.}}
+* {{Tcond|If the wood box is full:}}
+** {{RSFont|The wood box is too full to deposit any items from your backpack.|colour=#EB2F2F}}
+** {{Tact|pop-up}}
+*** {{Pop-up|The wood box is too full <br>to deposit any items<br> from your backpack.|warning=yes}}
+===Without any logs in backpack===
+* {{RSFont|Your backpack does not contain any items that can be stored in the wood box.|colour=#eb2f2f}} <!-- filtered -->
+* {{Tact|pop-up}}
+** {{Pop-up|Your backpack does not<br>contain any items that<br> can be stored in the<br> wood box.|warning=yes}}
+
+==Empty==
+* {{RSFont|You can only empty your wood box into your bank.|colour=#eb2f2f}} 
+* {{Tact|pop-up}}
+** {{Pop-up|You can only empty your<br> wood box into your<br>bank.|warning=yes}}
+
+==Inspect==
+===Empty===
+* {{RSFont|Your wood box is empty.}} 
+* {{Tact|pop-up}}
+** {{Pop-up|Your wood box is empty.}}
+===Filled===
+* {{RSFont|Your wood box contains: <br> [number]/180 Logs}}

@@ -1,0 +1,128 @@
+0000 0511 push         (2, '')
+0001 0717 sstore       0
+0002 0511 push         (2, '(Active)')
+0003 0717 sstore       1
+0004 0511 push         (2, '(Active)')
+0005 0717 sstore       2
+0006 0511 push         (0, 0)
+0007 0592 istore       1
+0008 0511 push         (0, 0)
+0009 0592 istore       2
+0010 01ca getvar       35276800
+0011 0511 push         (0, 0)
+0012 00ab              4
+0013 01ca getvar       35276544
+0014 0511 push         (0, 0)
+0015 00ab              1
+0016 0713 branch       2
+0017 0511 push         (0, 1)
+0018 0592 istore       1
+0019 01ca getvar       35433472
+0020 0511 push         (0, 0)
+0021 00ab              4
+0022 01ca getvar       35433216
+0023 0511 push         (0, 0)
+0024 00ab              1
+0025 0713 branch       6
+0026 0895 gosub        15206
+0027 0511 push         (0, 0)
+0028 0647 branch_eq    1
+0029 0713 branch       2
+0030 0511 push         (0, 1)
+0031 0592 istore       2
+0032 0030 getvarbit    13946624
+0033 0511 push         (0, 1)
+0034 0647 branch_eq    1
+0035 0713 branch       3
+0036 035e iload        2
+0037 0511 push         (0, 1)
+0038 0647 branch_eq    7
+0039 0030 getvarbit    12206848
+0040 0511 push         (0, 1)
+0041 0647 branch_eq    4
+0042 035e iload        0
+0043 0511 push         (0, 1)
+0044 0647 branch_eq    1
+0045 0713 branch       2
+0046 0511 push         (2, '(Paused)')
+0047 0717 sstore       1
+0048 0030 getvarbit    13946624
+0049 0511 push         (0, 0)
+0050 0647 branch_eq    1
+0051 0713 branch       3
+0052 035e iload        1
+0053 0511 push         (0, 1)
+0054 0647 branch_eq    7
+0055 0030 getvarbit    12206848
+0056 0511 push         (0, 1)
+0057 0647 branch_eq    4
+0058 035e iload        0
+0059 0511 push         (0, 1)
+0060 0647 branch_eq    1
+0061 0713 branch       2
+0062 0511 push         (2, '(Paused)')
+0063 0717 sstore       2
+0064 035e iload        1
+0065 0511 push         (0, 1)
+0066 0647 branch_eq    1
+0067 0713 branch       16
+0068 025a sload        0
+0069 0511 push         (2, 'Double XP time ')
+0070 025a sload        1
+0071 0511 push         (2, ': ')
+0072 01ca getvar       35276544
+0073 0511 push         (0, 60)
+0074 0585 divide       0
+0075 01ca getvar       35276544
+0076 0511 push         (0, 60)
+0077 00c2              0
+0078 01ca getvar       35276800
+0079 0511 push         (0, 1)
+0080 0511 push         (0, 1)
+0081 0895 gosub        5729
+0082 0267              5
+0083 0717 sstore       0
+0084 035e iload        2
+0085 0511 push         (0, 1)
+0086 0647 branch_eq    1
+0087 0713 branch       34
+0088 025a sload        0
+0089 025f              0
+0090 0511 push         (0, 0)
+0091 00ab              1
+0092 0713 branch       4
+0093 025a sload        0
+0094 0511 push         (2, '<br>')
+0095 0267              2
+0096 0717 sstore       0
+0097 025a sload        0
+0098 0511 push         (2, 'Double XP buff time ')
+0099 025a sload        2
+0100 0511 push         (2, ': ')
+0101 01ca getvar       35433216
+0102 0511 push         (0, 60)
+0103 0585 divide       0
+0104 01ca getvar       35433216
+0105 0511 push         (0, 60)
+0106 00c2              0
+0107 01ca getvar       35433472
+0108 0511 push         (0, 1)
+0109 0511 push         (0, 1)
+0110 0895 gosub        5729
+0111 0267              5
+0112 0717 sstore       0
+0113 025a sload        0
+0114 0511 push         (2, '<br>Double XP buff days left: ')
+0115 0030 getvarbit    13946368
+0116 0728              0
+0117 0730              0
+0118 0511 push         (0, 1)
+0119 06a4              0
+0120 0267              3
+0121 0717 sstore       0
+0122 025a sload        0
+0123 0511 push         (0, 38273027)
+0124 0511 push         (0, -1)
+0125 0895 gosub        18172
+0126 0495 return       0
+SWITCHES []

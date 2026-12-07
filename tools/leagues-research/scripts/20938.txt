@@ -1,0 +1,20 @@
+// script 20938 args int=1 str=0
+0000 getvarbit                    15742208 ; varbit 61493
+0001 switch                       0
+0002 branch                       11
+0003 iload                        0
+0004 push                         1335440
+0005 push                         0
+0006 db_getfield                  0
+0007 return                       0
+0008 branch                       5
+0009 iload                        0
+0010 push                         1335456
+0011 push                         0
+0012 db_getfield                  0
+0013 return                       0
+0014 push                         -1
+0015 return                       0
+0016 push                         -1
+0017 return                       0
+SWITCHES [{"0":1,"1":7}]

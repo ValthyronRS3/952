@@ -1,0 +1,123 @@
+# Ranged ammunition compatibility rules of the fourth pass.
+#
+# The 950 cache stores no arrow/bolt discriminator and no weapon-to-ammunition link, so the
+# runtime classifies ammunition by its cache name (see ranged-ammunition-950.tsv, column "kind")
+# and this table carries the exceptions the RuneScape Wiki documents. Every id in it also appears
+# in ranged-weapons-950.tsv or ranged-ammunition-950.tsv and is SHA-256 pinned by
+# ranged-fourthpass-950.properties.
+#
+# rule      meaning
+# family    <ammoId>   arrow|bolt    the ammunition's kind, overriding the cache name
+# only      <weaponId> <ammoIds>     this weapon fires only these ammunition ids
+# restrict  <ammoId>   <weaponIds>   this ammunition can only be fired by these weapons
+# recover   <ammoId>   never|always  the shot ammunition is destroyed, or always returned
+#
+# A shot is legal when: the weapon has no "only" row or the ammunition is listed in it; the
+# ammunition has no "restrict" row or the weapon is listed in it; and the ammunition's kind
+# matches the weapon's family (arrow for bows and chargebows, bolt for crossbows).
+#
+# rule	id	value	wiki source
+#
+# --- Brutal arrows carry no "arrow" in their cache name (Brutal arrows) ---
+family	4773	arrow	Brutal arrows
+family	4778	arrow	Brutal arrows
+family	4783	arrow	Brutal arrows
+family	4788	arrow	Brutal arrows
+family	4793	arrow	Brutal arrows
+family	4798	arrow	Brutal arrows
+family	4803	arrow	Brutal arrows
+# --- Bolt-family ammunition whose cache name is not "... bolts" ---
+family	15243	bolt	Hand cannon shot
+family	35705	bolt	Blisterwood stake-thrower crossbow
+family	35989	bolt	Wyvern spines
+family	10142	bolt	Weapon/Ranged weapons (Salamanders)
+family	10143	bolt	Weapon/Ranged weapons (Salamanders)
+family	10144	bolt	Weapon/Ranged weapons (Salamanders)
+family	10145	bolt	Weapon/Ranged weapons (Salamanders)
+#
+# --- Ogre bows fire only ogre and brutal arrows (Ogre bow, Ogre composite bow) ---
+only	2883	2866,4773,4778,4783,4788,4793,4798,4803	Ogre bow
+only	4827	2866,4773,4778,4783,4788,4793,4798,4803	Ogre composite bow
+restrict	2866	2883,4827	Ogre arrow
+restrict	4773	2883,4827	Brutal arrows
+restrict	4778	2883,4827	Brutal arrows
+restrict	4783	2883,4827	Brutal arrows
+restrict	4788	2883,4827	Brutal arrows
+restrict	4793	2883,4827	Brutal arrows
+restrict	4798	2883,4827	Brutal arrows
+restrict	4803	2883,4827	Brutal arrows
+#
+# --- Coral crossbow (Coral crossbow: "may only fire coral bolts") ---
+only	24303	24304	Coral crossbow
+restrict	24304	24303	Coral bolts
+#
+# --- Hunters' crossbow fires kebbit and long kebbit bolts only (Hunters' crossbow) ---
+only	10156	10158,10159,25602	Hunters' crossbow
+restrict	10158	10156	Kebbit bolts
+restrict	10159	10156	Long kebbit bolts
+restrict	25602	10156	Long kebbit bolts
+#
+# --- Dorgeshuun crossbow: bone bolts, barbed bolts and bare metal bolts up to iron
+# --- (Dorgeshuun crossbow, 22 August 2006 update). Bone bolts also fit Zanik's crossbow.
+only	8880	8882,881,877,9140	Dorgeshuun crossbow
+restrict	8882	8880,14684	Bone bolts
+#
+# --- Hand cannon (Hand cannon, Hand cannon shot) ---
+only	15241	15243	Hand cannon
+only	36613	15243	Hand cannon
+only	36614	15243	Hand cannon
+restrict	15243	15241,36613,36614	Hand cannon shot
+#
+# --- Blisterwood stake-thrower crossbow ("can only fire blisterwood stakes (ammo)") ---
+only	35703	35705	Blisterwood stake-thrower crossbow
+restrict	35705	35703	Blisterwood stake-thrower crossbow
+#
+# --- Salamanders burn the herb tar of their own tier; the tar is never recovered
+# --- (Weapon/Ranged weapons, Salamanders; Green/Black salamander).
+only	10149	10142	Green salamander
+only	10146	10143	Orange salamander
+only	10147	10144	Red salamander
+only	10148	10145	Black salamander
+only	36611	10145	Augmented black salamander
+only	36612	10145	Augmented black salamander
+restrict	10142	10149	Guam tar
+restrict	10143	10146	Marrentill tar
+restrict	10144	10147	Tarromin tar
+restrict	10145	10148,36611,36612	Harralander tar
+#
+# --- Bolt racks are used exclusively by the Karil's weapons and the tainted repriser,
+# --- and those weapons fire nothing else (Bolt rack, Karil's crossbow, Karil's pistol crossbow).
+only	4734	4740	Karil's crossbow
+only	4934	4740	Karil's crossbow 100
+only	4935	4740	Karil's crossbow 75
+only	4936	4740	Karil's crossbow 50
+only	4937	4740	Karil's crossbow 25
+only	25895	4740	Karil's off-hand pistol crossbow
+only	25918	4740	Karil's pistol crossbow
+only	35500	4740	Golden Karil's crossbow
+only	35501	4740	Golden Karil's crossbow
+only	35564	4740	Karil's crossbow
+only	36559	4740	Augmented Karil's crossbow
+only	36560	4740	Augmented Karil's crossbow (uncharged)
+only	36561	4740	Augmented Karil's pistol crossbow
+only	36562	4740	Augmented Karil's pistol crossbow (uncharged)
+only	36563	4740	Augmented Karil's off-hand pistol crossbow
+only	36564	4740	Augmented Karil's off-hand pistol crossbow (uncharged)
+only	36801	4740	Karil's pistol crossbow
+only	36804	4740	Karil's off-hand pistol crossbow
+only	40566	4740	Lucky Karil's crossbow
+only	40567	4740	Lucky Karil's crossbow
+restrict	4740	4734,4934,4935,4936,4937,25895,25918,35500,35501,35564,36559,36560,36561,36562,36563,36564,36801,36804,40566,40567,36176,36177,37575,37576	Bolt rack
+#
+# --- Recovery exceptions. Ordinary arrows, bolts and thrown weapons break 15 % of the time and
+# --- otherwise land under the target (Arrows, Bolts); these do not follow that rule.
+recover	4740	always	Bolt rack ("automatically retrieved even without Ava's devices"; the 15 % break still applies)
+recover	15243	always	Hand cannon shot ("Shots that are not destroyed will be kept instead of dropped, even without the use of Ava's devices")
+recover	10142	never	Weapon/Ranged weapons (Salamanders): "the tar is never retrievable"
+recover	10143	never	Weapon/Ranged weapons (Salamanders)
+recover	10144	never	Weapon/Ranged weapons (Salamanders)
+recover	10145	never	Weapon/Ranged weapons (Salamanders)
+recover	10033	never	Chinchompa (weapon): "cannot be retrieved, even when doing no damage"
+recover	10034	never	Red chinchompa
+recover	60791	never	Black chinchompa
+recover	36391	never	Mechanised chinchompa

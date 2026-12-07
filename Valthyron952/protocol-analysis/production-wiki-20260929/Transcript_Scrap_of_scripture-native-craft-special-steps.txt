@@ -1,0 +1,20 @@
+{{Dialogue|item}}
+
+==Restoring==
+===With 100 scraps===
+* {{Tselect|Restore scraps of scripture?}}
+** {{Topt|Yes.}}
+*** {{Tcond|With more than 100 scraps of scripture and without one free backpack space:}}
+**** {{RSFont|You don't have enough inventory space to do that.}}
+*** {{Tcond|The blessing created is dependent on which one is next in your order:}}
+**** {{Tcond|Blessing of the Sand:}}
+***** {{Tbox|pic=Blessing of the Sand detail.png|1=<span style="display:inline-block; text-align:center; vertical-align:middle;">You restore the scraps of scripture to create:<br>Blessing of the Sand</span>}}
+**** {{Tcond|Blessing of the Sea:}}
+***** {{Tbox|pic=Blessing of the Sea detail.png|1=<span style="display:inline-block; text-align:center; vertical-align:middle;">You restore the scraps of scripture to create:<br>Blessing of the Sea</span>}}
+**** {{Tcond|Blessing of the Sky:}}
+***** {{Tbox|pic=Blessing of the Sky detail.png|1=<span style="display:inline-block; text-align:center; vertical-align:middle;">You restore the scraps of scripture to create:<br>Blessing of the Sky</span>}}
+** {{Topt|No.}}
+*** {{tact|end}}
+
+===With less than 100 scraps===
+* {{tbox|pic=Scrap of scripture detail.png|You need 100 scraps of scripture to restore a blessing.}}

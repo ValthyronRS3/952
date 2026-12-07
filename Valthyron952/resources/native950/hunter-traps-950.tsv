@@ -1,0 +1,55 @@
+# Hunter fourth pass (950) - the object morphs of every trap kind.
+#
+# Two shapes of trap exist in the 950 cache:
+#  * ITEM traps (bird snare, box trap) are laid from a backpack item onto a free floor
+#    tile; "anchor" is 0 and "trapItem" is the item that is consumed and returned.
+#  * ANCHORED traps (deadfall, net trap) are built on a fixed world object that carries a
+#    Set-trap / "Set trap" menu option; "anchor" is that object id and "trapItem" is 0.
+#
+# Every id below was decoded from the read-only 950 cache by
+# tools/Native950HunterMorphProbe.java and is SHA-256 pinned in hunter-fourthpass-950.properties.
+#
+# Columns (tab separated):
+#  1 trap       SNARE | BOX | DEADFALL | NET
+#  2 anchor     world object the trap is built on, 0 for item traps
+#  3 trapItem   backpack item consumed/returned, 0 for anchored traps
+#  4 laid       object id while the trap is armed (carries Dismantle/Investigate)
+#  5 failed     object id after a failed catch (carries Dismantle, or Reset+Dismantle)
+#  6 caught     object id after a successful catch for ANCHORED traps; -1 for item traps,
+#               whose caught morph is per creature in hunter-creatures-950.tsv
+#  7 layAnim    player animation while laying/setting the trap
+#  8 takeAnim   player animation while checking/dismantling the trap
+#
+trap	anchor	trapItem	laid	failed	caught	layAnim	takeAnim
+SNARE	0	10006	19175	19174	-1	5208	5207
+BOX	0	10008	19187	19192	-1	5208	5208
+# Deadfall: the 950 cache publishes four Boulder [Check] morphs per boulder set but names
+# none of them for a particular kebbit, so one morph per anchor set is used for every
+# kebbit. Boulder 19205 covers Piscatoris/Feldip/Rellekka/Oo'glog, 28935 Feldip/Oo'glog.
+DEADFALL	19205	0	19206	19219	19215	5208	5208
+DEADFALL	28935	0	28937	28938	28942	5208	5208
+# Net trapping: six Young tree [Set-trap] anchors carry world placements. Four publish a
+# complete morph set. Anchors 19679 and 28564 have no Check morph of their own in 950
+# (19682-19685 are nameless and 28560 is repurposed as a Water Trough), so they borrow the
+# 19652 set's Check morph; every id used is still a real, pinned 950 Net trap definition.
+NET	19652	0	19651	19656	19654	5215	5212
+NET	19663	0	19665	19669	19667	5215	5212
+NET	19671	0	19673	19677	19675	5215	5212
+NET	19679	0	19681	19656	19654	5215	5212
+NET	28564	0	28566	28562	19654	5215	5212
+NET	114091	0	114093	114089	114087	5215	5212
+#
+# big8 arc pass: the tortle trap (Tortle trap item 37775 [Lay]; scenery 104012 Set [Dismantle], 104015 Triggered [Check]).
+# The wiki gives no failed morph: a failed catch leaves the trap set (failed = laid). Box-trap animations.
+TORTLE	0	37775	104012	104012	-1	5208	5208
+# BIG8P2 dnd: the marasamaw plant (item 19965 [Lay]; laid 56806 [Pick, Investigate], wilted 113932 [Rebuild, Pick], shaking forms per jadinko).
+MARASAMAW	0	19965	56806	113932	-1	5208	5208
+# SKILLS11 hunter: magic box (item 10025 [Activate]; 19223 Magic box [Deactivate, Investigate], 19224 Magic box failed
+# [Deactivate], 19226 Magic box [Retrieve] - wiki "Magic box" scenery infobox) and rabbit snare (item 10031 [Lay]; 19333
+# Rabbit snare [Dismantle, Investigate], 19334 Broken snare [Dismantle], 19335 Rabbit snare [Check]).
+MAGIC_BOX	0	10025	19223	19224	-1	5208	5208
+RABBIT_SNARE	0	10031	19333	19334	-1	5208	5207
+
+# Penguin Hunter area: native fishing-rod net and ice deadfall anchors.
+NET	43483	0	43485	43481	43479	5215	5212
+DEADFALL	43462	0	43464	43465	43468	5208	5208

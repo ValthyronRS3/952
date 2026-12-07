@@ -1,0 +1,20 @@
+# Thieving fourth pass - blackjacking knock-outs (RS3 wiki "Blackjacks" plus each target's own
+# {{Thieving info|type1 = Knock-out}} block and its {{Skilling success chart}}).
+# key<TAB>level<TAB>knockoutXp<TAB>low<TAB>high<TAB>failDamage<TAB>looting<TAB>pickpocketXp<TAB>npcIds
+#   level/knockoutXp/failDamage : the target page's Knock-out {{Thieving info}} (xp1, damage1).
+#   low/high                    : the target page's "Knocking out the ..." {{Skilling success chart}};
+#                                 the chance is the generic stat_random function, not the pickpocket curve.
+#   looting                     : how many pickpockets the wiki says a knock-out allows
+#                                 (Villager: "Only the first pickpocketing attempt after knocking out a
+#                                 villager is considered successful"; Menaphite Thug: "players can
+#                                 pickpocket the thug twice"; Bandit: Blackjacks #'Double Double Hit').
+#                                 The Brigand's count is not published and is inferred from the Bandit/Thug
+#                                 rows it matches exactly - see reports/thieving.md.
+#   pickpocketXp                : the xp2 of the same block, i.e. the experience a pickpocket on a
+#                                 knocked-out target pays (only the Villager differs from its ordinary row).
+#   npcIds                      : only the 950 ids that actually carry a Knock-Out menu option
+#                                 (out/thieving-probe.log); the Lure-only and plain variants are excluded.
+VILLAGER_POLLNIVNEACH	1	0.0	180	240	100	1	8.0	1890,1894,1898
+BRIGAND	45	10.0	80	240	100	2	65.0	6388
+BANDIT_POLLNIVNEACH	55	10.0	80	240	100	2	84.3	1881
+MENAPHITE_THUG	65	10.0	80	240	100	2	96.2	1905

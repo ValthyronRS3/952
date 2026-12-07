@@ -1,0 +1,19 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+const:autoMax	13447	TYPELESS	SOFT	1250	1250	0	ALWAYS	LANDING	0	0	-	-	-	Nex	infobox	37152399	max_magic = 1,250	-
+const:zarosMagicMax	13447	TYPELESS	SOFT	5500	5500	0	ALWAYS	LANDING	0	0	-	-	-	Nex/Strategies	The phases (Zaros)	37179727	Increased damage - Nex's magic attacks deal significantly more damage, up to 5,500 if not protected against.	-
+const:mageCap	13447	TYPELESS	SOFT	1000	1000	0	ALWAYS	LANDING	0	0	-	-	-	Nex/Strategies	Bodyguards	37179727	any excess damage over 1,000 being reduced by 80-100%	-
+const:mageCapReductionMin	13447	TYPELESS	SOFT	80	80	0	ALWAYS	LANDING	0	0	-	-	-	Nex/Strategies	Bodyguards	37179727	any excess damage over 1,000 being reduced by 80-100%	-
+const:mageCapReductionMax	13447	TYPELESS	SOFT	100	100	0	ALWAYS	LANDING	0	0	-	-	-	Nex/Strategies	Bodyguards	37179727	any excess damage over 1,000 being reduced by 80-100%	-
+const:bloodHeal	13447	TYPELESS	SOFT	600	600	0	ALWAYS	LANDING	0	0	-	-	-	Nex/Strategies	The phases (Blood)	37179727	heals her for around 600 life points per attack	-
+const:reaverHeal	13447	TYPELESS	SOFT	92	92	0	ALWAYS	LANDING	0	0	-	-	-	Nex/Strategies	The phases (Blood)	37179727	heal her for 92 life points for every successful attack they make	-
+const:soulSplitHeal	13447	TYPELESS	SOFT	2500	2500	0	ALWAYS	LANDING	0	0	-	-	-	Nex/Strategies	The phases (Zaros)	37179727	will heal 2,500 life points for every successful hit she inflicts on player(s), capping at 3 players	-
+const:soulSplitCap	13447	TYPELESS	SOFT	3	3	0	ALWAYS	LANDING	0	0	-	-	-	Nex/Strategies	The phases (Zaros)	37179727	will heal 2,500 life points for every successful hit she inflicts on player(s), capping at 3 players	-
+const:siphonTicks	13447	TYPELESS	SOFT	5	5	0	ALWAYS	LANDING	0	0	-	-	-	Nex/Strategies	The phases (Blood)	37179727	If attacked in her summoning animation, any damage dealt will instead heal her for the same amount	APX-nex-siphon
+const:introCallTicks	13447	TYPELESS	SOFT	2	2	0	ALWAYS	LANDING	0	0	-	-	-	Nex	Update history (14 March 2022)	37152399	Reduced the length of the intro animation to allow the encounter to start faster	APX-nex-intro
+const:darknessExposureTicks	13447	TYPELESS	SOFT	8	8	0	ALWAYS	LANDING	0	0	-	-	-	Nex/Strategies	The phases (Shadow)	37179727	Players within melee range of Nex for at least five seconds	-
+const:darknessResetTicks	13447	TYPELESS	SOFT	20	20	0	ALWAYS	LANDING	0	0	-	-	-	Nex/Strategies	The phases (Shadow)	37179727	must remain outside of Nex's melee range for 10-15 seconds	APX-nex-darkness-reset
+const:shadowFollowUpChance	13447	TYPELESS	SOFT	50	50	0	ALWAYS	LANDING	0	0	-	-	-	Nex/Strategies	The phases (Shadow)	37179727	a second, unavoidable hit immediately takes its place, dealing even less damage than what it would have done normally	APX-nex-shadow-follow-up
+const:shadowFollowUpMaxPercent	13447	TYPELESS	SOFT	50	50	0	ALWAYS	LANDING	0	0	-	-	-	Nex/Strategies	The phases (Shadow)	37179727	a second, unavoidable hit immediately takes its place, dealing even less damage than what it would have done normally	APX-nex-shadow-follow-up
+const:poisonStart	13447	TYPELESS	SOFT	360	360	0	ALWAYS	LANDING	0	0	-	-	-	Nex	infobox	37152399	poisonous = 360	-
+const:poisonInterval	13447	TYPELESS	SOFT	17	17	0	ALWAYS	LANDING	0	0	-	-	-	Poison	lead	37186363	it strikes every 10 seconds or whenever an attack re-applies it	-
+const:fumusPoisonStart	13447	TYPELESS	SOFT	300	300	0	ALWAYS	LANDING	0	0	-	-	-	Fumus	Nex	37145405	causing about 250-350 poison damage until it disappears	APX-nex-fumus-poison

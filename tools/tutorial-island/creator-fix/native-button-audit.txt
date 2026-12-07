@@ -1,0 +1,22 @@
+Native character-design button audit (read-only, live stall follow-up)
+
+Live symptom: local style preview changed, while Done/Game Mode did not progress. Those style callbacks mutate the client preview locally, so visible changes alone do not establish that a server InterfaceAction passed ownership validation.
+
+Confirmed integration blocker independently found by support: Native950Session handled WalkRequest before Interactions' phase0 gate. Movement changed the player position while Native950TutorialAppearance.State retained its origin. current() then rejected every button. TutorialIsland.tick only inspected isOpen(), so the stale view remained indefinitely. Support owns the session walk gate and stale-view retirement/reopen repair. Root owns narrow final-control diagnostics.
+
+Controls and initialization:
+* Original1420 Done50 (desktop) /51 (alternate geometry) have Select and optionMask2. Game Mode58 has Select, mask2 and onOp15587. Current server arms all three for IF_BUTTON1.
+* CS7936(1) branches to CS7934(4). CS7934 switch atpc1 admits only args1 or2 to pc3, installing7882; default4 jumps frompc2 to returnpc11. Therefore the existing initialization leaves server IF_BUTTON completion, rather than installing the account-login submit workflow.
+* CS7882 calls3123, then2714(111,1), then7934(3). CS2714 is the lobby/account login workflow, passing the username varc to3218. It is not a proven replacement for authenticated world-session Done.
+* CS7936 push10/nativeopcode0x462 (947 opcode0xb5) handler0x140095ac0 only pops one script integer and returns. It does not switch the client game state.
+
+Native mount distinction (unchanged by this repair):
+* CS9096 pushes hash96797488 (1477:848), then1420, and uses950 opcode0x278 (9470x1a0). Handler0x1401fb2c0 jumps0x1401faf10, looks up the subinterface by hash and compares its interface ID. A top-level1420 does not satisfy this predicate.
+* The actual1477:848 is initially hidden50x50, ancestor847 proportional,826 fullsize,28 fullsize. Moving the creator there requires a wider authored layout investigation; no speculative remount was made.
+* Original mode host1420:186 has visible fullsize ancestors182 and0. Only186 starts hidden; modeOpen explicitly unhides it.
+* Interface798 has two separate roots:0 background/click blocker, and76 ->77 actual892x540 panel. OnLoad15582 hides only root0 when9096 is false; it does not hide the actual panel.
+* CS15585 renders cards/title unconditionally; its final9096 branch only refreshes the1420 mode button decoration. Current top mounting therefore leaves background/label differences as a known follow-up, but no hidden ancestor proves an invisible panel after modeOpen.
+
+Live unknown input25 with payload60ffffff is keyboard telemetry, not Done: native client function0x14014a6d3 writes a key byte plus a24-bit elapsed delta. Opcode35 was not semantically classified here; its four-byte body is not the nine-byte IF_BUTTON1 payload and is not evidence of an appearance submit packet. Do not invent a completion mapping for either.
+
+Evidence: paired original950 executable and cache; tools/tutorial-island/appearance-evidence/{1420.json,798.json,cs7934.txt,cs7936.txt,cs7882.txt,cs2714.txt,cs9096.txt,cs15582.txt,cs15585.txt,cs15587.txt}; protocol-analysis/950-native.json; Valthyron952/reports/r3-decoder3-cs2-registry-950.tsv. No runtime/source edits made during this audit. Real-client retest remains required after the confirmed movement repair.

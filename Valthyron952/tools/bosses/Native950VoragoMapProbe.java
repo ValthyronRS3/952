@@ -1,0 +1,6 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.game.*;import java.nio.file.*;import java.util.*;
+public final class Native950VoragoMapProbe {
+ public static void main(String[] a)throws Exception{Cache.initFlatReadOnly(Paths.get(a[0]));int[][] pts={{3043,6100},{3047,6121},{3038,6128},{3102,6110},{3038,6046},{3102,6046},{3038,5982},{3102,5982},{3091,6110},{3087,6110},{3086,6119},{3090,6131},{3099,6123}};Set<Integer> regions=new HashSet<>();for(int[] p:pts){WorldTile t=new WorldTile(p[0],p[1],0);System.out.println(p[0]+","+p[1]+" z0floor1="+Native950BossAreas.floorFree(t,1)+" z0floor5="+Native950BossAreas.floorFree(t,5)+" z1floor="+Native950BossAreas.floorFree(new WorldTile(p[0],p[1],1),1));regions.add(t.getRegionId());}for(int r:regions){Map<Short,WorldObject> os=World.getRegion(r).getObjects();if(os!=null)for(WorldObject o:os.values())if(Arrays.asList(84909,84826,84827,84828,84958).contains(o.getId()))System.out.println("obj="+o.getId()+" at="+o.getX()+","+o.getY()+","+o.getPlane()+" rot="+o.getRotation());}for(int y=6099;y<=6124;y++){String row="y"+y+" ";for(int x=3038;x<3053;x++)row+=Native950BossAreas.floorFree(new WorldTile(x,y,0),1)?".":"#";System.out.println(row);}System.exit(0);}
+}
+

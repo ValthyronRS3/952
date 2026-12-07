@@ -1,0 +1,137 @@
+{
+  "rows": {
+    "30": 31982,
+    "31": 31983
+  },
+  "structs": {
+    "31982": {
+      "params": {
+        "2793": 30,
+        "2794": "Storm Shards",
+        "2806": 6,
+        "2807": 70,
+        "2795": "Hurl a Storm Shard at the target.",
+        "2802": 19227,
+        "8120": 6454,
+        "4030": 12387,
+        "2809": 1,
+        "2796": 50,
+        "2799": 1,
+        "2800": 90,
+        "2915": 10236,
+        "2880": 5,
+        "2940": 5704,
+        "2819": 1,
+        "5195": 1,
+        "5542": 5,
+        "9090": 33,
+        "8109": 0,
+        "8114": 1,
+        "8115": 80,
+        "8110": 1,
+        "8170": 1,
+        "4650": "Unlocked by reading either the Storm Shards and Shatter ability codexes, or the Mazcab ability codex."
+      },
+      "sha256": "5b1cf88362d54b979f050ff2a9d43e81e922149c3b1d251f1c5a63e93311d5e0"
+    },
+    "31983": {
+      "params": {
+        "2793": 31,
+        "2794": "Shatter",
+        "2806": 6,
+        "2807": 70,
+        "2795": "Shatter any shards on the target.",
+        "2802": 19228,
+        "8120": 6452,
+        "4030": 12388,
+        "2809": 1,
+        "2796": 200,
+        "2799": 3,
+        "2798": 150,
+        "2915": 10237,
+        "2880": 5,
+        "2940": 5709,
+        "2933": 5707,
+        "2819": 1,
+        "5193": 1,
+        "5195": 1,
+        "5196": 1000,
+        "5542": 5,
+        "8170": 1,
+        "4650": "Unlocked by reading either the Storm Shards and Shatter ability codexes, or the Mazcab ability codex."
+      },
+      "sha256": "84323f3bc4d1b9efdb9b55ce5cf588c25138d369f43606ef793ddffaf96ba7f2"
+    },
+    "14675": {
+      "params": {
+        "2794": "Storm Shards",
+        "2795": "Hurl a shard at the target.",
+        "2802": 19227,
+        "8120": 6454,
+        "8109": 1,
+        "8114": 1,
+        "8115": 80,
+        "8110": 1
+      },
+      "sha256": "a8a1e78f101d107693e11198fe4cf83f1c9b10983c9fed52e7e16794fb656da1"
+    }
+  },
+  "unlocks": {
+    "31982": {
+      "switch": 21,
+      "offset": 269,
+      "start": 291,
+      "instructions": [
+        "0030 getvarbit    7359232",
+        "0495 return       0",
+        "0713 branch       340",
+        "0030 getvarbit    7359232",
+        "0495 return       0",
+        "0713 branch       337",
+        "0030 getvarbit    7361024",
+        "0495 return       0",
+        "0713 branch       334",
+        "0030 getvarbit    8352768"
+      ]
+    },
+    "31983": {
+      "switch": 21,
+      "offset": 272,
+      "start": 294,
+      "instructions": [
+        "0030 getvarbit    7359232",
+        "0495 return       0",
+        "0713 branch       337",
+        "0030 getvarbit    7361024",
+        "0495 return       0",
+        "0713 branch       334",
+        "0030 getvarbit    8352768",
+        "0495 return       0",
+        "0713 branch       331",
+        "0895 gosub        20176"
+      ]
+    }
+  },
+  "items": {
+    "35150": {
+      "sha256": "c8189fbe6b9aafb32071d21757777edbae5b0511d29e73362f6ec53ed0f6344a"
+    },
+    "35148": {
+      "sha256": "1d110cbb2803db0459dc7b6f9f061397b0dcf0910aebc4321c5b31eb0d5658a8"
+    }
+  },
+  "varbit": {
+    "id": 28747,
+    "sha256": "80f93ef9fe013071db081ed77798b4aa5b9e3742bff09e5392a6eb48f93cc978"
+  },
+  "animation_enums": {
+    "10236": {
+      "sha256": "a51748868d20db0b7f0efaed68951b47b357bfc5bc44b6293dd38a7fd02ff398",
+      "values": {}
+    },
+    "10237": {
+      "sha256": "46702e83870cb4483c34fc7d1140867e2f0a20067954cd1e84149d1ca4432774",
+      "values": {}
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{{Dialogue|item}}
+
+==Tooltip==
+{{Item Tooltip|
+<poem>
+{{Colour|#EBE0BC|Item Set: Elder divination outfit}}
+{{Colour|#969696|- Elder divination head}}
+{{Colour|#969696|- Elder divination body}}
+{{Colour|#969696|- Elder divination hands}}
+{{Colour|#969696|- Elder divination legs}}
+{{Colour|#969696|- Elder divination feet}}
+{{Colour|#969696|Set Bonus (5) : 7% chance to temporarily gain +100% enriched memory drop chance. 7% chance of 2x chronicles on capture. 5% chance of 5x energy on harvest. Teleports to chronicle hand-in locations. Teleports to colonies (3/day).}}
+</poem>
+}}
+
+==Colony teleport==
+===Without wearing the full outfit===
+* {{RSFont|You need to be wearing the full elder divination energy outfit to be able to use this teleport.|colour=#eb2f2f}}
+* {{tact|popup}}
+** {{popup|You need to be wearing the<br>full elder divination energy<br>outfit to be able to use this<br>zteleport.|warning=yes}}
+===Without remaining charges===
+* {{RSFont|You do not have any colony teleports left for today. They will reset to 3 tomorrow.|colour=#eb2f2f}}
+* {{tact|popup}}
+** {{popup|You do not have any<br>colony teleports left for<br>today. They will reset to 3<br>tomorrow.|warning=yes}}
+===While wearing the full outfit and with remaining charges===
+* {{tact|(The following is shown in an interface titled 'SELECT AN OPTION':)}}
+** {{RSFont|Choose teleport destination ([1-3] teleports remaining).|colour=#ffcb05}}
+** {{topt|1. Optimum colony}}
+*** {{qact|The player teleports.}}
+** {{topt|2. Incandescent wisps, south of the Poison Waste (lvl 95+)}}
+*** {{qact|The player teleports.}}
+** {{topt|3. Luminous wisps, south of Sophanem (lvl 90+)}}
+*** {{qact|The player teleports.}}
+** {{topt|4. Radiant wisps, on Dragontooth Island (lvl 85+)}}
+*** {{qact|The player teleports.}}
+** {{topt|5. Brilliant wisps, east of the Mage Training Area (lvl 80+)}}
+*** {{qact|The player teleports.}}
+** {{topt|6. Elder wisps, in Freneskae (lvl 75+)}}
+*** {{qact|The player teleports.}}
+** {{topt|7. Lustrous wisps, north of Canifis (lvl 70+)}}
+*** {{qact|The player teleports.}}
+** {{topt|8. Vibrant wisps, north of South Feldip Hills (lvl 60+)}}
+*** {{qact|The player teleports.}}
+** {{topt|9. Gleaming wisps, in the Karamja Jungle (50+)}}
+*** {{qact|The player teleports.}}
+** {{topt|0. [More options]}}
+*** {{topt|1. Sparkling wisps, south-east of Rellekka (lvl 40+)}}
+**** {{qact|The player teleports.}}
+*** {{topt|2. Glowing wisps, south-east of Seers' Village (lvl 30+)}}
+**** {{qact|The player teleports.}}
+*** {{topt|3. Bright wisps, east of Varrock (lvl 20+)}}
+**** {{qact|The player teleports.}}
+*** {{topt|4. Flickering wisps, north of Falador (lvl 10+)}}
+**** {{qact|The player teleports.}}
+*** {{topt|5. Pale wisps, west of the Lumbridge Crater (lvl 1+)}}
+**** {{qact|The player teleports.}}
+*** {{topt|6. Cancel}}
+**** {{tact|(Interface closes.)}}
+*** {{topt|7. [More options]}}
+**** {{tact|previous}}
+
+==Chronicle teleport==
+===Before completing The World Wakes===
+* {{transcript missing}}
+===After completing The World Wakes===
+* {{tcond|Before disabling this confirmation:}}
+** {{tact|(The following is shown in an interface titled 'TELEPORT':)}}
+*** {{RSFont|Teleport to Guthix's Shrine?|colour=#8facbb|bg=#0a1f29}}
+*** {{RSFont|Don't show this again [checkbox]|colour=#8facbb}}
+*** {{topt|CANCEL}}
+**** {{tact|(Interface closes.)}}
+*** {{topt|OK}}
+**** {{tact|continue}}
+* {{qact|Screen fades to black and then back in. The player appears in front of the [[Monument (Guthix)|monument]] at [[Guthixian ruins|Guthix's Shrine]].}}  <!-- different location than modified diviner's headwear -->
+
+==Receive items==
+===Without owning the modified diviner's headwear===
+* {{transcript missing}}
+===While owning the modified diviner's headwear===
+* {{tact|see|Modified diviner's headwear#Receive items}}

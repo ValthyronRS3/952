@@ -1,0 +1,59 @@
+# Fourth-pass Mining rock table (revision 950). Source: RS3 wiki Mining (Core rocks, Miscellaneous rocks, Critical swing chance,
+# Rockertunity multiplier, Double ore chance), Template:Geode Chance and each rock page's {{Infobox ores}} (fetched 13 Sep 2026).
+# key	cacheNames(|)	level	durability	hardness	xpMultiplier	core	output	quantity	crit5	crit10	rock5	rock6	double5	double10	geode5	geode10	geode15	geodeType	staminaDrain	rockertunity
+# output: item id | GEMS:<mining-gems key> | ESSENCE (1436 below Mining 30, 7936 from 30). "-" = no threshold. geodeType S/I/- ; staminaDrain N = Seren stones.
+# Concentrated coal: the Mining page states no critical/double levelling and a fixed x4 rockertunity for non-core rocks; its infobox lists coal's
+# thresholds. The page prose is implemented (core=N, rockertunity=Y fixed x4); the geode chance uses the coal threshold (10% from 70) per Template:Geode Chance.
+# Concentrated gold hardness: 180 (Concentrated gold deposit page) vs 185 (Mining#Miscellaneous rocks table); the rock page value is used.
+# Geodes: the Mining page prose gives a 5% base for non-core rocks, but only core rocks and concentrated coal carry a geode type in their infoboxes and
+# the Metamorphic geode page lists only those sources; geodeType is therefore "-" for the other non-core rocks.
+# Porcelain clay: the ordinary ("dry") rock gives one Porcelain clay 59205 at x0.86 (Porcelain clay rock, Infobox Ore "Normal"). The Enhanced ("wet")
+# rock giving two Soft porcelain clay 58997 at x0.88 is a separate rock and is not modelled.
+copper	copper rock	1	40	0	0.66	Y	436	1	2	8	6	-	4	5	5	8	-	S	Y	Y
+tin	tin rock	1	40	0	0.66	Y	438	1	2	8	6	-	4	5	5	8	-	S	Y	Y
+iron	iron rock	10	120	5	0.68	Y	440	1	12	-	14	-	13	-	10	12	-	S	Y	Y
+coal	coal rock|coal vein	20	140	15	0.70	Y	453	1	25	-	21	-	27	-	20	25	-	S	Y	Y
+mithril	mithril rock|mithril vein	30	240	30	0.72	Y	447	1	31	35	38	-	36	-	30	31	35	S	Y	Y
+adamantite	adamantite rock	40	380	50	0.74	Y	449	1	45	48	47	-	49	-	40	45	48	S	Y	Y
+luminite	luminite rock|luminite vein	40	380	50	0.74	Y	44820	1	45	48	47	-	49	-	40	45	48	S	Y	Y
+runite	runite rock	50	600	75	0.76	Y	451	1	56	58	54	-	53	-	50	56	58	S	Y	Y
+orichalcite	orichalcite rock	60	1000	105	0.78	Y	44822	1	64	-	68	-	62	-	60	64	-	I	Y	Y
+drakolith	drakolith rock|drakolith vein	60	1000	105	0.78	Y	44824	1	64	-	68	-	62	-	60	64	-	I	Y	Y
+necrite	necrite rock	70	1300	140	0.80	Y	44826	1	75	-	73	77	76	-	70	75	-	I	Y	Y
+phasmatite	phasmatite rock|phasmatite vein	70	1300	140	0.80	Y	44828	1	75	-	73	77	76	-	70	75	-	I	Y	Y
+banite	banite rock	80	1700	180	0.82	Y	21778	1	81	-	89	-	82	86	80	81	-	I	Y	Y
+light_animica	light animica rock	90	2000	225	0.84	Y	44830	1	91	97	94	96	92	98	90	91	97	I	Y	Y
+dark_animica	dark animica rock	90	2000	225	0.84	Y	44832	1	91	97	94	96	92	98	90	91	97	I	Y	Y
+novite	novite rock	100	3000	275	0.86	Y	57175	1	104	109	101	106	103	107	100	108	-	I	Y	Y
+bathus	bathus rock	100	3000	275	0.86	Y	57177	1	104	109	101	106	103	107	100	108	-	I	Y	Y
+marmaros	marmaros rock	100	3000	275	0.86	Y	57179	1	104	109	101	106	103	107	100	108	-	I	Y	Y
+kratonium	kratonium rock	100	3000	275	0.86	Y	57181	1	104	109	101	106	103	107	100	108	-	I	Y	Y
+fractite	fractite rock	100	3000	275	0.86	Y	57183	1	104	109	101	106	103	107	100	108	-	I	Y	Y
+zephyrium	zephyrium rock	100	3000	275	0.86	Y	57185	1	104	109	101	106	103	107	100	108	-	I	Y	Y
+argonite	argonite rock	100	3000	275	0.86	Y	57187	1	104	109	101	106	103	107	100	108	-	I	Y	Y
+katagon	katagon rock	100	3000	275	0.86	Y	57189	1	104	109	101	106	103	107	100	108	-	I	Y	Y
+gorgonite	gorgonite rock	100	3000	275	0.86	Y	57191	1	104	109	101	106	103	107	100	108	-	I	Y	Y
+promethium	promethium rock	100	3000	275	0.86	Y	57193	1	104	109	101	106	103	107	100	108	-	I	Y	Y
+clay	clay rock	1	50	0	0.66	N	434	1	-	-	-	-	-	-	-	-	-	-	Y	N
+soft_clay	soft clay rock	75	75	0	0.66	N	1761	1	-	-	-	-	-	-	-	-	-	-	Y	N
+limestone	limestone rock	10	150	5	0.68	N	3211	1	-	-	-	-	-	-	-	-	-	-	Y	N
+silver	silver rock	20	140	15	0.70	N	442	1	-	-	-	-	-	-	-	-	-	-	Y	N
+blurite	blurite rock	10	150	15	0.70	N	668	1	-	-	-	-	-	-	-	-	-	-	Y	N
+gold	gold rock	40	200	50	0.74	N	444	1	-	-	-	-	-	-	-	-	-	-	Y	N
+sandstone	sandstone rock	35	150	30	0.72	N	GEMS:sandstone	1	-	-	-	-	-	-	-	-	-	-	Y	N
+mineral_deposit	mineral deposit	50	150	75	0.76	N	GEMS:sandstone	1	-	-	-	-	-	-	-	-	-	-	Y	N
+granite	granite rock	45	400	50	0.74	N	GEMS:granite	1	-	-	-	-	-	-	-	-	-	-	Y	N
+common_gem	common gem rock	1	50	0	0.66	N	GEMS:common_gem	1	-	-	-	-	-	-	-	-	-	-	Y	N
+uncommon_gem	uncommon gem rock	20	140	15	0.70	N	GEMS:uncommon_gem	1	-	-	-	-	-	-	-	-	-	-	Y	N
+precious_gem	precious gem rock	25	380	50	0.74	N	GEMS:precious_gem	1	-	-	-	-	-	-	-	-	-	-	Y	N
+rare_gem	rare gem rock	23	1300	140	0.80	N	GEMS:rare_gem	1	-	-	-	-	-	-	-	-	-	-	Y	N
+prifddinas_gem	prifddinas gem rock	75	1150	140	0.80	N	GEMS:prifddinas_gem	1	-	-	-	-	-	-	-	-	-	-	Y	N
+rune_essence	rune essence	1	50	0	0.66	N	ESSENCE	4	-	-	-	-	-	-	-	-	-	-	Y	N
+concentrated_coal	concentrated coal deposit	70	500	140	0.80	N	453	5	-	-	-	-	-	-	-	70	-	I	Y	Y
+concentrated_gold	concentrated gold deposit	80	750	180	0.82	N	444	5	-	-	-	-	-	-	-	-	-	-	Y	N
+seren_stone	seren stone	89	2000	140	1.2	N	32262	1	-	-	-	-	-	-	-	-	-	-	N	N
+platinum	platinum rock	104	1900	275	0.86	N	59207	1	-	-	-	-	-	-	-	-	-	-	Y	N
+porcelain_clay	porcelain clay rock	102	1800	275	0.86	N	59205	1	-	-	-	-	-	-	-	-	-	-	Y	N
+# Current Wiki rock pages (revisions37179090/37179093): no daily limit; constant full stamina, no geodes/rockertunities.
+red_sandstone	red sandstone	81	650	180	0.50	N	23194	1	-	-	-	-	-	-	-	-	-	-	N	N
+crystal_sandstone	crystal-flecked sandstone	81	750	180	0.50	N	32847	1	-	-	-	-	-	-	-	-	-	-	N	N

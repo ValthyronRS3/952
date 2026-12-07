@@ -1,0 +1,1227 @@
+# world-6-6: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 3072..3583, y 3072..3583.
+# NPCSPAWNS lumbridge-draynor (29 Sep 2026): Cook's brother 1430 (Thanksgiving event) and Foreman George
+# 18522 (removed from game, RS3 wiki) hand-removed from Lumbridge Castle / Lumbridge market.
+#
+# NPCSPAWNS2 ferox-forinthry (29 Sep 2026), Fort Forinthry, hand-edited:
+# - Aster 29809, Copperpot 29815, Granny Rowan 26135 removed: module sys:fort-forinthry (Native950ConstructionFortBenefits)
+#   places them on the same wiki tiles and shows each only to players who built its building; a table copy was a
+#   second owner of the same row.
+# - Cabbage dummy 16520 (Ode of the Devourer quest stand-in for Bill, on Bill's tile) and Mordaut Jr. 30736 (the
+#   'toggle' variant stacked on 30737, the default 'no toggle' one) removed.
+# - Guard captain Sofia 30105 added at her pin 3289,3537 (the harvest missed the accented name).
+# - Fetid zombie: the RS3 wiki LocLine pins 13 tiles; the 8 pins it still marks with stale id 49 were dropped by the
+#   harvest. Placed as 30017 (infobox version 1; version 2 = 30018 has no drop table on this server).
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 1064 rows over 388 distinct ids and 57 regions; 303 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 3072..3583, y 3073..3582.
+# Wiki pages this block draws from, most pins first:
+#   [[Ghast]] x179; [[Will o' the wisp]] x102; [[Myre Blamish Snail]] x55; [[Duck]] x41; [[Vyrewatch]] x36
+#   [[Afflicted]] x29; [[Ochre Blamish Snail]] x25; [[Crawling hand]] x17; [[Abyssal demon]] x16; [[Bat]] x16
+# NPCSPAWNS varrock-edgeville (29 Sep 2026): hand-edited after generation against the current RS3 wiki; see temp/npcspawns/status/varrock-edgeville-report.md.
+# NPCSPAWNS2 nardah-shantay (29 Sep 2026): Irena 835 added at Shantay Pass 3303,3113 (wiki pin id 4986 is a varbit-12322
+# wrapper whose default state is Irena 835); see temp/npcspawns2/status/nardah-shantay-report.md.
+# NPCSPAWNS3 misthalin-edges (29 Sep 2026), hand-edited against the current RS3 wiki; see temp/npcspawns3/status/misthalin-edges-report.md.
+# Removed: Captain Deathbeard 23975/23976 (Deathbeard's Demise, time-limited event), Nina 31039 (2024 Pride event),
+#   Xenia 20401 (Heart of Stone quest variant), Wizard Myrtle 22063 (second variant on 22064's tile; 22064 is the D&D Dive Myrtle),
+#   Wizard Finix 15417 + Wizard Rinsit 24149 (Native950Runespan already places both on the same roof tiles),
+#   Father Urhney 458 (Native950RestlessGhost now anchors him at this wiki tile), and The Beach summer-event cast in the
+#   old Lumbridge Crater (Flo, Foreman George 21163, Gill, Ivan, Palmer, Reyna, Sarah, Sheldon, Wellington, the yak 26795).
+# Added at wiki pins (identity from the infobox / the pin wrapper's default child): 5 Dark wizards south of the circle,
+#   8 cows + 4 calves (stale pin ids 12362-12366 -> Cow 81 / Calf 2310), 12 Giant rats 12348 SE of Varrock, Tool leprechauns
+#   3021/7565, Undead trees 5208 (wrapper 152), Sir Owen 9702 (wrapper 7893), Ian/Paul Gower 22798/22794, Cabbages 22807,
+#   Mabel 11625, Wizards Isidor 16175 / Traiborn 16180 / Ellaron 16182, Launa 3639, Squire Fyre 8042, Blaze Sharpeye 5191, Orry 8044.
+# NPCSPAWNS3 misthalin-edges: Skulls mercenary 15887/15890 removed (the "Brainwashed" Stolen Hearts states stacked on the
+# Normal 15886/15889 tiles; infobox versions 1-4).
+28682	3310	3239	0	0	A'abla	world-6-6
+1604	3434	3572	1	5	Aberrant spectre	world-6-6
+1604	3437	3565	1	5	Aberrant spectre	world-6-6
+1607	3441	3572	1	5	Aberrant spectre	world-6-6
+1606	3443	3564	1	5	Aberrant spectre	world-6-6
+1605	3445	3550	1	5	Aberrant spectre	world-6-6
+1606	3445	3559	1	5	Aberrant spectre	world-6-6
+1607	3445	3569	1	5	Aberrant spectre	world-6-6
+1615	3400	3551	3	5	Abyssal demon	world-6-6
+1615	3401	3556	3	5	Abyssal demon	world-6-6
+1615	3402	3545	2	5	Abyssal demon	world-6-6
+1615	3403	3551	3	5	Abyssal demon	world-6-6
+1615	3406	3543	2	5	Abyssal demon	world-6-6
+1615	3406	3549	3	5	Abyssal demon	world-6-6
+1615	3406	3552	3	5	Abyssal demon	world-6-6
+1615	3406	3556	3	5	Abyssal demon	world-6-6
+1615	3407	3548	2	5	Abyssal demon	world-6-6
+1615	3408	3548	3	5	Abyssal demon	world-6-6
+1615	3409	3542	3	5	Abyssal demon	world-6-6
+1615	3409	3550	3	5	Abyssal demon	world-6-6
+1615	3410	3544	2	5	Abyssal demon	world-6-6
+1615	3410	3550	2	5	Abyssal demon	world-6-6
+1615	3411	3553	3	5	Abyssal demon	world-6-6
+1615	3413	3546	2	5	Abyssal demon	world-6-6
+26930	3381	3393	0	0	Acting Guildmaster Reiniger	world-6-6
+1257	3466	3306	0	5	Afflicted	world-6-6
+1258	3466	3309	0	5	Afflicted	world-6-6
+1261	3469	3308	0	5	Afflicted	world-6-6
+1257	3471	3285	0	5	Afflicted	world-6-6
+1262	3472	3304	0	5	Afflicted	world-6-6
+1261	3474	3293	0	5	Afflicted	world-6-6
+1262	3475	3274	0	5	Afflicted	world-6-6
+1258	3476	3288	0	5	Afflicted	world-6-6
+1262	3477	3308	0	5	Afflicted	world-6-6
+1257	3479	3300	0	5	Afflicted	world-6-6
+1262	3481	3277	0	5	Afflicted	world-6-6
+1258	3481	3305	0	5	Afflicted	world-6-6
+1258	3485	3271	0	5	Afflicted	world-6-6
+1262	3487	3277	0	5	Afflicted	world-6-6
+1258	3488	3284	0	5	Afflicted	world-6-6
+1261	3491	3291	0	5	Afflicted	world-6-6
+1262	3493	3299	0	5	Afflicted	world-6-6
+1258	3495	3285	0	5	Afflicted	world-6-6
+1261	3496	3271	0	5	Afflicted	world-6-6
+1257	3499	3298	0	5	Afflicted	world-6-6
+1257	3502	3277	0	5	Afflicted	world-6-6
+1261	3503	3288	0	5	Afflicted	world-6-6
+1258	3503	3302	0	5	Afflicted	world-6-6
+1262	3504	3281	0	5	Afflicted	world-6-6
+1258	3506	3304	0	5	Afflicted	world-6-6
+1258	3509	3284	0	5	Afflicted	world-6-6
+1257	3511	3300	0	5	Afflicted	world-6-6
+1262	3515	3302	0	5	Afflicted	world-6-6
+1257	3517	3285	0	5	Afflicted	world-6-6
+28685	3361	3219	0	0	Afrah	world-6-6
+3608	3483	3236	0	0	Amelia	world-6-6
+28672	3385	3255	0	0	Anahita	world-6-6
+22790	3255	3355	0	0	Andrew Gower	world-6-6
+5837	3285	3468	0	0	Anna Jones	world-6-6
+29378	3136	3535	0	0	Anne Dimitri	world-6-6
+26907	3343	3143	0	0	Archaeologist	world-6-6
+26913	3345	3147	0	0	Archaeologist	world-6-6
+26391	3358	3383	0	0	Archaeologist	world-6-6
+26907	3368	3504	0	0	Archaeologist	world-6-6
+26912	3441	3529	0	0	Archaeologist	world-6-6
+26916	3443	3528	0	0	Archaeologist	world-6-6
+26908	3551	3268	0	0	Archaeologist	world-6-6
+26915	3557	3268	0	0	Archaeologist	world-6-6
+32433	3149	3204	0	0	Archer	world-6-6
+16184	3097	3147	2	0	Archmage Sedridor	world-6-6
+16143	3103	3159	2	0	Archmage Sedridor	world-6-6
+5053	3296	3481	0	0	Assistant Serf	world-6-6
+27755	3322	3350	0	0	Athletix	world-6-6
+3541	3517	3241	0	0	Aurel	world-6-6
+13827	3178	3478	0	0	Avalani	world-6-6
+663	3292	3283	0	0	Avan	world-6-6
+28708	3335	3208	0	0	Aya	world-6-6
+7275	3307	3417	0	0	Baby Raccoon	world-6-6
+7275	3310	3412	0	0	Baby Raccoon	world-6-6
+6997	3306	3412	0	0	Baby raccoon	world-6-6
+7276	3308	3408	0	0	Baby raccoon	world-6-6
+7276	3312	3413	0	0	Baby raccoon	world-6-6
+6997	3313	3418	0	0	Baby raccoon	world-6-6
+7309	3305	3439	0	0	Baby squirrel	world-6-6
+7311	3306	3444	0	0	Baby squirrel	world-6-6
+7312	3310	3439	0	0	Baby squirrel	world-6-6
+7310	3313	3446	0	0	Baby squirrel	world-6-6
+6921	3314	3440	0	0	Baby squirrel	world-6-6
+1612	3434	3566	0	5	Banshee	world-6-6
+1612	3435	3572	0	5	Banshee	world-6-6
+1612	3436	3560	0	5	Banshee	world-6-6
+1612	3438	3565	0	5	Banshee	world-6-6
+1612	3439	3558	0	5	Banshee	world-6-6
+1612	3441	3548	0	5	Banshee	world-6-6
+1612	3441	3571	0	5	Banshee	world-6-6
+1612	3443	3545	0	5	Banshee	world-6-6
+1612	3443	3563	0	5	Banshee	world-6-6
+1612	3444	3557	0	5	Banshee	world-6-6
+1612	3444	3568	0	5	Banshee	world-6-6
+1612	3445	3550	0	5	Banshee	world-6-6
+1231	3430	3310	0	5	Bark Blamish Snail	world-6-6
+1231	3430	3311	0	5	Bark Blamish Snail	world-6-6
+1231	3439	3312	0	5	Bark Blamish Snail	world-6-6
+1231	3439	3354	0	5	Bark Blamish Snail	world-6-6
+1231	3448	3268	0	5	Bark Blamish Snail	world-6-6
+1231	3450	3308	0	5	Bark Blamish Snail	world-6-6
+1231	3495	3418	0	5	Bark Blamish Snail	world-6-6
+1231	3498	3420	0	5	Bark Blamish Snail	world-6-6
+1231	3505	3433	0	5	Bark Blamish Snail	world-6-6
+1231	3510	3435	0	5	Bark Blamish Snail	world-6-6
+1231	3530	3435	0	5	Bark Blamish Snail	world-6-6
+731	3277	3488	0	0	Bartender	world-6-6
+412	3341	3478	0	5	Bat	world-6-6
+412	3343	3484	0	5	Bat	world-6-6
+412	3345	3484	0	5	Bat	world-6-6
+412	3350	3493	0	5	Bat	world-6-6
+412	3353	3494	0	5	Bat	world-6-6
+412	3361	3484	0	5	Bat	world-6-6
+412	3364	3489	0	5	Bat	world-6-6
+412	3370	3497	0	5	Bat	world-6-6
+412	3379	3478	0	5	Bat	world-6-6
+412	3387	3483	0	5	Bat	world-6-6
+412	3388	3494	0	5	Bat	world-6-6
+412	3389	3483	0	5	Bat	world-6-6
+412	3411	3550	0	5	Bat	world-6-6
+412	3565	3503	0	5	Bat	world-6-6
+412	3567	3481	0	5	Bat	world-6-6
+412	3580	3491	0	5	Bat	world-6-6
+28707	3333	3210	0	0	Bayek	world-6-6
+246	3180	3320	0	0	Beefy Bill	world-6-6
+42	3216	3259	0	0	Bill	world-6-6
+29806	3288	3556	0	0	Bill	world-6-6
+8722	3424	3320	0	0	Bill Blakey	world-6-6
+178	3285	3505	0	5	Black Knight	world-6-6
+32643	3190	3290	0	0	Black lamb	world-6-6
+29341	3119	3519	0	0	Blair	world-6-6
+5191	3394	3469	0	0	Blaze Sharpeye	world-6-6
+1228	3519	3439	0	5	Blood Blamish Snail	world-6-6
+1228	3531	3438	0	5	Blood Blamish Snail	world-6-6
+1228	3558	3453	0	5	Blood Blamish Snail	world-6-6
+1619	3400	3547	1	5	Bloodveld	world-6-6
+1618	3404	3550	1	5	Bloodveld	world-6-6
+1619	3407	3542	1	5	Bloodveld	world-6-6
+1618	3408	3544	1	5	Bloodveld	world-6-6
+1619	3410	3545	1	5	Bloodveld	world-6-6
+1619	3410	3550	1	5	Bloodveld	world-6-6
+1618	3412	3541	1	5	Bloodveld	world-6-6
+519	3228	3203	0	0	Bob	world-6-6
+31814	3161	3356	0	0	Breadstix	world-6-6
+1908	3488	3090	0	0	Broken clay golem	world-6-6
+18199	3127	3232	0	0	Bruin Odetsson	world-6-6
+1230	3474	3347	0	5	Bruise Blamish Snail	world-6-6
+1230	3486	3440	0	5	Bruise Blamish Snail	world-6-6
+1230	3517	3437	0	5	Bruise Blamish Snail	world-6-6
+1230	3520	3407	0	5	Bruise Blamish Snail	world-6-6
+22807	3239	3342	0	0	Cabbage	world-6-6
+22807	3241	3342	0	0	Cabbage	world-6-6
+22807	3243	3342	0	0	Cabbage	world-6-6
+23160	3315	3569	0	0	Cabbage dummy	world-6-6
+2310	3159	3335	0	5	Calf	world-6-6
+2310	3159	3340	0	5	Calf	world-6-6
+2310	3164	3338	0	5	Calf	world-6-6
+2310	3167	3337	0	5	Calf	world-6-6
+21522	3498	3242	0	0	Calin	world-6-6
+2812	3287	3236	0	0	Cam the Camel	world-6-6
+80	3310	3269	0	0	Camel	world-6-6
+705	3197	3262	0	0	Captain Harlan	world-6-6
+13633	3182	3471	0	0	Captain of the Guard	world-6-6
+3104	3359	3304	0	0	Charmed Warrior	world-6-6
+3107	3364	3311	0	0	Charmed Warrior	world-6-6
+26321	3240	3450	0	0	Charos	world-6-6
+41	3196	3352	0	5	Chicken	world-6-6
+1017	3197	3352	0	5	Chicken	world-6-6
+41	3197	3353	0	5	Chicken	world-6-6
+1017	3198	3354	0	5	Chicken	world-6-6
+41	3198	3355	0	5	Chicken	world-6-6
+28661	3337	3256	0	0	Chito	world-6-6
+28701	3378	3205	0	0	Churchill	world-6-6
+14651	3416	3171	0	0	Citharede Sister	world-6-6
+14646	3422	3159	0	0	Citharede Sister	world-6-6
+14647	3427	3166	0	0	Citharede Sister	world-6-6
+14650	3430	3151	0	0	Citharede Sister	world-6-6
+14649	3445	3178	0	0	Citharede Sister	world-6-6
+7158	3077	3461	0	5	Cockroach drone	world-6-6
+7158	3078	3464	0	5	Cockroach drone	world-6-6
+5911	3285	3489	0	0	Cook	world-6-6
+81	3155	3337	0	5	Cow	world-6-6
+81	3156	3332	0	5	Cow	world-6-6
+81	3156	3343	0	5	Cow	world-6-6
+81	3167	3333	0	5	Cow	world-6-6
+81	3169	3339	0	5	Cow	world-6-6
+81	3180	3338	0	5	Cow	world-6-6
+81	3182	3331	0	5	Cow	world-6-6
+81	3197	3331	0	5	Cow	world-6-6
+1649	3401	3563	0	5	Crawling hand	world-6-6
+1652	3401	3568	0	5	Crawling hand	world-6-6
+1655	3402	3547	0	5	Crawling hand	world-6-6
+1648	3402	3553	0	5	Crawling hand	world-6-6
+1656	3402	3570	0	5	Crawling hand	world-6-6
+1650	3403	3573	0	5	Crawling hand	world-6-6
+1654	3404	3561	0	5	Crawling hand	world-6-6
+1657	3406	3542	0	5	Crawling hand	world-6-6
+1651	3406	3551	0	5	Crawling hand	world-6-6
+1648	3406	3573	0	5	Crawling hand	world-6-6
+1653	3407	3559	0	5	Crawling hand	world-6-6
+1648	3407	3561	0	5	Crawling hand	world-6-6
+1651	3408	3572	0	5	Crawling hand	world-6-6
+1650	3409	3543	0	5	Crawling hand	world-6-6
+1655	3410	3572	0	5	Crawling hand	world-6-6
+1649	3411	3567	0	5	Crawling hand	world-6-6
+1652	3412	3564	0	5	Crawling hand	world-6-6
+29640	3316	3295	0	0	Crux Eqal Knight	world-6-6
+29639	3325	3292	0	0	Crux Eqal Knight	world-6-6
+1567	3522	3284	0	0	Cyreg Paddlehorn	world-6-6
+967	3329	3253	0	0	Dalal	world-6-6
+14654	3399	3148	0	0	Dancer	world-6-6
+14655	3400	3151	0	0	Dancer	world-6-6
+8873	3223	3367	0	5	Dark wizard	world-6-6
+8871	3225	3365	0	5	Dark wizard	world-6-6
+8872	3230	3363	0	5	Dark wizard	world-6-6
+8873	3230	3365	0	5	Dark wizard	world-6-6
+8871	3232	3367	0	5	Dark wizard	world-6-6
+1911	3347	3114	0	0	Desert Phoenix	world-6-6
+6051	3221	3092	0	5	Desert wolf	world-6-6
+839	3223	3092	0	5	Desert wolf	world-6-6
+6050	3233	3075	0	5	Desert wolf	world-6-6
+6051	3234	3117	0	5	Desert wolf	world-6-6
+839	3235	3074	0	5	Desert wolf	world-6-6
+6050	3236	3118	0	5	Desert wolf	world-6-6
+6050	3250	3126	0	5	Desert wolf	world-6-6
+839	3252	3125	0	5	Desert wolf	world-6-6
+839	3258	3078	0	5	Desert wolf	world-6-6
+6051	3260	3077	0	5	Desert wolf	world-6-6
+6051	3283	3084	0	5	Desert wolf	world-6-6
+839	3283	3108	0	5	Desert wolf	world-6-6
+6050	3310	3076	0	5	Desert wolf	world-6-6
+839	3323	3094	0	5	Desert wolf	world-6-6
+28688	3361	3221	0	0	Diana	world-6-6
+2238	3219	3247	0	0	Donie	world-6-6
+3777	3230	3228	0	0	Doomsayer	world-6-6
+9046	3354	3353	0	0	Dr Nabanik	world-6-6
+29638	3313	3305	0	0	Druid	world-6-6
+20937	3320	3300	0	0	Druid	world-6-6
+29638	3328	3302	0	0	Druid	world-6-6
+46	3140	3387	0	5	Duck	world-6-6
+2693	3142	3386	0	5	Duck	world-6-6
+46	3143	3384	0	5	Duck	world-6-6
+2693	3144	3382	0	5	Duck	world-6-6
+46	3146	3382	0	5	Duck	world-6-6
+2693	3147	3380	0	5	Duck	world-6-6
+46	3148	3372	0	5	Duck	world-6-6
+2693	3148	3374	0	5	Duck	world-6-6
+46	3150	3368	0	5	Duck	world-6-6
+2693	3150	3370	0	5	Duck	world-6-6
+46	3150	3371	0	5	Duck	world-6-6
+46	3150	3373	0	5	Duck	world-6-6
+2693	3151	3366	0	5	Duck	world-6-6
+2693	3151	3371	0	5	Duck	world-6-6
+46	3152	3356	0	5	Duck	world-6-6
+2693	3152	3357	0	5	Duck	world-6-6
+46	3152	3360	0	5	Duck	world-6-6
+46	3153	3354	0	5	Duck	world-6-6
+46	3153	3358	0	5	Duck	world-6-6
+2693	3155	3355	0	5	Duck	world-6-6
+2693	3167	3346	0	5	Duck	world-6-6
+46	3168	3347	0	5	Duck	world-6-6
+2693	3169	3346	0	5	Duck	world-6-6
+2693	3169	3354	0	5	Duck	world-6-6
+2693	3170	3345	0	5	Duck	world-6-6
+46	3170	3347	0	5	Duck	world-6-6
+46	3170	3354	0	5	Duck	world-6-6
+2693	3171	3346	0	5	Duck	world-6-6
+2693	3171	3353	0	5	Duck	world-6-6
+46	3171	3355	0	5	Duck	world-6-6
+46	3172	3354	0	5	Duck	world-6-6
+2693	3173	3351	0	5	Duck	world-6-6
+2693	3173	3353	0	5	Duck	world-6-6
+46	3181	3348	0	5	Duck	world-6-6
+2693	3183	3347	0	5	Duck	world-6-6
+46	3183	3348	0	5	Duck	world-6-6
+2693	3187	3344	0	5	Duck	world-6-6
+46	3191	3342	0	5	Duck	world-6-6
+46	3194	3341	0	5	Duck	world-6-6
+46	3194	3343	0	5	Duck	world-6-6
+46	3196	3339	0	5	Duck	world-6-6
+28658	3335	3254	0	0	Dundee	world-6-6
+18154	3289	3389	0	0	Enriched bright wisp	world-6-6
+18164	3464	3537	0	0	Enriched lustrous wisp	world-6-6
+3097	3363	3304	0	0	Entrance Guardian	world-6-6
+28681	3314	3242	0	0	Etta Stone	world-6-6
+26335	3364	3408	0	0	Examiner	world-6-6
+7969	3204	3241	0	0	Explorer Jack	world-6-6
+958	3383	3269	0	0	Fadli	world-6-6
+18197	3129	3231	0	0	Faizan Augour	world-6-6
+554	3281	3398	0	0	Fancy-dress shop owner	world-6-6
+456	3246	3205	0	0	Father Aereck	world-6-6
+2902	3483	3090	0	0	Father Badden	world-6-6
+29813	3323	3563	0	0	Father Flint	world-6-6
+25871	3209	3368	0	0	Fenton	world-6-6
+1223	3458	3225	0	5	Feral vampyre	world-6-6
+1223	3459	3229	0	5	Feral vampyre	world-6-6
+1223	3459	3234	0	5	Feral vampyre	world-6-6
+1223	3460	3231	0	5	Feral vampyre	world-6-6
+1223	3461	3236	0	5	Feral vampyre	world-6-6
+1223	3462	3240	0	5	Feral vampyre	world-6-6
+30017	3264	3549	0	5	Fetid zombie	world-6-6
+30017	3265	3576	0	5	Fetid zombie	world-6-6
+30017	3265	3582	0	5	Fetid zombie	world-6-6
+30017	3272	3577	0	5	Fetid zombie	world-6-6
+30017	3264	3575	0	5	Fetid zombie	world-6-6
+30017	3266	3567	0	5	Fetid zombie	world-6-6
+30017	3264	3555	0	5	Fetid zombie	world-6-6
+3095	3364	3308	0	0	Flying Book	world-6-6
+3094	3367	3304	0	0	Flying Book	world-6-6
+28667	3385	3211	0	0	Frito	world-6-6
+1610	3435	3549	2	5	Gargoyle	world-6-6
+1610	3435	3569	3	5	Gargoyle	world-6-6
+1610	3436	3549	3	5	Gargoyle	world-6-6
+1610	3437	3559	3	5	Gargoyle	world-6-6
+1610	3440	3544	2	5	Gargoyle	world-6-6
+1610	3440	3545	3	5	Gargoyle	world-6-6
+1610	3440	3556	2	5	Gargoyle	world-6-6
+1610	3440	3565	3	5	Gargoyle	world-6-6
+1610	3442	3552	3	5	Gargoyle	world-6-6
+1610	3442	3562	2	5	Gargoyle	world-6-6
+1610	3443	3551	2	5	Gargoyle	world-6-6
+28705	3335	3236	0	0	Gayle	world-6-6
+1052	3401	3361	0	0	Ghast	world-6-6
+1052	3404	3371	0	0	Ghast	world-6-6
+1052	3406	3354	0	0	Ghast	world-6-6
+1052	3407	3379	0	0	Ghast	world-6-6
+1052	3408	3386	0	0	Ghast	world-6-6
+1052	3410	3398	0	0	Ghast	world-6-6
+1052	3411	3380	0	0	Ghast	world-6-6
+1052	3412	3357	0	0	Ghast	world-6-6
+1052	3413	3423	0	0	Ghast	world-6-6
+1052	3413	3443	0	0	Ghast	world-6-6
+1052	3414	3365	0	0	Ghast	world-6-6
+1052	3414	3418	0	0	Ghast	world-6-6
+1052	3415	3372	0	0	Ghast	world-6-6
+1052	3415	3390	0	0	Ghast	world-6-6
+1052	3415	3407	0	0	Ghast	world-6-6
+1052	3415	3432	0	0	Ghast	world-6-6
+1052	3416	3345	0	0	Ghast	world-6-6
+1052	3417	3337	0	0	Ghast	world-6-6
+1052	3417	3385	0	0	Ghast	world-6-6
+1052	3418	3356	0	0	Ghast	world-6-6
+1052	3419	3361	0	0	Ghast	world-6-6
+1052	3419	3395	0	0	Ghast	world-6-6
+1052	3419	3413	0	0	Ghast	world-6-6
+1052	3420	3333	0	0	Ghast	world-6-6
+1052	3420	3425	0	0	Ghast	world-6-6
+1052	3420	3435	0	0	Ghast	world-6-6
+1052	3420	3440	0	0	Ghast	world-6-6
+1052	3422	3395	0	0	Ghast	world-6-6
+1052	3423	3348	0	0	Ghast	world-6-6
+1052	3424	3337	0	0	Ghast	world-6-6
+1052	3424	3403	0	0	Ghast	world-6-6
+1052	3425	3395	0	0	Ghast	world-6-6
+1052	3426	3366	0	0	Ghast	world-6-6
+1052	3426	3419	0	0	Ghast	world-6-6
+1052	3427	3379	0	0	Ghast	world-6-6
+1052	3427	3389	0	0	Ghast	world-6-6
+1052	3427	3431	0	0	Ghast	world-6-6
+1052	3428	3395	0	0	Ghast	world-6-6
+1052	3428	3445	0	0	Ghast	world-6-6
+1052	3429	3330	0	0	Ghast	world-6-6
+1052	3429	3352	0	0	Ghast	world-6-6
+1052	3429	3436	0	0	Ghast	world-6-6
+1052	3430	3344	0	0	Ghast	world-6-6
+1052	3431	3366	0	0	Ghast	world-6-6
+1052	3432	3419	0	0	Ghast	world-6-6
+1052	3432	3445	0	0	Ghast	world-6-6
+1052	3436	3389	0	0	Ghast	world-6-6
+1052	3437	3401	0	0	Ghast	world-6-6
+1052	3437	3435	0	0	Ghast	world-6-6
+1052	3441	3364	0	0	Ghast	world-6-6
+1052	3441	3415	0	0	Ghast	world-6-6
+1052	3441	3428	0	0	Ghast	world-6-6
+1052	3442	3395	0	0	Ghast	world-6-6
+1052	3443	3383	0	0	Ghast	world-6-6
+1052	3443	3432	0	0	Ghast	world-6-6
+1052	3444	3406	0	0	Ghast	world-6-6
+1052	3445	3394	0	0	Ghast	world-6-6
+1052	3447	3391	0	0	Ghast	world-6-6
+1052	3448	3393	0	0	Ghast	world-6-6
+1052	3449	3345	0	0	Ghast	world-6-6
+1052	3450	3423	0	0	Ghast	world-6-6
+1052	3450	3430	0	0	Ghast	world-6-6
+1052	3451	3396	0	0	Ghast	world-6-6
+1052	3453	3357	0	0	Ghast	world-6-6
+1052	3453	3386	0	0	Ghast	world-6-6
+1052	3453	3395	0	0	Ghast	world-6-6
+1052	3453	3436	0	0	Ghast	world-6-6
+1052	3454	3346	0	0	Ghast	world-6-6
+1052	3454	3369	0	0	Ghast	world-6-6
+1052	3454	3414	0	0	Ghast	world-6-6
+1052	3456	3343	0	0	Ghast	world-6-6
+1052	3456	3366	0	0	Ghast	world-6-6
+1052	3456	3390	0	0	Ghast	world-6-6
+1052	3457	3351	0	0	Ghast	world-6-6
+1052	3457	3356	0	0	Ghast	world-6-6
+1052	3457	3370	0	0	Ghast	world-6-6
+1052	3457	3378	0	0	Ghast	world-6-6
+1052	3457	3411	0	0	Ghast	world-6-6
+1052	3458	3340	0	0	Ghast	world-6-6
+1052	3458	3401	0	0	Ghast	world-6-6
+1052	3460	3375	0	0	Ghast	world-6-6
+1052	3461	3406	0	0	Ghast	world-6-6
+1052	3462	3399	0	0	Ghast	world-6-6
+1052	3463	3336	0	0	Ghast	world-6-6
+1052	3463	3341	0	0	Ghast	world-6-6
+1052	3463	3353	0	0	Ghast	world-6-6
+1052	3463	3416	0	0	Ghast	world-6-6
+1052	3463	3448	0	0	Ghast	world-6-6
+1052	3464	3372	0	0	Ghast	world-6-6
+1052	3464	3380	0	0	Ghast	world-6-6
+1052	3464	3441	0	0	Ghast	world-6-6
+1052	3465	3359	0	0	Ghast	world-6-6
+1052	3466	3332	0	0	Ghast	world-6-6
+1052	3467	3380	0	0	Ghast	world-6-6
+1052	3467	3415	0	0	Ghast	world-6-6
+1052	3468	3348	0	0	Ghast	world-6-6
+1052	3469	3368	0	0	Ghast	world-6-6
+1052	3469	3390	0	0	Ghast	world-6-6
+1052	3469	3397	0	0	Ghast	world-6-6
+1052	3470	3381	0	0	Ghast	world-6-6
+1052	3472	3362	0	0	Ghast	world-6-6
+1052	3473	3352	0	0	Ghast	world-6-6
+1052	3473	3394	0	0	Ghast	world-6-6
+1052	3473	3412	0	0	Ghast	world-6-6
+1052	3474	3380	0	0	Ghast	world-6-6
+1052	3474	3387	0	0	Ghast	world-6-6
+1052	3475	3373	0	0	Ghast	world-6-6
+1052	3475	3401	0	0	Ghast	world-6-6
+1052	3477	3354	0	0	Ghast	world-6-6
+1052	3478	3328	0	0	Ghast	world-6-6
+1052	3481	3406	0	0	Ghast	world-6-6
+1052	3482	3343	0	0	Ghast	world-6-6
+1052	3482	3419	0	0	Ghast	world-6-6
+1052	3482	3431	0	0	Ghast	world-6-6
+1052	3482	3442	0	0	Ghast	world-6-6
+1052	3485	3373	0	0	Ghast	world-6-6
+1052	3485	3436	0	0	Ghast	world-6-6
+1052	3485	3451	0	0	Ghast	world-6-6
+1052	3486	3329	0	0	Ghast	world-6-6
+1052	3486	3380	0	0	Ghast	world-6-6
+1052	3486	3399	0	0	Ghast	world-6-6
+1052	3486	3407	0	0	Ghast	world-6-6
+1052	3487	3368	0	0	Ghast	world-6-6
+1052	3487	3423	0	0	Ghast	world-6-6
+1052	3488	3343	0	0	Ghast	world-6-6
+1052	3488	3350	0	0	Ghast	world-6-6
+1052	3488	3357	0	0	Ghast	world-6-6
+1052	3490	3395	0	0	Ghast	world-6-6
+1052	3490	3446	0	0	Ghast	world-6-6
+1052	3491	3376	0	0	Ghast	world-6-6
+1052	3491	3381	0	0	Ghast	world-6-6
+1052	3491	3388	0	0	Ghast	world-6-6
+1052	3491	3430	0	0	Ghast	world-6-6
+1052	3492	3360	0	0	Ghast	world-6-6
+1052	3492	3371	0	0	Ghast	world-6-6
+1052	3492	3405	0	0	Ghast	world-6-6
+1052	3494	3328	0	0	Ghast	world-6-6
+1052	3494	3341	0	0	Ghast	world-6-6
+1052	3496	3395	0	0	Ghast	world-6-6
+1052	3497	3409	0	0	Ghast	world-6-6
+1052	3497	3417	0	0	Ghast	world-6-6
+1052	3498	3354	0	0	Ghast	world-6-6
+1052	3498	3452	0	0	Ghast	world-6-6
+1052	3500	3385	0	0	Ghast	world-6-6
+1052	3500	3422	0	0	Ghast	world-6-6
+1052	3501	3388	0	0	Ghast	world-6-6
+1052	3501	3403	0	0	Ghast	world-6-6
+1052	3502	3328	0	0	Ghast	world-6-6
+1052	3502	3350	0	0	Ghast	world-6-6
+1052	3502	3363	0	0	Ghast	world-6-6
+1052	3502	3415	0	0	Ghast	world-6-6
+1052	3503	3359	0	0	Ghast	world-6-6
+1052	3505	3379	0	0	Ghast	world-6-6
+1052	3507	3348	0	0	Ghast	world-6-6
+1052	3508	3367	0	0	Ghast	world-6-6
+1052	3508	3393	0	0	Ghast	world-6-6
+1052	3508	3400	0	0	Ghast	world-6-6
+1052	3509	3421	0	0	Ghast	world-6-6
+1052	3510	3341	0	0	Ghast	world-6-6
+1052	3510	3381	0	0	Ghast	world-6-6
+1052	3511	3397	0	0	Ghast	world-6-6
+1052	3511	3408	0	0	Ghast	world-6-6
+1052	3512	3328	0	0	Ghast	world-6-6
+1052	3513	3383	0	0	Ghast	world-6-6
+1052	3514	3418	0	0	Ghast	world-6-6
+1052	3515	3414	0	0	Ghast	world-6-6
+1052	3516	3393	0	0	Ghast	world-6-6
+1052	3516	3404	0	0	Ghast	world-6-6
+1052	3517	3329	0	0	Ghast	world-6-6
+1052	3517	3336	0	0	Ghast	world-6-6
+1052	3517	3452	0	0	Ghast	world-6-6
+1052	3518	3399	0	0	Ghast	world-6-6
+1052	3518	3417	0	0	Ghast	world-6-6
+1052	3518	3428	0	0	Ghast	world-6-6
+1052	3523	3436	0	0	Ghast	world-6-6
+1052	3526	3398	0	0	Ghast	world-6-6
+1052	3531	3425	0	0	Ghast	world-6-6
+1052	3548	3450	0	0	Ghast	world-6-6
+1052	3563	3444	0	0	Ghast	world-6-6
+3342	3326	3293	0	0	Ghotistix	world-6-6
+20500	3155	3153	0	5	Giant rat	world-6-6
+20501	3171	3156	0	5	Giant rat	world-6-6
+4926	3227	3547	0	5	Giant rat	world-6-6
+4927	3236	3549	0	5	Giant rat	world-6-6
+87	3248	3553	0	5	Giant rat	world-6-6
+87	3256	3541	0	5	Giant rat	world-6-6
+2091	3297	3379	0	5	Giant rat	world-6-6
+4933	3207	3107	0	5	Goat	world-6-6
+4934	3207	3109	0	5	Goat	world-6-6
+4934	3208	3108	0	5	Goat	world-6-6
+12348	3265	3348	0	5	Giant rat	world-6-6
+12348	3265	3353	0	5	Giant rat	world-6-6
+12348	3265	3358	0	5	Giant rat	world-6-6
+12348	3268	3347	0	5	Giant rat	world-6-6
+12348	3268	3351	0	5	Giant rat	world-6-6
+12348	3268	3356	0	5	Giant rat	world-6-6
+12348	3268	3359	0	5	Giant rat	world-6-6
+12348	3271	3349	0	5	Giant rat	world-6-6
+12348	3271	3354	0	5	Giant rat	world-6-6
+12348	3271	3358	0	5	Giant rat	world-6-6
+12348	3274	3351	0	5	Giant rat	world-6-6
+12348	3276	3348	0	5	Giant rat	world-6-6
+3266	3118	3432	0	5	Goblin	world-6-6
+3267	3119	3444	0	5	Goblin	world-6-6
+3264	3312	3370	0	5	Goblin	world-6-6
+5075	3410	3085	0	0	Golden warbler	world-6-6
+5117	3532	3446	0	0	Green salamander	world-6-6
+5117	3537	3445	0	0	Green salamander	world-6-6
+5117	3547	3442	0	0	Green salamander	world-6-6
+5117	3549	3437	0	0	Green salamander	world-6-6
+5117	3549	3449	0	0	Green salamander	world-6-6
+5117	3552	3450	0	0	Green salamander	world-6-6
+5117	3554	3440	0	0	Green salamander	world-6-6
+5117	3554	3453	0	0	Green salamander	world-6-6
+5117	3556	3438	0	0	Green salamander	world-6-6
+5117	3558	3444	0	0	Green salamander	world-6-6
+5117	3562	3435	0	0	Green salamander	world-6-6
+28755	3346	3207	0	0	Grouch	world-6-6
+28703	3369	3251	0	0	Grump	world-6-6
+30105	3289	3537	0	0	Guard captain Sofía	world-6-6
+343	3284	3382	0	0	Guidor	world-6-6
+342	3281	3383	0	0	Guidor's wife	world-6-6
+198	3191	3362	0	0	Guildmaster	world-6-6
+8864	3195	3254	0	0	Hank	world-6-6
+31035	3339	3256	0	0	Happy	world-6-6
+1514	3440	3486	0	0	Hiylik Myna	world-6-6
+1514	3479	3238	0	0	Hiylik Myna	world-6-6
+22798	3254	3355	0	0	Ian Gower	world-6-6
+964	3329	3252	0	0	Ima	world-6-6
+708	3205	3355	0	5	Imp	world-6-6
+708	3299	3273	0	5	Imp	world-6-6
+1646	3400	3560	1	5	Infernal Mage	world-6-6
+1644	3402	3557	1	5	Infernal Mage	world-6-6
+1643	3402	3563	1	5	Infernal Mage	world-6-6
+1645	3403	3570	1	5	Infernal Mage	world-6-6
+1643	3407	3557	1	5	Infernal Mage	world-6-6
+1647	3409	3560	1	5	Infernal Mage	world-6-6
+1644	3409	3573	1	5	Infernal Mage	world-6-6
+1646	3410	3566	1	5	Infernal Mage	world-6-6
+1645	3411	3563	1	5	Infernal Mage	world-6-6
+28684	3359	3221	0	0	Jadid	world-6-6
+969	3377	3272	0	0	Jeed	world-6-6
+2913	3493	3090	0	0	Jennifer	world-6-6
+28203	3360	3357	0	0	Johanhus Ulsbrecht	world-6-6
+18200	3126	3228	0	0	John Wyrd	world-6-6
+668	3279	3503	1	0	Johnathon	world-6-6
+28702	3356	3215	0	0	Kai	world-6-6
+27754	3327	3340	0	0	Kaqemeex	world-6-6
+28706	3338	3213	0	0	Khemu	world-6-6
+7870	3225	3238	0	0	Lachtopher	world-6-6
+15876	3128	3198	0	0	Lady Keli	world-6-6
+15801	3207	3081	0	0	Lady Keli	world-6-6
+26558	3390	3417	0	0	Laniakea	world-6-6
+31578	3476	3090	0	0	Lead Archaeologist Kerner	world-6-6
+30527	3296	3567	0	0	Leaf	world-6-6
+1219	3545	3502	0	5	Leech	world-6-6
+1219	3546	3462	0	5	Leech	world-6-6
+1219	3548	3480	0	5	Leech	world-6-6
+1219	3551	3489	0	5	Leech	world-6-6
+1219	3553	3512	0	5	Leech	world-6-6
+1219	3560	3462	0	5	Leech	world-6-6
+1219	3566	3483	0	5	Leech	world-6-6
+1219	3567	3474	0	5	Leech	world-6-6
+1219	3572	3492	0	5	Leech	world-6-6
+1219	3574	3507	0	5	Leech	world-6-6
+16207	3113	3155	1	5	Lesser demon	world-6-6
+28709	3329	3228	0	0	Loki	world-6-6
+14937	3235	3228	0	0	Lumbridge guard dog	world-6-6
+3	3283	3501	0	5	Man	world-6-6
+20205	3360	3481	0	0	Maria	world-6-6
+2235	3231	3347	0	0	Master Farmer	world-6-6
+25868	3209	3369	0	0	May	world-6-6
+3806	3167	3306	0	0	Millie Miller	world-6-6
+28804	3330	3453	0	0	Moia	world-6-6
+28691	3389	3260	0	0	Molly	world-6-6
+32435	3150	3207	0	0	Monk	world-6-6
+2301	3311	3108	0	0	Monkey	world-6-6
+30737	3282	3566	0	0	Mordaut Jr.	world-6-6
+30733	3308	3543	0	0	Mr Mordaut	world-6-6
+29	3233	3233	0	0	Musician	world-6-6
+8701	3289	3339	0	0	Musician	world-6-6
+8700	3291	3455	0	0	Musician	world-6-6
+8708	3309	3126	0	0	Musician	world-6-6
+14628	3402	3148	0	0	Musician	world-6-6
+14629	3403	3151	0	0	Musician	world-6-6
+8721	3582	3524	0	0	Musician	world-6-6
+1227	3411	3391	0	5	Myre Blamish Snail	world-6-6
+1227	3413	3410	0	5	Myre Blamish Snail	world-6-6
+1227	3414	3357	0	5	Myre Blamish Snail	world-6-6
+1227	3416	3362	0	5	Myre Blamish Snail	world-6-6
+1227	3419	3370	0	5	Myre Blamish Snail	world-6-6
+1227	3421	3408	0	5	Myre Blamish Snail	world-6-6
+1227	3423	3408	0	5	Myre Blamish Snail	world-6-6
+1227	3425	3317	0	5	Myre Blamish Snail	world-6-6
+1227	3425	3424	0	5	Myre Blamish Snail	world-6-6
+1227	3427	3319	0	5	Myre Blamish Snail	world-6-6
+1227	3427	3377	0	5	Myre Blamish Snail	world-6-6
+1227	3430	3291	0	5	Myre Blamish Snail	world-6-6
+1227	3434	3286	0	5	Myre Blamish Snail	world-6-6
+1227	3438	3294	0	5	Myre Blamish Snail	world-6-6
+1227	3441	3355	0	5	Myre Blamish Snail	world-6-6
+1227	3442	3405	0	5	Myre Blamish Snail	world-6-6
+1227	3443	3306	0	5	Myre Blamish Snail	world-6-6
+1227	3445	3286	0	5	Myre Blamish Snail	world-6-6
+1227	3451	3291	0	5	Myre Blamish Snail	world-6-6
+1227	3451	3309	0	5	Myre Blamish Snail	world-6-6
+1227	3456	3417	0	5	Myre Blamish Snail	world-6-6
+1227	3458	3347	0	5	Myre Blamish Snail	world-6-6
+1227	3460	3418	0	5	Myre Blamish Snail	world-6-6
+1227	3460	3424	0	5	Myre Blamish Snail	world-6-6
+1227	3462	3432	0	5	Myre Blamish Snail	world-6-6
+1227	3463	3346	0	5	Myre Blamish Snail	world-6-6
+1227	3466	3364	0	5	Myre Blamish Snail	world-6-6
+1227	3467	3345	0	5	Myre Blamish Snail	world-6-6
+1227	3469	3432	0	5	Myre Blamish Snail	world-6-6
+1227	3478	3371	0	5	Myre Blamish Snail	world-6-6
+1227	3481	3442	0	5	Myre Blamish Snail	world-6-6
+1227	3482	3444	0	5	Myre Blamish Snail	world-6-6
+1227	3483	3445	0	5	Myre Blamish Snail	world-6-6
+1227	3487	3378	0	5	Myre Blamish Snail	world-6-6
+1227	3493	3393	0	5	Myre Blamish Snail	world-6-6
+1227	3494	3380	0	5	Myre Blamish Snail	world-6-6
+1227	3498	3382	0	5	Myre Blamish Snail	world-6-6
+1227	3499	3394	0	5	Myre Blamish Snail	world-6-6
+1227	3500	3425	0	5	Myre Blamish Snail	world-6-6
+1227	3501	3382	0	5	Myre Blamish Snail	world-6-6
+1227	3502	3425	0	5	Myre Blamish Snail	world-6-6
+1227	3503	3380	0	5	Myre Blamish Snail	world-6-6
+1227	3504	3404	0	5	Myre Blamish Snail	world-6-6
+1227	3504	3422	0	5	Myre Blamish Snail	world-6-6
+1227	3506	3382	0	5	Myre Blamish Snail	world-6-6
+1227	3506	3420	0	5	Myre Blamish Snail	world-6-6
+1227	3511	3393	0	5	Myre Blamish Snail	world-6-6
+1227	3514	3405	0	5	Myre Blamish Snail	world-6-6
+1227	3516	3409	0	5	Myre Blamish Snail	world-6-6
+1227	3518	3397	0	5	Myre Blamish Snail	world-6-6
+1227	3524	3413	0	5	Myre Blamish Snail	world-6-6
+1227	3530	3441	0	5	Myre Blamish Snail	world-6-6
+1227	3541	3410	0	5	Myre Blamish Snail	world-6-6
+1227	3544	3430	0	5	Myre Blamish Snail	world-6-6
+1227	3563	3438	0	5	Myre Blamish Snail	world-6-6
+25091	3189	3361	1	0	Mystic Marge	world-6-6
+28674	3383	3252	0	0	Naida	world-6-6
+6539	3220	3209	0	0	Nastroth	world-6-6
+1613	3402	3560	3	5	Nechryael	world-6-6
+1613	3402	3567	2	5	Nechryael	world-6-6
+1613	3403	3571	2	5	Nechryael	world-6-6
+1613	3404	3567	3	5	Nechryael	world-6-6
+1613	3404	3573	3	5	Nechryael	world-6-6
+1613	3407	3569	2	5	Nechryael	world-6-6
+1613	3408	3563	3	5	Nechryael	world-6-6
+1613	3409	3571	3	5	Nechryael	world-6-6
+1613	3409	3574	2	5	Nechryael	world-6-6
+1613	3410	3563	2	5	Nechryael	world-6-6
+28675	3379	3255	0	0	Nen	world-6-6
+1695	3463	3558	0	0	Netty	world-6-6
+3343	3320	3308	0	0	Nhitpyx	world-6-6
+1229	3422	3406	0	5	Ochre Blamish Snail	world-6-6
+1229	3424	3427	0	5	Ochre Blamish Snail	world-6-6
+1229	3425	3278	0	5	Ochre Blamish Snail	world-6-6
+1229	3426	3277	0	5	Ochre Blamish Snail	world-6-6
+1229	3428	3400	0	5	Ochre Blamish Snail	world-6-6
+1229	3430	3375	0	5	Ochre Blamish Snail	world-6-6
+1229	3438	3312	0	5	Ochre Blamish Snail	world-6-6
+1229	3439	3398	0	5	Ochre Blamish Snail	world-6-6
+1229	3445	3284	0	5	Ochre Blamish Snail	world-6-6
+1229	3446	3405	0	5	Ochre Blamish Snail	world-6-6
+1229	3447	3269	0	5	Ochre Blamish Snail	world-6-6
+1229	3452	3308	0	5	Ochre Blamish Snail	world-6-6
+1229	3456	3418	0	5	Ochre Blamish Snail	world-6-6
+1229	3467	3404	0	5	Ochre Blamish Snail	world-6-6
+1229	3471	3402	0	5	Ochre Blamish Snail	world-6-6
+1229	3477	3368	0	5	Ochre Blamish Snail	world-6-6
+1229	3480	3363	0	5	Ochre Blamish Snail	world-6-6
+1229	3483	3440	0	5	Ochre Blamish Snail	world-6-6
+1229	3485	3443	0	5	Ochre Blamish Snail	world-6-6
+1229	3494	3389	0	5	Ochre Blamish Snail	world-6-6
+1229	3496	3386	0	5	Ochre Blamish Snail	world-6-6
+1229	3496	3421	0	5	Ochre Blamish Snail	world-6-6
+1229	3504	3424	0	5	Ochre Blamish Snail	world-6-6
+1229	3505	3418	0	5	Ochre Blamish Snail	world-6-6
+1229	3540	3430	0	5	Ochre Blamish Snail	world-6-6
+9173	3362	3505	0	0	Odd Old Man	world-6-6
+30179	3463	3558	0	0	Old man	world-6-6
+5114	3402	3134	0	0	Orange salamander	world-6-6
+5114	3403	3090	0	0	Orange salamander	world-6-6
+5114	3405	3101	0	0	Orange salamander	world-6-6
+5114	3405	3133	0	0	Orange salamander	world-6-6
+5114	3408	3095	0	0	Orange salamander	world-6-6
+5114	3410	3088	0	0	Orange salamander	world-6-6
+5114	3412	3081	0	0	Orange salamander	world-6-6
+5114	3414	3075	0	0	Orange salamander	world-6-6
+5114	3415	3080	0	0	Orange salamander	world-6-6
+5114	3417	3073	0	0	Orange salamander	world-6-6
+14652	3449	3158	1	0	Organist	world-6-6
+29003	3386	3421	0	0	Otavea	world-6-6
+5842	3111	3471	0	5	Outlaw	world-6-6
+5848	3111	3477	0	5	Outlaw	world-6-6
+5849	3113	3468	0	5	Outlaw	world-6-6
+5846	3114	3472	0	5	Outlaw	world-6-6
+5843	3115	3474	0	5	Outlaw	world-6-6
+5844	3115	3476	0	5	Outlaw	world-6-6
+5851	3118	3474	0	5	Outlaw	world-6-6
+5845	3118	3476	0	5	Outlaw	world-6-6
+5847	3119	3473	0	5	Outlaw	world-6-6
+5850	3122	3475	0	5	Outlaw	world-6-6
+8904	3316	3491	0	0	Overseer	world-6-6
+26126	3239	3215	0	0	Peter	world-6-6
+3340	3326	3309	0	0	Polletix	world-6-6
+27513	3238	3462	0	0	Postie Pete-za	world-6-6
+7143	3084	3458	0	0	Professor Henry	world-6-6
+4585	3110	3157	0	0	Professor Onglewip	world-6-6
+17065	3134	3520	0	0	Quercus	world-6-6
+26662	3313	3347	0	5	Rabbit	world-6-6
+26662	3314	3342	0	5	Rabbit	world-6-6
+26662	3314	3352	0	5	Rabbit	world-6-6
+26662	3321	3352	0	5	Rabbit	world-6-6
+26662	3322	3342	0	5	Rabbit	world-6-6
+26662	3323	3347	0	5	Rabbit	world-6-6
+26841	3381	3540	0	5	Rabbit	world-6-6
+26841	3383	3552	0	5	Rabbit	world-6-6
+3545	3511	3224	0	0	Radu	world-6-6
+47	3324	3250	0	5	Rat	world-6-6
+47	3483	3210	0	5	Rat	world-6-6
+47	3489	3211	0	5	Rat	world-6-6
+47	3490	3243	0	5	Rat	world-6-6
+47	3492	3228	0	5	Rat	world-6-6
+47	3496	3230	0	5	Rat	world-6-6
+47	3496	3242	0	5	Rat	world-6-6
+47	3498	3212	0	5	Rat	world-6-6
+47	3500	3224	0	5	Rat	world-6-6
+47	3505	3230	0	5	Rat	world-6-6
+47	3506	3243	0	5	Rat	world-6-6
+47	3508	3225	0	5	Rat	world-6-6
+47	3512	3228	0	5	Rat	world-6-6
+47	3516	3222	0	5	Rat	world-6-6
+5833	3267	3333	0	0	Rat Burgiss	world-6-6
+27744	3109	3336	0	0	Regina	world-6-6
+27445	3220	3402	0	0	Relomia	world-6-6
+27771	3275	3490	0	0	Relomia	world-6-6
+457	3245	3192	0	0	Restless ghost	world-6-6
+3103	3362	3318	1	0	Rewards Guardian	world-6-6
+27462	3172	3492	0	0	Richie	world-6-6
+7909	3232	3237	0	0	Roddeck	world-6-6
+14021	3440	3485	0	0	Rolayne Twickit	world-6-6
+965	3359	3243	0	0	Sabeil	world-6-6
+2921	3472	3086	0	0	Sand storm	world-6-6
+2921	3475	3100	0	0	Sand storm	world-6-6
+2921	3482	3084	0	0	Sand storm	world-6-6
+2921	3489	3102	0	0	Sand storm	world-6-6
+18201	3125	3231	0	0	Sara Onnear	world-6-6
+537	3191	3351	1	0	Scavvo	world-6-6
+107	3292	3297	0	5	Scorpion	world-6-6
+107	3297	3298	0	5	Scorpion	world-6-6
+107	3298	3304	0	5	Scorpion	world-6-6
+107	3298	3311	0	5	Scorpion	world-6-6
+107	3299	3288	0	5	Scorpion	world-6-6
+107	3300	3315	0	5	Scorpion	world-6-6
+107	3301	3278	0	5	Scorpion	world-6-6
+107	3301	3291	0	5	Scorpion	world-6-6
+107	3302	3306	0	5	Scorpion	world-6-6
+5570	3301	3100	0	0	Scout	world-6-6
+5915	3174	3467	0	0	Scribe	world-6-6
+5914	3183	3472	0	0	Sergeant-at-Arms	world-6-6
+654	3154	3192	0	0	Shamus	world-6-6
+835	3303	3113	0	0	Irena	world-6-6
+3639	3309	3453	0	0	Launa	world-6-6
+11625	3142	3303	0	0	Mabel	world-6-6
+8044	3313	3513	0	0	Orry	world-6-6
+22794	3256	3355	0	0	Paul Gower	world-6-6
+836	3304	3118	0	0	Shantay	world-6-6
+837	3305	3129	0	5	Shantay guard	world-6-6
+837	3307	3123	0	5	Shantay guard	world-6-6
+3579	3195	3292	0	0	Sheep	world-6-6
+9702	3191	3358	0	0	Sir Owen	world-6-6
+92	3081	3551	0	5	Skeleton	world-6-6
+5332	3096	3559	0	5	Skeleton	world-6-6
+5337	3102	3569	0	5	Skeleton	world-6-6
+5338	3103	3567	0	5	Skeleton	world-6-6
+5339	3104	3566	0	5	Skeleton	world-6-6
+5333	3106	3548	0	5	Skeleton	world-6-6
+5340	3106	3567	0	5	Skeleton	world-6-6
+92	3106	3570	0	5	Skeleton	world-6-6
+90	3112	3538	0	5	Skeleton	world-6-6
+5333	3116	3524	0	5	Skeleton	world-6-6
+5332	3117	3532	0	5	Skeleton	world-6-6
+15886	3127	3200	0	0	Skulls mercenary	world-6-6
+15889	3129	3200	0	0	Skulls mercenary	world-6-6
+21511	3513	3234	0	0	Sorin	world-6-6
+16208	3072	3174	0	5	Spellwisp	world-6-6
+16208	3072	3177	0	5	Spellwisp	world-6-6
+16208	3073	3180	0	5	Spellwisp	world-6-6
+16208	3074	3173	0	5	Spellwisp	world-6-6
+16208	3076	3174	0	5	Spellwisp	world-6-6
+16208	3076	3179	0	5	Spellwisp	world-6-6
+1221	3566	3457	0	0	Spider	world-6-6
+1221	3567	3504	0	0	Spider	world-6-6
+8042	3346	3513	0	0	Squire Fyre	world-6-6
+28694	3330	3245	0	0	Stacey	world-6-6
+2024	3565	3288	0	0	Strange Old Man	world-6-6
+28737	3386	3274	0	0	Stranger	world-6-6
+18810	3318	3553	0	0	Stray dog	world-6-6
+14621	3388	3167	0	0	Strykewyrm hunter	world-6-6
+7152	3081	3455	0	0	Student	world-6-6
+3341	3325	3306	0	0	Sydekix	world-6-6
+14363	3332	3244	0	0	Talent scout	world-6-6
+21521	3504	3242	0	0	Teodor	world-6-6
+27753	3317	3355	0	0	Thaerisk Cemphier	world-6-6
+30043	3290	3540	0	0	The Raptor	world-6-6
+8	3285	3501	0	5	Thief	world-6-6
+186	3160	3568	0	5	Thug	world-6-6
+186	3167	3576	0	5	Thug	world-6-6
+186	3171	3579	0	5	Thug	world-6-6
+186	3172	3561	0	5	Thug	world-6-6
+186	3175	3572	0	5	Thug	world-6-6
+186	3179	3564	0	5	Thug	world-6-6
+186	3184	3580	0	5	Thug	world-6-6
+186	3189	3563	0	5	Thug	world-6-6
+186	3190	3570	0	5	Thug	world-6-6
+28704	3377	3259	0	0	Tick-Tock	world-6-6
+7561	3229	3457	0	0	Tool leprechaun	world-6-6
+3021	3231	3248	0	0	Tool leprechaun	world-6-6
+7564	3341	3205	0	0	Tool leprechaun	world-6-6
+3021	3357	3542	0	0	Tool leprechaun	world-6-6
+3021	3182	3354	0	0	Tool leprechaun	world-6-6
+7565	3231	3320	0	0	Tool leprechaun	world-6-6
+28710	3396	3247	0	0	Toothless	world-6-6
+1226	3556	3470	0	0	Tree	world-6-6
+1226	3570	3507	0	0	Tree	world-6-6
+1226	3577	3493	0	0	Tree	world-6-6
+1226	3579	3477	0	0	Tree	world-6-6
+840	3222	3105	0	5	Ugthanki	world-6-6
+840	3226	3083	0	5	Ugthanki	world-6-6
+840	3238	3101	0	5	Ugthanki	world-6-6
+840	3244	3080	0	5	Ugthanki	world-6-6
+840	3253	3116	0	5	Ugthanki	world-6-6
+840	3255	3095	0	5	Ugthanki	world-6-6
+840	3267	3077	0	5	Ugthanki	world-6-6
+840	3269	3110	0	5	Ugthanki	world-6-6
+840	3275	3094	0	5	Ugthanki	world-6-6
+840	3291	3078	0	5	Ugthanki	world-6-6
+840	3291	3100	0	5	Ugthanki	world-6-6
+840	3305	3089	0	5	Ugthanki	world-6-6
+840	3318	3078	0	5	Ugthanki	world-6-6
+840	3321	3104	0	5	Ugthanki	world-6-6
+89	3283	3355	0	5	Unicorn	world-6-6
+89	3286	3349	0	5	Unicorn	world-6-6
+29340	3126	3519	0	0	Vala	world-6-6
+536	3193	3361	1	0	Valaine	world-6-6
+21516	3509	3209	0	0	Valeria	world-6-6
+4775	3527	3351	0	5	Vampyre Juvenile	world-6-6
+4775	3536	3349	0	5	Vampyre Juvenile	world-6-6
+3532	3546	3249	0	5	Vampyre Juvenile	world-6-6
+3531	3550	3200	0	5	Vampyre Juvenile	world-6-6
+3532	3556	3216	0	5	Vampyre Juvenile	world-6-6
+3532	3559	3200	0	5	Vampyre Juvenile	world-6-6
+3531	3561	3246	0	5	Vampyre Juvenile	world-6-6
+3531	3562	3229	0	5	Vampyre Juvenile	world-6-6
+3533	3564	3201	0	5	Vampyre Juvenile	world-6-6
+3531	3564	3206	0	5	Vampyre Juvenile	world-6-6
+3531	3564	3218	0	5	Vampyre Juvenile	world-6-6
+3531	3564	3253	0	5	Vampyre Juvenile	world-6-6
+3533	3565	3241	0	5	Vampyre Juvenile	world-6-6
+3531	3567	3236	0	5	Vampyre Juvenile	world-6-6
+3533	3582	3216	0	5	Vampyre Juvenile	world-6-6
+3533	3583	3200	0	5	Vampyre Juvenile	world-6-6
+3525	3540	3206	0	5	Vampyre Juvinate	world-6-6
+3525	3564	3232	0	5	Vampyre Juvinate	world-6-6
+3525	3578	3221	0	5	Vampyre Juvinate	world-6-6
+3525	3581	3210	0	5	Vampyre Juvinate	world-6-6
+22067	3093	3184	0	0	Vannaka	world-6-6
+22630	3484	3238	0	0	Vasile	world-6-6
+7872	3231	3207	0	0	Victoria	world-6-6
+22553	3526	3351	0	5	Vyrewatch	world-6-6
+22567	3531	3372	1	5	Vyrewatch	world-6-6
+22566	3533	3339	0	5	Vyrewatch	world-6-6
+22553	3535	3349	0	5	Vyrewatch	world-6-6
+7702	3546	3252	0	5	Vyrewatch	world-6-6
+7693	3548	3223	0	5	Vyrewatch	world-6-6
+7699	3548	3226	0	5	Vyrewatch	world-6-6
+22560	3549	3337	1	5	Vyrewatch	world-6-6
+7701	3550	3230	0	5	Vyrewatch	world-6-6
+7701	3550	3252	0	5	Vyrewatch	world-6-6
+7691	3551	3219	0	5	Vyrewatch	world-6-6
+7700	3551	3248	0	5	Vyrewatch	world-6-6
+7691	3553	3193	0	5	Vyrewatch	world-6-6
+7699	3553	3244	0	5	Vyrewatch	world-6-6
+7692	3554	3219	0	5	Vyrewatch	world-6-6
+7702	3554	3230	0	5	Vyrewatch	world-6-6
+7693	3555	3187	0	5	Vyrewatch	world-6-6
+7694	3557	3227	0	5	Vyrewatch	world-6-6
+7700	3557	3230	0	5	Vyrewatch	world-6-6
+7693	3557	3246	0	5	Vyrewatch	world-6-6
+7692	3558	3242	0	5	Vyrewatch	world-6-6
+7691	3559	3237	0	5	Vyrewatch	world-6-6
+7694	3559	3250	0	5	Vyrewatch	world-6-6
+7691	3560	3202	0	5	Vyrewatch	world-6-6
+7692	3560	3207	0	5	Vyrewatch	world-6-6
+7691	3562	3178	0	5	Vyrewatch	world-6-6
+7702	3564	3196	0	5	Vyrewatch	world-6-6
+7701	3565	3190	0	5	Vyrewatch	world-6-6
+7691	3565	3238	0	5	Vyrewatch	world-6-6
+22560	3566	3377	1	5	Vyrewatch	world-6-6
+22555	3568	3339	0	5	Vyrewatch	world-6-6
+22568	3569	3338	1	5	Vyrewatch	world-6-6
+7692	3570	3180	0	5	Vyrewatch	world-6-6
+22563	3570	3338	0	5	Vyrewatch	world-6-6
+7701	3577	3183	0	5	Vyrewatch	world-6-6
+7702	3581	3187	0	5	Vyrewatch	world-6-6
+27748	3109	3336	0	0	Wannabe Cultist	world-6-6
+32434	3148	3206	0	0	Warrior	world-6-6
+26817	3283	3324	0	0	Waseem the Leaflet Dropper	world-6-6
+1152	3232	3108	0	0	Weird Old Man	world-6-6
+1665	3544	3462	0	0	Werewolf	world-6-6
+681	3409	3369	0	0	Will o' the wisp	world-6-6
+681	3418	3420	0	0	Will o' the wisp	world-6-6
+681	3420	3349	0	0	Will o' the wisp	world-6-6
+681	3424	3452	0	0	Will o' the wisp	world-6-6
+681	3425	3292	0	0	Will o' the wisp	world-6-6
+681	3428	3409	0	0	Will o' the wisp	world-6-6
+681	3430	3340	0	0	Will o' the wisp	world-6-6
+681	3433	3416	0	0	Will o' the wisp	world-6-6
+681	3434	3394	0	0	Will o' the wisp	world-6-6
+681	3435	3314	0	0	Will o' the wisp	world-6-6
+681	3435	3330	0	0	Will o' the wisp	world-6-6
+681	3435	3359	0	0	Will o' the wisp	world-6-6
+681	3436	3407	0	0	Will o' the wisp	world-6-6
+681	3437	3339	0	0	Will o' the wisp	world-6-6
+681	3437	3374	0	0	Will o' the wisp	world-6-6
+681	3438	3414	0	0	Will o' the wisp	world-6-6
+681	3439	3449	0	0	Will o' the wisp	world-6-6
+681	3442	3277	0	0	Will o' the wisp	world-6-6
+681	3446	3385	0	0	Will o' the wisp	world-6-6
+681	3446	3439	0	0	Will o' the wisp	world-6-6
+681	3447	3388	0	0	Will o' the wisp	world-6-6
+681	3450	3370	0	0	Will o' the wisp	world-6-6
+681	3450	3387	0	0	Will o' the wisp	world-6-6
+681	3451	3336	0	0	Will o' the wisp	world-6-6
+681	3452	3355	0	0	Will o' the wisp	world-6-6
+681	3454	3410	0	0	Will o' the wisp	world-6-6
+681	3454	3423	0	0	Will o' the wisp	world-6-6
+681	3459	3457	0	0	Will o' the wisp	world-6-6
+681	3460	3313	0	0	Will o' the wisp	world-6-6
+681	3460	3462	0	0	Will o' the wisp	world-6-6
+681	3462	3459	0	0	Will o' the wisp	world-6-6
+681	3463	3490	0	0	Will o' the wisp	world-6-6
+681	3464	3511	0	0	Will o' the wisp	world-6-6
+681	3465	3466	0	0	Will o' the wisp	world-6-6
+681	3466	3495	0	0	Will o' the wisp	world-6-6
+681	3466	3497	0	0	Will o' the wisp	world-6-6
+681	3467	3441	0	0	Will o' the wisp	world-6-6
+681	3467	3485	0	0	Will o' the wisp	world-6-6
+681	3467	3497	0	0	Will o' the wisp	world-6-6
+681	3467	3509	0	0	Will o' the wisp	world-6-6
+681	3469	3470	0	0	Will o' the wisp	world-6-6
+681	3470	3469	0	0	Will o' the wisp	world-6-6
+681	3471	3424	0	0	Will o' the wisp	world-6-6
+681	3471	3477	0	0	Will o' the wisp	world-6-6
+681	3474	3317	0	0	Will o' the wisp	world-6-6
+681	3474	3505	0	0	Will o' the wisp	world-6-6
+681	3476	3507	0	0	Will o' the wisp	world-6-6
+681	3479	3511	0	0	Will o' the wisp	world-6-6
+681	3480	3468	0	0	Will o' the wisp	world-6-6
+681	3480	3470	0	0	Will o' the wisp	world-6-6
+681	3481	3341	0	0	Will o' the wisp	world-6-6
+681	3482	3469	0	0	Will o' the wisp	world-6-6
+681	3483	3267	0	0	Will o' the wisp	world-6-6
+681	3483	3511	0	0	Will o' the wisp	world-6-6
+681	3484	3326	0	0	Will o' the wisp	world-6-6
+681	3484	3386	0	0	Will o' the wisp	world-6-6
+681	3484	3398	0	0	Will o' the wisp	world-6-6
+681	3484	3464	0	0	Will o' the wisp	world-6-6
+681	3485	3509	0	0	Will o' the wisp	world-6-6
+681	3486	3265	0	0	Will o' the wisp	world-6-6
+681	3487	3310	0	0	Will o' the wisp	world-6-6
+681	3490	3313	0	0	Will o' the wisp	world-6-6
+681	3490	3401	0	0	Will o' the wisp	world-6-6
+681	3490	3461	0	0	Will o' the wisp	world-6-6
+681	3491	3350	0	0	Will o' the wisp	world-6-6
+681	3491	3368	0	0	Will o' the wisp	world-6-6
+681	3491	3460	0	0	Will o' the wisp	world-6-6
+681	3492	3322	0	0	Will o' the wisp	world-6-6
+681	3494	3461	0	0	Will o' the wisp	world-6-6
+681	3494	3512	0	0	Will o' the wisp	world-6-6
+681	3498	3461	0	0	Will o' the wisp	world-6-6
+681	3499	3513	0	0	Will o' the wisp	world-6-6
+681	3501	3513	0	0	Will o' the wisp	world-6-6
+681	3502	3464	0	0	Will o' the wisp	world-6-6
+681	3504	3412	0	0	Will o' the wisp	world-6-6
+681	3504	3463	0	0	Will o' the wisp	world-6-6
+681	3506	3512	0	0	Will o' the wisp	world-6-6
+681	3506	3515	0	0	Will o' the wisp	world-6-6
+681	3507	3442	0	0	Will o' the wisp	world-6-6
+681	3507	3515	0	0	Will o' the wisp	world-6-6
+681	3508	3353	0	0	Will o' the wisp	world-6-6
+681	3508	3438	0	0	Will o' the wisp	world-6-6
+681	3509	3512	0	0	Will o' the wisp	world-6-6
+681	3510	3325	0	0	Will o' the wisp	world-6-6
+681	3511	3267	0	0	Will o' the wisp	world-6-6
+681	3511	3442	0	0	Will o' the wisp	world-6-6
+681	3511	3488	0	0	Will o' the wisp	world-6-6
+681	3513	3340	0	0	Will o' the wisp	world-6-6
+681	3513	3441	0	0	Will o' the wisp	world-6-6
+681	3513	3467	0	0	Will o' the wisp	world-6-6
+681	3513	3487	0	0	Will o' the wisp	world-6-6
+681	3513	3489	0	0	Will o' the wisp	world-6-6
+681	3513	3503	0	0	Will o' the wisp	world-6-6
+681	3514	3295	0	0	Will o' the wisp	world-6-6
+681	3514	3309	0	0	Will o' the wisp	world-6-6
+681	3514	3372	0	0	Will o' the wisp	world-6-6
+681	3514	3490	0	0	Will o' the wisp	world-6-6
+681	3515	3278	0	0	Will o' the wisp	world-6-6
+681	3515	3495	0	0	Will o' the wisp	world-6-6
+681	3515	3499	0	0	Will o' the wisp	world-6-6
+681	3516	3469	0	0	Will o' the wisp	world-6-6
+681	3517	3267	0	0	Will o' the wisp	world-6-6
+30075	3353	3546	0	0	Willow	world-6-6
+3511	3514	3240	0	0	Wiskit	world-6-6
+27756	3310	3350	0	0	Wittelstix	world-6-6
+32436	3152	3204	0	0	Wizard	world-6-6
+16169	3099	3156	0	0	Wizard Borann	world-6-6
+16182	3111	3159	2	0	Wizard Ellaron	world-6-6
+16177	3110	3155	1	0	Wizard Grayzag	world-6-6
+16175	3093	3156	1	0	Wizard Isidor	world-6-6
+16172	3096	3148	1	0	Wizard Jalarast	world-6-6
+16187	3109	3148	1	0	Wizard Mizgog	world-6-6
+22064	3094	3184	0	0	Wizard Myrtle	world-6-6
+31507	3104	3143	2	0	Wizard Rosalina	world-6-6
+5027	3365	3321	1	0	Wizard Shug	world-6-6
+16180	3093	3159	2	0	Wizard Traiborn	world-6-6
+16186	3101	3169	0	0	Wizard Valina	world-6-6
+13952	3193	3357	0	0	Xenia	world-6-6
+13948	3223	3471	0	0	Xenia	world-6-6
+28683	3337	3238	0	0	Zahwa	world-6-6
+25163	3159	3456	0	0	Zaida	world-6-6
+1528	3444	3258	0	0	Zealot	world-6-6
+29817	3296	3558	0	0	Zoe	world-6-6
+# NPCSPAWNS3 morytania (29 Sep 2026), hand-added - wiki pins the harvest dropped (see temp/npcspawns3/status/morytania-report.md):
+# - Mort'ton + Temple of Flamtaer: Loar Shadow 1240 x25 (Loar Shade page, version "Shadow"; 1241 is the form it turns into).
+#   Razmire Keelgan pin 7899 (varbit 12897: 0 -> 1253 Afflicted(Razmire)), Ulsquire Shauncy pin 7898 (varbit 12896: 0 -> 1251).
+# - Burgh de Rott: Elisabeta 3540; citizens whose pins are varbit-28993 wrappers, placed as their varbit-0 child = infobox id
+#   (Nicoleta 21524, Mihail 21523, Emilia 21517, Florin 21518, Catalina 21519, Grigore 21514, Luscion 21512, Razvan 21527,
+#   Simona 21525, Sergiu 21513, Luminata 21528, Ivan 21520, Ileana 21515); kids Victor 3553 / Helena 3554 / Gabriela 3557
+#   (varbit 14002: 0 -> child); Cornelius the banker 3568 (varbit 11487: 0 -> 3568); Rory 3610 (wrapper 3609 is hidden at
+#   varbit 10217 = 0, but the wiki places him beside Amelia with no quest requirement - wiki wins).
+# - Mort Myre / Canifis outskirts: the 'pointed' Blamish snail pins (no NPC ID in the pin; infobox version 2):
+#   Myre 1232, Ochre 1234, Blood 1233, Bruise 1235. Curpile Fyod 22642 (pin 1568, varp 2696 -> 22642 at every value).
+#   Tool leprechaun 7563 at the Canifis mushroom patch.
+21519	3489	3221	0	0	Catalina	world-6-6
+3568	3493	3211	0	0	Cornelius	world-6-6
+3540	3490	3241	0	0	Elisabeta	world-6-6
+21517	3482	3210	0	0	Emilia	world-6-6
+21518	3483	3242	0	0	Florin	world-6-6
+3557	3514	3209	0	0	Gabriela	world-6-6
+21514	3489	3222	0	0	Grigore	world-6-6
+3554	3484	3207	0	0	Helena	world-6-6
+21515	3514	3228	0	0	Ileana	world-6-6
+21520	3508	3208	0	0	Ivan	world-6-6
+21528	3504	3235	0	0	Luminata	world-6-6
+21512	3491	3242	0	0	Luscion	world-6-6
+21523	3480	3222	0	0	Mihail	world-6-6
+21524	3479	3223	0	0	Nicoleta	world-6-6
+21527	3492	3235	0	0	Razvan	world-6-6
+3610	3482	3237	0	0	Rory	world-6-6
+21513	3503	3231	0	0	Sergiu	world-6-6
+21525	3499	3241	0	0	Simona	world-6-6
+3553	3482	3208	0	0	Victor	world-6-6
+1233	3486	3442	0	5	Blood Blamish Snail	world-6-6
+1233	3496	3444	0	5	Blood Blamish Snail	world-6-6
+1235	3485	3441	0	5	Bruise Blamish Snail	world-6-6
+22642	3508	3440	0	0	Curpile Fyod	world-6-6
+1232	3481	3441	0	5	Myre Blamish Snail	world-6-6
+1234	3484	3442	0	5	Ochre Blamish Snail	world-6-6
+1234	3545	3440	0	5	Ochre Blamish Snail	world-6-6
+7563	3449	3474	0	0	Tool leprechaun	world-6-6
+1240	3474	3280	0	5	Loar Shadow	world-6-6
+1240	3478	3307	0	5	Loar Shadow	world-6-6
+1240	3479	3283	0	5	Loar Shadow	world-6-6
+1240	3480	3271	0	5	Loar Shadow	world-6-6
+1240	3482	3302	0	5	Loar Shadow	world-6-6
+1240	3483	3283	0	5	Loar Shadow	world-6-6
+1240	3483	3295	0	5	Loar Shadow	world-6-6
+1240	3487	3272	0	5	Loar Shadow	world-6-6
+1240	3488	3282	0	5	Loar Shadow	world-6-6
+1240	3488	3288	0	5	Loar Shadow	world-6-6
+1240	3489	3267	0	5	Loar Shadow	world-6-6
+1240	3489	3302	0	5	Loar Shadow	world-6-6
+1240	3492	3285	0	5	Loar Shadow	world-6-6
+1240	3493	3293	0	5	Loar Shadow	world-6-6
+1240	3496	3277	0	5	Loar Shadow	world-6-6
+1240	3496	3296	0	5	Loar Shadow	world-6-6
+1240	3500	3286	0	5	Loar Shadow	world-6-6
+1240	3501	3294	0	5	Loar Shadow	world-6-6
+1240	3501	3297	0	5	Loar Shadow	world-6-6
+1240	3504	3299	0	5	Loar Shadow	world-6-6
+1240	3507	3301	0	5	Loar Shadow	world-6-6
+1253	3488	3296	0	0	Afflicted(Razmire)	world-6-6
+1251	3496	3289	0	0	Afflicted(Ulsquire)	world-6-6
+1233	3471	3346	0	5	Blood Blamish Snail	world-6-6
+1233	3534	3428	0	5	Blood Blamish Snail	world-6-6
+1235	3473	3346	0	5	Bruise Blamish Snail	world-6-6
+1240	3501	3313	0	5	Loar Shadow	world-6-6
+1240	3501	3321	0	5	Loar Shadow	world-6-6
+1240	3513	3321	0	5	Loar Shadow	world-6-6
+1240	3516	3315	0	5	Loar Shadow	world-6-6
+1232	3411	3361	0	5	Myre Blamish Snail	world-6-6
+1232	3416	3363	0	5	Myre Blamish Snail	world-6-6
+1232	3416	3371	0	5	Myre Blamish Snail	world-6-6
+1232	3417	3368	0	5	Myre Blamish Snail	world-6-6
+1232	3421	3291	0	5	Myre Blamish Snail	world-6-6
+1232	3423	3299	0	5	Myre Blamish Snail	world-6-6
+1232	3426	3308	0	5	Myre Blamish Snail	world-6-6
+1232	3429	3299	0	5	Myre Blamish Snail	world-6-6
+1232	3430	3380	0	5	Myre Blamish Snail	world-6-6
+1232	3432	3287	0	5	Myre Blamish Snail	world-6-6
+1232	3437	3302	0	5	Myre Blamish Snail	world-6-6
+1232	3438	3290	0	5	Myre Blamish Snail	world-6-6
+1232	3438	3311	0	5	Myre Blamish Snail	world-6-6
+1232	3447	3284	0	5	Myre Blamish Snail	world-6-6
+1232	3447	3286	0	5	Myre Blamish Snail	world-6-6
+1232	3448	3300	0	5	Myre Blamish Snail	world-6-6
+1232	3454	3309	0	5	Myre Blamish Snail	world-6-6
+1232	3463	3404	0	5	Myre Blamish Snail	world-6-6
+1232	3471	3399	0	5	Myre Blamish Snail	world-6-6
+1232	3472	3415	0	5	Myre Blamish Snail	world-6-6
+1232	3472	3418	0	5	Myre Blamish Snail	world-6-6
+1232	3477	3419	0	5	Myre Blamish Snail	world-6-6
+1232	3481	3439	0	5	Myre Blamish Snail	world-6-6
+1234	3411	3387	0	5	Ochre Blamish Snail	world-6-6
+1234	3422	3377	0	5	Ochre Blamish Snail	world-6-6
+1234	3426	3275	0	5	Ochre Blamish Snail	world-6-6
+1234	3431	3309	0	5	Ochre Blamish Snail	world-6-6
+1234	3441	3353	0	5	Ochre Blamish Snail	world-6-6
+1234	3447	3267	0	5	Ochre Blamish Snail	world-6-6
+1234	3452	3307	0	5	Ochre Blamish Snail	world-6-6
+1234	3463	3357	0	5	Ochre Blamish Snail	world-6-6
+1234	3467	3409	0	5	Ochre Blamish Snail	world-6-6
+1234	3467	3410	0	5	Ochre Blamish Snail	world-6-6
+1234	3473	3348	0	5	Ochre Blamish Snail	world-6-6
+1234	3477	3367	0	5	Ochre Blamish Snail	world-6-6
+1234	3480	3424	0	5	Ochre Blamish Snail	world-6-6
+# NPCSPAWNS3 asgarnia-edges (29 Sep 2026): Draynor Manor grounds Halloween-event NPCs removed (wiki: present only during the
+# 2020-2022 Halloween events): Ed 28499/28492, Greg 28488/28497, Loba 28495, Luna 28493, Death's dogwalker 27329. 1037 -> 1030 rows.
+# NPCSPAWNS3 wilderness (29 Sep 2026): All Fired Up beacon keepers in low Wilderness. Ube (pin 8068 = multi-NPC,
+# varbit 13519: 0 -> 8046) and Waldo (pin without id; infobox 8048, 8049 - 8048 is the default 'Talk to' form), as Doronbol 8057.
+8046	3234	3526	0	0	Ube	world-6-6
+8048	3171	3537	0	0	Waldo	world-6-6

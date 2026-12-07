@@ -1,0 +1,42 @@
+// script 8861  args int=2 str=0 callers=
+0000 iload                        0
+0001 gosub                        10405
+0002 istore                       2
+0003 iload                        1
+0004 gosub                        10405
+0005 istore                       3
+0006 iload                        2
+0007 push                         -1
+0008 branch_eq                    4
+0009 iload                        3
+0010 push                         -1
+0011 branch_eq                    1
+0012 branch                       1
+0013 return                       0
+0014 iload                        3
+0015 push                         3493
+0016 op947_540                    0
+0017 sstore                       0
+0018 iload                        1
+0019 switch                       0
+0020 branch                       9
+0021 push                         "Ability Book"
+0022 sstore                       0
+0023 branch                       6
+0024 getvar                       3152384 ; varp 12314
+0025 push                         0
+0026 op947_ab                     1
+0027 branch                       2
+0028 gosub                        20128
+0029 sstore                       0
+0030 iload                        0
+0031 sload                        0
+0032 iload                        3
+0033 gosub                        21109
+0034 gosub                        7040
+0035 iload                        0
+0036 sload                        0
+0037 push                         0
+0038 gosub                        8863
+0039 return                       0
+SWITCHES [{"5":1,"32":4}]

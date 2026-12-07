@@ -1,0 +1,589 @@
+{{Redirect|Incense}}
+'''Incense sticks''' are slivers of [[Log (disambiguation)|wooden logs]] combined with [[demonic ashes]] and [[herbs]]. Each kind of incense stick has a different effect that players can use. The effect is activated by lighting an incense stick, which destroys the item using the [[incense burner (tool belt)|incense burner]] from the [[tool belt]]. Making and using incense requires [[Firemaking]]. It is possible to [[boost]] the level requirement for all stages of creating as well as lighting incense, falling below the required level will not cause active buffs to expire.
+
+==Details==
+===Creation===
+Incense sticks are created in three steps:
+# Cut logs into wooden incense sticks (two logs makes one wooden stick); click on the log to 'Craft' bringing up a 'Choose a Tool' window, then select 'Incense sticks'
+# Apply two demonic ashes to one wooden incense stick (one wooden stick and two ashes makes one ashy stick)
+# Add one herb to the ashy incense sticks (one herb and one ashy stick makes one completed stick)
+
+Each step grants Firemaking experience. Additionally, adding the demonic ashes to the incense sticks also grants the same amount of Prayer experience as scattering those ashes. You can make a maximum of 375 sticks an hour from scratch, with no banking times included.
+
+If the ''Quick-cense'' upgrade has been purchased from [[Sydekix's Shop of Balance]], then incense sticks can be created in half the time.
+
+===Timer===
+When initially lit, incense has a base timer of ten minutes. More incense can be lit at any time to add ten minutes per incense to the timer, capping at sixty minutes. The effects from incense sticks are not cleared upon [[Death (mechanic)|death]].
+
+Incense can be active indefinitely if more incense is consumed after waiting. For example, one can use six right away, wait thirty minutes, and then consume three more.
+
+The timer does not decrease while logged out.
+
+===Potency===
+When lit, incense begins at potency level 1. Every ten minutes, the potency increases by 1 up to a cap of potency level 4, multiplying the effect of the incense by the potency (''e.g.'', potency 4 guam sticks provide a 40% chance).
+
+Alternatively, incense can be 'overloaded' via a right-click option. This consumes six incense and skips straight to potency level 4, but only provides ten minutes of the effect (which can be extended with more incense, as normal).
+
+Regardless of waiting thirty minutes or overloading, potency level 4 can be maintained indefinitely as long as more of the incense is lit before the effect expires completely.
+
+===Multiple effects===
+[[File:Incense sticks interface.png|thumb|right|The interface to override effects.]]
+Players are limited by the amount of incense sticks they may have activated simultaneously based on their Firemaking level. Attempting to activate any incense sticks beyond the player's max limit will prompt the player to choose which one they wish to override.
+
+{| class="wikitable align-center-1 sortable"
+! Incense limit !! Level required
+|-
+| 1 || No requirement
+|-
+| 2 || {{skill clickpic|Firemaking|71}}
+|-
+| 3 || {{skill clickpic|Firemaking|95}}
+|}
+Notably, the marrentill and irit effects stack multiplicatively, not additively. For example, potency 3 irit (75%) + potency 2 marrentill (25%) does not yield 100% poison resistance, but rather 81.25%: <math>1 - (1-0.75) \times (1-0.25)</math>
+
+==List of incense sticks==
+{| class="wikitable sortable"
+! width="125px" | Incense stick
+! GE price
+! Trade<br>volume
+! Aids
+! Effect
+! Members Only
+|-
+|{{plink|Guam incense sticks|txt=Guam}}
+|{{Coins|{{GEP|Guam incense sticks}}}}
+|{{GEVolume|Guam incense sticks|}}
+|{{Skill clickpic|Woodcutting}}
+|{{Incense sticks effects|Guam|txt=these sticks|hide=yes}}
+|No
+|-
+|{{plink|Tarromin incense sticks|txt=Tarromin}}
+|{{Coins|{{GEP|Tarromin incense sticks}}}}
+|{{GEVolume|Tarromin incense sticks|}}
+|{{Skill clickpic|Firemaking}}
+|{{Incense sticks effects|Tarromin|txt=these sticks|hide=yes}}
+|No
+|-
+|{{plink|Marrentill incense sticks|txt=Marrentill}}
+|{{Coins|{{GEP|Marrentill incense sticks}}}}
+|{{GEVolume|Marrentill incense sticks|}}
+|{{Skill clickpic|Combat}} [[File:Anti-poison Active (self status).png|29x29px]]
+|{{Incense sticks effects|Marrentill|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Harralander incense sticks|txt=Harralander}}
+|{{Coins|{{GEP|Harralander incense sticks}}}}
+|{{GEVolume|Harralander incense sticks|}}
+|{{Skill clickpic|Agility}}
+|{{Incense sticks effects|Harralander|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Ranarr incense sticks|txt=Ranarr}}
+|{{Coins|{{GEP|Ranarr incense sticks}}}}
+|{{GEVolume|Ranarr incense sticks|}}
+|{{Skill clickpic|Combat}}{{Skill clickpic|Prayer}}
+|{{Incense sticks effects|Ranarr|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Toadflax incense sticks|txt=Toadflax}} 
+|{{Coins|{{GEP|Toadflax incense sticks}}}}
+|{{GEVolume|Toadflax incense sticks|}}
+|{{Skill clickpic|Agility}}
+|{{Incense sticks effects|Toadflax|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Spirit weed incense sticks|txt=Spirit weed}}
+|{{Coins|{{GEP|Spirit weed incense sticks}}}}
+|{{GEVolume|Spirit weed incense sticks|}}
+|{{Skill clickpic|Combat}}{{Skill clickpic|Summoning}}
+|{{Incense sticks effects|Spirit weed|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Irit incense sticks|txt=Irit}}
+|{{Coins|{{GEP|Irit incense sticks}}}}
+|{{GEVolume|Irit incense sticks|}}
+|{{Skill clickpic|Combat}} [[File:Anti-poison Active (self status).png|29x29px]]
+|{{Incense sticks effects|Irit|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Wergali incense sticks|txt=Wergali}}
+|{{Coins|{{GEP|Wergali incense sticks}}}}
+|{{GEVolume|Wergali incense sticks|}}
+|{{Skill clickpic|Fletching}}
+|{{Incense sticks effects|Wergali|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Avantoe incense sticks|txt=Avantoe}}
+|{{Coins|{{GEP|Avantoe incense sticks}}}}
+|{{GEVolume|Avantoe incense sticks|}}
+|{{Skill clickpic|Hunter}}
+|{{Incense sticks effects|Avantoe|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Kwuarm incense sticks|txt=Kwuarm}}
+|{{Coins|{{GEP|Kwuarm incense sticks}}}}
+|{{GEVolume|Kwuarm incense sticks|}}
+|{{Skill clickpic|Combat}} [[File:Poisonous (self status).png]]
+|{{Incense sticks effects|Kwuarm|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Bloodweed incense sticks|txt=Bloodweed}}
+|{{Coins|{{GEP|Bloodweed incense sticks}}}}
+|{{GEVolume|Bloodweed incense sticks|}}
+|{{Skill clickpic|Woodcutting}}
+|{{Incense sticks effects|Bloodweed|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Snapdragon incense sticks|txt=Snapdragon}}
+|{{Coins|{{GEP|Snapdragon incense sticks}}}}
+|{{GEVolume|Snapdragon incense sticks|}}
+|
+|{{Incense sticks effects|Snapdragon|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Cadantine incense sticks|txt=Cadantine}}
+|{{Coins|{{GEP|Cadantine incense sticks}}}}
+|{{GEVolume|Cadantine incense sticks|}}
+|{{Skill clickpic|Woodcutting}} {{Skill clickpic|Archaeology}}
+|{{Incense sticks effects|Cadantine|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Lantadyme incense sticks|txt=Lantadyme}}
+|{{Coins|{{GEP|Lantadyme incense sticks}}}}
+|{{GEVolume|Lantadyme incense sticks|}}
+|
+|{{Incense sticks effects|Lantadyme|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Dwarf weed incense sticks|txt=Dwarf weed}}
+|{{Coins|{{GEP|Dwarf weed incense sticks}}}}
+|{{GEVolume|Dwarf weed incense sticks|}}
+|{{Skill clickpic|Combat}} {{Skill clickpic|Mining}} {{Skill clickpic|Archaeology}} {{Skill clickpic|Fishing}} {{Skill clickpic|Woodcutting}}
+|{{Incense sticks effects|Dwarf weed|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Torstol incense sticks|txt=Torstol}}
+|{{Coins|{{GEP|Torstol incense sticks}}}}
+|{{GEVolume|Torstol incense sticks|}}
+|
+|{{Incense sticks effects|Torstol|txt=these sticks|hide=yes}}
+|Yes
+|-
+|{{plink|Fellstalk incense sticks|txt=Fellstalk}}
+|{{Coins|{{GEP|Fellstalk incense sticks}}}}
+|{{GEVolume|Fellstalk incense sticks|}}
+|{{Skill clickpic|Combat}} {{Skill clickpic|Slayer}}
+|{{Incense sticks effects|Fellstalk|txt=these sticks|hide=yes}}
+|Yes
+|}
+
+==Creation ==
+===Materials===
+{| class="wikitable align-center-1 sortable"
+!{{Skill clickpic|firemaking}} Level
+!Incense stick
+!Logs
+!Ash
+!Primary ingredient
+!Secondary ingredient
+|-
+|1
+| {{plink|Guam incense sticks|txt=Guam}}
+| rowspan="3" |{{plink|Logs}}
+| rowspan="7" |{{plink|Impious ashes|txt=Impious}}
+| rowspan="3" |{{plink|Impious incense sticks|txt=Impious}}
+| {{plink|Clean guam}}
+|-
+|5
+|{{plink|Tarromin incense sticks|txt=Tarromin}}
+|{{plink|Clean tarromin}}
+|-
+|9
+|{{plink|Marrentill incense sticks|txt=Marrentill}}
+| {{plink|Clean marrentill}}
+|-
+|20
+|{{plink|Harralander incense sticks|txt=Harralander}}
+| rowspan="2" |{{plink|Oak logs|txt=Oak}}
+| rowspan="2" |{{plink|Impious oak incense sticks|txt=Impious oak}}
+|{{plink|Clean harralander}}
+|-
+|25
+|{{plink|Ranarr incense sticks|txt=Ranarr}}
+|{{plink|Clean ranarr}}
+|-
+|30
+| {{plink|Toadflax incense sticks|txt=Toadflax}}
+| rowspan="2" |{{plink|Willow logs|txt=Willow}}
+| rowspan="2" |{{plink|Impious willow incense sticks|txt=Impious willow}} 
+|{{plink|Clean toadflax}}
+|-
+|35
+|{{plink|Spirit weed incense sticks|txt=Spirit weed}}
+|{{plink|Clean spirit weed}}
+|-
+|40
+|{{plink|Irit incense sticks|txt=Irit}}
+| rowspan="2" |{{plink|Maple logs|txt=Maple}}
+| rowspan="6" |{{plink|Accursed ashes|txt=Accursed}}
+| rowspan="2" |{{plink|Accursed maple incense sticks|txt=Accursed maple}}
+|{{plink|Clean irit}}
+|-
+|41 
+|{{plink|Wergali incense sticks|txt=Wergali}}
+|{{plink|Clean wergali}} 
+|-
+|48
+|{{plink|Avantoe incense sticks|txt=Avantoe}}
+| rowspan="4" |{{plink|Acadia logs|txt=Acadia}}
+| rowspan="4" |{{plink|Accursed acadia incense sticks|txt=Accursed acadia}}
+|{{plink|Clean avantoe}}
+|-
+|54
+|{{plink|Kwuarm incense sticks|txt=Kwuarm}}
+|{{plink|Clean kwuarm}} 
+|-
+|57
+|{{plink|Bloodweed incense sticks|txt=Bloodweed}}
+|{{plink|Clean bloodweed}}
+|-
+|59
+|{{plink|Snapdragon incense sticks|txt=Snapdragon}}
+|{{plink|Clean snapdragon}}
+|-
+|65
+|{{plink|Cadantine incense sticks|txt=Cadantine}}
+| rowspan="3" | {{plink|Yew logs|txt=Yew}}
+| rowspan="5" |{{plink|Infernal ashes|txt=Infernal}}
+| rowspan="3" |{{plink|Infernal yew incense sticks|txt=Infernal yew}}
+|{{plink|Clean cadantine}}
+|-
+|67
+|{{plink|Lantadyme incense sticks|txt=Lantadyme}}
+|{{plink|Clean lantadyme}} 
+|-
+|70
+|{{plink|Dwarf weed incense sticks|txt=Dwarf weed}}
+|{{plink|Clean dwarf weed}} 
+|-
+|75
+|{{plink|Torstol incense sticks|txt=Torstol}}
+| rowspan="2" |{{plink|Magic logs|txt=Magic}}
+| rowspan="2" |{{plink|Infernal magic incense sticks|txt=Infernal magic}}
+|{{plink|Clean torstol}}
+|-
+| 91
+|{{plink|Fellstalk incense sticks|txt=Fellstalk}}
+| {{plink|Clean fellstalk}}
+|}
+===Profit and Xp===
+{| class="wikitable align-center-1 sortable sticky-header"
+! rowspan="2" |Incense stick
+! rowspan="2" |GE price
+! colspan="4" |Material cost
+! colspan="2" |From log
+! colspan="2" |From incense stick 
+! colspan="2" |From ashy incense stick 
+!Cutting
+! colspan="2" |Coating
+!Adding Herb
+|-
+!Logs 
+!Ash
+!Primary
+!Secondary
+!Profit
+!Profit/xp
+!Profit
+!Profit/xp
+!Profit
+!Profit/xp
+!{{Skill clickpic|firemaking}} Xp
+!{{Skill clickpic|firemaking}} Xp
+!{{Skill clickpic|prayer}} Xp
+!{{Skill clickpic|firemaking}} Xp
+|-
+|{{plink|Guam incense sticks|txt=Guam}}
+|{{Coins|{{GEP|Guam incense sticks|-1}}}}
+| rowspan="3" |{{Coins|{{GEP|Logs|-1}}}}
+| rowspan="7" |{{Coins|{{GEP|Impious ashes|-1}}}}
+|{{Coins|{{GEP|Impious incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean guam|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Guam incense sticks}} - {{GEP|Logs|2}} - {{GEP|Impious ashes|2}} - {{GEP|Clean guam}})}}}}
+|{{Coins|{{#expr: ({{GEP|Guam incense sticks}} - {{GEP|Logs|2}} - {{GEP|Impious ashes|2}} - {{GEP|Clean guam}})/(16 * 2 + 8 + 24)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Guam incense sticks}} - {{GEP|Wooden incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean guam}})}}}}
+|{{Coins|{{#expr: ({{GEP|Guam incense sticks}} - {{GEP|Wooden incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean guam}})/(16 + 8 + 24)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Guam incense sticks}} - {{GEP|Impious incense sticks}} - {{GEP|Clean guam}})}}}}
+|{{Coins|{{#expr: ({{GEP|Guam incense sticks}} - {{GEP|Impious incense sticks}} - {{GEP|Clean guam}})/24}}Round0}}
+| colspan="2" rowspan="3" |16 
+| rowspan="3" |8
+| rowspan="3" |24
+|-
+|{{plink|Tarromin incense sticks|txt=Tarromin}}
+|{{Coins|{{GEP|Tarromin incense sticks|-1}}}}
+|{{Coins|{{GEP|Impious incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean tarromin|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Tarromin incense sticks}} - {{GEP|Logs|2}} - {{GEP|Impious ashes|2}} - {{GEP|Clean tarromin}})}}}}
+|{{Coins|{{#expr: ({{GEP|Tarromin incense sticks}} - {{GEP|Logs|2}} - {{GEP|Impious ashes|2}} - {{GEP|Clean tarromin}})/(16 * 2 + 8 + 24)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Tarromin incense sticks}} - {{GEP|Wooden incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean tarromin}})}}}}
+|{{Coins|{{#expr: ({{GEP|Tarromin incense sticks}} - {{GEP|Wooden incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean tarromin}})/(16 + 8 + 24)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Tarromin incense sticks}} - {{GEP|Impious incense sticks}} - {{GEP|Clean tarromin}})}}}}
+|{{Coins|{{#expr: ({{GEP|Tarromin incense sticks}} - {{GEP|Impious incense sticks}} - {{GEP|Clean tarromin}})/24}}Round0}}
+|-
+|{{plink|Marrentill incense sticks|txt=Marrentill}}
+|{{Coins|{{GEP|Marrentill incense sticks|-1}}}}
+| {{Coins|{{GEP|Impious incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean marrentill|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Marrentill incense sticks}} - {{GEP|Logs|2}} - {{GEP|Impious ashes|2}} - {{GEP|Clean marrentill}})}}}}
+|{{Coins|{{#expr: ({{GEP|Marrentill incense sticks}} - {{GEP|Logs|2}} - {{GEP|Impious ashes|2}} - {{GEP|Clean marrentill}})/(16 * 2 + 8 + 24)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Marrentill incense sticks}} - {{GEP|Wooden incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean marrentill}})}}}}
+|{{Coins|{{#expr: ({{GEP|Marrentill incense sticks}} - {{GEP|Wooden incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean marrentill}})/(16 + 8 + 24)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Marrentill incense sticks}} - {{GEP|Impious incense sticks}} - {{GEP|Clean marrentill}})}}}}
+|{{Coins|{{#expr: ({{GEP|Marrentill incense sticks}} - {{GEP|Impious incense sticks}} - {{GEP|Clean marrentill}})/24}}}}
+|-
+|{{plink|Harralander incense sticks|txt=Harralander}}
+|{{Coins|{{GEP|Harralander incense sticks|-1}}}}
+| rowspan="2" |{{Coins|{{GEP|Oak logs|-1}}}}
+|{{Coins|{{GEP|Impious oak incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean harralander|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Harralander incense sticks}} - {{GEP|Oak logs|2}} - {{GEP|Impious ashes|2}} - {{GEP|Clean harralander}})}}}}
+|{{Coins|{{#expr: ({{GEP|Harralander incense sticks}} - {{GEP|Oak logs|2}} - {{GEP|Impious ashes|2}} - {{GEP|Clean harralander}})/(24 * 2 + 10 + 36)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Harralander incense sticks}} - {{GEP|Oak incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean harralander}})}}}}
+|{{Coins|{{#expr: ({{GEP|Harralander incense sticks}} - {{GEP|Oak incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean harralander}})/(24 + 10 + 36)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Harralander incense sticks}} - {{GEP|Impious oak incense sticks}} - {{GEP|Clean harralander}})}}}}
+|{{Coins|{{#expr: ({{GEP|Harralander incense sticks}} - {{GEP|Impious oak incense sticks}} - {{GEP|Clean harralander}})/36}}Round0}}
+| colspan="2" rowspan="2" |24
+| rowspan="2" |10
+| rowspan="2" |36
+|-
+|{{plink|Ranarr incense sticks|txt=Ranarr}}
+|{{Coins|{{GEP|Ranarr incense sticks|-1}}}}
+|{{Coins|{{GEP|Impious oak incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean ranarr|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Ranarr incense sticks}} - {{GEP|Oak logs|2}} - {{GEP|Impious ashes|2}} - {{GEP|Clean ranarr}})}}}}
+|{{Coins|{{#expr: ({{GEP|Ranarr incense sticks}} - {{GEP|Oak logs|2}} - {{GEP|Impious ashes|2}} - {{GEP|Clean ranarr}})/(24 * 2 + 10 + 36)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Ranarr incense sticks}} - {{GEP|Oak incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean ranarr}})}}}}
+|{{Coins|{{#expr: ({{GEP|Ranarr incense sticks}} - {{GEP|Oak incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean ranarr}})/(24 + 10 + 36)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Ranarr incense sticks}} - {{GEP|Impious oak incense sticks}} - {{GEP|Clean ranarr}})}}}}
+|{{Coins|{{#expr: ({{GEP|Ranarr incense sticks}} - {{GEP|Impious oak incense sticks}} - {{GEP|Clean ranarr}})/36}}Round0}}
+|-
+|{{plink|Toadflax incense sticks|txt=Toadflax}}
+|{{Coins|{{GEP|Toadflax incense sticks|-1}}}}
+| rowspan="2" |{{Coins|{{GEP|Willow logs|-1}}}}
+|{{Coins|{{GEP|Impious willow incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean toadflax|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Toadflax incense sticks}} - {{GEP|Willow logs|2}} - {{GEP|Impious ashes|2}} - {{GEP|Clean toadflax}})}}}}
+|{{Coins|{{#expr: ({{GEP|Toadflax incense sticks}} - {{GEP|Willow logs|2}} - {{GEP|Impious ashes|2}}  - {{GEP|Clean toadflax}})/(36 * 2 + 12 + 54)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Toadflax incense sticks}} - {{GEP|Willow incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean toadflax}})}}}}
+|{{Coins|{{#expr: ({{GEP|Toadflax incense sticks}} - {{GEP|Willow incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean toadflax}})/(36 + 12 + 54)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Toadflax incense sticks}} - {{GEP|Impious willow incense sticks}} - {{GEP|Clean toadflax}})}}}}
+|{{Coins|{{#expr: ({{GEP|Toadflax incense sticks}} - {{GEP|Impious willow incense sticks}} - {{GEP|Clean toadflax}})/54}}Round0}}
+| colspan="2" rowspan="2" |36
+| rowspan="2" |12
+| rowspan="2" |54
+|-
+|{{plink|Spirit weed incense sticks|txt=Spirit weed}}
+| {{Coins|{{GEP|Spirit weed incense sticks|-1}}}}
+|{{Coins|{{GEP|Impious willow incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean spirit weed|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Spirit weed incense sticks}} - {{GEP|Willow logs|2}} - {{GEP|Impious ashes|2}} - {{GEP|Clean spirit weed}})}}}}
+|{{Coins|{{#expr: ({{GEP|Spirit weed incense sticks}} - {{GEP|Willow logs|2}} - {{GEP|Impious ashes|2}} - {{GEP|Clean spirit weed}})/(36 * 2 + 12 + 54)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Spirit weed incense sticks}} - {{GEP|Willow incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean spirit weed}})}}}}
+|{{Coins|{{#expr: ({{GEP|Spirit weed incense sticks}} - {{GEP|Willow incense sticks}} - {{GEP|Impious ashes|2}} - {{GEP|Clean spirit weed}})/(36 + 12 + 54)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Spirit weed incense sticks}} - {{GEP|Impious willow incense sticks}} - {{GEP|Clean spirit weed}})}}}}
+|{{Coins|{{#expr: ({{GEP|Spirit weed incense sticks}} - {{GEP|Impious willow incense sticks}} - {{GEP|Clean spirit weed}})/54}}Round0}}
+|-
+|{{plink|Irit incense sticks|txt=Irit}}
+|{{Coins|{{GEP|Irit incense sticks|-1}}}}
+| rowspan="2" | {{Coins|{{GEP|Maple logs|-1}}}}
+| rowspan="6" |{{Coins|{{GEP|Accursed ashes|-1}}}}
+|{{Coins|{{GEP|Accursed maple incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean irit|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Irit incense sticks}} - {{GEP|Maple logs|2}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean irit}})}}}}
+|{{Coins|{{#expr: ({{GEP|Irit incense sticks}} - {{GEP|Maple logs|2}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean irit}})/(54.2 * 2 + 20 + 81.3)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Irit incense sticks}} - {{GEP|Maple incense sticks}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean irit}})}}}}
+|{{Coins|{{#expr: ({{GEP|Irit incense sticks}} - {{GEP|Maple incense sticks}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean irit}})/(54.2 + 20 + 81.3)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Irit incense sticks}} - {{GEP|Accursed maple incense sticks}} - {{GEP|Clean irit}})}}}}
+|{{Coins|{{#expr: ({{GEP|Irit incense sticks}} - {{GEP|Accursed maple incense sticks}} - {{GEP|Clean irit}})/81.3}}Round0}}
+| colspan="2" rowspan="2" |54.2
+| rowspan="2" |20
+| rowspan="2" |81.3
+|-
+|{{plink|Wergali incense sticks|txt=Wergali}}
+|{{Coins|{{GEP|Wergali incense sticks|-1}}}}
+|{{Coins|{{GEP|Accursed maple incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean wergali|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Wergali incense sticks}} - {{GEP|Maple logs|2}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean wergali}})}}}}
+|{{Coins|{{#expr: ({{GEP|Wergali incense sticks}} - {{GEP|Maple logs|2}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean wergali}})/(54.2 * 2 + 20 + 81.3)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Wergali incense sticks}} - {{GEP|Maple incense sticks}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean wergali}})}}}}
+|{{Coins|{{#expr: ({{GEP|Wergali incense sticks}} - {{GEP|Maple incense sticks}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean wergali}})/(54.2 + 20 + 81.3)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Wergali incense sticks}} - {{GEP|Accursed maple incense sticks}} - {{GEP|Clean wergali}})}}}}
+|{{Coins|{{#expr: ({{GEP|Wergali incense sticks}} - {{GEP|Accursed maple incense sticks}} - {{GEP|Clean wergali}})/81.3}}Round0}}
+|-
+|{{plink|Avantoe incense sticks|txt=Avantoe}}
+|{{Coins|{{GEP|Avantoe incense sticks|-1}}}}
+| rowspan="4" |{{Coins|{{GEP|Acadia logs|-1}}}}
+|{{Coins|{{GEP|Accursed acadia incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean avantoe|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Avantoe incense sticks}} - {{GEP|Acadia logs|2}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean avantoe}})}}}}
+|{{Coins|{{#expr: ({{GEP|Avantoe incense sticks}} - {{GEP|Acadia logs|2}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean avantoe}})/(56 * 2 + 22.5 + 84)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Avantoe incense sticks}} - {{GEP|Acadia incense sticks}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean avantoe}})}}}}
+|{{Coins|{{#expr: ({{GEP|Avantoe incense sticks}} - {{GEP|Acadia incense sticks}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean avantoe}})/(56 + 22.5 + 84)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Avantoe incense sticks}} - {{GEP|Accursed acadia incense sticks}} - {{GEP|Clean avantoe}})}}}}
+|{{Coins|{{#expr: ({{GEP|Avantoe incense sticks}} - {{GEP|Accursed acadia incense sticks}} - {{GEP|Clean avantoe}})/84}}Round0}}
+| colspan="2" rowspan="4" |56
+| rowspan="4" |22.5
+| rowspan="4" |84
+|-
+|{{plink|Kwuarm incense sticks|txt=Kwuarm}}
+|{{Coins|{{GEP|Kwuarm incense sticks|-1}}}}
+|{{Coins|{{GEP|Accursed acadia incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean kwuarm|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Kwuarm incense sticks}} - {{GEP|Acadia logs|2}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean kwuarm}})}}}}
+|{{Coins|{{#expr: ({{GEP|Kwuarm incense sticks}} - {{GEP|Acadia logs|2}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean kwuarm}})/(56 * 2 + 22.5 + 84)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Kwuarm incense sticks}} - {{GEP|Acadia incense sticks}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean kwuarm}})}}}}
+|{{Coins|{{#expr: ({{GEP|Kwuarm incense sticks}} - {{GEP|Acadia incense sticks}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean kwuarm}})/(56 + 22.5 + 84)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Kwuarm incense sticks}} - {{GEP|Accursed acadia incense sticks}} - {{GEP|Clean kwuarm}})}}}}
+|{{Coins|{{#expr: ({{GEP|Kwuarm incense sticks}} - {{GEP|Accursed acadia incense sticks}} - {{GEP|Clean kwuarm}})/84}}Round0}}
+|-
+|{{plink|Bloodweed incense sticks|txt=Bloodweed}}
+|{{Coins|{{GEP|Bloodweed incense sticks|-1}}}}
+|{{Coins|{{GEP|Accursed acadia incense sticks|-1}}}}
+| {{Coins|{{GEP|Clean bloodweed|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Bloodweed incense sticks}} - {{GEP|Acadia logs|2}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean bloodweed}})}}}}
+|{{Coins|{{#expr: ({{GEP|Bloodweed incense sticks}} - {{GEP|Acadia logs|2}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean bloodweed}})/(56 * 2 + 22.5 + 84)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Bloodweed incense sticks}} - {{GEP|Acadia incense sticks}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean bloodweed}})}}}}
+|{{Coins|{{#expr: ({{GEP|Bloodweed incense sticks}} - {{GEP|Acadia incense sticks}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean bloodweed}})/(56 + 22.5 + 84)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Bloodweed incense sticks}} - {{GEP|Accursed acadia incense sticks}} - {{GEP|Clean bloodweed}})}}}}
+|{{Coins|{{#expr: ({{GEP|Bloodweed incense sticks}} - {{GEP|Accursed acadia incense sticks}} - {{GEP|Clean bloodweed}})/84}}Round0}}
+|-
+|{{plink|Snapdragon incense sticks|txt=Snapdragon}}
+|{{Coins|{{GEP|Snapdragon incense sticks|-1}}}}
+|{{Coins|{{GEP|Accursed acadia incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean snapdragon|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Snapdragon incense sticks}} - {{GEP|Acadia logs|2}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean snapdragon}})}}}}
+|{{Coins|{{#expr: ({{GEP|Snapdragon incense sticks}} - {{GEP|Acadia logs|2}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean snapdragon}})/(56 * 2 + 22.5 + 84)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Snapdragon incense sticks}} - {{GEP|Acadia incense sticks}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean snapdragon}})}}}}
+|{{Coins|{{#expr: ({{GEP|Snapdragon incense sticks}} - {{GEP|Acadia incense sticks}} - {{GEP|Accursed ashes|2}} - {{GEP|Clean snapdragon}})/(56 + 22.5 + 84)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Snapdragon incense sticks}} - {{GEP|Accursed acadia incense sticks}} - {{GEP|Clean snapdragon}})}}}}
+|{{Coins|{{#expr: ({{GEP|Snapdragon incense sticks}} - {{GEP|Accursed acadia incense sticks}} - {{GEP|Clean snapdragon}})/84}}Round0}}
+|-
+|{{plink|Cadantine incense sticks|txt=Cadantine}}
+|{{Coins|{{GEP|Cadantine incense sticks|-1}}}}
+| rowspan="3" |{{Coins|{{GEP|Yew logs|-1}}}}
+| rowspan="5" |{{Coins|{{GEP|Infernal ashes|-1}}}}
+|{{Coins|{{GEP|Infernal yew incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean cadantine|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Cadantine incense sticks}} - {{GEP|Yew logs|2}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean cadantine}})}}}}
+|{{Coins|{{#expr: ({{GEP|Cadantine incense sticks}} - {{GEP|Yew logs|2}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean cadantine}})/(81 * 2 + 100 + 121.5)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Cadantine incense sticks}} - {{GEP|Yew incense sticks}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean cadantine}})}}}}
+|{{Coins|{{#expr: ({{GEP|Cadantine incense sticks}} - {{GEP|Yew incense sticks}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean cadantine}})/(81 + 100 + 121.5)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Cadantine incense sticks}} - {{GEP|Infernal yew incense sticks}} - {{GEP|Clean cadantine}})}}}}
+|{{Coins|{{#expr: ({{GEP|Cadantine incense sticks}} - {{GEP|Infernal yew incense sticks}} - {{GEP|Clean cadantine}})/121.5}}Round0}}
+| colspan="2" rowspan="3" |81
+| rowspan="3" |100
+| rowspan="3" |121.5
+|-
+|{{plink|Lantadyme incense sticks|txt=Lantadyme}}
+|{{Coins|{{GEP|Lantadyme incense sticks|-1}}}}
+|{{Coins|{{GEP|Infernal yew incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean lantadyme|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Lantadyme incense sticks}} - {{GEP|Yew logs|2}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean lantadyme}})}}}}
+|{{Coins|{{#expr: ({{GEP|Lantadyme incense sticks}} - {{GEP|Yew logs|2}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean lantadyme}})/(81 * 2 + 100 + 121.5)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Lantadyme incense sticks}} - {{GEP|Yew incense sticks}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean lantadyme}})}}}}
+|{{Coins|{{#expr: ({{GEP|Lantadyme incense sticks}} - {{GEP|Yew incense sticks}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean lantadyme}})/(81 + 100 + 121.5)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Lantadyme incense sticks}} - {{GEP|Infernal yew incense sticks}} - {{GEP|Clean lantadyme}})}}}}
+|{{Coins|{{#expr: ({{GEP|Lantadyme incense sticks}} - {{GEP|Infernal yew incense sticks}} - {{GEP|Clean lantadyme}})/121.5}}Round0}}
+|-
+| {{plink|Dwarf weed incense sticks|txt=Dwarf weed}}
+|{{Coins|{{GEP|Dwarf weed incense sticks|-1}}}}
+|{{Coins|{{GEP|Infernal yew incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean dwarf weed|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Dwarf weed incense sticks}} - {{GEP|Yew logs|2}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean dwarf weed}})}}}}
+|{{Coins|{{#expr: ({{GEP|Dwarf weed incense sticks}} - {{GEP|Yew logs|2}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean dwarf weed}})/(81 * 2 + 100 + 121.5)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Dwarf weed incense sticks}} - {{GEP|Yew incense sticks}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean dwarf weed}})}}}}
+|{{Coins|{{#expr: ({{GEP|Dwarf weed incense sticks}} - {{GEP|Yew incense sticks}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean dwarf weed}})/(81 + 100 + 121.5)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Dwarf weed incense sticks}} - {{GEP|Infernal yew incense sticks}} - {{GEP|Clean dwarf weed}})}}}}
+|{{Coins|{{#expr: ({{GEP|Dwarf weed incense sticks}} - {{GEP|Infernal yew incense sticks}} - {{GEP|Clean dwarf weed}})/121.5}}Round0}}
+|-
+|{{plink|Torstol incense sticks|txt=Torstol}}
+|{{Coins|{{GEP|Torstol incense sticks|-1}}}}
+| rowspan="2" | {{Coins|{{GEP|Magic logs|-1}}}}
+|{{Coins|{{GEP|Infernal magic incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean torstol|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Torstol incense sticks}} - {{GEP|Magic logs|2}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean torstol}})}}}}
+|{{Coins|{{#expr: ({{GEP|Torstol incense sticks}} - {{GEP|Magic logs|2}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean torstol}})/(121.5 * 2 + 125 + 182.2)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Torstol incense sticks}} - {{GEP|Magic incense sticks}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean torstol}})}}}}
+|{{Coins|{{#expr: ({{GEP|Torstol incense sticks}} - {{GEP|Magic incense sticks}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean torstol}})/(121.5 + 125 + 182.2)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Torstol incense sticks}} - {{GEP|Infernal magic incense sticks}} - {{GEP|Clean torstol}})}}}}
+|{{Coins|{{#expr: ({{GEP|Torstol incense sticks}} - {{GEP|Infernal magic incense sticks}} - {{GEP|Clean torstol}})/182.2}}Round0}}
+| colspan="2" rowspan="2" |121.5
+| rowspan="2" | 125
+| rowspan="2" |182.2
+|-
+|{{plink|Fellstalk incense sticks|txt=Fellstalk}}
+|{{Coins|{{GEP|Fellstalk incense sticks|-1}}}}
+| {{Coins|{{GEP|Infernal magic incense sticks|-1}}}}
+|{{Coins|{{GEP|Clean fellstalk|-1}}}}
+|{{Coins|{{#expr: ({{GEP|Fellstalk incense sticks}} - {{GEP|Magic logs|2}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean fellstalk}})}}}}
+|{{Coins|{{#expr: ({{GEP|Fellstalk incense sticks}} - {{GEP|Magic logs|2}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean fellstalk}})/(121.5 * 2 + 125 + 182.2)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Fellstalk incense sticks}} - {{GEP|Magic incense sticks}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean fellstalk}})}}}}
+|{{Coins|{{#expr: ({{GEP|Fellstalk incense sticks}} - {{GEP|Magic incense sticks}} - {{GEP|Infernal ashes|2}} - {{GEP|Clean fellstalk}})/(121.5 + 125 + 182.2)}}Round0}}
+|{{Coins|{{#expr: ({{GEP|Fellstalk incense sticks}} - {{GEP|Infernal magic incense sticks}} - {{GEP|Clean fellstalk}})}}}}
+|{{Coins|{{#expr: ({{GEP|Fellstalk incense sticks}} - {{GEP|Infernal magic incense sticks}} - {{GEP|Clean fellstalk}})/182.2}}Round0}}
+|}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Game Jam Farming Strike - This Week In RuneScape|date=6 May 2025}}
+** The 'Everlasting Incense' unlock from the [[Garden of Kharid]] has been replaced by the new unlock called 'Makes-cense'.
+*** 'Makes-cense' provides a 10% chance to make an extra incense stick when adding the herb.
+*** By default, incense sticks and prayer powders are no longer cleared upon death.
+
+* {{UL|type=patch|update=Update:Community Hitlist and Necromancy Embargo - This Week In RuneScape|date=22 January 2024}}
+** Added a 15 second reminder that incense sticks will run out, in line with potion effects.
+
+*{{UL|type=update|update=Game Update: Patch Notes Week|date=1 June 2020}}
+** [[Firemaking]] XP is now added to the [[Pyro-matic]] when creating incense sticks.
+
+*{{UL|type=patch|update=Patch Notes (24 February 2020)|date=24 February 2020}}
+** Incense buffs are no longer removed when leaving the [[Fight Kiln]].
+
+* {{UL|type=patch|update=Patch Notes (19 August 2019)|date=19 August 2019}}
+** Quotation marks have been removed from incense examine texts.
+
+* {{UL|type=patch|update=Patch Notes (29 April 2019)|date=29 April 2019}}
+** Crafting incense sticks now has a chance of providing event currencies (such as crystalised chocolate).
+
+* {{UL|type=ninja|update=Patch Notes (23 April 2019)|date=23 April 2019}}
+** Adding herbs to incense sticks now check which one to make if you have multiple valid combinations but only one single herb of each type.
+
+* {{UL|type=hotfix|update=|date=23 April 2019}}
+** Creating incense burners now give out various passive skilling rewards, such as the [[crystallised chocolate fragments]].{{CiteTwitter|author=Mod Shauny|url=https://twitter.com/JagexShauny/status/1120651978579816453|quote=Creating incense burners now give out various passive skilling rewards, such as the crystallised chocolate fragments.|date=23 April 2019|archiveurl=https://reldo.runescape.wiki/i/97880|archivedate=23 April 2019}}
+
+* {{UL|type=patch|update=Patch Notes (8 April 2019)|date=8 April 2019}}
+** The tool select menu will no longer get stuck when trying to create a single incense stick.
+
+* {{UL|type=patch|update=Patch Notes (1 April 2019)|date=1 April 2019}}
+** Removed the "change-tool" button on the Make-X interface for untreated and ashy incense sticks.
+** Prevented incense sticks from being crafted from items stored in a [[beast of burden]].
+** Crafting logs into incense sticks is now remembered in Make-X when producing from the same types of sticks.
+
+* {{UL|type=update|update=Firemaking Week & PvM Revitalisation|date=25 March 2019}}
+** Added to game.
+}}
+
+==Trivia==  
+* Incense sticks up to [[accursed maple incense sticks]] and [[magic incense sticks]] can be made in [[free-to-play]], but only [[wooden incense sticks]] and [[impious incense sticks]] are useful for free players, as all the other incense sticks require members-only herbs. However, those other sticks can still be traded.
+*In the skill guide, being able to have 3 types of incense at once at 95 Firemaking is listed as free-to-play, but only 2 types can be burned by free players ([[guam incense sticks]] and [[tarromin incense sticks]]).
+* Incense sticks were conceived by [[Mod Timbo]] as a way to add value to the Firemaking skill and as an item sink, and began development during the [[Game Jam (October 2018)|October 2018]] [[Game Jam]].{{CiteTwitter|author=Mod Timbo|url=https://twitter.com/JagexTimbo/status/1053770204138930181|quote=Heading home for tonight but made progress on Incense Burners! You can now make them, consume them and the buff bar works. If you don't know what I'm talking about, check out the design doc!|date=20 October 2018|archiveurl=http://archive.is/BLGwh|archivedate=30 October 2019}}{{CiteGeneral|url=https://docs.google.com/document/d/1tzvRazue4LkIoK7mSAAYt_O1Vmk_xXfs_CmuAqaO01g/edit#|title=Incense Burners|author=Mod Timbo|date=19 October 2018|archiveurl=https://reldo.runescape.wiki/i/107143|archivedate=11 February 2025}}
+
+==References==
+{{reflist}}
+
+{{Incense sticks}}
+[[pt:Incensos]]
+[[Category:Game Jam content]]

@@ -1,0 +1,497 @@
+{{External|os=Amulet of chemistry}}
+{{Infobox Item
+|version1 = new
+|version2 = used
+|name1 = Botanist's amulet (new)
+|name2 = Botanist's amulet
+|image1 = [[File:Botanist's amulet (new).png]]
+|image2 = [[File:Botanist's amulet.png]]
+|release = [[12 December]] [[2016]]
+|update = Silver Jewellery - Get Ready for Sliske's Endgame
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|stacksinbank2 = No
+|equipable = Yes
+|stackable = No
+|disassembly = No
+|alchable = Yes
+|noteable1 = Yes
+|options = Wear, Check charges
+|options_equipped = Check Charges
+|value = 200
+|destroy = Drop
+|kept = reclaimable
+|exchange = gemw
+|examine = Wearing this amulet grants a chance of making your next potion be 4 dose.
+|weight = 0.007
+|id1 = 39373
+|id2 = 39375
+}}
+[[File:Botanist's amulet (new) detail.png|left|x100px]]
+A '''botanist's amulet''' is made by enchanting a [[jade amulet]] with the [[Lvl-2 Enchant]] spell. While the amulet is worn, there is approximately a 5% chance to brew a 4-dose potion instead of a 3-dose potion while training [[Herblore]]. It starts with 5 charges, and one charge is used when a 4-dose potion is created. Each charge costs {{NoCoins|{{#expr:{{GEP|Botanist's amulet (new)}}/5}}|c}}. It is expected to last during the mixing of 100 potions on average.
+
+Each of the five charges is effectively equivalent to one free dose. The amulet can be used in conjunction with other mixing bonuses to further reduce costs. This includes the free dose bonuses given by wearing three pieces of the [[factory outfit]] and/or the [[Morytania legs 4]] (for [[prayer renewal]]s), as well as the double potion chance from a [[modified botanist's mask]] and/or [[portable well]]. If the amulet activates while a portable well or modified botanist's mask grants an additional potion, two 4-dose potions will be produced.
+
+Botanist's amulets that are partially used can be combined to save bank and/or inventory space. For example, combining a botanist's amulet with 1 charge remaining and a botanist's amulet with 4 charges remaining will create a botanist's amulet (new). A bank preset with a worn botanist's amulet will withdraw the used amulet first and will withdraw a new one when the worn amulet crumbles.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = None
+|class = none
+|slot = neck
+|tier = n/a
+|image = Jade amulet equipped.png
+}}
+
+==Usages==
+When brewing [[overload]]s, the botanist amulet saves {{NoCoins|{{ovlcost|1/3}}|c}} each time it activates, for an overall saving {{NoCoins|{{#expr:{{ovlcost|5/3}} - {{GEP|Botanist's amulet (new)}}}}|c}} per amulet. Given the 5% activation chance, players can expect to consume a full amulet in 100 potions - making 305 doses of overload from 300 doses-worth of supplies. This reduces the average cost of a 3-dose overload from {{NoCoins|{{ovlcost}}|c}} to {{NoCoins|{{#expr:{{ovlcost}} - ({{ovlcost|5/3}} - {{GEP|Botanist's amulet (new)}})/100}}|c}}. The botanist's amulet will not activate if brewing batch overloads using the [[Herblore master cape]].
+
+Botanist's amulets are also useful for brewing potions that are untradeable or have untradeable secondary ingredients, especially [[adrenaline potion]]s, [[super adrenaline potion]]s, and [[extreme prayer]]s. Although not as cost effective compared to an overload, the amulets are more time effective than cost effective, giving players extra mileage out of untradeable potions that need herblore sessions to make. [[Ironman Mode]] players can additionally opt to use botanist's amulets on potions with tedious gathering requirements such as [[super Saradomin brew]]s, [[super Guthix rest]], [[aggression potion]]s, and [[extreme runecrafting]].
+
+==Creation==
+{{Switch infobox
+|text1 = Spell
+|item1 = {{Infobox Recipe
+|members = yes
+|ticks = 3
+|process = Lvl-2 Enchant
+|skill1 = Magic
+|skill1lvl = 27
+|skill1boostable = 
+|skill1exp = 37
+|mat1 = Jade amulet
+|mat2 = Cosmic rune
+|mat3 = Air rune
+|mat3qty = 3
+|output1 = Botanist's amulet (new)
+}}
+|text2 = Tablet
+|item2 = {{Infobox Recipe
+|method = Enchant tablet
+|members = yes
+|ticks = 1
+|skill = No
+|skill1lvl = 27
+|skill1exp = no
+|mat1 = Jade amulet
+|mat2 = Lvl-2 enchant (item)
+|mat2txt = Lvl-2 enchant
+|output1 = Botanist's amulet (new)
+}}
+|text3 = Craft and enchant, spell
+|item3 = {{Infobox Recipe
+|bucket = No
+|method = From gem
+|members = yes
+|ticks = varies
+|ticksnote = Multi-step process
+|tool = Amulet mould
+|process = Lvl-2 Enchant
+|facility = Furnace
+|skill1 = Crafting
+|skill1lvl = 34
+|skill1boostable = 
+|skill1exp = 24.0
+|skill2 = Magic
+|skill2lvl = 27
+|skill2boostable = 
+|skill2exp = 37
+|mat1 = Silver bar
+|mat2 = Jade
+|mat3 = Ball of wool
+|mat4 = Cosmic rune
+|mat5 = Air rune
+|mat5qty = 3
+|output1 = Botanist's amulet (new)
+}}
+|text4 = Craft and enchant, tablet
+|item4 = {{Infobox Recipe
+|bucket = No
+|method = Enchant tablet, from gem
+|members = yes
+|ticks = varies
+|ticksnote = Multi-step process
+|tool = Amulet mould
+|facility = Furnace
+|skill1 = Crafting
+|skill1lvl = 34
+|skill1boostable = 
+|skill1exp = 24.0
+|skill2 = Magic
+|skill2lvl = 27
+|skill2boostable = 
+|skill2exp = 37
+|mat1 = Silver bar
+|mat2 = Jade
+|mat3 = Ball of wool
+|mat4 = Lvl-2 enchant (item)
+|mat4txt = Lvl-2 enchant
+|output1 = Botanist's amulet (new)
+}}
+}}
+
+==Profit analysis of amulet charges==
+{| class="wikitable sortable sticky-header align-center-1 align-center-3 align-center-4 align-center-5 align-center-6 align-center-7"
+! colspan="2" | Potion
+! {{skill clickpic|Herblore}} level
+! Cost (3-dose)
+! Profit/loss per charge
+|-
+| {{plinkt|Attack potion|pic=Attack potion (3)}}
+| 1
+| {{Coins|{{GEP|Attack potion (3)}}}}
+| {{Coins|{{GEP|Attack potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Ranging potion|pic=Ranging potion (3)}}
+| 3
+| {{Coins|{{GEP|Ranging potion (3)}}}}
+| {{Coins|{{GEP|Ranging potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Magic potion|pic=Magic potion (3)}}
+| 5
+| {{Coins|{{GEP|Magic potion (3)}}}}
+| {{Coins|{{GEP|Magic potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Defence potion|pic=Defence potion (3)}}
+| 9
+| {{Coins|{{GEP|Defence potion (3)}}}}
+| {{Coins|{{GEP|Defence potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Strength potion|pic=Strength potion (3)}}
+| 7
+| {{Coins|{{GEP|Strength potion (3)}}}}
+| {{Coins|{{GEP|Strength potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Antipoison|pic=Antipoison (3)}}
+| 13
+| {{Coins|{{GEP|Antipoison (3)}}}}
+| {{Coins|{{GEP|Antipoison (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Restore potion|pic=Restore potion (3)}}
+| 22
+| {{Coins|{{GEP|Restore potion (3)}}}}
+| {{Coins|{{GEP|Restore potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Energy potion|pic=Energy potion (3)}}
+| 26
+| {{Coins|{{GEP|Energy potion (3)}}}}
+| {{Coins|{{GEP|Energy potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Agility potion|pic=Agility potion (3)}}
+| 34
+| {{Coins|{{GEP|Agility potion (3)}}}}
+| {{Coins|{{GEP|Agility potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Combat potion|pic=Combat potion (3)}}
+| 36
+| {{Coins|{{GEP|Combat potion (3)}}}}
+| {{Coins|{{GEP|Combat potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Prayer potion|pic=Prayer potion (3)}}
+| 38
+| {{Coins|{{GEP|Prayer potion (3)}}}}
+| {{Coins|{{GEP|Prayer potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Summoning potion|pic=Summoning potion (3)}}
+| 40
+| {{Coins|{{GEP|Summoning potion (3)}}}}
+| {{Coins|{{GEP|Summoning potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Crafting potion|pic=Crafting potion (3)}}
+| 42
+| {{Coins|{{GEP|Crafting potion (3)}}}}
+| {{Coins|{{GEP|Crafting potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Divination potion|pic=Divination potion (3)}}
+| 43
+| {{Coins|{{GEP|Divination potion (3)}}}}
+| {{Coins|{{GEP|Divination potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super attack|pic=Super attack (3)}}
+| 45
+| {{Coins|{{GEP|Super attack (3)}}}}
+| {{Coins|{{GEP|Super attack (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super antipoison|pic=Super antipoison (3)}}
+| 48
+| {{Coins|{{GEP|Super antipoison (3)}}}}
+| {{Coins|{{GEP|Super antipoison (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{Plinkt|Woodcutting potion|pic=Woodcutting potion (3)}}
+| 49
+| {{Coins|{{GEP|Woodcutting potion (3)}}}}
+| {{Coins|{{GEP|Woodcutting potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Fishing potion|pic=Fishing potion (3)}}
+| 50
+| {{Coins|{{GEP|Fishing potion (3)}}}}
+| {{Coins|{{GEP|Fishing potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Mining potion|pic=Mining potion (3)}}
+| 51
+| {{Coins|{{GEP|Mining potion (3)}}}}
+| {{Coins|{{GEP|Mining potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super energy|pic=Super energy (3)}}
+| 52
+| {{Coins|{{GEP|Super energy (3)}}}}
+| {{Coins|{{GEP|Super energy (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Hunter potion|pic=Hunter potion (3)}}
+| 53
+| {{Coins|{{GEP|Hunter potion (3)}}}}
+| {{Coins|{{GEP|Hunter potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Runecrafting potion|pic=Runecrafting potion (3)}}
+| 54
+| {{Coins|{{GEP|Runecrafting potion (3)}}}}
+| {{Coins|{{GEP|Runecrafting potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super strength|pic=Super strength (3)}}
+| 55
+| {{Coins|{{GEP|Super strength (3)}}}}
+| {{Coins|{{GEP|Super strength (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Cooking potion|pic=Cooking potion (3)}}
+| 55
+| {{Coins|{{GEP|Cooking potion (3)}}}}
+| {{Coins|{{GEP|Cooking potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+|-
+| {{plinkt|Fletching potion|pic=Fletching potion (3)}}
+| 58
+| {{Coins|{{GEP|Fletching potion (3)}}}}
+| {{Coins|{{GEP|Fletching potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Weapon poison|pic=Weapon poison (3)}}
+| 60
+| {{Coins|{{GEP|Weapon poison (3)}}}}
+| {{Coins|{{GEP|Weapon poison (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super restore|pic=Super restore (3)}}
+| 63
+| {{Coins|{{GEP|Super restore (3)}}}}
+| {{Coins|{{GEP|Super restore (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super hunter|pic=Super hunter (3)}}
+| 64
+| {{Coins|{{GEP|Super hunter (3)}}}}
+| {{Coins|{{GEP|Super hunter (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Sanfew serum|pic=Sanfew serum (3)}}
+| 65
+| {{Coins|{{GEP|Sanfew serum (3)}}}}
+| {{Coins|{{GEP|Sanfew serum (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super defence|pic=Super defence (3)}}
+| 66
+| {{Coins|{{GEP|Super defence (3)}}}}
+| {{Coins|{{GEP|Super defence (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Antipoison+|pic=Antipoison+ (4)}}
+| 68
+| {{Coins|{{GEP|Antipoison+ (3)}}}}
+| {{Coins|{{GEP|Antipoison+ (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Antifire|pic=Antifire (3)}}
+| 69
+| {{Coins|{{GEP|Antifire (3)}}}}
+| {{Coins|{{GEP|Antifire (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super divination|pic=Super divination (3)}}
+| 70
+| {{Coins|{{GEP|Super divination (3)}}}}
+| {{Coins|{{GEP|Super divination (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super woodcutting potion|pic=Super woodcutting potion (3)}}
+| 71
+| {{Coins|{{GEP|Super woodcutting potion (3)}}}}
+| {{Coins|{{GEP|Super woodcutting potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super ranging potion|pic=Super ranging potion (3)}}
+| 72
+| {{Coins|{{GEP|Super ranging potion (3)}}}}
+| {{Coins|{{GEP|Super ranging potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Weapon poison+|pic=Weapon poison+ (3)}}
+| 73
+| {{Coins|{{GEP|Weapon poison+ (3)}}}}
+| {{Coins|{{GEP|Weapon poison+ (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super mining potion|pic=Super mining potion (3)}}
+| 74
+| {{Coins|{{GEP|Super mining potion (3)}}}}
+| {{Coins|{{GEP|Super mining potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super runecrafting|pic=Super runecrafting (3)}}
+| 75
+| {{Coins|{{GEP|Super runecrafting (3)}}}}
+| {{Coins|{{GEP|Super runecrafting (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super fishing potion|pic=Super fishing potion (3)}}
+| 75
+| {{Coins|{{GEP|Super fishing potion (3)}}}}
+| {{Coins|{{GEP|Super fishing potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super magic potion|pic=Super magic potion (3)}}
+| 76
+| {{Coins|{{GEP|Super magic potion (3)}}}}
+| {{Coins|{{GEP|Super magic potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Invention potion|pic=Invention potion (3)}}
+| 77
+| {{Coins|{{GEP|Invention potion (3)}}}}
+| {{Coins|{{GEP|Invention potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Archaeology potion|pic=Archaeology potion (3)}}
+| 78
+| {{Coins|{{GEP|Archaeology potion (3)}}}}
+| {{Coins|{{GEP|Archaeology potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Zamorak brew|pic=Zamorak brew (3)}}
+| 78
+| {{Coins|{{GEP|Zamorak brew (3)}}}}
+| {{Coins|{{GEP|Zamorak brew (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Antipoison++|pic=Antipoison++ (4)}}
+| 79
+| {{Coins|{{GEP|Antipoison++ (3)}}}}
+| {{Coins|{{GEP|Antipoison++ (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super cooking potion|pic=Super cooking potion (3)}}
+| 79
+| {{Coins|{{GEP|Super cooking potion (3)}}}}
+| {{Coins|{{GEP|Super cooking potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Saradomin brew|pic=Saradomin brew (3)}}
+| 81
+| {{Coins|{{GEP|Saradomin brew (3)}}}}
+| {{Coins|{{GEP|Saradomin brew (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Weapon poison++|pic=Weapon poison++ (3)}}
+| 82
+| {{Coins|{{GEP|Weapon poison++ (3)}}}}
+| {{Coins|{{GEP|Weapon poison++ (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Aggression potion|pic=Aggression potion (3)}}
+| 82
+| {{Coins|{{GEP|Aggression potion (3)}}}}
+| {{Coins|{{GEP|Aggression potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super antifire|pic=Super antifire (3)}}
+| 85
+| {{Coins|{{GEP|Super antifire (3)}}}}
+| {{Coins|{{GEP|Super antifire (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Extreme attack|pic=Extreme attack (3)}}
+| 88
+| {{Coins|{{GEP|Extreme attack (3)}}}}
+| {{Coins|{{GEP|Extreme attack (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Extreme strength|pic=Extreme strength (3)}}
+| 89
+| {{Coins|{{GEP|Extreme strength (3)}}}}
+| {{Coins|{{GEP|Extreme strength (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Extreme defence|pic=Extreme defence (3)}}
+| 90
+| {{Coins|{{GEP|Extreme defence (3)}}}}
+| {{Coins|{{GEP|Extreme defence (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Extreme magic|pic=Extreme magic (3)}}
+| 91
+| {{Coins|{{GEP|Extreme magic (3)}}}}
+| {{Coins|{{GEP|Extreme magic (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Extreme ranging|pic=Extreme ranging (3)}}
+| 92
+| {{Coins|{{GEP|Extreme ranging (3)}}}}
+| {{Coins|{{GEP|Extreme ranging (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Extreme necromancy|pic=Extreme necromancy (3)}}
+| 93
+| {{Coins|{{GEP|Extreme necromancy (3)}}}}
+| {{Coins|{{GEP|Extreme necromancy (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super invention|pic=Super invention (3)}}
+| 87
+| {{Coins|{{GEP|Super invention (3)}}}}
+| {{Coins|{{GEP|Super invention (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Summoning renewal|pic=Summoning renewal (3)}}
+| 88
+| {{Coins|{{GEP|Summoning renewal (3)}}}}
+| {{Coins|{{GEP|Summoning renewal (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super Saradomin brew|pic=Super Saradomin brew (3)}}
+| 93
+| {{Coins|{{GEP|Super Saradomin brew (3)}}}}
+| {{Coins|{{GEP|Super Saradomin brew (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super Zamorak brew|pic=Super Zamorak brew (3)}}
+| 93
+| {{Coins|{{GEP|Super Zamorak brew (3)}}}}
+| {{Coins|{{GEP|Super Zamorak brew (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super Guthix rest|pic=Super Guthix rest (3)}}
+| 93
+| {{Coins|{{GEP|Super Guthix rest (3)}}}}
+| {{Coins|{{GEP|Super Guthix rest (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Super prayer}}
+| 94
+| {{Coins|{{GEP|Super prayer (3)}}}}
+| {{Coins|{{GEP|Super prayer (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Prayer renewal|pic=Prayer renewal (3)}}
+| 94
+| {{Coins|{{GEP|Prayer renewal (3)}}}}
+| {{Coins|{{GEP|Prayer renewal (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Harvest potion|pic=Harvest potion (3)}}
+| 95
+| {{Coins|{{GEP|Harvest potion (3)}}}}
+| {{Coins|{{GEP|Harvest potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Overload|pic=Overload (3)}}
+| 96
+| {{Coins|{{ovlcost|1}}}}
+| {{Coins|{{ovlcost|1/3}} - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Weapon poison+++|pic=Weapon poison+++ (3)}}
+| 100
+| {{Coins|{{GEP|Weapon poison+++ (3)}}}}
+| {{Coins|{{GEP|Weapon poison+++ (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Charming potion|pic=Charming potion (3)}}
+| 102
+| {{Coins|{{GEP|Charming potion (3)}}}}
+| {{Coins|{{GEP|Charming potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|-
+| {{plinkt|Spirit attraction potion|pic=Spirit attraction potion (3)}}
+| 116
+| {{Coins|{{GEP|Spirit attraction potion (3)}}}}
+| {{Coins|{{GEP|Spirit attraction potion (3)}}/3 - {{GEP|Botanist's amulet (new)}}/5}}
+|}
+
+==Money making guide==
+{{Mmgsection|Making botanist's amulets}}
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=This Week In RuneScape - 03/08/20|date=3 August 2020}}
+** Added "(new)" to the name of unused silver jewellery.
+
+* {{UL|update=Silver Jewellery - Get Ready for Sliske's Endgame|date=12 December 2016}}
+** Added to game.
+}}
+
+{{Amulet}}
+{{Jade}}
+[[Category:Herblore]]

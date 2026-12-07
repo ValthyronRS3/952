@@ -1,0 +1,85 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 15 of 59 rows are blocked.
+#
+# 59 source rows -> 59 placed rows over 37 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS2 lunar-fremennikisles (hand-edited after generation, see temp/npcspawns2/status/lunar-fremennikisles-report.md):
+#  - Oneiromancer 4511 row removed: the Dream Mentor module places him at the wiki tile 2151,3868 (was doubled).
+#  - Pauline Polaris: 13619@2112 was a second pin of the Livid Farm NPC at 2111 (duplicate); 13626 is the pre-completion
+#    Lunar Diplomacy house variant (wiki: she moves permanently to Livid Farm after the quest) - both removed.
+#  - Lady Zay crew 'Betty' B.Boppin, 'Eagle-eye' Shultz, Bedread the bold added on the crew's shared wiki pin; the six
+#    crewmen sharing that pin wander 2 on the ship's lowest deck so they do not stand stacked (Captain Bentley stays 0).
+# 59 rows -> 59 rows over 38 distinct ids.
+4554	2141	3898	0	2	'Beedy-eye' Jones	lunarisle
+4541	2141	3898	0	2	'Beefy' Burns	lunarisle
+4544	2141	3898	0	2	'Bird's-Eye' Jack	lunarisle
+5898	2100	3922	0	0	'Bird's-Eye' Jack	lunarisle
+4556	2142	3894	3	0	'Lecherous' Lee	lunarisle
+4545	2139	3900	1	0	'Picarron' Pete	lunarisle
+4513	2083	3931	0	0	Baba Yaga	lunarisle
+4526	2109	3920	0	0	Bouquet Mac Hyacinth	lunarisle
+4539	2082	3926	0	0	Cabin boy	lunarisle
+407	2141	3898	0	0	Captain Bentley	lunarisle
+4553	2141	3898	0	2	'Betty' B.Boppin	lunarisle
+4542	2141	3898	0	2	'Eagle-eye' Shultz	lunarisle
+4547	2141	3898	0	2	Bedread the bold	lunarisle
+4522	2066	3914	0	0	Enchanted Broom	lunarisle
+4521	2087	3908	0	0	Enchanted Broom	lunarisle
+4523	2075	3905	1	0	Enchanted Broom	lunarisle
+4524	2085	3890	0	0	Enchanted Bucket	lunarisle
+4525	2090	3889	0	0	Enchanted Bucket	lunarisle
+4543	2141	3891	2	0	First mate 'Davey-boy'	lunarisle
+4512	2082	3929	0	0	House	lunarisle
+4551	2138	3912	2	0	Jack Sails	lunarisle
+4555	2143	3905	2	0	Jenny Blade	lunarisle
+4516	2095	3906	0	0	Melana Moonlander	lunarisle
+4515	2082	3894	0	0	Meteora	lunarisle
+4518	2104	3907	0	0	Rimae Sirsalis	lunarisle
+4550	2143	3900	2	0	Murky Pat	lunarisle
+13625	2113	3942	0	0	Murky Pat	lunarisle
+13619	2111	3942	0	0	Pauline Polaris	lunarisle
+47	2117	3887	0	5	Rat	lunarisle
+47	2130	3899	0	5	Rat	lunarisle
+4517	2085	3913	0	0	Selene	lunarisle
+# NPCSPAWNS3 fixes: both Sirsal Bankers one tile north of their wiki pins (2097/2098,3921 are Bank booth 16700 tiles in this
+# cache). Standing inside a booth let the server route walk a player INTO booth 2099,3921 to be served "across" booth 2098;
+# on 3922 they stand behind the booths in the bankers' row, beside 'Bird's-Eye' Jack (2100,3922), served across the booths.
+4519	2097	3922	0	0	Sirsal Banker	lunarisle
+4519	2098	3922	0	0	Sirsal Banker	lunarisle
+4530	2125	3950	0	5	Suqah	lunarisle
+4530	2133	3949	0	5	Suqah	lunarisle
+4530	2141	3933	0	5	Suqah	lunarisle
+4531	2147	3944	0	5	Suqah	lunarisle
+4528	2093	3942	0	5	Suqah	lunarisle
+4527	2122	3953	0	5	Suqah	lunarisle
+4527	2137	3946	0	5	Suqah	lunarisle
+4527	2142	3939	0	5	Suqah	lunarisle
+4527	2143	3948	0	5	Suqah	lunarisle
+4527	2148	3935	0	5	Suqah	lunarisle
+4527	2149	3940	0	5	Suqah	lunarisle
+4527	2155	3943	0	5	Suqah	lunarisle
+4529	2122	3949	0	5	Suqah	lunarisle
+4533	2135	3930	0	5	Suqah	lunarisle
+4532	2160	3937	0	5	Suqah	lunarisle
+4527	2142	3900	0	5	Suqah	lunarisle
+4530	2064	3880	0	5	Suqah	lunarisle
+4531	2075	3886	0	5	Suqah	lunarisle
+4531	2136	3853	0	5	Suqah	lunarisle
+4527	2079	3882	0	5	Suqah	lunarisle
+4528	2070	3878	0	5	Suqah	lunarisle
+4529	2106	3866	0	5	Suqah	lunarisle
+4528	2120	3856	0	5	Suqah	lunarisle
+4529	2132	3871	0	5	Suqah	lunarisle
+4532	2101	3871	0	5	Suqah	lunarisle
+4532	2141	3856	0	5	Suqah	lunarisle

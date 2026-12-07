@@ -1,0 +1,24 @@
+// script 20381 args int=0 str=0
+0000 getvarbit                    15373312 ; varbit 60052
+0001 push                         1
+0002 branch_eq                    1
+0003 branch                       3
+0004 push                         1
+0005 return                       0
+0006 branch                       11
+0007 gosub                        15757
+0008 push                         1
+0009 branch_eq                    4
+0010 gosub                        702
+0011 push                         1
+0012 branch_eq                    1
+0013 branch                       4
+0014 push                         1
+0015 setvarbit                    15373312 ; varbit 60052
+0016 push                         1
+0017 return                       0
+0018 push                         0
+0019 return                       0
+0020 push                         -1
+0021 return                       0
+SWITCHES []

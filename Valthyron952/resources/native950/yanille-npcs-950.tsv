@@ -1,0 +1,100 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 2 of 84 rows are blocked.
+#
+# 84 source rows -> 84 placed rows over 39 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS ardougne-yanille (29 Sep 2026): Colonel Radick added (wiki LocLine pin 2535,3091 between the
+# west gates; pin id 28 is stale - the infobox id is 878, cache name confirmed).
+5110	2568	3082	0	0	Aleck	yanille
+495	2615	3091	0	0	Banker	yanille
+494	2615	3092	0	0	Banker	yanille
+494	2615	3094	0	0	Banker	yanille
+739	2556	3078	0	0	Bartender	yanille
+16896	2550	3100	0	0	Bert	yanille
+878	2535	3091	0	0	Colonel Radick	yanille
+16678	2540	3067	0	0	Copernicus Glyph	yanille
+81	2580	3117	0	5	Cow	yanille
+81	2582	3122	0	5	Cow	yanille
+81	2588	3119	0	5	Cow	yanille
+81	2604	3114	0	5	Cow	yanille
+118	2596	3056	0	5	Dwarf	yanille
+118	2600	3062	0	5	Dwarf	yanille
+118	2605	3057	0	5	Dwarf	yanille
+118	2608	3061	0	5	Dwarf	yanille
+2332	2578	3101	0	0	Selena	yanille
+593	2566	3098	0	0	Frenita	yanille
+4586	2590	3092	0	0	Professor Imblewyn	yanille
+3109	2551	3078	0	0	Guard Captain	yanille
+708	2597	3120	0	5	Imp	yanille
+708	2606	3126	0	5	Imp	yanille
+708	2614	3116	0	5	Imp	yanille
+708	2616	3126	0	5	Imp	yanille
+708	2622	3118	0	5	Imp	yanille
+5111	2567	3085	0	0	Leon	yanille
+461	2595	3087	1	0	Magic Store owner	yanille
+1	2596	3104	0	5	Man	yanille
+3	2596	3106	0	5	Man	yanille
+3419	2567	3046	0	5	Ogre	yanille
+3419	2550	3043	0	5	Ogre	yanille
+115	2550	3046	0	5	Ogre	yanille
+3451	2553	3047	0	5	Ogre	yanille
+2794	2606	3100	0	0	Tramp	yanille
+6892	2576	3078	0	0	Pet shop owner	yanille
+16874	2602	3103	0	0	Pillory guard	yanille
+1658	2595	3088	1	0	Robe Store owner	yanille
+35	2540	3102	0	5	Soldier	yanille
+35	2542	3094	0	5	Soldier	yanille
+35	2545	3094	0	5	Soldier	yanille
+35	2543	3088	0	5	Soldier	yanille
+35	2547	3091	0	5	Soldier	yanille
+35	2546	3085	0	5	Soldier	yanille
+35	2551	3109	1	5	Soldier	yanille
+35	2567	3109	1	5	Soldier	yanille
+35	2572	3109	1	5	Soldier	yanille
+35	2600	3109	1	5	Soldier	yanille
+35	2610	3107	1	5	Soldier	yanille
+35	2618	3099	1	5	Soldier	yanille
+35	2620	3095	1	5	Soldier	yanille
+35	2620	3077	1	5	Soldier	yanille
+35	2615	3073	1	5	Soldier	yanille
+35	2609	3073	1	5	Soldier	yanille
+35	2595	3073	1	5	Soldier	yanille
+35	2558	3073	1	5	Soldier	yanille
+35	2553	3073	1	5	Soldier	yanille
+7561	2573	3107	0	0	Tool leprechaun	yanille
+877	2540	3090	0	5	Tower guard	yanille
+877	2545	3113	0	5	Tower guard	yanille
+877	2546	3116	0	5	Tower guard	yanille
+877	2549	3112	0	5	Tower guard	yanille
+877	2554	3117	0	5	Tower guard	yanille
+89	2570	3058	0	5	Unicorn	yanille
+89	2579	3066	0	5	Unicorn	yanille
+34	2544	3112	0	5	Watchman	yanille
+34	2545	3116	0	5	Watchman	yanille
+34	2549	3112	0	5	Watchman	yanille
+34	2549	3116	0	5	Watchman	yanille
+872	2549	3116	2	0	Watchtower Wizard	yanille
+13	2588	3090	0	5	Wizard	yanille
+13	2589	3084	0	5	Wizard	yanille
+13	2586	3089	0	5	Wizard	yanille
+13	2593	3084	0	5	Wizard	yanille
+13	2595	3090	0	5	Wizard	yanille
+13	2586	3088	0	5	Wizard	yanille
+13	2589	3085	0	5	Wizard	yanille
+13	2593	3090	0	5	Wizard	yanille
+5196	2544	3112	2	0	Wizard	yanille
+5195	2544	3117	2	0	Wizard	yanille
+5197	2549	3112	2	0	Wizard	yanille
+462	2594	3089	0	0	Wizard Distentor	yanille
+2059	2588	3091	0	0	Zavistic Rarve	yanille

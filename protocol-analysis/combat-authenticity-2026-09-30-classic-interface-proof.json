@@ -1,0 +1,20 @@
+{
+  "setting_struct": 41667,
+  "params": {
+    "7527": "Legacy Interface Mode",
+    "7528": "Change the interface to a fixed layout that more closely resembles Old School RuneScape, and how the game looked before early 2011.<br>This will disable interface layout customisation if active."
+  },
+  "script": 2526,
+  "case": [
+    "0030 getvarbit    6955264",
+    "0495 return       0",
+    "0713 branch       918"
+  ],
+  "varbit": 27169,
+  "varp": 3680,
+  "bit": 21,
+  "raw": "01000e6002151500",
+  "sha256": "f800f1c4dcb2ad5a6a7d19f13a44443474ad344048688ecf77e4df208ffed58d",
+  "script_sha256": "a856a9231a826d7b672a634c1d308cd66d7634fb2df6f58d3c346ad92f6d18d1",
+  "note": "Classic/Legacy Interface setting, separate from Combat27168 bit20 and combined27170 bits20..21."
+}

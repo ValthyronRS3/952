@@ -1,0 +1,37 @@
+SWITCHES []
+0 01ca getvar       34444544
+1 0511 push         (0, 0)
+2 0647 branch_eq    4
+3 01ca getvar       34444544
+4 0511 push         (0, -1)
+5 0647 branch_eq    1
+6 0713 branch       1
+7 0495 return       0
+8 0511 push         (0, 2000)
+9 0895 gosub        10405
+10 0511 push         (0, 3503)
+11 0540              0
+12 0592 istore       0
+13 0511 push         (0, 96796700)
+14 087a              0
+15 0511 push         (0, 2)
+16 0585 divide       0
+17 035e iload        0
+18 087a              0
+19 0511 push         (0, 2)
+20 0585 divide       0
+21 0730              0
+22 0511 push         (0, 96796700)
+23 054e              0
+24 0511 push         (0, 2)
+25 0585 divide       0
+26 035e iload        0
+27 054e              0
+28 0511 push         (0, 2)
+29 0585 divide       0
+30 0730              0
+31 0511 push         (0, 0)
+32 0511 push         (0, 0)
+33 035e iload        0
+34 07c5              0
+35 0495 return       0

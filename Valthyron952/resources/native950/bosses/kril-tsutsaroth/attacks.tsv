@@ -1,0 +1,29 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Twin scimitar slice	6203	MELEE	-	0	1500	0.5	ROLL	LANDING	0	5	early:1,praying:1,notPraying:2	-	-	K'ril Tsutsaroth/Strategies	Strategy	37144702	K'ril slices once with each of his scimitars; dealing up to 1,500 damage.	APX-gwd1-kril-choice
+Orange flame shockwave	6203	MAGIC	-	0	1500	0.5	ROLL	LANDING	0	5	early:1,praying:1,notPraying:2	-	-	K'ril Tsutsaroth/Strategies	Strategy	37144702	A shockwave of orange flame deals up to 1,500 damage to the player.	APX-gwd1-kril-choice
+Prayer destruction	6203	TYPELESS	SOFT	0	6600	0	ALWAYS	LANDING	0	5	praying:1,notPraying:1	-	-	K'ril Tsutsaroth	intro	37171422	is capable of dealing up to 6,600 damage, though it may be reduced, as it is soft typeless damage (selection: Strategies "three special attacks that he will use in equal amounts"; "less often if you have no prayers active")	APX-gwd1-kril-smash-rate
+const:prayerDestructionAfterTicks	6203	TYPELESS	HARD	34	34	0	ALWAYS	LANDING	0	0	-	-	-	God Wars Dungeon	K'ril Tsutsaroth	37197200	At random intervals throughout the fight (but at least 20 seconds into one) - 20 s = 33.3 ticks, so tick 34 is the first one at or after 20 seconds	-
+const:prayerDrainPercent	6203	TYPELESS	HARD	50	50	0	ALWAYS	LANDING	0	0	-	-	-	K'ril Tsutsaroth	intro	37171422	This attack will drain half of the player's prayer points upon hitting	-
+const:prayerSplitRadius	6203	TYPELESS	HARD	1	1	0	ALWAYS	LANDING	0	0	-	-	-	K'ril Tsutsaroth	intro	37171422	anybody standing on or one space near that player will also be hit, and the damage will be divided between the players	-
+const:poisonStartLp	6203	TYPELESS	HARD	450	450	0	ALWAYS	LANDING	0	0	-	-	-	K'ril Tsutsaroth	infobox	37171422	poisonous = 450	-
+const:poisonChancePercent	6203	TYPELESS	HARD	20	20	0	ALWAYS	LANDING	0	0	-	-	-	K'ril Tsutsaroth/Strategies	Strategy	37144702	K'ril has the ability to poison (which attack poisons is unpublished)	APX-gwd1-kril-poison
+Twin scimitar slice (hard mode)	17093	MELEE	-	0	1500	0.5	ROLL	LANDING	0	4	hardInReach:1	-	-	K'ril Tsutsaroth/Strategies	Hard mode	37144702	He attacks more frequently: every 4 ticks rather than every 5. (infobox max_melee2 = 1500)	APX-gwd1-kril-choice
+Orange flame shockwave (hard mode)	17093	MAGIC	-	0	1500	0.5	ROLL	LANDING	0	4	hardInReach:1	-	-	K'ril Tsutsaroth/Strategies	Hard mode	37144702	He continues to use the melee and magic special attacks that he has in normal mode (infobox max_magic2 = 1500)	APX-gwd1-kril-choice
+Standing-under bind	17093	TYPELESS	HARD	250	250	0	ALWAYS	LANDING	0	0	-	-	-	K'ril Tsutsaroth/Strategies	Hard mode	37144702	K'ril can bind players for 250 damage if they are under him.	APX-gwd1-standunder-type
+const:standUnderBindTicks	17093	TYPELESS	HARD	6	6	0	ALWAYS	LANDING	0	0	-	-	-	Bind	K'ril Tsutsaroth	36991033	if the player is stood underneath K'ril, he may stomp them, binding them for 3.6 seconds	-
+const:specialChancePercent	17093	TYPELESS	HARD	20	20	0	ALWAYS	LANDING	0	0	-	-	-	K'ril Tsutsaroth/Strategies	Hard mode	37144702	He also has three additional special attacks (rate unpublished)	APX-gwd1-kril-special-rate
+Charge	17093	TYPELESS	HARD	1000	4000	0	ALWAYS	LANDING	0	0	-	-	-	K'ril Tsutsaroth/Strategies	Charge	37144702	if you are under or in front of him you will be hit for moderate damage	APX-gwd1-kril-charge-damage
+const:chargePauseTicks	17093	TYPELESS	HARD	3	3	0	ALWAYS	LANDING	0	0	-	-	-	K'ril Tsutsaroth/Strategies	Charge	37144702	after a brief pause, will charge	APX-gwd1-kril-charge-pause
+const:chargeWallMinLp	17093	TYPELESS	HARD	500	500	0	ALWAYS	LANDING	0	0	-	-	-	The World Wakes	K'ril Tsutsaroth	37153063	he will hit a wall front of him and take some damage	APX-gwd1-kril-charge-wall
+const:chargeWallMaxLp	17093	TYPELESS	HARD	2000	2000	0	ALWAYS	LANDING	0	0	-	-	-	The World Wakes	K'ril Tsutsaroth	37153063	he will hit a wall front of him and take some damage	APX-gwd1-kril-charge-wall
+Earth spike	17093	TYPELESS	HARD	900	1200	0	ALWAYS	LANDING	2	2	-	-	-	K'ril Tsutsaroth/Strategies	Spikes	37144702	the player will receive 900-1200 damage every two ticks unless they move off it	-
+const:spikeLifetimeTicks	17093	TYPELESS	HARD	17	17	0	ALWAYS	LANDING	0	0	-	-	-	Earth spikes	intro	36505331	They disappear after 10 seconds has passed.	-
+const:spikeSelfMinLp	17093	TYPELESS	HARD	100	100	0	ALWAYS	LANDING	0	0	-	-	-	K'ril Tsutsaroth/Strategies	Spikes	37144702	he will take rapid but weak bleeding damage, between 100-500 every tick	-
+const:spikeSelfMaxLp	17093	TYPELESS	HARD	500	500	0	ALWAYS	LANDING	0	0	-	-	-	K'ril Tsutsaroth/Strategies	Spikes	37144702	he will take rapid but weak bleeding damage, between 100-500 every tick	-
+Enrage cleave	17093	MELEE	-	0	2500	0.5	ALWAYS	LANDING	0	2	-	-	-	K'ril Tsutsaroth/Strategies	Enraged mode	37144702	The attacks have 100% accuracy regardless of the player's armour rating, deal up 2,500 damage each	APX-gwd1-kril-enrage-cadence
+const:enrageTicks	17093	TYPELESS	HARD	8	8	0	ALWAYS	LANDING	0	0	-	-	-	K'ril Tsutsaroth/Strategies	Enraged mode	37144702	applied as a cleave attack in the direction K'ril is facing for roughly 8 ticks whenever he attacks	-
+const:cryChancePercent	-	TYPELESS	HARD	10	10	0	ALWAYS	LANDING	0	0	-	-	-	K'ril Tsutsaroth	Quotes	37171422	When in battle, K'ril shouts several battle cries (rate unpublished)	APX-gwd1-cry-rate
+const:respawnStandard	-	TYPELESS	HARD	120	120	0	ALWAYS	LANDING	0	0	-	-	-	Instance	Boss instances	37158127	Standard: 72 seconds	-
+const:respawnFast	-	TYPELESS	HARD	83	83	0	ALWAYS	LANDING	0	0	-	-	-	Instance	Boss instances	37158127	Fast: 50 seconds	-
+const:respawnFastest	-	TYPELESS	HARD	45	45	0	ALWAYS	LANDING	0	0	-	-	-	Instance	Boss instances	37158127	Fastest: 27 seconds	-
+const:respawnPublic	-	TYPELESS	HARD	120	120	0	ALWAYS	LANDING	0	0	-	-	-	Instance	Boss instances	37158127	Standard: 72 seconds (public room: no published time; DECISIONS #12)	APX-gwd1-public-respawn

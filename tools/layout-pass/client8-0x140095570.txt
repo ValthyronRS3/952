@@ -1,0 +1,61 @@
+140095570  push     rbx
+140095572  push     rsi
+140095573  push     rdi
+140095574  push     r12
+140095576  sub      rsp, 0x38
+14009557a  dec      dword ptr [rdx + 0x10a0]
+140095580  mov      rdi, rcx
+140095583  mov      eax, dword ptr [rdx + 0x10a0]
+140095589  mov      r12d, dword ptr [rdx + rax*4 + 0x100]
+140095591  lea      rax, [rdx + 0x10a8]
+140095598  add      dword ptr [rax + 0x7d00], -2
+14009559f  mov      ebx, dword ptr [rax + 0x7d00]
+1400955a5  shl      rbx, 5
+1400955a9  add      rbx, rax
+1400955ac  cmp      byte ptr [rbx + 0x18], 2
+1400955b0  lea      rsi, [rbx + 0x20]
+1400955b4  jne      0x14009586f
+1400955ba  cmp      byte ptr [rsi + 0x18], 2
+1400955be  jne      0x14009586f
+1400955c4  mov      rcx, rbx
+1400955c7  call     0x1400ac310
+1400955cc  cmp      rax, 0x1f4
+1400955d2  ja       0x14009585e
+1400955d8  mov      rcx, rsi
+1400955db  call     0x1400ac310
+1400955e0  cmp      rax, 0x1f4
+1400955e6  ja       0x14009585e
+1400955ec  mov      rcx, qword ptr [rdi + 0x198b8]
+1400955f3  mov      rax, qword ptr [rcx + 8]
+1400955f7  mov      edx, dword ptr [rax + 0x19fa0]
+1400955fd  cmp      edx, 0x14
+140095600  je       0x140095607
+140095602  cmp      edx, 0x17
+140095605  jne      0x140095622
+140095607  mov      rax, qword ptr [rcx + 0x28]
+14009560b  lea      rdi, [rcx + 0x28]
+14009560f  test     rax, rax
+140095612  je       0x140095622
+140095614  mov      rdx, qword ptr [rax + 8]
+140095618  test     rdx, rdx
+14009561b  je       0x140095622
+14009561d  cmp      dword ptr [rdx], 2
+140095620  je       0x140095654
+140095622  mov      rax, qword ptr [rcx + 0x18]
+140095626  lea      rdi, [rcx + 0x18]
+14009562a  test     rax, rax
+14009562d  je       0x14009563d
+14009562f  mov      rcx, qword ptr [rax + 8]
+140095633  test     rcx, rcx
+140095636  je       0x14009563d
+140095638  cmp      dword ptr [rcx], 2
+14009563b  je       0x140095654
+14009563d  mov      rax, qword ptr [rip + 0xdfec94]
+140095644  lea      rdi, [rip + 0xdfec8d]
+14009564b  test     rax, rax
+14009564e  je       0x14009585e
+140095654  mov      rax, qword ptr [rax + 0x40]
+140095658  lea      r9, [rsp + 0x68]
+14009565d  mov      qword ptr [rsp + 0x68], rax
+140095662  lea      r8, [rip + 0xdfecfb]
+140095669  lea      rax, [rip + 0xdfecf0]

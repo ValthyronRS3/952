@@ -1,0 +1,53 @@
+SCRIPT 3103 SWITCHES []
+0 0511 push         (0, 0)
+1 0592 istore       0
+2 0030 getvarbit    5904384
+3 0511 push         (0, 1)
+4 0647 branch_eq    1
+5 0713 branch       38
+6 044d              0
+7 0592 istore       0
+8 035e iload        0
+9 0511 push         (0, 0)
+10 0647 branch_eq    1
+11 0713 branch       31
+12 0511 push         (0, 0)
+13 00a2 setvarbit    5904384
+14 0895 gosub        3147
+15 0895 gosub        10118
+16 0895 gosub        7698
+17 0511 push         (0, 0)
+18 0511 push         (0, 15204390)
+19 00e4              0
+20 0511 push         (0, 1)
+21 0511 push         (0, 15204389)
+22 00e4              0
+23 0511 push         (2, 'You have successfully logged out from Twitch.')
+24 062c              0
+25 0511 push         (0, -1)
+26 0511 push         (2, '')
+27 0511 push         (0, 15138820)
+28 056b              0
+29 0511 push         (0, 1)
+30 0511 push         (0, 15138816)
+31 00e4              0
+32 0511 push         (0, 1)
+33 0511 push         (0, 15138817)
+34 00e4              0
+35 0511 push         (0, 1)
+36 0511 push         (0, 15138822)
+37 00e4              0
+38 0511 push         (0, 36961)
+39 0511 push         (0, 1)
+40 0511 push         (0, 0)
+41 0511 push         (0, 100)
+42 0547              0
+43 0713 branch       7
+44 0511 push         (2, 'You are not logged in to Twitch.')
+45 062c              0
+46 0511 push         (0, 10046)
+47 0511 push         (0, 1)
+48 0511 push         (0, 0)
+49 0511 push         (0, 150)
+50 0547              0
+51 0495 return       0

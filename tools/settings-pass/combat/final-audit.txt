@@ -1,0 +1,189 @@
+SCRIPT 3873 
+0895 gosub        13749
+0511 push         (0, 1)
+0647 branch_eq    1
+0713 branch       3
+0030 getvarbit    12726272
+0495 return       0
+0713 branch       2
+0030 getvarbit    12283392
+0495 return       0
+0511 push         (0, 0)
+0495 return       0
+SCRIPT 12377 
+035e iload        1
+035e iload        2
+00ab              1
+0713 branch       4
+035e iload        2
+035e iload        1
+0592 istore       2
+0592 istore       1
+035e iload        0
+035e iload        1
+01f9 max          0
+035e iload        2
+04d3 min          0
+0495 return       0
+0511 push         (0, 0)
+0495 return       0
+STRUCT 40648 {7529: 1, 7527: 'Chat Box text size', 7528: 'Choose the size of the chatbox text.', 7513: 4, 7514: 1443}
+ENUM 1443 {0: '10', 1: '12', 2: '14', 3: '16', 4: '18', 5: '20', 6: '22'}
+GETTER 
+0895 gosub        3873
+0495 return       0
+0713 branch       282
+STRUCT 52681 {7527: "Hide other players' animation customisations", 7528: 'This includes walk, combat, teleport, rest and skilling animations, tool customisations and skilling icons.', 7513: 3}
+GETTER 
+0030 getvarbit    15472384
+0511 push         (0, 0)
+0511 push         (0, 1)
+0895 gosub        12377
+0495 return       0
+035e iload        0
+0511 push         (0, 7538)
+0540              0
+0592 istore       1
+035e iload        1
+0511 push         (0, 0)
+0454              1
+0713 branch       9
+035e iload        1
+0895 gosub        12835
+0511 push         (0, 6)
+073d              1
+0713 branch       2
+0511 push         (0, 1)
+0495 return       0
+0511 push         (0, 0)
+0495 return       0
+035e iload        0
+0511 push         (0, 7536)
+0540              0
+0511 push         (0, 0)
+0647 branch_eq    1
+0713 branch       31
+035e iload        0
+0511 push         (0, 7513)
+0540              0
+051a switch       1
+0713 branch       3
+0511 push         (0, 0)
+0495 return       0
+0713 branch       23
+035e iload        0
+0511 push         (0, -1)
+0412 branch_ne    1
+0713 branch       12
+035e iload        0
+0511 push         (0, 8966)
+0540              0
+0511 push         (0, -1)
+0412 branch_ne    1
+0713 branch       6
+035e iload        0
+0511 push         (0, 8966)
+0540              0
+0891              0
+0495 return       0
+0713 branch       7
+0511 push         (2, "GET: The struct for '")
+035e iload        0
+0511 push         (0, 7527)
+0540              0
+0511 push         (2, "' does not have an entry, and doesn't use settings_var_reference")
+0267              3
+0895 gosub        12478
+0511 push         (0, 0)
+0495 return       0
+0511 push         (0, 0)
+0495 return       0
+STRUCT 25701 {7527: 'Pet interaction', 7513: 5, 7514: 6386}
+ENUM 6386 {0: 'Call follower', 1: 'Dismiss', 2: 'Interact'}
+GETTER 
+0511 push         (0, 0)
+0511 push         (0, 8461)
+0030 getvarbit    7414784
+0207              0
+0511 push         (0, 0)
+0647 branch_eq    1
+0713 branch       6
+0511 push         (0, 0)
+0511 push         (0, 0)
+0511 push         (0, 8461)
+0511 push         (0, 0)
+067c              0
+00a2 setvarbit    7414784
+0511 push         (0, 0)
+0511 push         (0, 0)
+0511 push         (0, 8461)
+0030 getvarbit    7414784
+0511 push         (0, 0)
+0382              0
+0495 return       0
+0713 branch       237
+STRUCT 25702 {7527: 'Legendary pet interaction', 7513: 5, 7514: 8460}
+ENUM 8460 {0: 'Follower Details', 1: 'Call follower', 2: 'Dismiss', 3: 'Take BoB', 4: 'Give BoB', 5: 'Interact'}
+GETTER 
+0511 push         (0, 0)
+0511 push         (0, 8462)
+0030 getvarbit    7415040
+0207              0
+0511 push         (0, 0)
+0647 branch_eq    1
+0713 branch       6
+0511 push         (0, 0)
+0511 push         (0, 0)
+0511 push         (0, 8462)
+0511 push         (0, 0)
+067c              0
+00a2 setvarbit    7415040
+0511 push         (0, 0)
+0511 push         (0, 0)
+0511 push         (0, 8462)
+0030 getvarbit    7415040
+0511 push         (0, 0)
+0382              0
+0495 return       0
+0713 branch       216
+STRUCT 41779 {7527: 'PvP area target selection', 7528: 'Types of targets that can be cycled to.', 7513: 4, 7514: 14112}
+ENUM 14112 {0: 'NPCs & Players', 1: 'Players only', 2: 'NPCs only'}
+GETTER 
+0030 getvarbit    10562560
+0511 push         (0, 1)
+0647 branch_eq    1
+0713 branch       10
+0030 getvarbit    10562816
+0511 push         (0, 1)
+0647 branch_eq    1
+0713 branch       3
+0511 push         (0, 0)
+0495 return       0
+0713 branch       2
+0511 push         (0, 1)
+0495 return       0
+0713 branch       2
+0511 push         (0, 2)
+0495 return       0
+0713 branch       427
+NOTICE 52272 {7527: 'Drops - Hero Items', 7528: "E.g. Orlando Smith's hat, Hazelmere's signet ring, Tavia's fishing rod.", 7524: 1}
+NOTICE 52273 {7527: 'Milestones - Level', 7528: "E.g. 'All skills' milestones (Level 99, 120, and 200 million XP).", 7524: 1}
+NOTICE 52274 {7527: 'Milestones - XP', 7528: 'E.g. 200 million XP milestones.', 7524: 1}
+NOTICE 52275 {7527: 'Milestones - Capes', 7528: 'E.g. Completionist cape, Master quest cape.', 7524: 1}
+NOTICE 52276 {7527: 'Feats', 7528: 'E.g.  Collection log completion.', 7524: 1}
+NOTICE 52277 {7527: 'Special', 7528: 'E.g. Combat mastery milestones, Collection titles (Final boss, Master of All).', 7524: 1}
+NOTICE 44673 {7527: 'Drops', 7528: 'E.g. boss drops, boss pets, skilling pets.', 7524: 1}
+NOTICE 44674 {7527: 'Drops - Treasure Trail', 7528: "E.g. second age armour, third age armour, Orlando Smith's hat.", 7524: 1}
+NOTICE 44675 {7527: 'Milestones - Level', 7528: 'E.g. 99 in a skill, 138 combat.', 7524: 1}
+NOTICE 44676 {7527: 'Milestones - XP', 7528: 'E.g. 1 billion XP, virtual 120 XP.', 7524: 1}
+NOTICE 44677 {7527: 'Milestones - Capes', 7528: 'E.g. quest cape.', 7524: 1}
+NOTICE 44678 {7527: 'Feats', 7528: "E.g. drop log completion, silver 'Warden' title, golden 'Warden' title.", 7524: 1}
+NOTICE 44679 {7527: 'Special', 7528: "E.g. 'Jack of Blades' title, 'Jack of Trades' title, 'Salty' title, 'Sandy' title, Vinny pet, Effy pet, chromatic partyhat.", 7524: 1}
+NOTICE 44680 {7527: 'Drops', 7528: 'E.g. boss drops, boss pets, skilling pets.', 7524: 1}
+NOTICE 44681 {7527: 'Drops - Treasure Trail', 7528: "E.g. second age armour, third age armour, Orlando Smith's hat.", 7524: 1}
+NOTICE 44682 {7527: 'Milestones - Level', 7528: 'E.g. 99 in a skill, 138 combat, all skills above a certain threshold.', 7524: 1}
+NOTICE 44683 {7527: 'Milestones - XP', 7528: 'E.g. 1 billion XP, virtual 120 XP.', 7524: 1}
+NOTICE 44684 {7527: 'Milestones - Capes', 7528: 'E.g. quest cape.', 7524: 1}
+NOTICE 44685 {7527: 'Achievement Diaries', 7528: 'E.g. Lumbridge, Varrock, Daemonheim.', 7524: 1}
+NOTICE 44686 {7527: 'Feats', 7528: "E.g. drop log completion, silver 'Warden' title, golden 'Warden' title.", 7524: 1}
+NOTICE 44687 {7527: 'Special', 7528: 'E.g. various titles, various pets, chromatic partyhat, Anachronia base camp completion, all Livid Farm spells unlocked, Archaeology qualifications, site mysteries and masteries.', 7524: 1}

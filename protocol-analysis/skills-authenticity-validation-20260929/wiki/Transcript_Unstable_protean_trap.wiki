@@ -1,0 +1,83 @@
+{{Dialogue}}
+
+==Auto-deploy==
+* {{Tact|(As [[#Deploy|below]] repeatedly for multiple traps.)}}
+
+==Convert==
+===Without at least 3 unstable protean traps===
+* {{Tbox|pic=Unstable protean trap detail.png|You do not have enough items to convert. You can convert 3 of one type of protean item into 2 of another type.}}
+
+===With at least 3 unstable protean traps===
+* {{Tinput|You can convert 3 of any type of protean item into 2 of another type.<br>How many Unstable protean traps do you want to convert? (0-[number]).}}
+* {{Tcond|If less than 3 was input:}}
+** {{Tbox|pic=Unstable protean trap detail.png|You have not input a high enough amount of protean items to convert. You can convert 3 of one type of protean item into 2 of another type.}}
+* {{Tcond|If at least 3 was input:}}
+** {{Tact|(The following is shown in an interface titled "What would you like to convert into?" with prompt "You will receive [number] items from your [number] x Unstable protean traps.")}}
+*** Bars
+**** {{Topt|Select}}
+***** {{Tact|(The interface closes.)}}
+***** {{Tact|removes=the specified number of [[unstable protean trap]]s}} {{Tact|receives=the corresponding number of [[unstable protean bar]]s}}
+***** {{Tbox|pic=Unstable protean bar detail.png|You receive: [number] x Unstable protean bars}}
+*** Planks
+**** {{Topt|Select}}
+***** {{Tact|(The interface closes.)}}
+***** {{Tact|removes=the specified number of [[unstable protean trap]]s}} {{Tact|receives=the corresponding number of [[unstable protean plank]]s}}
+***** {{Tbox|pic=Unstable protean plank detail.png|You receive: [number] x Unstable protean planks}}
+*** Traps
+**** {{Topt|Select}}
+***** {{Tact|(This option is disabled.)}}
+*** Hides
+**** {{Topt|Select}}
+***** {{Tact|(The interface closes.)}}
+***** {{Tact|removes=the specified number of [[unstable protean trap]]s}} {{Tact|receives=the corresponding number of [[unstable protean hide]]s}}
+***** {{Tbox|pic=Unstable protean hide detail.png|You receive: [number] x Unstable protean hides}}
+*** Logs
+**** {{Topt|Select}}
+***** {{Tact|(The interface closes.)}}
+***** {{Tact|removes=the specified number of [[unstable protean trap]]s}} {{Tact|receives=the corresponding number of [[unstable protean logs]]}}
+***** {{Tbox|pic=Unstable protean logs detail.png|You receive: [number] x Unstable protean logs}}
+*** Memories
+**** {{Topt|Select}}
+***** {{Tact|(The interface closes.)}}
+***** {{Tact|removes=the specified number of [[unstable protean trap]]s}} {{Tact|receives=the corresponding number of [[Unstable protean memory|unstable protean memories]]}}
+***** {{Tbox|pic=Unstable protean memory detail.png|You receive: [number] x Unstable protean memories}}
+*** {{Topt|More}}
+**** Cogs
+***** {{Topt|Select}}
+****** {{Tact|(The interface closes.)}}
+****** {{Tact|removes=the specified number of [[unstable protean trap]]s}} {{Tact|receives=the corresponding number of [[unstable protean cog]]s}}
+****** {{Tbox|pic=Unstable protean cog detail.png|You receive: [number] x Unstable protean cogs}}
+**** Protein
+***** {{Topt|Select}}
+****** {{Tact|(The interface closes.)}}
+****** {{Tact|removes=the specified number of [[unstable protean trap]]s}} {{Tact|receives=the corresponding number of [[unstable protean protein]]}}
+****** {{Tbox|pic=Unstable protean protein detail.png|You receive: [number] x Unstable protean protein}}
+**** Shakes
+***** {{Topt|Select}}
+****** {{Tact|(The interface closes.)}}
+****** {{Tact|removes=the specified number of [[unstable protean trap]]s}} {{Tact|receives=the corresponding number of [[unstable protean shake]]s}}
+****** {{Tbox|pic=Unstable protean shake detail.png|You receive: [number] x Unstable protean shakes}}
+**** Essence
+***** {{Topt|Select}}
+****** {{Tact|(The interface closes.)}}
+****** {{Tact|removes=the specified number of [[unstable protean trap]]s}} {{Tact|receives=the corresponding number of [[unstable protean essence]]}}
+****** {{Tbox|pic=Unstable protean essence detail.png|You receive: [number] x Unstable protean essence}}
+**** {{Topt|More}}
+***** {{Tact|previous}}
+
+==Deploy==
+* {{Tact|removes=[[unstable protean trap]]}}
+* {{RSFont|You begin setting the protean trap.}}
+* {{Qact|The player sets the trap.}}
+
+==Pick-up==
+* {{Tact|receives=[[unstable protean trap]]}}
+* {{RSFont|You dismantle the trap.}}
+* {{Qact|The player dismantles the trap.}}
+
+==Redeploy==
+* {{RSFont|You begin setting the protean trap.}}
+* {{Qact|The player sets the trap.}}
+
+[[Category:Item transcripts]]
+[[Category:Scenery transcripts]]

@@ -1,0 +1,73 @@
+0000 035e iload        0
+0001 0511 push         (0, -1)
+0002 0647 branch_eq    1
+0003 0713 branch       2
+0004 0511 push         (0, 0)
+0005 0495 return       0
+0006 01ca getvar       888832
+0007 0511 push         (0, -1)
+0008 0647 branch_eq    1
+0009 0713 branch       2
+0010 0511 push         (0, 0)
+0011 0495 return       0
+0012 0511 push         (0, 73)
+0013 0511 push         (0, 73)
+0014 0511 push         (0, 7225)
+0015 035e iload        0
+0016 067c              0
+0017 0592 istore       2
+0018 035e iload        2
+0019 0511 push         (0, -1)
+0020 0647 branch_eq    1
+0021 0713 branch       2
+0022 0511 push         (0, 0)
+0023 0495 return       0
+0024 0511 push         (0, -1)
+0025 0592 istore       3
+0026 035e iload        1
+0027 0511 push         (0, 9000)
+0028 03f2              1
+0029 0713 branch       5
+0030 035e iload        2
+0031 0511 push         (0, 3148)
+0032 0540              0
+0033 0592 istore       3
+0034 0713 branch       17
+0035 035e iload        1
+0036 0511 push         (0, 9000)
+0037 0454              1
+0038 0713 branch       9
+0039 035e iload        1
+0040 0511 push         (0, 24000)
+0041 03f2              1
+0042 0713 branch       5
+0043 035e iload        2
+0044 0511 push         (0, 3150)
+0045 0540              0
+0046 0592 istore       3
+0047 0713 branch       4
+0048 035e iload        2
+0049 0511 push         (0, 3152)
+0050 0540              0
+0051 0592 istore       3
+0052 035e iload        3
+0053 0511 push         (0, 75)
+0054 07cc              0
+0055 0592 istore       4
+0056 035e iload        4
+0057 0511 push         (0, -1)
+0058 0647 branch_eq    1
+0059 0713 branch       2
+0060 0511 push         (0, 0)
+0061 0495 return       0
+0062 01ca getvar       888832
+0063 035e iload        4
+0064 0647 branch_eq    1
+0065 0713 branch       2
+0066 0511 push         (0, 1)
+0067 0495 return       0
+0068 0511 push         (0, 0)
+0069 0495 return       0
+0070 0511 push         (0, 0)
+0071 0495 return       0
+SWITCHES []

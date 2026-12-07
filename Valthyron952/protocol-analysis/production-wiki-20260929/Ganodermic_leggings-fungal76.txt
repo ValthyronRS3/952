@@ -1,0 +1,121 @@
+{{Variant|augmented}}
+{{Infobox Item
+|version1 = new
+|version2 = used
+|version3 = broken
+|name1 = Ganodermic leggings
+|name2 = Ganodermic leggings (degraded)
+|name3 = Ganodermic leggings (degraded)
+|image1 = [[File:Ganodermic leggings.png]]
+|image2 = [[File:Ganodermic leggings (degraded).png]]
+|image3 = [[File:Ganodermic leggings (degraded) (broken).png]]
+|release = [[28 November]] [[2011]]
+|update = Polypore Dungeon
+|members = Yes
+|quest = No
+|tradeable = No
+|tradeable1 = Yes
+|stacksinbank = No
+|stacksinbank1 = 
+|equipable = Yes
+|stackable = No
+|disassembly = Yes
+|noteable1 = Yes
+|options = Wear, Check, Clean
+|options_equipped = Check	
+|value1 = 400000
+|value2 = 200000
+|value3 = 100
+|destroy = Drop
+|kept = reclaimable
+|ikod = {{GEP|Ganodermic leggings}}
+|exchange1 = gemw
+|examine = Leggings encrusted with ganodermic flakes.
+|weight = 2.7
+|id1 = 22486
+|id2 = 22488
+|id3 = 22489
+}}
+{{Synced switch
+|version1 = [[File:Ganodermic leggings detail.png|left|100px]]
+|version2 = [[File:Ganodermic leggings (degraded) detail.png|left|100px]]
+|version3 = [[File:Ganodermic leggings (degraded) (broken) detail.png|left|100px]]
+}}
+'''Ganodermic leggings''' are degrading high-level magic leg armour that requires 75 [[Defence]] to wear. It is part of the [[ganodermic armour]] set. They can be made at level 75 [[Crafting]] by sewing 1,500 [[ganodermic flake]]s onto a [[mycelium leggings web]], granting 300 Crafting experience. Creation (and repair) can be [[Assist System|assisted]].
+
+The ganodermic leggings degrade over [[Equipment degradation|30,000 charges of combat]], and will revert into a mycelium leggings web when fully degraded. Partially degraded leggings can be repaired using ganodermic flakes - 15 per 1% - which also requires 75 Crafting and some thread, granting a scaled amount of Crafting experience. If they fully degrade, they will need to be re-created from the leggings web.
+
+The leggings can be cleaned at any point to return the mycelium leggings web, and half of the remaining charges in ganodermic flakes, rounded up - e.g. 80% charged leggings will return {{#expr:ceil(1500*0.8*0.5)}} flakes. Additionally, [[alchemy]] performed on the leggings returns a scaling amount of coins based on the remaining charges.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = {{sc|defence|75}}
+|class = magic
+|slot = legs
+|tier = 75
+|type = tank
+|degrades = 30000
+|armour = 372.6
+|life = 1125
+|image = Ganodermic armour equipped (male).png
+|altimage = Ganodermic armour equipped (female).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = yes
+|skill1 = Crafting
+|skill1lvl = 75
+|skill1boostable = 
+|skill1exp = 300
+|mat1 = Mycelium leggings web
+|mat2 = Ganodermic flake
+|mat2qty = 1500
+|mat3 = Thread
+|output1 = Ganodermic leggings
+|ticks = 
+}}
+
+==Products==
+{{Uses material list}}
+
+==Usage cost==
+{{Usage Cost Combat Charge
+|charges = 30000
+|method1desc = [[Needle]] and [[thread]]
+|method1item1 = Ganodermic flake
+|method1qty1 = 1500
+}}
+
+==Disassembly==
+{{Disassembly
+|level = 75
+|category = magic legs
+|special = Fungal[4]
+|alwaysgivesaspecialmaterial = yes
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=110 Crafting Launches Today! - This Week In RuneScape|date=16 June 2025}}
+** Crafting level of fungal/grifolic/ganodermic visor/leggings/poncho now match their Defence level.
+*** This item's Crafting requirement was lowered from 92 to 75.
+
+* {{UL|type=patch|update=November PostJam Patch Week - This Week In RuneScape|date=25 November 2024}}
+** Given a 1,125 [[life points]] bonus.
+
+* {{UL|type=ninja|update=Patch Notes (17 December 2013)|date=17 December 2013}}
+** Armours no longer degrades from players taking damage from the desert heat or bugs in dark areas.
+
+* {{UL|type=update|update=Polypore Dungeon|date=28 November 2011}}
+** Added to game.
+}}
+
+==Trivia==
+* Prior to [[6 December]] [[2011]], the armour lasted for only 200 minutes in combat.
+
+{{Polypore equipment}}
+{{Magic legs}}
+[[Category:Augmentable items]]
+[[Category:Polypore Dungeon]]

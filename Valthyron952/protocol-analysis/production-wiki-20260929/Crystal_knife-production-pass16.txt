@@ -1,0 +1,162 @@
+{{Infobox Item
+|version1 = new
+|version2 = used
+|name = Crystal knife
+|image1 = [[File:Crystal knife.png]]
+|image2 = [[File:Crystal knife (used).png]]
+|release = [[10 November]] [[2014]]
+|update = Prifddinas - Lost City of the Elves - Part 2
+|members = Yes
+|quest = No
+|tradeable = No
+|stacksinbank2 = No
+|equipable = Yes
+|gimstorage = Yes
+|stackable = No
+|disassembly = Yes
+|actions = Wield, Check charges, Use, Destroy, Examine
+|actions_equipped = Remove, Check charges, Examine
+|actions_bank = Wield
+|value = 0
+|alchable = No
+|destroy = You cannot reclaim this tool. You will need to create a new one at singing bowl in the Ithell district in Prifddinas.
+|kept = always
+|examine = A Fletching knife fashioned from crystal. (5% chance to receive a strung bow when fletching bows, and fletch more arrow shafts.)
+|weight = 1
+|id1 = 32635
+|id2 = 32636
+|calcvalue = {#expr:{GEP¦Crystal tool seed}+1500}
+}}
+{{Synced switch
+|version1 = [[File:Crystal knife detail.png|left|100px]]
+|version2 = [[File:Crystal knife (used) detail.png|left|100px]]
+}}
+The '''crystal knife''' is a degradable variant of [[knife]] that is made by [[crystal singing]] with a [[crystal tool seed]] and 150 [[harmonic dust]]. This requires level 80 [[Smithing]] and gives 300 Smithing [[experience]]. Alternatively, players can pay [[Ilfeen]], [[Eluned]], [[Islwyn]] or [[Rhodri Dail]] 1,500–7,500 [[coins]] to turn a crystal tool seed into a crystal knife, without any harmonic dust or 80 Smithing.
+
+The knife has two effects: it gives a 5% chance of getting double [[arrow shaft]]s from fletching [[Logs (type)|logs]], including [[elder arrow shaft]]s from fletching [[elder logs]], and it gives a 5% chance of giving a strung [[Bows|bow]] instead of an [[unstrung bow]] when fletching unstrung bows. Experience for stringing the bow is given as normal, and it will still count towards any daily challenges. The knife has a total of 56 charges and will consume two charges per activation, or one in [[Prifddinas]]. Once the charges run out, it reverts back to a crystal tool seed. The tool seed can be recharged by Ilfeen, Eluned, Islwyn or Rhodri Dail, for a cost that starts at 7,500 coins but decreases by 1,500 every enchant, to a minimum of 1,500 coins.
+
+When checking its charge, the remaining charges are shown as a percentage, rounded up to the nearest integer.
+
+The crystal knife's 5% chance to double shafts while fletching applies when carestyling [[scruffy zygomite]]s in the [['Accidental' Fletching and Firemaking]] activity, and does not degrade when used this way. Extra experience is given for the double [[Tempered fungal shaft|shafts]] when the effect activates. Receiving Firemaking experience will not trigger this benefit.
+
+{| class="wikitable"
+! Enchantment
+! Cost for re-enchantment
+|-
+| First
+| 7,500
+|-
+| Second
+| 6,000
+|-
+| Third
+| 4,500
+|-
+| Fourth
+| 3,000
+|-
+| Fifth and thereafter
+| 1,500
+|}
+You can also talk to Ilfeen, Eluned, Islwyn, or Rhodri Dail if you want to turn your knife back into a seed.
+
+Like the other crystal tools, the knife doubles the chance of getting Fletching [[strange rocks]] from [[Shattered Heart]]. However, unlike some of the other crystal tools, the knife cannot be [[Augmentation|augmented]].
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = None
+|class = none
+|slot = weapon
+|tier = n/a
+|type = prevents attack
+|degrades = Yes
+|damage = 0.0
+|accuracy = 0
+|style = n/a
+|attack_range = 1
+|speed = 4
+|image = Crystal knife equipped.png
+}}
+
+==Creation==
+{{Switch infobox
+|text1 = Crafting
+|item1 = {{Infobox Recipe
+|members = Yes
+|facility = Singing bowl (Ithell district)
+|skill1 = Smithing
+|skill1lvl = 80
+|skill1boostable = 
+|skill1exp = 300.0
+|quest = Completion of [[The Eyes of Glouphrie]] and [[Plague's End]]
+|mat1 = Crystal tool seed
+|mat2 = Harmonic dust
+|mat2qty = 150
+|mat2cost = no
+|output1 = Crystal knife
+|output1cost = No
+}}
+|text2 = Assist NPC
+|item2 = {{Infobox Recipe
+|method = Assist NPC
+|members = Yes
+|facility = Ilfeen, Eluned, Islwyn, Rhodri Dail
+|skill = No
+|skill1lvl = 80
+|skill1exp = 300.0
+|quest = Completion of [[Roving Elves]]
+|mat1 = Crystal tool seed
+|mat2 = Coins
+|mat2qty = 1500
+|mat2pnote = Cost from fifth re-enchantment onwards. Initial enchantment is {{NoCoins|7,500|c}}, decreasing with each re-enchantment.
+|output1 = Crystal knife
+|output1cost = No
+}}
+}}
+
+==Disassembly==
+{{Disassembly
+|level = 100
+|category = crystal tool
+|calcvalue={#expr:{GEP¦Crystal tool seed}+1500}
+}}
+
+==Transcript==
+{{Hasdialogue|item}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Dead and Buried Launch & Soul Dye Update - This Week In RuneScape|date=17 July 2023}}
+** [[Fletching]] buffs for saving resources and auto-stringing [[unstrung bow]]s now have additive percentage chance when multiple buffs with the same effect are active, instead of rolling for each buff separately and choosing the first one to proc (e.g. Crystal Knife and [[Wergali incense]]). This more accurately represents the desired outcome of stacking random chance buffs and provides an increased probability for the effect to proc.
+
+* {{UL|type=patch|update=QoL Mini Strike & Advent Calendar - This Week In RuneScape|date=28 November 2022}}
+** Crystal tools' tooltips now accurately reflect their effects.
+
+* {{UL|type=ninja|update=Scattershot Ninja Strike - This Week In RuneScape|date=18 July 2022}}
+** [[Bladed Dive]] can now be used with the following items, when wielded with [[laceration boots]] or an appropriate off-hand item:
+*** Augmented tools: [[Augmented crystal hammer|crystal hammer]], [[Augmented crystal hatchet|crystal hatchet]], [[Augmented crystal pickaxe|crystal pickaxe]], [[Augmented crystal tinderbox|crystal tinderbox]], [[Augmented dragon hatchet|dragon hatchet]], [[Augmented dragon pickaxe|dragon pickaxe]], [[Augmented Imcando pickaxe|Imcando pickaxe]] and [[Augmented inferno adze|inferno adze]].
+*** Crystal tools: [[Crystal chime (Prifddinas)|chime]], [[Crystal chisel|chisel]], [[Crystal hammer|hammer]], [[Crystal hatchet|hatchet]], knife, [[Crystal pickaxe|pickaxe]], [[Crystal saw (Prifddinas)|saw]] and [[Crystal tinderbox|tinderbox]].
+*** [[Hammer-tron]], [[Pyro-matic]] and the [[Fishing rod-o-matic#uncharged|uncharged fishing rod-o-matic]].
+*** Enhanced tools: [[Enhanced fishing rod-o-matic|fishing rod-o-matic]], [[Enhanced hammer-tron|hammer-tron]] and [[Enhanced pyro-matic|pyro-matic]].
+*** [[Sculpting chisel]]s: [[Sculpting chisel (Bandos)|Bandos]], [[Sculpting chisel (Guthix)|Guthix]], [[Sculpting chisel (Saradomin)|Saradomin]], [[Sculpting chisel (Seren)|Seren]] and [[Sculpting chisel (Zamorak)|Zamorak]].
+** Catalyst fragments ([[Combined Catalyst fragment|combined]], [[Farmer's Catalyst fragment|farmer's]], [[Hunter's Catalyst fragment|hunter's]] and [[Runecrafter's Catalyst fragment|runecrafter's]]) from Sliske's Endgame now count as an off-hand item for Bladed Dive, similar to other skilling off-hands.
+
+* {{UL|type=patch|update=DXP LIVE & Skilling Strike - This Week In RuneScape|date=16 May 2022}}
+** The crystal knife (5% chance to double shafts when Fletching) now applies and does not degrade when carestyling zygomites.
+
+* {{UL|type=ninja|update=Patch Notes (24 August 2015)|date=24 August 2015}}
+** Crystal tools no longer report an incorrect remaining charge.
+
+* {{UL|type=patch|update=Patch Notes (6 July 2015)|date=6 July 2015}}
+** The correct message is now displayed when stringing a shieldbow with a crystal knife.
+
+* {{UL|type=ninja|update=Patch Notes (5 January 2015)|date=5 January 2015}}
+** The harmonic dust cost to create crystal tools at a singing bowl and Eluned's coin fee to create or recharge crystal tools has been greatly reduced.
+
+* {{UL|type=update|update=Prifddinas - Lost City of the Elves - Part 2|date=10 November 2014}}
+** Added to game.
+}}
+
+{{Crystal equipment}}
+[[Category:Prifddinas]]

@@ -1,0 +1,26 @@
+SCRIPT 10699 SWITCHES []
+0 0030 getvarbit    5856000
+1 035e iload        3
+2 0647 branch_eq    4
+3 0030 getvarbit    5856000
+4 035e iload        4
+5 0647 branch_eq    1
+6 0713 branch       1
+7 0495 return       0
+8 035e iload        1
+9 0511 push         (0, -1)
+10 0647 branch_eq    1
+11 0713 branch       4
+12 035e iload        0
+13 05a2              0
+14 0511 push         (0, 1)
+15 0647 branch_eq    6
+16 035e iload        0
+17 035e iload        1
+18 0109              0
+19 0511 push         (0, 1)
+20 0647 branch_eq    1
+21 0713 branch       2
+22 035e iload        2
+23 0895 gosub        10643
+24 0495 return       0

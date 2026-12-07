@@ -1,0 +1,204 @@
+0000 0895 gosub        4309
+0001 0592 istore       0
+0002 0895 gosub        4293
+0003 0592 istore       1
+0004 0511 push         (0, -1)
+0005 0592 istore       2
+0006 0511 push         (0, 0)
+0007 0592 istore       3
+0008 0511 push         (0, 0)
+0009 0592 istore       4
+0010 0511 push         (0, 0)
+0011 0592 istore       5
+0012 0511 push         (0, 0)
+0013 0592 istore       6
+0014 01ca getvar       33938688
+0015 0592 istore       7
+0016 0511 push         (0, 3720)
+0017 0592 istore       8
+0018 0511 push         (2, '')
+0019 0717 sstore       0
+0020 0511 push         (0, 1)
+0021 0592 istore       9
+0022 0511 push         (0, 1)
+0023 0592 istore       10
+0024 035e iload        0
+0025 0511 push         (0, 1)
+0026 0647 branch_eq    1
+0027 0713 branch       2
+0028 01ca getvar       33938432
+0029 0592 istore       2
+0030 0511 push         (2, 'Settings for: ')
+0031 01ca getvar       34199808
+0032 0267              2
+0033 0511 push         (0, 71827494)
+0034 03c8              0
+0035 0148              0
+0036 051a switch       0
+0037 0713 branch       11
+0038 0511 push         (0, 3727)
+0039 0592 istore       8
+0040 0713 branch       8
+0041 0511 push         (0, 3728)
+0042 0592 istore       8
+0043 0713 branch       5
+0044 0511 push         (0, 3729)
+0045 0592 istore       8
+0046 0713 branch       2
+0047 0511 push         (0, 7498)
+0048 0592 istore       8
+0049 0511 push         (0, 0)
+0050 0511 push         (0, 36)
+0051 035e iload        8
+0052 035e iload        7
+0053 067c              0
+0054 025f              0
+0055 0511 push         (0, 0)
+0056 0647 branch_eq    1
+0057 0713 branch       4
+0058 035e iload        7
+0059 0511 push         (0, 1)
+0060 0730              0
+0061 0592 istore       7
+0062 035e iload        0
+0063 0511 push         (0, 0)
+0064 0647 branch_eq    1
+0065 0713 branch       3
+0066 0511 push         (0, 1)
+0067 0592 istore       9
+0068 0713 branch       50
+0069 0895 gosub        6518
+0070 0511 push         (0, 0)
+0071 0647 branch_eq    7
+0072 035e iload        1
+0073 035e iload        2
+0074 03f2              4
+0075 035e iload        1
+0076 0511 push         (0, 100)
+0077 03f2              1
+0078 0713 branch       3
+0079 0511 push         (0, 1)
+0080 0592 istore       9
+0081 0713 branch       37
+0082 0895 gosub        6518
+0083 0511 push         (0, 1)
+0084 0647 branch_eq    1
+0085 0713 branch       17
+0086 035e iload        1
+0087 035e iload        2
+0088 0454              1
+0089 0713 branch       13
+0090 0511 push         (0, 0)
+0091 0592 istore       9
+0092 0511 push         (0, 0)
+0093 0592 istore       10
+0094 01ca getvar       33955328
+0095 0592 istore       3
+0096 01ca getvar       33955072
+0097 0592 istore       5
+0098 01ca getvar       33955584
+0099 0592 istore       4
+0100 01ca getvar       33954816
+0101 0592 istore       6
+0102 0713 branch       16
+0103 035e iload        1
+0104 0511 push         (0, 126)
+0105 0454              1
+0106 0713 branch       12
+0107 0511 push         (0, 0)
+0108 0592 istore       9
+0109 0511 push         (0, 0)
+0110 0592 istore       10
+0111 01ca getvar       33955328
+0112 0592 istore       3
+0113 01ca getvar       33955072
+0114 0592 istore       5
+0115 01ca getvar       33955584
+0116 0592 istore       4
+0117 01ca getvar       33954816
+0118 0592 istore       6
+0119 0511 push         (0, 71827510)
+0120 0511 push         (0, 71827511)
+0121 0511 push         (0, 28553)
+0122 0511 push         (2, 'Save')
+0123 035e iload        9
+0124 0895 gosub        13971
+0125 0511 push         (0, 71827513)
+0126 0511 push         (0, 71827514)
+0127 0511 push         (0, 28555)
+0128 0511 push         (2, 'Kick')
+0129 035e iload        9
+0130 0895 gosub        13971
+0131 0511 push         (0, 71827516)
+0132 0511 push         (0, 71827517)
+0133 0511 push         (0, 3714)
+0134 0511 push         (0, 126)
+0135 0511 push         (2, '')
+0136 01ca getvar       33938432
+0137 0511 push         (0, 0)
+0138 035e iload        10
+0139 0895 gosub        14140
+0140 0511 push         (0, 71827519)
+0141 0511 push         (0, 71827520)
+0142 035e iload        8
+0143 035e iload        8
+0144 08ac              0
+0145 0511 push         (2, '')
+0146 035e iload        7
+0147 0511 push         (0, 1)
+0148 035e iload        10
+0149 0895 gosub        14140
+0150 035e iload        9
+0151 0511 push         (2, 'You may not currently change this setting.')
+0152 0511 push         (2, 'Ban this member from the Clan Citadel.')
+0153 0745              0
+0154 0717 sstore       0
+0155 0511 push         (0, 71827498)
+0156 0511 push         (0, 71827499)
+0157 0511 push         (2, 'Ban from Citadel')
+0158 025a sload        0
+0159 025a sload        0
+0160 035e iload        3
+0161 035e iload        9
+0162 0895 gosub        14139
+0163 035e iload        9
+0164 0511 push         (2, 'You may not currently change this setting.')
+0165 0511 push         (2, "Ban this member from the Clan Citadel's Keep.")
+0166 0745              0
+0167 0717 sstore       0
+0168 0511 push         (0, 71827501)
+0169 0511 push         (0, 71827502)
+0170 0511 push         (2, 'Ban from Keep')
+0171 025a sload        0
+0172 025a sload        0
+0173 035e iload        5
+0174 035e iload        9
+0175 0895 gosub        14139
+0176 035e iload        9
+0177 0511 push         (2, 'You may not currently change this setting.')
+0178 0511 push         (2, 'Ban this member from the Citadel island.')
+0179 0745              0
+0180 0717 sstore       0
+0181 0511 push         (0, 71827504)
+0182 0511 push         (0, 71827505)
+0183 0511 push         (2, 'Ban from Island')
+0184 025a sload        0
+0185 025a sload        0
+0186 035e iload        4
+0187 035e iload        9
+0188 0895 gosub        14139
+0189 035e iload        9
+0190 0511 push         (2, 'You may not currently change this setting.')
+0191 0511 push         (2, 'Mute this member in Clan Chat.')
+0192 0745              0
+0193 0717 sstore       0
+0194 0511 push         (0, 71827507)
+0195 0511 push         (0, 71827508)
+0196 0511 push         (2, 'Mute')
+0197 025a sload        0
+0198 025a sload        0
+0199 035e iload        6
+0200 035e iload        9
+0201 0895 gosub        14139
+0202 0495 return       0
+SWITCHES [{1: 1, 2: 4, 3: 7, 6: 10}]

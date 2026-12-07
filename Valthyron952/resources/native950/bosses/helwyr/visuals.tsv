@@ -1,0 +1,32 @@
+# BOSSAV av-gwd2: presentation roles (Native950BHeartVisuals). grade CACHE-PROVEN / INFERRED / UNBOUND (candidate, preview only).
+# SEQ actor = the NPC whose render skeleton the sequence must animate (verified at startup). TILE = a MAP_ANIM spot.
+role	kind	actor	id	grade	evidence
+h.spawn	SEQ	22438	28200	INFERRED	910 spawn; skeleton 4560 = render 3686 stand 28199; priority 45; 180 cycles; archive order run < spawn < walk
+h.spawnGfx	SPOT	22438	6120	INFERRED	910 spawn spot; model 110576, seq 28198 180 cycles = the spawn sequence
+h.spawnGfx2	SPOT	22438	6085	INFERRED	910 spawn spot; model 110580, seq 28206 180 cycles = the spawn sequence
+h.claw	SEQ	22438	28205	INFERRED	910 attack/combatDefs; priority 20; 58 cycles ~ GIF 'Helwyr Auto Attack' 1.57 s; first archive of the set (attack)
+h.block	SEQ	22438	28203	INFERRED	910 combatDefs defence; priority 10
+h.death	SEQ	22438	28204	INFERRED	910 combatDefs death; priority 45; 180 cycles
+h.nature	SEQ	22438	28207	INFERRED	priority-30 special of skeleton 4560; archive order idle(28787) < 28788 < pounce < run = 'nature'; 59 cycles
+h.natureLaunch	SPOT	22438	6121	INFERRED	model 110579 = the nature orb (projectile 6122's model) with the 51-cycle one-shot 28209: the launch
+h.natureOrb	PROJ	0	6122	INFERRED	910 nature projectile; model 110579 with the looping 30-cycle 28208
+h.natureImpact	TILE	0	6123	INFERRED	model 110579 with the 30-cycle one-shot 28210 carrying the impact sounds 10003/46106
+h.gas	TILE	0	6124	INFERRED	910 mushroom spot; model 110577; seq 28211 lasts 3,000 cycles = 100 ticks ~ the 97-tick active mushroom
+h.gasEnd	TILE	0	6125	INFERRED	910 mushroom burst; model 110577 with the 65-cycle 28212
+mushroom.swell	LOCSEQ	101899	28492	INFERRED	the third mushroom-skeleton (4588) sequence: dormant 101899 plays 28491 and active 101900 plays 28490 (loc definitions); 120 cycles - guide 51140 'causing mushrooms to enlarge'
+h.barrageBurst	TILE	0	6125	INFERRED	910 barrage burst; model 110577 (the mushroom gas model)
+h.rake	SEQ	22438	28214	CACHE-PROVEN	boss-guide struct 35461 'Rake' p4835 = 28214 (Beasts struct 33313 p4831 enum 10934)
+h.rakeGfx	SPOT	22438	6126	CACHE-PROVEN	boss-guide struct 35461 p4836 = 28216, the sequence of spot 6126 (model 110565)
+h.pounce	SEQ	22438	28218	INFERRED	guide 35463 'Helwyr pounces a random player'; priority 35, 30 cycles; archive order nature < 28789 < run = 'pounce'
+h.thrash	SEQ	22438	28215	CACHE-PROVEN	boss-guide struct 35463 'Thrash' p4835 = 28215
+h.howl	SEQ	22438	28213	CACHE-PROVEN	boss-guide struct 35464 'Cywir Alphas' p4835 = 28213
+h.howlGfx	SPOT	22438	6127	CACHE-PROVEN	boss-guide struct 35464 p4836 = 28217, the sequence of spot 6127 (model 110578)
+a.spawn	SEQ	22439	23582	INFERRED	910 Cywir alpha spawn; skeleton 1491 = render 3160 idle loop 23577
+a.bite	SEQ	22439	23578	INFERRED	910 combatDefs alpha attack; skeleton 1491
+a.block	SEQ	22439	23580	INFERRED	910 combatDefs alpha defence
+a.death	SEQ	22439	23579	INFERRED	910 combatDefs alpha death
+cand.6084	SPOT	22438	6084	UNBOUND	Helwyr's own model 110550 playing the spawn 28200 as a spot; would double the NPC
+hud.normal	HUD	22438	45404	CACHE-PROVEN	boss bar struct 45404: 8849 'Helwyr', 8850 200000, 8866 = Beasts struct 33313
+hud.hard	HUD	28182	45407	CACHE-PROVEN	boss bar struct 45407: 8849 'Helwyr', 8850 300000 (hard mode), 8866 = 33313
+buff.bleeding	BUFF	0	33291	CACHE-PROVEN	buff struct 33291 'Bleeding' (8109 = 1 debuff, 8112 = 1 timer); wiki Bleeding id 33291: 'Applied to players hit by Helwyr's Rake or Thrash attacks', 27 s
+buff.prayersOff	BUFF	0	37423	CACHE-PROVEN	buff struct 37423 (protection prayers/curses disabled, timer); wiki page id 37423, sources: Helwyr hard-mode Rake

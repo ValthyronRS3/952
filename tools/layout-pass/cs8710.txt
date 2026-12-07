@@ -1,0 +1,84 @@
+SWITCHES []
+0 0511 push         (0, 10)
+1 0592 istore       3
+2 035e iload        0
+3 0511 push         (0, 16)
+4 073d              1
+5 0713 branch       3
+6 0511 push         (0, 0)
+7 0495 return       0
+8 0713 branch       72
+9 035e iload        0
+10 035e iload        1
+11 001d add          0
+12 035e iload        2
+13 0511 push         (0, 16)
+14 0730              0
+15 0454              1
+16 0713 branch       3
+17 0511 push         (0, 4095)
+18 0495 return       0
+19 0713 branch       61
+20 035e iload        0
+21 035e iload        3
+22 051e multiply     0
+23 0592 istore       0
+24 035e iload        1
+25 035e iload        3
+26 051e multiply     0
+27 0592 istore       1
+28 035e iload        2
+29 035e iload        3
+30 051e multiply     0
+31 0592 istore       2
+32 035e iload        2
+33 0511 push         (0, 2)
+34 0585 divide       0
+35 0592 istore       2
+36 035e iload        0
+37 035e iload        1
+38 0511 push         (0, 2)
+39 0585 divide       0
+40 001d add          0
+41 035e iload        2
+42 0730              0
+43 0592 istore       0
+44 0511 push         (0, 0)
+45 035e iload        3
+46 051e multiply     0
+47 0511 push         (0, 4095)
+48 035e iload        3
+49 051e multiply     0
+50 0511 push         (0, 0)
+51 035e iload        2
+52 0730              0
+53 035e iload        2
+54 035e iload        0
+55 043a              0
+56 0592 istore       0
+57 035e iload        0
+58 035e iload        3
+59 00c2              0
+60 0511 push         (0, 0)
+61 00ab              1
+62 0713 branch       10
+63 0511 push         (0, 0)
+64 035e iload        0
+65 035e iload        3
+66 0585 divide       0
+67 0511 push         (0, 1)
+68 001d add          0
+69 0511 push         (0, 4095)
+70 04d3 min          0
+71 01f9 max          0
+72 0495 return       0
+73 0511 push         (0, 0)
+74 035e iload        0
+75 035e iload        3
+76 0585 divide       0
+77 0511 push         (0, 4095)
+78 04d3 min          0
+79 01f9 max          0
+80 0495 return       0
+81 0511 push         (0, 0)
+82 0495 return       0

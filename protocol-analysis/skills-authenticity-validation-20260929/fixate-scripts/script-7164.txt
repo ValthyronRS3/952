@@ -1,0 +1,1144 @@
+SCRIPT 7164 SWITCHES [{1: 1, 2: 6, 3: 11, 4: 16, 5: 21, 6: 26, 7: 31}, {5: 3, 6: 6, 7: 9, 42: 12, 8: 15, 9: 18, 30: 21, 10: 24, 11: 27, 12: 30, 13: 33, 14: 36, 15: 39, 16: 42, 17: 45, 18: 48, 19: 51, 20: 54, 21: 57, 22: 60, 23: 63, 31: 63, 32: 63, 33: 63, 43: 63, 24: 66, 47: 69, 25: 72, 26: 72, 27: 72, 28: 72, 29: 72, 34: 75, 35: 78, 36: 81, 37: 84, 38: 94, 74: 94, 39: 104, 40: 114, 41: 124, 44: 134, 45: 137, 46: 140, 50: 143, 48: 146, 49: 149, 73: 152, 51: 155, 52: 158, 53: 161, 54: 164, 55: 167, 56: 170, 57: 173, 58: 176, 59: 179, 60: 182, 61: 185, 62: 188, 63: 191, 64: 194, 65: 197, 67: 200, 68: 203, 69: 206, 70: 209, 71: 212, 72: 215, 75: 218, 76: 221, 77: 231, 78: 241, 79: 251, 80: 261, 81: 271, 82: 281, 92: 291, 83: 301, 84: 311, 85: 321, 86: 331, 87: 341, 88: 351, 89: 354, 90: 357, 91: 360, 93: 363, 94: 370, 95: 377, 96: 384, 97: 391, 98: 398, 99: 405, 100: 405, 101: 405, 102: 405, 103: 405, 104: 405, 105: 405, 106: 405, 107: 405, 108: 405, 109: 405, 110: 405, 111: 405, 112: 405, 113: 405, 114: 405, 115: 405, 116: 405, 117: 405, 118: 405, 123: 405, 124: 405, 119: 405, 120: 405, 121: 405, 122: 405, 207: 405, 209: 405, 208: 405, 211: 405, 127: 413, 126: 416, 128: 419, 129: 422, 131: 425, 133: 432, 132: 442, 130: 449, 134: 452, 135: 455, 136: 458, 137: 461, 138: 475, 139: 482, 140: 489, 141: 496, 142: 503, 143: 506, 144: 509, 145: 512, 167: 515, 168: 518, 169: 521, 170: 524, 171: 527, 173: 530, 174: 533, 146: 536, 147: 539, 148: 542, 150: 545, 152: 548, 154: 551, 149: 554, 151: 557, 153: 560, 155: 563, 156: 566, 157: 569, 158: 572, 159: 575, 160: 578, 161: 581, 162: 584, 163: 587, 164: 590, 165: 593, 166: 596, 175: 603, 176: 603, 177: 603, 178: 606, 179: 609, 180: 609, 181: 609, 182: 609, 183: 609, 184: 609, 185: 609, 186: 612, 188: 615, 190: 634, 193: 653, 217: 672, 194: 691, 320: 708, 321: 725, 322: 742, 323: 759, 324: 776, 187: 793, 189: 812, 192: 815, 319: 818, 195: 821, 196: 821, 197: 821, 198: 821, 202: 824, 205: 827, 206: 827, 258: 827, 259: 827, 210: 830, 213: 842, 214: 845, 218: 848, 219: 851, 215: 854, 216: 857, 220: 860, 221: 863, 222: 866, 224: 869, 225: 869, 226: 869, 227: 872, 228: 872, 229: 872, 230: 872, 231: 872, 260: 875, 269: 878, 270: 888, 271: 888, 272: 888, 285: 888, 261: 891, 262: 894, 263: 897, 264: 900, 265: 903, 266: 906, 267: 909, 268: 912, 286: 915, 287: 918, 288: 921, 289: 924, 290: 927, 291: 930, 292: 933, 293: 936, 294: 939, 295: 942, 296: 945, 297: 948, 298: 951, 299: 954, 314: 957, 315: 960, 316: 963, 332: 966, 300: 969, 301: 972, 302: 975, 303: 978, 304: 981, 305: 984, 306: 987, 307: 990, 308: 993, 309: 996, 310: 999, 311: 1002, 312: 1005, 313: 1008, 317: 1011, 318: 1014, 325: 1017, 327: 1042, 326: 1045, 328: 1052, 329: 1055, 330: 1058, 331: 1061, 333: 1064, 334: 1071, 335: 1078}]
+0 0511 push         (0, 0)
+1 0592 istore       1
+2 0511 push         (0, 0)
+3 0592 istore       2
+4 01ca getvar       140544
+5 0511 push         (0, 0)
+6 00ab              1
+7 0713 branch       37
+8 01ca getvar       140544
+9 051a switch       0
+10 0713 branch       34
+11 0511 push         (0, 0)
+12 0592 istore       1
+13 0511 push         (0, 0)
+14 0592 istore       2
+15 0713 branch       29
+16 0511 push         (0, 1)
+17 0592 istore       1
+18 0511 push         (0, 0)
+19 0592 istore       2
+20 0713 branch       24
+21 0511 push         (0, 0)
+22 0592 istore       1
+23 0511 push         (0, 1)
+24 0592 istore       2
+25 0713 branch       19
+26 0511 push         (0, 2)
+27 0592 istore       1
+28 0511 push         (0, 0)
+29 0592 istore       2
+30 0713 branch       14
+31 0511 push         (0, 0)
+32 0592 istore       1
+33 0511 push         (0, 2)
+34 0592 istore       2
+35 0713 branch       9
+36 0511 push         (0, 3)
+37 0592 istore       1
+38 0511 push         (0, 0)
+39 0592 istore       2
+40 0713 branch       4
+41 0511 push         (0, 0)
+42 0592 istore       1
+43 0511 push         (0, 3)
+44 0592 istore       2
+45 035e iload        0
+46 0511 push         (0, 232)
+47 0454              1
+48 0713 branch       6
+49 035e iload        0
+50 0511 push         (0, 257)
+51 073d              1
+52 0713 branch       2
+53 0511 push         (2, '')
+54 0495 return       0
+55 035e iload        0
+56 051a switch       1
+57 0511 push         (2, 'No requirement')
+58 0495 return       0
+59 0713 branch       1081
+60 0511 push         (2, 'Dungeon Complexity: High')
+61 0495 return       0
+62 0713 branch       1078
+63 0511 push         (2, 'Grish the Shaman can teach you how to make this.')
+64 0495 return       0
+65 0713 branch       1075
+66 0511 push         (2, "Partially complete: 'Zogre Flesh Eaters'")
+67 0495 return       0
+68 0713 branch       1072
+69 0511 push         (2, 'Sithik Ints can teach you how to make this.')
+70 0495 return       0
+71 0713 branch       1069
+72 0511 push         (2, 'Learn the barbarian way of smithing spears.')
+73 0495 return       0
+74 0713 branch       1066
+75 0511 push         (2, 'Learn the barbarian way of smithing hastas.')
+76 0495 return       0
+77 0713 branch       1063
+78 0511 push         (2, 'Learn the barbarian way of mixing potions.')
+79 0495 return       0
+80 0713 branch       1060
+81 0511 push         (2, 'All Skills Level: 10')
+82 0495 return       0
+83 0713 branch       1057
+84 0511 push         (2, 'All Skills Level: 20')
+85 0495 return       0
+86 0713 branch       1054
+87 0511 push         (2, 'All Skills Level: 30')
+88 0495 return       0
+89 0713 branch       1051
+90 0511 push         (2, 'All Skills Level: 40')
+91 0495 return       0
+92 0713 branch       1048
+93 0511 push         (2, 'All Skills Level: 50')
+94 0495 return       0
+95 0713 branch       1045
+96 0511 push         (2, 'All Skills Level: 60')
+97 0495 return       0
+98 0713 branch       1042
+99 0511 push         (2, 'All Skills Level: 70')
+100 0495 return       0
+101 0713 branch       1039
+102 0511 push         (2, 'All Skills Level: 80')
+103 0495 return       0
+104 0713 branch       1036
+105 0511 push         (2, 'All Skills Level: 90')
+106 0495 return       0
+107 0713 branch       1033
+108 0511 push         (2, "Partially complete: 'Nature Spirit'")
+109 0495 return       0
+110 0713 branch       1030
+111 0511 push         (2, "Partially complete: 'Creature of Fenkenstrain'")
+112 0495 return       0
+113 0713 branch       1027
+114 0511 push         (2, "Partially complete: 'In Aid of the Myreque'")
+115 0495 return       0
+116 0713 branch       1024
+117 0511 push         (2, "Partially complete: 'Legacy of Seergaze'")
+118 0495 return       0
+119 0713 branch       1021
+120 0511 push         (2, "Partially complete: 'Recipe for Disaster - Saving Pirate Pete'")
+121 0495 return       0
+122 0713 branch       1018
+123 0511 push         (2, "Partially complete: 'Tai Bwo Wannai Trio'")
+124 0495 return       0
+125 0713 branch       1015
+126 0511 push         (2, "Partially complete: 'Tai Bwo Wannai Trio'")
+127 0495 return       0
+128 0713 branch       1012
+129 0511 push         (2, "Partially complete: 'Jungle Potion'")
+130 0495 return       0
+131 0713 branch       1009
+132 0511 push         (2, "Partially complete: 'The Fremennik Isles'")
+133 0495 return       0
+134 0713 branch       1006
+135 0511 push         (2, 'Learn the spell by working at the livid farm')
+136 0495 return       0
+137 0713 branch       1003
+138 0511 push         (2, "Partially complete: 'Ritual of the Mahjarrat'")
+139 0495 return       0
+140 0713 branch       1000
+141 0030 getvarbit    3395840
+142 0511 push         (0, 0)
+143 0647 branch_eq    1
+144 0713 branch       3
+145 0511 push         (2, "Have the slashed book from 'Elemental Workshop I' with you.")
+146 0495 return       0
+147 0713 branch       2
+148 0511 push         (2, "Partially complete: 'Elemental Workshop I'")
+149 0495 return       0
+150 0713 branch       990
+151 0030 getvarbit    3500544
+152 0511 push         (0, 11)
+153 03f2              1
+154 0713 branch       3
+155 0511 push         (2, "Have the beaten book from 'Elemental Workshop II' with you.")
+156 0495 return       0
+157 0713 branch       2
+158 0511 push         (2, "Partially complete: 'Elemental Workshop II'")
+159 0495 return       0
+160 0713 branch       980
+161 0030 getvarbit    3201024
+162 0511 push         (0, 5)
+163 03f2              1
+164 0713 branch       3
+165 0511 push         (2, "Have the ragged book from 'Elemental Workshop III' with you.")
+166 0495 return       0
+167 0713 branch       2
+168 0511 push         (2, "Partially complete: 'Elemental Workshop III'")
+169 0495 return       0
+170 0713 branch       970
+171 0030 getvarbit    3115520
+172 0511 push         (0, 9)
+173 03f2              1
+174 0713 branch       3
+175 0511 push         (2, "Have the notched book from 'Elemental Workshop IV' with you.")
+176 0495 return       0
+177 0713 branch       2
+178 0511 push         (2, "Partially complete: 'Elemental Workshop IV'")
+179 0495 return       0
+180 0713 branch       960
+181 0030 getvarbit    3115520
+182 0511 push         (0, 9)
+183 03f2              1
+184 0713 branch       3
+185 0511 push         (2, "Have the shabby book from 'Elemental Workshop IV' with you.")
+186 0495 return       0
+187 0713 branch       2
+188 0511 push         (2, "Partially complete: 'Elemental Workshop IV'")
+189 0495 return       0
+190 0713 branch       950
+191 0511 push         (2, "Partially complete: 'Big Chompy Bird Hunting'")
+192 0495 return       0
+193 0713 branch       947
+194 0511 push         (2, "Partially complete: 'Branches of Darkmeyer'")
+195 0495 return       0
+196 0713 branch       944
+197 0511 push         (2, 'Learn how to make it from a slayer master')
+198 0495 return       0
+199 0713 branch       941
+200 0511 push         (2, 'Learn how to make it from a slayer master')
+201 0495 return       0
+202 0713 branch       938
+203 0511 push         (2, "Partially complete: 'Heroes' Quest'")
+204 0495 return       0
+205 0713 branch       935
+206 0511 push         (2, "Partially complete: 'The Fremennik Isles'")
+207 0495 return       0
+208 0713 branch       932
+209 0511 push         (2, "Partially complete: 'Land of the Goblins'")
+210 0495 return       0
+211 0713 branch       929
+212 0511 push         (2, 'Unlock all four pieces of the Log-Splitting Scrimshaw scroll.')
+213 0495 return       0
+214 0713 branch       926
+215 0511 push         (2, 'Unlock all four pieces of the Rock-Crushing Scrimshaw scroll.')
+216 0495 return       0
+217 0713 branch       923
+218 0511 push         (2, 'Unlock all four pieces of the Tree-Shaking Scrimshaw scroll.')
+219 0495 return       0
+220 0713 branch       920
+221 0511 push         (2, 'Unlock all four pieces of the Gem-Finding Scrimshaw scroll.')
+222 0495 return       0
+223 0713 branch       917
+224 0511 push         (2, 'Unlock all four pieces of the Scrimshaw of Vampyrism scroll.')
+225 0495 return       0
+226 0713 branch       914
+227 0511 push         (2, 'Unlock all four pieces of the Scrimshaw of Attack scroll.')
+228 0495 return       0
+229 0713 branch       911
+230 0511 push         (2, 'Unlock all four pieces of the Scrimshaw of the Elements scroll.')
+231 0495 return       0
+232 0713 branch       908
+233 0511 push         (2, 'Unlock all four pieces of the Scrimshaw of Magic scroll.')
+234 0495 return       0
+235 0713 branch       905
+236 0511 push         (2, 'Unlock all four pieces of the Scrimshaw of Cruelty scroll.')
+237 0495 return       0
+238 0713 branch       902
+239 0511 push         (2, 'Unlock all four pieces of the Scrimshaw of Ranging scroll.')
+240 0495 return       0
+241 0713 branch       899
+242 0511 push         (2, 'Unlock all four pieces of the Shark Soup Recipe scroll.')
+243 0495 return       0
+244 0713 branch       896
+245 0511 push         (2, 'Unlock all four pieces of the Eastern Soups Recipe scroll.')
+246 0495 return       0
+247 0713 branch       893
+248 0511 push         (2, 'Unlock all four pieces of the Tetsu Helm scroll.')
+249 0495 return       0
+250 0713 branch       890
+251 0511 push         (2, 'Unlock all four pieces of the Tetsu Body scroll.')
+252 0495 return       0
+253 0713 branch       887
+254 0511 push         (2, 'Unlock all four pieces of the Tetsu Platelegs scroll.')
+255 0495 return       0
+256 0713 branch       884
+257 0511 push         (2, 'Unlock all four pieces of the Death Lotus Hood scroll.')
+258 0495 return       0
+259 0713 branch       881
+260 0511 push         (2, 'Unlock all four pieces of the Death Lotus Chestplate scroll.')
+261 0495 return       0
+262 0713 branch       878
+263 0511 push         (2, 'Unlock all four pieces of the Death Lotus Chaps scroll.')
+264 0495 return       0
+265 0713 branch       875
+266 0511 push         (2, "Unlock all four pieces of the Seasinger's Hood scroll.")
+267 0495 return       0
+268 0713 branch       872
+269 0511 push         (2, "Unlock all four pieces of the Seasinger's Robe Top scroll.")
+270 0495 return       0
+271 0713 branch       869
+272 0511 push         (2, "Unlock all four pieces of the Seasinger's Robe Bottom scroll.")
+273 0495 return       0
+274 0713 branch       866
+275 0511 push         (2, "Partially complete: 'Shades of Mort'ton'")
+276 0495 return       0
+277 0713 branch       863
+278 0030 getvarbit    5152512
+279 0511 push         (0, 0)
+280 0647 branch_eq    1
+281 0713 branch       3
+282 0511 push         (2, 'You have not yet unlocked this permanent bonus.')
+283 0495 return       0
+284 0713 branch       2
+285 0511 push         (2, 'You have already unlocked this permanent bonus.')
+286 0495 return       0
+287 0713 branch       853
+288 0030 getvarbit    5152768
+289 0511 push         (0, 0)
+290 0647 branch_eq    1
+291 0713 branch       3
+292 0511 push         (2, 'You have not yet unlocked this permanent bonus.')
+293 0495 return       0
+294 0713 branch       2
+295 0511 push         (2, 'You have already unlocked this permanent bonus.')
+296 0495 return       0
+297 0713 branch       843
+298 0030 getvarbit    5153024
+299 0511 push         (0, 0)
+300 0647 branch_eq    1
+301 0713 branch       3
+302 0511 push         (2, 'You have not yet unlocked this permanent bonus.')
+303 0495 return       0
+304 0713 branch       2
+305 0511 push         (2, 'You have already unlocked this permanent bonus.')
+306 0495 return       0
+307 0713 branch       833
+308 0030 getvarbit    5153280
+309 0511 push         (0, 0)
+310 0647 branch_eq    1
+311 0713 branch       3
+312 0511 push         (2, 'You have not yet unlocked this permanent bonus.')
+313 0495 return       0
+314 0713 branch       2
+315 0511 push         (2, 'You have already unlocked this permanent bonus.')
+316 0495 return       0
+317 0713 branch       823
+318 0030 getvarbit    5153536
+319 0511 push         (0, 0)
+320 0647 branch_eq    1
+321 0713 branch       3
+322 0511 push         (2, 'You have not yet unlocked this permanent bonus.')
+323 0495 return       0
+324 0713 branch       2
+325 0511 push         (2, 'You have already unlocked this permanent bonus.')
+326 0495 return       0
+327 0713 branch       813
+328 0030 getvarbit    5153792
+329 0511 push         (0, 0)
+330 0647 branch_eq    1
+331 0713 branch       3
+332 0511 push         (2, 'You have not yet unlocked this permanent bonus.')
+333 0495 return       0
+334 0713 branch       2
+335 0511 push         (2, 'You have already unlocked this permanent bonus.')
+336 0495 return       0
+337 0713 branch       803
+338 0030 getvarbit    5154048
+339 0511 push         (0, 0)
+340 0647 branch_eq    1
+341 0713 branch       3
+342 0511 push         (2, 'You have not yet unlocked this permanent bonus.')
+343 0495 return       0
+344 0713 branch       2
+345 0511 push         (2, 'You have already unlocked this permanent bonus.')
+346 0495 return       0
+347 0713 branch       793
+348 0030 getvarbit    5736192
+349 0511 push         (0, 0)
+350 0647 branch_eq    1
+351 0713 branch       3
+352 0511 push         (2, 'You have not yet unlocked this permanent bonus.')
+353 0495 return       0
+354 0713 branch       2
+355 0511 push         (2, 'You have already unlocked this permanent bonus.')
+356 0495 return       0
+357 0713 branch       783
+358 0030 getvarbit    5154304
+359 0511 push         (0, 0)
+360 0647 branch_eq    1
+361 0713 branch       3
+362 0511 push         (2, 'You have not yet unlocked this permanent bonus.')
+363 0495 return       0
+364 0713 branch       2
+365 0511 push         (2, 'You have already unlocked this permanent bonus.')
+366 0495 return       0
+367 0713 branch       773
+368 0030 getvarbit    5154560
+369 0511 push         (0, 0)
+370 0647 branch_eq    1
+371 0713 branch       3
+372 0511 push         (2, 'You have not yet unlocked this permanent bonus.')
+373 0495 return       0
+374 0713 branch       2
+375 0511 push         (2, 'You have already unlocked this permanent bonus.')
+376 0495 return       0
+377 0713 branch       763
+378 0030 getvarbit    5154816
+379 0511 push         (0, 0)
+380 0647 branch_eq    1
+381 0713 branch       3
+382 0511 push         (2, 'You have not yet unlocked this permanent bonus.')
+383 0495 return       0
+384 0713 branch       2
+385 0511 push         (2, 'You have already unlocked this permanent bonus.')
+386 0495 return       0
+387 0713 branch       753
+388 0030 getvarbit    5155072
+389 0511 push         (0, 0)
+390 0647 branch_eq    1
+391 0713 branch       3
+392 0511 push         (2, 'You have not yet unlocked this permanent bonus.')
+393 0495 return       0
+394 0713 branch       2
+395 0511 push         (2, 'You have already unlocked this permanent bonus.')
+396 0495 return       0
+397 0713 branch       743
+398 0030 getvarbit    10416384
+399 0511 push         (0, 1)
+400 0647 branch_eq    1
+401 0713 branch       3
+402 0511 push         (2, 'You may only create three divine locations per day.')
+403 0495 return       0
+404 0713 branch       2
+405 0511 push         (2, 'You may only create one divine location per day.')
+406 0495 return       0
+407 0713 branch       733
+408 0511 push         (2, 'Unlock all four pieces of the Leviathan Ring scroll.')
+409 0495 return       0
+410 0713 branch       730
+411 0511 push         (2, "Unlock all four pieces of the Reefwalker's Cape scroll.")
+412 0495 return       0
+413 0713 branch       727
+414 0511 push         (2, 'Unlock all four pieces of the Death Lotus Dart scroll.')
+415 0495 return       0
+416 0713 branch       724
+417 0511 push         (2, "Partially complete: 'Legends' quest'")
+418 0495 return       0
+419 0713 branch       721
+420 035e iload        1
+421 0511 push         (0, 1)
+422 03f2              1
+423 0713 branch       2
+424 0511 push         (2, 'You require an eagle lectern or better.')
+425 0495 return       0
+426 0713 branch       714
+427 035e iload        1
+428 0511 push         (0, 2)
+429 03f2              1
+430 0713 branch       2
+431 0511 push         (2, 'You require a teak eagle lectern or better.')
+432 0495 return       0
+433 0713 branch       707
+434 035e iload        1
+435 0511 push         (0, 3)
+436 03f2              1
+437 0713 branch       2
+438 0511 push         (2, 'You require a mahogany eagle lectern.')
+439 0495 return       0
+440 0713 branch       700
+441 035e iload        2
+442 0511 push         (0, 1)
+443 03f2              1
+444 0713 branch       2
+445 0511 push         (2, 'You require a demon lectern or better.')
+446 0495 return       0
+447 0713 branch       693
+448 035e iload        2
+449 0511 push         (0, 2)
+450 03f2              1
+451 0713 branch       2
+452 0511 push         (2, 'You require a teak demon lectern or better.')
+453 0495 return       0
+454 0713 branch       686
+455 035e iload        2
+456 0511 push         (0, 3)
+457 03f2              1
+458 0713 branch       2
+459 0511 push         (2, 'You require a mahogany demon lectern.')
+460 0495 return       0
+461 0713 branch       679
+462 035e iload        0
+463 0895 gosub        7611
+464 0511 push         (0, 0)
+465 0647 branch_eq    1
+466 0713 branch       2
+467 0511 push         (2, 'You must purchase this recipe from the Meilyr clan in Prifddinas.')
+468 0495 return       0
+469 0713 branch       671
+470 0511 push         (2, 'Unlock all four pieces of the tetsu swords scroll.')
+471 0495 return       0
+472 0713 branch       668
+473 0511 push         (2, 'Unlock all four pieces of the seasinger wand/orb scroll.')
+474 0495 return       0
+475 0713 branch       665
+476 0511 push         (2, 'Unlock all four pieces of the whopper-baiting scrimshaw scroll.')
+477 0495 return       0
+478 0713 branch       662
+479 0511 push         (2, 'Unlock all four pieces of the casket-salvaging scrimshaw scroll.')
+480 0495 return       0
+481 0713 branch       659
+482 01ca getvar       710912
+483 0511 push         (0, 5)
+484 073d              1
+485 0713 branch       2
+486 0511 push         (2, "Partially complete: 'Mourning's End Part I'.")
+487 0495 return       0
+488 0713 branch       652
+489 0030 getvarbit    39936
+490 0511 push         (0, 32)
+491 0412 branch_ne    4
+492 0030 getvarbit    3050752
+493 0511 push         (0, 50)
+494 0412 branch_ne    1
+495 0713 branch       2
+496 0511 push         (2, 'Kelda hops need to be brewed in the Keldagrim brewery during the Forgettable Tale quest.')
+497 0495 return       0
+498 0713 branch       642
+499 0030 getvarbit    998656
+500 0511 push         (0, 0)
+501 0647 branch_eq    1
+502 0713 branch       2
+503 0511 push         (2, 'You need to learn how to cast Bones to Peaches from the Mage Training Arena.')
+504 0495 return       0
+505 0713 branch       635
+506 0511 push         (2, 'You must unlock the sushi perk in your Aquarium.')
+507 0495 return       0
+508 0713 branch       632
+509 0511 push         (2, "Partially complete: 'One Small Favour'")
+510 0495 return       0
+511 0713 branch       629
+512 0511 push         (2, "Partially complete: 'The Lord of Vampyrium'")
+513 0495 return       0
+514 0713 branch       626
+515 0511 push         (2, 'You need to purchase this ability from the Prifddinas Waterfall Fishing Shop.')
+516 0495 return       0
+517 0713 branch       623
+518 0511 push         (0, 36389)
+519 0895 gosub        259
+520 0511 push         (0, 0)
+521 00ab              1
+522 0713 branch       2
+523 0511 push         (2, "You've already invented a charge pack. You should add it to your tool belt.")
+524 0495 return       0
+525 0030 getvarbit    7737600
+526 0511 push         (0, 1)
+527 0647 branch_eq    1
+528 0713 branch       2
+529 0511 push         (2, 'You already have a charge pack on your tool belt.')
+530 0495 return       0
+531 0713 branch       609
+532 0030 getvarbit    7901184
+533 0511 push         (0, 750)
+534 03f2              1
+535 0713 branch       2
+536 0511 push         (2, '2000 Seren rep from The Heart of Gielinor.')
+537 0495 return       0
+538 0713 branch       602
+539 0030 getvarbit    7901440
+540 0511 push         (0, 750)
+541 03f2              1
+542 0713 branch       2
+543 0511 push         (2, '2000 Sliske rep The Heart of Gielinor.')
+544 0495 return       0
+545 0713 branch       595
+546 0030 getvarbit    7902976
+547 0511 push         (0, 750)
+548 03f2              1
+549 0713 branch       2
+550 0511 push         (2, '2000 Zamorak rep from The Heart of Gielinor.')
+551 0495 return       0
+552 0713 branch       588
+553 0030 getvarbit    7902720
+554 0511 push         (0, 750)
+555 03f2              1
+556 0713 branch       2
+557 0511 push         (2, '2000 Zaros rep from The Heart of Gielinor.')
+558 0495 return       0
+559 0713 branch       581
+560 0511 push         (2, "Partially complete: 'River of Blood'")
+561 0495 return       0
+562 0713 branch       578
+563 0511 push         (2, "Partially complete: 'River of Blood'")
+564 0495 return       0
+565 0713 branch       575
+566 0511 push         (2, "Partially complete: 'River of Blood'")
+567 0495 return       0
+568 0713 branch       572
+569 0511 push         (2, "You don't already own a monkey mind-control helmet or mind-controlled monkey butler.")
+570 0495 return       0
+571 0713 branch       569
+572 0511 push         (2, "You don't already own a Spring Cleaner.")
+573 0495 return       0
+574 0713 branch       566
+575 0511 push         (2, "You don't already own a Small gizmo bag.")
+576 0495 return       0
+577 0713 branch       563
+578 0511 push         (2, "You don't already own a Medium gizmo bag.")
+579 0495 return       0
+580 0713 branch       560
+581 0511 push         (2, "You don't already own a Large gizmo bag.")
+582 0495 return       0
+583 0713 branch       557
+584 0511 push         (2, "You don't already own an Auto-Siphon.")
+585 0495 return       0
+586 0713 branch       554
+587 0511 push         (2, "You don't already own a Divine-o-matic vacuum.")
+588 0495 return       0
+589 0713 branch       551
+590 0511 push         (2, "You don't already own an energy barrel.")
+591 0495 return       0
+592 0713 branch       548
+593 0511 push         (2, 'Discover the secret to enchanting ruby necklaces.')
+594 0495 return       0
+595 0713 branch       545
+596 0511 push         (2, "Partially complete: 'Legacy of Seergaze'")
+597 0495 return       0
+598 0713 branch       542
+599 0511 push         (2, 'Unlock ancient teletabs at the deathmatch reward shop.')
+600 0495 return       0
+601 0713 branch       539
+602 0511 push         (2, 'Purchase the Seasinger Gloves Scroll from Boni on Waiko.')
+603 0495 return       0
+604 0713 branch       536
+605 0511 push         (2, 'Purchase the Tetsu Gloves Scroll from Boni on Waiko.')
+606 0495 return       0
+607 0713 branch       533
+608 0511 push         (2, 'Purchase the Death Lotus Gloves Scroll from Boni on Waiko.')
+609 0495 return       0
+610 0713 branch       530
+611 0511 push         (2, 'Purchase the Seasinger Boots Scroll from Boni on Waiko.')
+612 0495 return       0
+613 0713 branch       527
+614 0511 push         (2, 'Purchase the Tetsu Boots Scroll from Boni on Waiko.')
+615 0495 return       0
+616 0713 branch       524
+617 0511 push         (2, 'Purchase the Death Lotus Boots Scroll from Boni on Waiko.')
+618 0495 return       0
+619 0713 branch       521
+620 0511 push         (2, 'Purchase the memory-crushing scrimshaw scroll from Boni on Waiko.')
+621 0495 return       0
+622 0713 branch       518
+623 0511 push         (2, 'Purchase the energy-gathering scrimshaw scroll from Boni on Waiko.')
+624 0495 return       0
+625 0713 branch       515
+626 0511 push         (2, "Purchase the 'Book of Death' unlock from the Soul Reaper rewards store.")
+627 0495 return       0
+628 0713 branch       512
+629 0511 push         (2, 'Reached rank 4 reputation in the Worker District of Menaphos.')
+630 0495 return       0
+631 0713 branch       509
+632 0511 push         (2, 'Reached rank 4 reputation in the Imperial District of Menaphos.')
+633 0495 return       0
+634 0713 branch       506
+635 0511 push         (2, 'Reached rank 4 reputation in the Merchant District of Menaphos.')
+636 0495 return       0
+637 0713 branch       503
+638 0511 push         (2, 'Reached rank 4 reputation in the Port District of Menaphos.')
+639 0495 return       0
+640 0713 branch       500
+641 0511 push         (2, 'Reached rank 4 reputation in a district of Menaphos.')
+642 0495 return       0
+643 0713 branch       497
+644 0511 push         (2, "Partially complete: 'The Great Brain Robbery'")
+645 0495 return       0
+646 0713 branch       494
+647 0511 push         (2, "Partially complete: 'Cold War'")
+648 0495 return       0
+649 0713 branch       491
+650 0511 push         (2, "Partially complete: 'Some like it cold'")
+651 0495 return       0
+652 0713 branch       488
+653 0030 getvarbit    9464576
+654 0511 push         (0, 0)
+655 0647 branch_eq    1
+656 0713 branch       2
+657 0511 push         (2, 'Unlock the spell from Armoursmith on Mazcab.')
+658 0495 return       0
+659 0713 branch       481
+660 0511 push         (2, 'Unlock the scroll at the Elite Dungeons : Aminishi reward shop.')
+661 0495 return       0
+662 0713 branch       478
+663 0511 push         (2, 'Unlock the scroll at the Elite Dungeons : Aminishi reward shop.')
+664 0495 return       0
+665 0713 branch       475
+666 0511 push         (2, 'Outfit pieces available.')
+667 0495 return       0
+668 0713 branch       472
+669 0511 push         (2, 'You may only work on one masterwork piece at a time.')
+670 0495 return       0
+671 0713 branch       469
+672 01ca getvar       2133504
+673 0511 push         (0, -1)
+674 0647 branch_eq    1
+675 0713 branch       3
+676 0511 push         (2, 'You must use a burial anvil or forge')
+677 0495 return       0
+678 0713 branch       11
+679 01ca getvar       2133504
+680 0511 push         (0, 7803)
+681 074a              0
+682 0511 push         (0, 1)
+683 0412 branch_ne    1
+684 0713 branch       3
+685 0511 push         (2, 'You must use a burial anvil or forge')
+686 0495 return       0
+687 0713 branch       2
+688 0511 push         (2, 'You are using a burial anvil or forge')
+689 0495 return       0
+690 0713 branch       450
+691 01ca getvar       2133504
+692 0511 push         (0, -1)
+693 0647 branch_eq    1
+694 0713 branch       3
+695 0511 push         (2, 'You must use a barbarian anvil or forge')
+696 0495 return       0
+697 0713 branch       11
+698 01ca getvar       2133504
+699 0511 push         (0, 7803)
+700 074a              0
+701 0511 push         (0, 2)
+702 0412 branch_ne    1
+703 0713 branch       3
+704 0511 push         (2, 'You must use a barbarian anvil or forge')
+705 0495 return       0
+706 0713 branch       2
+707 0511 push         (2, 'You are using a barbarian anvil or forge')
+708 0495 return       0
+709 0713 branch       431
+710 01ca getvar       2133504
+711 0511 push         (0, -1)
+712 0647 branch_eq    1
+713 0713 branch       3
+714 0511 push         (2, 'You must use a dragonkin anvil')
+715 0495 return       0
+716 0713 branch       11
+717 01ca getvar       2133504
+718 0511 push         (0, 7803)
+719 074a              0
+720 0511 push         (0, 4)
+721 0412 branch_ne    1
+722 0713 branch       3
+723 0511 push         (2, 'You must use a dragonkin anvil')
+724 0495 return       0
+725 0713 branch       2
+726 0511 push         (2, 'You are using a dragonkin anvil')
+727 0495 return       0
+728 0713 branch       412
+729 01ca getvar       2133504
+730 0511 push         (0, -1)
+731 0647 branch_eq    1
+732 0713 branch       3
+733 0511 push         (2, 'You must use an Imcando anvil')
+734 0495 return       0
+735 0713 branch       11
+736 01ca getvar       2133504
+737 0511 push         (0, 7803)
+738 074a              0
+739 0511 push         (0, 5)
+740 0412 branch_ne    1
+741 0713 branch       3
+742 0511 push         (2, 'You must use an Imcando anvil')
+743 0495 return       0
+744 0713 branch       2
+745 0511 push         (2, 'You are using an Imcando anvil')
+746 0495 return       0
+747 0713 branch       393
+748 0511 push         (0, 2871)
+749 0499              0
+750 0511 push         (0, -2)
+751 0647 branch_eq    1
+752 0713 branch       6
+753 0511 push         (2, "You've completed the achievement: ")
+754 0511 push         (0, 2871)
+755 0348              0
+756 0267              2
+757 0495 return       0
+758 0713 branch       5
+759 0511 push         (2, 'You must complete the achievement: ')
+760 0511 push         (0, 2871)
+761 0348              0
+762 0267              2
+763 0495 return       0
+764 0713 branch       376
+765 0511 push         (0, 3519)
+766 0499              0
+767 0511 push         (0, -2)
+768 0647 branch_eq    1
+769 0713 branch       6
+770 0511 push         (2, "You've completed the achievement: ")
+771 0511 push         (0, 3519)
+772 0348              0
+773 0267              2
+774 0495 return       0
+775 0713 branch       5
+776 0511 push         (2, 'You must complete the achievement: ')
+777 0511 push         (0, 3519)
+778 0348              0
+779 0267              2
+780 0495 return       0
+781 0713 branch       359
+782 0511 push         (0, 3613)
+783 0499              0
+784 0511 push         (0, -2)
+785 0647 branch_eq    1
+786 0713 branch       6
+787 0511 push         (2, "You've completed the achievement: ")
+788 0511 push         (0, 3613)
+789 0348              0
+790 0267              2
+791 0495 return       0
+792 0713 branch       5
+793 0511 push         (2, 'You must complete the achievement: ')
+794 0511 push         (0, 3613)
+795 0348              0
+796 0267              2
+797 0495 return       0
+798 0713 branch       342
+799 0511 push         (0, 4031)
+800 0499              0
+801 0511 push         (0, -2)
+802 0647 branch_eq    1
+803 0713 branch       6
+804 0511 push         (2, "You've completed the achievement: ")
+805 0511 push         (0, 4031)
+806 0348              0
+807 0267              2
+808 0495 return       0
+809 0713 branch       5
+810 0511 push         (2, 'You must complete the achievement: ')
+811 0511 push         (0, 4031)
+812 0348              0
+813 0267              2
+814 0495 return       0
+815 0713 branch       325
+816 0511 push         (0, 4040)
+817 0499              0
+818 0511 push         (0, -2)
+819 0647 branch_eq    1
+820 0713 branch       6
+821 0511 push         (2, "You've completed the achievement: ")
+822 0511 push         (0, 4040)
+823 0348              0
+824 0267              2
+825 0495 return       0
+826 0713 branch       5
+827 0511 push         (2, 'You must complete the achievement: ')
+828 0511 push         (0, 4040)
+829 0348              0
+830 0267              2
+831 0495 return       0
+832 0713 branch       308
+833 0511 push         (0, 4937)
+834 0499              0
+835 0511 push         (0, -2)
+836 0647 branch_eq    1
+837 0713 branch       6
+838 0511 push         (2, "You've completed the achievement: ")
+839 0511 push         (0, 4937)
+840 0348              0
+841 0267              2
+842 0495 return       0
+843 0713 branch       5
+844 0511 push         (2, 'You must complete the achievement: ')
+845 0511 push         (0, 4937)
+846 0348              0
+847 0267              2
+848 0495 return       0
+849 0713 branch       291
+850 01ca getvar       2133504
+851 0511 push         (0, -1)
+852 0647 branch_eq    1
+853 0713 branch       3
+854 0511 push         (2, 'You must be use a normal anvil or forge')
+855 0495 return       0
+856 0713 branch       11
+857 01ca getvar       2133504
+858 0511 push         (0, 7803)
+859 074a              0
+860 0511 push         (0, 0)
+861 0412 branch_ne    1
+862 0713 branch       3
+863 0511 push         (2, 'You are using a normal anvil or forge')
+864 0495 return       0
+865 0713 branch       2
+866 0511 push         (2, 'You must use a normal anvil or forge')
+867 0495 return       0
+868 0713 branch       272
+869 0511 push         (2, 'You must be using an anvil')
+870 0495 return       0
+871 0713 branch       269
+872 0511 push         (2, 'You must be using a Forge')
+873 0495 return       0
+874 0713 branch       266
+875 0511 push         (2, 'You must be using the sacred forge of Camdozaal')
+876 0495 return       0
+877 0713 branch       263
+878 0511 push         (2, "Partially complete: 'Chef's Assistant.'")
+879 0495 return       0
+880 0713 branch       260
+881 0511 push         (2, 'You have unlocked the recipe.')
+882 0495 return       0
+883 0713 branch       257
+884 0511 push         (2, "You don't already own the ability upgrade unlock.")
+885 0495 return       0
+886 0713 branch       254
+887 0511 push         (0, 9)
+888 0511 push         (0, 1)
+889 0895 gosub        13040
+890 0511 push         (0, 1)
+891 0647 branch_eq    1
+892 0713 branch       3
+893 0511 push         (2, 'You have the 120 Herblore skillcape perk available')
+894 0495 return       0
+895 0713 branch       2
+896 0511 push         (2, "You don't have the 120 herblore skillcape perk available")
+897 0495 return       0
+898 0713 branch       242
+899 0511 push         (2, "You don't already own all workshop blueprints.")
+900 0495 return       0
+901 0713 branch       239
+902 0511 push         (2, "You don't already own the blueprint.")
+903 0495 return       0
+904 0713 branch       236
+905 0511 push         (2, "You don't already own the blueprint.")
+906 0495 return       0
+907 0713 branch       233
+908 0511 push         (2, "You don't already own the blueprint.")
+909 0495 return       0
+910 0713 branch       230
+911 0511 push         (2, 'You have learned how to craft Ancient Summoning pouches.')
+912 0495 return       0
+913 0713 branch       227
+914 0511 push         (2, "You don't already own an auto-screener v1.080.")
+915 0495 return       0
+916 0713 branch       224
+917 0511 push         (2, 'Discovered the experimental blueprints')
+918 0495 return       0
+919 0713 branch       221
+920 0511 push         (2, "Discovered the experimental blueprints and don't already own a golem framework")
+921 0495 return       0
+922 0713 branch       218
+923 0511 push         (2, 'Discovered the experimental blueprints')
+924 0495 return       0
+925 0713 branch       215
+926 0511 push         (2, 'Unlock this spell by helping out on the Livid Farm')
+927 0495 return       0
+928 0713 branch       212
+929 0511 push         (2, 'Learned the potion recipe from Orthen Dig Site')
+930 0495 return       0
+931 0713 branch       209
+932 0511 push         (2, 'Achieved 120 in all skills, including virtual skills.')
+933 0495 return       0
+934 0713 branch       206
+935 0030 getvarbit    13446912
+936 0511 push         (0, 10)
+937 0647 branch_eq    1
+938 0713 branch       3
+939 0511 push         (2, 'You must have completed the Fort Forinthry tutorial.')
+940 0495 return       0
+941 0713 branch       2
+942 0511 push         (2, 'You must have started the Fort Forinthry tutorial.')
+943 0495 return       0
+944 0713 branch       196
+945 0511 push         (2, 'You must have completed the Fort Forinthry tutorial.')
+946 0495 return       0
+947 0713 branch       193
+948 0511 push         (2, 'You must have built the tier 1 Workshop.')
+949 0495 return       0
+950 0713 branch       190
+951 0511 push         (2, 'You must have built the tier 2 Workshop.')
+952 0495 return       0
+953 0713 branch       187
+954 0511 push         (2, 'You must have built the tier 1 Chapel.')
+955 0495 return       0
+956 0713 branch       184
+957 0511 push         (2, 'You must have built the tier 2 Chapel.')
+958 0495 return       0
+959 0713 branch       181
+960 0511 push         (2, 'You must have built the tier 1 Command centre.')
+961 0495 return       0
+962 0713 branch       178
+963 0511 push         (2, 'You must have built the tier 2 Command centre.')
+964 0495 return       0
+965 0713 branch       175
+966 0511 push         (2, 'You must have built the tier 1 Town hall.')
+967 0495 return       0
+968 0713 branch       172
+969 0511 push         (2, 'You must have built the tier 2 Town hall.')
+970 0495 return       0
+971 0713 branch       169
+972 0511 push         (2, "You must have partially completed the 'Murder on the Border' quest.")
+973 0495 return       0
+974 0713 branch       166
+975 0511 push         (2, "You must have built the tier 1 Kitchen and completed the 'Murder on the Border' quest.")
+976 0495 return       0
+977 0713 branch       163
+978 0511 push         (2, "You must have built the tier 2 Kitchen and completed the 'Murder on the Border' quest.")
+979 0495 return       0
+980 0713 branch       160
+981 0511 push         (2, "You must have partially completed the 'Unwelcome Guests' quest.")
+982 0495 return       0
+983 0713 branch       157
+984 0511 push         (2, "You must have built the tier 1 Guardhouse and completed the 'Unwelcome Guests' quest.")
+985 0495 return       0
+986 0713 branch       154
+987 0511 push         (2, "You must have built the tier 2 Guardhouse and completed the 'Unwelcome Guests' quest.")
+988 0495 return       0
+989 0713 branch       151
+990 0511 push         (2, "You must have completed the 'Unwelcome Guests' quest and spoken to the new visitor within the fort.")
+991 0495 return       0
+992 0713 branch       148
+993 0511 push         (2, 'You must have built the tier 1 Grove cabin and side gate.')
+994 0495 return       0
+995 0713 branch       145
+996 0511 push         (2, 'You must have built the tier 2 Grove cabin.')
+997 0495 return       0
+998 0713 branch       142
+999 0511 push         (2, 'You must have built the tier 1 Grove cabin.')
+1000 0495 return       0
+1001 0713 branch       139
+1002 0511 push         (2, "You must have completed the 'Unwelcome Guests' quest and spoken to the new visitor within the fort.")
+1003 0495 return       0
+1004 0713 branch       136
+1005 0511 push         (2, "You must have partially completed the 'Dead and Buried' quest.")
+1006 0495 return       0
+1007 0713 branch       133
+1008 0511 push         (2, "You must have built the tier 1 Ranger's Workroom and completed the 'Dead and Buried' quest.")
+1009 0495 return       0
+1010 0713 branch       130
+1011 0511 push         (2, "You must have built the tier 2 Ranger's Workroom and completed the 'Dead and Buried' quest.")
+1012 0495 return       0
+1013 0713 branch       127
+1014 0511 push         (2, "You must have completed the 'Ancient Awakening' quest.")
+1015 0495 return       0
+1016 0713 branch       124
+1017 0511 push         (2, "You must have built the tier 1 Botanist's Workbench and completed the 'Ancient Awakening' quest.")
+1018 0495 return       0
+1019 0713 branch       121
+1020 0511 push         (2, "You must have built the tier 2 Botanist's Workbench and completed the 'Ancient Awakening' quest.")
+1021 0495 return       0
+1022 0713 branch       118
+1023 0511 push         (2, 'You must have built at least one tier 3 Fort Forinthry building.')
+1024 0495 return       0
+1025 0713 branch       115
+1026 0511 push         (2, 'You must have learnt how to create necromancy equipment from Kili.')
+1027 0495 return       0
+1028 0713 branch       112
+1029 0511 push         (2, 'You must have learnt how to upgrade to tier 30 equipment from Kili.')
+1030 0495 return       0
+1031 0713 branch       109
+1032 0511 push         (2, 'You must have learnt how to upgrade to tier 40 equipment from Kili.')
+1033 0495 return       0
+1034 0713 branch       106
+1035 0511 push         (2, 'You must have learnt how to upgrade to tier 50 equipment from Kili.')
+1036 0495 return       0
+1037 0713 branch       103
+1038 0511 push         (2, 'You must have learnt how to upgrade to tier 60 equipment from Kili.')
+1039 0495 return       0
+1040 0713 branch       100
+1041 0511 push         (2, 'You must have learnt how to upgrade to any set of tier 70 equipment from Kili.')
+1042 0495 return       0
+1043 0713 branch       97
+1044 0511 push         (2, 'You must have learnt how to upgrade to any set of tier 80 equipment from Kili.')
+1045 0495 return       0
+1046 0713 branch       94
+1047 0511 push         (2, 'You must have learnt how to upgrade to any set of tier 90 equipment from Kili.')
+1048 0495 return       0
+1049 0713 branch       91
+1050 0511 push         (2, 'You must have learnt how to upgrade to tier 70 equipment from Kili.')
+1051 0495 return       0
+1052 0713 branch       88
+1053 0511 push         (2, 'You must have learnt how to upgrade to tier 70 (power) equipment from Kili.')
+1054 0495 return       0
+1055 0713 branch       85
+1056 0511 push         (2, 'You must have learnt how to upgrade to tier 80 equipment from Kili.')
+1057 0495 return       0
+1058 0713 branch       82
+1059 0511 push         (2, 'You must have learnt how to upgrade to tier 80 (power) equipment from Kili.')
+1060 0495 return       0
+1061 0713 branch       79
+1062 0511 push         (2, 'You must have learnt how to upgrade to tier 90 equipment from Kili.')
+1063 0495 return       0
+1064 0713 branch       76
+1065 0511 push         (2, 'You must have learnt how to upgrade to tier 90 (power) equipment from Kili.')
+1066 0495 return       0
+1067 0713 branch       73
+1068 0511 push         (2, 'You must have learnt how to make moonstone jewellery from the Former Master Crafter in the City of Um')
+1069 0495 return       0
+1070 0713 branch       70
+1071 0511 push         (2, "You must have learnt how to correctly restore Balarak's sash brush by showing the damaged artefact to Sharrigan in the Anachronia base camp.")
+1072 0495 return       0
+1073 0713 branch       67
+1074 0030 getvarbit    15512832
+1075 0511 push         (0, 60)
+1076 03f2              1
+1077 0713 branch       2
+1078 0511 push         (2, "You must have learnt how to forge havensilver in the 'Hearts of Sanguine' quest.")
+1079 0495 return       0
+1080 01ca getvar       2133504
+1081 0511 push         (0, -1)
+1082 0647 branch_eq    1
+1083 0713 branch       3
+1084 0511 push         (2, 'You must use a normal anvil or forge')
+1085 0495 return       0
+1086 0713 branch       11
+1087 01ca getvar       2133504
+1088 0511 push         (0, 7803)
+1089 074a              0
+1090 0511 push         (0, 0)
+1091 0412 branch_ne    1
+1092 0713 branch       3
+1093 0511 push         (2, 'You are using a normal anvil or forge')
+1094 0495 return       0
+1095 0713 branch       2
+1096 0511 push         (2, 'You must use a normal anvil or forge')
+1097 0495 return       0
+1098 0713 branch       42
+1099 0511 push         (2, 'You must have learnt how to make havensilver more durable from Liat.')
+1100 0495 return       0
+1101 0713 branch       39
+1102 0030 getvarbit    15512832
+1103 0511 push         (0, 60)
+1104 03f2              1
+1105 0713 branch       2
+1106 0511 push         (2, "You must have learnt how to forge havensilver in the 'Hearts of Sanguine' quest.")
+1107 0495 return       0
+1108 0713 branch       32
+1109 0511 push         (2, 'Reagent glyph present at the Daemonheim ritual site.')
+1110 0495 return       0
+1111 0713 branch       29
+1112 0511 push         (2, 'Change glyph present at the Daemonheim ritual site.')
+1113 0495 return       0
+1114 0713 branch       26
+1115 0511 push         (2, 'Light source present at the Daemonheim ritual site.')
+1116 0495 return       0
+1117 0713 branch       23
+1118 0511 push         (2, "You must have completed the mystery: 'The Final Revolution'.")
+1119 0495 return       0
+1120 0713 branch       20
+1121 0030 getvarbit    15896576
+1122 0511 push         (0, 0)
+1123 0647 branch_eq    1
+1124 0713 branch       2
+1125 0511 push         (2, "You must have learnt how to mix super antisanguine potions in the 'Heralds of Crimson' quest.")
+1126 0495 return       0
+1127 0713 branch       13
+1128 0030 getvarbit    15896320
+1129 0511 push         (0, 3)
+1130 03f2              1
+1131 0713 branch       2
+1132 0511 push         (2, "You must have learnt how to forge havensilver halberds in the 'Heralds of Crimson' quest.")
+1133 0495 return       0
+1134 0713 branch       6
+1135 0030 getvarbit    15905280
+1136 0511 push         (0, 0)
+1137 0647 branch_eq    1
+1138 0713 branch       2
+1139 0511 push         (2, "You must have learnt how to make Bog 'n' Hog stew from Waterface in Linbog.")
+1140 0495 return       0
+1141 0511 push         (2, '')
+1142 0495 return       0

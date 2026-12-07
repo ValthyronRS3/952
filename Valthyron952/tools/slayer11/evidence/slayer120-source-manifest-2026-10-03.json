@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-03",
+  "source": "https://runescape.wiki",
+  "wiki_bucket_source": "https://runescape.wiki/api.php?action=bucket&format=json",
+  "wiki_bucket": "infobox_monster",
+  "wiki_variants": 6366,
+  "slayer_monsters_page_revision": 37144837,
+  "master_module_revisions": {
+    "Turael": 37167479,
+    "Mazchna": 37167478,
+    "Vannaka": 37167475,
+    "Chaeldar": 37167480,
+    "Sumona": 37167474,
+    "Duradel": 37167473,
+    "Kuradal": 37190235,
+    "Morvran": 37190238,
+    "Laniakea": 37191562,
+    "Mandrith": 37167470,
+    "Jacquelyn": 37167477,
+    "The Raptor": 37167471
+  },
+  "coverage": {
+    "wiki_gated_variants_with_named_cache_id": 336,
+    "distinct_gated_ids": 327,
+    "missing_or_mismatched_levels": 0,
+    "max_documented_slayer_level": 117,
+    "runtime_monster_rows": 3214,
+    "runtime_level_only_rows": 27,
+    "runtime_categories": 183,
+    "runtime_positive_weight_assignments": 505,
+    "runtime_extra_task_credit_pairs": 1404
+  },
+  "limitations": [
+    "Wiki omits Slayer XP for Sanguine Sigma, Omega, Alpha, creeper and bears; retained zero rather than inferring XP.",
+    "Wiki master modules give new Sanguine werewolves and Ravenous strigoi task entries weight zero; excluded from random assignment.",
+    "Requirement catalog coverage does not establish placement or complete special encounter mechanics."
+  ],
+  "sha256": {
+    "wiki-infobox-monster-bucket-2026-10-03.json": "f38f85c13b38498740e7879419492f711c087b4150610ff9a6e43c5f02055f4c",
+    "Slayer_monsters-2026-10-03.wikitext": "12fe1dabae8b6e668e14217733ec5d95e028e4a55faf82b4ea51210c4a69f207",
+    "cache2721-enum1563-2026-10-03.txt": "3f3ec0ca586c0e2bf04682b8f829041a6ece386507b95b346c1b248a180dbf54",
+    "cache2721-missing-wiki-monsters-2026-10-03.txt": "c9dc9d59d474a75230fbef392bdb9e4bc3955498956d9e41640863dce96c23b7",
+    "cache2721-level-only-monsters-2026-10-03.txt": "4edb7b7c48ab95d5b667efe42810e9701e3ba07341bb016aee6411160186cd83",
+    "wiki-gated-level-coverage-2026-10-03.tsv": "0719e25cba2a0ad7a4a80d32405312ccf024ce708186bafbc63d3be1bba6aabd"
+  }
+}

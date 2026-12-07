@@ -1,0 +1,349 @@
+{
+  "clientSha256": "fc7492548627a4068e88a7a45ba4f0be93004adf246bb4b174b24ae588768b36",
+  "inputDescriptor": {
+    "opcode": 14,
+    "size": -2,
+    "descriptorVA": "0x140e943c0",
+    "descriptorRVA": "0xe943c0",
+    "callSiteVA": "0x14000a830",
+    "transfer": "jmp"
+  },
+  "ackDescriptor": {
+    "opcode": 136,
+    "size": 0,
+    "descriptorVA": "0x140e97970",
+    "descriptorRVA": "0xe97970",
+    "callSiteVA": "0x14000dce3",
+    "transfer": "call"
+  },
+  "ackBinding": {
+    "opcode": 136,
+    "vtable": "0x140b5ef88",
+    "dispatchMethod": "0x140141630",
+    "parserTarget": "0x140141630",
+    "binding": {
+      "instructionVA": "0x140111424",
+      "instructionRVA": "0x111424",
+      "mnemonic": "lea",
+      "operands": "rdx, [rip + 0xd86555]",
+      "fieldOffset": "0x10",
+      "functionVA": "0x140110f60"
+    },
+    "fingerprint": [
+      "push rbx",
+      "sub rsp, 0x20",
+      "mov rax, qword ptr [rcx + 8]",
+      "mov rbx, qword ptr [rax + 0x19920]",
+      "lea rcx, [rbx + 0x76c8]",
+      "mov rax, qword ptr [rcx]",
+      "mov rdx, qword ptr [rcx + 8]",
+      "cmp rax, rdx",
+      "je local:92",
+      "sub rdx, rax",
+      "movabs rax, 0x6666666666666667",
+      "imul rdx",
+      "sar rdx, 4",
+      "mov rax, rdx",
+      "shr rax, 0x3f",
+      "add rdx, rax",
+      "mov eax, dword ptr [rbx + 0x76e0]",
+      "cmp rax, rdx",
+      "jb local:92",
+      "call TARGET",
+      "mov dword ptr [rbx + 0x76e0], 0",
+      "lea rax, [rip DISP]",
+      "add rsp, 0x20",
+      "pop rbx",
+      "ret "
+    ]
+  },
+  "spans": {
+    "client14Entry": {
+      "address": "0x140154780",
+      "length": 60,
+      "bytes": "4c8bdc49895310554157498d6ba14881ecd8000000488b052cead3004c8bc24c8bf9488945cf483b81a00000000f82fa0600004d896bc848ba676666",
+      "instructions": [
+        "140154780  mov      r11, rsp",
+        "140154783  mov      qword ptr [r11 + 0x10], rdx",
+        "140154787  push     rbp",
+        "140154788  push     r15",
+        "14015478a  lea      rbp, [r11 - 0x5f]",
+        "14015478e  sub      rsp, 0xd8",
+        "140154795  mov      rax, qword ptr [rip + 0xd3ea2c]",
+        "14015479c  mov      r8, rdx",
+        "14015479f  mov      r15, rcx",
+        "1401547a2  mov      qword ptr [rbp - 0x31], rax",
+        "1401547a6  cmp      rax, qword ptr [rcx + 0xa0]",
+        "1401547ad  jb       0x140154ead",
+        "1401547b3  mov      qword ptr [r11 - 0x38], r13"
+      ]
+    },
+    "client14Descriptor": {
+      "address": "0x140154b50",
+      "length": 53,
+      "bytes": "498b45404c8d4d7f4889457f4c8d0561f8d300488d0556f8d300488d55a7488945a7488d4d97e895abf5ff488b5d9f33d2488b4320",
+      "instructions": [
+        "140154b50  mov      rax, qword ptr [r13 + 0x40]",
+        "140154b54  lea      r9, [rbp + 0x7f]",
+        "140154b58  mov      qword ptr [rbp + 0x7f], rax",
+        "140154b5c  lea      r8, [rip + 0xd3f861]",
+        "140154b63  lea      rax, [rip + 0xd3f856]",
+        "140154b6a  lea      rdx, [rbp - 0x59]",
+        "140154b6e  mov      qword ptr [rbp - 0x59], rax",
+        "140154b72  lea      rcx, [rbp - 0x69]",
+        "140154b76  call     0x1400af710",
+        "140154b7b  mov      rbx, qword ptr [rbp - 0x61]",
+        "140154b7f  xor      edx, edx",
+        "140154b81  mov      rax, qword ptr [rbx + 0x20]"
+      ]
+    },
+    "client14Header": {
+      "address": "0x140154b7b",
+      "length": 49,
+      "bytes": "488b5d9f33d2488b4320488b4b18668914014c8b5b204983c3024c895dc7498d430148894320488b456f4d8b0e498b4e08",
+      "instructions": [
+        "140154b7b  mov      rbx, qword ptr [rbp - 0x61]",
+        "140154b7f  xor      edx, edx",
+        "140154b81  mov      rax, qword ptr [rbx + 0x20]",
+        "140154b85  mov      rcx, qword ptr [rbx + 0x18]",
+        "140154b89  mov      word ptr [rcx + rax], dx",
+        "140154b8d  mov      r11, qword ptr [rbx + 0x20]",
+        "140154b91  add      r11, 2",
+        "140154b95  mov      qword ptr [rbp - 0x39], r11",
+        "140154b99  lea      rax, [r11 + 1]",
+        "140154b9d  mov      qword ptr [rbx + 0x20], rax",
+        "140154ba1  mov      rax, qword ptr [rbp + 0x6f]",
+        "140154ba5  mov      r9, qword ptr [r14]",
+        "140154ba8  mov      rcx, qword ptr [r14 + 8]"
+      ]
+    },
+    "client14Record": {
+      "address": "0x140154c14",
+      "length": 115,
+      "bytes": "813d3e649b0000010203418bc2488d0c80410fb714c94d8d2cc975180fb7ca0fb7c266c1f908664123cc66c1e0080fb7d1660bd0488b431866418914004533c04883432002488b4e38418b5500488b01ff5038498d55084c8d4308488b4808488b4140488b4808488b01ff502041ff87c00000",
+      "instructions": [
+        "140154c14  cmp      dword ptr [rip + 0x9b643e], 0x3020100",
+        "140154c1e  mov      eax, r10d",
+        "140154c21  lea      rcx, [rax + rax*4]",
+        "140154c25  movzx    edx, word ptr [r9 + rcx*8]",
+        "140154c2a  lea      r13, [r9 + rcx*8]",
+        "140154c2e  jne      0x140154c48",
+        "140154c30  movzx    ecx, dx",
+        "140154c33  movzx    eax, dx",
+        "140154c36  sar      cx, 8",
+        "140154c3a  and      cx, r12w",
+        "140154c3e  shl      ax, 8",
+        "140154c42  movzx    edx, cx",
+        "140154c45  or       dx, ax",
+        "140154c48  mov      rax, qword ptr [rbx + 0x18]",
+        "140154c4c  mov      word ptr [r8 + rax], dx",
+        "140154c51  xor      r8d, r8d",
+        "140154c54  add      qword ptr [rbx + 0x20], 2",
+        "140154c59  mov      rcx, qword ptr [rsi + 0x38]",
+        "140154c5d  mov      edx, dword ptr [r13]",
+        "140154c61  mov      rax, qword ptr [rcx]",
+        "140154c64  call     qword ptr [rax + 0x38]",
+        "140154c67  lea      rdx, [r13 + 8]",
+        "140154c6b  lea      r8, [rbx + 8]",
+        "140154c6f  mov      rcx, qword ptr [rax + 8]",
+        "140154c73  mov      rax, qword ptr [rcx + 0x40]",
+        "140154c77  mov      rcx, qword ptr [rax + 8]",
+        "140154c7b  mov      rax, qword ptr [rcx]",
+        "140154c7e  call     qword ptr [rax + 0x20]"
+      ]
+    },
+    "client14Final": {
+      "address": "0x140154cd5",
+      "length": 103,
+      "bytes": "0fb753204c8b432066412bd30fb7c24c2bc0813d6b639b0000010203750466c1c208488b4b1848b867666666666666666641895408fe498b4e08492b0e4c8b4318488b5d9748f7e948c1fa04488bc248c1e83f4803d0418b87c0000000483bc20f93c043880418",
+      "instructions": [
+        "140154cd5  movzx    edx, word ptr [rbx + 0x20]",
+        "140154cd9  mov      r8, qword ptr [rbx + 0x20]",
+        "140154cdd  sub      dx, r11w",
+        "140154ce1  movzx    eax, dx",
+        "140154ce4  sub      r8, rax",
+        "140154ce7  cmp      dword ptr [rip + 0x9b636b], 0x3020100",
+        "140154cf1  jne      0x140154cf7",
+        "140154cf3  rol      dx, 8",
+        "140154cf7  mov      rcx, qword ptr [rbx + 0x18]",
+        "140154cfb  movabs   rax, 0x6666666666666667",
+        "140154d05  mov      word ptr [r8 + rcx - 2], dx",
+        "140154d0b  mov      rcx, qword ptr [r14 + 8]",
+        "140154d0f  sub      rcx, qword ptr [r14]",
+        "140154d12  mov      r8, qword ptr [rbx + 0x18]",
+        "140154d16  mov      rbx, qword ptr [rbp - 0x69]",
+        "140154d1a  imul     rcx",
+        "140154d1d  sar      rdx, 4",
+        "140154d21  mov      rax, rdx",
+        "140154d24  shr      rax, 0x3f",
+        "140154d28  add      rdx, rax",
+        "140154d2b  mov      eax, dword ptr [r15 + 0xc0]",
+        "140154d32  cmp      rax, rdx",
+        "140154d35  setae    al",
+        "140154d38  mov      byte ptr [r8 + r11], al"
+      ]
+    },
+    "client14Domain": {
+      "address": "0x140154bb3",
+      "length": 25,
+      "bytes": "492bc9488b80688d0100488b8008020000488945af48b86766",
+      "instructions": [
+        "140154bb3  sub      rcx, r9",
+        "140154bb6  mov      rax, qword ptr [rax + 0x18d68]",
+        "140154bbd  mov      rax, qword ptr [rax + 0x208]",
+        "140154bc4  mov      qword ptr [rbp - 0x51], rax"
+      ]
+    },
+    "nativeVarcDomain": {
+      "address": "0x1402ab6b0",
+      "length": 18,
+      "bytes": "483b15211f9e007509488b8108020000ebcb",
+      "instructions": [
+        "1402ab6b0  cmp      rdx, qword ptr [rip + 0x9e1f21]",
+        "1402ab6b7  jne      0x1402ab6c2",
+        "1402ab6b9  mov      rax, qword ptr [rcx + 0x208]",
+        "1402ab6c0  jmp      0x1402ab68d"
+      ]
+    },
+    "nativeVarcInput": {
+      "address": "0x140141e05",
+      "length": 39,
+      "bytes": "488b15ccb7b400c1e60803f0488b4108488b88688d0100418d4180440fb6c04503c2e844981600",
+      "instructions": [
+        "140141e05  mov      rdx, qword ptr [rip + 0xb4b7cc]",
+        "140141e0c  shl      esi, 8",
+        "140141e0f  add      esi, eax",
+        "140141e11  mov      rax, qword ptr [rcx + 8]",
+        "140141e15  mov      rcx, qword ptr [rax + 0x18d68]",
+        "140141e1c  lea      eax, [r9 - 0x80]",
+        "140141e20  movzx    r8d, al",
+        "140141e24  add      r8d, r10d",
+        "140141e27  call     0x1402ab670"
+      ]
+    },
+    "flushCall": {
+      "address": "0x1401489b4",
+      "length": 41,
+      "bytes": "488b4f08488b89c8980100e87c3df8ff488b570883baa09f01001e750c488d8f20760000e8a3bd0000",
+      "instructions": [
+        "1401489b4  mov      rcx, qword ptr [rdi + 8]",
+        "1401489b8  mov      rcx, qword ptr [rcx + 0x198c8]",
+        "1401489bf  call     0x1400cc740",
+        "1401489c4  mov      rdx, qword ptr [rdi + 8]",
+        "1401489c8  cmp      dword ptr [rdx + 0x19fa0], 0x1e",
+        "1401489cf  jne      0x1401489dd",
+        "1401489d1  lea      rcx, [rdi + 0x7620]",
+        "1401489d8  call     0x140154780"
+      ]
+    },
+    "ack136": {
+      "address": "0x140141630",
+      "length": 105,
+      "bytes": "40534883ec20488b4108488b9820990100488d8bc8760000488b01488b5108483bc27438482bd048b8676666666666666648f7ea48c1fa04488bc248c1e83f4803d08b83e0760000483bc2720fe83efa0200c783e076000000000000488d053dfcb2004883c4205bc3",
+      "instructions": [
+        "140141630  push     rbx",
+        "140141632  sub      rsp, 0x20",
+        "140141636  mov      rax, qword ptr [rcx + 8]",
+        "14014163a  mov      rbx, qword ptr [rax + 0x19920]",
+        "140141641  lea      rcx, [rbx + 0x76c8]",
+        "140141648  mov      rax, qword ptr [rcx]",
+        "14014164b  mov      rdx, qword ptr [rcx + 8]",
+        "14014164f  cmp      rax, rdx",
+        "140141652  je       0x14014168c",
+        "140141654  sub      rdx, rax",
+        "140141657  movabs   rax, 0x6666666666666667",
+        "140141661  imul     rdx",
+        "140141664  sar      rdx, 4",
+        "140141668  mov      rax, rdx",
+        "14014166b  shr      rax, 0x3f",
+        "14014166f  add      rdx, rax",
+        "140141672  mov      eax, dword ptr [rbx + 0x76e0]",
+        "140141678  cmp      rax, rdx",
+        "14014167b  jb       0x14014168c",
+        "14014167d  call     0x1401710c0",
+        "140141682  mov      dword ptr [rbx + 0x76e0], 0",
+        "14014168c  lea      rax, [rip + 0xb2fc3d]",
+        "140141693  add      rsp, 0x20",
+        "140141697  pop      rbx",
+        "140141698  ret      "
+      ]
+    },
+    "integerCodec": {
+      "address": "0x1403f2eb0",
+      "length": 53,
+      "bytes": "4883ec28807a18007525813d98817100000102038b1275020fca498b4018498b481089140149834018044883c428c3e89c3cccffcc",
+      "instructions": [
+        "1403f2eb0  sub      rsp, 0x28",
+        "1403f2eb4  cmp      byte ptr [rdx + 0x18], 0",
+        "1403f2eb8  jne      0x1403f2edf",
+        "1403f2eba  cmp      dword ptr [rip + 0x718198], 0x3020100",
+        "1403f2ec4  mov      edx, dword ptr [rdx]",
+        "1403f2ec6  jne      0x1403f2eca",
+        "1403f2ec8  bswap    edx",
+        "1403f2eca  mov      rax, qword ptr [r8 + 0x18]",
+        "1403f2ece  mov      rcx, qword ptr [r8 + 0x10]",
+        "1403f2ed2  mov      dword ptr [rcx + rax], edx",
+        "1403f2ed5  add      qword ptr [r8 + 0x18], 4",
+        "1403f2eda  add      rsp, 0x28",
+        "1403f2ede  ret      ",
+        "1403f2edf  call     0x1400b6b80",
+        "1403f2ee4  int3     "
+      ]
+    },
+    "integerTypeSelector": {
+      "address": "0x1403f2d10",
+      "length": 54,
+      "bytes": "85c9742a83e901741d83e901741083f901740333c0c3488b050ba98900c3488b050ba98900c3488b050ba98900c3488b050ba98900c3",
+      "instructions": [
+        "1403f2d10  test     ecx, ecx",
+        "1403f2d12  je       0x1403f2d3e",
+        "1403f2d14  sub      ecx, 1",
+        "1403f2d17  je       0x1403f2d36",
+        "1403f2d19  sub      ecx, 1",
+        "1403f2d1c  je       0x1403f2d2e",
+        "1403f2d1e  cmp      ecx, 1",
+        "1403f2d21  je       0x1403f2d26",
+        "1403f2d23  xor      eax, eax",
+        "1403f2d25  ret      ",
+        "1403f2d26  mov      rax, qword ptr [rip + 0x89a90b]",
+        "1403f2d2d  ret      ",
+        "1403f2d2e  mov      rax, qword ptr [rip + 0x89a90b]",
+        "1403f2d35  ret      ",
+        "1403f2d36  mov      rax, qword ptr [rip + 0x89a90b]",
+        "1403f2d3d  ret      ",
+        "1403f2d3e  mov      rax, qword ptr [rip + 0x89a90b]",
+        "1403f2d45  ret      "
+      ]
+    },
+    "integerCodecRegistration": {
+      "address": "0x1402aab63",
+      "length": 40,
+      "bytes": "8d4d08e815464b004885c0740c488d0df9198d00488908eb03488bc5ba10000000488905c52a9e00",
+      "instructions": [
+        "1402aab63  lea      ecx, [rbp + 8]",
+        "1402aab66  call     0x14075f180",
+        "1402aab6b  test     rax, rax",
+        "1402aab6e  je       0x1402aab7c",
+        "1402aab70  lea      rcx, [rip + 0x8d19f9]",
+        "1402aab77  mov      qword ptr [rax], rcx",
+        "1402aab7a  jmp      0x1402aab7f",
+        "1402aab7c  mov      rax, rbp",
+        "1402aab7f  mov      edx, 0x10",
+        "1402aab84  mov      qword ptr [rip + 0x9e2ac5], rax"
+      ]
+    },
+    "nativeEditorClose": {
+      "address": "0x1401fafe0",
+      "length": 28,
+      "bytes": "4883ec28488b8900990100e88055faff488d057936a7004883c428c3",
+      "instructions": [
+        "1401fafe0  sub      rsp, 0x28",
+        "1401fafe4  mov      rcx, qword ptr [rcx + 0x19900]",
+        "1401fafeb  call     0x1401a0570",
+        "1401faff0  lea      rax, [rip + 0xa73679]",
+        "1401faff7  add      rsp, 0x28",
+        "1401faffb  ret      "
+      ]
+    }
+  }
+}

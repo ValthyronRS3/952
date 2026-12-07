@@ -1,0 +1,36 @@
+SWITCHES [{4: 1, 2: 12}]
+0 0511 push         (0, 97976340)
+1 0592 istore       5
+2 0511 push         (0, 97976339)
+3 0592 istore       6
+4 0511 push         (0, 97976333)
+5 0592 istore       7
+6 0511 push         (0, 97976338)
+7 0592 istore       8
+8 035e iload        0
+9 051a switch       0
+10 0713 branch       12
+11 035e iload        1
+12 035e iload        5
+13 035e iload        6
+14 035e iload        8
+15 035e iload        7
+16 035e iload        5
+17 0511 push         (0, 50)
+18 035e iload        2
+19 035e iload        3
+20 0895 gosub        18695
+21 0713 branch       9
+22 0713 branch       8
+23 0511 push         (2, 'Variant button selected for an unsupported category ')
+24 035e iload        0
+25 0511 push         (0, 10)
+26 02b5              0
+27 0511 push         (2, '.')
+28 0267              3
+29 0164              0
+30 0495 return       0
+31 035e iload        4
+32 035e iload        3
+33 0895 gosub        20076
+34 0495 return       0

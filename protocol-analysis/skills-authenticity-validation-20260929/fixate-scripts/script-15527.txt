@@ -1,0 +1,34 @@
+SCRIPT 15527 SWITCHES []
+0 035e iload        0
+1 0511 push         (0, 8664)
+2 0540              0
+3 0717 sstore       0
+4 025a sload        0
+5 025f              0
+6 0511 push         (0, 0)
+7 0647 branch_eq    1
+8 0713 branch       6
+9 0511 push         (0, 0)
+10 0511 push         (0, 36)
+11 0511 push         (0, 10636)
+12 035e iload        1
+13 067c              0
+14 0717 sstore       0
+15 035e iload        0
+16 025a sload        0
+17 0895 gosub        15691
+18 0717 sstore       0
+19 025a sload        0
+20 025f              0
+21 0511 push         (0, 0)
+22 0647 branch_eq    1
+23 0713 branch       2
+24 0511 push         (2, '')
+25 0495 return       0
+26 0511 push         (2, ' ')
+27 0511 push         (2, 'Restrictions:')
+28 025a sload        0
+29 0895 gosub        14145
+30 0495 return       0
+31 0511 push         (2, '')
+32 0495 return       0

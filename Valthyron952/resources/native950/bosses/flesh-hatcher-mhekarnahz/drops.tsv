@@ -1,0 +1,45 @@
+# Flesh-hatcher Mhekarnahz loot (wiki revid 37152422 "Drops"; Bucket dropsline queried 2026-09-27). The encounter allocator
+# (Native950BFleshHatcherMhekarnahzRewards) makes seven rolls, each trying group "pre" first and falling back to "main",
+# then rolls "tertiary" once and "charms" once ("a guaranteed drop from the charm table"). The pet token (Mhekarnahz's eye,
+# 1/800 threshold 200) is rolled by pets.properties. The wiki publishes no numeric weight for Common / Uncommon / Rare rows:
+# APPROXIMATED (APX-mhek-loot-weights): Common = 4/91 and Uncommon = 1/91 of a main roll (22 common + 3 uncommon rows = 91/91),
+# Seeker's charm ("Rare") = 1/256 of a pre-roll. Numeric wiki rarities (1/128, 1/500, 1/1,000,000) are exact.
+T	mhek-pre	Flesh-hatcher Mhekarnahz	37152422	2026-08-10	pre	1	1	0	0
+R	mhek-pre	PRE	pre	60101	1	1	-	1/128	Dragon harpoon	Pre-roll	1/128
+R	mhek-pre	PRE	pre	60088	1	1	-	1/128	Stalker's charm	Pre-roll	1/128
+R	mhek-pre	PRE	pre	41580	1	1	-	1/256	Seeker's charm	Pre-roll	Rare (APPROXIMATED 1/256)
+T	mhek-main	Flesh-hatcher Mhekarnahz	37152422	2026-08-10	main	1	1	0	0
+N	30823	mhek-main	1	Flesh-hatcher Mhekarnahz	Flesh-hatcher Mhekarnahz
+R	mhek-main	MAIN	main	1305	1	1	-	1/91	Dragon longsword	Weapons	Uncommon (APPROXIMATED 1/91)
+R	mhek-main	MAIN	main	25740	1	1	-	1/91	Off-hand dragon longsword	Weapons	Uncommon (APPROXIMATED 1/91)
+R	mhek-main	MAIN	main	63317	1	1	-	1/91	Orikalkum 2h crossbow	Weapons	Uncommon (APPROXIMATED 1/91)
+R	mhek-main	MAIN	main	47248	2	4	-	4/91	Small spiky adamant salvage	Salvage	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	47242	1	1	-	4/91	Large bladed adamant salvage	Salvage	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	47300	1	1	-	4/91	Medium blunt rune salvage	Salvage	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	12176	2	4	-	4/91	Spirit weed seed	Seeds	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	5297	2	4	-	4/91	Irit seed	Seeds	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	5298	2	2	-	4/91	Avantoe seed	Seeds	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	5299	2	7	-	4/91	Kwuarm seed	Seeds	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	5301	2	4	-	4/91	Cadantine seed	Seeds	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	43	20	70	-	4/91	Adamant arrowheads	Supplies	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	9193	15	40	-	4/91	Dragonstone bolt tips	Supplies	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	9194	2	2	-	4/91	Onyx bolt tips	Supplies	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	1777	7	12	-	4/91	Bowstring	Supplies	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	1391	2	5	-	4/91	Battlestaff	Supplies	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	1442	4	9	-	4/91	Fire talisman	Supplies	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	139	1	2	-	4/91	Prayer potion (3)	Consumables	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	373	2	12	-	4/91	Swordfish	Consumables	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	44803	12	25	-	4/91	Gold stone spirit	Spirits and anima stones	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	44809	8	24	-	4/91	Orichalcite stone spirit	Spirits and anima stones	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	44811	6	10	-	4/91	Necrite stone spirit	Spirits and anima stones	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	54920	8	24	-	4/91	Acadia wood spirit	Spirits and anima stones	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	54921	8	24	-	4/91	Mahogany wood spirit	Spirits and anima stones	Common (APPROXIMATED 4/91)
+R	mhek-main	MAIN	main	54018	8	20	-	4/91	Elemental anima stone	Spirits and anima stones	Common (APPROXIMATED 4/91)
+T	mhek-tertiary	Flesh-hatcher Mhekarnahz	37152422	2026-08-10	tertiary	1	1	0	0
+R	mhek-tertiary	TERT	hexhunter	41582	1	1	-	1/1000000	Hexhunter bow	Tertiary	1/1,000,000
+R	mhek-tertiary	TERT	trophy	63514	1	1	-	1/500	Flesh-hatcher Mhekarnahz's eye	Tertiary	1/500
+T	mhek-charms	Flesh-hatcher Mhekarnahz	37152422	2026-08-10	charms	1	1	0	0
+R	mhek-charms	MAIN	charms	12158	8	8	-	1/4	Gold charm	Charm	Common (APPROXIMATED 1/4)
+R	mhek-charms	MAIN	charms	12159	6	6	-	1/4	Green charm	Charm	Common (APPROXIMATED 1/4)
+R	mhek-charms	MAIN	charms	12160	6	6	-	1/4	Crimson charm	Charm	Common (APPROXIMATED 1/4)
+R	mhek-charms	MAIN	charms	12163	2	2	-	1/4	Blue charm	Charm	Common (APPROXIMATED 1/4)

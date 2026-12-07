@@ -1,0 +1,20 @@
+SCRIPT 2759 SWITCHES []
+0 0030 getvarbit    12035840
+1 0030 getvarbit    12036096
+2 001d add          0
+3 0030 getvarbit    12036352
+4 001d add          0
+5 0030 getvarbit    12036608
+6 001d add          0
+7 0030 getvarbit    12036864
+8 001d add          0
+9 0511 push         (0, 5)
+10 0647 branch_eq    1
+11 0713 branch       3
+12 0511 push         (0, 1)
+13 0495 return       0
+14 0713 branch       2
+15 0511 push         (0, 0)
+16 0495 return       0
+17 0511 push         (0, 0)
+18 0495 return       0

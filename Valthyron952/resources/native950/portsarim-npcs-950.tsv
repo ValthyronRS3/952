@@ -1,0 +1,129 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 9 of 111 rows are blocked.
+#
+# 111 source rows -> 111 placed rows over 93 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS falador-portsarim (29 Sep 2026): hand-edited against the current RS3 wiki; see
+# temp/npcspawns/status/falador-portsarim-report.md. Mysterious ghost (Lennissa) 2397 -> 2401
+# (infobox id); Rusty Anchor bartender 731 -> 11707 (infobox "Normal"), duplicate at 3049,3257 removed.
+2713	3001	3267	0	0	Malignius Mortifer	portsarim
+2692	3050	3256	0	0	Ahab	portsarim
+2712	2999	3264	0	5	Air wizard	portsarim
+7276	2994	3255	0	0	Baby raccoon	portsarim
+7275	2995	3252	0	0	Baby Raccoon	portsarim
+7275	2997	3255	0	0	Baby Raccoon	portsarim
+7276	3002	3250	0	0	Baby raccoon	portsarim
+6997	3003	3255	0	0	Baby raccoon	portsarim
+3509	3048	3259	0	0	Bard Roberts	portsarim
+11707	3045	3257	0	0	Bartender	portsarim
+252	3013	3247	0	0	Beggar	portsarim
+2942	3019	3233	0	0	Bellemorde	portsarim
+583	3012	3259	0	0	Betty	portsarim
+22950	3054	3256	0	0	Bosun Higgs	portsarim
+559	3025	3249	0	0	Brian	portsarim
+2951	3016	3234	0	0	Felkrash	portsarim
+6085	3048	3208	0	0	Cabin boy Jenkins	portsarim
+23027	3015	3192	0	0	Cap'n Hand	portsarim
+26621	3028	3221	0	0	Captain Lorris	portsarim
+376	3028	3216	0	0	Captain Tobias	portsarim
+12365	3017	3221	0	0	Count Rivance	portsarim
+7116	3054	3254	0	0	Drunken sailor	portsarim
+7116	3055	3254	0	0	Drunken sailor	portsarim
+2711	3003	3268	0	5	Earth wizard	portsarim
+4560	3060	3256	0	0	Frizzy Skernip	portsarim
+2709	3003	3266	0	5	Fire wizard	portsarim
+6668	3049	3259	0	0	Flippers McGraw	portsarim
+11699	3013	3225	0	0	Gerrant	portsarim
+446	2994	3192	0	5	Giant rat	portsarim
+4924	2997	3192	0	5	Giant rat	portsarim
+11233	2995	3209	0	5	Goblin	portsarim
+11235	2996	3201	0	5	Goblin	portsarim
+8638	2997	3216	0	5	Goblin	portsarim
+11237	2998	3205	0	5	Goblin	portsarim
+11239	2999	3208	0	5	Goblin	portsarim
+11241	2999	3211	0	5	Goblin	portsarim
+13247	3001	3202	0	5	Goblin	portsarim
+12356	3002	3206	0	5	Goblin	portsarim
+12354	3002	3210	0	5	Goblin	portsarim
+13249	3003	3205	0	5	Goblin	portsarim
+13248	3004	3201	0	5	Goblin	portsarim
+13250	3004	3209	0	5	Goblin	portsarim
+17137	3043	3254	0	0	Holstein, Emissary of the Godless	portsarim
+556	3013	3248	0	0	Grum	portsarim
+22930	3013	3185	0	0	Guard Captain Roarkwin	portsarim
+26661	3029	3229	0	0	Gudrik	portsarim
+7443	3049	3276	0	5	Highwayman	portsarim
+4650	3033	3190	0	0	Trader Stan	portsarim
+2690	3047	3256	0	0	Jack Seagull	portsarim
+744	3047	3204	0	0	Klarense	portsarim
+2691	3047	3255	0	0	Longbow Ben	portsarim
+1	3017	3238	0	5	Man	portsarim
+657	3045	3236	0	0	Monk of Entrana	portsarim
+2728	3046	3234	0	0	Monk of Entrana	portsarim
+2729	3049	3235	0	0	Monk of Entrana	portsarim
+23131	3018	3189	0	5	Mugger	portsarim
+175	3011	3255	0	5	Mugger	portsarim
+5439	3017	3277	0	0	Musician	portsarim
+2401	3044	3204	0	0	Mysterious ghost	portsarim
+22946	3054	3258	0	0	Navigator Jemi	portsarim
+918	3050	3208	0	0	Ned	portsarim
+25651	3014	3250	0	0	Nic the trader	portsarim
+182	3013	3192	0	5	Pirate	portsarim
+375	3049	3253	0	0	Redbeard Frank	portsarim
+2701	3011	3181	1	5	Port Sarim guard	portsarim
+2703	3012	3185	1	5	Port Sarim guard	portsarim
+2700	3016	3182	1	5	Port Sarim guard	portsarim
+2699	3016	3184	1	5	Port Sarim guard	portsarim
+2702	3019	3180	1	5	Port Sarim guard	portsarim
+2705	3015	3194	2	0	Port Sarim guard	portsarim
+2705	3020	3190	2	0	Port Sarim guard	portsarim
+2704	3019	3185	0	0	Port Sarim guard	portsarim
+16875	3016	3181	0	0	Prison Pete	portsarim
+22941	3054	3247	0	0	Mister Gully	portsarim
+22942	3054	3247	0	0	Quartermaster Gully	portsarim
+47	3011	3189	0	5	Rat	portsarim
+47	3013	3183	0	5	Rat	portsarim
+47	3013	3190	0	5	Rat	portsarim
+47	3013	3194	0	5	Rat	portsarim
+47	3015	3182	0	5	Rat	portsarim
+2950	3019	3251	0	0	The Face	portsarim
+23026	3017	3189	0	0	Rick Turpentine	portsarim
+6115	3027	3204	0	5	Seagull	portsarim
+6115	3028	3202	0	5	Seagull	portsarim
+6115	3028	3232	0	5	Seagull	portsarim
+6115	3028	3235	0	5	Seagull	portsarim
+6115	3030	3236	0	5	Seagull	portsarim
+6115	3031	3203	0	5	Seagull	portsarim
+6116	3029	3203	0	5	Seagull	portsarim
+6116	3029	3236	0	5	Seagull	portsarim
+6116	3049	3202	0	5	Seagull	portsarim
+4375	3010	3187	1	0	Security Guard	portsarim
+3801	3041	3202	0	0	Squire	portsarim
+6667	3047	3257	0	0	Stanky Morgan	portsarim
+7115	3051	3259	0	0	Thaki the delivery dwarf	portsarim
+2950	3019	3231	0	0	The Face	portsarim
+15474	2995	3231	0	0	The Raptor	portsarim
+8	3014	3232	0	5	Thief	portsarim
+2674	3016	3232	0	5	Thief	portsarim
+3021	3064	3255	0	0	Tool leprechaun	portsarim
+4656	3039	3191	0	0	Trader Crewmember	portsarim
+4653	3042	3190	0	0	Trader Crewmember	portsarim
+2710	3000	3266	0	5	Water wizard	portsarim
+15466	2990	3240	0	0	White knight	portsarim
+15465	2991	3235	0	0	White knight	portsarim
+15467	2994	3242	0	0	White knight	portsarim
+15465	2997	3239	0	0	White knight	portsarim
+4	3011	3236	0	5	Woman	portsarim
+745	3014	3189	0	5	Wormbrain	portsarim
+557	3014	3204	0	0	Wydin	portsarim

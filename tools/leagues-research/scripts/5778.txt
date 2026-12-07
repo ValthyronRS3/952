@@ -1,0 +1,90 @@
+// script 5778  args int=0 str=0 callers=3546,3999,5775,5786,13830
+0000 getvar                       2296064 ; varp 8969
+0001 push                         0
+0002 op947_ab                     1
+0003 branch                       2
+0004 getvar                       2296064 ; varp 8969
+0005 return                       0
+0006 push                         1920
+0007 istore                       0
+0008 gosub                        20009
+0009 istore                       1
+0010 iload                        1
+0011 push                         0
+0012 branch_eq                    1
+0013 branch                       4
+0014 iload                        0
+0015 push                         540
+0016 op947_730                    0
+0017 istore                       0
+0018 gosub                        9308
+0019 push                         0
+0020 branch_eq                    1
+0021 branch                       4
+0022 iload                        0
+0023 push                         20
+0024 op947_730                    0
+0025 istore                       0
+0026 iload                        0
+0027 push                         50
+0028 push                         17
+0029 gosub                        9850
+0030 op947_730                    0
+0031 multiply                     0
+0032 op947_730                    0
+0033 istore                       0
+0034 iload                        0
+0035 push                         250
+0036 push                         1
+0037 gosub                        17030
+0038 op947_730                    0
+0039 multiply                     0
+0040 op947_730                    0
+0041 istore                       0
+0042 gosub                        20381
+0043 push                         0
+0044 branch_eq                    1
+0045 branch                       8
+0046 iload                        1
+0047 push                         0
+0048 branch_eq                    1
+0049 branch                       4
+0050 iload                        0
+0051 push                         100
+0052 op947_730                    0
+0053 istore                       0
+0054 getvar                       3152384 ; varp 12314
+0055 push                         0
+0056 op947_ab                     1
+0057 branch                       2
+0058 push                         1920
+0059 istore                       0
+0060 iload                        0
+0061 push                         0
+0062 op947_ab                     1
+0063 branch                       8
+0064 iload                        0
+0065 push                         1920
+0066 op947_73d                    1
+0067 branch                       4
+0068 iload                        0
+0069 setvar                       2296064 ; varp 8969
+0070 iload                        0
+0071 return                       0
+0072 push                         "Total free slots available calculated to: "
+0073 iload                        0
+0074 push                         10
+0075 op947_2b5                    0
+0076 push                         "  - expected 0 to "
+0077 push                         1920
+0078 push                         10
+0079 op947_2b5                    0
+0080 op947_267                    4
+0081 gosub                        12478
+0082 push                         160
+0083 setvar                       2296064 ; varp 8969
+0084 push                         160
+0085 return                       0
+0086 push                         0
+0087 return                       0
+SWITCHES []

@@ -1,0 +1,81 @@
+# Fourth-pass Fishing catch table for revision 950. Owned by the Fishing skill; do not edit from another skill.
+# Every level / base XP / lowchance / highchance comes from Module:Fishing chance calculator/data
+# (https://runescape.wiki/w/Module:Fishing_chance_calculator/data) cross-checked with the named item page and
+# Fishing/Level up table. Every item id is SHA-256 pinned in resources/native950/fishing-fourthpass-950.properties
+# (or in the third-pass fishing-cooking-assets-950.properties) and verified by Native950FishingTables.verifyCacheBindings().
+# The catch roll is floor(((99-level)*low + (level-1)*high)/98), rolled against 0..255, exactly as the module's
+# jagexInterpolation(); the boosted level is used unclamped and the chance is clamped to 0..256/256.
+#
+# extras: comma-separated SKILL:levelRequirement:xp awarded after the Fishing XP ("-" for none).
+# toggle: "gws" = only attempted while the player's great white shark toggle is on; "-" otherwise.
+#
+# key	item	level	xp	low	high	extras	toggle	wiki
+SHRIMPS	317	1	10	48	256	-	-	Raw shrimps
+ANCHOVIES	321	15	40	24	128	-	-	Raw anchovies
+SARDINE	327	5	20	32	192	-	-	Raw sardine
+HERRING	345	10	30	24	128	-	-	Raw herring
+TROUT	335	20	50	32	192	-	-	Raw trout
+SALMON	331	30	70	16	96	-	-	Raw salmon
+PIKE	349	25	60	16	96	-	-	Raw pike
+RAINBOW_FISH	10138	38	80	8	64	-	-	Raw rainbow fish
+CRAYFISH	13435	1	10	200	256	-	-	Raw crayfish
+LOBSTER	377	40	90	6	95	-	-	Raw lobster
+TUNA	359	35	80	8	64	-	-	Raw tuna
+SWORDFISH	371	50	100	4	48	-	-	Raw swordfish
+SHARK	383	76	110	3	40	-	-	Raw shark
+GREAT_WHITE_SHARK	34727	80	130	3	40	-	gws	Raw great white shark
+MACKEREL	353	16	20	5	65	-	-	Raw mackerel
+COD	341	23	45	4	55	-	-	Raw cod
+BASS	363	46	100	3	40	-	-	Raw bass
+OYSTER	407	16	10	3	7	-	-	Module:Fishing chance calculator/data
+SEAWEED	401	16	1	10	10	-	-	Module:Fishing chance calculator/data
+CASKET	405	16	0	1	2	-	-	Module:Fishing chance calculator/data
+LEATHER_GLOVES	1059	16	1	10	10	-	-	Module:Fishing chance calculator/data
+LEATHER_BOOTS	1061	16	1	10	10	-	-	Module:Fishing chance calculator/data
+MONKFISH	7944	62	120	48	90	-	-	Raw monkfish
+KARAMBWANJI	3150	5	5	100	250	-	-	Raw karambwanji
+KARAMBWAN	3142	65	105	100	250	-	-	Raw karambwan
+CAVEFISH	15264	85	300	1	36	-	-	Raw cavefish
+ROCKTAIL	15270	90	380	1	32	-	-	Raw rocktail
+FROG_SPAWN	5004	33	75	16	96	-	-	Frog spawn
+SWAMP_WEED	10978	33	1	10	10	-	-	Module:Fishing chance calculator/data
+CAVE_EEL	5001	38	80	10	80	-	-	Raw cave eel
+SLIMY_EEL	3379	28	65	10	80	-	-	Slimy eel
+LAVA_EEL	2148	53	60	16	96	-	-	Raw lava eel
+DESERT_SOLE	40287	52	60	28	170	-	-	Raw desert sole
+CATFISH	40289	60	85	18	80	-	-	Raw catfish
+BELTFISH	40291	72	92	7	62	-	-	Raw beltfish
+SMALL_URCHIN	35721	93	310	10	55	-	-	Small crystal urchin
+MEDIUM_URCHIN	35722	95	330	10	55	-	-	Medium crystal urchin
+LARGE_URCHIN	35723	97	350	10	55	-	-	Large crystal urchin
+MINNOW	30076	1	12	200	256	-	-	Raw minnow
+LEAPING_TROUT	11328	48	50	32	192	STRENGTH:15:5,AGILITY:15:5	-	Leaping trout
+LEAPING_SALMON	11330	58	70	16	96	STRENGTH:30:6,AGILITY:30:6	-	Leaping salmon
+LEAPING_STURGEON	11332	70	80	8	64	STRENGTH:45:7,AGILITY:45:7	-	Leaping sturgeon
+TUNA_BAREHAND	359	55	80	8	64	STRENGTH:35:8	-	Barbarian Fishing
+SWORDFISH_BAREHAND	371	70	100	4	48	STRENGTH:50:10	-	Barbarian Fishing
+SHARK_BAREHAND	383	96	110	3	40	STRENGTH:76:11	-	Barbarian Fishing
+#
+# big8 arc pass: the Arc fish (Module:Fishing chance calculator/data "Arc rod" and "Arc net" rows, fetched 27 Sep 2026;
+# levels/XP also on the Raw tarpon/seerfish/sillago item pages). Wobbegong (uncharted isles only) is not added.
+TARPON	37762	90	132.5	46	51	-	-	Raw tarpon
+SEERFISH	37764	91	145.5	37	40	-	-	Raw seerfish
+SILLAGO	37766	92	365	14	17	-	-	Raw sillago
+# big8 arc pass: Raw wobbegong (uncharted isles; module row: rod, 96, 682.5, 24/34; the item page's Fishing info adds Wushanko bait).
+WOBBEGONG	37768	96	682.5	24	34	-	-	Raw wobbegong
+#
+# SKILLS15 fishing (4 Oct 2026): Module:Fishing chance calculator/data rows fetched 4 Oct 2026 - "ghostly sole" (66, 130,
+# 48/90), "magnetic minnow" (68, 140, -5/92), "green blubber jellyfish" (68, 165, 23/71), "blue blubber jellyfish" (91, 390,
+# 1/34), "sailfish" (97, 400, 1/32), "sea turtle" / "manta ray" / "great white shark (dsf)" (79/81/80, 240/200/200, -11/59).
+# Swift sailfish: "a 5% base increase of experience from normal sailfish at 400, to 420" (Swift sailfish). Baron shark: the
+# Deep Sea Fishing swarm's row (Raw baron shark: "Catching one grants 110 Fishing experience"; shark chances, APPROX).
+GHOSTLY_SOLE	55302	66	130	48	90	-	-	Raw ghostly sole
+MAGNETIC_MINNOW	42241	68	140	-5	92	-	-	Magnetic minnow
+GREEN_JELLYFISH	42256	68	165	23	71	-	-	Raw green blubber jellyfish
+BLUE_JELLYFISH	42265	91	390	1	34	-	-	Raw blue blubber jellyfish
+SAILFISH	42249	97	400	1	32	-	-	Raw sailfish
+SWIFT_SAILFISH	42249	97	420	1	32	-	-	Swift sailfish
+SEA_TURTLE	395	79	240	-11	59	-	-	Raw sea turtle
+MANTA_RAY	389	81	200	-11	59	-	-	Raw manta ray
+GWS_DSF	34727	80	200	-11	59	-	-	Raw great white shark
+BARON_SHARK	19947	76	110	3	40	-	-	Raw baron shark

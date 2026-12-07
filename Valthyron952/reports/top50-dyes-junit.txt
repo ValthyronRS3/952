@@ -1,0 +1,68 @@
+JUnit version 4.13.2
+.E.E.E.E.E.E
+Time: 0.009
+There were 6 failures:
+1) brownDyeHasExactlyTheThreeOppositeColourMixtures(com.rs.game.player.client.Native950DyesTest)
+java.lang.NoClassDefFoundError: com/rs/game/WorldTile
+	at com.rs.game.player.client.Native950DyesTest.brownDyeHasExactlyTheThreeOppositeColourMixtures(Native950DyesTest.java:22)
+	... 32 trimmed
+Caused by: java.lang.ClassNotFoundException: com.rs.game.WorldTile
+	at java.net.URLClassLoader.findClass(URLClassLoader.java:387)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:418)
+	at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:352)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:351)
+	... 34 more
+2) allEightCapeColoursSupportEveryOtherPlainCape(com.rs.game.player.client.Native950DyesTest)
+java.lang.NoClassDefFoundError: com/rs/game/WorldTile
+	at com.rs.game.player.client.Native950DyesTest.allEightCapeColoursSupportEveryOtherPlainCape(Native950DyesTest.java:34)
+	... 32 trimmed
+Caused by: java.lang.ClassNotFoundException: com.rs.game.WorldTile
+	at java.net.URLClassLoader.findClass(URLClassLoader.java:387)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:418)
+	at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:352)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:351)
+	... 34 more
+3) allSevenBlackCapeRecipesKeepTheVial(com.rs.game.player.client.Native950DyesTest)
+java.lang.NoClassDefFoundError: com/rs/game/WorldTile
+	at com.rs.game.player.client.Native950DyesTest.allSevenBlackCapeRecipesKeepTheVial(Native950DyesTest.java:10)
+	... 32 trimmed
+Caused by: java.lang.ClassNotFoundException: com.rs.game.WorldTile
+	at java.net.URLClassLoader.findClass(URLClassLoader.java:387)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:418)
+	at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:352)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:351)
+	... 34 more
+4) noSkillWizardBoxesDoNotAwardLeftoverClothCraftingXp(com.rs.game.player.client.Native950DyesTest)
+java.lang.NoClassDefFoundError: com/rs/game/WorldTile
+	at com.rs.game.player.client.Native950DyesTest.noSkillWizardBoxesDoNotAwardLeftoverClothCraftingXp(Native950DyesTest.java:16)
+	... 32 trimmed
+Caused by: java.lang.ClassNotFoundException: com.rs.game.WorldTile
+	at java.net.URLClassLoader.findClass(URLClassLoader.java:387)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:418)
+	at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:352)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:351)
+	... 34 more
+5) uncataloguedPairsCannotCreateLoyaltyOrEconomicItems(com.rs.game.player.client.Native950DyesTest)
+java.lang.NoClassDefFoundError: com/rs/game/WorldTile
+	at com.rs.game.player.client.Native950DyesTest.uncataloguedPairsCannotCreateLoyaltyOrEconomicItems(Native950DyesTest.java:42)
+	... 32 trimmed
+Caused by: java.lang.ClassNotFoundException: com.rs.game.WorldTile
+	at java.net.URLClassLoader.findClass(URLClassLoader.java:387)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:418)
+	at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:352)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:351)
+	... 34 more
+6) whitefishNeedsAggieAndCannotBypassHerUsingTheBackpack(com.rs.game.player.client.Native950DyesTest)
+java.lang.NoClassDefFoundError: com/rs/game/WorldTile
+	at com.rs.game.player.client.Native950DyesTest.whitefishNeedsAggieAndCannotBypassHerUsingTheBackpack(Native950DyesTest.java:28)
+	... 32 trimmed
+Caused by: java.lang.ClassNotFoundException: com.rs.game.WorldTile
+	at java.net.URLClassLoader.findClass(URLClassLoader.java:387)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:418)
+	at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:352)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:351)
+	... 34 more
+
+FAILURES!!!
+Tests run: 6,  Failures: 6
+

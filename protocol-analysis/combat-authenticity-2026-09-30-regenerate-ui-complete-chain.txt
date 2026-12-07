@@ -1,0 +1,289 @@
+DBROW2903 045e030a000100010000000d0101240150657273697374656e7420526167650002012401596f757220616472656e616c696e65206e6f772067656e657261746573206f757473696465206f6620636f6d6261742e0005010001000000960601170100002f190701170100002f190801170100002f36090121010000c1c0ff00
+STRINGS [b'\r\x01\x01$\x01Persistent Rage', b'\x02\x01$\x01Your adrenaline now generates outside of combat.']
+SCRIPT 11338 SHA256 d852b9365f812f665b8ad657e663fae7b9006545abc021467aee9eab7fb40cec
+0 035e iload        0
+1 035e iload        1
+2 0895 gosub        13899
+3 0495 return       0
+SCRIPT 13899 SHA256 3ec3fff31aa05ddb84bb8440abaac5cdfdebfc1dd76e8cab4fad219cf003e8ac
+0 035e iload        0
+1 0511 push         (0, -1)
+2 0647 branch_eq    1
+3 0713 branch       1
+4 0495 return       0
+5 0511 push         (2, 'Regenerate')
+6 0717 sstore       0
+7 0511 push         (2, 'Cure Poison')
+8 0717 sstore       1
+9 0030 getvarbit    6955008
+10 0511 push         (0, 1)
+11 0647 branch_eq    13
+12 0030 getvarbit    928256
+13 0511 push         (0, 1)
+14 0647 branch_eq    1
+15 0713 branch       13
+16 0511 push         (0, 2903)
+17 0895 gosub        14608
+18 0511 push         (0, 0)
+19 0647 branch_eq    1
+20 0713 branch       8
+21 0895 gosub        16800
+22 0511 push         (0, 0)
+23 0647 branch_eq    1
+24 0713 branch       4
+25 025a sload        1
+26 0717 sstore       0
+27 0511 push         (2, '')
+28 0717 sstore       1
+29 0511 push         (0, 1)
+30 025a sload        0
+31 035e iload        0
+32 0113              0
+33 0511 push         (0, 2)
+34 025a sload        1
+35 035e iload        0
+36 0113              0
+37 035e iload        1
+38 0511 push         (0, -1)
+39 0412 branch_ne    1
+40 0713 branch       7
+41 0511 push         (0, 8799)
+42 025a sload        0
+43 0511 push         (0, -2147483645)
+44 0511 push         (0, -2147483643)
+45 0511 push         (2, 'sii')
+46 035e iload        1
+47 054b              0
+48 0495 return       0
+SCRIPT 14608 SHA256 09d2f69ad4284c8da4acaf56615eb90df87e9b8ccc8bc448a5f4af452e528635
+0 035e iload        0
+1 0511 push         (0, -1)
+2 0647 branch_eq    1
+3 0713 branch       2
+4 0511 push         (0, 0)
+5 0495 return       0
+6 034f              0
+7 0511 push         (0, 0)
+8 0647 branch_eq    1
+9 0713 branch       9
+10 035e iload        0
+11 0511 push         (0, 385072)
+12 0511 push         (0, 0)
+13 07a3              0
+14 0511 push         (0, 1)
+15 0647 branch_eq    1
+16 0713 branch       2
+17 0511 push         (0, 0)
+18 0495 return       0
+19 035e iload        0
+20 0895 gosub        14845
+21 0511 push         (0, 1)
+22 0647 branch_eq    1
+23 0713 branch       2
+24 0511 push         (0, 0)
+25 0495 return       0
+26 0030 getvarbit    14644480
+27 035e iload        0
+28 0511 push         (0, 385024)
+29 0511 push         (0, 0)
+30 07a3              0
+31 0895 gosub        14606
+32 0511 push         (0, 2)
+33 0647 branch_eq    1
+34 0713 branch       2
+35 0511 push         (0, 1)
+36 0495 return       0
+37 0511 push         (0, 0)
+38 0495 return       0
+39 0511 push         (0, -1)
+40 0495 return       0
+SCRIPT 14845 SHA256 6cffaa99e4c9a28376eadca812baffb5a6216b81714e3111811ac779de3fd1ab
+0 0511 push         (0, 0)
+1 0495 return       0
+2 0511 push         (0, -1)
+3 0495 return       0
+SCRIPT 14606 SHA256 e69b271bbd1198b25cf45f4ab25e84afbdc730fd301a9360c3e195b93df3a10d
+0 035e iload        1
+1 0895 gosub        14603
+2 0511 push         (0, 0)
+3 0647 branch_eq    1
+4 0713 branch       2
+5 0511 push         (0, 0)
+6 0495 return       0
+7 035e iload        0
+8 035e iload        0
+9 035e iload        1
+10 0895 gosub        19769
+11 0895 gosub        19771
+12 0495 return       0
+13 0511 push         (0, 0)
+14 0495 return       0
+SCRIPT 16798 SHA256 534cdd48953cb64834d14697c122be63248aedef39a0884c960a958018b51913
+0 0030 getvarbit    13401088
+1 0511 push         (0, 1)
+2 0647 branch_eq    1
+3 0713 branch       2
+4 0511 push         (0, 1)
+5 0495 return       0
+6 0511 push         (0, 93)
+7 0511 push         (0, 53443)
+8 0511 push         (0, 0)
+9 0895 gosub        12517
+10 0592 istore       0
+11 035e iload        0
+12 0511 push         (0, -1)
+13 0647 branch_eq    1
+14 0713 branch       2
+15 0511 push         (0, 0)
+16 0495 return       0
+17 0511 push         (0, 1)
+18 0495 return       0
+19 0511 push         (0, -1)
+20 0495 return       0
+SCRIPT 16799 SHA256 80f6c8892715e20c2f1699485566b80d5ed043aa2ec1a0ad6ce6d1e4b39a0e46
+0 0895 gosub        16798
+1 0511 push         (0, 0)
+2 0647 branch_eq    1
+3 0713 branch       2
+4 0511 push         (0, 0)
+5 0495 return       0
+6 0895 gosub        4253
+7 0495 return       0
+8 0511 push         (0, 0)
+9 0495 return       0
+SCRIPT 16800 SHA256 f11200b0d98f8ab985beadc9ead2b50ebe4c3e5be0f8c0f33fd342b7b5f1a1cb
+0 0895 gosub        16799
+1 0511 push         (0, 3)
+2 0454              1
+3 0713 branch       3
+4 0511 push         (0, 1)
+5 0495 return       0
+6 0713 branch       2
+7 0511 push         (0, 0)
+8 0495 return       0
+9 0511 push         (0, -1)
+10 0495 return       0
+SCRIPT 4253 SHA256 0cbc6906d7c47ea8376600ff84d7ad1edd54e429067ebd4a3670bd6674046254
+0 0030 getvarbit    13200128
+1 06e2              0
+2 0511 push         (0, 0)
+3 0647 branch_eq    1
+4 0713 branch       2
+5 0511 push         (0, 1)
+6 0495 return       0
+7 0030 getvarbit    13200128
+8 06e2              0
+9 0511 push         (0, 6)
+10 0647 branch_eq    1
+11 0713 branch       2
+12 0511 push         (0, 6)
+13 0495 return       0
+14 0511 push         (0, 2)
+15 0592 istore       0
+16 035e iload        0
+17 0511 push         (0, 6)
+18 073d              1
+19 0713 branch       17
+20 0030 getvarbit    13200128
+21 035e iload        0
+22 0511 push         (0, 2)
+23 0730              0
+24 0222              0
+25 0511 push         (0, 0)
+26 0647 branch_eq    1
+27 0713 branch       4
+28 035e iload        0
+29 0511 push         (0, 1)
+30 0730              0
+31 0495 return       0
+32 035e iload        0
+33 0511 push         (0, 1)
+34 001d add          0
+35 0592 istore       0
+36 0713 branch       -21
+37 035e iload        0
+38 0511 push         (0, 1)
+39 0730              0
+40 0495 return       0
+41 0511 push         (0, 0)
+42 0495 return       0
+SCRIPT 10584 SHA256 d305fa02b14ba98d1d99deccb2fbee9638fa959446bc9b7d7c27d34702301c50
+0 035e iload        0
+1 035e iload        1
+2 035e iload        2
+3 0895 gosub        10585
+4 0495 return       0
+SCRIPT 10585 SHA256 0df4a3224e0ee76d90552708a771d7018d433ca158c64905c954ca6066a20630
+0 035e iload        0
+1 0005              0
+2 035e iload        0
+3 0511 push         (0, 5)
+4 0511 push         (0, 0)
+5 0691              0
+6 035e iload        0
+7 087a              0
+8 035e iload        0
+9 054e              0
+10 04d3 min          0
+11 0592 istore       3
+12 0511 push         (0, 18967)
+13 0834              0
+14 035e iload        3
+15 035e iload        3
+16 0511 push         (0, 0)
+17 0511 push         (0, 0)
+18 08c3              0
+19 0511 push         (0, 0)
+20 0511 push         (0, 0)
+21 0511 push         (0, 1)
+22 0511 push         (0, 1)
+23 0828              0
+24 0511 push         (0, 255)
+25 0716              0
+26 0511 push         (0, 3994)
+27 0511 push         (0, 255)
+28 03c6              0
+29 0511 push         (0, 0)
+30 0511 push         (0, 1872)
+31 0730              0
+32 0389              0
+33 0511 push         (0, 65536)
+34 0511 push         (0, 1872)
+35 0585 divide       0
+36 00c2              0
+37 051e multiply     0
+38 0114              0
+39 0511 push         (0, 9526)
+40 0511 push         (0, -2147483645)
+41 0511 push         (2, 'i')
+42 000f              0
+43 0495 return       0
+SCRIPT 10590 SHA256 f0606e4dd2f461b8ef817c0bd33c4d01cc62f8e2155a894ea79dbfc065d16fac
+0 0030 getvarbit    6384384
+1 0511 push         (0, 1)
+2 0647 branch_eq    1
+3 0713 branch       14
+4 0030 getvarbit    928256
+5 0511 push         (0, 0)
+6 0647 branch_eq    8
+7 0511 push         (0, 2903)
+8 0895 gosub        14608
+9 0511 push         (0, 1)
+10 0647 branch_eq    4
+11 0895 gosub        16800
+12 0511 push         (0, 1)
+13 0647 branch_eq    1
+14 0713 branch       3
+15 035e iload        0
+16 0895 gosub        6568
+17 0713 branch       2
+18 035e iload        0
+19 0895 gosub        6505
+20 0495 return       0
+DBROW_SHA256 4ce1b2c5fcf0caf1f0b68636bb19e19320e48e2995d4d3255394c8b8e18ad6d0
+VARBIT 27168 01000e6002141400 736a664c00e894e67d201a9a79e3c6a9db4e099f515dc648afbceb43acac3f68
+VARBIT 3626 01000b79021c1c00 8fb7a41d5c3327777318098593fde241dd7bd887a5bdf0a9325925fac8774410
+VARBIT 24939 01000b79021b1b00 0788f9248bfa0a7d095b71d9168d4582d84012edaa6aebe1e65be284e9306828
+VARBIT 52348 01001edf02141400 9fc1eee1c287b52e6205652adc6e774b8b9d62d0c82827e3e14c9837e6501afa
+VARBIT 51563 0100294302010600 1206fd1952e94732c22d8ba059ad853bb736168a159d7f8b64d3a66e23f671b8
+VARBIT 57205 0100241602101100 c53d2f1eaee43ea3ce25567e104ecacf99833b316592f30ecc417564c0bb9ff6

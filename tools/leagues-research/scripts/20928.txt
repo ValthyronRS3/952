@@ -1,0 +1,36 @@
+// script 20928  args int=1 str=0 callers=20134,20927,20929,20930
+0000 getvar                       3152384 ; varp 12314
+0001 gosub                        20117
+0002 istore                       1
+0003 iload                        1
+0004 push                         -1
+0005 branch_eq                    1
+0006 branch                       2
+0007 push                         0
+0008 return                       0
+0009 iload                        1
+0010 push                         1335648
+0011 push                         0
+0012 db_getfield                  0
+0013 istore                       2
+0014 iload                        1
+0015 push                         1335712
+0016 push                         0
+0017 db_getfield                  0
+0018 istore                       3
+0019 op947_33a                    0
+0020 push                         1
+0021 branch_eq                    4
+0022 iload                        0
+0023 push                         1
+0024 branch_eq                    1
+0025 branch                       4
+0026 iload                        2
+0027 op947_8ac                    0
+0028 return                       0
+0029 branch                       2
+0030 iload                        3
+0031 return                       0
+0032 push                         0
+0033 return                       0
+SWITCHES []

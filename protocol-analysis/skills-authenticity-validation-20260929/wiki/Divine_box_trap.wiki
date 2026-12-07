@@ -1,0 +1,141 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine box trap
+|image = [[File:Divine box trap.png]]
+|release = [[20 August]] [[2013]]
+|update = Divination Skill - Now Live
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 3345
+|convert = 10000
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to gather assorted creatures. Others may use your box trap, and have a chance to give you additional loot in noted form when they do. Gathering requires a minimum Hunter level of 53.
+|weight = 0.5
+|leagueRegion = No
+|id = 29303
+}}
+[[File:Divine box trap detail.png|left|100px]]
+The '''divine box trap''' is a [[box trap]] that could be created at level 64 [[Divination]], using 45 [[vibrant energy]] and 20 [[Chinchompa (Hunter)|chinchompas]]. If anyone other than the owner uses it, then the owner will randomly be given noted hunting materials.
+
+The rewards from this divine location depend on the user's [[Hunter]] level, although the rewards may be acquired from gathering even with a lower level if another player with the required level is gathering. Possible rewards are [[chinchompa]]s at level 53, [[red chinchompa]]s at level 63, [[raw pawya meat]] at level 66 and [[grenwall spikes]] at level 77 Hunter.
+
+Experience gains are the same as catching a creature normally: 198 experience for a chinchompa, 265 experience for a red chinchompa, 400 experience for a pawya, and 1,100 experience for grenwalls.
+
+The divine box trap was originally one of the most popular divine locations, as it gives good experience in a click-intensive skill with high value rewards. After the release of [[Tirannwn Tasks]], however, the value of box traps and [[raw pawya meat]] fell, since completion of the medium tasks would negate the need of baiting grenwall traps.
+
+==Hunter info==
+{{Hunter info
+|name = Divine box trap
+|level = 53
+|xp = Varies
+|retaliation = No
+|trap = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 64
+|skill1boostable = 
+|skill1exp = 13.4
+|mat1 = Vibrant energy
+|mat1img = Vibrant energy 1.png
+|mat1qty = 45
+|mat2 = Chinchompa
+|mat2qty = 20
+|output1 = Divine box trap
+|output1cost = No
+|bucket = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineHunt|name=Chinchompa|level=53|quantity=1|rarity=Common}}
+{{DropsLineHunt|name=Red chinchompa|level=63|quantity=1|rarity=Common}}
+{{DropsLineHunt|name=Raw pawya meat|level=66|quantity=1|rarity=Common}}
+{{DropsLineHunt|name=Black chinchompa|level=73|quantity=1|rarity=Common}}
+{{DropsLineHunt|name=Grenwall spikes|level=77|quantity=2|rarity=Common}}
+{{DropsTableBottom}}
+
+===Experience breakdown===
+{| class="wikitable"
+! {{skill clickpic|Hunter}} level
+! colspan="2" |Reward
+! Usage
+! XP per collection
+! XP per resource
+! GE price
+! Price per resource
+|-
+| 53
+| [[File:Chinchompa.png]]
+| [[Chinchompa]]
+| rowspan="4" |5
+| 198.4
+| 39.68
+| {{Coins|{{GEP|Chinchompa}}}}
+| {{Coins|{{GEP|Chinchompa}}/5}}
+|-
+| 63
+| [[File:Red chinchompa.png]]
+| [[Red chinchompa]]
+| 265
+| 53
+| {{Coins|{{GEP|Red chinchompa}}}}
+| {{Coins|{{GEP|Red chinchompa}}/5}}
+|-
+| 66
+| [[File:Raw pawya meat.png]]
+| [[Raw pawya meat]]
+| 400
+| 80
+| {{Coins|{{GEP|Raw pawya meat}}}}
+| {{Coins|{{GEP|Raw pawya meat}}/5}}
+|-
+| 77
+| [[File:Grenwall spikes 2.png]]
+| [[Grenwall spikes]] (x2)
+| 1100
+| 220
+| {{Coins|{{GEP|Grenwall spikes}}*2}}
+| {{Coins|{{GEP|Grenwall spikes}}*2/5}}
+|}
+
+==Drop sources==
+{{Drop sources|Divine box trap}}
+
+==Disassembly==
+[[File:Searching divine box trap.gif|frame|A player searching a divine box trap.]]
+{{Disassembly
+|level = 64
+|category = divination
+|special = 
+|calcvalue = {#expr:{{GEP|Vibrant energy|45}} + {{GEP|Chinchompa|20}}}
+}}
+
+==Update history==
+{{Update history|
+* {{UL|type=hidden|update=Welcome to Havenhythe}}
+** [[Black chinchompa]]s can now be obtained from divine box traps.
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=patch|update=Patch Notes (15 December 2014)|date=15 December 2014}}
+** Players can now only retrieve items from a divine box trap if they have at least one free inventory space.
+
+* {{UL|type=update|update=Divination Skill - Now Live|date=20 August 2013}}
+** Added to game.
+}}
+
+{{Divine locations}}

@@ -1,0 +1,29 @@
+SCRIPT 14762 SWITCHES [{1: 1}]
+0 035e iload        0
+1 0511 push         (0, -1)
+2 0647 branch_eq    4
+3 035e iload        2
+4 0511 push         (0, -1)
+5 0647 branch_eq    1
+6 0713 branch       2
+7 035e iload        4
+8 0495 return       0
+9 035e iload        2
+10 0511 push         (0, 344080)
+11 0511 push         (0, 0)
+12 07a3              0
+13 051a switch       0
+14 0713 branch       9
+15 035e iload        0
+16 035e iload        1
+17 035e iload        2
+18 035e iload        3
+19 035e iload        4
+20 035e iload        5
+21 035e iload        6
+22 0895 gosub        14763
+23 0495 return       0
+24 035e iload        4
+25 0495 return       0
+26 0511 push         (0, 0)
+27 0495 return       0

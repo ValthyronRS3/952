@@ -1,0 +1,319 @@
+SCRIPT 13661 SWITCHES []
+0 0895 gosub        13662
+1 0495 return       0
+SCRIPT 13662 SWITCHES []
+0 0030 getvarbit    9629184
+1 0511 push         (0, 0)
+2 0647 branch_eq    1
+3 0713 branch       1
+4 0495 return       0
+5 0511 push         (2, '')
+6 0717 sstore       0
+7 0511 push         (0, 90112)
+8 0030 getvarbit    9629184
+9 0511 push         (0, 0)
+10 022b              0
+11 072d              0
+12 0592 istore       0
+13 035e iload        0
+14 0895 gosub        21030
+15 0592 istore       1
+16 0511 push         (0, 124649509)
+17 05a2              0
+18 0511 push         (0, 1)
+19 0647 branch_eq    1
+20 0713 branch       24
+21 0511 push         (2, 'Capacity: ')
+22 01ca getvar       1861120
+23 0511 push         (0, 1)
+24 06a4              0
+25 0267              2
+26 0717 sstore       0
+27 035e iload        1
+28 0511 push         (0, -1)
+29 0412 branch_ne    1
+30 0713 branch       8
+31 025a sload        0
+32 0511 push         (2, '/')
+33 035e iload        1
+34 0511 push         (0, 1)
+35 06a4              0
+36 0267              3
+37 0717 sstore       0
+38 0713 branch       4
+39 025a sload        0
+40 0511 push         (2, '/Lots!')
+41 0267              2
+42 0717 sstore       0
+43 025a sload        0
+44 01f1              0
+45 0895 gosub        13664
+46 0495 return       0
+SCRIPT 13664: 219 lines saved
+SCRIPT 13666: 248 lines saved
+SCRIPT 13667 SWITCHES []
+0 0030 getvarbit    9629184
+1 0511 push         (0, 0)
+2 0647 branch_eq    1
+3 0713 branch       1
+4 0495 return       0
+5 0511 push         (0, 90112)
+6 0030 getvarbit    9629184
+7 0511 push         (0, 0)
+8 022b              0
+9 072d              0
+10 0592 istore       2
+11 0511 push         (0, -1)
+12 0592 istore       3
+13 0511 push         (0, 0)
+14 0592 istore       4
+15 035e iload        2
+16 0511 push         (0, 90416)
+17 072a              0
+18 035e iload        1
+19 00ab              1
+20 0713 branch       37
+21 035e iload        2
+22 0511 push         (0, 90416)
+23 035e iload        1
+24 07a3              0
+25 0592 istore       4
+26 0592 istore       3
+27 035e iload        1
+28 0511 push         (0, 0)
+29 0647 branch_eq    1
+30 0713 branch       10
+31 0030 getvarbit    9629696
+32 01ca getvar       1861120
+33 035e iload        4
+34 051e multiply     0
+35 0454              1
+36 0713 branch       4
+37 0511 push         (0, 65280)
+38 035e iload        0
+39 0047              0
+40 0713 branch       17
+41 035e iload        1
+42 0511 push         (0, 1)
+43 0647 branch_eq    1
+44 0713 branch       10
+45 0030 getvarbit    9629952
+46 01ca getvar       1861120
+47 035e iload        4
+48 051e multiply     0
+49 0454              1
+50 0713 branch       4
+51 0511 push         (0, 65280)
+52 035e iload        0
+53 0047              0
+54 0713 branch       3
+55 0511 push         (0, 16711680)
+56 035e iload        0
+57 0047              0
+58 0495 return       0
+SCRIPT 13668 SWITCHES []
+0 0895 gosub        13669
+1 0495 return       0
+SCRIPT 13669 SWITCHES []
+0 0511 push         (0, 0)
+1 0592 istore       0
+2 0511 push         (0, 93)
+3 0615              0
+4 0592 istore       1
+5 035e iload        0
+6 035e iload        1
+7 03f2              1
+8 0713 branch       21
+9 01ca getvar       1861376
+10 035e iload        0
+11 0222              0
+12 0511 push         (0, 1)
+13 0647 branch_eq    1
+14 0713 branch       10
+15 0511 push         (0, 124649523)
+16 035e iload        0
+17 0109              0
+18 0511 push         (0, 1)
+19 0647 branch_eq    1
+20 0713 branch       4
+21 0511 push         (0, 2236962)
+22 008f              0
+23 0511 push         (0, 153)
+24 0716              0
+25 035e iload        0
+26 0511 push         (0, 1)
+27 001d add          0
+28 0592 istore       0
+29 0713 branch       -25
+30 0495 return       0
+SCRIPT 13670 SWITCHES []
+0 035e iload        0
+1 0895 gosub        13671
+2 0495 return       0
+SCRIPT 13671: 359 lines saved
+SCRIPT 13672 SWITCHES [{1: 1, 2: 4, 3: 7}]
+0 0511 push         (0, 0)
+1 0592 istore       1
+2 0030 getvarbit    9623808
+3 051a switch       0
+4 0713 branch       8
+5 0511 push         (0, 175000)
+6 0592 istore       1
+7 0713 branch       5
+8 0511 push         (0, 350000)
+9 0592 istore       1
+10 0713 branch       2
+11 0511 push         (0, 500000)
+12 0592 istore       1
+13 035e iload        1
+14 0511 push         (0, 0)
+15 0647 branch_eq    1
+16 0713 branch       5
+17 035e iload        0
+18 0511 push         (0, 0)
+19 0511 push         (0, 0)
+20 0895 gosub        13313
+21 0713 branch       7
+22 035e iload        0
+23 0511 push         (0, 0)
+24 0030 getvarbit    9623040
+25 035e iload        1
+26 0511 push         (0, 65536)
+27 0895 gosub        12422
+28 0895 gosub        13313
+29 0495 return       0
+SCRIPT 13673 SWITCHES [{29: 1, 30: 23}]
+0 0030 getvarbit    9629184
+1 0511 push         (0, 0)
+2 0647 branch_eq    1
+3 0713 branch       1
+4 0495 return       0
+5 0511 push         (0, 0)
+6 0592 istore       5
+7 0511 push         (0, 0)
+8 0592 istore       6
+9 0030 getvarbit    9629440
+10 0895 gosub        13641
+11 0592 istore       6
+12 0592 istore       5
+13 0511 push         (0, 90112)
+14 0030 getvarbit    9629184
+15 0511 push         (0, 0)
+16 022b              0
+17 072d              0
+18 0592 istore       7
+19 035e iload        7
+20 0895 gosub        21030
+21 0592 istore       8
+22 0511 push         (0, -1)
+23 0592 istore       9
+24 0511 push         (0, 0)
+25 0592 istore       10
+26 035e iload        7
+27 0511 push         (0, 90416)
+28 035e iload        2
+29 0511 push         (0, 1)
+30 0730              0
+31 07a3              0
+32 0592 istore       10
+33 0592 istore       9
+34 035e iload        1
+35 051a switch       0
+36 0713 branch       43
+37 035e iload        0
+38 035e iload        3
+39 035e iload        5
+40 035e iload        8
+41 035e iload        10
+42 051e multiply     0
+43 0511 push         (0, 65536)
+44 0895 gosub        12422
+45 0895 gosub        13313
+46 035e iload        4
+47 0511 push         (0, 1)
+48 0647 branch_eq    1
+49 0713 branch       8
+50 0511 push         (0, 13312)
+51 0511 push         (0, -2147483645)
+52 035e iload        1
+53 0511 push         (0, 7268)
+54 0511 push         (0, 1)
+55 0511 push         (2, 'iiY')
+56 035e iload        0
+57 051c              0
+58 0713 branch       21
+59 035e iload        0
+60 035e iload        3
+61 035e iload        6
+62 035e iload        8
+63 035e iload        10
+64 051e multiply     0
+65 0511 push         (0, 65536)
+66 0895 gosub        12422
+67 0895 gosub        13313
+68 035e iload        4
+69 0511 push         (0, 1)
+70 0647 branch_eq    1
+71 0713 branch       8
+72 0511 push         (0, 13312)
+73 0511 push         (0, -2147483645)
+74 035e iload        1
+75 0511 push         (0, 7268)
+76 0511 push         (0, 1)
+77 0511 push         (2, 'iiY')
+78 035e iload        0
+79 051c              0
+80 0495 return       0
+SCRIPT 13674 SWITCHES []
+0 035e iload        0
+1 0511 push         (0, 5)
+2 035e iload        1
+3 0691              0
+4 035e iload        5
+5 035e iload        5
+6 0511 push         (0, 4)
+7 0730              0
+8 0511 push         (0, 0)
+9 0511 push         (0, 0)
+10 08c3              0
+11 035e iload        2
+12 0511 push         (0, -1)
+13 0647 branch_eq    1
+14 0713 branch       7
+15 035e iload        3
+16 0511 push         (0, -1)
+17 0412 branch_ne    1
+18 0713 branch       3
+19 035e iload        3
+20 0834              0
+21 0713 branch       3
+22 035e iload        2
+23 035e iload        4
+24 0550              0
+25 0511 push         (0, 1)
+26 035e iload        6
+27 0511 push         (0, 1)
+28 001d add          0
+29 0511 push         (0, 1)
+30 0511 push         (0, 1)
+31 0828              0
+32 035e iload        7
+33 0511 push         (0, 1)
+34 0647 branch_eq    1
+35 0713 branch       9
+36 0511 push         (0, 1)
+37 0511 push         (2, 'Withdraw All')
+38 083c              0
+39 0511 push         (0, 2)
+40 0511 push         (2, 'Withdraw 1')
+41 083c              0
+42 0511 push         (0, 3)
+43 0511 push         (2, 'Withdraw X')
+44 083c              0
+45 0495 return       0
+SCRIPT 13678: 1104 lines saved
+SCRIPT 13679 SWITCHES []
+0 035e iload        0
+1 0895 gosub        13680
+2 0495 return       0
+SCRIPT 13680: 1324 lines saved

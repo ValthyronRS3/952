@@ -1,0 +1,18 @@
+# BOSSAUTH solak (4 Oct 2026): Solak's numbers that the authenticity pass changed or now reads from data. Pages: Strategies =
+# "Solak, Guardian of the Grove/Strategies" revid 37025055; Blight = "Blight (status)" revid 36991151; Transcript =
+# "Transcript:Solak, Guardian of the Grove" revid 36800224. APX-solak-* rows convert a published duration in seconds to
+# ticks (0.6 s) or pick one value of a published range; they are listed in status/solak-report.md.
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Melee	25513	MELEE	-	0	4000	0.5	ALWAYS	LANDING	0	5	-	-	-	Solak, Guardian of the Grove/Strategies	Auto-attacks	37025055	The melee attack bypasses accuracy checks to always hit and deals up to 4,000 damage	-
+Shattering strike	25513	RANGED	-	0	4000	0.5	ROLL	LANDING	0	5	-	-	-	Solak, Guardian of the Grove/Strategies	Auto-attacks	37025055	shatters into ranged attacks that hit players up to twelve spaces from his main target, also dealing up to 4,000 damage	-
+const:meleeRange	25513	-	-	20	20	-	-	-	0	0	-	-	-	Solak, Guardian of the Grove/Strategies	Auto-attacks	37025055	in addition to possessing a range of twenty tiles	-
+const:shatterRadius	25513	-	-	12	12	-	-	-	0	0	-	-	-	Solak, Guardian of the Grove/Strategies	Auto-attacks	37025055	hit players up to twelve spaces from his main target	-
+const:bombAutoDelay	25513	-	-	1	1	-	-	-	0	0	-	-	-	Solak, Guardian of the Grove/Strategies	Phase 1/Blight bombs	37025055	Whenever Solak applies these bombs, his melee attack will register one tick slower than it normally would.	-
+const:phase2UntargetableTicks	25513	-	-	7	7	-	-	-	0	0	-	-	-	Solak, Guardian of the Grove/Strategies	Phase 2	37025055	Solak will become unattackable for around four seconds after the core is destroyed	APX-solak-p2-untargetable
+const:phase2OpeningAutos	25513	-	-	5	5	-	-	-	0	0	-	-	-	Solak, Guardian of the Grove/Strategies	Phase 2	37025055	5/6 autoattacks	APX-solak-p2-opening
+const:domeCharges	25513	-	-	3	3	-	-	-	0	0	-	-	-	Solak, Guardian of the Grove/Strategies	Phase 2/Nature's Blessing & Blight Barrage	37025055	Each dome contains three charges of this blessing.	-
+const:consciousnessLifePoints	25523	-	-	100000	100000	-	-	-	0	0	-	-	-	Solak, Guardian of the Grove/Strategies	Phase 4	37025055	The second health bar now has 100,000 life points - this is the health of Solak's conscience	-
+const:burstFirstTicks	25513	-	-	47	47	-	-	-	0	0	-	-	-	Solak, Guardian of the Grove/Strategies	Phase 4	37025055	Burst of Nature bomb is charged ~28 seconds after the phase begins	APX-solak-burst
+const:burstIntervalTicks	25513	-	-	47	47	-	-	-	0	0	-	-	-	Solak, Guardian of the Grove/Strategies	Phase 4	37025055	and is charged every ~28 seconds hereafter	APX-solak-burst
+const:seedCatchRadius	25513	-	-	1	1	-	-	-	0	0	-	-	-	Solak, Guardian of the Grove/Strategies	Phase 1/Earthen Seed	37025055	players must stand underneath the impact zone to intercept the bomb	APX-solak-seed-zone
+const:rootArrowTicks	25513	-	-	5	5	-	-	-	0	0	-	-	-	Solak, Guardian of the Grove/Strategies	Phase 2/Blight Bombs & Roots	37025055	A few seconds later, roots will sprout up at the base tank's position in an arrow shape	APX-solak-root-arrow

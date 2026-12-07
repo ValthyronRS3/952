@@ -1,0 +1,338 @@
+{
+  "_note": "Derived read-only from the paired 950 cache by tools/verify_950_buff_bar.py.",
+  "bars": {
+    "284": {
+      "components": 69,
+      "entries": 50,
+      "head": 18
+    },
+    "291": {
+      "components": 52,
+      "entries": 50,
+      "head": 1
+    }
+  },
+  "basicAttack": {
+    "10147": {
+      "absentFrom": [
+        4252,
+        6570,
+        11073
+      ],
+      "params": {
+        "2793": 100,
+        "2794": "Basic<nbsp>Attack",
+        "2799": 0,
+        "2802": 21235,
+        "2806": 1,
+        "5542": 9,
+        "8120": 35555,
+        "8170": 1
+      },
+      "struct": 49531
+    },
+    "6738": {
+      "absentFrom": [
+        4252,
+        6570,
+        11073
+      ],
+      "params": {
+        "2793": 100,
+        "2794": "Basic<nbsp>Attack",
+        "2799": 0,
+        "2802": 23726,
+        "2806": 3,
+        "5542": 6,
+        "8120": 35567,
+        "8170": 1
+      },
+      "struct": 52795
+    }
+  },
+  "berserk": {
+    "cooldown": 100,
+    "cost": 1000,
+    "duration": 33,
+    "kind": 4,
+    "level": 76,
+    "row": 13,
+    "status": 52793,
+    "struct": 14707
+  },
+  "channels": {
+    "11": {
+      "8170": 1,
+      "cooldown": 10,
+      "cost": 250,
+      "dualWield": 0,
+      "duration": 8,
+      "hits": 4,
+      "interval": 2,
+      "kind": 2,
+      "level": 3,
+      "name": "Assault",
+      "pvpScale": 75,
+      "struct": 14704
+    },
+    "4": {
+      "8170": 4,
+      "cooldown": 34,
+      "cost": 250,
+      "dualWield": 1,
+      "duration": 8,
+      "hits": 8,
+      "interval": 1,
+      "kind": 2,
+      "level": 45,
+      "name": "Flurry",
+      "pvpScale": 0,
+      "struct": 14684
+    }
+  },
+  "driven": {
+    "14684": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 3746,
+      "literalChannelTicks": 7,
+      "name": "Flurry",
+      "route": "ability",
+      "side": 0,
+      "writer": "6570",
+      "writes": [
+        "2107",
+        "2108",
+        "3746"
+      ]
+    },
+    "14704": {
+      "8114": 1,
+      "8115": 50,
+      "barVariable": 3746,
+      "literalChannelTicks": 6,
+      "name": "Assault",
+      "route": "ability",
+      "side": 0,
+      "writer": "6570",
+      "writes": [
+        "2129",
+        "2130",
+        "3746"
+      ]
+    },
+    "14710": {
+      "8114": 2,
+      "8115": 50,
+      "barVariable": 3736,
+      "name": "Anticipation",
+      "route": "start-then-derive",
+      "side": 0,
+      "startVariable": 2141,
+      "writer": "6570+9379"
+    },
+    "32349": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 7795,
+      "name": "Phantom Guardian",
+      "route": "duration",
+      "side": 0,
+      "stackVarp": 11823,
+      "writer": "4252"
+    },
+    "39622": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 7338,
+      "name": "Spectral Scythe",
+      "route": "duration",
+      "side": 0,
+      "writer": "4252"
+    },
+    "48309": {
+      "8114": 1,
+      "8115": 50,
+      "barVariable": 3746,
+      "literalChannelTicks": 8,
+      "name": "Blood Siphon",
+      "route": "ability",
+      "side": 0,
+      "writer": "6570",
+      "writes": [
+        "7253",
+        "7254",
+        "3746"
+      ]
+    },
+    "48333": {
+      "8114": 1,
+      "8115": 60,
+      "name": "Necrosis",
+      "route": "none",
+      "side": 0,
+      "stackVarp": 10986
+    },
+    "48334": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 7246,
+      "name": "Residual Soul",
+      "route": "duration",
+      "side": 0,
+      "stackVarp": 11035,
+      "writer": "4252"
+    },
+    "48335": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 7231,
+      "name": "Skeleton Warrior",
+      "route": "duration",
+      "side": 0,
+      "stackVarp": 10997,
+      "writer": "4252"
+    },
+    "48336": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 7236,
+      "name": "Putrid Zombie",
+      "route": "duration",
+      "side": 0,
+      "writer": "4252"
+    },
+    "48337": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 7241,
+      "name": "Vengeful Ghost",
+      "route": "duration",
+      "side": 0,
+      "writer": "4252"
+    },
+    "48339": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 7265,
+      "name": "Living Death",
+      "route": "duration",
+      "side": 0,
+      "writer": "4252"
+    },
+    "48340": {
+      "8114": 1,
+      "8115": 60,
+      "name": "Bone Shield",
+      "route": "none",
+      "side": 0,
+      "stackVarp": 11065
+    },
+    "48341": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 7274,
+      "name": "Threads of Fate",
+      "route": "duration",
+      "side": 0,
+      "writer": "4252"
+    },
+    "48342": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 7277,
+      "name": "Death Invocation",
+      "route": "duration",
+      "side": 0,
+      "writer": "4252"
+    },
+    "48343": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 7280,
+      "name": "Darkness",
+      "route": "duration",
+      "side": 0,
+      "writer": "4252"
+    },
+    "48347": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 7283,
+      "name": "Split Soul",
+      "route": "duration",
+      "side": 0,
+      "writer": "4252"
+    },
+    "49073": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 7349,
+      "name": "Lord of Bones invocation",
+      "route": "duration",
+      "side": 0,
+      "writer": "4252"
+    },
+    "52791": {
+      "8114": 1,
+      "8115": 60,
+      "name": "Bloodlust",
+      "route": "none",
+      "side": 0,
+      "stackVarp": 12655
+    },
+    "52793": {
+      "8114": 1,
+      "8115": 60,
+      "barVariable": 8387,
+      "name": "Berserk",
+      "route": "duration",
+      "side": 0,
+      "writer": "4252"
+    }
+  },
+  "entryApi": {
+    "add": 10625,
+    "remove": 15426,
+    "sideParam": 8109,
+    "toggle": 10624
+  },
+  "revision": 950,
+  "settingScript": {
+    "hides": [
+      "1477:611",
+      "1477:613",
+      "1477:615",
+      "1477:617"
+    ],
+    "id": 6731
+  },
+  "slots": {
+    "1009": {
+      "attach": "1477:617",
+      "components": 69,
+      "head": 18,
+      "interface": 284,
+      "name": "Buff Bar",
+      "struct": 21313,
+      "wrapper": "1477:615"
+    },
+    "1038": {
+      "attach": "1477:613",
+      "components": 52,
+      "head": 1,
+      "interface": 291,
+      "name": "Debuff Bar",
+      "struct": 35747,
+      "wrapper": "1477:611"
+    }
+  },
+  "timerApi": {
+    "abilityStart": 6570,
+    "cyclesPerTick": 30,
+    "derive": 9379,
+    "duration": 4252,
+    "read": 11073,
+    "stacks": 11077
+  }
+}

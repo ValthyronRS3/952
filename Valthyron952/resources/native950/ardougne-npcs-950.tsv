@@ -1,0 +1,433 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 11 of 454 rows are blocked.
+#
+# 454 source rows -> 454 placed rows over 147 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS ardougne-yanille (29 Sep 2026): hand-amended after generation against the current RS3 wiki.
+# West Ardougne default (pre-Plague's End) state: the 43 Knight of Ardougne (23) rows that stood on the
+# same tiles as the Mourners were removed (multi-NPCs 347/348/357/369-372/717-719/3216 read Mourner at
+# varbit 23226 = 0, Knight only after Plague's End); King Thoros (19589, post-Plague's End) and Sir Edmond
+# (19543, arrives during Plague's End) removed; Head mourner re-identified 17551 (attack-only "Head Mourner")
+# -> 19638 (wiki infobox of Head mourner (West Ardougne): 716,19638; 716 -> 19638 at varbit 23226 = 0).
+590	2613	3294	0	0	Aemad	ardougne
+710	2573	3333	0	0	Alrena	ardougne
+4580	2572	3299	1	0	Ambassador Gimblewap	ardougne
+27	2574	3285	2	5	Archer	ardougne
+27	2574	3308	2	5	Archer	ardougne
+27	2582	3284	2	5	Archer	ardougne
+27	2582	3309	2	5	Archer	ardougne
+27	2588	3290	2	5	Archer	ardougne
+27	2588	3303	2	5	Archer	ardougne
+571	2669	3310	0	0	Baker	ardougne
+494	2614	3330	0	0	Banker	ardougne
+495	2616	3330	0	0	Banker	ardougne
+495	2619	3330	0	0	Banker	ardougne
+495	2657	3280	0	0	Banker	ardougne
+494	2657	3283	0	0	Banker	ardougne
+494	2657	3286	0	0	Banker	ardougne
+738	2574	3319	0	0	Bartender	ardougne
+723	2530	3331	0	0	Billy Rehnison	ardougne
+3209	2592	3336	0	0	Elena	ardougne
+366	2612	3324	0	0	Jerico	ardougne
+350	2559	3266	0	0	Omart	ardougne
+19610	2516	3274	0	0	Nurse Sarah	ardougne
+2945	2562	3319	0	0	Bones	ardougne
+711	2536	3314	1	0	Bravek	ardougne
+15608	2568	3273	0	0	Butler Crichton	ardougne
+15584	2569	3272	0	0	Butler Jones	ardougne
+80	2615	3266	0	0	Camel	ardougne
+80	2619	3265	0	0	Camel	ardougne
+80	2621	3266	0	0	Camel	ardougne
+4962	2683	3275	0	0	Captain Barnaby	ardougne
+19605	2495	3312	0	0	Carla	ardougne
+885	2565	3268	0	0	Ceril Carnillean	ardougne
+971	2464	3287	0	0	Chadwell	ardougne
+5138	2607	3264	0	0	Charlie	ardougne
+41	2691	3273	0	5	Chicken	ardougne
+1017	2691	3277	0	5	Chicken	ardougne
+1017	2692	3271	0	5	Chicken	ardougne
+41	2695	3274	0	5	Chicken	ardougne
+7581	2597	3265	0	0	Chief Zookeeper	ardougne
+4245	2664	3330	0	0	Chief servant	ardougne
+6341	2462	3306	0	0	Child	ardougne
+6336	2464	3302	0	0	Child	ardougne
+6342	2464	3306	0	0	Child	ardougne
+6337	2465	3301	0	0	Child	ardougne
+6339	2466	3307	0	0	Child	ardougne
+355	2467	3306	0	0	Child	ardougne
+6336	2468	3315	0	0	Child	ardougne
+6343	2469	3295	0	0	Child	ardougne
+6335	2470	3319	0	0	Child	ardougne
+355	2471	3323	0	0	Child	ardougne
+6338	2473	3295	0	0	Child	ardougne
+6334	2473	3305	0	0	Child	ardougne
+6335	2476	3307	0	0	Child	ardougne
+356	2476	3319	0	0	Child	ardougne
+6334	2478	3323	0	0	Child	ardougne
+6339	2480	3296	0	0	Child	ardougne
+6337	2481	3313	0	0	Child	ardougne
+6340	2482	3312	0	0	Child	ardougne
+6338	2485	3312	0	0	Child	ardougne
+355	2504	3318	0	0	Child	ardougne
+6345	2518	3275	0	0	Child	ardougne
+356	2523	3307	0	0	Child	ardougne
+6339	2547	3277	0	0	Child	ardougne
+8678	2615	3259	0	0	Chuck	ardougne
+785	2468	3304	0	0	Civilian	ardougne
+785	2476	3317	0	0	Civilian	ardougne
+785	2478	3291	0	0	Civilian	ardougne
+785	2492	3312	0	0	Civilian	ardougne
+786	2469	3309	0	0	Civilian	ardougne
+786	2473	3300	0	0	Civilian	ardougne
+786	2487	3308	0	0	Civilian	ardougne
+786	2488	3289	0	0	Civilian	ardougne
+787	2476	3313	0	0	Civilian	ardougne
+787	2481	3289	0	0	Civilian	ardougne
+787	2490	3313	0	0	Civilian	ardougne
+787	2491	3300	0	0	Civilian	ardougne
+713	2526	3319	0	0	Clerk	ardougne
+289	2617	3299	0	0	Councillor Halgrive	ardougne
+116	2622	3277	0	5	Cyclops	ardougne
+1001	2457	3309	0	0	Dark mage	ardougne
+290	2614	3306	0	0	Doctor Orbon	ardougne
+714	2568	3334	0	0	Edmond	ardougne
+3209	2529	3292	0	0	Elena	ardougne
+3209	2549	3317	0	0	Elena	ardougne
+3215	2536	3270	0	0	Elena	ardougne
+4247	2639	3291	0	0	Estate agent	ardougne
+845	2635	3311	0	0	Horacio	ardougne
+5081	2607	3260	0	0	Ferret	ardougne
+573	2664	3296	0	0	Fur trader	ardougne
+570	2669	3302	0	0	Gem merchant	ardougne
+9168	2663	3274	0	0	Geoff	ardougne
+103	2501	3289	0	5	Ghost	ardougne
+5345	2501	3294	0	5	Ghost	ardougne
+105	2632	3280	0	5	Grizzly bear	ardougne
+105	2633	3274	0	5	Grizzly bear	ardougne
+105	2690	3346	0	5	Grizzly bear	ardougne
+105	2691	3341	0	5	Grizzly bear	ardougne
+105	2694	3344	0	5	Grizzly bear	ardougne
+105	2699	3340	0	5	Grizzly bear	ardougne
+105	2700	3347	0	5	Grizzly bear	ardougne
+11271	2680	3290	0	0	Guard	ardougne
+32	2651	3307	0	5	Guard	ardougne
+32	2659	3309	0	5	Guard	ardougne
+32	2660	3309	0	5	Guard	ardougne
+32	2661	3309	0	5	Guard	ardougne
+32	2661	3317	0	5	Guard	ardougne
+32	2663	3301	0	5	Guard	ardougne
+32	2665	3300	0	5	Guard	ardougne
+32	2613	3340	0	5	Guard	ardougne
+32	2617	3338	0	5	Guard	ardougne
+32	2622	3338	0	5	Guard	ardougne
+15583	2570	3275	0	0	Guard	ardougne
+19638	2540	3286	0	0	Head mourner	ardougne
+889	2574	3273	0	0	Henryeta Carnillean	ardougne
+21	2630	3288	0	5	Hero	ardougne
+21	2647	3306	0	5	Hero	ardougne
+21	2667	3315	0	5	Hero	ardougne
+19608	2540	3305	0	0	Jethick	ardougne
+2949	2562	3320	0	0	Jimmy Dazzler	ardougne
+2932	2437	3347	0	0	Jorral	ardougne
+2245	2518	3255	0	5	Khazard trooper	ardougne
+475	2454	3301	0	5	Khazard trooper	ardougne
+475	2458	3298	0	5	Khazard trooper	ardougne
+477	2457	3302	0	5	Khazard warlord	ardougne
+349	2556	3266	0	0	Kilron	ardougne
+19546	2577	3298	1	0	King Lathas	ardougne
+23	2582	3297	0	5	Knight of Ardougne	ardougne
+23	2652	3318	0	5	Knight of Ardougne	ardougne
+23	2653	3300	0	5	Knight of Ardougne	ardougne
+23	2669	3298	0	5	Knight of Ardougne	ardougne
+23	2671	3313	0	5	Knight of Ardougne	ardougne
+19646	2439	3316	0	0	Koftik	ardougne
+19646	2549	3315	0	0	Koftik	ardougne
+19646	2529	3289	0	0	Koftik	ardougne
+591	2615	3292	0	0	Kortan	ardougne
+# NPCSPAWNS3 kandarin-karamja-edges (29 Sep 2026): Ardougne Zoo Larry resolved from the wiki. Both rows were 1780 =
+# Larry (cape merchant, team capes). [[Larry]] pins parent 7574 at 2592,3264 (varbit 13734: 0 -> hidden) and parent
+# 8693 at 2596,3266 (varbit 10430: 0 -> 5424 Larry, Talk/Tuxedo-time/Hide-n-Seek): one Larry, 5424, in the default world.
+5424	2596	3266	0	0	Larry	ardougne
+16867	2611	3301	0	0	Leo	ardougne
+8346	2574	3321	0	0	Local thug	ardougne
+24	2614	3318	0	5	Man	ardougne
+24	2621	3293	0	5	Man	ardougne
+351	2465	3307	0	5	Man	ardougne
+351	2481	3293	0	5	Man	ardougne
+351	2507	3325	0	5	Man	ardougne
+729	2536	3308	0	0	Man	ardougne
+728	2540	3308	0	0	Man	ardougne
+9166	2659	3272	0	0	Marion	ardougne
+19607	2531	3333	0	0	Martha Rehnison	ardougne
+724	2531	3330	1	0	Milli Rehnison	ardougne
+2328	2683	3323	0	0	Wizard Cromperty	ardougne
+132	2600	3275	0	5	Monkey	ardougne
+132	2600	3279	0	5	Monkey	ardougne
+132	2603	3279	0	5	Monkey	ardougne
+132	2603	3281	0	5	Monkey	ardougne
+132	2604	3277	0	5	Monkey	ardougne
+1463	2600	3276	0	0	Monkey	ardougne
+1463	2601	3276	0	0	Monkey	ardougne
+1463	2601	3277	0	0	Monkey	ardougne
+1463	2601	3278	0	0	Monkey	ardougne
+1463	2602	3279	0	0	Monkey	ardougne
+1463	2602	3282	0	0	Monkey	ardougne
+1463	2604	3276	0	0	Monkey	ardougne
+1463	2605	3280	0	0	Monkey	ardougne
+1463	2605	3281	0	0	Monkey	ardougne
+1463	2606	3280	0	0	Monkey	ardougne
+1469	2595	3277	0	0	Monkey minder	ardougne
+7572	2602	3274	0	0	Monkey minder	ardougne
+7573	2608	3279	0	0	Monkey minder	ardougne
+8953	2523	3292	0	0	Mourner	ardougne
+8953	2536	3294	0	0	Mourner	ardougne
+8953	2538	3321	0	0	Mourner	ardougne
+8953	2543	3329	0	0	Mourner	ardougne
+8953	2501	3315	0	0	Mourner	ardougne
+8953	2513	3325	0	0	Mourner	ardougne
+8953	2526	3279	0	0	Mourner	ardougne
+8953	2528	3297	0	0	Mourner	ardougne
+8953	2535	3288	0	0	Mourner	ardougne
+8953	2548	3287	0	0	Mourner	ardougne
+8953	2550	3332	0	0	Mourner	ardougne
+8953	2553	3328	0	0	Mourner	ardougne
+8953	2554	3331	0	0	Mourner	ardougne
+8953	2518	3309	0	0	Mourner	ardougne
+8953	2526	3303	0	0	Mourner	ardougne
+8953	2543	3309	0	0	Mourner	ardougne
+8953	2550	3319	0	0	Mourner	ardougne
+8953	2552	3319	0	0	Mourner	ardougne
+8953	2542	3326	0	0	Mourner	ardougne
+8953	2545	3324	0	0	Mourner	ardougne
+8953	2545	3327	0	0	Mourner	ardougne
+8953	2552	3326	0	0	Mourner	ardougne
+8953	2553	3322	0	0	Mourner	ardougne
+8953	2553	3324	0	0	Mourner	ardougne
+8953	2547	3326	0	0	Mourner	ardougne
+8953	2549	3322	0	0	Mourner	ardougne
+8953	2550	3326	0	0	Mourner	ardougne
+8953	2552	3323	0	0	Mourner	ardougne
+8953	2551	3324	1	0	Mourner	ardougne
+8953	2551	3327	1	0	Mourner	ardougne
+8953	2559	3303	0	0	Mourner	ardougne
+8953	2559	3305	0	0	Mourner	ardougne
+8953	2561	3303	0	0	Mourner	ardougne
+8953	2561	3305	0	0	Mourner	ardougne
+8953	2513	3294	0	0	Mourner	ardougne
+8953	2518	3320	0	0	Mourner	ardougne
+8953	2530	3274	0	0	Mourner	ardougne
+8953	2535	3296	0	0	Mourner	ardougne
+8953	2546	3330	0	0	Mourner	ardougne
+8953	2534	3273	0	0	Mourner	ardougne
+8953	2539	3273	0	0	Mourner	ardougne
+8953	2560	3288	0	0	Mourner	ardougne
+8953	2582	3329	0	0	Mourner	ardougne
+26746	2644	3348	0	0	Farmer in need (easy)	ardougne
+20	2571	3306	0	5	Paladin	ardougne
+20	2572	3299	0	5	Paladin	ardougne
+20	2572	3303	0	5	Paladin	ardougne
+20	2577	3308	0	5	Paladin	ardougne
+20	2581	3286	0	5	Paladin	ardougne
+20	2581	3299	0	5	Paladin	ardougne
+20	2583	3292	0	5	Paladin	ardougne
+20	2572	3292	1	5	Paladin	ardougne
+20	2577	3295	1	5	Paladin	ardougne
+20	2578	3285	1	5	Paladin	ardougne
+20	2581	3286	1	5	Paladin	ardougne
+20	2581	3307	1	5	Paladin	ardougne
+20	2582	3306	1	5	Paladin	ardougne
+20	2584	3288	1	5	Paladin	ardougne
+20	2584	3304	1	5	Paladin	ardougne
+20	2585	3290	1	5	Paladin	ardougne
+20	2586	3289	1	5	Paladin	ardougne
+20	2586	3303	1	5	Paladin	ardougne
+20	2587	3291	1	5	Paladin	ardougne
+20	2588	3301	1	5	Paladin	ardougne
+2256	2653	3315	0	5	Paladin	ardougne
+2256	2657	3307	0	5	Paladin	ardougne
+1216	2611	3285	0	0	Parroty Pete	ardougne
+5445	2596	3270	0	0	Penguin	ardougne
+131	2592	3269	0	5	Penguin	ardougne
+131	2594	3271	0	5	Penguin	ardougne
+131	2596	3269	0	5	Penguin	ardougne
+6891	2598	3272	0	0	Penguin keeper	ardougne
+15612	2573	3268	0	0	Philipe Carnillean	ardougne
+109	2601	3269	0	5	Pit Scorpion	ardougne
+109	2604	3272	0	5	Pit Scorpion	ardougne
+109	2605	3268	0	5	Pit Scorpion	ardougne
+109	2606	3271	0	5	Pit Scorpion	ardougne
+714	2566	3334	0	0	Edmond	ardougne
+711	2535	3314	1	0	Bravek	ardougne
+31	2616	3308	0	0	Priest	ardougne
+358	2529	3285	0	0	Priest	ardougne
+843	2644	3274	0	0	RPDT employee	ardougne
+843	2644	3276	0	0	RPDT employee	ardougne
+843	2647	3271	0	0	RPDT employee	ardougne
+47	2461	3293	0	5	Rat	ardougne
+47	2462	3300	0	5	Rat	ardougne
+47	2463	3285	0	5	Rat	ardougne
+47	2464	3310	0	5	Rat	ardougne
+47	2465	3295	0	5	Rat	ardougne
+47	2466	3294	0	5	Rat	ardougne
+47	2466	3299	0	5	Rat	ardougne
+47	2467	3322	0	5	Rat	ardougne
+47	2468	3326	0	5	Rat	ardougne
+47	2470	3314	0	5	Rat	ardougne
+47	2470	3318	0	5	Rat	ardougne
+47	2470	3321	0	5	Rat	ardougne
+47	2471	3298	0	5	Rat	ardougne
+47	2471	3316	0	5	Rat	ardougne
+47	2472	3314	0	5	Rat	ardougne
+47	2472	3324	0	5	Rat	ardougne
+47	2473	3326	0	5	Rat	ardougne
+47	2474	3301	0	5	Rat	ardougne
+47	2475	3303	0	5	Rat	ardougne
+47	2476	3293	0	5	Rat	ardougne
+47	2476	3322	0	5	Rat	ardougne
+47	2477	3286	0	5	Rat	ardougne
+47	2477	3298	0	5	Rat	ardougne
+47	2477	3301	0	5	Rat	ardougne
+47	2477	3324	0	5	Rat	ardougne
+47	2478	3285	0	5	Rat	ardougne
+47	2478	3304	0	5	Rat	ardougne
+47	2479	3313	0	5	Rat	ardougne
+47	2480	3294	0	5	Rat	ardougne
+47	2480	3306	0	5	Rat	ardougne
+47	2480	3315	0	5	Rat	ardougne
+47	2481	3300	0	5	Rat	ardougne
+47	2482	3306	0	5	Rat	ardougne
+47	2484	3294	0	5	Rat	ardougne
+47	2484	3300	0	5	Rat	ardougne
+47	2484	3304	0	5	Rat	ardougne
+47	2484	3307	0	5	Rat	ardougne
+47	2486	3281	0	5	Rat	ardougne
+47	2486	3292	0	5	Rat	ardougne
+47	2486	3296	0	5	Rat	ardougne
+47	2486	3300	0	5	Rat	ardougne
+47	2486	3313	0	5	Rat	ardougne
+47	2487	3286	0	5	Rat	ardougne
+47	2487	3303	0	5	Rat	ardougne
+47	2488	3305	0	5	Rat	ardougne
+47	2488	3319	0	5	Rat	ardougne
+47	2489	3284	0	5	Rat	ardougne
+47	2489	3302	0	5	Rat	ardougne
+47	2490	3321	0	5	Rat	ardougne
+47	2490	3323	0	5	Rat	ardougne
+47	2492	3303	0	5	Rat	ardougne
+47	2499	3330	0	5	Rat	ardougne
+47	2500	3331	0	5	Rat	ardougne
+47	2503	3330	0	5	Rat	ardougne
+47	2506	3331	0	5	Rat	ardougne
+47	2508	3330	0	5	Rat	ardougne
+47	2514	3330	0	5	Rat	ardougne
+47	2514	3334	0	5	Rat	ardougne
+47	2517	3332	0	5	Rat	ardougne
+47	2518	3329	0	5	Rat	ardougne
+47	2521	3329	0	5	Rat	ardougne
+47	2525	3334	0	5	Rat	ardougne
+47	2529	3328	0	5	Rat	ardougne
+47	2530	3332	0	5	Rat	ardougne
+47	2532	3330	0	5	Rat	ardougne
+47	2535	3332	0	5	Rat	ardougne
+720	2542	3306	0	0	Recruiter	ardougne
+11272	2682	3288	0	0	Registrar	ardougne
+11303	2663	3334	0	0	Rick	ardougne
+16880	2655	3310	0	0	Sandwich lady	ardougne
+15630	2565	3269	1	0	Sarsaparilla	ardougne
+107	2602	3267	0	5	Scorpion	ardougne
+107	2603	3270	0	5	Scorpion	ardougne
+107	2607	3268	0	5	Scorpion	ardougne
+2345	2609	3344	0	0	Sick-looking sheep (1)	ardougne
+2345	2610	3343	0	0	Sick-looking sheep (1)	ardougne
+2345	2610	3345	0	0	Sick-looking sheep (1)	ardougne
+574	2655	3302	0	0	Silk merchant	ardougne
+569	2659	3316	0	0	Silver merchant	ardougne
+128	2610	3274	0	5	Snake	ardougne
+128	2610	3275	0	5	Snake	ardougne
+128	2615	3276	0	5	Snake	ardougne
+128	2616	3275	0	5	Snake	ardougne
+128	2616	3276	0	5	Snake	ardougne
+9170	2666	3277	0	0	Sparky	ardougne
+572	2659	3296	0	0	Spice seller	ardougne
+19606	2531	3331	0	0	Ted Rehnison	ardougne
+7563	2632	3313	0	0	Tool leprechaun	ardougne
+6138	2665	3311	0	0	Town crier	ardougne
+481	2502	3261	0	0	Tracker gnome 1	ardougne
+482	2524	3257	0	0	Tracker gnome 2	ardougne
+89	2629	3266	0	5	Unicorn	ardougne
+89	2634	3265	0	5	Unicorn	ardougne
+15	2584	3305	0	5	Warrior woman	ardougne
+15	2585	3289	0	5	Warrior woman	ardougne
+15	2587	3291	0	5	Warrior woman	ardougne
+15	2629	3295	0	5	Warrior woman	ardougne
+15	2632	3299	0	5	Warrior woman	ardougne
+95	2616	3283	0	5	Wolf	ardougne
+95	2620	3283	0	5	Wolf	ardougne
+95	2447	3287	0	5	Wolf	ardougne
+95	2450	3284	0	5	Wolf	ardougne
+95	2454	3280	0	5	Wolf	ardougne
+95	2458	3274	0	5	Wolf	ardougne
+95	2462	3274	0	5	Wolf	ardougne
+95	2465	3273	0	5	Wolf	ardougne
+95	2465	3275	0	5	Wolf	ardougne
+95	2470	3272	0	5	Wolf	ardougne
+95	2472	3274	0	5	Wolf	ardougne
+95	2477	3275	0	5	Wolf	ardougne
+95	2478	3272	0	5	Wolf	ardougne
+95	2480	3274	0	5	Wolf	ardougne
+95	2483	3273	0	5	Wolf	ardougne
+95	2485	3269	0	5	Wolf	ardougne
+95	2489	3269	0	5	Wolf	ardougne
+25	2612	3316	0	5	Woman	ardougne
+25	2574	3321	1	5	Woman	ardougne
+25	2621	3293	1	5	Woman	ardougne
+352	2453	3307	0	5	Woman	ardougne
+361	2463	3317	0	5	Woman	ardougne
+363	2468	3290	0	5	Woman	ardougne
+354	2470	3290	0	5	Woman	ardougne
+354	2472	3296	0	5	Woman	ardougne
+360	2472	3307	0	5	Woman	ardougne
+353	2473	3288	0	5	Woman	ardougne
+363	2474	3323	0	5	Woman	ardougne
+363	2479	3311	0	5	Woman	ardougne
+352	2480	3300	0	5	Woman	ardougne
+361	2481	3294	0	5	Woman	ardougne
+362	2482	3286	0	5	Woman	ardougne
+354	2483	3318	0	5	Woman	ardougne
+354	2483	3324	0	5	Woman	ardougne
+361	2485	3315	0	5	Woman	ardougne
+354	2488	3296	0	5	Woman	ardougne
+362	2489	3295	0	5	Woman	ardougne
+360	2492	3314	0	5	Woman	ardougne
+353	2504	3326	0	5	Woman	ardougne
+353	2509	3314	0	5	Woman	ardougne
+354	2510	3318	0	5	Woman	ardougne
+352	2511	3322	0	5	Woman	ardougne
+363	2513	3315	0	5	Woman	ardougne
+361	2519	3277	0	5	Woman	ardougne
+354	2524	3271	0	5	Woman	ardougne
+362	2537	3324	0	5	Woman	ardougne
+352	2540	3279	0	5	Woman	ardougne
+353	2545	3278	0	5	Woman	ardougne
+360	2550	3272	0	5	Woman	ardougne
+13948	2568	3280	0	0	Xenia	ardougne
+589	2660	3291	0	0	Zenesha	ardougne
+5316	2497	3292	0	5	Zombie	ardougne
+5298	2499	3286	0	5	Zombie	ardougne
+5300	2500	3283	0	5	Zombie	ardougne
+5303	2506	3284	0	5	Zombie	ardougne
+5318	2511	3287	0	5	Zombie	ardougne
+7571	2603	3284	0	0	Zookeeper	ardougne
+28	2611	3269	0	0	Zookeeper	ardougne
+7570	2619	3279	0	0	Zookeeper	ardougne

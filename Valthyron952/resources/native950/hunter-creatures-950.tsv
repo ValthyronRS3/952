@@ -1,0 +1,122 @@
+# Hunter fourth pass (950) - every ordinary trap/falconry creature the port can catch.
+#
+# Levels, experience, Summoning gates, bait and rewards come from the modern RS3 wiki
+# (https://runescape.wiki); every id was decoded from the read-only 950 cache by
+# tools/Native950HunterMorphProbe.java and is SHA-256 pinned in hunter-fourthpass-950.properties.
+#
+# XP POLICY: the five bird-snare values below are the CURRENT wiki values, which the
+# "Early-Game Rebalance" of 16 February 2026 set (crimson swift 20->22, golden warbler
+# 39->41, copper longtail 34->55, cerulean twitch 56->61, tropical wagtail 170->100).
+# The 2024-era values that shipped with revision 950 were 20/39/34/56/170. The current
+# wiki value is used because the fourth-pass brief makes the modern RS3 wiki the source of
+# truth for mechanics, Hunter XP is not stored anywhere in the cache (so the cache cannot
+# settle it), and every other creature row here is a current wiki value - mixing the two
+# eras would make the table internally inconsistent. See reports/hunter.md.
+#
+# Columns (tab separated):
+#  1 name           display name, used only in messages and reports
+#  2 npcIds         comma separated 950 NPC ids that this row catches. For the Summoning pets
+#                   (gecko, raccoon, monkey, squirrel) the ids are the colour-variant lists the
+#                   creature's own wiki page publishes (Baby gecko (Hunter) 6917/7285-7288,
+#                   Baby monkey (Hunter) 6944/7228-7236, Baby raccoon (Hunter) 6997/7275/7276,
+#                   Baby squirrel (Hunter) 6921/7309-7312), each confirmed against dumps/npcs.txt
+#                   and against the wiki NPC map coordinates in data/npcs/spawns.json. The gecko
+#                   row also keeps the three adult "Gecko" ids 7289/7290/7292, because
+#                   Baby gecko (Hunter) states "Adult geckos can also be found and caught".
+#  3 trap           SNARE | BOX | DEADFALL | NET | FALCONRY
+#  4 level          Hunter level required
+#  5 xp             Hunter experience per catch (base XP handed to Skills.addXp)
+#  6 summoning      Summoning level required, 0 when none
+#  7 multiAgility   Agility level from which a multi-catch (2-6) is GUARANTEED; below it the
+#                   chance scales linearly with Agility. 0 when the creature never multi-catches.
+#                   Per-creature values: chinchompa 70, carnivorous chinchompa 77, cobalt 42,
+#                   viridian 64, azure 81, crimson 94, crystal 99 skillchompa (each creature's
+#                   own wiki page, "Guaranteed minimum 2 at level N Agility").
+#  8 bait           bait item id, 0 when the creature has none
+#  9 baitRequired   1 when the catch is impossible without the bait, 0 when it only helps
+# 10 caught         object id the trap morphs into on a catch, -1 for anchored traps
+#                   (deadfall/net) whose morphs come from hunter-traps-950.tsv
+# 11 rewards        id:min:max;... - the FIRST reward is the one multiAgility scales
+#
+name	npcIds	trap	level	xp	summoning	multiAgility	bait	baitRequired	caught	rewards
+# --- bird snaring (Bird snare, Template:Bird Snare Table) -------------------------------
+Crimson swift	5073	SNARE	1	22	0	0	0	0	19180	10088:5:10;9978:1:1;526:1:1
+Golden warbler	5075	SNARE	5	41	0	0	0	0	19184	10090:5:10;9978:1:1;526:1:1
+Copper longtail	5076	SNARE	9	55	0	0	0	0	19186	10091:5:10;9978:1:1;526:1:1
+Cerulean twitch	5074	SNARE	11	61	0	0	0	0	19182	10089:5:10;9978:1:1;526:1:1
+Tropical wagtail	5072	SNARE	19	100	0	0	0	0	19178	10087:5:10;9978:1:1;526:1:1
+Wimpy bird	7031	SNARE	39	167	0	0	12580	0	28930	11525:5:10;9978:1:1;526:1:1
+# --- box trapping (Box trap, Template:Box Trap Table) -----------------------------------
+Ferret	5081	BOX	27	115.2	0	0	2132	0	19189	10092:1:1
+Gecko	6917,7285,7286,7287,7288,7289,7290,7292	BOX	27	100	10	0	0	0	19190	12184:1:1
+Raccoon	6997,7275,7276	BOX	27	100	80	0	0	0	19191	12199:1:1
+Monkey	6944,7228,7229,7230,7231,7232,7233,7234,7235,7236	BOX	27	100	95	0	1964	1	28925	12496:1:1
+Cobalt skillchompa	19440	BOX	27	121	0	42	9994	0	91230	31595:1:1
+Viridian skillchompa	19441	BOX	46	176	0	64	9994	0	91231	31596:1:1
+Chinchompa	5079	BOX	53	198.4	0	70	9994	0	28557	10033:1:1
+Carnivorous chinchompa	5080	BOX	63	230.5	0	77	9996	0	28558	10034:1:1
+Pawya	7012	BOX	66	400	0	0	5972	1	28928	12535:1:1;526:1:1
+Azure skillchompa	19442	BOX	68	199	0	81	9994	0	91232	31597:1:1
+Grenwall	7010	BOX	77	726	0	0	12535	1	28929	12539:18:21;526:1:1
+Crimson skillchompa	19443	BOX	89	309	0	94	9994	0	91233	31598:1:1
+Crystal skillchompa	24807	BOX	97	410	0	99	9994	0	97413	40995:1:1
+# --- deadfall trapping (Deadfall trapping) ---------------------------------------------
+Wild kebbit	5089	DEADFALL	23	128	0	0	2132	0	-1	10113:1:1;526:1:1
+Barb-tailed kebbit	5088	DEADFALL	33	93	0	0	10138	0	-1	10129:1:1;526:1:1
+Prickly kebbit	5086	DEADFALL	37	155	0	0	6006	0	-1	10105:1:1;526:1:1
+Diseased kebbit	7039	DEADFALL	48	200	0	0	12574	0	-1	12567:1:1;526:1:1
+Sabre-toothed kebbit	5087	DEADFALL	51	200	0	0	2132	0	-1	10109:1:1;526:1:1
+# --- net trapping (Net trapping) --------------------------------------------------------
+Green salamander	5117	NET	29	76	0	0	10142	0	-1	10149:1:1
+Baby squirrel	6921,7309,7310,7311,7312	NET	29	29	60	0	12130	1	-1	12490:1:1
+Orange salamander	5114	NET	47	204	0	0	10143	0	-1	10146:1:1
+Penguin	8688,8689,8690,8691,8692	NET	50	250	0	0	341	0	-1	14832:1:1
+Red salamander	5115	NET	59	224	0	0	10144	0	-1	10147:1:1
+Black salamander	5116	NET	67	517	0	0	10145	0	-1	10148:1:1
+# --- falconry (Falconry) ----------------------------------------------------------------
+Spotted kebbit	5098	FALCONRY	43	42	0	0	0	0	-1	10125:1:1;526:1:1
+Dark kebbit	5099	FALCONRY	57	99	0	0	0	0	-1	10115:1:1;526:1:1
+Dashing kebbit	5100	FALCONRY	69	156	0	0	0	0	-1	10127:1:1;526:1:1
+#
+# big8 arc pass: Tortle (Whale's Maw; 22997/22998) - Hunter 90, 329 XP, shell chippings (wiki Tortle, Hunter info +
+# loot). The uncommon chime and rare taijitu finds are paid by the Arc module (Native950ArcGathering). Ornate tortles
+# live only on uncharted isles and are not added.
+Tortle	22997,22998	TORTLE	90	329	0	0	0	0	104015	37776:1:1
+# big8 arc pass: Ornate tortle 22999 (uncharted isles) - Hunter 96, 698 XP, shiny shell chippings; caught morph 104017 (a
+# Tortle trap [Check] variant: the wiki lists 104015/104017/104019 without saying which creature each shows).
+Ornate tortle	22999	TORTLE	96	698	0	0	0	0	104017	37777:1:1
+# BIG8P2 dnd: jadinkos in marasamaw plants (wiki Template:Marasamaw Plant Table/Anachronia - levels 80-90, XP, primary
+# vine drop; god jadinkos from the Herblore Habitat table, 81 Hunter, 453 XP). Seed and '(unchecked)' drops not rolled.
+# The shaking-plant form per jadinko is not published: the ten 56819-56828 [Check] forms follow the Herblore Habitat
+# table's order, 113936-113938 (added with Anachronia) the three tracking jadinkos.
+Common jadinko	13119	MARASAMAW	80	200	0	0	0	0	56819	19971:1:1
+Shadow jadinko	26573	MARASAMAW	81	473	0	0	0	0	113936	19977:1:1
+Igneous jadinko	13143	MARASAMAW	84	500	0	0	0	0	56820	19980:1:1
+Cannibal jadinko	13155	MARASAMAW	85	510	0	0	0	0	56821	19975:1:1
+Aquatic jadinko	13142	MARASAMAW	86	570	0	0	0	0	56822	19976:1:1
+Amphibious jadinko	13130	MARASAMAW	87	450	0	0	0	0	56823	19972:1:1
+Carrion jadinko	13154	MARASAMAW	88	635	0	0	0	0	56824	19974:1:1
+Diseased jadinko	26574	MARASAMAW	88	500	0	0	0	0	113937	19979:1:1
+Camouflaged jadinko	26575	MARASAMAW	89	515	0	0	0	0	113938	19978:1:1
+Draconic jadinko	13131	MARASAMAW	90	554	0	0	0	0	56825	19973:1:1
+Saradomin jadinko	13163	MARASAMAW	81	453	0	0	0	0	56826	19981:1:1
+Guthix jadinko	13164	MARASAMAW	81	453	0	0	0	0	56827	19982:1:1
+Zamorak jadinko	13165	MARASAMAW	81	453	0	0	0	0	56828	19983:1:1
+#
+# SKILLS11 hunter (28 Sep 2026): Magic box (wiki "Magic box": level 71, 450 XP, the caught imp becomes an Imp-in-a-box (2)
+# 10027 and the magic box itself is used up; black/red/white/yellow beads "increase the catch rate" - the bait column names
+# the red bead and Native950HunterTraps accepts any of the four). NPCs 708 (wiki Imp id), 709 and 6211 are the placed "Imp"s.
+Imp	708,709,6211	MAGIC_BOX	71	450	0	0	1470	0	19226	10027:1:1
+# SKILLS11 hunter: Rabbit snaring (wiki "Rabbit snaring" + "White rabbit": level 27, 144 XP, raw rabbit + bones + rabbit
+# foot). The white rabbit is a spotanim flushed out of a Rabbit burrow (Native950HunterRabbits), so it has no NPC ("-").
+White rabbit	-	RABBIT_SNARE	27	144	0	0	0	0	19335	3226:1:1;526:1:1;10134:1:1
+# SKILLS15 hunter (4 Oct 2026): Yellow salamander (wiki "Yellow salamander": NPC 26576, "level 86 Hunter", Hunter info xp = 450,
+# trap = Net trap, "Southern Hunter Area on Anachronia", "immediately released upon being caught ... no item or weapon version").
+# No guaranteed reward ("-"); its loot (compacted hides "Uncommon", reinforced dinosaur pelt 1/1000, dinosaur rib bone 1/1000)
+# is rolled by Native950HunterSkills15Traps.extraLoot. "The traps can't be smoked or baited": no bait.
+Yellow salamander	26576	NET	86	450	0	0	0	0	-1	-
+# SKILLS15 hunter: Plover bird (wiki "Plover bird": NPC 24493, "require level 73 Hunter to catch and reward 578.5 Hunter
+# experience", "set up a trap using the nearby rockodiles and a log", Loot main "Plover bird (item)" Always = item 40302).
+# LIMIT: the 30 Menaphos reputation and the Insects of the Desert secondaries (pygmy giant scarab, clicker kalphite) need the
+# Menaphos reputation/activity systems, which do not exist natively.
+Plover bird	24493	DEADFALL	73	578.5	0	0	0	0	-1	40302:1:1

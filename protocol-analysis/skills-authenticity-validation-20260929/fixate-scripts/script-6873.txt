@@ -1,0 +1,138 @@
+SCRIPT 6873 SWITCHES []
+0 0511 push         (0, 2345)
+1 0592 istore       0
+2 0511 push         (0, 2343)
+3 0592 istore       1
+4 0511 push         (0, 2344)
+5 0592 istore       2
+6 0511 push         (0, 0)
+7 0592 istore       3
+8 0511 push         (0, 0)
+9 0592 istore       4
+10 0511 push         (0, 0)
+11 0592 istore       5
+12 0511 push         (2, '')
+13 0717 sstore       0
+14 035e iload        0
+15 0511 push         (0, -1)
+16 0412 branch_ne    1
+17 0713 branch       118
+18 035e iload        1
+19 0511 push         (0, -1)
+20 0412 branch_ne    1
+21 0713 branch       114
+22 035e iload        0
+23 08ac              0
+24 0592 istore       4
+25 035e iload        3
+26 035e iload        4
+27 03f2              1
+28 0713 branch       106
+29 0511 push         (0, 85918200)
+30 0511 push         (0, 3)
+31 035e iload        5
+32 0691              0
+33 0511 push         (0, 18)
+34 0511 push         (0, 18)
+35 0511 push         (0, 0)
+36 0511 push         (0, 0)
+37 08c3              0
+38 035e iload        3
+39 0511 push         (0, 2)
+40 00c2              0
+41 0511 push         (0, 0)
+42 0647 branch_eq    1
+43 0713 branch       10
+44 0511 push         (0, 5)
+45 0511 push         (0, 35)
+46 035e iload        3
+47 0511 push         (0, 12)
+48 051e multiply     0
+49 001d add          0
+50 0511 push         (0, 0)
+51 0511 push         (0, 0)
+52 0828              0
+53 0713 branch       11
+54 0511 push         (0, 5)
+55 0511 push         (0, 35)
+56 035e iload        3
+57 0511 push         (0, 1)
+58 0730              0
+59 0511 push         (0, 12)
+60 051e multiply     0
+61 001d add          0
+62 0511 push         (0, 2)
+63 0511 push         (0, 0)
+64 0828              0
+65 0511 push         (0, 1)
+66 01a5              0
+67 0511 push         (0, 0)
+68 0511 push         (0, 0)
+69 035e iload        1
+70 035e iload        3
+71 067c              0
+72 008f              0
+73 0511 push         (0, 1)
+74 0511 push         (2, 'Select-primary-colour')
+75 083c              0
+76 0030 getvarbit    176128
+77 0511 push         (0, 1)
+78 0647 branch_eq    1
+79 0713 branch       3
+80 0511 push         (0, 2)
+81 0511 push         (2, 'Select-secondary-colour')
+82 083c              0
+83 035e iload        5
+84 0511 push         (0, 1)
+85 001d add          0
+86 0592 istore       5
+87 0511 push         (0, 85918200)
+88 0511 push         (0, 5)
+89 035e iload        5
+90 0691              0
+91 035e iload        3
+92 0511 push         (0, 2)
+93 00c2              0
+94 0511 push         (0, 0)
+95 0647 branch_eq    1
+96 0713 branch       10
+97 0511 push         (0, 4)
+98 0511 push         (0, 34)
+99 035e iload        3
+100 0511 push         (0, 12)
+101 051e multiply     0
+102 001d add          0
+103 0511 push         (0, 0)
+104 0511 push         (0, 0)
+105 0828              0
+106 0713 branch       11
+107 0511 push         (0, 4)
+108 0511 push         (0, 34)
+109 035e iload        3
+110 0511 push         (0, 1)
+111 0730              0
+112 0511 push         (0, 12)
+113 051e multiply     0
+114 001d add          0
+115 0511 push         (0, 2)
+116 0511 push         (0, 0)
+117 0828              0
+118 0511 push         (0, 20)
+119 0511 push         (0, 20)
+120 0511 push         (0, 0)
+121 0511 push         (0, 0)
+122 08c3              0
+123 0511 push         (0, 0)
+124 025a sload        0
+125 0895 gosub        14990
+126 035e iload        5
+127 0511 push         (0, 1)
+128 001d add          0
+129 0592 istore       5
+130 035e iload        3
+131 0511 push         (0, 1)
+132 001d add          0
+133 0592 istore       3
+134 0713 branch       -110
+135 0895 gosub        6875
+136 0495 return       0

@@ -1,0 +1,31 @@
+0000 0511 push         (2, 'Action Bar Preset ')
+0001 035e iload        0
+0002 0511 push         (0, 10)
+0003 02b5              0
+0004 0267              2
+0005 0717 sstore       0
+0006 035e iload        0
+0007 0895 gosub        17470
+0008 0592 istore       1
+0009 035e iload        1
+0010 0511 push         (0, 0)
+0011 0412 branch_ne    1
+0012 0713 branch       6
+0013 0511 push         (0, 0)
+0014 0511 push         (0, 36)
+0015 0511 push         (0, 15485)
+0016 035e iload        1
+0017 067c              0
+0018 0717 sstore       0
+0019 035e iload        0
+0020 0511 push         (0, 10)
+0021 02b5              0
+0022 0511 push         (2, ': ')
+0023 025a sload        0
+0024 0267              3
+0025 0717 sstore       0
+0026 025a sload        0
+0027 0495 return       0
+0028 0511 push         (2, '')
+0029 0495 return       0
+SWITCHES []

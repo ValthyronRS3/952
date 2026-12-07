@@ -1,0 +1,27 @@
+0000 0511 push         (0, 0)
+0001 0592 istore       1
+0002 035e iload        0
+0003 051a switch       0
+0004 0713 branch       17
+0005 01ca getvar       1791488
+0006 0592 istore       1
+0007 0713 branch       14
+0008 01ca getvar       1791744
+0009 0592 istore       1
+0010 0713 branch       11
+0011 01ca getvar       1792000
+0012 0592 istore       1
+0013 0713 branch       8
+0014 01ca getvar       1792256
+0015 0592 istore       1
+0016 0713 branch       5
+0017 01ca getvar       1792512
+0018 0592 istore       1
+0019 0713 branch       2
+0020 01ca getvar       2308864
+0021 0592 istore       1
+0022 035e iload        1
+0023 0495 return       0
+0024 0511 push         (0, 0)
+0025 0495 return       0
+SWITCHES [{1: 1, 2: 4, 3: 7, 4: 10, 5: 13, 6: 16}]

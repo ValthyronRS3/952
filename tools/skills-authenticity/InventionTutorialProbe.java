@@ -1,0 +1,11 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.*;import java.nio.file.*;import java.nio.charset.StandardCharsets;import java.util.*;import com.google.gson.GsonBuilder;
+public final class InventionTutorialProbe {
+ public static void main(String[] a)throws Exception{
+  Cache.initFlatReadOnly(Paths.get(a[0]));Path out=Paths.get(a[1]);Files.createDirectories(out);Map<String,Object> data=new LinkedHashMap<>();List<Map<String,Object>> items=new ArrayList<>();
+  for(int id=1;id<65535;id++){ItemDefinitions d=Native950CacheItems.definition(id);if(d==null||d.name==null||!(d.name.startsWith("Doc's")||d.name.equalsIgnoreCase("Inventor's tools")||d.name.equalsIgnoreCase("Bag of materials")||d.name.equalsIgnoreCase("Augmented flowers")||d.name.equalsIgnoreCase("Purple flowers")))continue;Map<String,Object> r=new LinkedHashMap<>();r.put("id",id);r.put("name",d.name);r.put("params",d.clientScriptData);r.put("options",d.inventoryOptions);r.put("stackable",d.stackable);items.add(r);}data.put("items",items);
+  List<Map<String,Object>> actors=new ArrayList<>();for(int id:new int[]{22151,22152,22153,25106}){NPCDefinitions d=NPCDefinitions.getNPCDefinitions(id);Map<String,Object> r=new LinkedHashMap<>();r.put("id",id);r.put("name",d.name);r.put("options",d.menuOptions);for(java.lang.reflect.Field f:NPCDefinitions.class.getFields())if(f.getName().toLowerCase(Locale.ROOT).matches(".*(varp|varbit|transform|config).*"))r.put(f.getName(),f.get(d));actors.add(r);}data.put("actors",actors);
+  List<Map<String,Object>> objects=new ArrayList<>();for(int id:new int[]{100873,100874,100875,100876,100877,100850}){ObjectDefinitions d=ObjectDefinitions.getObjectDefinitions(id);Map<String,Object> r=new LinkedHashMap<>();r.put("id",id);r.put("name",d.name);r.put("options",d.options);for(java.lang.reflect.Field f:ObjectDefinitions.class.getFields())if(f.getName().toLowerCase(Locale.ROOT).matches(".*(varp|varbit|transform|config).*"))r.put(f.getName(),f.get(d));objects.add(r);}data.put("objects",objects);
+  Files.write(out.resolve("cache.json"),new GsonBuilder().setPrettyPrinting().create().toJson(data).getBytes(StandardCharsets.UTF_8));System.out.println("Tutorial items "+items.size());System.exit(0);
+ }
+}

@@ -1,0 +1,82 @@
+SCRIPT 2970 SWITCHES []
+0 035e iload        3
+1 0511 push         (0, -1)
+2 0647 branch_eq    1
+3 0713 branch       2
+4 035e iload        5
+5 0495 return       0
+6 035e iload        0
+7 0511 push         (0, -1)
+8 0647 branch_eq    7
+9 035e iload        1
+10 0511 push         (0, -1)
+11 0647 branch_eq    4
+12 035e iload        2
+13 0511 push         (0, -1)
+14 0647 branch_eq    1
+15 0713 branch       2
+16 035e iload        5
+17 0495 return       0
+18 035e iload        3
+19 0511 push         (0, 127008)
+20 072a              0
+21 0592 istore       7
+22 035e iload        7
+23 0511 push         (0, 0)
+24 0647 branch_eq    1
+25 0713 branch       2
+26 035e iload        5
+27 0495 return       0
+28 0511 push         (0, 0)
+29 0592 istore       8
+30 0511 push         (0, 0)
+31 0592 istore       9
+32 0511 push         (0, 0)
+33 0592 istore       10
+34 0511 push         (0, 0)
+35 0592 istore       11
+36 0511 push         (0, -1)
+37 0592 istore       12
+38 035e iload        9
+39 035e iload        7
+40 03f2              1
+41 0713 branch       35
+42 035e iload        3
+43 0511 push         (0, 127008)
+44 035e iload        9
+45 07a3              0
+46 0592 istore       12
+47 035e iload        12
+48 0895 gosub        9395
+49 0592 istore       11
+50 035e iload        12
+51 035e iload        11
+52 0895 gosub        16146
+53 0511 push         (0, 1)
+54 0647 branch_eq    1
+55 0713 branch       16
+56 035e iload        0
+57 035e iload        1
+58 035e iload        2
+59 035e iload        12
+60 035e iload        4
+61 035e iload        9
+62 035e iload        8
+63 035e iload        5
+64 035e iload        6
+65 035e iload        11
+66 0895 gosub        18933
+67 0592 istore       5
+68 035e iload        8
+69 0511 push         (0, 1)
+70 001d add          0
+71 0592 istore       8
+72 035e iload        9
+73 0511 push         (0, 1)
+74 001d add          0
+75 0592 istore       9
+76 0713 branch       -39
+77 035e iload        5
+78 0495 return       0
+79 0511 push         (0, 0)
+80 0495 return       0

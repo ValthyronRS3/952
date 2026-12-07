@@ -1,0 +1,82 @@
+{
+  "date": "2026-09-25",
+  "unitTests": {
+    "tests": 2769,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2
+  },
+  "acceptance": [
+    {
+      "exit": 0,
+      "summary": [
+        "PASS: 57 four-feature acceptance checks; paired cache, encrypted siphon/preset menus, item identity, checkpoint, on-task helmets and pet reward paths. No account files or listener."
+      ],
+      "program": "Native950FourFeaturesAcceptance"
+    },
+    {
+      "exit": 0,
+      "summary": [
+        "PASS: durable charge pack, selected refills, capacity, fractional drain,10tick ownership, empty power gate, stale/replay/cancel and corruption preservation",
+        "PASS: encrypted pack Add to tool belt, Add 1/Add X/Add all, replay, stale source, Escape, overflow and negative quantity",
+        "PASS: encrypted augmented wear and powered combat admission; actual native central hits award fractional per-item XP/Enlightened, exclude reflection/conjures/misses, persist and obey research/one-million caps",
+        "PASS: nine cache-derived augmented tool profiles and native animation masks; encrypted wear/Mine/Chop drive original gathering Actions, selected tool drain/XP and Enlightened; stale/empty/backpack XP refused",
+        "PASS: generated perks/materials survive native bank/save; reciprocal augmentation, research, compatible installation, UUID retention and capacity/refusal rules",
+        "PASS: 215 paired-cache Invention checks, 153 real entity ticks, 37 encrypted inputs, 960 parsed output frames; no account save/listener."
+      ],
+      "program": "Native950InventionItemsAcceptance"
+    },
+    {
+      "exit": 0,
+      "summary": [
+        "PASS: 50 pet acceptance checks; real encrypted Crafting Make-X/Inspect, bank/pending delivery and atomic checkpoint restore. No account files or listener."
+      ],
+      "program": "Native950SkillingPetAcceptance"
+    },
+    {
+      "exit": 0,
+      "summary": [
+        "PASS: actual950 Slayer pins, retail master/assignment tables, category-credited kills with wiki XP, level and protective-gear gates, reward-shop cancel/block/prefer/extend, level-scaled XP purchase and isolated save restore; 116 combat ticks, 318 encrypted native frames, 3 Slayer stat updates"
+      ],
+      "program": "Native950SlayerAcceptance"
+    },
+    {
+      "exit": 0,
+      "summary": [
+        "PASS: real Crafting/Fletching Make-X, alias context, quantities, batch output, close/walk cancellation, stale/forged packets, changed materials and semantic dialogue fallback",
+        "PASS: native Make-X routes, 102 ticks, 924 decoded encrypted950 frames; no account write, listener or authentication."
+      ],
+      "program": "Native950ProductionUiAcceptance"
+    },
+    {
+      "exit": 0,
+      "summary": [
+        "PASS IF_OPENTOP (19 bytes)",
+        "PASS IF_OPENSUB (23 bytes)",
+        "PASS IF_SETHIDE (5 bytes)",
+        "PASS RUNCLIENTSCRIPT mixed arguments (16 bytes)",
+        "PASS RUNCLIENTSCRIPT lobby init (5 bytes)",
+        "PASS REBUILD_NORMAL 950 header (18 bytes)",
+        "PASS REBUILD_NORMAL raw header matches the codec",
+        "PASS PLAYER_INFO 950 appearance mask, length and body bias",
+        "PASS wearpos slot LEB128 vectors",
+        "PASS PLAYER_INFO walk step vectors",
+        "PASS walk request decode vectors",
+        "PASS IF_SETEVENTS backpack (12 bytes)",
+        "PASS IF_SETEVENTS run orb 1465:15 (12 bytes)",
+        "PASS IF_SETEVENTS 950 wire vectors",
+        "PASS actual950 backpack bootstrap Use source and target masks",
+        "PASS actual950 bank single modal-anchor mount and matching close",
+        "PASS interface button decode against live captures",
+        "PASS varbit and varc payload vectors",
+        "PASS collision group key and fail-closed behaviour",
+        "PASS actual950 twelve-icon ribbon, unsigned selections, terminator and eight management actors",
+        "PASS expanded ribbon pins against paired950 cache"
+      ],
+      "program": "Verify950Kt"
+    }
+  ],
+  "engineSha256": "c687889e837f93bf2384018fe7dd78abf610bd38e5f6a6ba33ea1cfffb167141",
+  "cacheIncluded": false,
+  "liveClientTested": false
+}

@@ -1,0 +1,15 @@
+0000 01ca getvar       34289664
+0001 035e iload        0
+0002 0412 branch_ne    1
+0003 0713 branch       5
+0004 01ca getvar       34289664
+0005 0511 push         (0, 0)
+0006 0895 gosub        8837
+0007 035e iload        0
+0008 0195 setvar       34289664
+0009 0895 gosub        8842
+0010 01ca getvar       34289664
+0011 0511 push         (0, 1)
+0012 0895 gosub        8837
+0013 0495 return       0
+SWITCHES []

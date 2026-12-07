@@ -1,0 +1,13 @@
+SWITCHES []
+0 035e iload        0
+1 035e iload        1
+2 035e iload        2
+3 035e iload        3
+4 025a sload        0
+5 035e iload        4
+6 035e iload        5
+7 0511 push         (0, 1)
+8 0511 push         (0, -1)
+9 0511 push         (0, -1)
+10 0895 gosub        8421
+11 0495 return       0

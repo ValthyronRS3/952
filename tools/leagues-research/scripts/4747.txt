@@ -1,0 +1,695 @@
+// script 4747  args int=1 str=0 callers=4745,9301
+0000 iload                        0
+0001 gosub                        6552
+0002 push                         1
+0003 branch_eq                    1
+0004 branch                       2
+0005 push                         "Diango, in Draynor village, can store this item for you. You can retrieve it from him if you need it again."
+0006 return                       0
+0007 getvarbit                    10768384 ; varbit 42064
+0008 push                         1
+0009 branch_eq                    1
+0010 branch                       9
+0011 push                         33
+0012 push                         14535
+0013 iload                        0
+0014 enum_getreversecount         0
+0015 push                         0
+0016 branch_ne                    1
+0017 branch                       2
+0018 push                         "The storage chest near May's caravan can store this item for you. You can retrieve it from there if you need it again."
+0019 return                       0
+0020 iload                        0
+0021 op947_46b                    0
+0022 push                         116
+0023 branch_eq                    5
+0024 iload                        0
+0025 op947_46b                    0
+0026 push                         2556
+0027 branch_eq                    1
+0028 branch                       2
+0029 push                         "You can't eat or do anything with burnt food."
+0030 return                       0
+0031 iload                        0
+0032 push                         8844
+0033 op947_354                    0
+0034 op947_25f                    0
+0035 push                         0
+0036 op947_ab                     1
+0037 branch                       4
+0038 iload                        0
+0039 push                         8844
+0040 op947_354                    0
+0041 return                       0
+0042 iload                        0
+0043 push                         8843
+0044 op947_354                    0
+0045 push                         -1
+0046 branch_ne                    1
+0047 branch                       8
+0048 push                         "You've completed the '"
+0049 iload                        0
+0050 push                         8843
+0051 op947_354                    0
+0052 gosub                        2103
+0053 push                         "' quest. You no longer need this item."
+0054 op947_267                    3
+0055 return                       0
+0056 iload                        0
+0057 switch                       0
+0058 push                         "You should get rid of this "
+0059 iload                        0
+0060 op947_86b                    0
+0061 push                         "."
+0062 op947_267                    3
+0063 return                       0
+0064 branch                       624
+0065 push                         "That's my book! What's it doing in your bank?"
+0066 return                       0
+0067 branch                       621
+0068 push                         "You have Roddeck's book on dragon rearing in your bank. I don't think it's a great discourse on the subject, to be quite honest."
+0069 return                       0
+0070 branch                       618
+0071 push                         "I see you're hanging on to Roddeck's diary. It's got a seeking spell on it, you know. If you get rid of it, it'll find its way back to him."
+0072 return                       0
+0073 branch                       615
+0074 push                         "You've killed Delrith, so you don't need any of the little grey keys that you collected to get Silverlight."
+0075 return                       0
+0076 branch                       612
+0077 getvarbit                    2665216 ; varbit 10411
+0078 push                         1
+0079 branch_eq                    1
+0080 branch                       3
+0081 push                         "You've opened a secret passageway to Crandor Island, so you won't need the map that showed you how to get there by sea."
+0082 return                       0
+0083 branch                       2
+0084 push                         "Ned knows the way to Crandor now, so you don't need the map any more. Also, if you go there, look around for secret passages. There might be another way to get back to Crandor."
+0085 return                       0
+0086 branch                       602
+0087 push                         "The coloured keys from Melzar's maze are very pretty, but you don't really need to keep them. If you ever go there again, the creatures in the maze will drop more coloured keys for you."
+0088 return                       0
+0089 branch                       599
+0090 push                         "You don't really need to keep the key to Melzar's Maze. If you ever go there again, you can ask for a new one from the Guildmaster of the Champions' Guild."
+0091 return                       0
+0092 branch                       596
+0093 push                         "Since you've already helped to repair Professor Oddenstein's machine, you can get rid of the pressure gauge."
+0094 return                       0
+0095 branch                       593
+0096 push                         "You really don't need to keep fish food in your bank."
+0097 return                       0
+0098 branch                       590
+0099 push                         "The little key that opens a closet in Draynor Manor? I think you can afford to get rid of it."
+0100 return                       0
+0101 branch                       587
+0102 push                         "You aren't going to need that rubber tube again."
+0103 return                       0
+0104 branch                       584
+0105 push                         "No need to keep that oil can."
+0106 return                       0
+0107 branch                       581
+0108 push                         "That's a nice picture of Sir Vyvin, but you don't really need it."
+0109 return                       0
+0110 branch                       578
+0111 push                         "Blurite ore's handy for making ceremonial swords, but you've already done that quest. Members can make crossbows and bolts out of it, but it has no other use."
+0112 return                       0
+0113 branch                       575
+0114 push                         "You don't really need a copy of Sir Vyvin's sword, although it's a fairly nice weapon."
+0115 return                       0
+0116 branch                       572
+0117 push                         "I see you've got the key to One-Eyed Hector's chest. That's not much use to you."
+0118 return                       0
+0119 branch                       569
+0120 push                         "You've already found the pirate's treasure, so you can get rid of the pirate's message."
+0121 return                       0
+0122 branch                       566
+0123 push                         "You've already found the pirate's treasure, so you can get rid of the pirate's casket."
+0124 return                       0
+0125 branch                       563
+0126 push                         "You've already found the pirate's treasure, so you can get rid of the pirate's apron."
+0127 return                       0
+0128 branch                       560
+0129 push                         "You aren't going to need to get back into Prince Ali's cell."
+0130 return                       0
+0131 branch                       557
+0132 push                         "You don't need a wig. Your head looks fine."
+0133 return                       0
+0134 branch                       554
+0135 push                         "I can't imagine why you've kept the imprint of Lady Keli's key."
+0136 return                       0
+0137 branch                       551
+0138 push                         "If you want to change your appearance, go to the Makeover Mage. You don't need this skin paste."
+0139 return                       0
+0140 branch                       548
+0141 push                         "I suggest you get rid of the skull. It's unhygienic."
+0142 return                       0
+0143 branch                       545
+0144 push                         "You have a message from Juliet to Romeo. There's no point in keeping that now that they've split up."
+0145 return                       0
+0146 branch                       542
+0147 push                         "A potion made from cadava berries? There's not much you can do with one of those."
+0148 return                       0
+0149 branch                       539
+0150 push                         "Sedridor's research into the mysteries of the runes is very interesting, but you don't need it."
+0151 return                       0
+0152 branch                       536
+0153 push                         "Aubury's notes won't be of any further use to you. You can't even read them!"
+0154 return                       0
+0155 branch                       533
+0156 push                         "You won't need Jonny the Beard's intelligence report now that you've found the Shield of Arrav."
+0157 return                       0
+0158 branch                       530
+0159 push                         "You don't need to keep bits of the Shield of Arrav now that you've completed that quest."
+0160 return                       0
+0161 branch                       527
+0162 push                         "You can get rid of the little certificate from the Museum of Varrock. You've already been rewarded for taking one to the King."
+0163 return                       0
+0164 branch                       524
+0165 push                         "Now that you've slain Count Draynor, you don't need that stake. It's not much use against other vampyres."
+0166 return                       0
+0167 branch                       521
+0168 push                         "Ugh... A rat's tail! Get rid of it!"
+0169 return                       0
+0170 branch                       518
+0171 push                         "I don't think you'll need the broom ointment."
+0172 return                       0
+0173 branch                       515
+0174 push                         "That newt doesn't look very useful."
+0175 return                       0
+0176 branch                       512
+0177 push                         "You probably won't need the 'Newts' label."
+0178 return                       0
+0179 branch                       509
+0180 push                         "You probably won't need the 'Toads' label."
+0181 return                       0
+0182 branch                       506
+0183 push                         "You certainly won't need the 'Newts & Toads' label."
+0184 return                       0
+0185 branch                       503
+0186 push                         "Betty's wand? I don't think you should be messing around with that."
+0187 return                       0
+0188 branch                       500
+0189 push                         "There's no point in hanging on to that slate."
+0190 return                       0
+0191 branch                       497
+0192 push                         "You shouldn't be keeping that reptile in there."
+0193 return                       0
+0194 branch                       494
+0195 push                         "You shouldn't be keeping that blackbird in there."
+0196 return                       0
+0197 branch                       491
+0198 push                         "You shouldn't be keeping that bat in there."
+0199 return                       0
+0200 branch                       488
+0201 push                         "You shouldn't be keeping that spider in there."
+0202 return                       0
+0203 branch                       485
+0204 push                         "You shouldn't be keeping that rat in there."
+0205 return                       0
+0206 branch                       482
+0207 push                         "You shouldn't be keeping that snail in there."
+0208 return                       0
+0209 branch                       479
+0210 push                         "You don't need to keep the dossier from the White Knight."
+0211 return                       0
+0212 branch                       476
+0213 push                         "You completed the Black Knights' fortress; you don't need this old cauldron anymore."
+0214 return                       0
+0215 branch                       473
+0216 push                         "You have completed the druidic ritual. You don't need the enchanted meat any longer."
+0217 return                       0
+0218 branch                       470
+0219 push                         "You don't need the witch's door key any longer."
+0220 return                       0
+0221 branch                       467
+0222 push                         "You don't need to keep the witch's diary. You can get it from the bookshelf again, if you need to."
+0223 return                       0
+0224 branch                       464
+0225 push                         "You don't need the magnet. You opened the witch's back door."
+0226 return                       0
+0227 branch                       461
+0228 push                         "You don't really need the witch's shed key any more."
+0229 return                       0
+0230 branch                       458
+0231 push                         "You don't need that grim looking item."
+0232 return                       0
+0233 branch                       455
+0234 push                         "You've already given the id papers to Grip. This must be a forgery!"
+0235 return                       0
+0236 branch                       452
+0237 push                         "You could give this to another player to help them complete 'Heroes' Quest', but something tells me helping people isn't your style."
+0238 return                       0
+0239 branch                       449
+0240 push                         "You've completed 'Heroes' Quest' and no longer need this item."
+0241 return                       0
+0242 branch                       446
+0243 iload                        0
+0244 push                         5417
+0245 op947_354                    0
+0246 return                       0
+0247 branch                       441
+0248 push                         "You don't need that scorpion cage anymore."
+0249 return                       0
+0250 branch                       438
+0251 push                         "You've obtained Avan's part of the crest. You don't need the perfect ruby jewellery."
+0252 return                       0
+0253 branch                       435
+0254 push                         "You've already read from the Ardougne tourist guide."
+0255 return                       0
+0256 branch                       432
+0257 push                         "You've finished the Tribal Totem quest. Why do you still have this?"
+0258 return                       0
+0259 branch                       429
+0260 push                         "You've given this blanket to the monk already. Did you steal it back again?"
+0261 return                       0
+0262 branch                       426
+0263 push                         "You already fixed the lever in The Temple of Ikov."
+0264 return                       0
+0265 branch                       423
+0266 push                         "You've finished the Clock Tower quest. You don't need that cog."
+0267 return                       0
+0268 branch                       420
+0269 push                         "You completed the Holy Grail quest. You don't need Sir Galahad's table napkin."
+0270 return                       0
+0271 branch                       417
+0272 push                         "You completed the Holy Grail quest. You don't need the grail bell anymore."
+0273 return                       0
+0274 branch                       414
+0275 push                         "You completed the Holy Grail quest. You have no need of King Arthur's golden feather."
+0276 return                       0
+0277 branch                       411
+0278 push                         "You completed the Holy Grail quest. Why do you have the grail?"
+0279 return                       0
+0280 branch                       408
+0281 push                         "You have finished with Tree Gnome Village. You don't need the orbs."
+0282 return                       0
+0283 branch                       405
+0284 push                         "You already got the keys from the lazy guard. You don't need the brew."
+0285 return                       0
+0286 branch                       402
+0287 push                         "You have already used the keys from the lazy guard."
+0288 return                       0
+0289 branch                       399
+0290 push                         "You already completed the Hazeel Cult Quest; no need to hang onto one of those scrolls."
+0291 return                       0
+0292 branch                       396
+0293 push                         "You have already opened the chest in the Carnillean household."
+0294 return                       0
+0295 branch                       393
+0296 push                         "You have already made Bravek a hangover cure. You don't need his scrawled note."
+0297 return                       0
+0298 branch                       390
+0299 push                         "You have no need of a warrant to the plague house."
+0300 return                       0
+0301 branch                       387
+0302 push                         "You have already given this book to Ted Rehnison. You don't need it."
+0303 return                       0
+0304 branch                       384
+0305 push                         "You have already shown Elena's picture to Jethick."
+0306 return                       0
+0307 branch                       381
+0308 push                         "Yuck! A sea slug! Get rid of it!"
+0309 return                       0
+0310 branch                       378
+0311 push                         "A sea slug torch... Fascinating! You don't need it; lit, unlit, smouldering or otherwise."
+0312 return                       0
+0313 branch                       375
+0314 push                         "You have completed the Waterfall quest, so you don't need the book about Baxtorian."
+0315 return                       0
+0316 branch                       372
+0317 push                         "You have completed the Waterfall quest, so you don't need this key."
+0318 return                       0
+0319 branch                       369
+0320 push                         "You have finished the Waterfall quest, so you certainly don't need that urn; empty or full."
+0321 return                       0
+0322 branch                       366
+0323 push                         "You've freed Elena already, so you don't need the key."
+0324 return                       0
+0325 branch                       363
+0326 push                         "You have already distracted the guards with the pigeons."
+0327 return                       0
+0328 branch                       360
+0329 push                         "You've already retreived Elena's distillator."
+0330 return                       0
+0331 branch                       357
+0332 push                         "Guidor has already tested the plague sample. you don't need that any more."
+0333 return                       0
+0334 branch                       354
+0335 push                         "You have given the bark sample to Hazelmere already."
+0336 return                       0
+0337 branch                       351
+0338 push                         "You have already translated the ancient message told to you by Hazelmere."
+0339 return                       0
+0340 branch                       348
+0341 push                         "You have completed the Grand Tree quest. You have no need of Glough's Journal."
+0342 return                       0
+0343 branch                       345
+0344 push                         "You have completed the Grand Tree quest. You have no need of Hazelmere's scroll."
+0345 return                       0
+0346 branch                       342
+0347 push                         "You have completed the Grand Tree quest. You don't need this rock."
+0348 return                       0
+0349 branch                       339
+0350 push                         "You have already searched the Glough's chest. You have no possible use for the key."
+0351 return                       0
+0352 branch                       336
+0353 push                         "You have already given the invasion plans to the King."
+0354 return                       0
+0355 branch                       333
+0356 push                         "You have completed the Grand Tree quest. You don't need to hold on to this lumber order."
+0357 return                       0
+0358 branch                       330
+0359 push                         "You have already opened the watchtower entrance; you don't need twigs."
+0360 return                       0
+0361 branch                       327
+0362 push                         "The orbs are pretty, but you have already found your way down the well in the underground pass."
+0363 return                       0
+0364 branch                       324
+0365 push                         "Railings... Useful for poking undead in cages, I guess, but of no value otherwise."
+0366 return                       0
+0367 branch                       321
+0368 push                         "You have already passed the gate of Zamorak. You don't need this."
+0369 return                       0
+0370 branch                       318
+0371 push                         "You have killed Iban. You have little use for his journal."
+0372 return                       0
+0373 branch                       315
+0374 push                         "You have already done all you can with Iban's shadow."
+0375 return                       0
+0376 branch                       312
+0377 push                         "You have completed the four tasks with the doll."
+0378 return                       0
+0379 branch                       309
+0380 push                         "The professor has already fixed his telescope. You don't need this."
+0381 return                       0
+0382 branch                       306
+0383 push                         "You have already opened the Captain's chest with the copied key."
+0384 return                       0
+0385 branch                       303
+0386 push                         "A pineapple! How wonderful... You don't need it."
+0387 return                       0
+0388 branch                       300
+0389 push                         "You have already returned Ana to the Shantay Pass. You don't need to carry the barrel around."
+0390 return                       0
+0391 branch                       297
+0392 push                         "You have already returned Ana to the Shantay Pass. You don't need to carry the barrel around... or Ana."
+0393 return                       0
+0394 branch                       294
+0395 branch                       293
+0396 push                         "You don't need that rock unless you plan on being caught by the guards agasin."
+0397 return                       0
+0398 branch                       290
+0399 push                         "The book on sailing is rather dull."
+0400 return                       0
+0401 branch                       287
+0402 push                         "You have already given evidence to the wizard."
+0403 return                       0
+0404 branch                       284
+0405 push                         "You have already received the ogre relic. You don't need these relic parts."
+0406 return                       0
+0407 branch                       281
+0408 push                         "You have already used the powering crystals."
+0409 return                       0
+0410 branch                       278
+0411 push                         "You have already received the powering crystals from this item."
+0412 return                       0
+0413 branch                       275
+0414 push                         "You have already returned the dwarf remains to Captain Lawgof."
+0415 return                       0
+0416 branch                       272
+0417 push                         "You have already returned the dwarven toolkit to Captain Lawgof."
+0418 return                       0
+0419 branch                       269
+0420 push                         "You have already solved the murder mystery. You don't need this fingerprint."
+0421 return                       0
+0422 branch                       266
+0423 push                         "You have already presented the Radimus notes."
+0424 return                       0
+0425 branch                       263
+0426 push                         "You have already presented the gilded totem."
+0427 return                       0
+0428 branch                       260
+0429 push                         "You have freed Ungadulu from possession. You don't have any use for the scrawled notes, books, tomes or pictures of dirty old bowls."
+0430 return                       0
+0431 branch                       257
+0432 push                         "What are you going to do with that rock?"
+0433 return                       0
+0434 branch                       254
+0435 push                         "You do not need the Elemental workshop bowl."
+0436 return                       0
+0437 branch                       251
+0438 push                         "You have doused the vampyre's coffin already. You don't need this old bucket of stale water."
+0439 return                       0
+0440 branch                       248
+0441 push                         "You don't need Filliman's Journal."
+0442 return                       0
+0443 branch                       245
+0444 push                         "You have already recovered the combination for Denulf."
+0445 return                       0
+0446 branch                       242
+0447 push                         "You have already recovered the secret way map for Denulf."
+0448 return                       0
+0449 branch                       239
+0450 push                         "You don't need those coloured cannonballs"
+0451 return                       0
+0452 branch                       236
+0453 push                         "You don't need the king's summons or messages."
+0454 return                       0
+0455 branch                       233
+0456 push                         "You can get rid of the crystal pendant. It has served its purpose."
+0457 return                       0
+0458 branch                       230
+0459 push                         "You don't need that dirty old druid's robe."
+0460 return                       0
+0461 branch                       227
+0462 push                         "Argh! Is that a man in your backpack? Wait...no! It's a fake man, you crafty so-and-so. Still, you don't need it."
+0463 return                       0
+0464 branch                       224
+0465 push                         "You have already sold the apothecary this book."
+0466 return                       0
+0467 branch                       221
+0468 push                         "You've already given King Sorvott's decree to Burgher."
+0469 return                       0
+0470 branch                       218
+0471 push                         "You have already collected King Sorvott IV's window taxes."
+0472 return                       0
+0473 branch                       215
+0474 push                         "You have already handed in the troll's talking head to the Burgher."
+0475 return                       0
+0476 branch                       212
+0477 push                         "You have completed the Horror from the Deep quest. You probably don't need this book."
+0478 return                       0
+0479 branch                       209
+0480 push                         "You have already given the Etceteria anthem to Queen Sigrid."
+0481 return                       0
+0482 branch                       206
+0483 push                         "You have already given the treaty to King Vargas to sign."
+0484 return                       0
+0485 branch                       203
+0486 push                         "A damp tinderbox; not at all useful for anything."
+0487 return                       0
+0488 branch                       200
+0489 push                         "You already retrieved the lightning conductor mould from the chimney. You don't need this brush."
+0490 return                       0
+0491 branch                       197
+0492 push                         "You don't need the dusty old letter from the clock."
+0493 return                       0
+0494 branch                       194
+0495 push                         "You have already planted this seed for Eluned."
+0496 return                       0
+0497 branch                       191
+0498 push                         "Yuck! An ectoplasm puddle."
+0499 return                       0
+0500 branch                       188
+0501 push                         "You have already given that to the crone."
+0502 return                       0
+0503 branch                       185
+0504 push                         "You have already made the toy boat. You don't need this key."
+0505 return                       0
+0506 branch                       182
+0507 push                         "You already have an axe that's been sharpened by Brian. You don't need this blunt one."
+0508 return                       0
+0509 branch                       179
+0510 push                         "You have already spread enough mud over that poor tree."
+0511 return                       0
+0512 branch                       176
+0513 push                         "A broken stick. Really? You kept a broken stick?"
+0514 return                       0
+0515 branch                       173
+0516 push                         "You have already retrieved the schematic from that book."
+0517 return                       0
+0518 branch                       170
+0519 push                         "You have already solved the safe combination."
+0520 return                       0
+0521 branch                       167
+0522 push                         "You have already caught the snake with this basket."
+0523 return                       0
+0524 branch                       164
+0525 push                         "You have already found out about the golem. You don't need the note or letter."
+0526 return                       0
+0527 branch                       161
+0528 push                         "You have already retrieved the statuette from the display case."
+0529 return                       0
+0530 branch                       158
+0531 push                         "You have already reprogrammed the golem. You don't need this pen."
+0532 return                       0
+0533 branch                       155
+0534 push                         "You have already opened the golem's head. You don't need this key."
+0535 return                       0
+0536 branch                       152
+0537 push                         "You don't need more linen for mummification, however much you might like to."
+0538 return                       0
+0539 branch                       149
+0540 push                         "You don't need the book on embalming."
+0541 return                       0
+0542 branch                       146
+0543 push                         "You have already shown the portrait to Zavistic Rarve."
+0544 return                       0
+0545 branch                       143
+0546 push                         "You have already washed the mourner's top."
+0547 return                       0
+0548 branch                       140
+0549 push                         "You have finished the Mourning's End quest. You don't need the mourner's books."
+0550 return                       0
+0551 branch                       137
+0552 push                         "You have finished the Mourning's End quest. You don't need that key."
+0553 return                       0
+0554 branch                       134
+0555 push                         "You have already completed all the chores for Bob."
+0556 return                       0
+0557 branch                       131
+0558 push                         "This item has no use, and you can always dig up another."
+0559 return                       0
+0560 branch                       128
+0561 push                         "This has no use. Besides, it's making all your stuff sticky."
+0562 return                       0
+0563 branch                       125
+0564 push                         "This is empty and cannot be refilled; you don't need it."
+0565 return                       0
+0566 branch                       122
+0567 push                         "What possible use do you have for an empty box?"
+0568 return                       0
+0569 branch                       119
+0570 push                         "You have no use for this item."
+0571 return                       0
+0572 branch                       116
+0573 push                         "There's no use holding on to old dust."
+0574 return                       0
+0575 branch                       113
+0576 push                         "You have completed Priest in Peril and have no further need for these items."
+0577 return                       0
+0578 branch                       110
+0579 push                         "You have completed Elemental Workshop II and no longer need this item."
+0580 return                       0
+0581 branch                       107
+0582 push                         "You have completed Missing My Mummy and no longer need this item."
+0583 return                       0
+0584 branch                       104
+0585 push                         "You've used the book, you now don't have any need for this."
+0586 return                       0
+0587 branch                       101
+0588 push                         "You have finished the Prisoner of Glouphrie quest. You don't need this anymore."
+0589 return                       0
+0590 branch                       98
+0591 push                         "You have no use for this anymore."
+0592 return                       0
+0593 branch                       95
+0594 push                         "As perfect as this is, sadly it has no use to you anymore."
+0595 return                       0
+0596 branch                       92
+0597 push                         "This was obtained from 'Curse of Arrav' and no longer has any use to you."
+0598 return                       0
+0599 branch                       89
+0600 push                         "So you want to get rid of this? 'Fairy Nuff'."
+0601 return                       0
+0602 branch                       86
+0603 push                         "This key has no use to you anymore."
+0604 return                       0
+0605 branch                       83
+0606 push                         "This book can be removed, should you need it again, it can be reclaimed from your player-owned-house."
+0607 return                       0
+0608 branch                       80
+0609 push                         "This has no use to you now."
+0610 return                       0
+0611 branch                       77
+0612 push                         "The crystal ball has no use for you now."
+0613 return                       0
+0614 branch                       74
+0615 push                         "This notice has served its purpose."
+0616 return                       0
+0617 branch                       71
+0618 push                         "This note has served its purpose."
+0619 return                       0
+0620 branch                       68
+0621 push                         "This journal has served its purpose."
+0622 return                       0
+0623 branch                       65
+0624 push                         "You've completed 'One Piercing Note' this item is no longer of any use to you."
+0625 return                       0
+0626 branch                       62
+0627 push                         "No more teeth need to be extracted... you can remove this now."
+0628 return                       0
+0629 branch                       59
+0630 push                         "You've finished the quest Glorious Memories, you no longer need this item."
+0631 return                       0
+0632 branch                       56
+0633 push                         "This letter has no use to you anymore."
+0634 return                       0
+0635 branch                       53
+0636 push                         "You've finished 'Missing, Presumed Death' you no longer need this."
+0637 return                       0
+0638 branch                       50
+0639 push                         "You've finished 'Some Like it Cold', you no longer need this."
+0640 return                       0
+0641 branch                       47
+0642 push                         "You don't need this Colour Wheel anymore"
+0643 return                       0
+0644 branch                       44
+0645 push                         "You don't need this Lens anymore."
+0646 return                       0
+0647 branch                       41
+0648 push                         "You've made a key with this Mould, you don't need this anymore."
+0649 return                       0
+0650 branch                       38
+0651 push                         "This disguise isn't needed anymore."
+0652 return                       0
+0653 branch                       35
+0654 push                         "You've completed the quest Animal Magnetism and don't need these notes anymore."
+0655 return                       0
+0656 branch                       32
+0657 push                         "You don't need this report anymore."
+0658 return                       0
+0659 branch                       29
+0660 push                         "You've completed 'Plagues End', you no longer need this item anymore."
+0661 return                       0
+0662 branch                       26
+0663 push                         "You don't need this note from 'A Shadow over Ashdale' anymore."
+0664 return                       0
+0665 branch                       23
+0666 push                         "As royal as the seal is, you have no need for it anymore."
+0667 return                       0
+0668 branch                       20
+0669 push                         "You have completed the quest Do No Evil and have no need for this item anymore."
+0670 return                       0
+0671 branch                       17
+0672 push                         "You have completed the quest Ritual of the Mahjarrat, you no longer need this item."
+0673 return                       0
+0674 branch                       14
+0675 push                         "You still have these clothes... really? Time to get rid of them."
+0676 return                       0
+0677 branch                       11
+0678 push                         "You have completed the quest While Guthix Sleeps, you no longer need this item."
+0679 return                       0
+0680 branch                       8
+0681 push                         "You can talk to people in the Lunar Isle now, you no longer need this seal."
+0682 return                       0
+0683 branch                       5
+0684 push                         "You have completed the quest Rune Memories, you no longer need this item."
+0685 return                       0
+0686 branch                       2
+0687 push                         "You've completed 'Death of Chivalry' and no longer need this item."
+0688 return                       0
+0689 push                         ""
+0690 return                       0
+0691 push                         ""
+0692 return                       0
+SWITCHES [{"0":356,"1":359,"15":211,"17":214,"18":217,"19":220,"20":208,"21":208,"22":208,"23":208,"76":229,"77":226,"83":205,"90":202,"271":35,"272":38,"274":38,"275":41,"276":44,"277":47,"290":92,"291":95,"292":256,"296":262,"297":262,"298":259,"300":110,"409":512,"415":274,"416":274,"417":274,"418":274,"419":274,"420":271,"422":268,"423":265,"424":268,"425":268,"432":59,"433":62,"446":536,"456":190,"457":190,"458":190,"459":190,"460":190,"461":190,"462":190,"463":190,"522":158,"523":158,"524":158,"525":158,"587":223,"588":223,"602":322,"603":322,"666":50,"667":56,"668":53,"674":500,"684":500,"685":512,"694":500,"714":365,"715":365,"717":371,"718":371,"719":371,"720":371,"729":371,"750":368,"755":86,"756":89,"761":98,"763":101,"765":101,"769":104,"773":193,"774":193,"783":277,"784":280,"785":283,"786":286,"787":298,"788":292,"789":301,"790":301,"791":301,"792":301,"793":289,"794":295,"964":83,"966":512,"1466":250,"1481":304,"1482":304,"1483":304,"1484":304,"1486":307,"1487":310,"1488":310,"1489":310,"1490":310,"1493":310,"1494":313,"1496":319,"1497":319,"1498":319,"1499":319,"1500":316,"1501":319,"1502":319,"1503":241,"1507":545,"1508":238,"1509":244,"1510":247,"1535":19,"1536":19,"1537":19,"1538":19,"1542":32,"1543":29,"1544":29,"1545":29,"1546":29,"1547":29,"1548":29,"1549":107,"1577":179,"1579":182,"1580":185,"1583":182,"1584":176,"1585":185,"1586":179,"1588":182,"1822":362,"1841":331,"1842":334,"1848":512,"1849":337,"1851":328,"1852":325,"1855":338,"1856":196,"1857":199,"1858":199,"2365":536,"2373":347,"2374":347,"2375":347,"2377":353,"2378":353,"2379":353,"2380":350,"2381":350,"2382":350,"2383":350,"2384":344,"2385":344,"2386":344,"2387":344,"2388":344,"2393":353,"2394":353,"2395":353,"2397":353,"2399":16,"2400":16,"2401":16,"2403":232,"2404":235,"2408":164,"2409":161,"2410":167,"2411":170,"2418":71,"2419":74,"2421":74,"2423":77,"2424":80,"2529":304,"2888":377,"2889":377,"2946":518,"2947":518,"2948":518,"2949":518,"2950":518,"2951":518,"2953":380,"2954":380,"2967":383,"3102":386,"3103":386,"3104":389,"3109":392,"3110":392,"3111":392,"3112":392,"3113":392,"3165":512,"3206":395,"3207":395,"3208":398,"3267":401,"3268":404,"3395":407,"3845":419,"3846":419,"3847":419,"3894":422,"3895":422,"3896":425,"4008":512,"4073":428,"4189":431,"4190":431,"4191":431,"4192":431,"4193":431,"4204":434,"4205":437,"4206":437,"4238":440,"4247":443,"4248":443,"4249":443,"4272":443,"4273":446,"4313":548,"4415":449,"4490":452,"4496":455,"4568":458,"4597":461,"4598":461,"4606":464,"4615":467,"4616":467,"4617":470,"4619":476,"4623":473,"4684":479,"4686":482,"4814":485,"4815":485,"4817":485,"5065":527,"5507":7,"5508":7,"6072":488,"6073":491,"6075":491,"6077":491,"6079":491,"6083":494,"6104":494,"6545":497,"6546":497,"6638":584,"6662":512,"6663":512,"6956":587,"7144":548,"7464":7,"7496":506,"7540":512,"7541":512,"7632":545,"7922":524,"7956":65,"7957":68,"7960":509,"9025":542,"9083":623,"9468":512,"9589":152,"9591":155,"9597":533,"9598":533,"9599":533,"9600":533,"9601":533,"9602":533,"9603":533,"9604":533,"9605":533,"9606":533,"9607":533,"9608":533,"9609":533,"9610":533,"9611":533,"9612":533,"9613":533,"9614":533,"9615":533,"9616":533,"9617":533,"9618":533,"9619":533,"9620":533,"9621":533,"9622":533,"9623":533,"9624":533,"9665":253,"9681":554,"9715":548,"9716":374,"9719":521,"9904":341,"10492":596,"10594":548,"10830":410,"10831":413,"10832":413,"10833":413,"10834":413,"10835":413,"10842":416,"10984":512,"10986":512,"10988":512,"10990":512,"10992":512,"11196":173,"11197":173,"11198":173,"11202":173,"11203":173,"11204":173,"11210":173,"11211":173,"12546":158,"13147":515,"13244":548,"13396":593,"13397":593,"13398":593,"13399":593,"13400":593,"14062":113,"14064":116,"14065":119,"14066":122,"14067":125,"14068":128,"14069":131,"14070":134,"14071":137,"14072":140,"14073":143,"14074":146,"14075":149,"14085":557,"14460":617,"14462":620,"14464":620,"14465":620,"14534":620,"14699":572,"14700":572,"14710":572,"14799":524,"14803":563,"15104":539,"15105":539,"15106":539,"15115":551,"15116":539,"15117":539,"15344":599,"15388":575,"15475":548,"15671":10,"15672":13,"18673":569,"18685":548,"20058":503,"20062":611,"20069":611,"20098":590,"20099":590,"20100":590,"20101":590,"20102":590,"20103":590,"20211":530,"20212":530,"20213":530,"20214":530,"20215":530,"20216":530,"20217":530,"20219":530,"20220":530,"20221":530,"20222":530,"20223":530,"20224":530,"20225":530,"20227":530,"20228":530,"20229":530,"20230":530,"20231":530,"20232":530,"20233":530,"20235":530,"20236":530,"20237":530,"20238":530,"20239":530,"20240":530,"20241":530,"20243":530,"20244":530,"20245":530,"20246":530,"20247":530,"20248":530,"20249":530,"20251":530,"20252":530,"20253":530,"20254":530,"20255":530,"20256":530,"20257":530,"20431":548,"20432":548,"21796":614,"21799":614,"21800":614,"21804":614,"21820":614,"22432":566,"22433":566,"22434":566,"22435":566,"22438":566,"22439":566,"23646":548,"24170":512,"24502":560,"24862":581,"25326":548,"26079":626,"26080":626,"26081":626,"26082":626,"26083":626,"26084":626,"26114":548,"26115":548,"28923":629,"28924":629,"28926":629,"29507":608,"29521":548,"29738":578,"30927":548,"31250":605,"31790":602,"31791":602,"31793":602,"31796":602,"35398":548,"37248":548,"37258":548,"37270":548,"37274":548,"42689":548,"51840":548,"59005":548}]

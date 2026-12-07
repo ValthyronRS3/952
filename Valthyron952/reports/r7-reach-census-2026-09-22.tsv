@@ -1,0 +1,1448 @@
+# r7 reach census: every placed NPC with a non-combat option (world replay), 950 collision, public floor within 48 tiles (doors/gates passable). before=910 EntityStrategy, after=Native950NpcReach.
+npcId	name	x	y	plane	source	before	after	how	options (slot:label=route)
+31286	Peckish	571	1731	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Hand in=GATE
+31320	Smashing Pumpkin	559	1728	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+31375	Pestilence	613	1705	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+31290	Reynold	622	1703	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Trade=GATE
+31289	Scuffle	627	1714	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Reward info=GATE
+31287	Eep	580	1737	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Collections=GATE
+30220	Lord Yudura	681	552	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+22443	Aurelius	736	300	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+11226	Smuggler	983	1125	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=legacy, 4:Bind setup=legacy, 5:Open storage=legacy
+30310	The Spirit of Accomplishment	1078	1723	1	modernAreas	reachable	reachable	adjacent	1:Trade=GATE
+30312	The Spirit of Mastery	1077	1715	1	modernAreas	reachable	reachable	adjacent	1:Trade=GATE
+30297	Ferryman	1040	1751	1	modernAreas	reachable	reachable	adjacent	1:Ferry=GATE, 3:Previous destination=GATE, 4:Return trip=GATE
+30297	Ferryman	1085	1783	1	modernAreas	reachable	reachable	adjacent	1:Ferry=GATE, 3:Previous destination=GATE, 4:Return trip=GATE
+30337	Rat	1087	1742	1	modernAreas	reachable	reachable	adjacent	1:Recruit=GATE
+30432	Glyph spot	1035	1773	1	cityPopulations	reachable	reachable	adjacent	1:Draw glyph=GATE
+30432	Glyph spot	1035	1779	1	cityPopulations	reachable	reachable	adjacent	1:Draw glyph=GATE
+30432	Glyph spot	1036	1776	1	cityPopulations	reachable	reachable	adjacent	1:Draw glyph=GATE
+30432	Glyph spot	1036	1778	1	cityPopulations	reachable	reachable	adjacent	1:Draw glyph=GATE
+30432	Glyph spot	1037	1774	1	cityPopulations	reachable	reachable	adjacent	1:Draw glyph=GATE
+30432	Glyph spot	1038	1778	1	cityPopulations	reachable	reachable	adjacent	1:Draw glyph=GATE
+30432	Glyph spot	1039	1774	1	cityPopulations	reachable	reachable	adjacent	1:Draw glyph=GATE
+30432	Glyph spot	1040	1776	1	cityPopulations	reachable	reachable	adjacent	1:Draw glyph=GATE
+30432	Glyph spot	1040	1778	1	cityPopulations	reachable	reachable	adjacent	1:Draw glyph=GATE
+30432	Glyph spot	1041	1773	1	cityPopulations	reachable	reachable	adjacent	1:Draw glyph=GATE
+30432	Glyph spot	1041	1779	1	cityPopulations	reachable	reachable	adjacent	1:Draw glyph=GATE
+30433	Light source spot	1034	1776	1	cityPopulations	reachable	reachable	adjacent	1:Place light source=GATE
+30433	Light source spot	1037	1772	1	cityPopulations	reachable	reachable	adjacent	1:Place light source=GATE
+30433	Light source spot	1037	1775	1	cityPopulations	reachable	reachable	adjacent	1:Place light source=GATE
+30433	Light source spot	1037	1777	1	cityPopulations	reachable	reachable	adjacent	1:Place light source=GATE
+30433	Light source spot	1038	1779	1	cityPopulations	reachable	reachable	adjacent	1:Place light source=GATE
+30433	Light source spot	1038	1780	1	cityPopulations	reachable	reachable	adjacent	1:Place light source=GATE
+30433	Light source spot	1039	1772	1	cityPopulations	reachable	reachable	adjacent	1:Place light source=GATE
+30433	Light source spot	1039	1775	1	cityPopulations	reachable	reachable	adjacent	1:Place light source=GATE
+30433	Light source spot	1039	1777	1	cityPopulations	reachable	reachable	adjacent	1:Place light source=GATE
+30433	Light source spot	1042	1776	1	cityPopulations	reachable	reachable	adjacent	1:Place light source=GATE
+30492	Sparkling glyph	1038	1776	1	cityPopulations	reachable	reachable	adjacent	1:Restore=GATE, 4:Check durability=GATE
+30493	Wandering soul	1038	1775	1	cityPopulations	reachable	reachable	adjacent	1:Dismiss=GATE
+30170	Kharen	1080	1810	1	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Travel=GATE
+31126	Suspicious Stranger	1080	1817	1	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Eavesdrop=GATE
+31128	Trista	1081	1817	1	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Eavesdrop=GATE
+30297	Ferryman	1095	1723	1	modernAreas	reachable	reachable	adjacent	1:Ferry=GATE, 3:Previous destination=GATE, 4:Return trip=GATE
+30900	Vorkath	1138	1716	1	cityPopulations	reachable	reachable	adjacent	1:Approach=GATE, 3:Pet=GATE
+30303	Zombie banker	1105	1737	1	necromancy	UNREACHABLE	reachable	counter@1105,1739	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+30304	Zombie banker	1108	1737	1	necromancy	UNREACHABLE	reachable	counter@1108,1739	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+30186	'No Gums' Murray	1111	1777	1	modernAreas	reachable	reachable	adjacent	1:Talk to=GATE
+30204	Angurvadal	1108	1776	1	modernAreas	reachable	reachable	adjacent	1:Confront=GATE
+30342	Crunchy	1130	1777	1	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:View Elite Tasks=GATE, 4:Task Set Overview=GATE
+30346	Frank	1130	1785	1	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:View Medium Tasks=GATE, 4:Task Set Overview=GATE
+30183	Lady Grey	1111	1775	1	modernAreas	reachable	reachable	adjacent	1:Talk to=GATE
+30344	Muncher	1122	1777	1	modernAreas	reachable	reachable	adjacent	1:Pet=GATE
+30337	Rat	1127	1772	3	modernAreas	reachable	reachable	adjacent	1:Recruit=GATE
+30337	Rat	1116	1743	1	modernAreas	reachable	reachable	adjacent	1:Recruit=GATE
+30337	Rat	1138	1789	1	modernAreas	reachable	reachable	adjacent	1:Recruit=GATE
+30194	The Spirit of Rhythm	1115	1775	1	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Talk to=GATE
+30299	Zanker	1107	1737	1	modernAreas	UNREACHABLE	reachable	counter@1107,1739	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+30190	Zommy 'Brains' Walker	1112	1776	1	modernAreas	UNREACHABLE	reachable	counter@1110,1776	1:Talk to=GATE
+30308	Kili	1147	1807	1	necromancy	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:View Hard Tasks=GATE, 4:Task Set Overview=GATE
+30350	Austin	1143	1836	1	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Trade=GATE
+30294	Ed	1121	1833	1	modernAreas	UNREACHABLE	reachable	counter@1119,1833	1:Talk to=native:Transcripts, 3:Rent boat=GATE, 4:Boat tour=GATE
+30297	Ferryman	1091	1830	1	modernAreas	reachable	reachable	adjacent	1:Ferry=GATE, 3:Previous destination=GATE, 4:Return trip=GATE
+30337	Rat	1116	1836	1	modernAreas	reachable	reachable	adjacent	1:Recruit=GATE
+30337	Rat	1124	1809	1	modernAreas	reachable	reachable	adjacent	1:Recruit=GATE
+30337	Rat	1132	1797	1	modernAreas	reachable	reachable	adjacent	1:Recruit=GATE
+30337	Rat	1133	1841	1	modernAreas	reachable	reachable	adjacent	1:Recruit=GATE
+30308	Kili	1148	1807	1	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:View Hard Tasks=GATE, 4:Task Set Overview=GATE
+30326	Tavia	1148	1896	1	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Talk to=GATE
+30406	Hemlock	1170	1785	1	modernAreas	reachable	reachable	adjacent	1:Exchange=GATE, 3:Talk to=native:Transcripts, 4:Note produce=GATE, 5:Compost=GATE
+30416	June	1165	1738	1	cityPopulations	reachable	reachable	adjacent	1:Spot=GATE
+30801	Deryn	1158	1844	1	modernAreas	UNREACHABLE	reachable	counter@1158,1846	1:Talk to=GATE
+30297	Ferryman	1166	1849	1	modernAreas	reachable	reachable	adjacent	1:Ferry=GATE, 3:Previous destination=GATE, 4:Return trip=GATE
+30318	Turael	1161	1845	1	modernAreas	reachable	reachable	adjacent	1:Salute=GATE
+1032	Essence impling	1191	4508	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Catch=native:Hunter
+19393	Bork	1282	5072	2	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+14711	Timmy	1381	4373	2	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+13648	River spirit	1640	4499	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+8035	Wizard	1648	5408	2	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Join-game=legacy
+8033	Wizard	1648	5408	2	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Join-game=legacy
+28091	Cruor	1715	1250	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+28092	Fumus	1714	1249	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+28093	Glacies	1714	1247	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+28090	Nex	1718	1248	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Battlefield ability=GATE
+28094	Umbra	1715	1246	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+28181	Abandoned siege engine (broken)	1692	1327	0	cityPopulations	reachable	reachable	adjacent	1:Repair=GATE, 3:Inspect=GATE
+28181	Abandoned siege engine (broken)	1704	1288	0	cityPopulations	reachable	reachable	adjacent	1:Repair=GATE, 3:Inspect=GATE
+28181	Abandoned siege engine (broken)	1714	1319	0	cityPopulations	reachable	reachable	adjacent	1:Repair=GATE, 3:Inspect=GATE
+29688	Khazard guard	1672	1639	0	cityPopulations	reachable	reachable	adjacent	1:Move=GATE, 3:Reset puzzle=GATE
+29690	Khazard guard	1674	1638	0	cityPopulations	reachable	reachable	adjacent	1:Move=GATE, 3:Reset puzzle=GATE
+29689	Khazard guard	1674	1639	0	cityPopulations	reachable	reachable	adjacent	1:Move=GATE, 3:Reset puzzle=GATE
+29685	Largest crate	1673	1640	0	cityPopulations	reachable	reachable	adjacent	1:Move=GATE, 3:Reset puzzle=GATE
+29687	Long chest	1672	1640	0	cityPopulations	reachable	reachable	adjacent	1:Move=GATE, 3:Reset puzzle=GATE
+29687	Long chest	1673	1638	0	cityPopulations	reachable	reachable	adjacent	1:Move=GATE, 3:Reset puzzle=GATE
+29686	Wide crate	1672	1637	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Move=GATE, 3:Reset puzzle=GATE
+8039	Wizard	1703	5464	2	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Join-game=legacy
+28267	Akthanakos (Pillars of Ice)	1765	1108	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Toggle mechanic=GATE
+28266	Akthanakos (Pillars of Ice)	1765	1108	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Toggle mechanic=GATE
+28257	Arianwyn (Flurry)	1768	1110	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Toggle mechanic=GATE
+28258	Arianwyn (Flurry)	1768	1110	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Toggle mechanic=GATE
+28251	Azzanadra (Hardmode)	1758	1112	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Toggle hardmode=GATE
+28261	Charos (Frost Cannon)	1759	1107	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Toggle mechanic=GATE
+28260	Charos (Frost Cannon)	1759	1107	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Toggle mechanic=GATE
+28254	Enakhra (Exposed Core)	1762	1107	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Toggle mechanic=GATE
+28086	Commander Zilyana	1733	1262	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Battlefield ability=GATE
+28446	Lord Iorwerth	1758	1222	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+28486	Wahisietel	1753	1253	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Reclaim ring=GATE
+28563	Zemouregal	1752	1286	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+4504	Ethereal Expert	1787	5079	2	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+28095	Gorvek	1827	1250	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Battlefield ability=GATE
+24719	Faiza	1825	6685	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+499	Banker	1868	5349	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+28394	Gorvek	1923	1249	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Transport=GATE, 4:Toggle colourblind mode=GATE
+30906	Zemouregal	1949	1708	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=GATE
+24828	Bub	1945	3054	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+24829	Teelee	1969	3121	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Wisps of the Grove=legacy
+29135	Juna	1959	3164	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts
+25508	Merethiel	1949	3149	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts, 3:Instanced encounter=GATE, 4:Join instance=GATE, 5:Claim loot=GATE
+19566	Dwarf	1951	4549	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4515	Meteora	2082	3894	0	cityPopulations	UNREACHABLE	reachable	counter@2080,3894	1:Talk to=legacy
+16927	Death	2089	4462	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+9085	Kuradal	2083	4463	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Slayer, 3:Get task=native:Slayer, 4:Trade=native:Shops, 5:Rewards=native:Slayer
+44	Banker	2085	4466	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+961	Surgeon General Tafani	2087	4466	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Heal=legacy
+28961	Apothecary	2171	1595	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Contribute resources=GATE, 4:Contribute all resources=GATE
+28869	Craftmaster	2164	1571	0	cityPopulations	UNREACHABLE	reachable	counter@2166,1571	1:Talk to=GATE
+28941	Elder Chahoua	2148	1542	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+28959	Fisher	2159	1547	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Contribute resources=GATE, 4:Contribute all resources=GATE
+28960	Fletcher	2130	1590	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Contribute resources=GATE, 4:Contribute all resources=GATE
+28870	Pastkeeper	2153	1550	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+28866	Plantkeeper	2144	1580	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+28867	Plantkeeper's Sister	2144	1581	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+28868	Pondkeeper	2154	1593	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+28957	Stonemason	2164	1571	0	cityPopulations	UNREACHABLE	reachable	counter@2166,1571	1:Talk to=native:Transcripts, 3:Contribute resources=GATE, 4:Contribute all resources=GATE
+28958	Tanner	2131	1542	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Contribute resources=GATE, 4:Contribute all resources=GATE
+29035	Therragorn	2144	1583	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+28962	Hunter	2118	1600	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Contribute resources=GATE, 4:Contribute all resources=GATE
+19862	Amlodd herald	2155	3383	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Buy cape=legacy, 4:Buy symbol=legacy
+20230	Daffyd	2131	3383	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+20471	Eilwynn	2146	3385	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Hand Chronicles=legacy
+20105	Estate agent	2167	3335	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts, 3:Redecorate=GATE, 4:Contracts=GATE, 5:Shop=GATE
+1779	Ian	2136	3382	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Bankers, 3:Trade=native:Shops, 4:Bank=native:Bankers, 5:Load Last Preset from=native:Bankers
+21531	Islwyn	2175	3350	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+19860	Ithell herald	2155	3339	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Buy cape=legacy, 4:Buy symbol=legacy
+20328	Ithell worker	2141	3336	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20328	Ithell worker	2142	3339	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20328	Ithell worker	2144	3340	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20328	Ithell worker	2145	3333	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20328	Ithell worker	2147	3334	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20328	Ithell worker	2147	3336	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20328	Ithell worker	2164	3341	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20328	Ithell worker	2168	3338	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20328	Ithell worker	2168	3343	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20328	Ithell worker	2169	3346	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20328	Ithell worker	2170	3352	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20328	Ithell worker	2172	3345	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20229	Lord Amlodd	2140	3372	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=native:SummoningShop, 4:Swap=native:SummoningShop
+1784	Neil	2131	3381	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Bankers, 3:Trade=native:Shops, 4:Bank=native:Bankers, 5:Load Last Preset from=native:Bankers
+20309	Sawmill operator	2172	3339	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Buy plank=native:PlankSeller, 3:Talk to=legacy, 4:Trade=legacy
+20281	Tanner	2146	3344	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Tan hide=native:Tanner, 3:Talk to=legacy, 4:Trade=native:Shops
+1002	Disciple of Iban	2149	4646	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1002	Disciple of Iban	2150	4648	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1002	Disciple of Iban	2153	4646	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1002	Disciple of Iban	2153	4649	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1002	Disciple of Iban	2156	4646	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1002	Disciple of Iban	2157	4649	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1002	Disciple of Iban	2159	4635	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1002	Disciple of Iban	2159	4642	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1002	Disciple of Iban	2159	4646	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1002	Disciple of Iban	2159	4650	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1002	Disciple of Iban	2160	4662	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1002	Disciple of Iban	2163	4653	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1002	Disciple of Iban	2163	4660	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+20470	Trevelian	2226	3133	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=GATE, 3:Talk to=native:Transcripts, 4:Note produce=GATE, 5:Compost=GATE
+1202	Arianwyn	2208	3278	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+20304	Iorwerth musician	2180	3327	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Listen to=legacy, 3:Talk to=legacy
+20108	Eifion	2233	3302	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+1187	Essyllt	2188	3290	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+19873	Lord Iorwerth	2186	3284	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+19856	Iorwerth herald	2185	3311	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Buy cape=legacy, 4:Buy symbol=legacy
+20129	Iorwerth worker	2182	3288	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20129	Iorwerth worker	2183	3283	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20129	Iorwerth worker	2184	3290	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20129	Iorwerth worker	2184	3293	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20129	Iorwerth worker	2186	3293	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20129	Iorwerth worker	2187	3287	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20129	Iorwerth worker	2187	3290	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+19927	Lady Trahaearn	2221	3298	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+20112	Morvran	2194	3327	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Slayer, 3:Get task=native:Slayer, 4:Trade=native:Shops, 5:Rewards=native:Slayer
+20297	Mwynen	2188	3289	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+20111	Tiwlip	2233	3300	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Exchange=GATE, 3:Talk to=native:Transcripts, 4:Note produce=GATE, 5:Compost=GATE
+19859	Trahaearn herald	2231	3311	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Buy cape=legacy, 4:Buy symbol=legacy
+19864	Auron Ithell	2200	3358	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Toggle golden rocks=legacy
+19916	Banker	2204	3369	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+19917	Banker	2216	3357	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+20467	Coeden	2238	3375	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Shop=native:Shops
+20137	Crwys worker	2239	3378	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+404	Eluned	2177	3351	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+19911	Grand Exchange clerk	2203	3369	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+19912	Grand Exchange clerk	2217	3357	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+19913	Grand Exchange clerk	2204	3370	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+19914	Grand Exchange clerk	2216	3356	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+19828	Haf	2238	3345	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Shop=native:Shops
+19921	Ianto	2199	3352	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Retrieve=legacy, 3:Talk to=legacy, 4:Trade=native:Shops, 5:Redeem code=legacy
+20282	Lady Ithell	2176	3345	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Exchange=legacy
+26125	Peter	2207	3358	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Attempt to Talk to=GATE
+19919	Rhobert Dail (herbs)	2213	3353	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts, 3:Decant=GATE
+24398	Zaman	2214	3367	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Countdown=legacy, 4:Teleport to desert=legacy
+20310	Alfon	2217	3435	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+20305	Meilyr musician	2228	3401	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Listen to=legacy, 3:Talk to=legacy
+20311	Emlyn	2216	3434	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Exchange=GATE, 3:Talk to=native:Transcripts, 4:Note produce=GATE, 5:Compost=GATE
+20285	Harmony pillar farmer	2217	3399	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Open shop=legacy, 4:View Recipes=legacy
+20285	Harmony pillar farmer	2234	3399	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Open shop=legacy, 4:View Recipes=legacy
+19863	Hefin herald	2186	3411	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Buy cape=legacy, 4:Buy symbol=legacy
+20271	Hefin monk	2186	3444	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Trade with=legacy
+20302	Hefin musician	2176	3395	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Listen to=legacy, 3:Talk to=legacy
+20344	Hefin worker	2184	3420	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20344	Hefin worker	2185	3399	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20344	Hefin worker	2186	3395	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20344	Hefin worker	2187	3401	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20344	Hefin worker	2188	3397	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20344	Hefin worker	2190	3426	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20344	Hefin worker	2193	3420	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20344	Hefin worker	2199	3420	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20344	Hefin worker	2201	3424	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20272	Lady Hefin	2196	3397	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+20286	Lady Meilyr	2236	3432	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 4:Open shop=legacy, 5:View Recipes=legacy
+20275	Light creature	2176	3399	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Claim reward from=legacy, 3:Claim book from=legacy, 4:Toggle cutscenes=legacy
+20279	Madoc	2186	3397	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Investigate=legacy
+19861	Meilyr herald	2230	3411	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Buy cape=legacy, 4:Buy symbol=legacy
+20352	Meilyr worker	2215	3432	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20352	Meilyr worker	2216	3398	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20352	Meilyr worker	2216	3420	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20352	Meilyr worker	2217	3423	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20352	Meilyr worker	2218	3394	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20352	Meilyr worker	2219	3397	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20352	Meilyr worker	2220	3401	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20352	Meilyr worker	2220	3420	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20352	Meilyr worker	2220	3430	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20352	Meilyr worker	2222	3435	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20352	Meilyr worker	2228	3421	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20352	Meilyr worker	2230	3397	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20352	Meilyr worker	2232	3400	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20352	Meilyr worker	2233	3420	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20300	Talent scout	2179	3395	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+20284	Wythien	2236	3420	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Exchange motherlode shards=legacy, 4:Enhancers=legacy
+20299	Captain Muggin	2207	3452	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Glider=legacy, 3:Talk to=legacy
+20270	Hefin monk	2194	3451	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Trade with=legacy
+4557	'Sticky' Sanders	2226	3808	3	cityPopulations	UNREACHABLE	reachable	counter@2228,3808	1:Talk to=legacy
+4555	Jenny Blade	2227	3797	2	cityPopulations	UNREACHABLE	reachable	counter@2229,3797	1:Talk to=legacy
+4537	Lokar Searunner	2214	3794	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Travel-Rellekka=legacy, 3:Talk to=legacy
+1357	Sam	2201	4942	0	cityPopulations	UNREACHABLE	reachable	counter@2203,4942	1:Talk to=legacy, 3:Trade=legacy
+17556	Kara-Meir	2237	6434	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Change side=legacy, 4:Replay cutscene=legacy
+21550	Morvran	2209	9685	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+31824	Duckling's dad	2277	1644	2	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=GATE
+31812	Duckling's mum	2277	1644	2	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=GATE
+1190	Fishing spot	2274	3248	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Lure=native:FishingSpot, 3:Bait=native:FishingSpot
+1190	Fishing spot	2282	3248	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Lure=native:FishingSpot, 3:Bait=native:FishingSpot
+19918	Banker	2277	3311	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+19726	Challenge Mistress Heriau	2273	3316	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts, 3:Turn in Challenges=GATE, 4:Toggle Challenges=GATE
+19785	Elen Anterth	2281	3302	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 4:Trade=legacy
+19912	Grand Exchange clerk	2277	3310	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+19915	Grand Exchange clerk	2275	3310	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+21506	Rhodri Dail	2279	3316	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts, 3:Decant=GATE
+20109	Afenen	2273	3387	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Exchange=GATE, 3:Talk to=native:Transcripts, 4:Note produce=GATE, 5:Compost=GATE
+1202	Arianwyn	2263	3337	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1202	Arianwyn	2288	3361	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+20106	Briallen	2248	3388	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+19857	Cadarn herald	2261	3339	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Buy cape=legacy, 4:Buy symbol=legacy
+20303	Cadarn musician	2266	3338	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Listen to=legacy, 3:Talk to=legacy
+19858	Crwys herald	2261	3383	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Buy cape=legacy, 4:Buy symbol=legacy
+20137	Crwys worker	2246	3379	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20137	Crwys worker	2248	3383	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20137	Crwys worker	2270	3384	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20137	Crwys worker	2271	3381	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20137	Crwys worker	2272	3383	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20137	Crwys worker	2274	3382	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20137	Crwys worker	2274	3386	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20137	Crwys worker	2275	3377	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20137	Crwys worker	2276	3369	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20137	Crwys worker	2277	3373	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20137	Crwys worker	2277	3376	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20137	Crwys worker	2277	3383	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20137	Crwys worker	2241	3375	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20137	Crwys worker	2241	3378	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pickpocket=native:Pickpocket
+20110	Eirlys	2251	3386	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Exchange=GATE, 3:Talk to=native:Transcripts, 4:Note produce=GATE, 5:Compost=GATE
+19785	Elen Anterth	2280	3331	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 4:Trade=legacy
+19881	Glouron	2274	3372	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+19882	Lord Crwys	2241	3385	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+20472	Lunet	2241	3347	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 4:Buy battlestaves=legacy
+20107	Sior	2273	3388	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+21781	Mhistyll	2267	3404	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Shop=legacy
+2860	Amaethwr	2347	3164	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+30877	Ram	2322	3189	0	cityPopulations	reachable	reachable	adjacent	3:Shear=GATE
+2861	Teclyn	2344	3163	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+31499	Heedi	2331	3583	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Give branches to=GATE
+5085	Ruby harvest	2323	3600	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Catch=native:Hunter
+5516	Honour guard	2330	3799	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+8842	Rocktail shoal	2341	4281	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bait=native:FishingSpot
+8841	Cavefish shoal	2340	4282	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bait=native:FishingSpot
+26992	Kal'arma	2344	7246	1	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts
+26904	Ogre	2399	2816	0	modernAreas	reachable	reachable	adjacent	1:Poke=GATE
+26997	Zanik	2418	2833	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Mysteries=GATE, 4:Cutscenes=GATE
+2039	Uglug Nar	2392	2984	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=native:Shops
+2038	Grish	2392	2984	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+68	Gnome	2378	3423	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Pickpocket=native:Pickpocket
+159	Gnome child	2415	3435	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Pickpocket=native:Pickpocket
+479	Gnome troop	2417	3432	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+169	Gnome woman	2416	3434	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Pickpocket=native:Pickpocket
+309	Fishing spot	2385	3410	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Lure=native:FishingSpot, 3:Bait=native:FishingSpot
+309	Fishing spot	2385	3423	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Lure=native:FishingSpot, 3:Bait=native:FishingSpot
+26991	Jay'uu	2420	7092	1	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts
+985	Slave	2380	9659	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+984	Slave	2381	9654	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+984	Slave	2382	9653	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+983	Slave	2384	9659	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+983	Slave	2385	9657	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+982	Slave	2387	9653	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+981	Slave	2389	9658	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+979	Slave	2392	9653	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+980	Slave	2392	9659	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+980	Slave	2394	9658	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+2344	Gileth	2488	3179	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=GATE
+3021	Tool leprechaun	2491	3178	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+927	Fishing spot	2461	3150	0	legacy/other	UNREACHABLE	reachable	counter@2459,3150	1:Lure=native:FishingSpot, 3:Bait=native:FishingSpot
+2343	Bolongo	2474	3446	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=GATE
+15752	Mieliki Tapio	2484	3392	1	cityPopulations	UNREACHABLE	reachable	counter@2482,3392	1:Talk to=legacy, 3:Rewards=legacy
+1037	Prissy Scilla	2438	3418	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=GATE
+3021	Tool leprechaun	2478	3444	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+162	Gnome trainer	2474	3418	3	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+162	Gnome trainer	2487	3420	3	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+162	Gnome trainer	2487	3433	3	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+67	Gnome	2492	3474	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Pickpocket=native:Pickpocket
+26983	Ghost legionary	2439	7599	0	modernAreas	reachable	reachable	adjacent	1:Interact=GATE
+26983	Ghost legionary	2440	7569	0	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Interact=GATE
+26983	Ghost legionary	2476	7569	0	modernAreas	reachable	reachable	adjacent	1:Interact=GATE
+26983	Ghost legionary	2489	7574	0	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Interact=GATE
+26983	Ghost legionary	2489	7577	0	modernAreas	reachable	reachable	adjacent	1:Interact=GATE
+26983	Ghost legionary	2494	7596	0	modernAreas	reachable	reachable	adjacent	1:Interact=GATE
+26984	Ghost praetorian	2479	7589	0	modernAreas	reachable	reachable	adjacent	1:Interact=GATE
+973	Koftik	2449	9716	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+974	Koftik	2479	9679	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1800	Gnormadium Avlafrim	2544	2973	0	cityPopulations	reachable	reachable	adjacent	1:Glider=GATE, 3:Talk to=native:Transcripts
+3419	Ogre	2550	3043	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+115	Ogre	2550	3046	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+3451	Ogre	2553	3047	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+862	City guard	2541	3029	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+862	City guard	2541	3034	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+862	City guard	2543	3031	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+3419	Ogre	2513	3026	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+3451	Ogre	2529	3032	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+3419	Ogre	2539	3018	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+8658	Ogre	2541	3016	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+861	Ogre guard	2526	3018	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+861	Ogre guard	2529	3019	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+852	Ogre chieftain	2512	3022	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+854	Grew	2513	3084	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+115	Ogre	2509	3087	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+115	Ogre	2510	3084	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+115	Ogre	2513	3087	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+115	Ogre	2514	3081	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+23	Knight of Ardougne	2559	3303	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+23	Knight of Ardougne	2559	3305	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+23	Knight of Ardougne	2543	3329	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+23	Knight of Ardougne	2550	3332	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+23	Knight of Ardougne	2553	3328	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+23	Knight of Ardougne	2554	3331	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+23	Knight of Ardougne	2546	3330	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+305	Hudon	2511	3484	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+5030	Captain Cain	2534	3568	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Tutorial=GATE
+162	Gnome trainer	2535	3547	3	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+7605	Banker	2534	4714	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+5867	Builder	2511	5532	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+5864	Builder	2511	5536	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+5865	Builder	2512	5535	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+5866	Builder	2513	5533	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+26990	Gere'dyl	2550	7131	1	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts
+2332	Selena	2578	3101	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+7561	Tool leprechaun	2573	3107	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+8678	Chuck	2615	3259	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Tuxedo-Time=legacy, 4:Hide-n-Seek=legacy
+7562	Tool leprechaun	2618	3223	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+2338	Torrell	2617	3227	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=GATE
+80	Camel	2615	3266	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+80	Camel	2619	3265	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+80	Camel	2621	3266	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+23	Knight of Ardougne	2561	3303	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+23	Knight of Ardougne	2561	3305	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+1463	Monkey	2600	3276	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1463	Monkey	2601	3276	0	cityPopulations	UNREACHABLE	reachable	counter@2601,3274	1:Talk to=legacy
+1463	Monkey	2601	3277	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1463	Monkey	2601	3278	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1463	Monkey	2602	3279	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1463	Monkey	2602	3282	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1463	Monkey	2604	3276	0	cityPopulations	UNREACHABLE	reachable	counter@2606,3276	1:Talk to=legacy
+1463	Monkey	2605	3280	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1463	Monkey	2605	3281	0	cityPopulations	UNREACHABLE	reachable	counter@2605,3283	1:Talk to=legacy
+1463	Monkey	2606	3280	0	cityPopulations	UNREACHABLE	reachable	counter@2606,3282	1:Talk to=legacy
+2337	Rhazien	2591	3865	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+4561	Yulf Squecks	2616	3859	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+7557	Tool leprechaun	2589	3863	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+1399	Fishing spot	2576	3850	0	legacy/other	UNREACHABLE	reachable	counter@2576,3852	1:Cage=native:FishingSpot, 3:Harpoon=native:FishingSpot
+24361	Abyssal Knight Quartermaster	2678	2682	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts, 3:Open Shop=GATE
+24362	Banker	2678	2682	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+24363	Kenton Decarte	2678	2682	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1011	Fycie	2631	2999	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk=legacy
+2066	Irwin Feaselbaum	2666	3246	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4247	Estate agent	2639	3291	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Redecorate=GATE, 4:Contracts=GATE, 5:Shop=GATE
+845	Horacio	2635	3311	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 4:Retrieve Seed=GATE, 5:Trade=native:Shops
+7563	Tool leprechaun	2632	3313	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+6138	Town crier	2665	3311	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Teleport=GATE
+26746	Farmer in need (easy)	2644	3348	0	cityPopulations	reachable	reachable	adjacent	1:Help=GATE, 3:Hand in easy request=GATE
+24361	Abyssal Knight Quartermaster	2651	3345	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Open Shop=GATE
+8947	Baby Shakes	2649	3353	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:'Sell' all=GATE
+25839	Granny Potterington	2646	3357	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Farmers' Market=GATE, 4:Farm information=GATE, 5:Toggle Icons=GATE
+2325	Kragen	2660	3374	0	cityPopulations	reachable	reachable	adjacent	1:Pay (North)=GATE, 3:Talk to=native:Transcripts, 4:Pay (South)=GATE, 5:Trade=GATE
+25851	Mieliki Tapio (chinchompa collector)	2644	3352	0	cityPopulations	reachable	reachable	adjacent	1:Sell Animals=GATE, 4:Quick-sell animals=GATE
+25859	Raptor (dragon expert)	2643	3352	0	cityPopulations	reachable	reachable	adjacent	1:Sell Animals=GATE, 4:Quick-sell animals=GATE
+3021	Tool leprechaun	2660	3376	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+5155	Wilfred Butternut	2663	3385	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=GATE
+26985	Gee'ka	2678	3402	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Mysteries=GATE, 4:Cutscenes=GATE
+2334	Rhonen	2666	3530	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=GATE
+7567	Tool leprechaun	2671	3525	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+1276	Torbrund	2658	3679	0	cityPopulations	UNREACHABLE	reachable	counter@2658,3677	1:Talk to=legacy
+2269	Snow ranger	2686	5581	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Pelt=legacy
+2269	Snow ranger	2636	5671	0	legacy/other	UNREACHABLE	reachable	counter@2638,5671	1:Pelt=legacy
+2271	Snow warrior	2637	5665	0	legacy/other	UNREACHABLE	reachable	counter@2637,5667	1:Pelt=legacy
+2272	Snow mage	2638	5661	0	legacy/other	UNREACHABLE	reachable	counter@2638,5663	1:Pelt=legacy
+2269	Snow ranger	2637	5655	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Pelt=legacy
+2271	Snow warrior	2638	5652	0	legacy/other	UNREACHABLE	reachable	counter@2638,5650	1:Pelt=legacy
+2272	Snow mage	2638	5647	0	legacy/other	UNREACHABLE	reachable	counter@2638,5649	1:Pelt=legacy
+2269	Snow ranger	2658	5642	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Pelt=legacy
+2271	Snow warrior	2661	5644	0	legacy/other	UNREACHABLE	reachable	counter@2663,5644	1:Pelt=legacy
+2269	Snow ranger	2645	5644	0	legacy/other	UNREACHABLE	reachable	counter@2647,5644	1:Pelt=legacy
+26984	Ghost praetorian	2645	7579	0	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Interact=GATE
+1011	Fycie	2644	9391	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk=legacy
+398	Legends' guard	2726	3349	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+399	Legends' guard	2731	3348	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+12239	Sawmill operator	2734	3466	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6139	Town crier	2739	3481	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Teleport=GATE
+12238	Will	2738	3466	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4247	Estate agent	2732	3467	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Redecorate=GATE, 4:Contracts=GATE, 5:Shop=GATE
+4247	Estate agent	2737	3502	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Redecorate=GATE, 4:Contracts=GATE, 5:Shop=GATE
+1631	Rock slug	2727	5223	0	cityPopulations	reachable	reachable	adjacent	3:Salt=GATE
+1631	Rock slug	2729	5221	0	cityPopulations	reachable	reachable	adjacent	3:Salt=GATE
+1632	Rock slug	2729	5223	0	cityPopulations	reachable	reachable	adjacent	3:Salt=GATE
+1631	Rock slug	2731	5222	0	cityPopulations	reachable	reachable	adjacent	3:Salt=GATE
+25387	Cassie Toebeard	2780	1505	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+25385	Jennifer Bloodspatter	2782	1506	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+25384	Jimmy the Parrot	2773	1513	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+25386	Sharktooth Emma	2781	1505	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+25383	Two-Eyed Eric	2774	1513	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1415	Bunkdo	2775	2798	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1417	Carado	2775	2801	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1413	Lumo	2775	2796	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+518	Captain Shanks	2763	2961	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1174	Fishing spot	2792	3015	0	legacy/other	UNREACHABLE	reachable	counter@2792,3013	1:Net=native:FishingSpot
+8041	Imiago	2795	3104	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+7560	Tool leprechaun	2797	3104	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+380	Customs officer	2772	3225	0	cityPopulations	reachable	reachable	adjacent	1:Travel (Port Sarim)=GATE, 3:Talk to=native:Transcripts
+2330	Garth	2766	3212	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+4562	Praistan Ebola	2799	3202	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+7558	Tool leprechaun	2764	3210	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+701	Kent	2793	3321	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+2327	Francis	2814	3337	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=GATE
+7562	Tool leprechaun	2812	3334	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+2324	Dantaera	2784	3463	0	cityPopulations	reachable	reachable	adjacent	1:Pay (North)=GATE, 3:Talk to=native:Transcripts, 4:Pay (South)=GATE, 5:Trade=native:Shops
+3021	Tool leprechaun	2789	3465	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+1029	Young impling	2784	3480	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Catch=native:Hunter
+6658	Eir	2765	3608	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Hand-in for rewards=legacy, 5:Open-event=legacy
+4965	Tool Leprechaun	2810	3676	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+6465	Goblin	2764	4251	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6450	Goblin	2764	4266	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6454	Goblin	2765	4253	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6417	Goblin	2765	4264	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6406	Goblin	2765	4267	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6487	Priest	2765	4268	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Pickpocket=legacy
+6485	Priest	2766	4250	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Pickpocket=legacy
+6432	Goblin	2766	4255	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6410	Goblin	2766	4257	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6439	Goblin	2766	4265	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6443	Goblin	2767	4252	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6421	Goblin	2768	4254	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6428	Goblin	2768	4268	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6430	Goblin	2769	4236	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6408	Goblin	2770	4238	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6419	Goblin	2771	4237	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6441	Goblin	2771	4241	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6452	Goblin	2772	4235	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6463	Goblin	2773	4238	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6486	Priest	2774	4236	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Pickpocket=legacy
+6502	Guard	2775	4247	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6503	Guard	2775	4265	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6458	Goblin	2784	4249	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6462	Goblin	2785	4248	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6463	Goblin	2785	4250	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6462	Goblin	2786	4251	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6461	Goblin	2787	4250	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6409	Goblin	2787	4262	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6440	Goblin	2789	4248	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6460	Goblin	2789	4264	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6438	Goblin	2790	4254	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6461	Goblin	2791	4249	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6449	Goblin	2792	4252	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6431	Goblin	2792	4260	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6409	Goblin	2792	4275	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6499	Guard	2793	4247	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6500	Guard	2793	4265	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6442	Goblin	2795	4273	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6484	Priest	2795	4276	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Pickpocket=legacy
+6498	Guard	2796	4256	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6464	Goblin	2796	4267	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6431	Goblin	2796	4275	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6420	Goblin	2796	4277	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6453	Goblin	2797	4272	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6418	Goblin	2799	4243	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6405	Goblin	2799	4260	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6449	Goblin	2800	4254	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6438	Goblin	2800	4256	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6462	Goblin	2801	4242	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6460	Goblin	2801	4252	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6416	Goblin	2801	4258	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6482	Priest	2801	4260	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Pickpocket=legacy
+6451	Goblin	2802	4243	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6440	Goblin	2802	4244	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6407	Goblin	2802	4246	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6427	Goblin	2802	4259	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6483	Priest	2804	4246	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Pickpocket=legacy
+6429	Goblin	2805	4242	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+929	Ungadulu	2792	9327	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+31027	Mira	2848	3162	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+8841	Cavefish shoal	2845	3356	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bait=native:FishingSpot
+318	Fishing spot	2845	3356	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Lure=native:FishingSpot, 3:Bait=native:FishingSpot
+14925	Banker	2873	3416	0	cityPopulations	UNREACHABLE	reachable	counter@2875,3416	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+14924	Banker	2873	3417	0	cityPopulations	UNREACHABLE	reachable	counter@2875,3417	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+14923	Banker	2873	3418	0	cityPopulations	UNREACHABLE	reachable	counter@2875,3418	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+2331	Ellena	2861	3432	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+3021	Tool leprechaun	2859	3430	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+5	Woman	2819	3441	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Pickpocket=native:Pickpocket
+666	Caleb	2821	3451	0	legacy/other	UNREACHABLE	reachable	counter@2821,3449	1:Talk to=legacy, 3:Change-gauntlets=legacy
+2305	Vanessa	2821	3463	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=native:Shops
+1032	Essence impling	2865	3504	0	legacy/other	UNREACHABLE	reachable	counter@2863,3504	1:Catch=native:Hunter
+27257	Mechanayak	2878	3521	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Open Yak Track=GATE
+1694	Robin	2876	3520	0	cityPopulations	UNREACHABLE	reachable	counter@2876,3518	1:Talk to=legacy
+15090	Archer	2852	3608	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+385	Kharid Scorpion	2875	9797	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pick-up=legacy
+385	Kharid Scorpion	2877	9795	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Pick-up=legacy
+2336	Taria	2940	3223	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+2336	Taria	2941	3257	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+7559	Tool leprechaun	2939	3219	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+30877	Ram	2924	3318	0	cityPopulations	reachable	reachable	adjacent	3:Shear=GATE
+30877	Ram	2924	3325	0	cityPopulations	reachable	reachable	adjacent	3:Shear=GATE
+2732	Almost Master Crafter	2935	3280	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts, 3:Trade=GATE
+2733	Almost Master Crafter	2937	3290	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Trade=GATE
+805	Master Crafter	2931	3273	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Trade Summoning Focus Parts=GATE, 4:Custom-fit Masterwork=GATE
+2824	Ellis	2935	3279	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Tan hide=native:Tanner, 3:Talk to=native:DialogueClaims
+4247	Estate agent	2900	3369	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts, 3:Redecorate=GATE, 4:Contracts=GATE, 5:Shop=GATE
+22345	Artiefax	2893	3417	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 5:Archaeology collection=GATE
+2258	Charity	2880	3442	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Quick join=GATE, 4:Claim rewards=GATE
+2339	Alain	2885	3461	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+3021	Tool leprechaun	2887	3463	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+30840	Bunny boy	2886	3518	0	cityPopulations	reachable	reachable	adjacent	1:Admire oufit=GATE
+32348	Crows	2885	3518	0	cityPopulations	reachable	reachable	adjacent	1:Eavesdrop on=GATE
+6912	Raven	2880	3516	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Send home=GATE
+30839	Spring Picnic girl	2883	3518	0	cityPopulations	reachable	reachable	adjacent	1:Admire oufit=GATE
+14906	Apprentice Clara	2915	3540	0	cityPopulations	UNREACHABLE	reachable	counter@2915,3542	1:Talk to=legacy, 3:Trade=native:Shops
+14872	Carwen Essencebinder	2914	3540	0	cityPopulations	UNREACHABLE	reachable	counter@2914,3542	1:Talk to=native:Transcripts, 5:Teleport=GATE
+15780	Challenge Mistress Fara	2888	3530	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Turn in Challenges=GATE, 4:Toggle Challenges=GATE
+8057	Doronbol	2942	3559	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22986	Ghul Invoker	2906	3544	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Open Death's Vault=GATE
+1077	Guard	2899	3555	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+15783	Leonard	2903	3536	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Open Lucky Dip=GATE, 4:Prize info=GATE, 5:Get hint=GATE
+22663	Major Nigel Corothers	2917	3561	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+29450	Mandrith	2891	3522	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Open Yak Track=GATE
+27073	Moorrissey	2886	3521	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Open Yak Track=GATE
+1087	Penda	2915	3523	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Pickpocket=GATE
+26124	Peter	2906	3544	0	cityPopulations	reachable	reachable	adjacent	1:Attempt to Talk to=GATE
+6912	Raven	2885	3523	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Send home=GATE
+30806	Rosie	2906	3544	0	cityPopulations	reachable	reachable	adjacent	1:Pet=GATE
+29830	Royal Representative of Misthalin	2888	3521	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Open Yak Track=GATE
+26844	Sir Yaktrick Moore	2887	3524	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Open Yak Track=GATE
+28983	Soul Reaver	2906	3546	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Open Rasial's Vault=GATE
+22455	The Curator	2886	3522	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Open Yak Track=GATE
+30759	Peppermint girl	2882	3522	0	cityPopulations	UNREACHABLE	reachable	counter@2880,3522	1:Admire oufit=GATE
+26920	Isaura	2923	9701	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 5:Archaeology collection=GATE
+26921	Lowse	2991	700	2	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 5:Archaeology collection=GATE
+3121	Tool leprechaun	2953	2908	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=GATE, 3:Talk to=native:Transcripts, 4:Note produce=GATE, 5:Compost=GATE
+13101	Zombie farmer	2947	2909	0	cityPopulations	reachable	reachable	adjacent	1:Pay (tree patch)=GATE, 3:Talk to=native:Transcripts, 4:Pay (bush patch)=GATE, 5:Pay (herb patch)=GATE
+674	Foreman	2999	3043	0	cityPopulations	UNREACHABLE	reachable	counter@2999,3041	1:Talk to=legacy
+675	Shipyard worker	2962	3037	0	cityPopulations	UNREACHABLE	reachable	counter@2962,3035	1:Talk to=legacy
+26806	Queen Slime	2960	3199	0	cityPopulations	reachable	reachable	adjacent	1:Poke=GATE, 3:Talk to=GATE
+3801	Squire	2976	3176	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Travel=legacy, 3:Talk to=legacy
+14862	Alfred Stonemason	2953	3229	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 5:Trade=GATE
+531	Shop assistant	2948	3219	0	cityPopulations	UNREACHABLE	reachable	counter@2948,3221	1:Talk to=legacy, 3:Trade=native:Shops
+31059	Valerie	2969	3281	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+26922	Sir Atcha	2961	3346	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 5:Archaeology collection=GATE
+736	Emily	2954	3373	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+2340	Heskel	3001	3373	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+27596	Father Frith	2984	3341	2	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+7559	Tool leprechaun	3004	3376	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+6137	Town crier	2952	3380	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Teleport=GATE
+29378	Anne Dimitri	2974	3339	1	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+29435	Adrasteia	2981	3343	2	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+4247	Estate agent	2983	3369	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Redecorate=GATE, 4:Contracts=GATE, 5:Shop=GATE
+31393	Suit of armour	2985	3340	1	cityPopulations	reachable	reachable	adjacent	1:Investigate=GATE
+3348	Stringy	2970	3330	2	legacy/other	UNREACHABLE	reachable	counter@2972,3330	1:Talk to=legacy, 3:Send Home=legacy
+31055	Elliot	2967	3410	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+4483	Goblin	2958	3496	0	cityPopulations	UNREACHABLE	reachable	counter@2956,3496	1:Talk to=legacy
+5991	Drain pipe	2966	3466	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4480	Goblin	2973	3492	0	legacy/other	UNREACHABLE	reachable	counter@2975,3492	1:Talk to=legacy
+8000	Goth leprechaun	2989	3693	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=GATE, 3:Talk to=GATE, 4:Note produce=GATE, 5:Compost=GATE
+20223	Statue	2979	6231	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Push=legacy, 3:Reset puzzle=legacy
+3021	Tool leprechaun	3064	3255	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+26621	Captain Lorris	3028	3221	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Travel (Port Sarim)=GATE
+12365	Count Rivance	3017	3221	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+4560	Frizzy Skernip	3060	3256	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+8202	Trogs	3040	3200	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+2323	Elstan	3053	3308	0	cityPopulations	reachable	reachable	adjacent	1:Pay (North-West)=GATE, 3:Talk to=native:Transcripts, 4:Pay (South-East)=GATE, 5:Trade=native:Shops
+7557	Tool leprechaun	3056	3310	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+6653	Elof	3037	3336	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Metal token exchange=GATE, 4:Custom-fit Masterwork=GATE, 5:Spiked Masterwork armour=GATE
+3232	Guard	3028	3329	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+3233	Guard	3031	3389	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+3233	Guard	3038	3329	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+3232	Guard	3039	3388	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+3233	Guard	3049	3389	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+3232	Guard	3051	3329	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+3232	Guard	3056	3389	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+3233	Guard	3064	3384	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+7152	Student	3064	3384	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+782	Philop	3064	3384	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+27229	Doran the tool artisan	3015	3450	0	cityPopulations	reachable	reachable	adjacent	1:Open Interface=GATE, 3:Information=GATE
+30877	Ram	3052	3516	0	cityPopulations	reachable	reachable	adjacent	3:Shear=GATE
+2262	Dark mage	3039	4834	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Repair-pouches=native:PouchRepair
+27524	Edvard	3040	4831	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=GATE
+69	Sten	3059	9712	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6655	Dwarf	3038	9696	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6656	Dwarf	3038	9694	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6652	Isak	3030	9690	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+24422	Qat	3095	2724	0	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Pet=legacy, 3:Talk to=legacy
+16184	Archmage Sedridor	3097	3147	2	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Teleport=legacy
+16143	Archmage Sedridor	3103	3159	2	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+16207	Lesser demon	3113	3155	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Taunt=legacy
+31039	Nina	3100	3182	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+16177	Wizard Grayzag	3110	3155	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+16172	Wizard Jalarast	3096	3148	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=legacy
+16187	Wizard Mizgog	3109	3148	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+31507	Wizard Rosalina	3104	3143	2	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts, 3:Open shop=GATE
+13945	Wizard	3099	3168	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+13942	Ariane	3099	3169	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+881	Traiborn	3112	3162	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+706	Wizard Mizgog	3103	3163	2	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=native:Shops
+15866	Khnum	3123	3243	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+30625	Party Pumpkin	3074	3250	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3074	3260	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3080	3245	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3081	3255	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3085	3244	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3087	3251	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3087	3260	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3088	3256	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3092	3255	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3095	3237	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3095	3253	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3097	3240	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3097	3258	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3100	3243	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3111	3258	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3119	3236	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3130	3246	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+6136	Town crier	3079	3249	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Teleport=GATE
+920	Urist Loric	3121	3243	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=native:Shops
+30625	Party Pumpkin	3087	3264	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3087	3269	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3088	3265	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3089	3283	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3090	3278	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3091	3264	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3093	3279	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3097	3292	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3102	3266	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3102	3280	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3103	3279	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3113	3273	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3123	3272	0	cityPopulations	reachable	reachable	adjacent	1:Smash=GATE
+30625	Party Pumpkin	3127	3269	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Smash=GATE
+27310	Pestilence	3080	3287	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+27310	Pestilence	3099	3340	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+3021	Tool leprechaun	3087	3352	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+27329	Death's dogwalker	3133	3355	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Hand in bones=GATE
+28493	Luna	3127	3344	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+27744	Regina	3109	3336	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+328	Fishing spot	3110	3432	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Lure=native:FishingSpot, 3:Bait=native:FishingSpot
+272	Lucien	3127	3483	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+29341	Blair	3119	3519	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Reward shop=GATE
+27018	Caelyn Kadaan	3091	3509	1	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Open store=GATE
+29340	Vala	3126	3519	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Toggle PvP=GATE
+29549	Nikkel	3116	3520	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+29550	Wandering Ramokee	3115	3520	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+29669	Quoth the Raven	3111	3921	0	cityPopulations	UNREACHABLE	reachable	counter@3111,3923	1:Talk to=native:Transcripts
+8544	Isidor	3103	9560	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+24409	Oedipuss	3149	2647	0	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Pet=legacy, 3:Talk to=legacy
+24796	Tool leprechaun	3173	2765	0	modernAreas	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+24795	Zahra	3174	2762	0	modernAreas	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+24414	Shebit	3172	2803	0	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Pet=legacy, 3:Talk to=legacy
+2342	Fayeth	3193	3233	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+705	Captain Harlan	3197	3262	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Boss assistance=GATE
+21148	Flo	3164	3214	0	cityPopulations	reachable	reachable	adjacent	1:Open Shop=GATE
+21149	Gill	3147	3232	0	cityPopulations	reachable	reachable	adjacent	1:Open Shop=GATE
+21147	Sheldon	3169	3254	0	cityPopulations	reachable	reachable	adjacent	1:Open Shop=GATE
+21150	Wellington	3185	3232	0	cityPopulations	reachable	reachable	adjacent	1:Hand in fish=GATE, 3:Talk to=native:Transcripts
+30877	Ram	3197	3290	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Shear=GATE
+30877	Ram	3196	3293	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Shear=GATE
+30877	Ram	3199	3288	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Shear=GATE
+8876	Sheep	3188	3291	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Shear=native:other
+8876	Sheep	3194	3295	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Shear=native:other
+8876	Sheep	3191	3294	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Shear=native:other
+8876	Sheep	3191	3292	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Shear=native:other
+8876	Sheep	3187	3292	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Shear=native:other
+8876	Sheep	3198	3293	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Shear=native:other
+3579	Sheep	3195	3292	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Shear=legacy, 3:Talk to=legacy
+31814	Breadstix	3161	3356	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+44	Banker	3147	3448	0	cityPopulations	UNREACHABLE	reachable	counter@3147,3450	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+45	Banker	3148	3448	0	cityPopulations	UNREACHABLE	reachable	counter@3148,3450	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+2759	Banker	3180	3433	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+553	Banker	3180	3436	0	cityPopulations	UNREACHABLE	reachable	counter@3182,3436	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+2759	Banker	3180	3438	0	cityPopulations	UNREACHABLE	reachable	counter@3182,3438	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+553	Banker	3191	3435	0	cityPopulations	UNREACHABLE	reachable	counter@3189,3435	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+2759	Banker	3191	3437	0	cityPopulations	UNREACHABLE	reachable	counter@3189,3437	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+553	Banker	3180	3440	0	cityPopulations	UNREACHABLE	reachable	counter@3182,3440	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+2759	Banker	3180	3442	0	cityPopulations	UNREACHABLE	reachable	counter@3182,3442	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+553	Banker	3180	3444	0	cityPopulations	UNREACHABLE	reachable	counter@3182,3444	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+553	Banker	3191	3439	0	cityPopulations	UNREACHABLE	reachable	counter@3189,3439	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+2759	Banker	3191	3441	0	cityPopulations	UNREACHABLE	reachable	counter@3189,3441	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+553	Banker	3191	3443	0	cityPopulations	UNREACHABLE	reachable	counter@3189,3443	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+2759	Banker	3191	3445	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+5917	Stray dog	3168	3440	0	cityPopulations	reachable	reachable	adjacent	1:Pet=GATE, 3:Shoo away=GATE
+24855	Banker	3159	3490	0	cityPopulations	UNREACHABLE	reachable	counter@3157,3490	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+3418	Banker	3163	3486	0	cityPopulations	UNREACHABLE	reachable	counter@3163,3484	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+2718	Banker	3166	3497	0	cityPopulations	UNREACHABLE	reachable	counter@3166,3499	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+24856	Banker	3170	3493	0	cityPopulations	UNREACHABLE	reachable	counter@3172,3493	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+24853	Grand Exchange clerk	3163	3497	0	cityPopulations	UNREACHABLE	reachable	counter@3163,3499	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+2240	Grand Exchange clerk	3170	3490	0	cityPopulations	UNREACHABLE	reachable	counter@3172,3490	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+2241	Grand Exchange clerk	3159	3493	0	cityPopulations	UNREACHABLE	reachable	counter@3157,3493	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+24854	Grand Exchange clerk	3166	3486	0	cityPopulations	UNREACHABLE	reachable	counter@3166,3484	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+28654	Postie Pete	3179	3504	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Exchange paper=GATE, 4:Present info=GATE
+28626	Wise Old Man	3169	3460	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Combine=GATE, 4:Reclaim Shards=GATE
+31063	Allie	3137	3515	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+29436	Party Pete	3178	3480	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Exchange fragments=GATE, 4:Balloon info=GATE, 5:Claim daily balloon=GATE
+26126	Peter	3158	3475	0	cityPopulations	reachable	reachable	adjacent	1:Attempt to Talk to=GATE
+5915	Scribe	3174	3467	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Get vexillum from=GATE, 4:Clan Cup=GATE
+32457	Snow imp boy	3162	3509	0	cityPopulations	reachable	reachable	adjacent	1:Admire oufit=GATE
+32456	Snowman girl	3161	3509	0	cityPopulations	reachable	reachable	adjacent	1:Admire oufit=GATE
+31478	Spencer	3167	3510	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Open Event Interface=GATE
+29378	Anne Dimitri	3136	3535	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+29616	Anne Dimitri	3136	3535	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+29562	Demon hunter	3145	3621	0	cityPopulations	reachable	reachable	adjacent	1:Give butterflies=GATE, 3:Talk to=native:Transcripts
+8000	Goth leprechaun	3145	3824	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=GATE, 3:Talk to=GATE, 4:Note produce=GATE, 5:Compost=GATE
+14367	Snotgut	3222	1493	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+14369	Snotgut	3252	1529	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+24763	Challenge Mistress Rashida	3224	2729	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Turn in Challenges=GATE, 4:Toggle Challenges=GATE
+24665	Menaphite guard	3259	2728	0	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+24665	Menaphite guard	3259	2730	0	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+24775	Menaphite guard	3260	2729	0	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+24543	Banker	3233	2757	0	modernAreas	UNREACHABLE	reachable	counter@3233,2759	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+24545	Banker	3235	2756	0	modernAreas	UNREACHABLE	reachable	counter@3237,2756	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+24416	Catsanova	3246	2800	0	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Pet=legacy, 3:Talk to=legacy
+24548	Fish trader	3215	2775	0	modernAreas	UNREACHABLE	reachable	counter@3215,2777	3:Trade=native:Shops
+24547	Gem trader	3221	2789	0	modernAreas	UNREACHABLE	reachable	counter@3221,2787	3:Trade=native:Shops
+24540	Grand Exchange clerk	3234	2757	0	modernAreas	UNREACHABLE	reachable	counter@3234,2759	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+24542	Grand Exchange clerk	3235	2755	0	modernAreas	UNREACHABLE	reachable	counter@3237,2755	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+24550	Shopkeeper	3245	2787	0	modernAreas	UNREACHABLE	reachable	counter@3243,2787	3:Trade=native:Shops
+1993	Crocodile	3262	2834	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3261	2846	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3258	2867	0	legacy/other	UNREACHABLE	reachable	counter@3256,2867	3:Talk to=legacy
+32250	The Sage	3222	3215	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 5:Reward shop=GATE
+26126	Peter	3239	3215	0	cityPopulations	reachable	reachable	adjacent	1:Attempt to Talk to=GATE
+3021	Tool leprechaun	3231	3248	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+31051	Hawk	3238	3288	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+8876	Sheep	3200	3291	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Shear=native:other
+8876	Sheep	3201	3296	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Shear=native:other
+26827	Aris	3202	3424	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+2759	Banker	3254	3418	0	cityPopulations	UNREACHABLE	reachable	counter@3254,3420	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+2759	Banker	3255	3418	0	cityPopulations	UNREACHABLE	reachable	counter@3255,3420	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+2759	Banker	3256	3418	0	cityPopulations	UNREACHABLE	reachable	counter@3256,3420	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+553	Banker	3251	3418	0	cityPopulations	UNREACHABLE	reachable	counter@3251,3420	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+553	Banker	3252	3418	0	cityPopulations	UNREACHABLE	reachable	counter@3252,3420	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+553	Banker	3253	3418	0	cityPopulations	UNREACHABLE	reachable	counter@3253,3420	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+5932	Barnabus Hurma	3255	3442	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Collect rock bag=GATE, 4:Toggle rock collection=GATE
+733	Bartender	3226	3399	0	cityPopulations	UNREACHABLE	reachable	counter@3224,3399	1:Talk to=native:other
+5933	Marius Giste	3254	3443	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Collect rock bag=GATE, 4:Toggle rock collection=GATE
+5917	Stray dog	3200	3399	0	cityPopulations	reachable	reachable	adjacent	1:Pet=GATE, 3:Shoo away=GATE
+5917	Stray dog	3262	3410	0	cityPopulations	reachable	reachable	adjacent	1:Pet=GATE, 3:Shoo away=GATE
+5917	Stray dog	3233	3394	0	cityPopulations	reachable	reachable	adjacent	1:Pet=GATE, 3:Shoo away=GATE
+6135	Town crier	3253	3429	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Teleport=GATE
+31043	Alex	3207	3414	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+27445	Relomia	3220	3402	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+2341	Treznor	3226	3458	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+31067	Iggy	3255	3485	3	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+27513	Postie Pete-za	3238	3462	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+7561	Tool leprechaun	3229	3457	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+1631	Rock slug	3222	9571	0	cityPopulations	reachable	reachable	adjacent	3:Salt=GATE
+1632	Rock slug	3222	9580	0	cityPopulations	reachable	reachable	adjacent	3:Salt=GATE
+1631	Rock slug	3225	9583	0	cityPopulations	reachable	reachable	adjacent	3:Salt=GATE
+1632	Rock slug	3226	9574	0	cityPopulations	reachable	reachable	adjacent	3:Salt=GATE
+1631	Rock slug	3226	9577	0	cityPopulations	reachable	reachable	adjacent	3:Salt=GATE
+24570	Portmaster Kags	3271	2646	0	modernAreas	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Travel=legacy
+24591	Menaphite guard	3285	2742	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=native:Shops
+5264	Nathifa	3300	2762	0	cityPopulations	UNREACHABLE	reachable	counter@3298,2762	1:Talk to=legacy, 3:Trade=legacy
+32101	Urbi	3300	2762	0	cityPopulations	UNREACHABLE	reachable	counter@3298,2762	1:Talk to=native:Transcripts
+2803	Lizard	3325	2815	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Cool off=legacy
+6769	Doorman	3324	2760	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1981	Carpenter	3314	2769	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=legacy
+5279	Jex	3304	2798	0	legacy/other	UNREACHABLE	reachable	counter@3304,2800	1:Talk to=legacy
+1989	Priest	3283	2809	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1989	Priest	3284	2810	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1993	Crocodile	3270	2817	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3270	2828	0	legacy/other	UNREACHABLE	reachable	counter@3273,2828	3:Talk to=legacy
+1993	Crocodile	3270	2842	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3267	2852	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3266	2864	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3269	2875	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3310	2911	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3312	2915	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3307	2910	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3303	2918	0	legacy/other	UNREACHABLE	reachable	counter@3303,2921	3:Talk to=legacy
+1993	Crocodile	3310	2921	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3299	2914	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3299	2917	0	legacy/other	UNREACHABLE	reachable	counter@3299,2920	3:Talk to=legacy
+1993	Crocodile	3266	2888	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3270	2884	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3272	2884	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3265	2890	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+1993	Crocodile	3297	2912	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Talk to=legacy
+15811	Emir Ali Mirza	3292	3148	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+15913	Emir Shah	3292	3160	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+15748	Ayesha	3317	3205	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=native:Shops
+7564	Tool leprechaun	3318	3203	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+3342	Ghotistix	3326	3293	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts, 3:Pickpocket=native:Pickpocket
+3343	Nhitpyx	3320	3308	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=GATE, 3:Talk to=native:Transcripts, 4:Note produce=GATE, 5:Compost=GATE
+3340	Polletix	3326	3309	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Daily herb=GATE, 4:Trade=GATE
+3341	Sydekix	3325	3306	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Shop=GATE
+26817	Waseem the Leaflet Dropper	3283	3324	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Take-flyer=GATE
+26931	Acting Guildmaster Reiniger	3325	3375	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Check qualifications=GATE
+26937	Ezreal	3320	3382	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Shop=GATE
+5917	Stray dog	3277	3381	0	cityPopulations	reachable	reachable	adjacent	1:Pet=GATE, 3:Shoo away=GATE
+27755	Athletix	3322	3350	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE, 3:Toggle Combat XP=GATE
+27753	Thaerisk Cemphier	3317	3355	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Open Shop=GATE, 4:Claim Rewards=GATE, 5:Open Event=GATE
+27756	Wittelstix	3310	3350	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+26952	Movario	3264	3507	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Mysteries=GATE, 4:Cutscenes=GATE
+29809	Aster	3302	3571	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Bonus=GATE, 4:Change Title=GATE
+29806	Bill	3288	3556	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Trade=GATE, 4:Planks=GATE, 5:Building Status=GATE
+16520	Cabbage dummy	3288	3556	0	cityPopulations	reachable	reachable	adjacent	1:Read note=GATE, 3:Trade=GATE, 4:Planks=GATE, 5:Building Status=GATE
+23160	Cabbage dummy	3315	3569	0	cityPopulations	reachable	reachable	adjacent	1:Read note=GATE
+29813	Father Flint	3323	3563	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Customise=GATE
+26135	Granny Rowan	3296	3568	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Decant=GATE
+30736	Mordaut Jr.	3282	3566	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Toggle Effects=GATE
+30733	Mr Mordaut	3308	3543	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:View Event=GATE, 4:Combine=GATE, 5:Reclaim Shards=GATE
+18810	Stray dog	3318	3553	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Pet=GATE
+30043	The Raptor	3290	3540	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Get task=GATE, 4:Trade=GATE, 5:Rewards=GATE
+29817	Zoe	3296	3558	0	cityPopulations	reachable	reachable	adjacent	1:Customise fort decorations=GATE
+4978	Female slave	3291	9412	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4975	Male slave	3300	9412	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4977	Female slave	3294	9411	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4978	Female slave	3300	9412	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4976	Male slave	3291	9414	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4975	Male slave	3301	9413	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4977	Female slave	3308	9415	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+27526	"Weird" Alfred	3293	9871	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=GATE
+27524	Edvard	3289	9862	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=GATE
+27518	Gustav	3288	9876	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=GATE
+27521	Johann	3287	9865	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=GATE
+27515	Wolfgang	3288	9869	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=GATE
+26773	War	3291	10130	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Shop=GATE, 4:Check cooldown=GATE, 5:Combat mastery overview=GATE
+32523	Captain Lorris	3387	1530	0	cityPopulations	reachable	reachable	adjacent	1:Travel (Port Sarim)=GATE, 3:Talk to=native:Transcripts
+32530	Maya	3380	1504	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Exchange fish=GATE, 4:Exchange bank notes=GATE, 5:Toggle confirmation=GATE
+2803	Lizard	3329	2813	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Cool off=legacy
+6779	Crocodile	3377	2758	0	legacy/other	UNREACHABLE	reachable	counter@3377,2761	3:Talk to=legacy
+1872	Badir the Snake Charmer	3354	2953	0	cityPopulations	reachable	reachable	adjacent	1:Listen to=GATE, 3:Talk to=native:Transcripts
+1873	Jasim the Camel	3342	2962	0	cityPopulations	reachable	reachable	adjacent	3:Pet=GATE
+26966	Dr Nabanik	3352	3195	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Mysteries=GATE, 4:Cutscenes=GATE
+28658	Dundee	3335	3254	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Upgrades=GATE, 4:Toggle skins=GATE, 5:Stop handling=GATE
+28755	Grouch	3346	3207	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=GATE
+28703	Grump	3369	3251	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts
+31035	Happy	3339	3256	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+28674	Naida	3383	3252	0	cityPopulations	UNREACHABLE	reachable	counter@3385,3252	1:Talk to=native:Transcripts
+7564	Tool leprechaun	3341	3205	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+962	Jaraah	3340	3232	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Heal=legacy
+26843	Velucia	3342	3385	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 5:Archaeology collection=GATE
+617	Katarina (student)	3357	3426	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Pickpocket=GATE
+3021	Tool leprechaun	3357	3542	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+30075	Willow	3353	3546	0	cityPopulations	reachable	reachable	adjacent	1:Pay=GATE, 3:Talk to=native:Transcripts, 5:Trade=GATE
+32587	Old Man Jocko	3408	1532	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+32646	Juvenile boulder crab	3417	1628	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Talk to=native:Transcripts
+32646	Juvenile boulder crab	3408	1621	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Talk to=native:Transcripts
+32646	Juvenile boulder crab	3414	1616	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Talk to=native:Transcripts
+28710	Toothless	3396	3247	0	cityPopulations	UNREACHABLE	reachable	counter@3396,3250	1:Talk to=native:Transcripts
+1052	Ghast	3419	3361	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3429	3352	0	cityPopulations	UNREACHABLE	reachable	counter@3429,3350	3:Invoke=legacy
+1052	Ghast	3441	3428	0	cityPopulations	UNREACHABLE	reachable	counter@3441,3431	3:Invoke=legacy
+30220	Lord Yudura	3450	3698	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+9712	Dungeoneering tutor	3452	3720	0	legacy/other	UNREACHABLE	reachable	counter@3450,3720	1:Talk to=native:other, 3:Open journal=legacy, 4:Set outfit appearance=legacy
+32532	Dalia	3499	1413	0	cityPopulations	reachable	reachable	adjacent	1:Pay (Tree patch)=GATE, 3:Talk to=native:Transcripts, 4:Pay (Fruit tree patch)=GATE, 5:Trade=native:Shops
+3021	Tool leprechaun	3500	1416	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+32578	Jacob	3490	1500	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+32543	Malt	3496	1503	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Buy yeast=GATE
+32579	Matthew	3496	1503	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+32548	Miriam	3491	1507	0	cityPopulations	reachable	reachable	adjacent	1:Listen to=GATE, 3:Talk to=native:Transcripts
+20510	Adam	3481	1572	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+32652	Town crier	3478	1561	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Teleport=GATE
+2913	Jennifer	3493	3090	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+31578	Lead Archaeologist Kerner	3476	3090	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+1258	Afflicted	3476	3288	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1052	Ghast	3463	3336	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3463	3341	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3466	3332	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3469	3368	0	cityPopulations	UNREACHABLE	reachable	counter@3469,3366	3:Invoke=legacy
+1052	Ghast	3473	3352	0	cityPopulations	UNREACHABLE	reachable	counter@3473,3350	3:Invoke=legacy
+1052	Ghast	3475	3373	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3478	3328	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3482	3343	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3486	3329	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3487	3368	0	cityPopulations	UNREACHABLE	reachable	counter@3485,3368	3:Invoke=legacy
+1052	Ghast	3488	3343	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3488	3350	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3492	3360	0	cityPopulations	UNREACHABLE	reachable	counter@3493,3358	3:Invoke=legacy
+1052	Ghast	3492	3371	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3494	3341	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3500	3385	0	cityPopulations	UNREACHABLE	reachable	counter@3498,3385	3:Invoke=legacy
+1052	Ghast	3502	3363	0	cityPopulations	UNREACHABLE	reachable	counter@3500,3363	3:Invoke=legacy
+1052	Ghast	3503	3359	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3512	3328	0	cityPopulations	UNREACHABLE	reachable	counter@3515,3328	3:Invoke=legacy
+44	Banker	3494	3360	0	legacy/other	UNREACHABLE	reachable	counter@3494,3358	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+1052	Ghast	3463	3448	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3464	3441	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3482	3419	0	cityPopulations	UNREACHABLE	reachable	counter@3480,3419	3:Invoke=legacy
+1052	Ghast	3482	3431	0	cityPopulations	UNREACHABLE	reachable	counter@3482,3429	3:Invoke=legacy
+1052	Ghast	3485	3436	0	cityPopulations	UNREACHABLE	reachable	counter@3485,3439	3:Invoke=legacy
+1052	Ghast	3486	3399	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3487	3423	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3491	3430	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3497	3409	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3502	3415	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+1052	Ghast	3511	3408	0	cityPopulations	UNREACHABLE	reachable	counter@3514,3408	3:Invoke=legacy
+1052	Ghast	3514	3418	0	cityPopulations	UNREACHABLE	reachable	counter@3512,3418	3:Invoke=legacy
+1052	Ghast	3518	3417	0	cityPopulations	UNREACHABLE	reachable	counter@3518,3415	3:Invoke=legacy
+1052	Ghast	3518	3428	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	3:Invoke=legacy
+18516	Death	3503	3573	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+32693	Hedgehog	3569	1373	0	cityPopulations	reachable	reachable	adjacent	1:Test antisanguine=GATE
+32717	Pikkenflix	3569	1421	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Trade=native:Shops, 4:Unlocks=GATE
+32561	Shrine Tender Jedediah	3563	1408	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+32562	Shrine Tender Joanna	3546	1423	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+32720	Demetrius	3550	1480	0	cityPopulations	reachable	reachable	adjacent	1:Pay (north)=GATE, 3:Talk to=native:Transcripts, 4:Pay (south)=GATE, 5:Trade=native:Shops
+32570	Onyx the Black	3561	1477	0	cityPopulations	reachable	reachable	adjacent	1:Pet=GATE, 3:Shoo away=GATE, 4:Talk to=native:Transcripts
+3021	Tool leprechaun	3556	1481	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+32690	Dead bear	3572	1675	0	cityPopulations	reachable	reachable	adjacent	1:Inspect=GATE
+4775	Vampyre Juvenile	3527	3351	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4775	Vampyre Juvenile	3536	3349	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22553	Vyrewatch	3526	3351	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22567	Vyrewatch	3531	3372	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22566	Vyrewatch	3533	3339	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22553	Vyrewatch	3535	3349	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22560	Vyrewatch	3549	3337	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22560	Vyrewatch	3566	3377	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22555	Vyrewatch	3568	3339	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22568	Vyrewatch	3569	3338	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22563	Vyrewatch	3570	3338	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6549	Bolrie	3563	4594	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+7583	Captain Marlin	3570	5802	1	cityPopulations	UNREACHABLE	reachable	counter@3568,5802	1:Talk to=legacy
+32678	Anya	3600	1379	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+32696	Duck	3590	1363	0	cityPopulations	reachable	reachable	adjacent	1:Test antisanguine=GATE
+30877	Ram	3610	1451	0	cityPopulations	reachable	reachable	adjacent	3:Shear=GATE
+30877	Ram	3630	1433	0	cityPopulations	reachable	reachable	adjacent	3:Shear=GATE
+22566	Vyrewatch	3598	3172	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4750	A Meiyerditch child	3622	3228	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4747	A Meiyerditch child	3623	3200	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4724	Meiyerditch citizen	3617	3230	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4736	Meiyerditch citizen	3620	3200	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4743	Meiyerditch citizen	3621	3201	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4725	Meiyerditch citizen	3623	3228	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4729	Meiyerditch citizen	3631	3235	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22568	Vyrewatch	3592	3244	1	cityPopulations	UNREACHABLE	reachable	counter@3590,3244	1:Talk to=legacy
+22557	Vyrewatch	3595	3207	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22566	Vyrewatch	3595	3215	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22558	Vyrewatch	3601	3225	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22558	Vyrewatch	3602	3233	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22560	Vyrewatch	3607	3239	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22559	Vyrewatch	3618	3204	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22566	Vyrewatch	3619	3209	2	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22559	Vyrewatch	3622	3212	3	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22567	Vyrewatch	3629	3219	1	cityPopulations	UNREACHABLE	reachable	counter@3627,3219	1:Talk to=legacy
+22566	Vyrewatch	3637	3237	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4739	Meiyerditch citizen	3602	3275	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4720	Meiyerditch citizen	3610	3272	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4722	Meiyerditch citizen	3616	3273	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+4721	Meiyerditch citizen	3628	3283	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22558	Vyrewatch	3593	3281	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22566	Vyrewatch	3598	3293	2	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22567	Vyrewatch	3601	3297	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22559	Vyrewatch	3603	3305	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22566	Vyrewatch	3606	3280	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22567	Vyrewatch	3613	3290	2	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22565	Vyrewatch	3614	3287	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22558	Vyrewatch	3617	3307	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22567	Vyrewatch	3620	3269	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22559	Vyrewatch	3621	3280	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22558	Vyrewatch	3628	3324	2	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22566	Vyrewatch	3629	3310	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22559	Vyrewatch	3630	3298	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22566	Vyrewatch	3635	3267	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22559	Vyrewatch	3636	3286	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22558	Vyrewatch	3641	3315	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22559	Vyrewatch	3642	3323	2	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22566	Vyrewatch	3643	3300	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22558	Vyrewatch	3644	3275	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22566	Vyrewatch	3645	3285	1	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+14092	Vyrewatch	3615	3395	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+2326	Lyra	3601	3527	0	cityPopulations	reachable	reachable	adjacent	1:Pay (North-West)=GATE, 3:Talk to=native:Transcripts, 4:Pay (South-East)=GATE, 5:Trade=GATE
+7569	Tool leprechaun	3604	3528	0	cityPopulations	reachable	reachable	adjacent	1:Exchange=native:Leprechaun, 3:Talk to=native:Transcripts, 4:Note produce=native:Leprechaun, 5:Compost=GATE
+8841	Cavefish shoal	3615	5110	0	legacy/other	UNREACHABLE	reachable	counter@3613,5110	1:Bait=native:FishingSpot
+8841	Cavefish shoal	3628	5136	0	legacy/other	UNREACHABLE	reachable	counter@3626,5136	1:Bait=native:FishingSpot
+8841	Cavefish shoal	3637	5139	0	legacy/other	UNREACHABLE	reachable	counter@3635,5139	1:Bait=native:FishingSpot
+3175	Pirate	3676	2949	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+3173	Pirate	3679	2950	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+3172	Pirate	3682	2947	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+3171	Pirate	3684	2949	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+1702	Ghost banker	3687	3464	0	cityPopulations	UNREACHABLE	reachable	counter@3687,3466	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+1702	Ghost banker	3688	3464	0	cityPopulations	UNREACHABLE	reachable	counter@3688,3466	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+1702	Ghost banker	3690	3464	0	cityPopulations	UNREACHABLE	reachable	counter@3690,3466	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+1702	Ghost banker	3691	3464	0	cityPopulations	UNREACHABLE	reachable	counter@3691,3466	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+1704	Ghost captain	3703	3487	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Travel (Dragontooth Island)=GATE
+15784	Tamayu	3680	3623	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=native:Shops
+8841	Cavefish shoal	3652	5141	0	legacy/other	UNREACHABLE	reachable	counter@3650,5141	1:Bait=native:FishingSpot
+10203	Fennel	3747	1566	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+10204	Rosemary	3747	1566	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+26827	Aris	3714	9056	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+20828	Bartender	3738	9031	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+20786	Hazelmere	3740	9039	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+20788	Meg	3742	9039	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+20787	Pauline Polaris	3738	9039	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+20814	Skeleton clerk	3762	9053	1	cityPopulations	UNREACHABLE	reachable	counter@3762,9055	1:Talk to=legacy
+26944	Golden butterfly	3780	3216	0	modernAreas	reachable	reachable	adjacent	1:Catch=GATE
+30817	Fizzy Bunny	3782	4903	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Hand in=GATE
+12363	Loitering Hare	3830	4926	0	cityPopulations	reachable	reachable	adjacent	1:Confront=GATE
+30819	Gummy Bunny	3780	4949	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Trade=GATE
+30818	Nougat Bunny	3779	4953	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Daily egg hunt=GATE
+31779	Rich Bunny	3805	4945	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Customise boat=GATE
+11705	Suspicious Rabbit	3783	4962	0	cityPopulations	reachable	reachable	adjacent	1:Confront=GATE
+26916	Archaeologist	3880	1958	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts
+1767	Sneaky Spy	3840	4910	0	cityPopulations	reachable	reachable	adjacent	1:Pickpocket=GATE
+5146	Stealthy Spy	3840	4910	0	cityPopulations	reachable	reachable	adjacent	1:Pickpocket=GATE
+1763	Suspicious Spy	3840	4910	0	cityPopulations	reachable	reachable	adjacent	1:Pickpocket=GATE
+17170	Druid	3890	6811	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:DialogueClaims
+6524	Bob Barter (herbs)	3892	6811	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Info-herbs=legacy, 4:Decant=legacy
+3404	Teplin Macagan	3893	6810	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Decant=legacy
+961	Surgeon General Tafani	3887	6814	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Heal=legacy
+279	Brother Omad	3891	6811	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+44	Banker	3887	6811	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+522	Shopkeeper	3888	6819	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=native:Shops
+20282	Lady Ithell	3873	6818	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Exchange=legacy
+20270	Hefin monk	3900	6817	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Trade with=legacy
+9085	Kuradal	3887	6818	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Slayer, 3:Get task=native:Slayer, 4:Trade=native:Shops, 5:Rewards=native:Slayer
+21	Hero	3895	6813	0	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Pickpocket=native:Pickpocket
+24853	Grand Exchange clerk	3887	6813	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+44	Banker	3877	6818	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+44	Banker	3900	6813	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+8842	Rocktail shoal	3898	6811	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bait=native:FishingSpot
+23009	Sea Witch Kaula	3950	2161	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+15403	Air essling	3924	6075	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15404	Mind essling	3923	6075	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	3922	6074	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15403	Air essling	3940	6068	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3950	6066	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15406	Earth essling	3950	6065	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15403	Air essling	3965	6060	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3941	6057	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15403	Air essling	3938	6059	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	3958	6054	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3961	6053	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15403	Air essling	3928	6055	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15404	Mind essling	3939	6042	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15403	Air essling	3942	6042	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3949	6041	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15405	Water essling	3949	6040	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	3929	6057	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	3947	6038	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3941	6037	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15403	Air essling	3928	6039	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3932	6025	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15406	Earth essling	3931	6024	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	3949	6023	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3952	6021	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3965	6037	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15405	Water essling	3965	6038	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	3965	6039	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3921	6043	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3920	6038	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15405	Water essling	3920	6039	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	3919	6042	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15404	Mind essling	3918	6041	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15407	Fire essling	3918	6023	1	legacy/other	UNREACHABLE	reachable	counter@3918,6025	1:Siphon=legacy, 3:Chip off=legacy
+15407	Fire essling	3910	6031	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15404	Mind essling	3910	6032	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3920	6022	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3908	6032	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3911	6058	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15407	Fire essling	3912	6057	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3927	6057	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15405	Water essling	3923	6059	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3915	6068	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15448	Runesphere	3915	6069	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy
+15404	Mind essling	3967	6021	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15403	Air essling	3966	6038	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	3961	6089	1	legacy/other	UNREACHABLE	reachable	counter@3963,6089	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3957	6087	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15403	Air essling	3947	6106	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15404	Mind essling	3948	6120	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3944	6104	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15404	Mind essling	3940	6101	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3936	6099	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15403	Air essling	3935	6116	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	3932	6096	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	3945	6087	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	3925	6109	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3923	6110	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15403	Air essling	3945	6082	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	3922	6093	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	3922	6110	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	3922	6096	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3939	6081	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3948	6080	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3914	6081	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15407	Fire essling	3911	6085	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3921	6097	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15405	Water essling	3907	6101	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	3905	6104	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3907	6105	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3911	6120	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15406	Earth essling	3913	6123	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15407	Fire essling	3918	6131	1	legacy/other	UNREACHABLE	reachable	counter@3916,6131	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3919	6134	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3911	6136	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15407	Fire essling	3913	6137	1	legacy/other	UNREACHABLE	reachable	counter@3913,6139	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3931	6126	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15405	Water essling	3934	6126	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	3935	6127	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3936	6120	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15406	Earth essling	3944	6129	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	3947	6131	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3949	6125	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3930	6139	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15407	Fire essling	3931	6139	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3958	6141	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15407	Fire essling	3961	6140	1	legacy/other	UNREACHABLE	reachable	counter@3961,6138	1:Siphon=legacy, 3:Chip off=legacy
+15404	Mind essling	3964	6128	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	3986	6078	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	3985	6075	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4000	6075	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3987	6074	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15406	Earth essling	3999	6076	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4020	6070	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15406	Earth essling	4023	6070	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4022	6057	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15407	Fire essling	4022	6057	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15403	Air essling	4027	6057	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4006	6060	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	4009	6049	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15406	Earth essling	4004	6063	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	4004	6048	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	4004	6061	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	4020	6042	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4022	6038	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15406	Earth essling	4026	6036	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4013	6028	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15406	Earth essling	4012	6028	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4024	6024	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15407	Fire essling	4024	6022	1	legacy/other	UNREACHABLE	reachable	counter@4024,6020	1:Siphon=legacy, 3:Chip off=legacy
+15403	Air essling	4006	6046	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15407	Fire essling	4013	6020	1	legacy/other	UNREACHABLE	reachable	counter@4013,6022	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4011	6019	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15404	Mind essling	3999	6033	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	3999	6028	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3997	6029	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15405	Water essling	3986	6032	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3984	6027	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3985	6043	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15406	Earth essling	3985	6041	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3971	6026	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3973	6053	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3989	6110	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15406	Earth essling	3995	6112	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15403	Air essling	3986	6114	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15403	Air essling	3995	6098	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15418	Wizard Finix	3995	6105	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Teleport=legacy, 4:Buy runes=legacy
+15402	Floating essence	3998	6111	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3999	6104	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15403	Air essling	4001	6113	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	3993	6102	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	3980	6089	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3985	6089	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15403	Air essling	4007	6090	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4011	6113	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15406	Earth essling	4010	6112	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	3994	6086	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4000	6086	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15403	Air essling	3997	6080	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3974	6121	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15403	Air essling	3972	6121	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3970	6133	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	3980	6140	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15407	Fire essling	3982	6139	1	legacy/other	UNREACHABLE	reachable	counter@3984,6139	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	3988	6125	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15405	Water essling	3990	6127	1	legacy/other	UNREACHABLE	reachable	counter@3990,6129	1:Siphon=legacy, 3:Chip off=legacy
+15407	Fire essling	3993	6134	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	4016	6102	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4020	6086	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15406	Earth essling	4021	6086	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	4023	6088	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+7903	Kingly impling	3981	6820	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Catch=native:Hunter
+7903	Kingly impling	3980	6819	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Catch=native:Hunter
+7903	Kingly impling	3982	6821	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Catch=native:Hunter
+8969	Adamant dragon	4128	5917	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+15413	Law esshound	4149	6028	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4146	6019	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4150	6018	1	legacy/other	UNREACHABLE	reachable	counter@4152,6018	1:Siphon=legacy, 3:Chip off=legacy
+15403	Air essling	4130	6074	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4132	6078	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15408	Body esshound	4139	6076	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15409	Cosmic esshound	4133	6074	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4138	6071	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	4148	6063	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15410	Chaos esshound	4124	6063	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15410	Chaos esshound	4133	6061	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4144	6062	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4123	6061	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	4140	6060	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15408	Body esshound	4122	6058	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4144	6055	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15408	Body esshound	4147	6056	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15403	Air essling	4144	6054	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4123	6063	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4132	6047	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4125	6045	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15412	Nature esshound	4129	6046	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15409	Cosmic esshound	4152	6041	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4119	6065	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15410	Chaos esshound	4120	6040	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15411	Astral esshound	4138	6037	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4140	6031	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15413	Law esshound	4124	6027	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4128	6027	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	4114	6023	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15412	Nature esshound	4111	6040	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4105	6036	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15412	Nature esshound	4105	6055	1	legacy/other	UNREACHABLE	reachable	counter@4103,6055	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4108	6057	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15411	Astral esshound	4102	6039	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15410	Chaos esshound	4102	6042	1	legacy/other	UNREACHABLE	reachable	counter@4100,6042	1:Siphon=legacy, 3:Chip off=legacy
+15409	Cosmic esshound	4102	6041	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4102	6021	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15412	Nature esshound	4113	6023	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4101	6019	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15410	Chaos esshound	4140	6035	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4155	6042	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15413	Law esshound	4103	6068	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4102	6066	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15408	Body esshound	4106	6081	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4109	6100	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4110	6114	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4115	6115	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15409	Cosmic esshound	4121	6120	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15410	Chaos esshound	4112	6131	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4110	6138	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4101	6129	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4101	6125	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4136	6123	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15409	Cosmic esshound	4138	6119	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15410	Chaos esshound	4143	6115	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4150	6135	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4136	6136	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4130	6081	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15408	Body esshound	4134	6083	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4141	6087	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15403	Air essling	4145	6085	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15404	Mind essling	4140	6087	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15418	Wizard Finix	4137	6092	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Teleport=legacy, 4:Buy runes=legacy
+15410	Chaos esshound	4118	6085	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4116	6085	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+21378	Mazcab guide	4186	831	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+15411	Astral esshound	4212	6079	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4200	6068	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4197	6073	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4203	6065	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4215	6063	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4219	6059	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4214	6046	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4207	6033	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4215	6023	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4204	6029	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4191	6029	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4179	6040	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4173	6040	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15409	Cosmic esshound	4164	6029	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4179	6077	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4183	6073	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15411	Astral esshound	4181	6065	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15411	Astral esshound	4176	6060	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4168	6056	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15411	Astral esshound	4196	6047	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4196	6043	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4207	6034	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4161	6062	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4163	6064	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15413	Law esshound	4172	6109	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4172	6114	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4186	6112	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4197	6103	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15410	Chaos esshound	4200	6098	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15411	Astral esshound	4197	6091	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4212	6095	1	legacy/other	UNREACHABLE	reachable	counter@4212,6097	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4211	6082	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4178	6093	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4181	6089	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15411	Astral esshound	4208	6114	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4212	6110	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4210	6131	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15411	Astral esshound	4198	6125	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4196	6137	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15412	Nature esshound	4183	6126	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4173	6141	1	legacy/other	UNREACHABLE	reachable	counter@4173,6143	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4161	6124	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15413	Law esshound	4297	6055	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	4308	6047	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4304	6049	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15409	Cosmic esshound	4312	6054	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15406	Earth essling	4326	6027	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4326	6029	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4327	6029	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15412	Nature esshound	4327	6035	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15414	Death esswraith	4332	6027	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4335	6046	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15405	Water essling	4336	6043	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	4339	6023	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4338	6027	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	4344	6046	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15415	Blood esswraith	4349	6046	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4345	6048	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15416	Soul esswraith	4350	6061	1	legacy/other	UNREACHABLE	reachable	counter@4348,6061	1:Siphon=legacy, 3:Chip off=legacy
+15415	Blood esswraith	4339	6061	1	legacy/other	UNREACHABLE	reachable	counter@4339,6059	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4336	6063	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15410	Chaos esshound	4332	6049	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4327	6067	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15416	Soul esswraith	4325	6067	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15415	Blood esswraith	4334	6074	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4338	6075	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15403	Air essling	4324	6079	1	legacy/other	UNREACHABLE	reachable	counter@4326,6079	1:Siphon=legacy, 3:Chip off=legacy
+15415	Blood esswraith	4324	6078	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+961	Surgeon General Tafani	4383	5925	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Heal=legacy
+9085	Kuradal	4382	5927	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Slayer, 3:Get task=native:Slayer, 4:Trade=native:Shops, 5:Rewards=native:Slayer
+6524	Bob Barter (herbs)	4383	5922	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Info-herbs=legacy, 4:Decant=legacy
+3404	Teplin Macagan	4383	5921	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Decant=legacy
+3404	Teplin Macagan	4383	5921	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Decant=legacy
+659	Party Pete	4380	5921	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=native:Shops
+2253	Wise Old Man	4379	5919	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:DialogueClaims, 5:Archaeology collection=legacy
+2824	Ellis	4384	5920	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Tan hide=native:Tanner, 3:Talk to=native:DialogueClaims
+24853	Grand Exchange clerk	4386	5907	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Exchange=native:ItemSets, 3:Talk to=native:DialogueClaims, 4:History=native:DialogueClaims, 5:Favourites=native:DialogueClaims
+553	Banker	4382	5914	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers, 4:Collect=native:Bankers, 5:Load Last Preset from=native:Bankers
+8841	Cavefish shoal	4379	5906	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bait=native:FishingSpot
+8842	Rocktail shoal	4374	5915	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bait=native:FishingSpot
+594	Nurmof	4383	5924	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=native:Shops
+522	Shopkeeper	4385	5907	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=native:Shops
+15404	Mind essling	4353	6023	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4358	6024	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15415	Blood esswraith	4359	6027	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15410	Chaos esshound	4363	6028	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4370	6024	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15402	Floating essence	4358	6042	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15403	Air essling	4375	6027	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15403	Air essling	4376	6026	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15405	Water essling	4377	6024	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15408	Body esshound	4379	6041	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4380	6042	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15414	Death esswraith	4378	6045	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4353	6063	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15416	Soul esswraith	4352	6063	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15402	Floating essence	4367	6065	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Collect=legacy
+15413	Law esshound	4365	6068	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+15416	Soul esswraith	4366	6068	1	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Siphon=legacy, 3:Chip off=legacy
+16554	The Partner	4452	7529	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Restart tutorial=GATE
+14681	Ramokee Skinweaver	4576	5360	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+7765	TzHaar-Hur-Klag	4776	5076	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+7763	TzHaar-Mej-Kol	4777	5080	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+7751	TzHaar-Ket-Lurk	4778	5070	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+32326	Zoob	4896	5494	1	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+24085	Filip	4960	69	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+455	Kaqemeex	5022	4387	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+26725	Prehistoric Potterington	5200	2374	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Farmers' Market=GATE, 4:Farm information=GATE, 5:Toggle Icons=GATE
+26726	Stan the sheepdog	5199	2373	0	modernAreas	reachable	reachable	adjacent	1:View breeding log=GATE
+26743	Steven (salamander commander)	5201	2372	0	modernAreas	reachable	reachable	adjacent	1:Sell Animals=GATE, 4:Quick-sell animals=GATE
+30772	Head snow imp	5212	9777	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+30747	Clementine	5214	9829	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Christmas Village info=GATE
+30753	Holly	5221	9792	0	cityPopulations	reachable	reachable	adjacent	1:Open Christmas Spirit Shop=GATE, 3:Talk to=native:Transcripts
+30746	Noel	5208	9823	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Exchange paper=GATE, 4:Present info=GATE
+30751	Not-So-Secret-Santa	5206	9796	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Donate gift=GATE, 4:Claim gift=GATE
+30774	Santa Claus	5216	9840	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=native:Transcripts
+26423	Guard	5417	2329	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Agility records=GATE, 4:Reset lap progress=GATE
+26397	Irwinsson	5429	2330	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Hunter mark shop=GATE, 4:Trade=native:Shops
+26423	Guard	5427	2378	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Agility records=GATE, 4:Reset lap progress=GATE
+26402	Mr Mordaut	5467	2336	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 3:Mysteries=GATE, 4:Cutscenes=GATE
+27287	Sharrigan	5456	2349	0	modernAreas	reachable	reachable	adjacent	1:Talk to=native:Transcripts, 5:Archaeology collection=GATE
+26170	Armoured zombie	5491	9074	2	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26170	Armoured zombie	5495	9073	2	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26165	Zombie	5493	9073	2	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26166	Zombie	5490	9072	2	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26166	Zombie	5495	9077	2	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26149	Crassian scout	5486	9092	2	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26149	Crassian scout	5489	9093	2	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26144	Crassian warrior	5481	9094	2	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26154	Crassian scuttler	5479	9096	2	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26154	Crassian scuttler	5483	9094	2	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26175	Cloaked zealot	5524	9051	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26175	Cloaked zealot	5521	9035	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26175	Cloaked zealot	5521	9033	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26175	Cloaked zealot	5525	9053	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26149	Crassian scout	5543	9072	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26149	Crassian scout	5530	9033	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26149	Crassian scout	5545	9072	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26149	Crassian scout	5531	9037	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26144	Crassian warrior	5510	9063	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26144	Crassian warrior	5510	9065	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26144	Crassian warrior	5513	9067	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26144	Crassian warrior	5514	9074	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26149	Crassian scout	5546	9083	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26149	Crassian scout	5513	9066	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26144	Crassian warrior	5511	9070	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26154	Crassian scuttler	5543	9077	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26154	Crassian scuttler	5534	9037	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26154	Crassian scuttler	5541	9072	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+26157	Crassian scuttler	5543	9086	3	legacy/other	UNREACHABLE	UNREACHABLE	none	3:Mark=legacy
+22714	Mind-controlled monkey butler	6163	1047	0	cityPopulations	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+22153	Doc	6167	1045	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy, 3:Trade=native:Shops, 4:Tutorials=legacy
+29418	Avaryss, the Unceasing	9376	4512	0	cityPopulations	reachable	reachable	adjacent	1:Talk to=GATE
+2568	Banker	10006	10013	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers
+6334	Child	10009	10009	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+2569	Banker	10006	10069	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers
+6335	Child	10009	10065	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+2570	Banker	10062	10013	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers
+8531	Nomad	10070	10013	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+6336	Child	10065	10009	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy
+2568	Banker	10062	10069	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Bank=native:Bankers, 3:Talk to=native:Bankers
+6337	Child	10065	10065	0	legacy/other	UNREACHABLE	UNREACHABLE	none	1:Talk to=legacy

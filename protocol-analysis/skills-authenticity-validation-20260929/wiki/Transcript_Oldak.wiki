@@ -1,0 +1,125 @@
+{{Dialogue|npc}}
+{{Transcript NPC|Oldak}}
+
+==Standard dialogue==
+* {{tcond|With an Invention level of 40 or higher:}}
+** '''Oldak:''' Oh, you seem well versed in inventing things. We should share information!
+** {{tselect|Talk to Oldak about the Invention skill?}}
+*** {{topt|Yes - talk about Invention.}}
+**** {{tcond|Before committing to learning about goblin electricity:}}
+***** '''Oldak:''' I've heard word from other inventors that you are making great strides yourself, applying divine energy to making new technology.
+***** '''Oldak:''' And I was hoping that you might teach me something about it. In return, I could teach you the secrets of cave goblin electricity.
+***** '''Oldak:''' I'm certain it will open up more avenues of discovery for you to work on.
+***** '''Oldak:''' In fact, I can teach you right now if you'd like?
+***** '''Player:''' What sorts of devices can I build with cave goblin electricity?
+***** '''Oldak:''' Well, you've seen how we use it in Dorgesh-Kaan, but it does have applications beyond mere illumination.
+***** '''Oldak:''' It has attractive and repulsive applications too - think traps, collectors, and measuring and mapping tools
+***** '''Oldak:''' It has some limited use for combat application too, but it's a technology that will mostly aid you with other skills.
+***** {{tact|continue|Technology option}}
+**** {{tcond|After committing to learning about goblin electricity:}}
+***** '''Oldak:''' I hope you are making good use of cave goblin electricity in your inventions.
+***** '''Oldak:''' I'm certainly getting a lot out of using divine energy - very exciting stuff!
+***** {{tact|continue|tech-opts}}
+*** {{topt|No - talk about quest or other things.}}
+**** {{tact|continue}}
+* '''Oldak:''' Oh, hello! I was just trying to discover the properties of these magical stones you call 'runes', and trying to make some devices to harness their power.
+* {{tselect|Select an Option}}
+** {{topt|What have you discovered?}}
+*** '''Oldak:''' Oh, it's terribly exciting! Let me explain...
+*** {{trandom}}
+**** {{tcond|Dialogue 1:}}
+***** {{tbox|Oldak lectures you on the construction of runes and you find yourself thinking about Runecrafting with greater clarity.}}
+***** '''Player:''' Oh, I see!
+**** {{tcond|Dialogue 2:}}
+***** {{tbox|Oldak lectures you on the magical energies stored within runes and you find yourself thinking about Magic with greater clarity.}}
+***** '''Player:''' Oh, I see!
+**** {{tcond|Dialogue 3:}}
+***** {{tbox|Oldak lapses into technical jargon and you don't understand a word.}}
+***** '''Player:''' Oh... How interesting.
+**** {{tcond|Dialogue 4:}}
+***** {{tbox|Oldak lectures you on the contruction of runes, but you find yourself greatly confused about Runecrafting.}}
+***** '''Player:''' What?
+**** {{tcond|Dialogue 5:}}
+***** {{tbox|Oldak lectures you on the magical energies stored within runes, but you find yourself greatly confused about Magic.}}
+***** '''Player:''' What?
+** {{topt|What have you made?}}
+*** '''Oldak:''' The only thing I've been able to make so far is this. I call it the moving-over-distance sphere.
+*** {{tselect|Select an Option}}
+**** {{topt|What is it?}}
+***** '''Oldak:''' Well, I was experimenting with these blue runes, the ones you call 'law' runes. They have a strange property of being able to move instantly from one place to another.
+***** '''Oldak:''' I know; I couldn't believe it either!
+***** '''Oldak:''' I found that whenever I prepared powdered law runes in a certain way and then threw them on the ground, I would appear somewhere else in the city.
+***** {{tbox|pic=Dorgesh-kaan sphere detail.png|So, I made this sphere. It's a glass ball coated with powdered law runes, prepared in a special way.}}
+***** '''Oldak:''' I asked Zanik to test it, and she said that wherever she was in the caves, even if she went to the surface, whenever she smashed the sphere on the ground she would appear back in the city!
+***** '''Oldak:''' I can see how it might be useful, but I wish I knew more about how it worked...
+***** {{tact|other}}
+**** {{topt|Can I buy one?}}
+***** {{tact|below2|Buy-sphere option}}
+**** {{topt|Goodbye}}
+***** {{tact|below}}
+** {{topt|Goodbye!}}
+*** '''Player:''' Goodbye!
+*** '''Oldak:''' Oh, er, goodbye. Now, where was I...
+
+===Buy-sphere option===
+====Before Another Slice of H.A.M.====
+* {{tcond|Without at least two law runes and a piece of molten glass in the backpack:}}
+** '''Oldak:''' You'll need to give me two law runes and a piece of molten glass.
+* {{tcond|With at least two law runes and a piece of molten glass in the backpack:}}
+** {{tinput|Oldak can make you [number] moving-over-distance spheres!<br />Enter how many you want:}}
+** {{tact|removes=2 [[law rune]]s and 1 [[molten glass]] per sphere}}
+** {{tact|receives=chosen amount of [[Dorgesh-kaan sphere]]s}}
+** {{RSFont|Oldak makes you [number] moving-over-distance sphere[s].}}
+
+====After Another Slice of H.A.M.====
+* {{tselect|Where do you want a sphere to?}}
+** {{topt|Dorgesh-Kaan.}}
+*** {{tcond|Without at least two law runes and a piece of molten glass in the backpack:}}
+**** '''Oldak:''' You'll need to give me two law runes and a piece of molten glass.
+*** {{tcond|With at least two law runes and a piece of molten glass in the backpack:}}
+**** {{tinput|Oldak can make you [number] moving-over-distance spheres!<br />Enter how many you want:}}
+**** {{tact|removes=2 [[law rune]]s and 1 [[molten glass]] per sphere}}
+**** {{tact|receives=chosen amount of moving-over-distance spheres}}
+**** {{RSFont|Oldak makes you [number] moving-over-distance sphere[s].}}
+** {{topt|Goblin Village.}}
+*** {{tact|above}}
+
+===Technology option===
+====Before committing to learning about goblin electricity====
+* '''Oldak:''' Would you like to exchange knowledge?
+* {{tselect|Commit to learning Goblin Electricity?}}
+** {{topt|Yes}}
+*** '''Oldak:''' Right then, the secrets of cave goblin electricity are...
+*** {{Qact|Screen fade out/in.}}
+*** '''Oldak:''' ...and make sure not to lick it, as tempting as it might be.<br />Electrocution is not fun.
+*** {{tselect|What would you like to do?}} {{anchor|tech-opts}}
+**** {{topt|View Technology}}
+***** {{tact|opens=Cave goblin technology tree}}
+**** {{topt|Leave}}
+***** {{tact|end}}
+** {{topt|No}}
+*** '''Oldak:''' What a pity. I hope you change your mind.
+
+====After committing to learning about goblin electricity====
+* {{tact|opens=Cave goblin technology tree}}
+
+===Overhead dialogue===
+* {{trandom}}
+** {{tcond|Dialogue 1:}}
+*** '''Oldak:''' {{RSChat|Hmm...}}
+** {{tcond|Dialogue 2:}}
+*** '''Oldak:''' {{RSChat|I wonder...}}
+** {{tcond|Dialogue 3:}}
+*** '''Oldak:''' {{RSChat|That's funny...}}
+** {{tcond|Dialogue 4:}}
+*** '''Oldak:''' {{RSChat|What if I...}}
+** {{tcond|Dialogue 5:}}
+*** '''Oldak:''' {{RSChat|No, that's not right...}}
+** {{tcond|Dialogue 6:}}
+*** '''Oldak:''' {{RSChat|But that means...}}
+** {{tcond|Dialogue 7:}}
+*** '''Oldak:''' {{RSChat|Aha!}}
+** {{tcond|Dialogue 8:}}
+*** '''Oldak:''' {{RSChat|Ah! I was wrong about it all along!}}
+** {{tcond|Dialogue 9:}}
+*** '''Oldak:''' {{RSChat|I wonder what happens if...}}

@@ -1,0 +1,64 @@
+// script 21075 args int=0 str=0
+0000 getvarbit                    14948096 ; varbit 58391
+0001 gosub                        20133
+0002 push                         1
+0003 branch_eq                    1
+0004 branch                       15
+0005 push                         1
+0006 push                         92340352
+0007 op947_419                    0
+0008 push                         "Teleport"
+0009 push                         92340352
+0010 op947_3c8                    0
+0011 push                         1
+0012 push                         "Teleport"
+0013 push                         92340352
+0014 op947_113                    0
+0015 push                         1
+0016 push                         46
+0017 push                         92340352
+0018 op947_2b0                    0
+0019 branch                       41
+0020 getvarbit                    14948096 ; varbit 58391
+0021 gosub                        20135
+0022 push                         1
+0023 branch_eq                    12
+0024 op947_33a                    0
+0025 push                         0
+0026 branch_eq                    1
+0027 branch                       23
+0028 getvarbit                    14947328 ; varbit 58388
+0029 push                         0
+0030 op947_ab                     1
+0031 branch                       19
+0032 getvarbit                    14947328 ; varbit 58388
+0033 gosub                        20929
+0034 op947_3f2                    1
+0035 branch                       15
+0036 push                         1
+0037 push                         92340352
+0038 op947_419                    0
+0039 push                         "Unlock"
+0040 push                         92340352
+0041 op947_3c8                    0
+0042 push                         1
+0043 push                         "Unlock"
+0044 push                         92340352
+0045 op947_113                    0
+0046 push                         1
+0047 push                         195
+0048 push                         92340352
+0049 op947_2b0                    0
+0050 branch                       10
+0051 push                         0
+0052 push                         92340352
+0053 op947_419                    0
+0054 push                         "Locked"
+0055 push                         92340352
+0056 op947_3c8                    0
+0057 push                         1
+0058 push                         "Unlock"
+0059 push                         92340352
+0060 op947_113                    0
+0061 return                       0
+SWITCHES []

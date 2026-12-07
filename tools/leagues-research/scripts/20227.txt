@@ -1,0 +1,76 @@
+// script 20227  args int=6 str=0 callers=20225,20233
+0000 push                         4
+0001 istore                       6
+0002 push                         0
+0003 istore                       7
+0004 push                         0
+0005 iload                        7
+0006 iload                        6
+0007 iload                        2
+0008 push                         "Nominate <col=FFFFFF>ANOTHER</col> account to receive your League rewards."
+0009 gosub                        19613
+0010 istore                       6
+0011 istore                       7
+0012 push                         1
+0013 push                         1
+0014 push                         0
+0015 op947_761                    0
+0016 push                         0
+0017 iload                        7
+0018 iload                        6
+0019 iload                        2
+0020 push                         "Play Leagues on this account, but transfer any rewards to your nominated account instead."
+0021 gosub                        19615
+0022 istore                       6
+0023 istore                       7
+0024 iload                        3
+0025 push                         1
+0026 branch_eq                    1
+0027 branch                       36
+0028 push                         0
+0029 iload                        7
+0030 iload                        6
+0031 iload                        2
+0032 push                         0
+0033 push                         "Enables playing Leagues and RuneScape at the same time."
+0034 gosub                        19617
+0035 istore                       6
+0036 istore                       7
+0037 push                         0
+0038 iload                        7
+0039 iload                        6
+0040 iload                        2
+0041 push                         0
+0042 push                         "A nominated account will <col=FFFFFF>ONLY</col> import the <col=FFFFFF>highest</col> points total if <col=FFFFFF>nominated by multiple accounts</col>."
+0043 gosub                        19617
+0044 istore                       6
+0045 istore                       7
+0046 push                         0
+0047 iload                        7
+0048 iload                        6
+0049 iload                        2
+0050 push                         1
+0051 push                         "If accounts A, B, and C earn 10k, 20k, and 30k points respectively, you may import the maximum of 30k, rather than the total of 60k."
+0052 gosub                        19617
+0053 istore                       6
+0054 istore                       7
+0055 push                         0
+0056 iload                        7
+0057 iload                        6
+0058 iload                        2
+0059 push                         1
+0060 push                         "Rewards may <col=FFFFFF>ONLY</col> be imported by the nominated account."
+0061 gosub                        19617
+0062 istore                       6
+0063 istore                       7
+0064 iload                        0
+0065 iload                        1
+0066 iload                        6
+0067 push                         -1
+0068 push                         -1
+0069 push                         0
+0070 iload                        4
+0071 iload                        5
+0072 gosub                        19620
+0073 return                       0
+SWITCHES []

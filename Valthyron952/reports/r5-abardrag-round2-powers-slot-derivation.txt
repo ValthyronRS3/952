@@ -1,0 +1,22 @@
+PROVEN 1  script 8423 creates the Powers grid children: for i in 0..264, cc_create(<grid>, <type>, i)
+          loop counter local 27, inclusive bound 264, grids created per row: locals 7,8,6,5
+PROVEN 2  script 8426 fills them: cc_find(local 3, local 22) then enum(0, 73, local 17, local 22)
+          => the child at dynamic slot i holds the ability at ENUM KEY i
+THEREFORE the (hash, slot) key a Powers ability row is filed under is (<grid>, <enum row>),
+          which is exactly what IF_SETEVENTS arms, and 0..264 is exactly the range cleared first.
+
+Powers grids script 8423 loads (face:component -> hash):
+   1449:1 = 94961665
+   1450:3 = 95027203
+   1456:1 = 95420417
+   1459:1 = 95617025
+   1880:1 = 123207681
+
+Basic Attack: enum 10147 row 100 -> struct 49531 'Basic<nbsp>Attack', kind 2799=0, no param 2800 (no authored gain)
+Modernisation markers in this cache (so the row IS a basic ability in revision 950):
+   struct 14685  Hurricane  param 2798 = 250
+   struct 14686  Overpower  param 2798 = 600
+   struct 14700  Punish     param 2800 = 90
+Wiki: "Like all other basic abilities, they generate 9% adrenaline per cast" (Basic attacks);
+      "Basic abilities now generate 9% adrenaline by default (increased from 8%)"
+      (Combat Style Modernisation). 9% is 90 on the cache scale every other basic row uses.

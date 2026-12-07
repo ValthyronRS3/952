@@ -1,0 +1,115 @@
+// script 20231 args int=0 str=0
+0000 op947_6dc                    0
+0001 istore                       0
+0002 push                         0
+0003 istore                       1
+0004 push                         4
+0005 push                         2
+0006 divide                       0
+0007 istore                       2
+0008 push                         0
+0009 istore                       3
+0010 push                         0
+0011 iload                        1
+0012 iload                        2
+0013 iload                        0
+0014 push                         "Final Confirmation"
+0015 gosub                        19613
+0016 istore                       2
+0017 istore                       1
+0018 push                         1
+0019 push                         1
+0020 push                         0
+0021 op947_761                    0
+0022 getvarbit                    14946560 ; varbit 58385
+0023 push                         2
+0024 branch_eq                    4
+0025 getvarbit                    14946560 ; varbit 58385
+0026 push                         4
+0027 branch_eq                    1
+0028 branch                       31
+0029 push                         54
+0030 istore                       3
+0031 getvarbit                    14945280 ; varbit 58380
+0032 push                         0
+0033 branch_eq                    1
+0034 branch                       16
+0035 push                         0
+0036 iload                        1
+0037 iload                        2
+0038 iload                        0
+0039 push                         "Rewards may only be imported by '<col=FFFFFF>"
+0040 getvar                       35687168 ; varp 139403
+0041 push                         "</col>'."
+0042 op947_267                    3
+0043 gosub                        19615
+0044 istore                       2
+0045 istore                       1
+0046 push                         1
+0047 push                         1
+0048 push                         0
+0049 op947_761                    0
+0050 branch                       8
+0051 push                         0
+0052 iload                        1
+0053 iload                        2
+0054 iload                        0
+0055 push                         " "
+0056 gosub                        19615
+0057 istore                       2
+0058 istore                       1
+0059 branch                       35
+0060 op947_726                    0
+0061 push                         "#"
+0062 push                         0
+0063 op947_862                    0
+0064 push                         -1
+0065 branch_eq                    1
+0066 branch                       13
+0067 push                         0
+0068 iload                        1
+0069 iload                        2
+0070 iload                        0
+0071 push                         "Rewards may only be imported by 'this character'."
+0072 gosub                        19615
+0073 istore                       2
+0074 istore                       1
+0075 push                         1
+0076 push                         1
+0077 push                         0
+0078 op947_761                    0
+0079 branch                       15
+0080 push                         0
+0081 iload                        1
+0082 iload                        2
+0083 iload                        0
+0084 push                         "Rewards may only be imported by '<col=FFFFFF>"
+0085 op947_726                    0
+0086 push                         "</col>'."
+0087 op947_267                    3
+0088 gosub                        19615
+0089 istore                       2
+0090 istore                       1
+0091 push                         1
+0092 push                         1
+0093 push                         0
+0094 op947_761                    0
+0095 push                         0
+0096 iload                        1
+0097 iload                        2
+0098 iload                        0
+0099 push                         "This decision can NOT be reversed after this point."
+0100 push                         208
+0101 push                         16777215
+0102 push                         1
+0103 push                         1
+0104 gosub                        20338
+0105 istore                       2
+0106 istore                       1
+0107 iload                        2
+0108 push                         4
+0109 add                          0
+0110 iload                        3
+0111 gosub                        20232
+0112 return                       0
+SWITCHES []

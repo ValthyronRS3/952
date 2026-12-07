@@ -1,0 +1,60 @@
+# world-4-8: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 2048..2559, y 4096..4607.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 34 rows over 17 distinct ids and 3 regions; 1 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 2211..2488, y 4392..4477.
+# Wiki pages this block draws from, most pins first:
+#   [[Butterfly]] x14; [[Gatekeeper]] x4; [[Cow]] x3; [[Chicken]] x2; [[Blaec]] x1; [[Co-ordinator]] x1
+#   [[Fairy (market exit)]] x1; [[Fairy Nuff]] x1; [[Fairy Queen]] x1; [[Fairy Very Wise]] x1
+3115	2438	4442	0	0	Blaec	world-4-8
+153	2465	4425	0	0	Butterfly	world-4-8
+153	2467	4425	0	0	Butterfly	world-4-8
+153	2473	4445	0	0	Butterfly	world-4-8
+153	2473	4447	0	0	Butterfly	world-4-8
+154	2475	4459	0	0	Butterfly	world-4-8
+154	2480	4458	0	0	Butterfly	world-4-8
+153	2481	4420	0	0	Butterfly	world-4-8
+154	2481	4454	0	0	Butterfly	world-4-8
+153	2484	4421	0	0	Butterfly	world-4-8
+153	2486	4443	0	0	Butterfly	world-4-8
+153	2486	4444	0	0	Butterfly	world-4-8
+153	2486	4465	0	0	Butterfly	world-4-8
+153	2488	4444	0	0	Butterfly	world-4-8
+154	2488	4465	0	0	Butterfly	world-4-8
+1017	2451	4477	0	5	Chicken	world-4-8
+41	2454	4477	0	5	Chicken	world-4-8
+3302	2452	4451	0	0	Co-ordinator	world-4-8
+3309	2435	4442	0	5	Cow	world-4-8
+3309	2439	4457	0	5	Cow	world-4-8
+3309	2441	4448	0	5	Cow	world-4-8
+567	2486	4470	0	0	Fairy	world-4-8
+3303	2388	4470	0	0	Fairy Nuff	world-4-8
+653	2446	4426	0	0	Fairy Queen	world-4-8
+4442	2447	4427	0	0	Fairy Very Wise	world-4-8
+3307	2464	4436	0	0	Gatekeeper	world-4-8
+3307	2466	4432	0	0	Gatekeeper	world-4-8
+3307	2467	4438	0	0	Gatekeeper	world-4-8
+3307	2471	4436	0	0	Gatekeeper	world-4-8
+566	2479	4469	0	0	Irksol	world-4-8
+564	2484	4452	0	0	Jukat	world-4-8
+565	2475	4465	0	0	Lunderwin	world-4-8
+3306	2446	4428	0	0	Slim Louie	world-4-8
+26622	2211	4392	0	0	The Raptor	world-4-8

@@ -1,0 +1,105 @@
+{
+  "rows": {
+    "9": 19253,
+    "14": 28179
+  },
+  "structs": {
+    "19253": {
+      "params": {
+        "2793": 9,
+        "2794": "Guthix's Blessing",
+        "2806": 6,
+        "2807": 85,
+        "2795": "Invoke a butterfly that heals you.",
+        "2802": 16558,
+        "8120": 3121,
+        "4030": 12390,
+        "2809": 1,
+        "2796": 500,
+        "2799": 4,
+        "2798": 1000,
+        "2819": 1,
+        "3394": 0,
+        "3740": 16,
+        "5542": 5,
+        "8109": 0,
+        "8114": 2,
+        "8115": 50,
+        "8112": 1,
+        "8170": 3,
+        "4650": "Unlocked by completing the quest 'The World Wakes'."
+      },
+      "sha256": "68d09a9077f76a17963972c604e1b77e5bfcff87b25bd78d8597f50211ce9121"
+    },
+    "28179": {
+      "params": {
+        "2793": 14,
+        "2794": "Ice Asylum",
+        "2806": 6,
+        "2807": 91,
+        "2795": "Summon a healing crystal.",
+        "2802": 17503,
+        "8120": 3123,
+        "4030": 12393,
+        "2809": 1,
+        "2796": 500,
+        "2799": 4,
+        "2798": 1000,
+        "2915": 8807,
+        "2819": 1,
+        "3740": 36,
+        "3394": 0,
+        "5542": 5,
+        "8109": 0,
+        "8114": 2,
+        "8115": 60,
+        "8112": 1,
+        "8170": 4,
+        "4650": "Unlocked by reading the Codex Ultimatus after the quest 'The Dig Site'."
+      },
+      "sha256": "911596b90136c4b5ec7ecc1dffb738397ab314f33f99f19fc4dd141424f5cea8"
+    }
+  },
+  "unlocks": {
+    "19253": {
+      "switch": 21,
+      "start": 139,
+      "instructions": [
+        "0511 push         (0, 361)",
+        "0748              0",
+        "0895 gosub        42",
+        "0495 return       0",
+        "0713 branch       490",
+        "0030 getvarbit    11298816",
+        "0495 return       0",
+        "0713 branch       487",
+        "0895 gosub        2829",
+        "0895 gosub        42",
+        "0495 return       0",
+        "0713 branch       483",
+        "0030 getvarbit    4066304",
+        "0495 return       0"
+      ]
+    },
+    "28179": {
+      "switch": 21,
+      "start": 279,
+      "instructions": [
+        "0030 getvarbit    5750784",
+        "0495 return       0",
+        "0713 branch       352",
+        "0030 getvarbit    7210496",
+        "0495 return       0",
+        "0713 branch       349",
+        "0030 getvarbit    7358208",
+        "0495 return       0",
+        "0713 branch       346",
+        "0030 getvarbit    7357952",
+        "0495 return       0",
+        "0713 branch       343",
+        "0030 getvarbit    7359232",
+        "0495 return       0"
+      ]
+    }
+  }
+}

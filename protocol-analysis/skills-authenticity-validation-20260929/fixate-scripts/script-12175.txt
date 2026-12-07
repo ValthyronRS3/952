@@ -1,0 +1,61 @@
+SCRIPT 12175 SWITCHES [{0: 1, 1: 4, 2: 7, 3: 10, 4: 13, 5: 16, 6: 19, 7: 22, 8: 25}]
+0 0511 push         (0, -1)
+1 0511 push         (2, '')
+2 0511 push         (0, 112197635)
+3 056b              0
+4 035e iload        0
+5 0195 setvar       34864128
+6 0511 push         (0, 0)
+7 0592 istore       10
+8 0511 push         (0, -1)
+9 0592 istore       11
+10 0511 push         (0, 0)
+11 0592 istore       12
+12 035e iload        10
+13 0511 push         (0, 9)
+14 03f2              1
+15 0713 branch       43
+16 0511 push         (0, 112197635)
+17 035e iload        10
+18 0109              0
+19 0511 push         (0, 1)
+20 0647 branch_eq    1
+21 0713 branch       32
+22 035e iload        10
+23 051a switch       0
+24 0713 branch       26
+25 035e iload        1
+26 0592 istore       11
+27 0713 branch       23
+28 035e iload        2
+29 0592 istore       11
+30 0713 branch       20
+31 035e iload        3
+32 0592 istore       11
+33 0713 branch       17
+34 035e iload        4
+35 0592 istore       11
+36 0713 branch       14
+37 035e iload        5
+38 0592 istore       11
+39 0713 branch       11
+40 035e iload        6
+41 0592 istore       11
+42 0713 branch       8
+43 035e iload        7
+44 0592 istore       11
+45 0713 branch       5
+46 035e iload        8
+47 0592 istore       11
+48 0713 branch       2
+49 035e iload        9
+50 0592 istore       11
+51 035e iload        11
+52 0511 push         (0, 0)
+53 0895 gosub        12176
+54 035e iload        10
+55 0511 push         (0, 1)
+56 001d add          0
+57 0592 istore       10
+58 0713 branch       -47
+59 0495 return       0

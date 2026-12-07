@@ -1,0 +1,30 @@
+{{Dialogue|item}}
+
+==Making ascended essence==
+===Using an ascension crossbow===
+* {{Tbox|pic=Ascension crossbow detail.png|Would you like to break down 1x Ascension crossbow and receive 2x Ascended essence?}}
+** {{Tcond|Without free backpack space:}}
+*** {{Tbox|pic=Ascended essence detail.png|pic2=Ascension crossbow detail.png|You need at least 1 inventory space to break down your : Ascension crossbow.}}
+** {{Tcond|With free backpack space:}}
+*** {{Tselect|Break down your Ascension crossbow?}}
+**** {{Topt|Yes}}
+***** {{Tact|removes=[[ascension crossbow]]}} {{Tact|receives=two units of [[ascended essence]]}}
+***** {{RSFont|You break down 1x Ascension crossbow into 2x Ascended essence.}}
+***** {{Tact|pop-up}}
+****** {{Pop-up|You break down 1x Ascension crossbow into 2x Ascended essence.}}
+**** {{Topt|No}}
+***** {{Tact|end}}
+
+===Using a off-hand ascension crossbow===
+* {{Tbox|pic=Off-hand ascension crossbow detail.png|Would you like to break down 1x Off-hand ascension crossbow and receive 2x Ascended essence?}}
+** {{Tcond|Without free backpack space:}}
+*** {{Tbox|pic=Ascended essence detail.png|pic2=Off-hand ascension crossbow detail.png|You need at least 1 inventory space to break down your : Off-hand ascension crossbow.}}
+** {{Tcond|With free backpack space:}}
+*** {{Tselect|Break down your Off-hand ascension crossbow?}}
+**** {{Topt|Yes}}
+***** {{Tact|removes=[[off-hand ascension crossbow]]}} {{Tact|receives=two units of [[ascended essence]]}}
+***** {{RSFont|You break down 1x Off-hand ascension crossbow into 2x Ascended essence.}}
+***** {{Tact|pop-up}}
+****** {{Pop-up|You break down 1x Off-hand ascension crossbow into 2x Ascended essence.}}
+**** {{Topt|No}}
+***** {{Tact|end}}

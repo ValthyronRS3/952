@@ -1,0 +1,385 @@
+================================================================================
+950RevTest — TOP 50 THINGS TO DO NEXT, RANKED
+Toward a faithful reproduction of current RS3
+Written 2026-09-14, after the fourth skill pass (all 29 skills implemented and
+independently verified, merged, deployed and playtested).
+================================================================================
+
+HOW THIS IS RANKED
+  Value to a player actually logging in, divided by effort and risk. Items that
+  unblock other items are pulled forward even when they are hard. Every entry
+  names what is known to block it, drawn from evidence gathered during this
+  project rather than assumed.
+
+LEGEND
+  [DATA]   mostly harvesting and tables on proven code paths
+  [CODE]   moderate new logic on existing, bound surfaces
+  [BIND]   needs a cache interface bound that currently is not
+  [SYSTEM] needs a subsystem that does not exist yet
+  [RISK]   known to be hard or to have an unresolved blocker
+
+
+================================================================================
+TIER 1 — KEYSTONES (unblock everything else; do these first)
+================================================================================
+
+1.  GENERIC OBJECT NAVIGATION — doors, stairs, ladders, trapdoors, gates  [SYSTEM]
+    The single biggest realism gap in the game right now. There is NO generic
+    object-navigation handler anywhere in the Native950 layer. Climbing only
+    works inside Agility courses and Dungeoneering, which implement their own.
+    You cannot go upstairs in a building, through a door, or down a ladder
+    anywhere in the world. Prayer hit this (Ectofuntus stairs/trapdoor/ladder
+    unreachable); Necromancy hit it (City of Um cave transitions unwired, so its
+    trolls stand outside a cave that demonstrably exists in the map).
+    Unblocks: most building interiors, dungeons, multi-storey content, Um's cave.
+
+2.  THE IF1/COMPONENT INTERFACE DECODER  [RISK][BIND]
+    The engine's component decoder throws IllegalStateException("if1") on a
+    family of 950 interfaces, and the 947-era CS2 disassembler desynchronises on
+    950 scripts (proved twice: script 6793 decodes to 315 instructions against a
+    159-instruction footer; the destroy-button probe had to parse component tails
+    backwards). This one defect blocks the prayer book, the ability book, the
+    quest completion scroll, the Archaeology collection log and reward screens,
+    and the material storage grid. Fixing it likely opens all of them at once.
+    Timebox it. If it resists, fall back and revisit.
+
+3.  SHOPS  [CODE]
+    709 lines of shop logic in the old engine, and 131 shop definitions ALREADY
+    SHIPPING unused in data/items/shops.json. Nothing routes it natively. This is
+    why the server is a set of accurate skills rather than a game: you cannot buy
+    a hatchet, a pickaxe, runes or food from anyone. Highest value-to-effort item
+    in the whole codebase.
+
+4.  POTIONS  [DATA][CODE]
+    Pots.java carries 286 potion definitions and is not routed. Herblore now
+    brews 278 potions and NONE of them can be drunk. Food is routed
+    (Native950Food); potions simply never were. Boosts, restores, overloads,
+    antifire, prayer renewal — all inert.
+
+5.  PRAYERS — the prayer book  [BIND]
+    1515 lines of prayer logic exist. The skill is fully and accurately trainable
+    to 99 and not one prayer can be activated. Depends on item 2. Protection
+    prayers and damage boosts change every combat encounter in the game.
+
+
+================================================================================
+TIER 2 — CORE PLAYABILITY
+================================================================================
+
+6.  NPC DIALOGUE AT SCALE  [SYSTEM][DATA]
+    Most NPCs in the world do not talk. The dialogue framework is proven (Cook,
+    Otto, Bogrog, Slayer masters, plank sellers, familiars) but each conversation
+    is hand-built. Needs a data-driven dialogue system fed from wiki transcripts,
+    or the world stays mute.
+
+7.  DEATH MECHANICS  [CODE]
+    DeathManager (492 lines) and Gravestone (293). Dying currently keeps every
+    item and returns you to Lumbridge — a stub. No item loss, no gravestone, no
+    reclaim, so there is no risk anywhere in the game.
+
+8.  MODERN-AREA NPC PLACEMENT — phase 2  [DATA]
+    679 rows already harvested and validated this session (Menaphos 249,
+    Anachronia 287, digsites 82, City of Um 61), each traced to a published wiki
+    coordinate and collision-checked. BLOCKER: MAX_AUTHORED_NPCS is 256 for the
+    whole world and must be raised. Also needs cross-area dedupe and the 20
+    Anachronia varbit shells resolved to their transform children.
+
+9.  COMBAT ABILITIES AND ADRENALINE  [BIND][SYSTEM]
+    Combat is auto-attack only across all four styles. No ability bar, no
+    adrenaline, no thresholds or ultimates, no Revolution. Depends on item 2 for
+    the ability book. This is the largest single gap in combat feel.
+
+10. RANGED AND MAGIC NPC ATTACKERS  [SYSTEM]
+    The engine has generic MELEE profiles for ~1500 monsters and nothing else.
+    Every ranged or magic attacker in the game stands inert. Anachronia's
+    Lampenflora, Luminous snaggler and Liverworts are documented examples.
+
+11. COMBAT DATA FOR MODERN MONSTERS  [DATA]
+    data/npcs/combatDefs.json is 910-era. Five Anachronia dinosaur species are
+    PURE MELEE with real published stats (35k-70k life points, 1152-1368 max hit)
+    and are inert only because they have no row. A data addition, not an engine
+    change. Dungeoneering already proved the pattern by adding 29 rows.
+
+12. QUEST FRAMEWORK — registry and requirements  [CODE]
+    Cook's Assistant works end to end and the journal reflects real state. Before
+    quest three: a quest registry so dispatch goes through a table rather than
+    naming classes, and requirement enforcement (Native950Quests.requirements()
+    already RENDERS prerequisites, skill levels and quest points from the cache —
+    nothing checks them).
+
+13. MULTI-STAGE VARBIT QUESTS  [CODE]
+    297 of the 362 catalogued quests use a varbit rather than a varp for state,
+    some running stages 5 to 175. The save field and status reader already handle
+    the range; each quest needs its own guard.
+
+14. WORLD ITEM SPAWNS  [DATA]
+    Ground item spawns do not exist. In retail these seed early progression
+    (the Lumbridge dagger, bronze items, low-level runes). Cheap data work that
+    makes the early game survivable without commands.
+
+15. RESOURCE-GATHERING NPCs AND OBJECTS THAT FEED QUESTS  [DATA]
+    Cow milking, egg spawns and Mill Lane Mill are all unported. Gillie Groats
+    and Millie Miller exist as NPCs with no dialogue. Named by the Cook's
+    Assistant agent as the reason its ingredients cannot be gathered naturally.
+
+
+================================================================================
+TIER 3 — WORLD DEPTH
+================================================================================
+
+16. TREASURE TRAILS / CLUE SCROLLS  [SYSTEM]
+    Do not exist in this source at all — only a Halloween distributor and a dye
+    dialogue. A full build, not a port. Huge content-per-effort once the
+    framework exists, since the clue tables are all published.
+
+17. ACHIEVEMENTS AND TASK SYSTEM  [BIND]
+    AchievementInterface (219 lines) exists. The ribbon pass bound the Adventures
+    surfaces but the backends are separate work.
+
+18. MINIGAMES  [SYSTEM]
+    125 catalogued in the native minigames UI, which is presentation only. Each
+    is its own instanced system. Pick individually; do not attempt as a block.
+
+19. PLAYER-OWNED HOUSES  [SYSTEM]
+    Construction ships 651 flatpack recipes and no house to put them in. Only
+    three files survive in the old source, far too thin to port. Needs the build
+    interface bound, instancing and placement persistence.
+
+20. FAIRY RING NETWORK  [CODE]
+    290 lines, one file, an entire teleport network. Cheap mobility win.
+
+21. SPIRIT TREE AND OTHER TRANSPORT NETWORKS  [DATA][CODE]
+    Same shape as fairy rings. Movement is the main friction cost in a world
+    where you cannot climb a ladder.
+
+22. WEAPON POISON  [CODE]
+    197 lines. Ranged currently REFUSES poisoned ammunition outright (a
+    deliberate, documented decision). This makes it meaningful instead.
+
+23. DEFENDERS  [DATA]
+    237 lines. Melee already implements dual wielding and reads defenders; this
+    carries their drop and unlock logic.
+
+24. FAMILIAR COMBAT AND SPECIAL MOVES  [CODE]
+    Summoning ships 91 familiars, beast-of-burden storage and 9 special moves.
+    About 66 moves refuse cleanly (without consuming the scroll) and familiars do
+    not fight.
+
+25. INVENTION AUGMENTATION, ITEM XP AND PERKS  [SYSTEM]
+    Blocked on one thing: Native950Containers.ordinaryResource refuses any item
+    carrying InventionData, and Native950SaveStore does not persist it. A built
+    gizmo currently rolls its perks, reports them honestly, and cannot attach
+    them. Fix the container/save contract and this opens up.
+
+26. ARCHAEOLOGY COLLECTIONS, RELICS, MYSTERIES  [BIND]
+    79 collections and 16 collector NPCs. The collectors can be placed (11 are in
+    the harvested data) but the log and reward screens are unbound — depends on
+    item 2.
+
+27. DIVINATION PORTENTS, SIGNS, DIVINE LOCATIONS  [DATA][CODE]
+    Boons, weaving and transmutation are done. These three families are not.
+
+28. FARMING — scarecrows, compost bins, tool leprechaun  [CODE]
+    Deliberately deferred: a scarecrow is not a crop row and breaks the plot
+    invariants; compost bins need timed per-bin containers; the leprechaun needs
+    bound storage.
+
+29. SLAYER — task-only monsters and boss substitutions  [DATA]
+    13 masters and 505 assignment rows work. Roughly 40 families have no world
+    spawn, so their tasks are unreachable. Overlaps heavily with item 8.
+
+30. WILDERNESS AND PVP  [SYSTEM]
+    Wilderness level detection exists (Prayer uses it for Chaos Temple tiers).
+    Actual PvP, skulling and the deep-wilderness rules do not.
+
+
+================================================================================
+TIER 4 — SYSTEMS AND FIDELITY
+================================================================================
+
+31. TRADING BETWEEN PLAYERS  [CODE]
+    ItemTransaction (568) and Trade (104). Low value on a single-player test
+    server; essential the moment it is not.
+
+32. GRAND EXCHANGE  [RISK][CODE]
+    1757 lines across 5 files. The native packet is explicitly marked unverified
+    ("UPDATE_GE_OFFER unverified"). Needs an economy to matter.
+
+33. FRIENDS, CLAN CHAT, SOCIAL  [SYSTEM]
+    FriendChatsManager (514 lines) unrouted. Single-player for now.
+
+34. RANDOM EVENTS  [CODE]
+    16 implementations exist under npc/others/randomevent/impl, unrouted.
+
+35. PLAYER APPEARANCE AND MAKEOVER  [BIND]
+    PlayerLook (360 lines). The Wardrobe surface renders blank today (no
+    adapter), noted in the ribbon milestone.
+
+36. MUSIC PLAYER AND TRACK UNLOCKING  [CODE]
+    Region music works and is verified. The player, the unlock list and the
+    jukebox are not wired. NOTE: the level-up jingle currently REPLACES the
+    region track and restores it, because MUSIC is the only verified audio frame
+    — an overlay frame would fix both this and that approximation.
+
+37. EMOTES  [DATA][BIND]
+    Purely cosmetic, high visibility, likely cheap once an interface is bound.
+
+38. SKILLING PETS  [DATA]
+    SkillingPets (150 lines). Every gathering and production skill already rolls
+    for nothing. Small, self-contained, very visible to a player.
+
+39. XP LAMPS, DAILY CHALLENGES, TRIVIA  [CODE]
+    XPLamps (319), DailyManager (349), TriviaBot (219). Each small and isolated.
+
+40. SKILLCAPE CUSTOMISER AND CAPE PERKS  [CODE]
+    SkillCapeCustomizer (311). Multiple skills deferred their cape perks
+    explicitly (Cooking's "cape never burns", Woodcutting, Agility).
+
+41. ITEM SETS, RECOLOURS, HOODED CAPES, ORE BOX CROSS-CHECK  [DATA]
+    ItemSets (531), ItemRecolor (287), HoodedCapes (274), OreBox (249). The last
+    one is worth diffing against Mining's own implementation before trusting
+    either.
+
+42. BANK PRESETS, PLACEHOLDERS, METAL BANK  [BIND]
+    The metal bank is explicitly unbound (interface 146), which currently blocks
+    24 Smithing upgrade rows and 8 primal burial pieces from being reachable.
+
+
+================================================================================
+TIER 5 — LONG TAIL AND RESEARCH
+================================================================================
+
+43. DAY/NIGHT CYCLE AND SKYBOXES  [RISK][SYSTEM]
+    Research started this session and is INCOMPLETE. Established: SKYBOX(69) and
+    SKYDECOR(70) exist as cache param TYPES, nothing in the engine reads them,
+    there is no skybox or fog packet, and all 869 world-area definitions carry
+    ONLY a key and two coordinate boxes — no params, so skybox is not attached to
+    areas. Next probe: decode the param-type table properly, find which param ids
+    are skybox-typed, and search objects/structs/scripts for them. If it turns
+    out to be varp- or script-driven, a world clock writing that varp is easy and
+    this becomes a genuinely nice custom feature. If it is baked into map data,
+    it is unreachable without cache editing.
+
+44. IN-GAME 3D OBJECT EDITOR  [CODE]
+    Use the real client as the viewport instead of writing a renderer. The
+    foundations exist: runtime object spawning (Archaeology places 87
+    idempotently), the ;;obj command with shape/rotation validation, all 140,252
+    object definitions dumped with names, and data/map/customObjectSpawns.json
+    already sitting there as the persistence target. Hard limit: objects only —
+    terrain, heightmaps and water need cache editing.
+
+45. A TUTORIAL FOR NEW CHARACTERS  [CODE]
+    Tutorial Island's NPCs all survive in the cache (RuneScape guide, Survival
+    expert, Master chef, Quest guide, the instructors) but the island itself does
+    NOT — zero objects in the entire cache have "tutorial" in the name. Ashdale
+    exists as a map area with only its two lodestones. So: build a Lumbridge-
+    based tutorial on existing ground, using the quest framework from item 12.
+    New characters currently spawn straight into Lumbridge with nothing.
+
+46. QUEST COMPLETION SCROLL  [BIND]
+    No interface declared; a scan of all 16,694 enums found no completion text.
+    Cook's Assistant falls back to a dialogue box and chat. Depends on item 2.
+
+47. DUNGEONEERING PROCEDURAL FLOORS  [RISK]
+    Re-confirmed INFEASIBLE this session: sendDynamicMapRegion is a strict()
+    refusal, REBUILD_REGION is unimplemented, and 0 of 13 legacy interfaces
+    decode. The 60-floor ladder, XP/token maths and 19 resource dungeons are done
+    on bounded chambers instead. Do not retry without solving dynamic regions.
+
+48. IN-DUNGEON DAEMONHEIM SKILLING  [DATA]
+    Woodcutting, Mining, Fishing, Cooking, Firemaking and Smithing inside
+    dungeons. Identities and stations confirmed present; needs a Daemonheim
+    resource module and node spawning. The largest tractable Dungeoneering item.
+
+49. SOPHANEM SLAYER DUNGEON — DO NOT ATTEMPT  [RISK]
+    Recorded so nobody wastes time. PROVEN absent: five of its seven regions are
+    empty shells (terrain=false locs=false), a sweep of all 5,173 map squares
+    finds nothing in its coordinate range, the 11 pins that appear to pass
+    collision land in Pyramid Plunder, and a world-wide search for its signature
+    objects returns zero. 109 wiki NPC pins are unplaceable.
+
+50. ENGINE CORRECTNESS — Region.clip() ignores transforms  [CODE]
+    Found by the Menaphos harvest. Region.clip() builds its collision map from an
+    object's BASE definition and never resolves transforms, so a transforming
+    object whose child has a different clipType mis-clips. 33 of 46 Menaphos
+    collision failures are this, not real geometry. Affects every placement
+    decision near transforming scenery.
+
+
+================================================================================
+CROSS-CUTTING NOTES CARRIED FORWARD FROM THE FOURTH SKILL PASS
+================================================================================
+
+*   THE CACHE IS THE AUTHORITY FOR IDENTITY, THE WIKI FOR MECHANICS. Old 910 ids
+    drift. This pass found chopping animations, pickaxe ids, mattock ids, three
+    Hunter creature rows, six Archaeology ids and ten wiki map pins all naming
+    the wrong thing in 950. Verify every id; pin every id.
+
+*   NEVER TRUST A RAW WIKITEXT FETCH FOR "IT IS NOT PUBLISHED". Location tables,
+    drop tables and loot tables frequently render from structured data and are
+    INVISIBLE in raw markup. Thieving wrongly declared five loot tables
+    unpublished for exactly this reason; Archaeology wrongly declared eight
+    hotspots undocumented.
+
+*   TESTS MUST USE THE REAL TRANSPORT. The Destroy option shipped fully broken
+    with a PASSING acceptance test, because the test synthesised a click the real
+    client can never send. Always assert the actual emitted frames, and prove a
+    new assertion fails against the broken code before fixing it.
+
+*   MIND THE ACTION CADENCE. The scheduler burns one extra tick: an intended
+    cadence of T requires returning T-1. Measured with a probe on the real loop.
+    Nine skills were running ~20% slow before this was corrected.
+
+*   A BAD SAVE FIELD MUST NEVER FAIL A WHOLE PROFILE. Native950SaveStore.decode
+    has no per-section fallback, so one exception loses the character's
+    inventory, bank and skills. Validate per field and default only the offender.
+
+*   LINE ENDINGS. Most files are CRLF. A whole-file rewrite turns a one-line edit
+    into a merge conflict against every sibling branch. Use
+  temp/skills4/check-eol.sh; grep cannot detect this in Git Bash — count CR
+  bytes with tr.
+================================================================================
+
+
+================================================================================
+ADDED 2026-09-17 — NPC COMBAT ANIMATIONS ARE LEGACY/ANIMAYA SPLIT (UNRESOLVED)
+================================================================================
+STATUS: open. Do not treat "attackAnim >= 0" as proof an animation renders.
+
+FINDING. 950 NPC models use two animation systems. A creature's renderEmote
+(RenderAnimDefinitions) selects a "stand" sequence; when that stand sequence is
+a legacy-frame sequence (opcode 1, frameCount > 0) legacy combat anims bind, but
+when it is an animaya sequence (frameCount 0, opcode 26) it does NOT.
+
+  Goblin 11232 render=86  stand=6181 legacy  -> attack 6184 animates.
+  Cow 81    render=4289  stand=32197 animaya -> 23567 / 245 / 23566 all render
+                                                as the rest pose ("straight
+                                                tail"), confirmed by the user.
+
+The whole cow animation set is the animaya cluster 32193..32206 (32197 is the
+stand). The correct cow attack/block/death ids were not identified. Candidate
+attack: 32198 (duration 60, matching the old 23567); candidate death: 32199
+(carries the death-style opcode 2). These are UNVERIFIED guesses.
+
+The 910-era authored ids pass the binding check because the 950 sequence
+definition is identical, but "identical definition" does not prove the model
+can bind the frames. combatDefs.json therefore carries many animations that are
+silently inert on animaya creatures: 852 rows still have attackAnim = -1, and
+some of the 2,055 that are set are legacy ids on animaya models like this cow.
+
+TOOL. `Valthyron952/.../commands/impl/modcommands/NpcAnimCommand.java` adds
+`::npcanim <animId> [name filter]`, which should replay an animation on the
+nearest NPC. The user reported it does not work; diagnose before relying on it
+(candidates: not reaching executeCommand, no NPC_INFO update for an idle NPC,
+or the scheduled re-apply). Kept as a starting point.
+
+FOLLOW-UP. Derive a model<->sequence frame-compatibility check (model animaya
+groups vs sequence frames) so legacy ids can be rejected before they are
+authored, then source the animaya combat ids per creature. Until then, leave
+animaya creatures without an attack animation rather than shipping a rest pose.
+
+BACKUPS from this session (revert with a copy over combatDefs.json):
+  combatDefs.json.bak-anim-20260917-193947             pre name/model backfill
+  combatDefs.json.bak-anim-heuristic-20260917-195648   pre render/model heuristic
+  combatDefs.json.bak-cowtest-20260917-*               pre cow 245 experiment
+================================================================================

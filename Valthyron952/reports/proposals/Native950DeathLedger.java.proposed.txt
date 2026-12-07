@@ -1,0 +1,203 @@
+package com.rs.game.player.client;
+
+import com.rs.cache.loaders.ItemDefinitions;
+import com.rs.game.item.Item;
+import com.rs.game.player.Player;
+import com.rs.game.npc.NPC;
+import java.io.*;
+import java.util.*;
+
+/**
+ * Bounded native death escrow, checkpointed with the same inventory/equipment snapshot.
+ * Ordinary items only. Unknown metadata stays with the player. No timer destroys escrow.
+ * The fee uses the published 0.1%, minimum100/stack formula with LOCAL CACHE values;
+ * it is deliberately described as such until a verified retail market-price source exists.
+ */
+public final class Native950DeathLedger {
+    public static final int TAG=2, MAX_ROWS=188, DEATH_NPC=30288;
+    private static final int VERSION=1;
+    private static final long FREE_MILLIS=72L*60*60*1000;
+    private static final Object DURABLE=new Object();
+    private Native950DeathLedger() { }
+
+    /** Session calls this only after restoring all feature fields and binding the atomic save store. */
+    public static void binding(Player player,boolean durable) {
+        player.getTemporaryAttributtes().put(DURABLE,durable);
+    }
+    public static boolean durable(Player player) {
+        return Boolean.TRUE.equals(player.getTemporaryAttributtes().get(DURABLE));
+    }
+
+    public static final class Row {
+        public final int id,amount,unitValue;
+        public Row(int id,int amount,int unitValue) {
+            if(id<0||id>Native950ItemCatalog.MAX_ITEM_ID||id==995||amount<1||unitValue<1
+                    ||Native950DeathLedger.fee(unitValue,amount)>Integer.MAX_VALUE)
+                throw new IllegalArgumentException("Invalid death escrow row");
+            this.id=id;this.amount=amount;this.unitValue=unitValue;
+        }
+        public int fee(){return (int)Native950DeathLedger.fee(unitValue,amount);}
+        public long value(){return (long)unitValue*amount;}
+    }
+
+    static final class State {
+        final boolean warned;
+        final List<Row> rows;
+        State(boolean warned,List<Row> rows) {
+            if(rows==null||rows.size()>MAX_ROWS)throw new IllegalArgumentException("Death escrow capacity");
+            this.warned=warned;this.rows=Collections.unmodifiableList(new ArrayList<>(rows));
+        }
+    }
+    static State read(Player player) {
+        byte[] bytes=Native950FeatureState.stored(player).get(TAG);
+        return bytes==null?new State(false,Collections.emptyList()):decode(bytes);
+    }
+    private static void write(Player player,State state) {
+        Native950FeatureState.put(player,TAG,encode(state));
+    }
+    static byte[] encode(State state) {
+        try {
+            ByteArrayOutputStream bytes=new ByteArrayOutputStream();
+            DataOutputStream out=new DataOutputStream(bytes);
+            out.writeByte(VERSION);out.writeBoolean(state.warned);out.writeShort(state.rows.size());
+            for(Row row:state.rows){out.writeInt(row.id);out.writeInt(row.amount);out.writeInt(row.unitValue);}
+            out.close();return bytes.toByteArray();
+        } catch(IOException impossible){throw new AssertionError(impossible);}
+    }
+    static State decode(byte[] bytes) {
+        if(bytes==null||bytes.length<4||bytes.length>4+12*MAX_ROWS)
+            throw new IllegalArgumentException("Invalid death escrow length");
+        try {
+            DataInputStream in=new DataInputStream(new ByteArrayInputStream(bytes));
+            if(in.readUnsignedByte()!=VERSION)throw new IllegalArgumentException("Unknown death escrow version");
+            int warned=in.readUnsignedByte(),count=in.readUnsignedShort();
+            if(warned>1||count>MAX_ROWS||in.available()!=12*count)
+                throw new IllegalArgumentException("Invalid death escrow header");
+            List<Row> rows=new ArrayList<>();
+            for(int i=0;i<count;i++)rows.add(new Row(in.readInt(),in.readInt(),in.readInt()));
+            return new State(warned==1,rows);
+        }catch(IOException invalid){throw new IllegalArgumentException("Truncated death escrow",invalid);}
+    }
+
+    public static List<Row> rows(Player player){return read(player).rows;}
+    public static boolean warned(Player player){return read(player).warned;}
+    public static void acknowledge(Player player) {
+        State old=read(player);write(player,new State(true,old.rows));
+    }
+    public static int keepCount(boolean skulled,boolean protectingItem) {
+        return (skulled?0:3)+(protectingItem?1:0);
+    }
+    public static long fee(int unitValue,int amount) {
+        if(unitValue<1||amount<1)throw new IllegalArgumentException("Invalid death valuation");
+        return Math.max(100,(long)unitValue*amount/1000);
+    }
+
+    interface Policy {int unitValue(Item item);}
+    private static final Policy CACHE=item->{
+        if(item==null||item.getId()==995||item.getAmount()<1||item.getCharges()!=0
+                ||item.getAttributes()!=null||item.getInventionData()!=null)return -1;
+        ItemDefinitions definition=Native950CacheItems.definition(item.getId());
+        if(definition==null||!definition.loaded||definition.certTemplateId!=-1
+                ||definition.lendTemplateId!=-1||definition.bindTemplateId!=-1
+                ||definition.shardTemplateId!=-1||definition.isDestroyItem()
+                ||definition.getCSOpcode(31,0)!=0||definition.getValue()<1)return -1;
+        // Untradeable and special-rule items are retained until each death policy is derived.
+        if(com.rs.game.player.content.ItemConstants.keptOnDeath(item))return -1;
+        return definition.getValue();
+    };
+
+    /** Called before closing prayers, so Protect Item is read at the actual lethal hit. */
+    public static String onDeath(Player player) {
+        return onDeath(player,CACHE,com.rs.utils.Utils.currentTimeMillis());
+    }
+    static String onDeath(Player player,Policy policy,long now) {
+        if(!durable(player))return "Your items have been kept.";
+        State state;
+        try{state=read(player);}catch(IllegalArgumentException invalid){
+            return "Your items have been kept because your existing reclaim record needs repair.";
+        }
+        if(!state.warned)return "Your items have been kept. Speak to Death in the City of Um about future item reclamation.";
+        long created=player.getCreationDate();
+        if(created<=0||now<created||now-created<FREE_MILLIS)return "Your items have been kept during your new-character free-death period.";
+        Native950Containers containers=Native950Skilling.containers(player);
+        if(containers==null)return "Your items have been kept because item reclamation is unavailable.";
+        Item[] backpack=player.getInventory().items.getItems(),equipment=player.getEquipment().getItems().getItems();
+        List<Candidate> candidates=new ArrayList<>();
+        try {
+            collect(candidates,backpack,false,policy);
+            collect(candidates,equipment,true,policy);
+        } catch(RuntimeException invalid){return "Your items have been kept because a carried item's death policy is unavailable.";}
+        candidates.sort((a,b)->{
+            int byFee=Integer.compare(b.row.fee(),a.row.fee());
+            return byFee!=0?byFee:Long.compare(b.row.value(),a.row.value());
+        });
+        int keep=keepCount(player.hasSkull(),player.getPrayer().isProtectingItem());
+        if(candidates.size()<=keep)return "Your items have been kept.";
+        List<Candidate> seized=new ArrayList<>(candidates.subList(keep,candidates.size()));
+        if(state.rows.size()+seized.size()>MAX_ROWS)
+            return "Your items have been kept because your reclaim storage is full. Speak to Death in the City of Um.";
+        List<Row> next=new ArrayList<>(state.rows);
+        for(Candidate candidate:seized) {
+            Item current=(candidate.equipment?equipment:backpack)[candidate.slot];
+            if(current!=candidate.original||current.getId()!=candidate.row.id||current.getAmount()!=candidate.row.amount)
+                return "Your items have been kept because your carried items changed.";
+            next.add(candidate.row);
+        }
+        // This may reject feature-state capacity. It must happen BEFORE any carried item is removed.
+        try{write(player,new State(state.warned,next));}
+        catch(IllegalArgumentException full){return "Your items have been kept because reclaim storage is unavailable.";}
+        for(Candidate candidate:seized) {
+            if(candidate.equipment)player.getEquipment().getItems().set(candidate.slot,null);
+            else player.getInventory().items.set(candidate.slot,null);
+        }
+        player.getInventory().refresh();player.getEquipment().refresh();
+        Native950MeleeGear.refreshLifeBonus(player);
+        return "Death holds "+seized.size()+" item stacks for you. Speak to Death in the City of Um to reclaim them.";
+    }
+    private static void collect(List<Candidate> rows,Item[] items,boolean equipment,Policy policy) {
+        for(int slot=0;slot<items.length;slot++) {
+            Item item=items[slot];if(item==null)continue;
+            if(item.getCharges()!=0||item.getAttributes()!=null||item.getInventionData()!=null||item.getId()==995)continue;
+            int value=policy.unitValue(item);
+            if(value<1||fee(value,item.getAmount())>Integer.MAX_VALUE)continue;
+            rows.add(new Candidate(equipment,slot,item,new Row(item.getId(),item.getAmount(),value)));
+        }
+    }
+    private static final class Candidate {
+        final boolean equipment;final int slot;final Item original;final Row row;
+        Candidate(boolean equipment,int slot,Item original,Row row){
+            this.equipment=equipment;this.slot=slot;this.original=original;this.row=row;
+        }
+    }
+
+    /** Confirmed exact row only: stale pages cannot reclaim a newly shifted item. */
+    public static String reclaim(Player player,int index,Row expected) {
+        if(player==null||!player.isNative950()||player.isDead()||player.isLocked()||!durable(player))
+            return "You cannot reclaim items right now.";
+        State state=read(player);
+        if(index<0||index>=state.rows.size())return "That reclaim item has changed.";
+        Row current=state.rows.get(index);
+        if(expected==null||current.id!=expected.id||current.amount!=expected.amount||current.unitValue!=expected.unitValue)
+            return "That reclaim item has changed.";
+        Native950Containers containers=Native950Skilling.containers(player);
+        if(containers==null)return "Your backpack is not available.";
+        // Precompute and capacity-check the smaller replacement before the inventory transaction.
+        List<Row> next=new ArrayList<>(state.rows);next.remove(index);
+        byte[] encoded=encode(new State(state.warned,next));
+        Native950FeatureState replacement=Native950FeatureState.stored(player).with(TAG,encoded);
+        if(!containers.exchangeItems(new Item[]{new Item(995,current.fee())},new Item[]{new Item(current.id,current.amount)}))
+            return "You need "+current.fee()+" coins and enough backpack space to reclaim that stack.";
+        Native950FeatureState.put(player,TAG,replacement.get(TAG));
+        player.getInventory().refresh();
+        return "You reclaim "+current.amount+" x "+ItemDefinitions.getItemDefinitions(current.id).getName()+".";
+    }
+    /** This authored, cache-verified Death already exists in the Um population; no synthetic spawn. */
+    public static boolean handles(NPC npc,String option) {
+        return npc!=null&&npc.getId()==DEATH_NPC&&"Talk-to".equalsIgnoreCase(option);
+    }
+    public static boolean near(Player player,NPC npc) {
+        return player!=null&&npc!=null&&npc.getId()==DEATH_NPC&&!npc.hasFinished()&&!npc.isDead()
+                &&player.getPlane()==npc.getPlane()&&Native950MeleeCombat.distanceToFootprint(player,npc,npc.getSize())<=3
+                &&player.getNextWorldTile()==null&&!player.isDead()&&!player.isLocked();
+    }
+}

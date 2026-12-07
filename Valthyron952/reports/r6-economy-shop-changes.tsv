@@ -1,0 +1,394 @@
+# Round 6 (economy) changes to data/items/shops.json (tools/economy_shop_rows_950.py)
+# storeId	store	change	item	newValue	wikiName	evidence
+2010	Armour Shop	remap	1109	45490	Mithril chainbody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2010	Armour Shop	remap	1143	45486	Mithril med helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2010	Armour Shop	remap	1159	45485	Mithril full helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2010	Armour Shop	remap	1197	45492	Mithril kiteshield	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2010	Armour Shop	remap	1071	45487	Mithril platelegs	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2010	Armour Shop	remap	1085	45488	Mithril plateskirt	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2010	Armour Shop	remap	1121	45489	Mithril platebody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	4123	45466	Steel armoured boots	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1141	45459	Steel med helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1157	45458	Steel full helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1105	45463	Steel chainbody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1119	45462	Steel platebody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1069	45460	Steel platelegs	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1083	45461	Steel plateskirt	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1193	45465	Steel kiteshield	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	4127	45493	Mithril armoured boots	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1143	45486	Mithril med helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1159	45485	Mithril full helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1109	45490	Mithril chainbody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1121	45489	Mithril platebody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1071	45487	Mithril platelegs	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1085	45488	Mithril plateskirt	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1197	45492	Mithril kiteshield	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	4129	45520	Adamant armoured boots	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1145	45513	Adamant med helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1161	45512	Adamant full helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1111	45517	Adamant chainbody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1123	45516	Adamant platebody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1073	45514	Adamant platelegs	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1091	45515	Adamant plateskirt	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2011	Armour Shop (Anachronia)	remap	1199	45519	Adamant kiteshield	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2012	Aubury's Rune Shop	free-sample	556	557	Air rune	wiki sell 0 -> Free! section, retail container 557
+2012	Aubury's Rune Shop	free-sample	558	557	Mind rune	wiki sell 0 -> Free! section, retail container 557
+2012	Aubury's Rune Shop	paid-restored	556	2100	Air rune	paid row the harvester dropped as a name duplicate of the free row (wiki sell 17, stock 2100)
+2012	Aubury's Rune Shop	paid-restored	558	700	Mind rune	paid row the harvester dropped as a name duplicate of the free row (wiki sell 17, stock 700)
+2014	Ayleth Beaststalker's Hunting Supplies Shop	free-sample	10006	638	Bird snare	wiki sell 0 -> Free! section, retail container 638
+2014	Ayleth Beaststalker's Hunting Supplies Shop	paid-restored	10006	30	Bird snare	paid row the harvester dropped as a name duplicate of the free row (wiki sell 6, stock 30)
+2015	Azibo's Toy Store	withheld	37144	-1	Terrorbird mount	950 cache value 0: the client (script 2720) prints 1 where the wiki sells for 2000; no retail price source for this row exists in the 950 cache
+2015	Azibo's Toy Store	withheld	50182	-1	Ring of cabbage	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 3000; no retail price source for this row exists in the 950 cache
+2015	Azibo's Toy Store	withheld	51393	-1	K'ril Psssutsaroth	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 5000; no retail price source for this row exists in the 950 cache
+2019	Bob's Brilliant Axes	remap	1269	45467	Steel pickaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2019	Bob's Brilliant Axes	remap	1365	45453	Steel battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2019	Bob's Brilliant Axes	remap	25765	45454	Steel off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2019	Bob's Brilliant Axes	remap	1273	45494	Mithril pickaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2019	Bob's Brilliant Axes	remap	1369	45480	Mithril battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2019	Bob's Brilliant Axes	remap	25769	45481	Mithril off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2019	Bob's Brilliant Axes	remap	1271	45521	Adamant pickaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2019	Bob's Brilliant Axes	remap	1371	45507	Adamant battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2019	Bob's Brilliant Axes	remap	25771	45508	Adamant off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2019	Bob's Brilliant Axes	free-sample	1265	554	Bronze pickaxe	wiki sell 0 -> Free! section, retail container 554
+2019	Bob's Brilliant Axes	free-sample	1351	554	Bronze hatchet	wiki sell 0 -> Free! section, retail container 554
+2019	Bob's Brilliant Axes	free-sample	1375	554	Bronze battleaxe	wiki sell 0 -> Free! section, retail container 554
+2019	Bob's Brilliant Axes	free-sample	25761	554	Bronze off hand battleaxe	wiki sell 0 -> Free! section, retail container 554
+2019	Bob's Brilliant Axes	free-sample	800	554	Bronze throwing axe	wiki sell 0 -> Free! section, retail container 554
+2019	Bob's Brilliant Axes	free-sample	25903	554	Off-hand bronze throwing axe	wiki sell 0 -> Free! section, retail container 554
+2022	Brian's Battleaxe Bazaar	remap	1365	45453	Steel battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2022	Brian's Battleaxe Bazaar	remap	25765	45454	Steel off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2022	Brian's Battleaxe Bazaar	remap	1369	45480	Mithril battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2022	Brian's Battleaxe Bazaar	remap	25769	45481	Mithril off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2022	Brian's Battleaxe Bazaar	remap	1371	45507	Adamant battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2022	Brian's Battleaxe Bazaar	remap	25771	45508	Adamant off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2024	Candle Shop	fork-handle-removed	24170	-1	Fork handle	wiki Fork handle: given by Buy 4 on the white candle, not stock
+2025	Carwen Essencebinder Magical Runes Shop	free-sample	556	642	Air rune	wiki sell 0 -> Free! section, retail container 642
+2025	Carwen Essencebinder Magical Runes Shop	free-sample	558	642	Mind rune	wiki sell 0 -> Free! section, retail container 642
+2025	Carwen Essencebinder Magical Runes Shop	free-sample	1438	642	Air talisman	wiki sell 0 -> Free! section, retail container 642
+2025	Carwen Essencebinder Magical Runes Shop	free-sample	1448	642	Mind talisman	wiki sell 0 -> Free! section, retail container 642
+2025	Carwen Essencebinder Magical Runes Shop	paid-restored	1438	0	Air talisman	paid row the harvester dropped as a name duplicate of the free row (wiki sell 4, stock 0)
+2025	Carwen Essencebinder Magical Runes Shop	paid-restored	1448	0	Mind talisman	paid row the harvester dropped as a name duplicate of the free row (wiki sell 4, stock 0)
+2025	Carwen Essencebinder Magical Runes Shop	paid-restored	556	2100	Air rune	paid row the harvester dropped as a name duplicate of the free row (wiki sell 17, stock 2100)
+2025	Carwen Essencebinder Magical Runes Shop	paid-restored	558	700	Mind rune	paid row the harvester dropped as a name duplicate of the free row (wiki sell 17, stock 700)
+2026	Cassie's Shield Shop	remap	1193	45465	Steel kiteshield	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2026	Cassie's Shield Shop	remap	1197	45492	Mithril kiteshield	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2026	Cassie's Shield Shop	remap	1199	45519	Adamant kiteshield	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2030	Daga's Scimitar Smithy	remap	1325	45447	Steel scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2030	Daga's Scimitar Smithy	remap	25747	45448	Steel off hand scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2030	Daga's Scimitar Smithy	remap	1329	45474	Mithril scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2030	Daga's Scimitar Smithy	remap	25751	45475	Mithril off hand scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2030	Daga's Scimitar Smithy	remap	1331	45501	Adamant scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2030	Daga's Scimitar Smithy	remap	25753	45502	Adamant off hand scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2035	Diango's Toy Store	withheld	37144	-1	Terrorbird mount	950 cache value 0: the client (script 2720) prints 1 where the wiki sells for 2000; no retail price source for this row exists in the 950 cache
+2035	Diango's Toy Store	withheld	50182	-1	Ring of cabbage	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 3000; no retail price source for this row exists in the 950 cache
+2035	Diango's Toy Store	withheld	51393	-1	K'ril Psssutsaroth	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 5000; no retail price source for this row exists in the 950 cache
+2049	Flynn's Mace Market	remap	1424	45443	Steel mace	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2049	Flynn's Mace Market	remap	25678	45444	Steel off hand mace	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2049	Flynn's Mace Market	remap	1428	45470	Mithril mace	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2049	Flynn's Mace Market	remap	25682	45471	Mithril off hand mace	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2049	Flynn's Mace Market	remap	1430	45497	Adamant mace	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2049	Flynn's Mace Market	remap	25684	45498	Adamant off hand mace	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2055	Gaius's Two-Handed Shop	remap	1311	45457	Steel 2h sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2055	Gaius's Two-Handed Shop	remap	1315	45484	Mithril 2h sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2055	Gaius's Two-Handed Shop	remap	1317	45511	Adamant 2h sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2067	Gulluck and Sons	remap	1365	45453	Steel battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2067	Gulluck and Sons	remap	25765	45454	Steel off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2067	Gulluck and Sons	remap	1369	45480	Mithril battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2067	Gulluck and Sons	remap	25769	45481	Mithril off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2067	Gulluck and Sons	remap	1371	45507	Adamant battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2067	Gulluck and Sons	remap	25771	45508	Adamant off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2067	Gulluck and Sons	remap	1311	45457	Steel 2h sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2067	Gulluck and Sons	remap	1315	45484	Mithril 2h sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2067	Gulluck and Sons	remap	1317	45511	Adamant 2h sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2069	Hair of the Dog	withheld	4199	-1	Pickled brain	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 50; no retail price source for this row exists in the 950 cache
+2072	Head Farmer Jones's Farming Shop	free-sample	5318	661	Potato seed	wiki sell 0 -> Free! section, retail container 661
+2072	Head Farmer Jones's Farming Shop	free-sample	1942	661	Raw potato	wiki sell 0 -> Free! section, retail container 661
+2072	Head Farmer Jones's Farming Shop	paid-restored	5318	10	Potato seed	paid row the harvester dropped as a name duplicate of the free row (wiki sell 8, stock 10)
+2076	Horvik's Armour Shop	remap	4123	45466	Steel armoured boots	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2076	Horvik's Armour Shop	remap	1141	45459	Steel med helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2076	Horvik's Armour Shop	remap	1157	45458	Steel full helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2076	Horvik's Armour Shop	remap	1105	45463	Steel chainbody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2076	Horvik's Armour Shop	remap	1119	45462	Steel platebody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2076	Horvik's Armour Shop	remap	1069	45460	Steel platelegs	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2076	Horvik's Armour Shop	remap	1083	45461	Steel plateskirt	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2076	Horvik's Armour Shop	remap	1193	45465	Steel kiteshield	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2076	Horvik's Armour Shop	remap-hidden	4127	45493	Mithril armoured boots	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1143	45486	Mithril med helm	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1159	45485	Mithril full helm	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1109	45490	Mithril chainbody	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1121	45489	Mithril platebody	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1071	45487	Mithril platelegs	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1085	45488	Mithril plateskirt	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1197	45492	Mithril kiteshield	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	4129	45520	Adamant armoured boots	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1145	45513	Adamant med helm	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1161	45512	Adamant full helm	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1111	45517	Adamant chainbody	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1123	45516	Adamant platebody	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1073	45514	Adamant platelegs	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1091	45515	Adamant plateskirt	overflow manifest hidden id: Convert-only -> wiki GE id
+2076	Horvik's Armour Shop	remap-hidden	1199	45519	Adamant kiteshield	overflow manifest hidden id: Convert-only -> wiki GE id
+2077	Hunting Supplies (Feldip Hunter area)	free-sample	10150	565	Noose wand	wiki sell 0 -> Free! section, retail container 565 (identical: [565, 566])
+2077	Hunting Supplies (Feldip Hunter area)	free-sample	10006	565	Bird snare	wiki sell 0 -> Free! section, retail container 565 (identical: [565, 566])
+2077	Hunting Supplies (Feldip Hunter area)	paid-restored	10150	5	Noose wand	paid row the harvester dropped as a name duplicate of the free row (wiki sell 4, stock 5)
+2077	Hunting Supplies (Feldip Hunter area)	paid-restored	10006	20	Bird snare	paid row the harvester dropped as a name duplicate of the free row (wiki sell 6, stock 20)
+2079	Ianto's Toy Store	withheld	37144	-1	Terrorbird mount	950 cache value 0: the client (script 2720) prints 1 where the wiki sells for 2000; no retail price source for this row exists in the 950 cache
+2079	Ianto's Toy Store	withheld	50182	-1	Ring of cabbage	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 3000; no retail price source for this row exists in the 950 cache
+2079	Ianto's Toy Store	withheld	51393	-1	K'ril Psssutsaroth	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 5000; no retail price source for this row exists in the 950 cache
+2084	Jack Oval's Shop	free-sample	1734	650	Thread	wiki sell 0 -> Free! section, retail container 650
+2084	Jack Oval's Shop	free-sample	1925	650	Bucket	wiki sell 0 -> Free! section, retail container 650
+2084	Jack Oval's Shop	free-sample	1931	650	Empty pot	wiki sell 0 -> Free! section, retail container 650
+2084	Jack Oval's Shop	free-sample	313	650	Fishing bait	wiki sell 0 -> Free! section, retail container 650
+2084	Jack Oval's Shop	paid-restored	1734	5	Thread	paid row the harvester dropped as a name duplicate of the free row (wiki sell 4, stock 5)
+2084	Jack Oval's Shop	paid-restored	1925	10	Bucket	paid row the harvester dropped as a name duplicate of the free row (wiki sell 2, stock 10)
+2084	Jack Oval's Shop	paid-restored	1931	10	Empty pot	paid row the harvester dropped as a name duplicate of the free row (wiki sell 1, stock 10)
+2084	Jack Oval's Shop	paid-restored	313	30	Fishing bait	paid row the harvester dropped as a name duplicate of the free row (wiki sell 3, stock 30)
+2085	Jatix's Herblore Shop	free-sample	227	636	Vial of water	wiki sell 0 -> Free! section, retail container 636
+2085	Jatix's Herblore Shop	free-sample	221	636	Eye of newt	wiki sell 0 -> Free! section, retail container 636
+2085	Jatix's Herblore Shop	free-sample	199	636	Grimy guam	wiki sell 0 -> Free! section, retail container 636
+2085	Jatix's Herblore Shop	paid-restored	227	20	Vial of water	paid row the harvester dropped as a name duplicate of the free row (wiki sell 10, stock 20)
+2085	Jatix's Herblore Shop	paid-restored	221	10	Eye of newt	paid row the harvester dropped as a name duplicate of the free row (wiki sell 3, stock 10)
+2086	Jiminua's Jungle Store	fork-handle-removed	24170	-1	Fork handle	wiki Fork handle: given by Buy 4 on the white candle, not stock
+2095	Lletya General Store	free-sample	1939	745	Swamp tar	wiki sell 0 -> Free! section, retail container 745
+2097	Louie's Armoured Legs Bazaar	remap	1069	45460	Steel platelegs	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2097	Louie's Armoured Legs Bazaar	remap	1071	45487	Mithril platelegs	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2097	Louie's Armoured Legs Bazaar	remap	1073	45514	Adamant platelegs	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2099	Lowe's Archery Emporium	free-sample	882	556	Bronze arrow	wiki sell 0 -> Free! section, retail container 556
+2099	Lowe's Archery Emporium	free-sample	841	556	Shortbow	wiki sell 0 -> Free! section, retail container 556
+2099	Lowe's Archery Emporium	free-sample	839	556	Longbow	wiki sell 0 -> Free! section, retail container 556
+2099	Lowe's Archery Emporium	free-sample	825	556	Bronze javelin	wiki sell 0 -> Free! section, retail container 556
+2099	Lowe's Archery Emporium	free-sample	877	556	Bronze bolts	wiki sell 0 -> Free! section, retail container 556
+2099	Lowe's Archery Emporium	unhidden	25865	5	Carapace gloves	grid slot freed; hidden row returns in wiki order
+2099	Lowe's Archery Emporium	unhidden	25863	5	Carapace boots	grid slot freed; hidden row returns in wiki order
+2099	Lowe's Archery Emporium	unhidden	25857	5	Carapace helm	grid slot freed; hidden row returns in wiki order
+2099	Lowe's Archery Emporium	unhidden	25859	5	Carapace torso	grid slot freed; hidden row returns in wiki order
+2099	Lowe's Archery Emporium	unhidden	25861	5	Carapace legs	grid slot freed; hidden row returns in wiki order
+2100	Lumbridge General Store	free-sample	590	553	Tinderbox	wiki sell 0 -> Free! section, retail container 553
+2100	Lumbridge General Store	free-sample	2347	553	Hammer	wiki sell 0 -> Free! section, retail container 553
+2100	Lumbridge General Store	free-sample	1205	553	Bronze dagger	wiki sell 0 -> Free! section, retail container 553
+2100	Lumbridge General Store	free-sample	25692	553	Bronze off hand dagger	wiki sell 0 -> Free! section, retail container 553
+2100	Lumbridge General Store	paid-restored	590	10	Tinderbox	paid row the harvester dropped as a name duplicate of the free row (wiki sell 1, stock 10)
+2100	Lumbridge General Store	paid-restored	2347	10	Hammer	paid row the harvester dropped as a name duplicate of the free row (wiki sell 13, stock 10)
+2101	Magestix's Summoning Shop	free-sample	12183	629	Spirit shards	wiki sell 0 -> Free! section, retail container 629
+2101	Magestix's Summoning Shop	free-sample	12155	629	Pouch	wiki sell 0 -> Free! section, retail container 629
+2101	Magestix's Summoning Shop	free-sample	12158	629	Gold charm	wiki sell 0 -> Free! section, retail container 629
+2101	Magestix's Summoning Shop	free-sample	2859	629	Wolf bones	wiki sell 0 -> Free! section, retail container 629
+2101	Magestix's Summoning Shop	paid-restored	12183	65000	Spirit shards	paid row the harvester dropped as a name duplicate of the free row (wiki sell 25, stock 65000)
+2101	Magestix's Summoning Shop	paid-restored	12155	5000	Pouch	paid row the harvester dropped as a name duplicate of the free row (wiki sell 1, stock 5000)
+2101	Magestix's Summoning Shop	paid-restored	12158	0	Gold charm	paid row the harvester dropped as a name duplicate of the free row (wiki sell 1, stock 0)
+2101	Magestix's Summoning Shop	paid-restored	2859	0	Wolf bones	paid row the harvester dropped as a name duplicate of the free row (wiki sell 1, stock 0)
+2105	Matty Ock's Mattock Shop	withheld	49534	-1	Bronze mattock	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 1500; no retail price source for this row exists in the 950 cache
+2107	Mess Sergeant Ramsey's Cooking Supplies Shop	free-sample	2313	646	Pie dish	wiki sell 0 -> Free! section, retail container 646
+2107	Mess Sergeant Ramsey's Cooking Supplies Shop	free-sample	1931	646	Empty pot	wiki sell 0 -> Free! section, retail container 646
+2107	Mess Sergeant Ramsey's Cooking Supplies Shop	paid-restored	2313	10	Pie dish	paid row the harvester dropped as a name duplicate of the free row (wiki sell 3, stock 10)
+2107	Mess Sergeant Ramsey's Cooking Supplies Shop	paid-restored	1931	30	Empty pot	paid row the harvester dropped as a name duplicate of the free row (wiki sell 1, stock 30)
+2115	Nicholas Angle's Shop	free-sample	1734	650	Thread	wiki sell 0 -> Free! section, retail container 650
+2115	Nicholas Angle's Shop	free-sample	1925	650	Bucket	wiki sell 0 -> Free! section, retail container 650
+2115	Nicholas Angle's Shop	free-sample	1931	650	Empty pot	wiki sell 0 -> Free! section, retail container 650
+2115	Nicholas Angle's Shop	free-sample	313	650	Fishing bait	wiki sell 0 -> Free! section, retail container 650
+2115	Nicholas Angle's Shop	paid-restored	1734	5	Thread	paid row the harvester dropped as a name duplicate of the free row (wiki sell 4, stock 5)
+2115	Nicholas Angle's Shop	paid-restored	1925	10	Bucket	paid row the harvester dropped as a name duplicate of the free row (wiki sell 2, stock 10)
+2115	Nicholas Angle's Shop	paid-restored	1931	10	Empty pot	paid row the harvester dropped as a name duplicate of the free row (wiki sell 1, stock 10)
+2115	Nicholas Angle's Shop	paid-restored	313	30	Fishing bait	paid row the harvester dropped as a name duplicate of the free row (wiki sell 3, stock 30)
+2116	Nurmof's Pickaxe Shop	remap	1269	45467	Steel pickaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2116	Nurmof's Pickaxe Shop	remap	1273	45494	Mithril pickaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2116	Nurmof's Pickaxe Shop	remap	1271	45521	Adamant pickaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2116	Nurmof's Pickaxe Shop	remap	1275	45548	Rune pickaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2117	Obli's General Store	fork-handle-removed	24170	-1	Fork handle	wiki Fork handle: given by Buy 4 on the white candle, not stock
+2119	Oziach's Armour	remap	1127	45543	Rune platebody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2121	Peksa's Helmet Shop	remap	1141	45459	Steel med helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2121	Peksa's Helmet Shop	remap	1143	45486	Mithril med helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2121	Peksa's Helmet Shop	remap	1145	45513	Adamant med helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2121	Peksa's Helmet Shop	remap	1157	45458	Steel full helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2121	Peksa's Helmet Shop	remap	1159	45485	Mithril full helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2121	Peksa's Helmet Shop	remap	1161	45512	Adamant full helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2122	Pet Shop (Taverley)	withheld	48918	-1	Flies	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 10; no retail price source for this row exists in the 950 cache
+2123	Pet Shop (Yanille)	withheld	48918	-1	Flies	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 10; no retail price source for this row exists in the 950 cache
+2128	Ranael's Super Skirt Store	remap	1083	45461	Steel plateskirt	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2128	Ranael's Super Skirt Store	remap	1085	45488	Mithril plateskirt	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2128	Ranael's Super Skirt Store	remap	1091	45515	Adamant plateskirt	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2129	Rellekka Long Hall Bar	withheld	3711	-1	Keg of beer	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 325; no retail price source for this row exists in the 950 cache
+2140	Scavvo's Rune Store	remap	4131	45547	Rune armoured boots	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1147	45540	Rune med helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1163	45539	Rune full helm	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1113	45544	Rune chainbody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1093	45542	Rune plateskirt	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1079	45541	Rune platelegs	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1201	45546	Rune kiteshield	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1432	45524	Rune mace	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	25686	45525	Rune off hand mace	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1347	45532	Rune warhammer	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	25791	45533	Rune off hand warhammer	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1213	45522	Rune dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	25704	45523	Rune off hand dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1289	45526	Rune sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	25722	45527	Rune off hand sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1303	45530	Rune longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	25737	45531	Rune off hand longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1333	45528	Rune scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	25755	45529	Rune off hand scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	3101	45536	Rune claws	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	25945	45537	Rune off hand claws	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1319	45538	Rune 2h sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1275	45548	Rune pickaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	1373	45534	Rune battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2140	Scavvo's Rune Store	remap	25773	45535	Rune off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2141	Seddu's Adventurers' Store	remap	1093	45542	Rune plateskirt	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2141	Seddu's Adventurers' Store	remap	1079	45541	Rune platelegs	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2141	Seddu's Adventurers' Store	remap	1113	45544	Rune chainbody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2141	Seddu's Adventurers' Store	remap	1193	45465	Steel kiteshield	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2142	Sigmund the Merchant (shop)	fork-handle-removed	24170	-1	Fork handle	wiki Fork handle: given by Buy 4 on the white candle, not stock
+2143	Skulgrimen's Battle Gear	remap	1339	45451	Steel warhammer	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2143	Skulgrimen's Battle Gear	remap	25783	45452	Steel off hand warhammer	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2143	Skulgrimen's Battle Gear	remap	1343	45478	Mithril warhammer	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2143	Skulgrimen's Battle Gear	remap	25787	45479	Mithril off hand warhammer	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2143	Skulgrimen's Battle Gear	remap	1345	44926	Adamant warhammer	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2143	Skulgrimen's Battle Gear	remap	25789	44936	Adamant off hand warhammer	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2143	Skulgrimen's Battle Gear	remap	1347	45532	Rune warhammer	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2143	Skulgrimen's Battle Gear	remap	25791	45533	Rune off hand warhammer	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2144	Slayer Equipment	free-sample	48425	873	Slayer collection log	wiki sell 0 -> Free! section, retail container 873
+2144	Slayer Equipment	withheld	6660	-1	Fishing explosive	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 60; no retail price source for this row exists in the 950 cache
+2144	Slayer Equipment	withheld	6708	-1	Slayer gloves	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 200; no retail price source for this row exists in the 950 cache
+2145	Slayer Equipment (Burthorpe)	free-sample	23035	634	Spiked gauntlets	wiki sell 0 -> Free! section, retail container 634
+2145	Slayer Equipment (Burthorpe)	free-sample	48425	634	Slayer collection log	wiki sell 0 -> Free! section, retail container 634
+2145	Slayer Equipment (Burthorpe)	paid-restored	23035	10	Spiked gauntlets	paid row the harvester dropped as a name duplicate of the free row (wiki sell 6, stock 10)
+2145	Slayer Equipment (Burthorpe)	withheld	6660	-1	Fishing explosive	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 60; no retail price source for this row exists in the 950 cache
+2145	Slayer Equipment (Burthorpe)	withheld	6708	-1	Slayer gloves	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 200; no retail price source for this row exists in the 950 cache
+2151	Survival Shop	fork-handle-removed	24170	-1	Fork handle	wiki Fork handle: given by Buy 4 on the white candle, not stock
+2153	Thalmund's Wares	withheld	55610	-1	Ensouled bar	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 10000; no retail price source for this row exists in the 950 cache
+2153	Thalmund's Wares	withheld	55616	-1	Ensouled cloth	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 5000; no retail price source for this row exists in the 950 cache
+2153	Thalmund's Wares	withheld	55621	-1	Ensouled thread	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 1000; no retail price source for this row exists in the 950 cache
+2153	Thalmund's Wares	withheld	55612	-1	Greater ensouled bar	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 10000; no retail price source for this row exists in the 950 cache
+2153	Thalmund's Wares	withheld	55618	-1	Greater ensouled cloth	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 1000000; no retail price source for this row exists in the 950 cache
+2153	Thalmund's Wares	withheld	55622	-1	Greater ensouled thread	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 300000; no retail price source for this row exists in the 950 cache
+2153	Thalmund's Wares	withheld	55237	-1	Greater ghostly ink	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 200; no retail price source for this row exists in the 950 cache
+2153	Thalmund's Wares	withheld	55238	-1	Greater ritual candle	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 20; no retail price source for this row exists in the 950 cache
+2157	The Lighthouse Store	fork-handle-removed	24170	-1	Fork handle	wiki Fork handle: given by Buy 4 on the white candle, not stock
+2176	Varrock Sword Shop	remap	1207	45441	Steel dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	25696	45442	Steel off hand dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	1209	45468	Mithril dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	25700	45469	Mithril off hand dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	1211	45495	Adamant dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	25702	45496	Adamant off hand dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	1281	45445	Steel sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	25714	45446	Steel off hand sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	1285	45472	Mithril sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	25718	45473	Mithril off hand sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	1287	45499	Adamant sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	25720	45500	Adamant off hand sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	1295	45449	Steel longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	25729	45450	Steel off hand longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	1299	45476	Mithril longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	25733	45477	Mithril off hand longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	1301	45503	Adamant longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	remap	25735	45504	Adamant off hand longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2176	Varrock Sword Shop	free-sample	1205	555	Bronze dagger	wiki sell 0 -> Free! section, retail container 555
+2176	Varrock Sword Shop	free-sample	25692	555	Bronze off hand dagger	wiki sell 0 -> Free! section, retail container 555
+2176	Varrock Sword Shop	free-sample	1277	555	Bronze sword	wiki sell 0 -> Free! section, retail container 555
+2176	Varrock Sword Shop	free-sample	25710	555	Bronze off hand sword	wiki sell 0 -> Free! section, retail container 555
+2176	Varrock Sword Shop	free-sample	1291	555	Bronze longsword	wiki sell 0 -> Free! section, retail container 555
+2176	Varrock Sword Shop	free-sample	25725	555	Bronze off hand longsword	wiki sell 0 -> Free! section, retail container 555
+2177	Warriors' Guild Armoury	remap	1207	45441	Steel dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	25696	45442	Steel off hand dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	1209	45468	Mithril dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	25700	45469	Mithril off hand dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	1211	45495	Adamant dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	25702	45496	Adamant off hand dagger	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	1281	45445	Steel sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	25714	45446	Steel off hand sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	1285	45472	Mithril sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	25718	45473	Mithril off hand sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	1287	45499	Adamant sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	25720	45500	Adamant off hand sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	1365	45453	Steel battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	25765	45454	Steel off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	1369	45480	Mithril battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	25769	45481	Mithril off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	1371	45507	Adamant battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap	25771	45508	Adamant off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2177	Warriors' Guild Armoury	remap-hidden	1295	45449	Steel longsword	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25729	45450	Steel off hand longsword	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1299	45476	Mithril longsword	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25733	45477	Mithril off hand longsword	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1301	45503	Adamant longsword	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25735	45504	Adamant off hand longsword	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1325	45447	Steel scimitar	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25747	45448	Steel off hand scimitar	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1329	45474	Mithril scimitar	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25751	45475	Mithril off hand scimitar	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1331	45501	Adamant scimitar	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25753	45502	Adamant off hand scimitar	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	3097	45455	Steel claws	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25937	45456	Steel off hand claws	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	3099	45482	Mithril claws	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25941	45483	Mithril off hand claws	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	3100	45509	Adamant claws	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25943	45510	Adamant off hand claws	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1311	45457	Steel 2h sword	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1315	45484	Mithril 2h sword	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1317	45511	Adamant 2h sword	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1424	45443	Steel mace	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25678	45444	Steel off hand mace	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1428	45470	Mithril mace	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25682	45471	Mithril off hand mace	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1430	45497	Adamant mace	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25684	45498	Adamant off hand mace	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1339	45451	Steel warhammer	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25783	45452	Steel off hand warhammer	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1343	45478	Mithril warhammer	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25787	45479	Mithril off hand warhammer	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1345	44926	Adamant warhammer	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	25789	44936	Adamant off hand warhammer	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1141	45459	Steel med helm	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1143	45486	Mithril med helm	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1145	45513	Adamant med helm	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1105	45463	Steel chainbody	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1109	45490	Mithril chainbody	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1111	45517	Adamant chainbody	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1069	45460	Steel platelegs	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1071	45487	Mithril platelegs	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1073	45514	Adamant platelegs	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1083	45461	Steel plateskirt	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1085	45488	Mithril plateskirt	overflow manifest hidden id: Convert-only -> wiki GE id
+2177	Warriors' Guild Armoury	remap-hidden	1091	45515	Adamant plateskirt	overflow manifest hidden id: Convert-only -> wiki GE id
+2180	Wayne's Chains - Chainmail Specialist	remap	1105	45463	Steel chainbody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2180	Wayne's Chains - Chainmail Specialist	remap	1109	45490	Mithril chainbody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2180	Wayne's Chains - Chainmail Specialist	remap	1111	45517	Adamant chainbody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	1281	45445	Steel sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	25714	45446	Steel off hand sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	1285	45472	Mithril sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	25718	45473	Mithril off hand sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	1287	45499	Adamant sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	25720	45500	Adamant off hand sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	1295	45449	Steel longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	25729	45450	Steel off hand longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	1299	45476	Mithril longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	25733	45477	Mithril off hand longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	1301	45503	Adamant longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	25735	45504	Adamant off hand longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	1365	45453	Steel battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	25765	45454	Steel off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	1369	45480	Mithril battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	25769	45481	Mithril off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	1371	45507	Adamant battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2181	Weapon Shop (Anachronia)	remap	25771	45508	Adamant off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2182	Weapons Galore	remap	1299	45476	Mithril longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2182	Weapons Galore	remap	25733	45477	Mithril off hand longsword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2182	Weapons Galore	remap	1343	45478	Mithril warhammer	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2182	Weapons Galore	remap	25787	45479	Mithril off hand warhammer	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2182	Weapons Galore	remap	1369	45480	Mithril battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2182	Weapons Galore	remap	25769	45481	Mithril off hand battleaxe	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2182	Weapons Galore	remap	3099	45482	Mithril claws	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2182	Weapons Galore	remap	25941	45483	Mithril off hand claws	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2182	Weapons Galore	remap	1315	45484	Mithril 2h sword	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2183	Wendle's Wicks	fork-handle-removed	24170	-1	Fork handle	wiki Fork handle: given by Buy 4 on the white candle, not stock
+2188	Ye Olde Tea Shoppe	withheld	712	-1	Cup of tea	950 cache value 1: the client (script 2720) prints 1 where the wiki sells for 10; no retail price source for this row exists in the 950 cache
+2192	Zeke's Superior Scimitars	remap	1325	45447	Steel scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2192	Zeke's Superior Scimitars	remap	25747	45448	Steel off hand scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2192	Zeke's Superior Scimitars	remap	1329	45474	Mithril scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2192	Zeke's Superior Scimitars	remap	25751	45475	Mithril off hand scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2192	Zeke's Superior Scimitars	remap	1331	45501	Adamant scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2192	Zeke's Superior Scimitars	remap	25753	45502	Adamant off hand scimitar	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2193	Zenesha's Platebody Shop	remap	1119	45462	Steel platebody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2193	Zenesha's Platebody Shop	remap	1121	45489	Mithril platebody	Convert-only 950 id -> wiki GE id (Module:GEIDs)
+2193	Zenesha's Platebody Shop	remap	1123	45516	Adamant platebody	Convert-only 950 id -> wiki GE id (Module:GEIDs)

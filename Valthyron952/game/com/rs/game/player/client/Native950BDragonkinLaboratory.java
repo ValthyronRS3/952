@@ -1,0 +1,28 @@
+package com.rs.game.player.client;
+import com.rs.game.*;import com.rs.game.player.Player;import com.rs.game.player.dialogue.Dialogue;import java.util.*;
+final class Native950BDragonkinLaboratory implements Native950BossModule {
+ static final String KEY="dragonkin-laboratory";
+ static final WorldTile ENTRANCE=new WorldTile(3367,3890,0),EXIT=new WorldTile(3366,3889,0),ARRIVAL=new WorldTile(5024,9261,0);
+ static final Native950BossAreas.Area AREA=Native950BossAreas.rect(4864,8960,5183,9279,0);
+ static final Native950Instances.Template TEMPLATE=template();
+ static Native950Instances.Template template(){Native950Instances.Copy[] c=new Native950Instances.Copy[4];for(int p=0;p<4;p++)c[p]=Native950Instances.Copy.dungeon(608,1120,40,40,p,0,0,p,0);return Native950Instances.Template.timed(KEY,new WorldTile(160,301,0),c);}
+ final Map<Native950BossInstances.Session,Native950LaboratoryRun> runs=new IdentityHashMap<>();
+ final Map<String,Native950EliteDungeonProgress> pending=new HashMap<>();
+ final Native950BossInstanceSpec spec=Native950BossInstanceSpec.builder(KEY).persistentGroup().template(TEMPLATE).arrival(ARRIVAL).exit(EXIT).grave(EXIT).maxPlayers(3).timerMaxPlayers(3).onBuilt(this::built).onEntered(this::entered).build();
+ public String key(){return KEY;}public int[] objectIds(){return new int[]{111737,111765,110953,110955,111940,111769,111770,111771};}
+ Native950LaboratoryRun of(Player p){Native950BossInstances.Session s=Native950BossInstances.of(p);return s==null?null:runs.get(s);}
+ void built(Native950BossInstances.Session s){Player owner=null;for(Player p:s.members())if(p.getUsername().equalsIgnoreCase(s.owner()))owner=p;if(owner==null)throw new IllegalStateException("Missing laboratory creator");Native950EliteDungeonProgress state=pending.remove(s.owner());if(state==null)state=Native950EliteDungeonProgress.decode(Native950BossState.get(owner,KEY,0));if(state==null)throw new IllegalStateException("Missing laboratory progress");runs.put(s,new Native950LaboratoryRun(this,s,owner,state));}
+ void entered(Player p){Native950LaboratoryRun r=of(p);if(r!=null){r.progress.group|=r.session.members().size()>1;r.save();}}
+ void create(Player p,boolean story,boolean resume){if(Native950Instances.of(p)!=null){p.sendMessage("Leave your current instance first.");return;}Native950EliteDungeonProgress state=resume?Native950EliteDungeonProgress.decode(Native950BossState.get(p,KEY,0)):new Native950EliteDungeonProgress(story,Native950BossRandom.live().between(0,Integer.MAX_VALUE));if(state==null){p.sendMessage("You have no Laboratory run to continue.");return;}if(!Native950BossState.set(p,KEY,0,state.encode()))return;String owner=p.getUsername().toLowerCase(Locale.ROOT);pending.put(owner,state);try{Native950BossInstances.create(p,spec,new Native950BossInstances.Settings());}finally{pending.remove(owner);}}
+ void prompt(Player p){p.getDialogueManager().startDialogue(new Dialogue(){public void start(){sendOptionsDialogue("WOULD YOU LIKE TO ENTER THE DRAGONKIN LABORATORY?","Continue my run.","Normal mode","Story mode","Join another player's run.","Not now");}public void run(int face,int component){if(face!=1188)return;end();if(component==OPTION_1){if(!Native950BossInstances.rejoin(p,KEY))create(p,false,true);}else if(component==OPTION_2||component==OPTION_3)create(p,component==OPTION_3,false);else if(component==OPTION_4)Native950BossInstanceUi.joinPrompt(p,KEY);}public void finish(){}});}
+ public boolean text(Player p,com.rs.network.protocol.modern950.Native950Actions.StringDialogueAction a){return Native950BossInstanceUi.text(p,a);}
+ public boolean acceptsObject(Player p,WorldObject o,int option){if(p==null||o==null||option<1||option>5)return false;if(o.getId()==111737&&same(o,ENTRANCE))return option==1;if(o.getId()==111765&&same(o,new WorldTile(3365,3889,0)))return option<=3||Native950BSysEliteDungeons.upgraded(p);Native950LaboratoryRun r=of(p);return r!=null&&r.accepts(p,o,option);}
+ public boolean matches(WorldObject o,int id,Player p){return o!=null&&o.getId()==111765&&(id==110953||id==110955)&&acceptsObject(p,o,1);}
+ public void useObject(Player p,WorldObject o,int option){if(!acceptsObject(p,o,option))return;if(o.getId()==111737){prompt(p);return;}Native950LaboratoryRun r=of(p);if(r!=null){r.use(p,o,option);return;}if(option==1)Native950BSysEliteDungeons.search(p);else if(option==2)Native950BSysEliteDungeons.toggle(p);else if(option>=4)Native950BSysEliteDungeons.bank(p,option==5);else prompt(p);}
+ public void playerTick(Player p){Native950LaboratoryRun r=of(p);if(r!=null)r.playerTick(p);}
+ public void onLogout(Player p){Native950LaboratoryRun r=of(p);if(r!=null)r.save();}public void onPlayerDeath(Player p){onLogout(p);}public void worldCleared(){for(Native950LaboratoryRun r:runs.values())r.save();runs.clear();pending.clear();}public void worldTick(){runs.keySet().removeIf(s->s.instance().released());}
+ public WorldTile portalDestination(){return new WorldTile(EXIT);}public WorldTile devTile(){return portalDestination();}public WorldTile graveTile(Player p){return of(p)==null?null:new WorldTile(EXIT);}
+ public void verifyCacheBindings(){Native950BossProfiles.verify(KEY);Native950BossPresentation.verify(KEY);Native950LaboratoryLoot.verify();}
+ static int adrenalineGain(Player p,int amount){Native950BossModule module=Native950BossRegistry.module(KEY);if(!(module instanceof Native950BDragonkinLaboratory))return amount;Native950LaboratoryRun run=((Native950BDragonkinLaboratory)module).of(p);if(run==null)return amount;int reduced=run.rooms.adrenalineGain(p,amount);if(run.dragon!=null)reduced=Math.min(reduced,run.dragon.adrenalineGain(p,amount));return reduced;}
+ static boolean same(WorldTile a,WorldTile b){return a!=null&&b!=null&&a.matches(b);}
+}

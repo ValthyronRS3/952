@@ -1,0 +1,13 @@
+0 035e iload        1
+1 035e iload        2
+2 0109              0
+3 0511 push         (0, 1)
+4 0647 branch_eq    1
+5 0713 branch       2
+6 035e iload        3
+7 008f              0
+8 0511 push         (0, 1)
+9 035e iload        0
+10 00e4              0
+11 0495 return       0
+FOOTER 0000000c000400000000000400000000000001

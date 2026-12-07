@@ -1,0 +1,102 @@
+enumKey	structId	nameParam3493	attachParam3505	wrapperParam3503	notes
+0	21293	Skills	1477:300	1477:298	declared in ui-bindings-950.json as slot "skills"
+2	21285	Backpack	1477:103	1477:101	declared as slot "backpack"
+3	29115	Worn Equipment	1477:114	1477:112	declared as slot "worn_equipment"
+4	21291	Prayers	1477:136	1477:134	the docked prayer panel
+5	21289	Magic	1477:169	1477:167	the docked spellbook
+6	21287	Melee Abilities	1477:147	1477:145	MINI WINDOW. Nothing mounts it: Native950Abilities mounts only key 39
+7	21288	Ranged Abilities	1477:158	1477:156	MINI WINDOW. Nothing mounts it
+8	37428	Defensive	1477:257	1477:255	MINI WINDOW. Nothing mounts it
+9	21284	Emotes	1477:409	1477:407	Native950Emotes owns this panel
+10	21294	Music Player	1477:311	1477:309
+11	21295	Notes	1477:545	1477:543
+12	21316	Familiar	1477:125	1477:123
+14	21296	Friends List	1477:501	1477:499
+15	21298	Friends Chat List	1477:556	1477:554
+16	21297	Clan Chat List	1477:512	1477:510
+17	21299	Minigames	1477:290	1477:288
+18	21279	All Chat	1477:420	1477:418	declared as slot "all_chat"
+19	21280	Private Chat	1477:431	1477:429
+20	21281	Friends Chat	1477:441	1477:439
+21	21282	Clan Chat	1477:451	1477:449
+22	21283	Guest Clan Chat	1477:461	1477:459
+23	3280	Requests	1477:471	1477:469
+24	24978	Twitch Chat	1477:333	1477:331
+25	28883	Group Chat	1477:481	1477:479
+26	24977	Twitch Stream	1477:322	1477:320
+27	28884	Group Chat List	1477:523	1477:521
+28	30507	Metrics	1477:343	1477:341
+29	32401	Drops	1477:354	1477:352
+30	33125	Graphs	1477:365	1477:363
+31	34085	Quests	1477:376	1477:374
+32	37398	Activity Tracker	1477:387	1477:385
+33	29363	Magic Abilities	1477:180	1477:178	MINI WINDOW. Nothing mounts it
+34	37419	Magic Spells (Combat)	1477:191	1477:189
+35	37426	Magic Spells (Teleport)	1477:202	1477:200
+36	37427	Magic Spells (Skilling)	1477:213	1477:211
+39	21290	Defence Abilities	1477:268	1477:266	MINI WINDOW. The ONLY one anything mounts: Native950Abilities.HOST = 268, BOOK = 1449
+40	37429	Constitution Abilities	1477:279	1477:277	MINI WINDOW. Nothing mounts it
+41	38581	Achievement Paths	1477:398	1477:396
+42	48237	Necromancy	1477:224	1477:222
+43	48238	Necromancy Abilities	1477:235	1477:233	MINI WINDOW. Nothing mounts it
+44	48239	Necromancy Incantations	1477:246	1477:244	MINI WINDOW. Nothing mounts it
+45	50665	Group Ironman List	1477:534	1477:532
+46	50664	Group Ironman Chat	1477:491	1477:489
+1000	21275	Game View	1477:30	1477:28	declared as slot "game_view"
+1001	21301	Management Windows	1477:715	1477:708	DECLARED THIS ROUND as slot "management_windows"; this is where interface 1448 mounts
+1002	38884	Ribbon	1477:64	1477:61
+1003	21277	Main Action Bar	1477:70	1477:67	declared as slot "action_bar"
+1004	21278	Minimap	1477:94	1477:92	declared as slot "minimap"
+1005	21302	HUD Overlays	1477:640	1477:638
+1006	21303	Dialogue Box	1477:750	1477:747
+1007	21304	Central Interface	1477:735	1477:732	declared as slot "central_interface"; where the shop mounts
+1008	21300		1477:740	1477:737	unnamed; the shop's sell-side slot
+1009	21313	Buff Bar	1477:617	1477:615
+1010	21312	Death Status	1477:621	1477:619	declared as slot "death_status"
+1012	21310	Task Complete	1477:627	1477:624
+1013	21309	Gravestone Items	1477:609	1477:607
+1014	21314	Area Status	1477:634	1477:632
+1015	21306	XP Tracker	1477:600	1477:598	CANDIDATE; Native950BindingsTest asserts it stays out of the table
+1016	21307	Subscribe	1477:822	1477:820
+1017	21308	Bank	1477:695	1477:693	declared as slot "bank"
+1018	21315	Crafting Progress	1477:630	1477:623
+1019	23002	Split Private Chat	1477:648	1477:646
+1021	28660	Boss Kill Timer	1477:656	1477:654
+1023	28885	Group Invitations	1477:720	1477:718
+1024	29160	Player Inspect	1477:700	1477:698
+1025	29982	Clock	1477:664	1477:662
+1026	30143	XP Popups	1477:668	1477:666	declared as slot "xp_popups"
+1027	30967	JMod Toolbox	1477:672	1477:670
+1028	31389	Loot	1477:705	1477:703
+1029	31392	Debug text	1477:604	1477:602
+1030	31659	Challenge Gem	1477:680	1477:678
+1031	31711	Slayer Counter	1477:676	1477:674
+1032	32303	Additional Action Bar 1	1477:75	1477:72
+1033	32304	Additional Action Bar 2	1477:80	1477:77
+1034	32305	Additional Action Bar 3	1477:85	1477:82
+1035	32306	Additional Action Bar 4	1477:90	1477:87
+1036	19590	BXP countdown	1477:644	1477:642
+1037	33448	Events	1477:592	1477:590
+1038	35747	Debuff Bar	1477:613	1477:611
+1040	38865	Central Interface (Overlay)	1477:730	1477:728
+1041	38871	Dungeoneering Map	1477:588	1477:586
+1042	38979	Combat Information	276:12	276:9	not a root component; the loader would reject it as a slot
+1043	38980	Mobile Action Bar	276:25	276:22	mobile
+1044	38981	Mobile Revo Bar	276:25	1924:182	mobile
+1045	40143	Extra Action Button	1477:584	1477:582
+1047	40393	Central Interface (Large)	1477:726	1477:724
+1048	42664	Inventory Drag Options	276:20	276:18	mobile
+1049	44218	Combat Mode Icon	1477:576	1477:574
+1050	45339	Boss Instance Timer	1477:652	1477:650
+1051	48240	Boss Health & Activity Progress Bar	1477:572	1477:570
+1052	49127	Info Box	1477:684	1477:682
+1053	49467	Channel Bar	1477:568	1477:566
+2000	21136	Edit Mode	1475:17	1475:51	not a root component
+2001	21137	Panel	-	1448:4	the first Management Windows column; 1448:3 is the visible column
+2002	21138	Panel	-	1448:6	1448:5 is the visible column
+2003	21139	Panel	-	1448:8	1448:7 is the visible column
+2004	21140	Panel	-	1448:10	1448:9 is the visible column
+2005	21141	Panel	-	1448:12	1448:11 is the visible column; round 1 missed this fifth one
+2006	21318		-	1489:4
+2007	21319		-	1490:19
+2008	28052	Combat Target	1477:596	1477:594

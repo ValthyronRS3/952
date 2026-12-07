@@ -1,0 +1,134 @@
+{{HasCalculator|Calculator:Invention/Junk Refiner}}
+{{Infobox Item
+|version2 = used
+|version1 = unused
+|name = Junk refiner
+|image2 = [[File:Junk refiner.png]]
+|image1 = [[File:Junk refiner (unused).png]]
+|release2 = [[25 January]] [[2016]]
+|release1 = [[6 February]] [[2017]]
+|update2 = New Skill - Invention
+|update1 = Invention: Hammer & Tinderbox - 15-Year Veteran Cape
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|stacksinbank2 = No
+|stacksinbank1 = Yes
+|equipable = No
+|stackable2 = No
+|stackable1 = Yes
+|disassembly = Yes
+|actions = Refine, Check, Destroy
+|value = 10000
+|exchange1 = gemw
+|destroy = You must manufacture another one at an Invention workbench. You will also lose all of the item's charges.
+|kept = reclaimable
+|examine = Converts junk into refined components.
+|weight2 = 0.1
+|weight1 = 0
+|id2 = 36388
+|id1 = 39659
+}}
+{{Synced switch
+|version1 = [[File:Junk refiner (unused) detail.png|100px|left]]
+|version2 = [[File:Junk refiner detail.png|100px|left]]
+}}
+The '''junk refiner''' is a device that converts [[junk]] into [[refined components]] at a rate of 100:1.
+
+It will explode after refining an amount of junk dependent on the user's Invention level (see below). Higher Invention levels allow the device to create more refined components before it explodes, up to a maximum of 20 at level 120 and beyond. Using [[temporary skill boost]]s will '''not''' allow players to create more than 20 components per refiner, but it can increase components per device. It takes 3 seconds (5 game ticks) for each set of junk to be converted. Each set of junk converted gives 10 Invention experience. The amount of junk converted by a refiner can be checked by using the right click option "Check".
+
+Discovering this device requires level 22 [[Invention]]. It can be used before level 22 but each junk refiner will only produce 9 refined components. Success in creating the blueprints earns 1,541 Invention experience.
+
+{| class="wikitable" style="text-align:right;"
+|+Components per level
+!Invention level
+!Components
+|-
+|1–21
+|9
+|-
+|22–29||10
+|-
+|30–39||11
+|-
+|40–49||12
+|-
+|50–59||13
+|-
+|60–69||14
+|-
+|70–79||15
+|-
+|80–89||16
+|-
+|90–99||17
+|-
+|100–109||18
+|-
+|110–119||19
+|-
+|120+
+|20
+|}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 5
+|facility = Inventor's workbench
+|skill1 = Invention
+|skill1lvl = 22
+|skill1boostable = 
+|skill1exp = 500
+|skill2 = Smithing
+|skill2lvl = 0
+|skill2boostable = 
+|skill2exp = 100
+|discovery = Junk refiner
+|mat1 = Rune bar
+|mat2 = Crafted parts
+|mat2qty = 50
+|mat2cost = mat
+|mat3 = Junk
+|mat3qty = 200
+|mat3cost = mat
+|output1 = Junk refiner
+}}
+
+==Products==
+{{Uses material list|Junk refiner}}
+
+==Disassembly==
+{{Disassembly
+|level=1
+|category=default
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Patch Notes (7 October 2019)|date=7 October 2019}}
+** Opening the junk refiner will no longer show the 'refine' button as being greyed out if it can be used.
+
+* {{UL|type=patch|update=Patch Notes (28 January 2019)|date=28 January 2019}}
+** Make-x when creating Junk Refiners has been fixed
+
+* {{UL|type=hidden|update=Invention Batch 2 Launch|date=18 September 2017}}
+** Junk refiners are now tradeable.
+
+* {{UL|type=ninja|update=Patch Notes (14 August 2017)|date=14 August 2017}}.
+** A junk refiner can now be used all in one, and will adjust to display how many components a player can receive based on charges and junk available.
+
+* {{UL|type=patch|update=Patch Notes (27 March 2017)|date=27 March 2017}}
+** Stackable junk refiners can now be used to complete invention tech tree tasks.
+
+* {{UL|type=ninja|update=Patch Notes (6 February 2017)|date=6 February 2017}}
+** Uncharged junk refiners now stack.
+
+* {{UL|type=update|update=New Skill - Invention|date=25 January 2016}}
+** Added to game.
+}}
+
+==Trivia==
+*Previously, it required 150 [[inspiration]] to discover.
+{{Devices}}

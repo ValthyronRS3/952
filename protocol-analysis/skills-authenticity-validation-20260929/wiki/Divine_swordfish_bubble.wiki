@@ -1,0 +1,69 @@
+{{Infobox Item
+|name = Divine swordfish bubble
+|image = [[File:Divine swordfish bubble.png]]
+|release = [[24 March]] [[2014]]
+|update = Fate of the Gods
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 4837
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to fish swordfish. Others may use your fishing bubble, and have a chance to give you additional fish in noted form when they do. Fishing requires a minimum Fishing level of 50.
+|weight = 0.5
+|leagueRegion = Asgarnia,Wilderness
+|id = 31085
+|calcvalue = {GETotalqty¦name1=Gleaming energy¦qty1=70¦name2=Raw swordfish¦qty2=20}
+}}
+[[File:Divine swordfish bubble detail.png|left|100px]]
+A '''divine swordfish bubble''' is a [[divine location]] that can be found as a possible reward from opening [[teak casket]]s. It can be placed on the ground and fished by anyone with a [[Fishing]] level of 50 or higher for raw swordfish, giving 100 Fishing experience each time. If anyone other than the owner fishes from it, the owner can randomly be awarded noted raw swordfish. Swordfish gleaned from the divine bubble will count as two resources towards the daily divine location limit.
+
+Swordfish that are fished from the bubble do not count toward daily challenges.
+
+Fishing from divine swordfish bubbles yields up to {{NoCoins|{{GEPrice|Raw swordfish|125}}|c}} per day with a total level of at least 2500, without using [[vis wax]].
+
+==Fishing info==
+{{Fishing info
+|name = Divine swordfish bubble
+|level = 50
+|xp = 100
+|tool = No
+|bait = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineFish|name=Raw swordfish|level=50|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Raw swordfish|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 53
+|category = divination
+|calcvalue = {#expr:{{GEP|Gleaming energy|70}} + {{GEP|Raw swordfish|20}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=update|update=Fate of the Gods|date=24 March 2014}}
+** Added to game.
+}}
+
+== Trivia ==
+
+* Before the [[DailyScape Overhaul|Dailyscape Overhaul]] of [[16 March]] [[2026]] that removed the ability to create divine locations, divine swordfish bubbles could be created at level 53 [[Divination]], using 70 [[gleaming energy]] and 20 [[raw swordfish]], giving 13 Divination experience. They are now exclusively obtained from [[Teak casket|teak caskets]]. Despite this, the destroy text still states that divine locations can only be created once a day.
+{{Divine locations}}

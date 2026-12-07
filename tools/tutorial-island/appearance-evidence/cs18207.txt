@@ -1,0 +1,44 @@
+0000 0511 push         (2, '')
+0001 0717 sstore       0
+0002 035e iload        0
+0003 051a switch       0
+0004 0713 branch       24
+0005 01ca getvar       35075072
+0006 0717 sstore       0
+0007 0713 branch       28
+0008 01ca getvar       35075328
+0009 0717 sstore       0
+0010 0713 branch       25
+0011 01ca getvar       35075584
+0012 0717 sstore       0
+0013 0713 branch       22
+0014 01ca getvar       35075840
+0015 0717 sstore       0
+0016 0713 branch       19
+0017 01ca getvar       35709184
+0018 0717 sstore       0
+0019 0713 branch       16
+0020 01ca getvar       35709440
+0021 0717 sstore       0
+0022 0713 branch       13
+0023 01ca getvar       35709696
+0024 0717 sstore       0
+0025 0713 branch       10
+0026 01ca getvar       35709952
+0027 0717 sstore       0
+0028 0713 branch       7
+0029 0511 push         (2, 'Unexpected dbrow, expected a preset - got: ')
+0030 035e iload        0
+0031 0511 push         (0, 667680)
+0032 0511 push         (0, 0)
+0033 07a3              0
+0034 0267              2
+0035 0895 gosub        12478
+0036 025a sload        0
+0037 02dc              0
+0038 0717 sstore       0
+0039 025a sload        0
+0040 0495 return       0
+0041 0511 push         (2, '')
+0042 0495 return       0
+SWITCHES [{12281: 1, 12282: 4, 12283: 7, 12284: 10, 18386: 13, 18387: 16, 18388: 19, 18389: 22}]

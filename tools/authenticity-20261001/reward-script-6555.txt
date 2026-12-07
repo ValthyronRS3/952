@@ -1,0 +1,63 @@
+SWITCHES []
+0 0511 push         (0, 0)
+1 0592 istore       1
+2 0511 push         (0, 0)
+3 0592 istore       2
+4 0511 push         (0, 0)
+5 0592 istore       3
+6 0511 push         (0, 0)
+7 0592 istore       4
+8 0511 push         (0, 0)
+9 0592 istore       5
+10 0511 push         (0, 0)
+11 0592 istore       6
+12 0511 push         (0, 0)
+13 0592 istore       7
+14 0511 push         (0, 0)
+15 0592 istore       8
+16 0511 push         (0, 0)
+17 0592 istore       9
+18 0511 push         (0, 0)
+19 0592 istore       10
+20 0511 push         (0, 0)
+21 0592 istore       11
+22 0511 push         (0, 9)
+23 035e iload        0
+24 0895 gosub        8701
+25 0592 istore       10
+26 0592 istore       11
+27 0592 istore       1
+28 0592 istore       8
+29 0592 istore       7
+30 0592 istore       6
+31 0592 istore       5
+32 0592 istore       4
+33 0592 istore       4
+34 0592 istore       3
+35 0592 istore       2
+36 0511 push         (0, 8)
+37 035e iload        0
+38 0895 gosub        8701
+39 0592 istore       10
+40 0592 istore       11
+41 0592 istore       9
+42 0592 istore       8
+43 0592 istore       7
+44 0592 istore       6
+45 0592 istore       5
+46 0592 istore       4
+47 0592 istore       4
+48 0592 istore       3
+49 0592 istore       2
+50 0511 push         (0, 8)
+51 035e iload        0
+52 035e iload        2
+53 035e iload        3
+54 035e iload        5
+55 035e iload        6
+56 035e iload        7
+57 035e iload        8
+58 035e iload        1
+59 035e iload        11
+60 0895 gosub        8709
+61 0495 return       0

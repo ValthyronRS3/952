@@ -1,0 +1,5 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.cache.loaders.ItemDefinitions;import java.nio.file.Paths;import java.security.MessageDigest;
+public final class Native950ProductionHeadwearProbe {
+ public static void main(String[] args)throws Exception{Cache.initFlatReadOnly(Paths.get(args[0]));for(int id:new int[]{25180,34920,34924,25185,32277,32281,25190,34919,34923,25195,32276,32280}){ItemDefinitions d=ItemDefinitions.getItemDefinitions(id);System.out.println(id+" "+d.name+" inv="+java.util.Arrays.toString(d.inventoryOptions)+" worn="+java.util.Arrays.toString(d.getEquipmentOptions())+" params="+d.clientScriptData+" ordinary="+Native950InventoryMenu.usesOrdinaryOperations(id));byte[] raw=Cache.STORE.getIndexes()[19].getFile(id>>>8,id&255);StringBuilder hash=new StringBuilder();for(byte b:MessageDigest.getInstance("SHA-256").digest(raw))hash.append(String.format("%02x",b&255));System.out.println("item."+id+"="+hash);}}
+}

@@ -1,0 +1,48 @@
+# world-3-3: wiki-overlay NPC population for revision 950, harvested from the
+# RuneScape Wiki 'coordinates' bucket (NPC map pins) for the part of the world the
+# city and dungeon overlay tables do not cover.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcwiki/WorldTableGenerator.java (and the harvest that feeds
+# it) and re-run; do not hand-edit.
+#
+# The area name is DERIVED from the tile, not asserted: world-<x>>9>-<y>>9>, a
+# 512x512-tile block (8x8 map squares). It exists only to split the harvest into
+# table files; no runtime behaviour depends on which file a row lives in.
+# This block spans x 1536..2047, y 1536..2047.
+#
+# TILES come from the wiki pins and are never shifted. IDENTITY comes from the wiki
+# INFOBOX (the pin id is kept only when the page's own infobox still publishes it),
+# and is then re-read from the installed 950 cache: the name below IS the decoded
+# definition's name and the .properties file pins its raw bytes.
+#
+# wanderRadius is 5 for a definition with an Attack option and 0 otherwise - the
+# same data-driven rule the city tables use. The wiki publishes pins, not radii.
+#
+# 22 rows over 9 distinct ids and 3 regions; 5 stand on a blocked tile (kept
+# unshifted, exactly as the city tables do). Bounding box x 1672..1954, y 1566..1708.
+# Wiki pages this block draws from, most pins first:
+#   [[Risen ghost]] x8; [[Armoured phantom]] x6; [[Khazard guard (Succession)]] x3; [[Long chest]] x2
+#   [[Largest crate]] x1; [[Wide crate]] x1; [[Zemouregal]] x1
+30023	1928	1577	1	5	Armoured phantom	world-3-3
+30023	1929	1570	1	5	Armoured phantom	world-3-3
+30023	1931	1572	1	5	Armoured phantom	world-3-3
+30023	1932	1578	1	5	Armoured phantom	world-3-3
+30023	1934	1571	1	5	Armoured phantom	world-3-3
+30023	1934	1582	1	5	Armoured phantom	world-3-3
+29688	1672	1639	0	0	Khazard guard	world-3-3
+29690	1674	1638	0	0	Khazard guard	world-3-3
+29689	1674	1639	0	0	Khazard guard	world-3-3
+29685	1673	1640	0	0	Largest crate	world-3-3
+29687	1672	1640	0	0	Long chest	world-3-3
+29687	1673	1638	0	0	Long chest	world-3-3
+30019	1950	1566	1	5	Risen ghost	world-3-3
+30019	1950	1581	1	5	Risen ghost	world-3-3
+30019	1950	1587	1	5	Risen ghost	world-3-3
+30019	1951	1572	1	5	Risen ghost	world-3-3
+30019	1952	1588	1	5	Risen ghost	world-3-3
+30019	1954	1567	1	5	Risen ghost	world-3-3
+30019	1954	1572	1	5	Risen ghost	world-3-3
+30019	1954	1579	1	5	Risen ghost	world-3-3
+29686	1672	1637	0	0	Wide crate	world-3-3
+30906	1949	1708	0	0	Zemouregal	world-3-3

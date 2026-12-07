@@ -1,0 +1,1509 @@
+{{Other uses|def=no|other uses|Urn (disambiguation)}}
+{{HasCalc|Calculator:Urns/Filling|filling urns}}
+{{HasCalc|Calculator:Urns/Crafting|crafting urns}}
+[[File:Decorated cooking urn (no rune) detail.png|thumb|A decorated urn for Cooking skill]]
+'''Urns''' are a type of pot made using the [[Crafting]] skill, used for gaining extra [[experience]] when training other skills. Urns are available for ten different skills: [[Cooking]], [[Divination]], [[Farming]], [[Fishing]], [[Hunter]], [[Mining]], [[Prayer]], [[Runecrafting]], [[Smithing]], and [[Woodcutting]].
+
+==Creation==
+[[File:Urn creation.gif|thumb|200px|A player adding rune to an urn (no rune)]]
+Making an urn requires two [[soft clay]], or for exquisite urns one [[soft porcelain clay]]. The clay is formed into an unfired urn at a [[potter's wheel]] or [[portable crafter]], using the drop-down menu in the top left of the crafting interface to select the type of urn to make.
+
+The urn is then fired at a [[pottery oven]] or portable crafter or by casting the Lunar spell [[Fire Urn]], resulting in a no-rune-attached (no rune) urn.
+
+Finally, the urn is activated by imbuing the (no rune) urn with a [[Runes|rune]] or an [[Elemental staves|elemental staff]] to produce a rune-imbued (empty) urn. Each type of urn uses a particular type of rune to be activated, and exquisite urns must also have a gem added between firing them and imbuing them with runes:
+
+{|class="wikitable"
+! Skill
+! Required rune
+! Required gem<br>(Exquisite urns only)
+|-
+| {{scp|Cooking}} [[Cooking]]
+| {{plink|Fire rune}}
+| {{plink|Red topaz}}
+|-
+| {{scp|Divination}} [[Divination]]
+| {{plink|Mind rune}}
+| {{plink|Dragonstone}}
+|-
+| {{scp|Farming}} [[Farming]]
+| {{plink|Nature rune}}
+| {{plink|Emerald}}
+|-
+| {{scp|Fishing}} [[Fishing]]
+| {{plink|Water rune}}
+| {{plink|Sapphire}}
+|-
+| {{scp|Hunter}} [[Hunter]]
+| {{plink|Mud rune}}
+| {{plink|Opal}}
+|-
+| {{scp|Mining}} [[Mining]]
+| {{plink|Earth rune}}
+| {{plink|Jade}}
+|-
+| {{scp|Prayer}} [[Prayer]]
+| {{plink|Air rune}}
+| {{na}}
+|-
+| {{scp|Runecrafting}} [[Runecrafting]]
+| {{plink|Pure essence}}
+| {{plink|Dragonstone}}
+|-
+| {{scp|Smithing}} [[Smithing]]
+| {{plink|Fire rune}}
+| {{plink|Ruby}}
+|-
+| {{scp|Woodcutting}} [[Woodcutting]]
+| {{plink|Earth rune}}
+| {{plink|Diamond}}
+|}
+
+The crafting process requires a specific Crafting level that depends on the type of urn. For example, to form, fire, or add a rune to a decorated cooking urn, a player must have at least 81 Crafting. Although only (no rune) and (no gem) urns are tradeable, the assist system can be used for any step in the process, which allows players with any Crafting level to use any type of urn.
+
+Forming and firing urns gives Crafting experience. When a rune is attached, the player will gain 1 experience in the skill of the urn. For example, if a player adds a fire rune to any tier smithing urn, they will gain 1 [[Smithing]] experience.
+
+The [[Artificer's measure]] provides a 5% chance to duplicate an urn while forming an urn.
+
+==Usage==
+[[File:Full urn teleport.gif|frame|A player teleporting a full urn to [[Ernie]]]]
+Urns need only be held in the backpack while training in order to fill them with experience. Empty urns are stackable but will generate a new used urn item when one begins to fill.
+
+For every 5 normal experience gained, 1 experience is added to the urn. Once the urn has been filled to capacity, it can be teleported to [[Ernie]]. Full urns can be teleported automatically by toggling the "auto-teleport current skilling urn and accumulators when full" option on under Inventory options in [[settings]] (under "Interfaces", "Inventory", and "Inventory Management"). A full urn can also be given to Ernie manually by using the item on him, or through a chat option while having a full urn in the backpack. After teleporting an urn, the player receives some experience held by the urn. Thus, having a suitable urn in backpack while training a skill results in a 20% higher experience gain. If using exquisite urns, the experience gain is increased by 25%.
+
+Using an [[urn enhancer]] further increases experience awarded by 25% at the expense of 20 [[Charge pack|charges]]. Urns differ in the skill for which they collect bonus experience, their capacity, and restrictions on the quality of resources from which they can collect scraps. The experience they give is not affected by any experience multiplier other than the urn enhancer.
+
+Only "base" experience from skill training counts towards filling an urn. For example, if one were to mine ore while wearing the [[golden mining suit]], only the base amount of experience gained would count towards filling the urn. This also means that other "bonus" experience boosts given (such as from a [[penance horn]] or [[sacred clay]] item) or a special experience gain (such as a minigame reward or [[lamp]]) does not count towards filling the urn. For example, cutting [[magic tree]] only count for its base 365 experience even if bonus experience is used.
+
+Use of [[Crystallise]] has different effects on filling urns of different types. Fishing and Woodcutting urns are filled at a normal rate when fishing or woodcutting a crystallised resource spot, while filling Mining urns include the 50-87.5% extra experience from using Crystallise and [[Light Form]], which counts towards filling the urn.
+
+The effigies obtained from the [[Effigy Incubator]] Distraction and Diversion take priority over urns; while any effigy is held in the backpack, all experience gained while skilling in one of its targeted skills will be used towards filling the effigy and will not fill an urn.
+
+===Prayer urns===
+Prayer urns are unique in that the player does not receive demonic ashes as a drop when killing a demon with a suitable urn in the backpack. Instead, the experience one would have gained from scattering the ashes plus a 20% bonus are directly added to the urn. This eliminates having to collect the ashes and scattering them manually, and allows training Prayer by killing demons from a [[safe spot]] without having to leave the safe spot to collect ashes.
+
+Killing demons is the only way to fill prayer urns. Scattering ashes manually, such as ashes that were obtained as drops or by trade, has no effect on urns and receives no bonus.
+
+===Calculation of materials required to fill the urn===
+====Material needed====
+All urns give a 20% bonus on the experience required to fill them. Therefore, players can use the following to calculate the required amount of the material gathered in order to fill the urn:
+
+<math>\mbox{Material needed} = \frac{5 \times \mbox{urn exp}}{\mbox{unit exp}}</math>
+<!--Simplified from "urn exp / (20% of unit exp)"-->
+
+For example: cutting [[yew logs]] gives 175 experience and a strong woodcutting urn gives 1662.5 experience. The formula calculates that 47.5 logs are required, so the urn will be full after 48 logs are cut. If a second woodcutting urn is present in the backpack, the remaining half a log worth of experience will be transferred to the new urn.
+
+====Percentage filled====
+The contribution of each unit material toward filling the urn can also be calculated. The following can be used to estimate the percentage contribution of filling the urn per unit material:
+
+<math>\mbox{Percentage per material} = \frac{20\times \mbox{unit exp}}{\mbox{urn exp}}</math>
+<!--Simplified from "((20% of unit exp) / urn exp) x100"-->
+
+Example continued: <math>\frac{20\times 175}{1662.5} \approx 2.1\%</math>, so each log will fill the urn by about 2.1%.
+
+====Calculation of prayer urns====
+For the prayer urns, the formula is a bit different, since the bonus experience, including the unit experience, is awarded when the urn is teleported. In this case, the "urn experience" above should just be the bonus experience, i.e. one sixth of the experience awarded when teleporting the urn.
+
+The urn calculator can also be found [[Calculator:Other/Urns|here]].
+
+===Using multiple urns===
+Only one urn of a specific skill type may be filled at a time. If a player has two or more urns of the same type in the backpack and one is filled, leftovers from the first urn will automatically be added to the second urn. Additionally, if the player has a partially filled urn in their bank and at least one stackable urn in the backpack, the partially filled urn will be automatically teleported from the bank into the backpack. Players may fill multiple urns simultaneously from various skills; for example, filling a cracked fishing urn can be done while also filling a cracked mining urn.
+
+When there are different tiers of urns for the same skill that could be filled during an activity in the backpack, the urn with the lower tier is used first before the ones with a higher tier. For example, fishing [[raw pike]] (requires level 25 Fishing) with both a [[fragile fishing urn]] (fish up to and including level 30 Fishing) and a [[plain fishing urn]] (fish up to and including level 50 Fishing) will fill up the fragile urn first. The leftover from a full urn from one tier is also added to an empty urn of a different tier.
+
+Players can only have 10 partially filled or full urns in one skill type at a time. Exquisite urns are the exception and players can fill more than 10 at one time. Once the maximum number of urns is reached in total (backpack plus bank), at least one urn must be teleported away (only full urns may be teleported) before another urn can be filled. There is no advantage from stockpiling full urns.
+
+===Assisting===
+Players can buy an urn (no rune) from the [[Grand Exchange]] and get an assist to add a rune to activate the urn. When using the [[Assist System]], any suitable urns held by the assisted are activated, but none of the urns held by the assister are activated.
+
+===Beasts of Burden===
+Only unfired urns and runed urns (empty) can be stored with [[Beasts of Burden]]. Any urns (no rune), partially-filled urns, and full urns cannot be stored with a BoB.
+
+===Urn storage===
+The [[Brooch of the Gods]] can be used to store 1,000 of each type of decorated or exquisite urn (empty).
+
+===Activities that do not fill urns===
+* [[Shifting Tombs]]
+* Using [[divine location]]s
+* Using [[protean items]]
+* Making items from player-owned ports [[trade goods]]
+* Cooking:
+** [[Brewing]]
+** Making [[great maki]] or [[great gunkan]]
+** Making [[jugs of wine]]
+** [[Sliced mushrooms|Slicing mushrooms]]
+* Farming:
+** Gaining experience with [[seedicide]] or [[bagged plant]]s
+** Gaining experience at [[Livid Farm]]
+** Checking health of a fully grown [[jade vine]]
+* Woodcutting:
+** [[Evil Tree]] Distractions and Diversions
+** Splitting [[arctic pine logs]] to be [[split log]]
+** [[Jade root (curly)|Curly]], [[Jade root (mutated)|mutated]], [[Jade root (straight)|straight jade root]]
+* Divination:
+** [[The Empty Throne Room]]
+** Transmutation
+** [[Guthixian Cache]]
+** [[Corrupt shard of Elidinis|Corrupt shards of Elidinis]]
+* Hunter:
+** [[Hunting skill training dummy]]
+
+==Types of urns==
+{{See also|Calculator:Urns/Tier-wise}}
+[[Free-to-play]] players can craft the lowest tier urns, even if they are for [[members]] skills (such as [[Divination]], [[Farming]], and [[Hunter]]), but cannot craft tiers of urns that require higher than level 50 [[Crafting]], even for free-to-play skills.
+
+===Cooking===
+{| class="wikitable align-center-3 align-center-4 align-center-5 align-center-6 align-center-7"
+! colspan="2" | Urn
+! (unfired)
+! (no gem)
+! (no rune)
+! (empty)
+! (full)
+! {{Members}}
+! {{Skill clickpic|Crafting}} level
+! Accepts
+! {{Skill clickpic|Cooking}} XP to fill
+! Teleport XP<br>(with enhancer)
+! Price<ref group="n" name="urn-price">[[Grand Exchange]] guide price of (no rune) version of urns.</ref>
+! Cost<ref group="n" name="urn-and-fire-rune">[[Grand Exchange]] guide price of (no rune) version of urns. Assuming using staff to add [[fire rune]]s.</ref>
+! Cost per XP<br>(with enhancer)
+|-
+| {{Plinkt|Cracked cooking urn|border=no}}
+| {{Plinkp|Cracked cooking urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Cracked cooking urn (no rune)}}
+| {{Plinkp|Cracked cooking urn (empty)}}
+| {{Plinkp|Cracked cooking urn (full)}}
+| {{Members|No}}
+| 1
+| Food up to and including level 10
+| 2,000
+| 400<br>(500)
+| {{Coins|{{GEP|Cracked cooking urn (no rune)}}}}
+| {{Coins|{{GEP|Cracked cooking urn (no rune)}}}}
+| {{Coins|({{GEP|Cracked cooking urn (no rune)}}) / 400}}<br>({{Coins|({{GEP|Cracked cooking urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 500}})
+|-
+| {{Plinkt|Fragile cooking urn|border=no}}
+| {{Plinkp|Fragile cooking urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Fragile cooking urn (no rune)}}
+| {{Plinkp|Fragile cooking urn (empty)}}
+| {{Plinkp|Fragile cooking urn (full)}}
+| {{Members|No}}
+| 12
+| Food up to and including level 25
+| 2,750
+| 550 (687.5)
+| {{Coins|{{GEP|Fragile cooking urn (no rune)}}}}
+| {{Coins|{{GEP|Fragile cooking urn (no rune)}}}}
+| {{Coins|({{GEP|Fragile cooking urn (no rune)}}) / 550}}<br>
+({{Coins|({{GEP|Fragile cooking urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 687.5}})
+|-
+| {{Plinkt|Plain cooking urn|border=no}}
+| {{Plinkp|Plain cooking urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Plain cooking urn (no rune)}}
+| {{Plinkp|Plain cooking urn (empty)}}
+| {{Plinkp|Plain cooking urn (full)}}
+| {{Members|No}}
+| 36
+| Food up to and including level 40
+| 4,750
+| 950<br>(1,187.5)
+| {{Coins|{{GEP|Plain cooking urn (no rune)}}}}
+| {{Coins|{{GEP|Plain cooking urn (no rune)}}}}
+| {{Coins|({{GEP|Plain cooking urn (no rune)}}) / 950}}<br>
+({{Coins|({{GEP|Plain cooking urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 1187.5}})
+|-
+| {{Plinkt|Strong cooking urn|border=no}}
+| {{Plinkp|Strong cooking urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Strong cooking urn (no rune)}}
+| {{Plinkp|Strong cooking urn (empty)}}
+| {{Plinkp|Strong cooking urn (full)}}
+| {{Members|Yes}}
+| 51
+| Food up to and including level 55
+| 5,250
+| 1,050<br>(1,312.5)
+| {{Coins|{{GEP|Strong cooking urn (no rune)}}}}
+| {{Coins|{{GEP|Strong cooking urn (no rune)}}}}
+| {{Coins|({{GEP|Strong cooking urn (no rune)}}) / 1050}}<br>
+({{Coins|({{GEP|Strong cooking urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 1312.5}})
+|-
+| {{Plinkt|Decorated cooking urn|border=no}}
+| {{Plinkp|Decorated cooking urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Decorated cooking urn (no rune)}}
+| {{Plinkp|Decorated cooking urn (empty)}}
+| {{Plinkp|Decorated cooking urn (full)}}
+| {{Members|Yes}}
+| 81
+| Any food
+| 7,737.5
+| 1,547.5<br>(1,934.3)
+| {{Coins|{{GEP|Decorated cooking urn (no rune)}}}}
+| {{Coins|{{GEP|Decorated cooking urn (no rune)}}}}
+| {{Coins|({{GEP|Decorated cooking urn (no rune)}}) / 1547.5}}<br>
+({{Coins|({{GEP|Decorated cooking urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 1934.3}})
+|-
+| {{Plinkt|Exquisite cooking urn|border=no}}
+| {{Plinkp|Exquisite cooking urn (unfired)}}
+| {{Plinkp|Exquisite cooking urn (no gem)}}
+| {{Plinkp|Exquisite cooking urn (no rune)}}
+| {{Plinkp|Exquisite cooking urn (empty)}}
+| {{Plinkp|Exquisite cooking urn (full)}}
+| {{Members|Yes}}
+| 103
+| Any food
+| 11,230
+| 2,807.5<br>(3,509.4)
+| {{Coins|{{GEP|Exquisite cooking urn (no rune)}}}}
+| {{Coins|{{GEP|Exquisite cooking urn (no rune)}}}}
+| {{Coins|({{GEP|Exquisite cooking urn (no rune)}}) / 2807.5}}<br>
+({{Coins|({{GEP|Exquisite cooking urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 3684.8}})
+|}
+<references group="n" />
+
+===Divination===
+{| class="wikitable align-center-3 align-center-4 align-center-5 align-center-6 align-center-7"
+! colspan="2" | Urn
+! (unfired)
+! (no gem)
+! (no rune)
+! (empty)
+! (full)
+! {{Members}}
+! {{Skill clickpic|Crafting}}<br>level
+! Accepts
+! {{Skill clickpic|Divination}} XP to fill
+! Teleport XP<br>(with enhancer)
+! Price<ref group="n" name="urn-price">[[Grand Exchange]] guide price of (no rune) version of urns.</ref>
+! Cost<ref group="n" name="urn-and-mind-rune">[[Grand Exchange]] guide price of (no rune) version of urns and [[mind rune]].</ref>
+! Coins per XP<br>(with enhancer)
+|-
+| {{Plinkt|Cracked divination urn|border=no}}
+| {{Plinkp|Cracked divination urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Cracked divination urn (no rune)}}
+| {{Plinkp|Cracked divination urn (empty)}}
+| {{Plinkp|Cracked divination urn (full)}}
+| {{Members|No}}
+| 3
+| Harvesting and converting memories up to and including level 10
+| 1,050
+| 210<br>(262.5)
+| {{Coins|{{GEP|Cracked divination urn (no rune)}}}}
+| {{Coins|{{GEP|Cracked divination urn (no rune)}} + {{GEP|Mind rune}}}}
+| {{Coins|({{GEP|Cracked divination urn (no rune)}} + {{GEP|Mind rune}}) / 210}}<br>
+({{Coins|({{GEP|Cracked divination urn (no rune)}} + {{GEP|Mind rune}} + ({{GEP|Divine charge}} / 150)) / 262.5}})
+|-
+| {{Plinkt|Fragile divination urn|border=no}}
+| {{Plinkp|Fragile divination urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Fragile divination urn (no rune)}}
+| {{Plinkp|Fragile divination urn (empty)}}
+| {{Plinkp|Fragile divination urn (full)}}
+| {{Members|Yes}}
+| 16
+| Harvesting and converting memories up to and including level 30
+| 1,750
+| 350<br>(437.5)
+| {{Coins|{{GEP|Fragile divination urn (no rune)}}}}
+| {{Coins|{{GEP|Fragile divination urn (no rune)}} + {{GEP|Mind rune}}}}
+| {{Coins|({{GEP|Fragile divination urn (no rune)}} + {{GEP|Mind rune}}) / 350}}<br>
+({{Coins|({{GEP|Fragile divination urn (no rune)}} + {{GEP|Mind rune}} + ({{GEP|Divine charge}} / 150)) / 437.5}})
+|-
+| {{Plinkt|Plain divination urn|border=no}}
+| {{Plinkp|Plain divination urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Plain divination urn (no rune)}}
+| {{Plinkp|Plain divination urn (empty)}}
+| {{Plinkp|Plain divination urn (full)}}
+| {{Members|Yes}}
+| 38
+| Harvesting and converting memories up to and including level 50
+| 2,500
+| 500<br>(625)
+| {{Coins|{{GEP|Plain divination urn (no rune)}}}}
+| {{Coins|{{GEP|Plain divination urn (no rune)}} + {{GEP|Mind rune}}}}
+| {{Coins|({{GEP|Plain divination urn (no rune)}} + {{GEP|Mind rune}}) / 500}}<br>
+({{Coins|({{GEP|Plain divination urn (no rune)}} + {{GEP|Mind rune}} + ({{GEP|Divine charge}} / 150)) / 625}})
+|-
+| {{Plinkt|Strong divination urn|border=no}}
+| {{Plinkp|Strong divination urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Strong divination urn (no rune)}}
+| {{Plinkp|Strong divination urn (empty)}}
+| {{Plinkp|Strong divination urn (full)}}
+| {{Members|Yes}}
+| 56
+| Harvesting and converting memories up to and including level 70
+| 4,000
+| 800<br>(1,000)
+| {{Coins|{{GEP|Strong divination urn (no rune)}}}}
+| {{Coins|{{GEP|Strong divination urn (no rune)}} + {{GEP|Mind rune}}}}
+| {{Coins|({{GEP|Strong divination urn (no rune)}} + {{GEP|Mind rune}}) / 800}}<br>
+({{Coins|({{GEP|Strong divination urn (no rune)}} + {{GEP|Mind rune}} + ({{GEP|Divine charge}} / 150)) / 1000}})
+|-
+| {{Plinkt|Decorated divination urn|border=no}}
+| {{Plinkp|Decorated divination urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Decorated divination urn (no rune)}}
+| {{Plinkp|Decorated divination urn (empty)}}
+| {{Plinkp|Decorated divination urn (full)}}
+| {{Members|Yes}}
+| 82
+| Harvesting and converting any memories
+| 9,500
+| 1,900<br>(2,375)
+| {{Coins|{{GEP|Decorated divination urn (no rune)}}}}
+| {{Coins|{{GEP|Decorated divination urn (no rune)}} + {{GEP|Mind rune}}}}
+| {{Coins|({{GEP|Decorated divination urn (no rune)}} + {{GEP|Mind rune}}) / 1900}}<br>
+({{Coins|({{GEP|Decorated divination urn (no rune)}} + {{GEP|Mind rune}} + ({{GEP|Divine charge}} / 150)) / 2375}})
+|-
+| {{Plinkt|Exquisite divination urn|border=no}}
+| {{Plinkp|Exquisite divination urn (unfired)}}
+| {{Plinkp|Exquisite divination urn (no gem)}}
+| {{Plinkp|Exquisite divination urn (no rune)}}
+| {{Plinkp|Exquisite divination urn (empty)}}
+| {{Plinkp|Exquisite divination urn (full)}}
+| {{Members|Yes}}
+| 108
+| Harvesting and converting any memories
+| 12,980
+| 3,245<br>(4,056.3)
+| {{Coins|{{GEP|Exquisite divination urn (no rune)}}}}
+| {{Coins|{{GEP|Exquisite divination urn (no rune)}} + {{GEP|Mind rune}}}}
+| {{Coins|({{GEP|Exquisite divination urn (no rune)}} + {{GEP|Mind rune}}) / 3245}}<br>
+({{Coins|({{GEP|Exquisite divination urn (no rune)}} + {{GEP|Mind rune}} + ({{GEP|Divine charge}} / 150)) / 4259}})
+|}
+<references group="n" />
+
+===Farming===
+{| class="wikitable align-center-3 align-center-4 align-center-5 align-center-6 align-center-7"
+! colspan="2" | Urn
+! (unfired)
+! (no gem)
+! (no rune)
+! (empty)
+! (full)
+! {{Members}}
+! {{Skill clickpic|Crafting}}<br>level
+! Accepts
+! {{Skill clickpic|Farming}} XP to fill
+! Teleport XP<br>(with enhancer)
+! Price<ref group="n" name="urn-price">[[Grand Exchange]] guide price of (no rune) version of urns.</ref>
+! Cost<ref group="n" name="urn-and-nature-rune">[[Grand Exchange]] guide price of (no rune) version of urns and [[nature rune]].</ref>
+! Coins per XP<br>(with enhancer)
+|-
+| {{Plinkt|Cracked farming urn|border=no}}
+| {{Plinkp|Cracked farming urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Cracked farming urn (no rune)}}
+| {{Plinkp|Cracked farming urn (empty)}}
+| {{Plinkp|Cracked farming urn (full)}}
+| {{Members|No}}
+| 5
+| Check health and gathering up to and including level 12
+| 1,100
+| 220<br>(275)
+| {{Coins|{{GEP|Cracked farming urn (no rune)}}}}
+| {{Coins|{{GEP|Cracked farming urn (no rune)}} + {{GEP|Nature rune}}}}
+| {{Coins|({{GEP|Cracked farming urn (no rune)}} + {{GEP|Nature rune}}) / 220}}<br>
+({{Coins|({{GEP|Cracked farming urn (no rune)}} + {{GEP|Nature rune}} + ({{GEP|Divine charge}} / 150)) / 275}})
+|-
+| {{Plinkt|Fragile farming urn|border=no}}
+| {{Plinkp|Fragile farming urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Fragile farming urn (no rune)}}
+| {{Plinkp|Fragile farming urn (empty)}}
+| {{Plinkp|Fragile farming urn (full)}}
+| {{Members|Yes}}
+| 18
+| Check health and gathering up to and including level 30
+| 2,500
+| 500<br>(625)
+| {{Coins|{{GEP|Fragile farming urn (no rune)}}}}
+| {{Coins|{{GEP|Fragile farming urn (no rune)}} + {{GEP|Nature rune}}}}
+| {{Coins|({{GEP|Fragile farming urn (no rune)}} + {{GEP|Nature rune}}) / 500}}<br>
+({{Coins|({{GEP|Fragile farming urn (no rune)}} + {{GEP|Nature rune}} + ({{GEP|Divine charge}} / 150)) / 625}})
+|-
+| {{Plinkt|Plain farming urn|border=no}}
+| {{Plinkp|Plain farming urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Plain farming urn (no rune)}}
+| {{Plinkp|Plain farming urn (empty)}}
+| {{Plinkp|Plain farming urn (full)}}
+| {{Members|Yes}}
+| 40
+| Check health and gathering up to and including level 53
+| 4,500
+| 900<br>(1,125)
+| {{Coins|{{GEP|Plain farming urn (no rune)}}}}
+| {{Coins|{{GEP|Plain farming urn (no rune)}} + {{GEP|Nature rune}}}}
+| {{Coins|({{GEP|Plain farming urn (no rune)}} + {{GEP|Nature rune}}) / 900}}<br>
+({{Coins|({{GEP|Plain farming urn (no rune)}} + {{GEP|Nature rune}} + ({{GEP|Divine charge}} / 150)) / 1125}})
+|-
+| {{Plinkt|Strong farming urn|border=no}}
+| {{Plinkp|Strong farming urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Strong farming urn (no rune)}}
+| {{Plinkp|Strong farming urn (empty)}}
+| {{Plinkp|Strong farming urn (full)}}
+| {{Members|Yes}}
+| 58
+| Check health and gathering up to and including level 72
+| 5,500
+| 1,100<br>(1,375)
+| {{Coins|{{GEP|Strong farming urn (no rune)}}}}
+| {{Coins|{{GEP|Strong farming urn (no rune)}} + {{GEP|Nature rune}}}}
+| {{Coins|({{GEP|Strong farming urn (no rune)}} + {{GEP|Nature rune}}) / 1100}}<br>
+({{Coins|({{GEP|Strong farming urn (no rune)}} + {{GEP|Nature rune}} + ({{GEP|Divine charge}} / 150)) / 1375}})
+|-
+| {{Plinkt|Decorated farming urn|border=no}}
+| {{Plinkp|Decorated farming urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Decorated farming urn (no rune)}}
+| {{Plinkp|Decorated farming urn (empty)}}
+| {{Plinkp|Decorated farming urn (full)}}
+| {{Members|Yes}}
+| 84
+| Check health and gathering on any patches
+| 7,000
+| 1,400<br>(1,750)
+| {{Coins|{{GEP|Decorated farming urn (no rune)}}}}
+| {{Coins|{{GEP|Decorated farming urn (no rune)}} + {{GEP|Nature rune}}}}
+| {{Coins|({{GEP|Decorated farming urn (no rune)}} + {{GEP|Nature rune}}) / 1400}}<br>
+({{Coins|({{GEP|Decorated farming urn (no rune)}} + {{GEP|Nature rune}} + ({{GEP|Divine charge}} / 150)) / 1750}})
+|-
+| {{Plinkt|Exquisite farming urn|border=no}}
+| {{Plinkp|Exquisite farming urn (unfired)}}
+| {{Plinkp|Exquisite farming urn (no gem)}}
+| {{Plinkp|Exquisite farming urn (no rune)}}
+| {{Plinkp|Exquisite farming urn (empty)}}
+| {{Plinkp|Exquisite farming urn (full)}}
+| {{Members|Yes}}
+| 110
+| Check health and gathering on any patches
+| 11,300
+| 2,825<br>(3,531.3)
+| {{Coins|{{GEP|Exquisite farming urn (no rune)}}}}
+| {{Coins|{{GEP|Exquisite farming urn (no rune)}} + {{GEP|Nature rune}}}}
+| {{Coins|({{GEP|Exquisite farming urn (no rune)}} + {{GEP|Nature rune}}) / 2825}}<br>
+({{Coins|({{GEP|Exquisite farming urn (no rune)}} + {{GEP|Nature rune}} + ({{GEP|Divine charge}} / 150)) / 3707.8}})
+|}
+<references group="n" />
+
+===Fishing===
+{| class="wikitable align-center-3 align-center-4 align-center-5 align-center-6 align-center-7"
+! colspan="2" | Urn
+! (unfired)
+! (no gem)
+! (no rune)
+! (empty)
+! (full)
+! {{Members}}
+! {{Skill clickpic|Crafting}}<br>level
+! Accepts
+! {{Skill clickpic|Fishing}} XP to fill
+! Teleport XP<br>(with enhancer)
+! Price<ref group="n" name="urn-price">[[Grand Exchange]] guide price of (no rune) version of urns.</ref>
+! Cost<ref group="n" name="urn-and-water-rune">[[Grand Exchange]] guide price of (no rune) version of urns. Assuming using staff to add [[water rune]]s.</ref>
+! Coins per XP<br>(with enhancer)
+|-
+| {{Plinkt|Cracked fishing urn|border=no}}
+| {{Plinkp|Cracked fishing urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Cracked fishing urn (no rune)}}
+| {{Plinkp|Cracked fishing urn (empty)}}
+| {{Plinkp|Cracked fishing urn (full)}}
+| {{Members|No}}
+| 1
+| Fish up to and including level 10
+| 750
+| 150<br>(187.5)
+| {{Coins|{{GEP|Cracked fishing urn (no rune)}}}}
+| {{Coins|{{GEP|Cracked fishing urn (no rune)}}}}
+| {{Coins|({{GEP|Cracked fishing urn (no rune)}}) / 150}}<br>
+({{Coins|({{GEP|Cracked fishing urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 187.5}})
+|-
+| {{Plinkt|Fragile fishing urn|border=no}}
+| {{Plinkp|Fragile fishing urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Fragile fishing urn (no rune)}}
+| {{Plinkp|Fragile fishing urn (empty)}}
+| {{Plinkp|Fragile fishing urn (full)}}
+| {{Members|No}}
+| 15
+| Fish up to and including level 30
+| 1,750
+| 350<br>(437.5)
+| {{Coins|{{GEP|Fragile fishing urn (no rune)}}}}
+| {{Coins|{{GEP|Fragile fishing urn (no rune)}}}}
+| {{Coins|({{GEP|Fragile fishing urn (no rune)}}) / 350}}<br>
+({{Coins|({{GEP|Fragile fishing urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 437.5}})
+|-
+| {{Plinkt|Plain fishing urn|border=no}}
+| {{Plinkp|Plain fishing urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Plain fishing urn (no rune)}}
+| {{Plinkp|Plain fishing urn (empty)}}
+| {{Plinkp|Plain fishing urn (full)}}
+| {{Members|No}}
+| 41
+| Fish up to and including level 50
+| 2,500
+| 500<br>(625)
+| {{Coins|{{GEP|Plain fishing urn (no rune)}}}}
+| {{Coins|{{GEP|Plain fishing urn (no rune)}}}}
+| {{Coins|({{GEP|Plain fishing urn (no rune)}}) / 500}}<br>
+({{Coins|({{GEP|Plain fishing urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 625}})
+|-
+| {{Plinkt|Strong fishing urn|border=no}}
+| {{Plinkp|Strong fishing urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Strong fishing urn (no rune)}}
+| {{Plinkp|Strong fishing urn (empty)}}
+| {{Plinkp|Strong fishing urn (full)}}
+| {{Members|Yes}}
+| 53
+| Fish up to and including level 70
+| 3,000
+| 600<br>(750)
+| {{Coins|{{GEP|Strong fishing urn (no rune)}}}}
+| {{Coins|{{GEP|Strong fishing urn (no rune)}}}}
+| {{Coins|({{GEP|Strong fishing urn (no rune)}}) / 600}}<br>
+({{Coins|({{GEP|Strong fishing urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 750}})
+|-
+| {{Plinkt|Decorated fishing urn|border=no}}
+| {{Plinkp|Decorated fishing urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Decorated fishing urn (no rune)}}
+| {{Plinkp|Decorated fishing urn (empty)}}
+| {{Plinkp|Decorated fishing urn (full)}}
+| {{Members|Yes}}
+| 76
+| Any fish
+| 9,500
+| 1,900<br>(2,375)
+| {{Coins|{{GEP|Decorated fishing urn (no rune)}}}}
+| {{Coins|{{GEP|Decorated fishing urn (no rune)}}}}
+| {{Coins|({{GEP|Decorated fishing urn (no rune)}}) / 1900}}<br>
+({{Coins|({{GEP|Decorated fishing urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 2375}})
+|-
+| {{Plinkt|Exquisite fishing urn|border=no}}
+| {{Plinkp|Exquisite fishing urn (unfired)}}
+| {{Plinkp|Exquisite fishing urn (no gem)}}
+| {{Plinkp|Exquisite fishing urn (no rune)}}
+| {{Plinkp|Exquisite fishing urn (empty)}}
+| {{Plinkp|Exquisite fishing urn (full)}}
+| {{Members|Yes}}
+| 104
+| Any fish
+| 13,300
+| 3,325<br>(4,156.3)
+| {{Coins|{{GEP|Exquisite fishing urn (no rune)}}}}
+| {{Coins|{{GEP|Exquisite fishing urn (no rune)}}}}
+| {{Coins|({{GEP|Exquisite fishing urn (no rune)}}) / 3325}}<br>
+({{Coins|({{GEP|Exquisite fishing urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 4364}})
+|}
+<references group="n" />
+
+===Hunter===
+{| class="wikitable align-center-3 align-center-4 align-center-5 align-center-6 align-center-7"
+! colspan="2" | Urn
+! (unfired)
+! (no gem)
+! (no rune)
+! (empty)
+! (full)
+! {{Members}}
+! {{Skill clickpic|Crafting}}<br>level
+! Accepts
+! {{Skill clickpic|Hunter}} XP to fill
+! Teleport XP<br>(with enhancer)
+! Price<ref group="n" name="urn-price">[[Grand Exchange]] guide price of (no rune) version of urns.</ref>
+! Cost<ref group="n" name="urn-and-mud-rune">[[Grand Exchange]] guide price of (no rune) version of urns. Assuming using staff to add [[mud rune]]s.</ref>
+! Coins per XP<br>(with enhancer)
+|-
+| {{Plinkt|Cracked hunter urn|border=no}}
+| {{Plinkp|Cracked hunter urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Cracked hunter urn (no rune)}}
+| {{Plinkp|Cracked hunter urn (empty)}}
+| {{Plinkp|Cracked hunter urn (full)}}
+| {{Members|No}}
+| 3
+| Creatures up to and including level 11
+| 1,100
+| 220<br>(275)
+| {{Coins|{{GEP|Cracked hunter urn (no rune)}}}}
+| {{Coins|{{GEP|Cracked hunter urn (no rune)}}}}
+| {{Coins|({{GEP|Cracked hunter urn (no rune)}}) / 220}}<br>
+({{Coins|({{GEP|Cracked hunter urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 275}})
+|-
+| {{Plinkt|Fragile hunter urn|border=no}}
+| {{Plinkp|Fragile hunter urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Fragile hunter urn (no rune)}}
+| {{Plinkp|Fragile hunter urn (empty)}}
+| {{Plinkp|Fragile hunter urn (full)}}
+| {{Members|Yes}}
+| 17
+| Creatures up to and including level 29
+| 2,500
+| 500<br>(625)
+| {{Coins|{{GEP|Fragile hunter urn (no rune)}}}}
+| {{Coins|{{GEP|Fragile hunter urn (no rune)}}}}
+| {{Coins|({{GEP|Fragile hunter urn (no rune)}}) / 500}}<br>
+({{Coins|({{GEP|Fragile hunter urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 625}})
+|-
+| {{Plinkt|Plain hunter urn|border=no}}
+| {{Plinkp|Plain hunter urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Plain hunter urn (no rune)}}
+| {{Plinkp|Plain hunter urn (empty)}}
+| {{Plinkp|Plain hunter urn (full)}}
+| {{Members|Yes}}
+| 34
+| Creatures up to and including level 53
+| 5,000
+| 1,000<br>(1,250)
+| {{Coins|{{GEP|Plain hunter urn (no rune)}}}}
+| {{Coins|{{GEP|Plain hunter urn (no rune)}}}}
+| {{Coins|({{GEP|Plain hunter urn (no rune)}}) / 1000}}<br>
+({{Coins|({{GEP|Plain hunter urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 1250}})
+|-
+| {{Plinkt|Strong hunter urn|border=no}}
+| {{Plinkp|Strong hunter urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Strong hunter urn (no rune)}}
+| {{Plinkp|Strong hunter urn (empty)}}
+| {{Plinkp|Strong hunter urn (full)}}
+| {{Members|Yes}}
+| 55
+| Creatures up to and including level 74
+| 7,000
+| 1,400<br>(1,750)
+| {{Coins|{{GEP|Strong hunter urn (no rune)}}}}
+| {{Coins|{{GEP|Strong hunter urn (no rune)}}}}
+| {{Coins|({{GEP|Strong hunter urn (no rune)}}) / 1400}}<br>
+({{Coins|({{GEP|Strong hunter urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 1750}})
+|-
+| {{Plinkt|Decorated hunter urn|border=no}}
+| {{Plinkp|Decorated hunter urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Decorated hunter urn (no rune)}}
+| {{Plinkp|Decorated hunter urn (empty)}}
+| {{Plinkp|Decorated hunter urn (full)}}
+| {{Members|Yes}}
+| 79
+| Any creatures
+| 8,000
+| 1,600<br>(2,000)
+| {{Coins|{{GEP|Decorated hunter urn (no rune)}}}}
+| {{Coins|{{GEP|Decorated hunter urn (no rune)}}}}
+| {{Coins|({{GEP|Decorated hunter urn (no rune)}}) / 1600}}<br>
+({{Coins|({{GEP|Decorated hunter urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 2000}})
+|-
+| {{Plinkt|Exquisite hunter urn|border=no}}
+| {{Plinkp|Exquisite hunter urn (unfired)}}
+| {{Plinkp|Exquisite hunter urn (no gem)}}
+| {{Plinkp|Exquisite hunter urn (no rune)}}
+| {{Plinkp|Exquisite hunter urn (empty)}}
+| {{Plinkp|Exquisite hunter urn (full)}}
+| {{Members|Yes}}
+| 109
+| Any creatures
+| 11,040
+| 2,760<br>(3,450)
+| {{Coins|{{GEP|Exquisite hunter urn (no rune)}}}}
+| {{Coins|{{GEP|Exquisite hunter urn (no rune)}}}}
+| {{Coins|({{GEP|Exquisite hunter urn (no rune)}}) / 2760}}<br>
+({{Coins|({{GEP|Exquisite hunter urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 3622.5}})
+|}
+<references group="n" />
+
+===Mining===
+{| class="wikitable align-center-3 align-center-4 align-center-5 align-center-6 align-center-7"
+! colspan="2" | Urn
+! (unfired)
+! (no gem)
+! (no rune)
+! (empty)
+! (full)
+! {{Members}}
+! {{Skill clickpic|Crafting}}<br>level
+! Accepts
+! {{Skill clickpic|Mining}} XP to fill
+! Teleport XP<br>(with enhancer)
+! Price<ref group="n" name="urn-price">[[Grand Exchange]] guide price of (no rune) version of urns.</ref>
+! Cost<ref group="n" name="urn-and-earth-rune">[[Grand Exchange]] guide price of (no rune) version of urns. Assuming using staff to add [[earth rune]]s.</ref>
+! Coins per XP<br>(with enhancer)
+|-
+| {{Plinkt|Cracked mining urn|border=no}}
+| {{Plinkp|Cracked mining urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Cracked mining urn (no rune)}}
+| {{Plinkp|Cracked mining urn (empty)}}
+| {{Plinkp|Cracked mining urn (full)}}
+| {{Members|No}}
+| 1
+| Ore up to and including level 10
+| 437.5
+| 87.5<br>(109.3)
+| {{Coins|{{GEP|Cracked mining urn (no rune)}}}}
+| {{Coins|{{GEP|Cracked mining urn (no rune)}}}}
+| {{Coins|({{GEP|Cracked mining urn (no rune)}}) / 87.5}}<br>
+({{Coins|({{GEP|Cracked mining urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 109.3}})
+|-
+| {{Plinkt|Fragile mining urn|border=no}}
+| {{Plinkp|Fragile mining urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Fragile mining urn (no rune)}}
+| {{Plinkp|Fragile mining urn (empty)}}
+| {{Plinkp|Fragile mining urn (full)}}
+| {{Members|No}}
+| 17
+| Ore up to and including level 30
+| 1,000
+| 200<br>(250)
+| {{Coins|{{GEP|Fragile mining urn (no rune)}}}}
+| {{Coins|{{GEP|Fragile mining urn (no rune)}}}}
+| {{Coins|({{GEP|Fragile mining urn (no rune)}}) / 200}}<br>
+({{Coins|({{GEP|Fragile mining urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 250}})
+|-
+| {{Plinkt|Plain mining urn|border=no}}
+| {{Plinkp|Plain mining urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Plain mining urn (no rune)}}
+| {{Plinkp|Plain mining urn (empty)}}
+| {{Plinkp|Plain mining urn (full)}}
+| {{Members|No}}
+| 32
+| Ore up to and including level 50
+| 1,625
+| 325<br>(406.2)
+| {{Coins|{{GEP|Plain mining urn (no rune)}}}}
+| {{Coins|{{GEP|Plain mining urn (no rune)}}}}
+| {{Coins|({{GEP|Plain mining urn (no rune)}}) / 325}}<br>
+({{Coins|({{GEP|Plain mining urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 406.2}})
+|-
+| {{Plinkt|Strong mining urn|border=no}}
+| {{Plinkp|Strong mining urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Strong mining urn (no rune)}}
+| {{Plinkp|Strong mining urn (empty)}}
+| {{Plinkp|Strong mining urn (full)}}
+| {{Members|No}}
+| 48
+| Ore up to and including level 70
+| 2,000
+| 400<br>(500)
+| {{Coins|{{GEP|Strong mining urn (no rune)}}}}
+| {{Coins|{{GEP|Strong mining urn (no rune)}}}}
+| {{Coins|({{GEP|Strong mining urn (no rune)}}) / 400}}<br>
+({{Coins|({{GEP|Strong mining urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 500}})
+|-
+| {{Plinkt|Decorated mining urn|border=no}}
+| {{Plinkp|Decorated mining urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Decorated mining urn (no rune)}}
+| {{Plinkp|Decorated mining urn (empty)}}
+| {{Plinkp|Decorated mining urn (full)}}
+| {{Members|Yes}}
+| 78
+| Any ore
+| 3,125
+| 625<br>(781.2)
+| {{Coins|{{GEP|Decorated mining urn (no rune)}}}}
+| {{Coins|{{GEP|Decorated mining urn (no rune)}}}}
+| {{Coins|({{GEP|Decorated mining urn (no rune)}}) / 625}}<br>
+({{Coins|({{GEP|Decorated mining urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 781.2}})
+|-
+| {{Plinkt|Exquisite mining urn|border=no}}
+| {{Plinkp|Exquisite mining urn (unfired)}}
+| {{Plinkp|Exquisite mining urn (no gem)}}
+| {{Plinkp|Exquisite mining urn (no rune)}}
+| {{Plinkp|Exquisite mining urn (empty)}}
+| {{Plinkp|Exquisite mining urn (full)}}
+| {{Members|Yes}}
+| 102
+| Any ore
+| 4,375
+| 1,093.7<br>(1,367.1)
+| {{Coins|{{GEP|Exquisite mining urn (no rune)}}}}
+| {{Coins|{{GEP|Exquisite mining urn (no rune)}}}}
+| {{Coins|({{GEP|Exquisite mining urn (no rune)}}) / 1093.7}}<br>
+({{Coins|({{GEP|Exquisite mining urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 1435.4}})
+|}
+<references group="n" />
+
+===Prayer===
+{| class="wikitable align-center-3 align-center-4 align-center-5 align-center-6"
+! colspan="2" | Urn
+! (unfired)
+! (no rune)
+! (empty)
+! (full)
+! {{Members}}
+! {{Skill clickpic|Crafting}}<br>level
+! Accepts
+! {{Skill clickpic|Prayer}} XP to fill
+! Teleport XP<br>(with enhancer)
+! Price<ref group="n" name="urn-price">[[Grand Exchange]] guide price of (no rune) version of urns.</ref>
+! Cost<ref group="n" name="urn-and-air-rune">[[Grand Exchange]] guide price of (no rune) version of urns. Assuming using staff to add [[air rune]]s.</ref>
+! Coins per XP<br>(with enhancer)
+|-
+| {{Plinkt|Impious urn|border=no}}
+| {{Plinkp|Impious urn (unfired)}}
+| {{Plinkp|Impious urn (no rune)}}
+| {{Plinkp|Impious urn (empty)}}
+| {{Plinkp|Impious urn (full)}}
+| {{Members|No}}
+| 1
+| [[Impious ashes]]
+| 100
+| 120<br>(150)
+| {{Coins|{{GEP|Impious urn (no rune)}}}}
+| {{Coins|{{GEP|Impious urn (no rune)}}}}
+| {{Coins|({{GEP|Impious urn (no rune)}}) / 120}}<br>
+({{Coins|({{GEP|Impious urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 150}})
+|-
+| {{Plinkt|Accursed urn|border=no}}
+| {{Plinkp|Accursed urn (unfired)}}
+| {{Plinkp|Accursed urn (no rune)}}
+| {{Plinkp|Accursed urn (empty)}}
+| {{Plinkp|Accursed urn (full)}}
+| {{Members|No}}
+| 26
+| Impious and [[accursed ashes]]
+| 312.5
+| 375<br>(468.7)
+| {{Coins|{{GEP|Accursed urn (no rune)}}}}
+| {{Coins|{{GEP|Accursed urn (no rune)}}}}
+| {{Coins|({{GEP|Accursed urn (no rune)}}) / 375}}<br>
+({{Coins|({{GEP|Accursed urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 468.7}})
+|-
+| {{Plinkt|Infernal urn|border=no}}
+| {{Plinkp|Infernal urn (unfired)}}
+| {{Plinkp|Infernal urn (no rune)}}
+| {{Plinkp|Infernal urn (empty)}}
+| {{Plinkp|Infernal urn (full)}}
+| {{Members|Yes}}
+| 62
+| Impious, accursed, [[infernal ashes|infernal]], [[tortured ashes|tortured]], and [[searing ashes]]
+| 1,562.5
+| 1,875<br>(2,343.7)
+| {{Coins|{{GEP|Infernal urn (no rune)}}}}
+| {{Coins|{{GEP|Infernal urn (no rune)}}}}
+| {{Coins|({{GEP|Infernal urn (no rune)}}) / 1875}}<br>
+({{Coins|({{GEP|Infernal urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 2343.7}})
+|}
+<references group="n" />
+
+===Runecrafting===
+{| class="wikitable align-center-3 align-center-4 align-center-5 align-center-6 align-center-7"
+! colspan="2" | Urn
+! (unfired)
+! (no gem)
+! (no rune)
+! (empty)
+! (full)
+! {{Members}}
+! {{Skill clickpic|Crafting}}<br>level
+! Accepts
+! {{Skill clickpic|Runecrafting}} XP to fill
+! Teleport XP<br>(with enhancer)
+! Price<ref group="n" name="urn-price">[[Grand Exchange]] guide price of (no rune) version of urns.</ref>
+! Cost<ref group="n" name="urn-and-pure essence">[[Grand Exchange]] guide price of (no rune) version of urns and [[pure essence]].</ref>
+! Coins per XP<br>(with enhancer)
+|-
+| {{Plinkt|Cracked runecrafting urn|border=no}}
+| {{Plinkp|Cracked runecrafting urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Cracked runecrafting urn (no rune)}}
+| {{Plinkp|Cracked runecrafting urn (empty)}}
+| {{Plinkp|Cracked runecrafting urn (full)}}
+| {{Members|No}}
+| 4
+| Creating runes and siphoning in the Runespan up to level 9
+| 1,050
+| 210<br>(262.5)
+| {{Coins|{{GEP|Cracked runecrafting urn (no rune)}}}}
+| {{Coins|{{GEP|Cracked runecrafting urn (no rune)}} + {{GEP|Pure essence}}}}
+| {{Coins|({{GEP|Cracked runecrafting urn (no rune)}} + {{GEP|Pure essence}}) / 210}}<br>
+({{Coins|({{GEP|Cracked runecrafting urn (no rune)}} + {{GEP|Pure essence}} + ({{GEP|Divine charge}} / 150)) / 262.5}})
+|-
+| {{Plinkt|Fragile runecrafting urn|border=no}}
+| {{Plinkp|Fragile runecrafting urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Fragile runecrafting urn (no rune)}}
+| {{Plinkp|Fragile runecrafting urn (empty)}}
+| {{Plinkp|Fragile runecrafting urn (full)}}
+| {{Members|No}}
+| 18
+| Creating runes and siphoning in the Runespan up to level 27
+| 1,750
+| 350<br>(437.5)
+| {{Coins|{{GEP|Fragile runecrafting urn (no rune)}}}}
+| {{Coins|{{GEP|Fragile runecrafting urn (no rune)}} + {{GEP|Pure essence}}}}
+| {{Coins|({{GEP|Fragile runecrafting urn (no rune)}} + {{GEP|Pure essence}}) / 350}}<br>
+({{Coins|({{GEP|Fragile runecrafting urn (no rune)}} + {{GEP|Pure essence}} + ({{GEP|Divine charge}} / 150)) / 437.5}})
+|-
+| {{Plinkt|Plain runecrafting urn|border=no}}
+| {{Plinkp|Plain runecrafting urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Plain runecrafting urn (no rune)}}
+| {{Plinkp|Plain runecrafting urn (empty)}}
+| {{Plinkp|Plain runecrafting urn (full)}}
+| {{Members|No}}
+| 33
+| Creating runes and siphoning in the Runespan up to level 54
+| 3,500
+| 700<br>(875)
+| {{Coins|{{GEP|Plain runecrafting urn (no rune)}}}}
+| {{Coins|{{GEP|Plain runecrafting urn (no rune)}} + {{GEP|Pure essence}}}}
+| {{Coins|({{GEP|Plain runecrafting urn (no rune)}} + {{GEP|Pure essence}}) / 700}}<br>
+({{Coins|({{GEP|Plain runecrafting urn (no rune)}} + {{GEP|Pure essence}} + ({{GEP|Divine charge}} / 150)) / 875}})
+|-
+| {{Plinkt|Strong runecrafting urn|border=no}}
+| {{Plinkp|Strong runecrafting urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Strong runecrafting urn (no rune)}}
+| {{Plinkp|Strong runecrafting urn (empty)}}
+| {{Plinkp|Strong runecrafting urn (full)}}
+| {{Members|Yes}}
+| 52
+| Creating runes and siphoning in the Runespan up to level 77
+| 5,000
+| 1,000<br>(1,250)
+| {{Coins|{{GEP|Strong runecrafting urn (no rune)}}}}
+| {{Coins|{{GEP|Strong runecrafting urn (no rune)}} + {{GEP|Pure essence}}}}
+| {{Coins|({{GEP|Strong runecrafting urn (no rune)}} + {{GEP|Pure essence}}) / 1000}}<br>
+({{Coins|({{GEP|Strong runecrafting urn (no rune)}} + {{GEP|Pure essence}} + ({{GEP|Divine charge}} / 150)) / 1250}})
+|-
+| {{Plinkt|Decorated runecrafting urn|border=no}}
+| {{Plinkp|Decorated runecrafting urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Decorated runecrafting urn (no rune)}}
+| {{Plinkp|Decorated runecrafting urn (empty)}}
+| {{Plinkp|Decorated runecrafting urn (full)}}
+| {{Members|Yes}}
+| 77
+| Creating any runes and siphoning in the Runespan
+| 7,000
+| 1,400<br>(1,750)
+| {{Coins|{{GEP|Decorated runecrafting urn (no rune)}}}}
+| {{Coins|{{GEP|Decorated runecrafting urn (no rune)}} + {{GEP|Pure essence}}}}
+| {{Coins|({{GEP|Decorated runecrafting urn (no rune)}} + {{GEP|Pure essence}}) / 1400}}<br>
+({{Coins|({{GEP|Decorated runecrafting urn (no rune)}} + {{GEP|Pure essence}} + ({{GEP|Divine charge}} / 150)) / 1750}})
+|-
+| {{Plinkt|Exquisite runecrafting urn|border=no}}
+| {{Plinkp|Exquisite runecrafting urn (unfired)}}
+| {{Plinkp|Exquisite runecrafting urn (no gem)}}
+| {{Plinkp|Exquisite runecrafting urn (no rune)}}
+| {{Plinkp|Exquisite runecrafting urn (empty)}}
+| {{Plinkp|Exquisite runecrafting urn (full)}}
+| {{Members|Yes}}
+| 107
+| Creating any runes and siphoning in the Runespan and imbuing eternal magic weapons
+| 9,450
+| 2,362.5<br>(2,953.1)
+| {{Coins|{{GEP|Exquisite runecrafting urn (no rune)}}}}
+| {{Coins|{{GEP|Exquisite runecrafting urn (no rune)}} + {{GEP|Pure essence}}}}
+| {{Coins|({{GEP|Exquisite runecrafting urn (no rune)}} + {{GEP|Pure essence}}) / 2362.5}}<br>
+({{Coins|({{GEP|Exquisite runecrafting urn (no rune)}} + {{GEP|Pure essence}} + ({{GEP|Divine charge}} / 150)) / 3100.7}})
+|}
+<references group="n" />
+
+===Smithing===
+{| class="wikitable align-center-3 align-center-4 align-center-5 align-center-6 align-center-7"
+! colspan="2" | Urn
+! (unfired)
+! (no gem)
+! (no rune)
+! (empty)
+! (full)
+! {{Members}}
+! {{Skill clickpic|Crafting}}<br>level
+! Accepts
+! {{Skill clickpic|Smithing}} XP to fill
+! Teleport XP<br>(with enhancer)
+! Price<ref group="n" name="urn-price">[[Grand Exchange]] guide price of (no rune) version of urns.</ref>
+! Cost<ref group="n" name="urn-and-fire-rune">[[Grand Exchange]] guide price of (no rune) version of urns. Assuming using staff to add [[fire rune]]s.</ref>
+! Coins per XP<br>(with enhancer)
+|-
+| {{Plinkt|Cracked smithing urn|border=no}}
+| {{Plinkp|Cracked smithing urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Cracked smithing urn (no rune)}}
+| {{Plinkp|Cracked smithing urn (empty)}}
+| {{Plinkp|Cracked smithing urn (full)}}
+| {{Members|No}}
+| 4
+| Bars up to and including level 10
+| 200
+| 40<br>(50)
+| {{Coins|{{GEP|Cracked smithing urn (no rune)}}}}
+| {{Coins|{{GEP|Cracked smithing urn (no rune)}}}}
+| {{Coins|({{GEP|Cracked smithing urn (no rune)}}) / 40}}<br>
+({{Coins|({{GEP|Cracked smithing urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 50}})
+|-
+| {{Plinkt|Fragile smithing urn|border=no}}
+| {{Plinkp|Fragile smithing urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Fragile smithing urn (no rune)}}
+| {{Plinkp|Fragile smithing urn (empty)}}
+| {{Plinkp|Fragile smithing urn (full)}}
+| {{Members|No}}
+| 17
+| Bars up to and including level 30
+| 1,430
+| 286<br>(357.5)
+| {{Coins|{{GEP|Fragile smithing urn (no rune)}}}}
+| {{Coins|{{GEP|Fragile smithing urn (no rune)}}}}
+| {{Coins|({{GEP|Fragile smithing urn (no rune)}}) / 286}}<br>
+({{Coins|({{GEP|Fragile smithing urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 357.5}})
+|-
+| {{Plinkt|Plain smithing urn|border=no}}
+| {{Plinkp|Plain smithing urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Plain smithing urn (no rune)}}
+| {{Plinkp|Plain smithing urn (empty)}}
+| {{Plinkp|Plain smithing urn (full)}}
+| {{Members|No}}
+| 35
+| Bars up to and including level 50
+| 2,980
+| 596<br>(745)
+| {{Coins|{{GEP|Plain smithing urn (no rune)}}}}
+| {{Coins|{{GEP|Plain smithing urn (no rune)}}}}
+| {{Coins|({{GEP|Plain smithing urn (no rune)}}) / 596}}<br>
+({{Coins|({{GEP|Plain smithing urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 745}})
+|-
+| {{Plinkt|Strong smithing urn|border=no}}
+| {{Plinkp|Strong smithing urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Strong smithing urn (no rune)}}
+| {{Plinkp|Strong smithing urn (empty)}}
+| {{Plinkp|Strong smithing urn (full)}}
+| {{Members|No}}
+| 49
+| Bars up to and including level 70
+| 7,254
+| 1,450.8<br>(1,813.5)
+| {{Coins|{{GEP|Strong smithing urn (no rune)}}}}
+| {{Coins|{{GEP|Strong smithing urn (no rune)}}}}
+| {{Coins|({{GEP|Strong smithing urn (no rune)}}) / 1450.8}}<br>
+({{Coins|({{GEP|Strong smithing urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 1813.5}})
+|-
+| {{Plinkt|Decorated smithing urn|border=no}}
+| {{Plinkp|Decorated smithing urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Decorated smithing urn (no rune)}}
+| {{Plinkp|Decorated smithing urn (empty)}}
+| {{Plinkp|Decorated smithing urn (full)}}
+| {{Members|Yes}}
+| 80
+| Any bars
+| 9,470
+| 1,894<br>(2,367.5)
+| {{Coins|{{GEP|Decorated smithing urn (no rune)}}}}
+| {{Coins|{{GEP|Decorated smithing urn (no rune)}}}}
+| {{Coins|({{GEP|Decorated smithing urn (no rune)}}) / 1894}}<br>
+({{Coins|({{GEP|Decorated smithing urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 2367.5}})
+|-
+| {{Plinkt|Exquisite smithing urn|border=no}}
+| {{Plinkp|Exquisite smithing urn (unfired)}}
+| {{Plinkp|Exquisite smithing urn (no gem)}}
+| {{Plinkp|Exquisite smithing urn (no rune)}}
+| {{Plinkp|Exquisite smithing urn (empty)}}
+| {{Plinkp|Exquisite smithing urn (full)}}
+| {{Members|Yes}}
+| 105
+| Any bars
+| 12,130
+| 3,032.5<br>(3,790.6)
+| {{Coins|{{GEP|Exquisite smithing urn (no rune)}}}}
+| {{Coins|{{GEP|Exquisite smithing urn (no rune)}}}}
+| {{Coins|({{GEP|Exquisite smithing urn (no rune)}}) / 3032.5}}<br>
+({{Coins|({{GEP|Exquisite smithing urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 3980.1}})
+|}
+<references group="n" />
+
+===Woodcutting===
+{| class="wikitable align-center-3 align-center-4 align-center-5 align-center-6 align-center-7"
+! colspan="2" | Urn
+! (unfired)
+! (no gem)
+! (no rune)
+! (empty)
+! (full)
+! {{Members}}
+! {{Skill clickpic|Crafting}}<br>level
+! Accepts
+! {{Skill clickpic|Woodcutting}} XP to fill
+! Teleport XP<br>(with enhancer)
+! Price<ref group="n" name="urn-price">[[Grand Exchange]] guide price of (no rune) version of urns.</ref>
+! Cost<ref group="n" name="urn-and-earth-rune">[[Grand Exchange]] guide price of (no rune) version of urns. Assuming using staff to add [[earth rune]]s.</ref>
+! Coins per XP<br>(with enhancer)
+|-
+| {{Plinkt|Cracked woodcutting urn|border=no}}
+| {{Plinkp|Cracked woodcutting urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Cracked woodcutting urn (no rune)}}
+| {{Plinkp|Cracked woodcutting urn (empty)}}
+| {{Plinkp|Cracked woodcutting urn (full)}}
+| {{Members|No}}
+| 4
+| Logs up to and including level 10
+| 800
+| 160<br>(200)
+| {{Coins|{{GEP|Cracked woodcutting urn (no rune)}}}}
+| {{Coins|{{GEP|Cracked woodcutting urn (no rune)}}}}
+| {{Coins|({{GEP|Cracked woodcutting urn (no rune)}}) / 160}}<br>
+({{Coins|({{GEP|Cracked woodcutting urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 200}})
+|-
+| {{Plinkt|Fragile woodcutting urn|border=no}}
+| {{Plinkp|Fragile woodcutting urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Fragile woodcutting urn (no rune)}}
+| {{Plinkp|Fragile woodcutting urn (empty)}}
+| {{Plinkp|Fragile woodcutting urn (full)}}
+| {{Members|No}}
+| 15
+| Logs up to and including level 35
+| 2,125
+| 425<br>(531.2)
+| {{Coins|{{GEP|Fragile woodcutting urn (no rune)}}}}
+| {{Coins|{{GEP|Fragile woodcutting urn (no rune)}}}}
+| {{Coins|({{GEP|Fragile woodcutting urn (no rune)}}) / 425}}<br>
+({{Coins|({{GEP|Fragile woodcutting urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 531.2}})
+|-
+| {{Plinkt|Plain woodcutting urn|border=no}}
+| {{Plinkp|Plain woodcutting urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Plain woodcutting urn (no rune)}}
+| {{Plinkp|Plain woodcutting urn (empty)}}
+| {{Plinkp|Plain woodcutting urn (full)}}
+| {{Members|No}}
+| 44
+| Logs up to and including level 58
+| 4,125
+| 825<br>(1,031.2)
+| {{Coins|{{GEP|Plain woodcutting urn (no rune)}}}}
+| {{Coins|{{GEP|Plain woodcutting urn (no rune)}}}}
+| {{Coins|({{GEP|Plain woodcutting urn (no rune)}}) / 825}}<br>
+({{Coins|({{GEP|Plain woodcutting urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 1031.2}})
+|-
+| {{Plinkt|Strong woodcutting urn|border=no}}
+| {{Plinkp|Strong woodcutting urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Strong woodcutting urn (no rune)}}
+| {{Plinkp|Strong woodcutting urn (empty)}}
+| {{Plinkp|Strong woodcutting urn (full)}}
+| {{Members|Yes}}
+| 61
+| Logs up to and including level 75
+| 8,312.5
+| 1,662.5<br>(2,078.1)
+| {{Coins|{{GEP|Strong woodcutting urn (no rune)}}}}
+| {{Coins|{{GEP|Strong woodcutting urn (no rune)}}}}
+| {{Coins|({{GEP|Strong woodcutting urn (no rune)}}) / 1662.5}}<br>
+({{Coins|({{GEP|Strong woodcutting urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 2078.1}})
+|-
+| {{Plinkt|Decorated woodcutting urn|border=no}}
+| {{Plinkp|Decorated woodcutting urn (unfired)}}
+| {{NA}}
+| {{Plinkp|Decorated woodcutting urn (no rune)}}
+| {{Plinkp|Decorated woodcutting urn (empty)}}
+| {{Plinkp|Decorated woodcutting urn (full)}}
+| {{Members|Yes}}
+| 76
+| Any logs
+| 9,500
+| 1,900<br>(2,375)
+| {{Coins|{{GEP|Decorated woodcutting urn (no rune)}}}}
+| {{Coins|{{GEP|Decorated woodcutting urn (no rune)}}}}
+| {{Coins|({{GEP|Decorated woodcutting urn (no rune)}}) / 1900}}<br>
+({{Coins|({{GEP|Decorated woodcutting urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 2375}})
+|-
+| {{Plinkt|Exquisite woodcutting urn|border=no}}
+| {{Plinkp|Exquisite woodcutting urn (unfired)}}
+| {{Plinkp|Exquisite woodcutting urn (no gem)}}
+| {{Plinkp|Exquisite woodcutting urn (no rune)}}
+| {{Plinkp|Exquisite woodcutting urn (empty)}}
+| {{Plinkp|Exquisite woodcutting urn (full)}}
+| {{Members|Yes}}
+| 106
+| Any logs
+| 13,015
+| 3,253.7<br>(4,067.1)
+| {{Coins|{{GEP|Exquisite woodcutting urn (no rune)}}}}
+| {{Coins|{{GEP|Exquisite woodcutting urn (no rune)}}}}
+| {{Coins|({{GEP|Exquisite woodcutting urn (no rune)}}) / 3253.7}}<br>
+({{Coins|({{GEP|Exquisite woodcutting urn (no rune)}} + ({{GEP|Divine charge}} / 150)) / 4270.4}})
+|}
+<references group="n" />
+
+==Items with similar functions==
+===Effigy Incubator===
+Four types of effigies awarded from the [[Effigy Incubator]] Distraction and Diversion function similarly to urns. An in-progress effigy collects 60,000 experience from multiple skills. Full effigies can be cracked to get an [[effigy lamp]] or [[effigy star]] that can be used on one of the associated skills, with a chance of getting a [[dragonkin lamp]] or [[dragonkin star]] instead that can be used on any skill. The effigy takes priority in the backpack over urns, meaning the normal urns will not fill simultaneously with effigies.
+{| class="wikitable align-center-3 align-center-4 align-center-5"
+! colspan="2" | Effigy
+! (uncharged)
+! (empty)
+! (full)
+! Filled from
+! colspan="2" | Gain
+|-
+| {{plinkt|Volatile effigy|border=no}}
+| {{plinkp|Volatile effigy (uncharged)}}
+| {{plinkp|Volatile effigy (empty)}}
+| {{plinkp|Volatile effigy (full)}}
+| rowspan="2" | Cooking, Fishing, Mining, and Woodcutting
+| {{plinkt|Effigy lamp|border=no}} or [[dragonkin lamp]]
+|-
+| {{plinkt|Explosive effigy|border=no}}
+| {{plinkp|Explosive effigy (uncharged)}}
+| {{plinkp|Explosive effigy (empty)}}
+| {{plinkp|Explosive effigy (full)}}
+| {{plinkt|Effigy star|border=no}} or [[dragonkin star]]
+|-
+| {{plinkt|Erratic effigy|border=no}}
+| {{plinkp|Erratic effigy (uncharged)}}
+| {{plinkp|Erratic effigy (empty)}}
+| {{plinkp|Erratic effigy (full)}}
+| rowspan="2" | Divination, Farming, Hunter, and Runecrafting
+| {{plinkt|Effigy lamp|border=no}} or [[dragonkin lamp]]
+|-
+| {{plinkt|Unstable effigy|border=no}}
+| {{plinkp|Unstable effigy (uncharged)}}
+| {{plinkp|Unstable effigy (empty)}}
+| {{plinkp|Unstable effigy (full)}}
+| {{plinkt|Effigy star|border=no}} or [[dragonkin star]]
+|}
+
+====Comparison with urns====
+In the experience it takes to fill an effigy (60,000 experience), the player could fill urns with an experience gain equivalent to 12,000 experience (15,000 experience if using an [[urn enhancer]] or exquisite urns, 18,750 if using both). 
+
+The following table shows the levels at which the player will benefit more from using the effigies rather than using urns.
+
+{| class="wikitable align-center-3 align-center-4 align-center-5"
+! colspan="2" rowspan="2" | Item
+! colspan="4" | Level required better than
+|-
+! Decorated urns (or lower)
+! Decorated urns (or lower) with enhancer or exquisite urns
+! Exquisite urns with enhancer
+|-
+| {{plinkt|Effigy lamp|border=no}}
+| rowspan="2" | 87
+| rowspan="2" | 93
+| rowspan="2" | 102
+|-
+| {{plinkt|Effigy star|border=no}}
+|-
+| {{plinkt|Dragonkin lamp|border=no}}
+| rowspan="2" | 63
+| rowspan="2" | 68
+| rowspan="2" | 73
+|-
+| {{plinkt|Dragonkin star|border=no}}
+|}
+
+===Invention accumulators===
+Three types of [[devices]], that created using [[Invention]], are made from certain types of decorated urns. When it is full, it can be studied for 2,500 experience for the relevant skill.
+{| class="wikitable"
+! colspan="2" | Accumulator
+! {{sc|Invention}} level
+! colspan="2" | Created from
+! Primary component
+|-
+| {{plinkt|Woodcutting accumulator|border=no}}
+| 50
+| {{plinkt|Decorated woodcutting urn (empty)|border=no}}
+| {{plink|Sharp components|txt=Sharp component}}
+|-
+| {{plinkt|Mining accumulator|border=no}}
+| 50
+| {{plinkt|Decorated mining urn (empty)|border=no}}
+| {{plink|Heavy components|txt=Heavy component}}
+|-
+| {{plinkt|Fishing accumulator|border=no}}
+| 60
+| {{plinkt|Decorated fishing urn (empty)|border=no}}
+| {{plink|Powerful components|txt=Powerful component}}
+|-
+|}
+
+==Experience efficiency==
+When the player is unable or unwilling to purchase pre-made urns, the aspect of XP efficiency comes into play. Namely, the time spent making urns should ideally be less than the experience gained from using those urns. An approximate 1,500 decorated urns can be made per hour, starting from [[soft clay]]. This includes making the unfired urn, firing the urn, and finally adding the rune. This '''excludes''' gathering the soft clay. A reasonable amount of soft clay can be gained through the [[random drop table]]. Alternatively, an excess of 3,000 soft clay can be mined from the [[soft clay rock]]s. Naturally, the experience rates will be lower when sourcing the soft clay through mining.
+
+===Making urns===
+The amount of urns created per hour varies depending on the equipment and methods used. Most equipment is optional and makes a small difference, with the exception of the [[Fire Urn]] spell. The spell allows unfired urns to be fired at a much faster rate, without having to move from a bank. It is therefore highly recommended. More than 1,500 urns can be made realistically with better timing and the use of movement abilities such as [[Surge]], [[Dive]] and [[Escape]].
+* Use a [[pottery wheel]] close to a bank, such as the [[Ithell district]] or the [[Crafting Guild]].
+* Use a [[Beasts of Burden|Beast of Burden]] such as a [[pack yak]] so that 27 urns can be made per inventory instead of 14. Repeatedly clicking [[take BoB]] will allow the player to continue making more unfired urns without interrupting the process.
+* [[Rune pouches]] can be used to save one or more inventory spaces when casting [[Fire Urn]] or when adding the rune to the urn in the last step.
+* An [[elemental battlestaff]] can be used to save on the elemental runes required for [[Fire Urn]].
+* An [[artificer's measure]] can be used to gain an extra 5% urns.
+* [[Bank preset]]s and [[action bar]] bindings should be used to quickly setup the inventory. Bind the bank preset and the corresponding action bar slot to the same key for maximum speed. For example, mapping bank preset 1 and key 1 to quickly add a rune to the urn.
+
+===Experience rates===
+Based on 1,500 decorated urns created an hour, an effective experience can be calculated by multiplying the urn creation rate with the urn experience when the urn is full. If this experience figure is '''higher''' than the training method, it is worth making urns to speed up the overall experience gain. Alternatively even when the urn experience rate is less, it could still be worth it due to materials being saved in for instance [[smithing]].
+
+''Since approximately 3,000 soft clay can be mined per hour (enough for 1,500 urns), the below experience rates can be divided by 2 to get an estimate of experience rates when sourcing the urns from scratch.''
+
+{| class="wikitable sortable align-center-3 align-right-4 align-right-5"
+! colspan="2" | Urn
+! {{Skill clickpic|Crafting}} level
+! XP/hr
+! XP/hr (Enhancer)
+|-
+| {{Plinkt|Decorated cooking urn|border=no}}
+| 81
+| 2,321,250
+| 2,901,450
+|-
+| {{Plinkt|Decorated divination urn|border=no}}
+| 82
+| 2,850,000
+| 3,562,500
+|-
+| {{Plinkt|Decorated farming urn|border=no}}
+| 84
+| 2,100,000
+| 2,625,000
+|-
+| {{Plinkt|Decorated fishing urn|border=no}}
+| 76
+| 2,850,000
+| 3,562,500
+|-
+| {{Plinkt|Decorated hunter urn|border=no}}
+| 79
+| 2,400,000
+| 3,000,000
+|-
+| {{Plinkt|Decorated mining urn|border=no}}
+| 78
+| 937,500
+| 1,171,800
+|-
+| {{Plinkt|Infernal urn|border=no}}
+| 62
+| 2,812,500
+| 3,515,550
+|-
+| {{Plinkt|Decorated runecrafting urn|border=no}}
+| 77
+| 2,100,000
+| 2,625,000
+|-
+| {{Plinkt|Decorated smithing urn|border=no}}
+| 80
+| 2,841,000
+| 3,551,250
+|-
+| {{Plinkt|Decorated woodcutting urn|border=no}}
+| 76
+| 2,850,000
+| 3,562,500
+|}
+
+==Gallery==
+<gallery mode="packed" heights="100">
+File:Crafting urns.gif|Artwork of crafting urns
+File:Cinerary urns.gif|Artwork of cinerary urns
+</gallery>
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=110 Crafting Launches Today! - This Week In RuneScape|date=16 June 2025}}
+** The suffix of urn names is now clearer: (nr) {{=}} (no rune), (unf) {{=}} (unfired), (r) {{=}} (empty).
+** Cracked to decorated smithing urns are now smithing urns (filled by both working at an anvil and smelting at a furnace) and their Smithing XP has been suitably rebalanced.
+
+* {{UL|type=update|update=110 Crafting Launches Today! - This Week In RuneScape|date=16 June 2025}}
+** Exquisite urns added to game.
+
+* {{UL|type=patch|update=Premier Update & More Hitlist/Graphical Updates! - This Week In RuneScape|date=13 November 2023}}
+** Imbuing urns with staves no longer requires a rune in your backpack.
+
+* {{UL|type=patch|update=Combat Beta Launch & Community Hitlist Strike - This Week In RuneScape|date=30 October 2023}}
+** Adding runes to urns has been re-themed to "imbuing urns", and staves can now be used to perform this action.
+
+* {{UL|type=patch|update=DXP LIVE & Skilling Strike - This Week In RuneScape|date=16 May 2022}}
+** You can now withdraw urns and effigies from the [[Brooch of the Gods]].
+
+* {{UL|type=patch|update=This Week In RuneScape: Improvements, Fixes & Senntisten Archaeology|date=9 August 2021}}
+** In-progress urns can no longer be stored in Invention [[machines]]' inventories.
+
+* {{UL|type=patch|update=This Week In RuneScape: Double XP LIVE & Improved Divination Training|date=4 May 2021}}
+** It is now possible to activate a new skilling urn when no other urn of the same type is in use.
+
+* {{UL|type=patch|update=This Week In RuneScape: Celebration of Combat#Patch Notes|date=11 January 2021}}
+** You can now add runes to urns from your [[rune pouch]].
+
+* {{UL|type=update|update=Game Update: Patch Notes Week|date=1 June 2020}}
+** Players are now able to start filling a singular urn while their [[backpack]] is full.
+
+* {{UL|type=patch|update=Patch Notes (23 September 2019)|date=23 September 2019}}
+** Corrected the message when making decorated skilling urns.
+
+* {{UL|type=patch|update=Patch Notes (11 March 2019)|date=11 March 2019}}
+** The [[Make-X]] interface now correctly shows the amount of XP to be received when crafting unfired urns.
+
+* {{UL|type=patch|update=Patch Notes (4 March 2019)|date=4 March 2019}}
+** Tier 3 urns have been renamed to "plain" urns to prevent some confusion with [[Challenge System#Daily challenges|daily challenges]].
+
+* {{UL|type=patch|update=Patch Notes (7 January 2019)|date=7 January 2019}}
+** A limit of how many urns could be teleported away at once was causing players that attempted to teleport more than this amount to disconnect - this has now been resolved.
+
+* {{UL|type=patch|update=Patch Notes (14 August 2017)|date=14 August 2017}}
+** Players can now consistently teleport their filled urns with any [[Crafting]] level.
+
+* {{UL|type=ninja|update=Patch Notes (16 January 2017)|date=16 January 2017}}
+** The message for teleporting urns now uses commas in the XP displayed.
+
+* {{UL|type=ninja|update=Patch Notes (26 January 2015)|date=26 January 2015}}
+** Unfired and unstarted runed urns can now be stored in a [[Beast of Burden]].
+
+* {{UL|type=ninja|update=Patch Notes (5 January 2015)|date=5 January 2015}}
+** Players can now walk while sending off urns instead of standing still then running to catch you.
+
+* {{UL|type=patch|update=Patch Notes (3 November 2014)|date=1 November 2014}}
+** Teleporting a full urn now states which stat the player is gaining XP in.
+
+* {{UL|type=patch|update=Patch Notes (27 May 2014)|date=27 May 2014}}
+** Unfired urns and unused urns with runes attached can now be noted.
+
+* {{UL|type=patch|update=Patch Notes (11 December 2013)|date=11 December 2013}}
+** The right amount of runes are now removed when adding them to urns whilst having a [[follower]] that can store additional urns.
+
+* {{UL|type=patch|update=Patch Notes (11 December 2012)|date=11 December 2012}}
+** Urns now require the correct rune to complete them.
+
+* {{UL|type=patch|update=Patch Notes (11 April 2012)|date=11 April 2012}}
+** The "Urn crafting" interface now shows urns the player can't make in red, and left-clicking on a pottery oven now only shows the unfired urns that the player is holding in the "Make-X" interface.
+
+* {{UL|type=patch|update=Patch Notes (31 August 2011)|date=31 August 2011}}
+** The urn teleport sound now plays after the correct duration.
+}}
+
+==Trivia==
+* They were first mentioned in the [[Update:Behind the Scenes - February (2011)|February 2011 Behind the Scenes]] article and released on [[15 February]] [[2011]]. A second batch of urns, which also made all runed urns stackable, were then released on [[24 July]] [[2017]].
+* When you "Check Level" of an urn that is exactly half full, the message shown is "This (urn type) is half full, or is it half empty?" as opposed to "This (urn type) is 50% full." a reference to the common optimist/pessimist comparison, "Is the glass half empty or half full?"
+* Previously, teleporting urns did not require corresponding Crafting level to make or add runes to them. However, this was changed with the Evolution of Combat, but the requirement can be boosted or assisted. The Crafting level requirement to teleport urns has been removed on [[14 August]] [[2017]].
+* With the game update on [[24 July]] [[2017]], urns that are filled with a rune (empty) are stackable. Also, 4 new types of urns were released: Divination, Farming, Hunter, and Runecrafting.{{CiteNews|author=|url=http://services.runescape.com/m=news/stackable-urns--new-types|title=Stackable Urns & New Types|newsdate=24 July 2017}}
+* Unlike most tiered items, urns in free-to-play skills seemingly have their availability determined by skill level required to create them. Strong urns are divided into F2P ones that require less than 50 Crafting (Mining, Smithing) and members' ones that require more than 50 Crafting (Cooking, Fishing, Runecrafting, Woodcutting).
+
+==References==
+{{Reflist}}
+
+{{Urns}}
+[[Category:Urns| ]]
+[[Category:Crafting items]]
+
+[[pt:Urnas]]

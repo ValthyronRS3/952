@@ -1,0 +1,1603 @@
+0000 0511 push         (0, 0)
+0001 0592 istore       1
+0002 0511 push         (0, 0)
+0003 0592 istore       2
+0004 0511 push         (0, -1)
+0005 0592 istore       3
+0006 0511 push         (0, -1)
+0007 0592 istore       4
+0008 0511 push         (2, '')
+0009 0717 sstore       0
+0010 0511 push         (0, 1)
+0011 0592 istore       5
+0012 0511 push         (0, 0)
+0013 0592 istore       6
+0014 01ca getvar       332032
+0015 0592 istore       7
+0016 01ca getvar       108288
+0017 0592 istore       8
+0018 0511 push         (2, '')
+0019 0717 sstore       1
+0020 0511 push         (0, 0)
+0021 0511 push         (0, 73)
+0022 0511 push         (0, 12251)
+0023 035e iload        0
+0024 067c              0
+0025 0592 istore       9
+0026 035e iload        9
+0027 0511 push         (0, -1)
+0028 0647 branch_eq    1
+0029 0713 branch       10
+0030 0511 push         (2, 'Achievement #')
+0031 035e iload        0
+0032 0511 push         (0, 10)
+0033 02b5              0
+0034 0511 push         (2, ' needs to be added to [cheevo_id_to_struct_enum].')
+0035 0267              3
+0036 0895 gosub        12478
+0037 0511 push         (0, 0)
+0038 0511 push         (2, '')
+0039 0495 return       0
+0040 035e iload        9
+0041 0511 push         (0, 1346)
+0042 0540              0
+0043 0511 push         (0, 0)
+0044 00ab              1
+0045 0713 branch       7
+0046 035e iload        9
+0047 0895 gosub        16089
+0048 0717 sstore       0
+0049 0592 istore       5
+0050 035e iload        5
+0051 025a sload        0
+0052 0495 return       0
+0053 035e iload        0
+0054 051a switch       0
+0055 0713 branch       1494
+0056 035e iload        5
+0057 025a sload        0
+0058 0030 getvarbit    3086848
+0059 0511 push         (2, 'Access to the fairy ring network')
+0060 0895 gosub        13291
+0061 0717 sstore       0
+0062 0592 istore       5
+0063 0713 branch       1523
+0064 035e iload        5
+0065 025a sload        0
+0066 0030 getvarbit    1066240
+0067 0511 push         (2, 'Larry or Chuck must explain the purpose of Penguin Hide and Seek')
+0068 0895 gosub        13291
+0069 0717 sstore       0
+0070 0592 istore       5
+0071 0713 branch       1515
+0072 035e iload        5
+0073 025a sload        0
+0074 0030 getvarbit    302336
+0075 0511 push         (2, 'Unlock 500 music tracks in order to perform the Air Guitar emote')
+0076 0895 gosub        13291
+0077 0717 sstore       0
+0078 0592 istore       5
+0079 0713 branch       1507
+0080 0030 getvarbit    954880
+0081 0511 push         (0, 450)
+0082 0454              1
+0083 0713 branch       2
+0084 0511 push         (0, 1)
+0085 0592 istore       6
+0086 035e iload        5
+0087 025a sload        0
+0088 035e iload        6
+0089 0511 push         (2, 'Kill at least 450 monsters in the Dominion Tower')
+0090 0895 gosub        13291
+0091 0717 sstore       0
+0092 0592 istore       5
+0093 035e iload        5
+0094 025a sload        0
+0095 0030 getvarbit    956160
+0096 0511 push         (2, 'Spectate a match in the Dominion Tower')
+0097 0895 gosub        13291
+0098 0717 sstore       0
+0099 0592 istore       5
+0100 0713 branch       1486
+0101 0030 getvarbit    2493440
+0102 0511 push         (0, 30)
+0103 0454              1
+0104 0713 branch       2
+0105 0511 push         (0, 1)
+0106 0592 istore       6
+0107 035e iload        5
+0108 025a sload        0
+0109 035e iload        6
+0110 0511 push         (0, 39)
+0111 0895 gosub        13299
+0112 0895 gosub        13291
+0113 0717 sstore       0
+0114 0592 istore       5
+0115 0713 branch       1471
+0116 035e iload        5
+0117 025a sload        0
+0118 0511 push         (0, 1)
+0119 0895 gosub        7472
+0120 0511 push         (2, 'Complete all non-Rumble achievements in the Dominion Tower, including killing Sunfreet')
+0121 0895 gosub        13291
+0122 0717 sstore       0
+0123 0592 istore       5
+0124 0713 branch       1462
+0125 0030 getvarbit    2458112
+0126 0511 push         (0, 75)
+0127 0454              1
+0128 0713 branch       2
+0129 0511 push         (0, 1)
+0130 0592 istore       6
+0131 035e iload        5
+0132 025a sload        0
+0133 035e iload        6
+0134 0511 push         (0, 181)
+0135 0895 gosub        13299
+0136 0895 gosub        13291
+0137 0717 sstore       0
+0138 0592 istore       5
+0139 0713 branch       1447
+0140 0511 push         (0, 13)
+0141 01f8              0
+0142 0511 push         (0, 7)
+0143 0454              5
+0144 0511 push         (0, 12)
+0145 01f8              0
+0146 0511 push         (0, 8)
+0147 0454              1
+0148 0713 branch       2
+0149 0511 push         (0, 1)
+0150 0592 istore       6
+0151 035e iload        5
+0152 025a sload        0
+0153 035e iload        6
+0154 0511 push         (0, 7)
+0155 0511 push         (0, 14)
+0156 0511 push         (0, 8)
+0157 0511 push         (0, 11)
+0158 0895 gosub        13295
+0159 0895 gosub        13291
+0160 0717 sstore       0
+0161 0592 istore       5
+0162 0713 branch       1424
+0163 0895 gosub        4148
+0164 0511 push         (0, 1)
+0165 0647 branch_eq    1
+0166 0713 branch       33
+0167 0511 push         (0, 24)
+0168 01f8              0
+0169 0511 push         (0, 35)
+0170 0454              1
+0171 0713 branch       2
+0172 0511 push         (0, 1)
+0173 0592 istore       6
+0174 035e iload        5
+0175 025a sload        0
+0176 035e iload        6
+0177 0511 push         (0, 35)
+0178 0511 push         (0, 25)
+0179 0895 gosub        13294
+0180 0895 gosub        13291
+0181 0717 sstore       0
+0182 0592 istore       5
+0183 0511 push         (0, 0)
+0184 0592 istore       6
+0185 0511 push         (0, 93)
+0186 0895 gosub        2193
+0187 0511 push         (0, 2)
+0188 0647 branch_eq    1
+0189 0713 branch       2
+0190 0511 push         (0, 1)
+0191 0592 istore       6
+0192 035e iload        5
+0193 025a sload        0
+0194 035e iload        6
+0195 0511 push         (0, 50)
+0196 0895 gosub        13298
+0197 0895 gosub        13291
+0198 0717 sstore       0
+0199 0592 istore       5
+0200 0713 branch       1386
+0201 0030 getvarbit    415488
+0202 0511 push         (0, 0)
+0203 00ab              1
+0204 0713 branch       2
+0205 0511 push         (0, 1)
+0206 0592 istore       6
+0207 035e iload        5
+0208 025a sload        0
+0209 035e iload        6
+0210 0511 push         (2, "Begin the Firemaking section of Otto Godblessed's barbarian training")
+0211 0895 gosub        13291
+0212 0717 sstore       0
+0213 0592 istore       5
+0214 0713 branch       1372
+0215 0030 getvarbit    413696
+0216 0511 push         (0, 0)
+0217 00ab              1
+0218 0713 branch       2
+0219 0511 push         (0, 1)
+0220 0592 istore       6
+0221 035e iload        5
+0222 025a sload        0
+0223 035e iload        6
+0224 0511 push         (2, "Begin the Fishing section of Otto Godblessed's barbarian training")
+0225 0895 gosub        13291
+0226 0717 sstore       0
+0227 0592 istore       5
+0228 0713 branch       1358
+0229 0030 getvarbit    415488
+0230 0511 push         (0, 0)
+0231 00ab              1
+0232 0713 branch       2
+0233 0511 push         (0, 1)
+0234 0592 istore       6
+0235 035e iload        5
+0236 025a sload        0
+0237 035e iload        6
+0238 0511 push         (2, "Begin the Firemaking section of Otto Godblessed's barbarian training")
+0239 0895 gosub        13291
+0240 0717 sstore       0
+0241 0592 istore       5
+0242 0713 branch       1344
+0243 0030 getvarbit    413696
+0244 0511 push         (0, 0)
+0245 00ab              1
+0246 0713 branch       2
+0247 0511 push         (0, 1)
+0248 0592 istore       6
+0249 035e iload        5
+0250 025a sload        0
+0251 035e iload        6
+0252 0511 push         (2, "Begin the Fishing section of Otto Godblessed's barbarian training")
+0253 0895 gosub        13291
+0254 0717 sstore       0
+0255 0592 istore       5
+0256 0713 branch       1330
+0257 0030 getvarbit    415488
+0258 0511 push         (0, 0)
+0259 00ab              1
+0260 0713 branch       2
+0261 0511 push         (0, 1)
+0262 0592 istore       6
+0263 035e iload        5
+0264 025a sload        0
+0265 035e iload        6
+0266 0511 push         (2, "Begin the Firemaking section of Otto Godblessed's barbarian training")
+0267 0895 gosub        13291
+0268 0717 sstore       0
+0269 0592 istore       5
+0270 0713 branch       1316
+0271 0030 getvarbit    415232
+0272 0511 push         (0, 0)
+0273 00ab              1
+0274 0713 branch       2
+0275 0511 push         (0, 1)
+0276 0592 istore       6
+0277 035e iload        5
+0278 025a sload        0
+0279 035e iload        6
+0280 0511 push         (2, "Begin the Smithing section of Otto Godblessed's barbarian training")
+0281 0895 gosub        13291
+0282 0717 sstore       0
+0283 0592 istore       5
+0284 0713 branch       1302
+0285 0030 getvarbit    414720
+0286 0511 push         (0, 0)
+0287 00ab              1
+0288 0713 branch       2
+0289 0511 push         (0, 1)
+0290 0592 istore       6
+0291 035e iload        5
+0292 025a sload        0
+0293 035e iload        6
+0294 0511 push         (2, "Begin the Herblore section of Otto Godblessed's barbarian training")
+0295 0895 gosub        13291
+0296 0717 sstore       0
+0297 0592 istore       5
+0298 0713 branch       1288
+0299 0511 push         (0, 1)
+0300 0895 gosub        13303
+0301 0511 push         (0, 0)
+0302 00ab              1
+0303 0713 branch       2
+0304 0511 push         (0, 1)
+0305 0592 istore       6
+0306 0511 push         (0, 94)
+0307 0511 push         (0, 15403)
+0308 06c2              0
+0309 0511 push         (0, 0)
+0310 00ab              1
+0311 0713 branch       2
+0312 0511 push         (0, 1)
+0313 0592 istore       6
+0314 0030 getvarbit    4613888
+0315 0511 push         (0, 5)
+0316 0454              1
+0317 0713 branch       19
+0318 0511 push         (2, 'Wield Balmung. Obtain Balmung from Kharshai. (')
+0319 0717 sstore       1
+0320 025a sload        1
+0321 0511 push         (2, "Koschei's Troubles")
+0322 0895 gosub        13301
+0323 0129              0
+0324 0717 sstore       1
+0325 025a sload        1
+0326 0511 push         (2, ')')
+0327 0129              0
+0328 0717 sstore       1
+0329 035e iload        5
+0330 025a sload        0
+0331 035e iload        6
+0332 025a sload        1
+0333 0895 gosub        13291
+0334 0717 sstore       0
+0335 0592 istore       5
+0336 0713 branch       41
+0337 0030 getvarbit    2782976
+0338 0511 push         (0, 126)
+0339 0454              1
+0340 0713 branch       19
+0341 0511 push         (2, 'Wield Balmung. Obtain Balmung from Queen Sigrid. (')
+0342 0717 sstore       1
+0343 025a sload        1
+0344 0511 push         (0, 49)
+0345 0895 gosub        13299
+0346 0129              0
+0347 0717 sstore       1
+0348 025a sload        1
+0349 0511 push         (2, ')')
+0350 0129              0
+0351 0717 sstore       1
+0352 035e iload        5
+0353 025a sload        0
+0354 035e iload        6
+0355 025a sload        1
+0356 0895 gosub        13291
+0357 0717 sstore       0
+0358 0592 istore       5
+0359 0713 branch       18
+0360 0511 push         (2, 'Wield Balmung. Obtain Balmung from Brundt the Chieftain. (')
+0361 0717 sstore       1
+0362 025a sload        1
+0363 0511 push         (0, 163)
+0364 0895 gosub        13299
+0365 0129              0
+0366 0717 sstore       1
+0367 025a sload        1
+0368 0511 push         (2, ')')
+0369 0129              0
+0370 0717 sstore       1
+0371 035e iload        5
+0372 025a sload        0
+0373 035e iload        6
+0374 025a sload        1
+0375 0895 gosub        13291
+0376 0717 sstore       0
+0377 0592 istore       5
+0378 0713 branch       1208
+0379 01ca getvar       580608
+0380 0511 push         (0, 2)
+0381 0454              1
+0382 0713 branch       3
+0383 0030 getvarbit    2667520
+0384 0511 push         (0, 0)
+0385 0647 branch_eq    4
+0386 01ca getvar       580608
+0387 0511 push         (0, 10)
+0388 0454              1
+0389 0713 branch       2
+0390 0511 push         (0, 1)
+0391 0592 istore       6
+0392 035e iload        5
+0393 025a sload        0
+0394 035e iload        6
+0395 0511 push         (0, 4)
+0396 0895 gosub        13299
+0397 0895 gosub        13291
+0398 0717 sstore       0
+0399 0592 istore       5
+0400 0713 branch       1186
+0401 0511 push         (0, 0)
+0402 01f8              0
+0403 0511 push         (0, 70)
+0404 0454              9
+0405 0511 push         (0, 4)
+0406 01f8              0
+0407 0511 push         (0, 70)
+0408 0454              5
+0409 0511 push         (0, 6)
+0410 01f8              0
+0411 0511 push         (0, 70)
+0412 0454              1
+0413 0713 branch       2
+0414 0511 push         (0, 1)
+0415 0592 istore       6
+0416 035e iload        5
+0417 025a sload        0
+0418 035e iload        6
+0419 0511 push         (0, 70)
+0420 0511 push         (0, 1)
+0421 0511 push         (0, 70)
+0422 0511 push         (0, 3)
+0423 0511 push         (0, 70)
+0424 0511 push         (0, 4)
+0425 0895 gosub        13296
+0426 0895 gosub        13291
+0427 0717 sstore       0
+0428 0592 istore       5
+0429 0713 branch       1157
+0430 0030 getvarbit    2821120
+0431 0511 push         (0, 110)
+0432 0454              1
+0433 0713 branch       2
+0434 0511 push         (0, 1)
+0435 0592 istore       6
+0436 035e iload        5
+0437 025a sload        0
+0438 035e iload        6
+0439 0511 push         (0, 184)
+0440 0895 gosub        13299
+0441 0895 gosub        13291
+0442 0717 sstore       0
+0443 0592 istore       5
+0444 0713 branch       1142
+0445 0895 gosub        6034
+0446 0511 push         (0, 500)
+0447 0454              1
+0448 0713 branch       2
+0449 0511 push         (0, 1)
+0450 0592 istore       6
+0451 035e iload        5
+0452 025a sload        0
+0453 035e iload        6
+0454 0511 push         (2, 'Achieve a combined level of at least 500 for your Temple Trekking companions')
+0455 0895 gosub        13291
+0456 0717 sstore       0
+0457 0592 istore       5
+0458 0713 branch       1128
+0459 0030 getvarbit    413696
+0460 0511 push         (0, 0)
+0461 00ab              1
+0462 0713 branch       2
+0463 0511 push         (0, 1)
+0464 0592 istore       6
+0465 035e iload        5
+0466 025a sload        0
+0467 035e iload        6
+0468 0511 push         (2, "Begin the relevant section of Otto Godblessed's barbarian training")
+0469 0895 gosub        13291
+0470 0717 sstore       0
+0471 0592 istore       5
+0472 0511 push         (0, 0)
+0473 0592 istore       6
+0474 0030 getvarbit    2943488
+0475 0511 push         (0, 50)
+0476 0454              1
+0477 0713 branch       2
+0478 0511 push         (0, 1)
+0479 0592 istore       6
+0480 035e iload        5
+0481 025a sload        0
+0482 035e iload        6
+0483 0511 push         (0, 64)
+0484 0895 gosub        13299
+0485 0895 gosub        13291
+0486 0717 sstore       0
+0487 0592 istore       5
+0488 0713 branch       1098
+0489 0030 getvarbit    2897664
+0490 0511 push         (0, 8)
+0491 0454              1
+0492 0713 branch       2
+0493 0511 push         (0, 1)
+0494 0592 istore       6
+0495 035e iload        5
+0496 025a sload        0
+0497 035e iload        6
+0498 0511 push         (2, 'Complete the Knight Waves in Camelot')
+0499 0895 gosub        13291
+0500 0717 sstore       0
+0501 0592 istore       5
+0502 0713 branch       1084
+0503 01ca getvar       538112
+0504 0511 push         (0, 9)
+0505 0454              1
+0506 0713 branch       2
+0507 0511 push         (0, 1)
+0508 0592 istore       6
+0509 035e iload        5
+0510 025a sload        0
+0511 035e iload        6
+0512 0511 push         (0, 89)
+0513 0895 gosub        13299
+0514 0895 gosub        13291
+0515 0717 sstore       0
+0516 0592 istore       5
+0517 0713 branch       1069
+0518 01ca getvar       538112
+0519 0511 push         (0, 12)
+0520 00ab              1
+0521 0713 branch       2
+0522 0511 push         (0, 1)
+0523 0592 istore       6
+0524 035e iload        5
+0525 025a sload        0
+0526 035e iload        6
+0527 0511 push         (0, 89)
+0528 0895 gosub        13299
+0529 0895 gosub        13291
+0530 0717 sstore       0
+0531 0592 istore       5
+0532 0713 branch       1054
+0533 035e iload        5
+0534 025a sload        0
+0535 0030 getvarbit    4743168
+0536 0511 push         (2, 'Unlock the Tirannwn lodestone')
+0537 0895 gosub        13291
+0538 0717 sstore       0
+0539 0592 istore       5
+0540 0713 branch       1046
+0541 035e iload        5
+0542 025a sload        0
+0543 0030 getvarbit    6808064
+0544 0511 push         (2, 'Claim the rewards from the easy Tirannwn achievement')
+0545 0895 gosub        13291
+0546 0717 sstore       0
+0547 0592 istore       5
+0548 0713 branch       1038
+0549 01ca getvar       710912
+0550 0511 push         (0, 2)
+0551 0454              1
+0552 0713 branch       2
+0553 0511 push         (0, 1)
+0554 0592 istore       6
+0555 035e iload        5
+0556 025a sload        0
+0557 035e iload        6
+0558 0511 push         (0, 76)
+0559 0895 gosub        13299
+0560 0895 gosub        13291
+0561 0717 sstore       0
+0562 0592 istore       5
+0563 0713 branch       1023
+0564 0511 push         (0, 99)
+0565 0895 gosub        13271
+0566 0511 push         (0, 1)
+0567 0647 branch_eq    4
+0568 035e iload        7
+0569 035e iload        8
+0570 0454              1
+0571 0713 branch       2
+0572 0511 push         (0, 1)
+0573 0592 istore       6
+0574 035e iload        5
+0575 025a sload        0
+0576 035e iload        6
+0577 0511 push         (2, 'Achieve 99 in a skill or complete all quests')
+0578 0895 gosub        13291
+0579 0717 sstore       0
+0580 0592 istore       5
+0581 0713 branch       1005
+0582 035e iload        5
+0583 025a sload        0
+0584 0030 getvarbit    5593088
+0585 0511 push         (2, 'Earn the Crest of Seren')
+0586 0895 gosub        13291
+0587 0717 sstore       0
+0588 0592 istore       5
+0589 0713 branch       997
+0590 035e iload        5
+0591 025a sload        0
+0592 0511 push         (0, 90)
+0593 0895 gosub        13273
+0594 0511 push         (2, 'Have at least 90 in every non-elite skill')
+0595 0895 gosub        13291
+0596 0717 sstore       0
+0597 0592 istore       5
+0598 0713 branch       988
+0599 035e iload        5
+0600 025a sload        0
+0601 0030 getvarbit    6644480
+0602 0511 push         (2, 'Unlock this recipe')
+0603 0895 gosub        13291
+0604 0717 sstore       0
+0605 0592 istore       5
+0606 0713 branch       980
+0607 0030 getvarbit    7443712
+0608 0511 push         (0, 95)
+0609 03f2              1
+0610 0713 branch       15
+0611 0511 push         (2, 'Talk to Eluned after completing ')
+0612 0717 sstore       1
+0613 025a sload        1
+0614 0511 push         (0, 161)
+0615 0895 gosub        13293
+0616 0129              0
+0617 0717 sstore       1
+0618 035e iload        5
+0619 025a sload        0
+0620 0030 getvarbit    2698752
+0621 025a sload        1
+0622 0895 gosub        13291
+0623 0717 sstore       0
+0624 0592 istore       5
+0625 0713 branch       14
+0626 0511 push         (2, 'Talk to Islwyn, in Prifddinas, after completing ')
+0627 0717 sstore       1
+0628 025a sload        1
+0629 0511 push         (0, 215)
+0630 0895 gosub        13293
+0631 0129              0
+0632 0717 sstore       1
+0633 035e iload        5
+0634 025a sload        0
+0635 0030 getvarbit    2698752
+0636 025a sload        1
+0637 0895 gosub        13291
+0638 0717 sstore       0
+0639 0592 istore       5
+0640 0713 branch       946
+0641 01ca getvar       332032
+0642 0511 push         (0, 33)
+0643 0454              1
+0644 0713 branch       2
+0645 0511 push         (0, 1)
+0646 0592 istore       6
+0647 035e iload        5
+0648 025a sload        0
+0649 035e iload        6
+0650 0511 push         (2, "Quest Points: 33 (to enter the Champions' Guild)")
+0651 0895 gosub        13291
+0652 0717 sstore       0
+0653 0592 istore       5
+0654 0713 branch       932
+0655 0030 getvarbit    9057536
+0656 0511 push         (0, 15)
+0657 0454              1
+0658 0713 branch       2
+0659 0511 push         (0, 1)
+0660 0592 istore       6
+0661 035e iload        5
+0662 025a sload        0
+0663 035e iload        6
+0664 0511 push         (2, 'Unlock all four emotes by completing levels of the Stronghold of Security')
+0665 0895 gosub        13291
+0666 0717 sstore       0
+0667 0592 istore       5
+0668 0713 branch       918
+0669 035e iload        5
+0670 025a sload        0
+0671 0030 getvarbit    4175104
+0672 0511 push         (2, 'Learn the secret of the Senntisten necklace')
+0673 0895 gosub        13291
+0674 0717 sstore       0
+0675 0592 istore       5
+0676 0713 branch       910
+0677 0030 getvarbit    2972160
+0678 0511 push         (0, 140)
+0679 0454              1
+0680 0713 branch       2
+0681 0511 push         (0, 1)
+0682 0592 istore       6
+0683 035e iload        5
+0684 025a sload        0
+0685 035e iload        6
+0686 0511 push         (0, 176)
+0687 0895 gosub        13299
+0688 0895 gosub        13291
+0689 0717 sstore       0
+0690 0592 istore       5
+0691 0713 branch       895
+0692 0030 getvarbit    2486272
+0693 0511 push         (0, 12)
+0694 00ab              1
+0695 0713 branch       2
+0696 0511 push         (0, 1)
+0697 0592 istore       6
+0698 035e iload        5
+0699 025a sload        0
+0700 035e iload        6
+0701 0511 push         (0, 45)
+0702 0895 gosub        13299
+0703 0895 gosub        13291
+0704 0717 sstore       0
+0705 0592 istore       5
+0706 0713 branch       880
+0707 0511 push         (0, 14)
+0708 01f8              0
+0709 0511 push         (0, 65)
+0710 0454              9
+0711 0511 push         (0, 16)
+0712 01f8              0
+0713 0511 push         (0, 65)
+0714 0454              5
+0715 0511 push         (0, 25)
+0716 01f8              0
+0717 0511 push         (0, 65)
+0718 0454              1
+0719 0713 branch       2
+0720 0511 push         (0, 1)
+0721 0592 istore       6
+0722 035e iload        5
+0723 025a sload        0
+0724 035e iload        6
+0725 0511 push         (0, 65)
+0726 0511 push         (0, 13)
+0727 0511 push         (0, 65)
+0728 0511 push         (0, 8)
+0729 0511 push         (0, 65)
+0730 0511 push         (0, 26)
+0731 0895 gosub        13296
+0732 0895 gosub        13291
+0733 0717 sstore       0
+0734 0592 istore       5
+0735 0713 branch       851
+0736 035e iload        5
+0737 025a sload        0
+0738 0511 push         (0, 50)
+0739 0895 gosub        13274
+0740 0511 push         (2, '50 in all F2P skills')
+0741 0895 gosub        13291
+0742 0717 sstore       0
+0743 0592 istore       5
+0744 0713 branch       842
+0745 0511 push         (0, 35953)
+0746 0895 gosub        13280
+0747 0511 push         (0, -2)
+0748 0647 branch_eq    1
+0749 0713 branch       2
+0750 0511 push         (0, 1)
+0751 0592 istore       6
+0752 035e iload        5
+0753 025a sload        0
+0754 035e iload        6
+0755 0511 push         (2, 'Complete the Stronghold of Security')
+0756 0895 gosub        13291
+0757 0717 sstore       0
+0758 0592 istore       5
+0759 0713 branch       827
+0760 0511 push         (0, 0)
+0761 0592 istore       6
+0762 0030 getvarbit    5591296
+0763 0511 push         (0, 35)
+0764 0454              1
+0765 0713 branch       2
+0766 0511 push         (0, 1)
+0767 0592 istore       6
+0768 035e iload        5
+0769 025a sload        0
+0770 035e iload        6
+0771 0511 push         (0, 10)
+0772 0895 gosub        13299
+0773 0895 gosub        13291
+0774 0717 sstore       0
+0775 0592 istore       5
+0776 0713 branch       810
+0777 0030 getvarbit    5701120
+0778 0511 push         (0, 80)
+0779 0454              1
+0780 0713 branch       2
+0781 0511 push         (0, 1)
+0782 0592 istore       6
+0783 035e iload        5
+0784 025a sload        0
+0785 035e iload        6
+0786 0511 push         (0, 202)
+0787 0895 gosub        13299
+0788 0895 gosub        13291
+0789 0717 sstore       0
+0790 0592 istore       5
+0791 0713 branch       795
+0792 0030 getvarbit    415488
+0793 0511 push         (0, 0)
+0794 00ab              1
+0795 0713 branch       2
+0796 0511 push         (0, 1)
+0797 0592 istore       6
+0798 035e iload        5
+0799 025a sload        0
+0800 035e iload        6
+0801 0511 push         (2, 'Access to the Ancient Cavern')
+0802 0895 gosub        13291
+0803 0717 sstore       0
+0804 0592 istore       5
+0805 0511 push         (0, 0)
+0806 0592 istore       6
+0807 0030 getvarbit    3087104
+0808 0511 push         (0, 2)
+0809 0454              1
+0810 0713 branch       2
+0811 0511 push         (0, 1)
+0812 0592 istore       6
+0813 035e iload        5
+0814 025a sload        0
+0815 035e iload        6
+0816 0511 push         (2, 'Permission to use the fairy ring network')
+0817 0895 gosub        13291
+0818 0717 sstore       0
+0819 0592 istore       5
+0820 0713 branch       766
+0821 0030 getvarbit    2677504
+0822 0511 push         (0, 0)
+0823 00ab              1
+0824 0713 branch       2
+0825 0511 push         (0, 1)
+0826 0592 istore       6
+0827 0511 push         (2, 'Learn from Sithik Ints how to cure disease during the ')
+0828 0717 sstore       1
+0829 025a sload        1
+0830 0511 push         (0, 25)
+0831 0895 gosub        13293
+0832 0129              0
+0833 0717 sstore       1
+0834 025a sload        1
+0835 0511 push         (2, ' quest')
+0836 0129              0
+0837 0717 sstore       1
+0838 035e iload        5
+0839 025a sload        0
+0840 035e iload        6
+0841 025a sload        1
+0842 0895 gosub        13291
+0843 0717 sstore       0
+0844 0592 istore       5
+0845 0713 branch       741
+0846 0030 getvarbit    3035648
+0847 0511 push         (0, 150)
+0848 0454              1
+0849 0713 branch       2
+0850 0511 push         (0, 1)
+0851 0592 istore       6
+0852 035e iload        5
+0853 025a sload        0
+0854 035e iload        6
+0855 0511 push         (0, 145)
+0856 0895 gosub        13299
+0857 0895 gosub        13291
+0858 0717 sstore       0
+0859 0592 istore       5
+0860 0713 branch       726
+0861 0030 getvarbit    1098496
+0862 0511 push         (0, 70)
+0863 0454              1
+0864 0713 branch       2
+0865 0511 push         (0, 1)
+0866 0592 istore       6
+0867 035e iload        5
+0868 025a sload        0
+0869 035e iload        6
+0870 0511 push         (0, 203)
+0871 0895 gosub        13299
+0872 0895 gosub        13291
+0873 0717 sstore       0
+0874 0592 istore       5
+0875 0713 branch       711
+0876 0030 getvarbit    3491584
+0877 0511 push         (0, 6)
+0878 0454              1
+0879 0713 branch       2
+0880 0511 push         (0, 1)
+0881 0592 istore       6
+0882 035e iload        5
+0883 025a sload        0
+0884 035e iload        6
+0885 0511 push         (0, 55)
+0886 0895 gosub        13299
+0887 0895 gosub        13291
+0888 0717 sstore       0
+0889 0592 istore       5
+0890 0713 branch       696
+0891 0511 push         (0, 0)
+0892 01f8              0
+0893 0511 push         (0, 75)
+0894 0454              13
+0895 0511 push         (0, 4)
+0896 01f8              0
+0897 0511 push         (0, 75)
+0898 0454              9
+0899 0511 push         (0, 6)
+0900 01f8              0
+0901 0511 push         (0, 75)
+0902 0454              5
+0903 0511 push         (0, 3)
+0904 01f8              0
+0905 0511 push         (0, 91)
+0906 0454              1
+0907 0713 branch       2
+0908 0511 push         (0, 1)
+0909 0592 istore       6
+0910 035e iload        5
+0911 025a sload        0
+0912 035e iload        6
+0913 0511 push         (0, 75)
+0914 0511 push         (0, 1)
+0915 0511 push         (0, 75)
+0916 0511 push         (0, 3)
+0917 0511 push         (0, 75)
+0918 0511 push         (0, 4)
+0919 0511 push         (0, 91)
+0920 0511 push         (0, 6)
+0921 0895 gosub        13297
+0922 0895 gosub        13291
+0923 0717 sstore       0
+0924 0592 istore       5
+0925 0713 branch       661
+0926 0030 getvarbit    3552256
+0927 0511 push         (0, 20)
+0928 0454              1
+0929 0713 branch       2
+0930 0511 push         (0, 1)
+0931 0592 istore       6
+0932 035e iload        5
+0933 025a sload        0
+0934 035e iload        6
+0935 0511 push         (0, 148)
+0936 0895 gosub        13299
+0937 0895 gosub        13291
+0938 0717 sstore       0
+0939 0592 istore       5
+0940 0713 branch       646
+0941 01ca getvar       707072
+0942 0511 push         (0, 4)
+0943 0454              1
+0944 0713 branch       2
+0945 0511 push         (0, 1)
+0946 0592 istore       6
+0947 035e iload        5
+0948 025a sload        0
+0949 035e iload        6
+0950 0511 push         (0, 73)
+0951 0895 gosub        13299
+0952 0895 gosub        13291
+0953 0717 sstore       0
+0954 0592 istore       5
+0955 0713 branch       631
+0956 0030 getvarbit    415488
+0957 0511 push         (0, 0)
+0958 00ab              1
+0959 0713 branch       2
+0960 0511 push         (0, 1)
+0961 0592 istore       6
+0962 035e iload        5
+0963 025a sload        0
+0964 035e iload        6
+0965 0511 push         (2, 'Access to the Ancient Cavern')
+0966 0895 gosub        13291
+0967 0717 sstore       0
+0968 0592 istore       5
+0969 0713 branch       617
+0970 0511 push         (0, 0)
+0971 01f8              0
+0972 0511 push         (0, 55)
+0973 0454              9
+0974 0511 push         (0, 4)
+0975 01f8              0
+0976 0511 push         (0, 55)
+0977 0454              5
+0978 0511 push         (0, 2)
+0979 01f8              0
+0980 0511 push         (0, 55)
+0981 0454              1
+0982 0713 branch       2
+0983 0511 push         (0, 1)
+0984 0592 istore       6
+0985 035e iload        5
+0986 025a sload        0
+0987 035e iload        6
+0988 0511 push         (0, 55)
+0989 0511 push         (0, 1)
+0990 0511 push         (0, 55)
+0991 0511 push         (0, 3)
+0992 0511 push         (0, 55)
+0993 0511 push         (0, 2)
+0994 0895 gosub        13296
+0995 0895 gosub        13291
+0996 0717 sstore       0
+0997 0592 istore       5
+0998 0511 push         (0, 0)
+0999 0592 istore       6
+1000 0511 push         (0, 7)
+1001 01f8              0
+1002 0511 push         (0, 13)
+1003 0454              5
+1004 0511 push         (0, 13)
+1005 01f8              0
+1006 0511 push         (0, 14)
+1007 0454              1
+1008 0713 branch       2
+1009 0511 push         (0, 1)
+1010 0592 istore       6
+1011 035e iload        5
+1012 025a sload        0
+1013 035e iload        6
+1014 0511 push         (0, 13)
+1015 0511 push         (0, 16)
+1016 0511 push         (0, 14)
+1017 0511 push         (0, 14)
+1018 0895 gosub        13295
+1019 0895 gosub        13291
+1020 0717 sstore       0
+1021 0592 istore       5
+1022 0511 push         (0, 0)
+1023 0592 istore       6
+1024 0511 push         (0, 10)
+1025 01f8              0
+1026 0511 push         (0, 30)
+1027 0454              9
+1028 0511 push         (0, 14)
+1029 01f8              0
+1030 0511 push         (0, 30)
+1031 0454              5
+1032 0511 push         (0, 8)
+1033 01f8              0
+1034 0511 push         (0, 30)
+1035 0454              1
+1036 0713 branch       2
+1037 0511 push         (0, 1)
+1038 0592 istore       6
+1039 035e iload        5
+1040 025a sload        0
+1041 035e iload        6
+1042 0511 push         (0, 30)
+1043 0511 push         (0, 15)
+1044 0511 push         (0, 30)
+1045 0511 push         (0, 13)
+1046 0511 push         (0, 30)
+1047 0511 push         (0, 18)
+1048 0895 gosub        13296
+1049 0895 gosub        13291
+1050 0717 sstore       0
+1051 0592 istore       5
+1052 0511 push         (0, 0)
+1053 0592 istore       6
+1054 0511 push         (0, 11)
+1055 01f8              0
+1056 0511 push         (0, 40)
+1057 0454              5
+1058 0511 push         (0, 12)
+1059 01f8              0
+1060 0511 push         (0, 40)
+1061 0454              1
+1062 0713 branch       2
+1063 0511 push         (0, 1)
+1064 0592 istore       6
+1065 035e iload        5
+1066 025a sload        0
+1067 035e iload        6
+1068 0511 push         (0, 40)
+1069 0511 push         (0, 17)
+1070 0511 push         (0, 40)
+1071 0511 push         (0, 11)
+1072 0895 gosub        13295
+1073 0895 gosub        13291
+1074 0717 sstore       0
+1075 0592 istore       5
+1076 0511 push         (0, 0)
+1077 0592 istore       6
+1078 0511 push         (0, 17)
+1079 01f8              0
+1080 0511 push         (0, 45)
+1081 0454              5
+1082 0511 push         (0, 21)
+1083 01f8              0
+1084 0511 push         (0, 50)
+1085 0454              1
+1086 0713 branch       2
+1087 0511 push         (0, 1)
+1088 0592 istore       6
+1089 035e iload        5
+1090 025a sload        0
+1091 035e iload        6
+1092 0511 push         (0, 45)
+1093 0511 push         (0, 10)
+1094 0511 push         (0, 50)
+1095 0511 push         (0, 23)
+1096 0895 gosub        13295
+1097 0895 gosub        13291
+1098 0717 sstore       0
+1099 0592 istore       5
+1100 0511 push         (0, 0)
+1101 0592 istore       6
+1102 0511 push         (0, 23)
+1103 01f8              0
+1104 0511 push         (0, 6)
+1105 01f8              0
+1106 001d add          0
+1107 0511 push         (0, 5)
+1108 01f8              0
+1109 001d add          0
+1110 0511 push         (0, 20)
+1111 01f8              0
+1112 001d add          0
+1113 0511 push         (0, 200)
+1114 0454              1
+1115 0713 branch       2
+1116 0511 push         (0, 1)
+1117 0592 istore       6
+1118 035e iload        5
+1119 025a sload        0
+1120 035e iload        6
+1121 0511 push         (2, 'A combined total of 200 Summoning, Magic, Prayer and Runecrafting')
+1122 0895 gosub        13291
+1123 0717 sstore       0
+1124 0592 istore       5
+1125 0511 push         (0, 0)
+1126 0592 istore       6
+1127 0511 push         (0, 8)
+1128 01f8              0
+1129 0511 push         (0, 30)
+1130 0454              1
+1131 0713 branch       2
+1132 0511 push         (0, 1)
+1133 0592 istore       6
+1134 035e iload        5
+1135 025a sload        0
+1136 035e iload        6
+1137 0511 push         (0, 30)
+1138 0511 push         (0, 18)
+1139 0895 gosub        13294
+1140 0895 gosub        13291
+1141 0717 sstore       0
+1142 0592 istore       5
+1143 0511 push         (0, 0)
+1144 0592 istore       6
+1145 0511 push         (0, 10)
+1146 01f8              0
+1147 0511 push         (0, 30)
+1148 0454              1
+1149 0713 branch       2
+1150 0511 push         (0, 1)
+1151 0592 istore       6
+1152 035e iload        5
+1153 025a sload        0
+1154 035e iload        6
+1155 0511 push         (0, 30)
+1156 0511 push         (0, 15)
+1157 0895 gosub        13294
+1158 0895 gosub        13291
+1159 0717 sstore       0
+1160 0592 istore       5
+1161 0511 push         (0, 0)
+1162 0592 istore       6
+1163 0511 push         (0, 14)
+1164 01f8              0
+1165 0511 push         (0, 30)
+1166 0454              1
+1167 0713 branch       2
+1168 0511 push         (0, 1)
+1169 0592 istore       6
+1170 035e iload        5
+1171 025a sload        0
+1172 035e iload        6
+1173 0511 push         (0, 30)
+1174 0511 push         (0, 13)
+1175 0895 gosub        13294
+1176 0895 gosub        13291
+1177 0717 sstore       0
+1178 0592 istore       5
+1179 0511 push         (0, 0)
+1180 0592 istore       6
+1181 0511 push         (0, 8)
+1182 01f8              0
+1183 0511 push         (0, 60)
+1184 0454              9
+1185 0511 push         (0, 10)
+1186 01f8              0
+1187 0511 push         (0, 60)
+1188 0454              5
+1189 0511 push         (0, 14)
+1190 01f8              0
+1191 0511 push         (0, 60)
+1192 0454              1
+1193 0713 branch       2
+1194 0511 push         (0, 1)
+1195 0592 istore       6
+1196 035e iload        5
+1197 025a sload        0
+1198 035e iload        6
+1199 0511 push         (0, 60)
+1200 0511 push         (0, 18)
+1201 0511 push         (0, 60)
+1202 0511 push         (0, 15)
+1203 0511 push         (0, 60)
+1204 0511 push         (0, 13)
+1205 0895 gosub        13296
+1206 0895 gosub        13291
+1207 0717 sstore       0
+1208 0592 istore       5
+1209 0713 branch       377
+1210 0895 gosub        2761
+1211 0511 push         (0, 40)
+1212 0454              1
+1213 0713 branch       2
+1214 0511 push         (0, 1)
+1215 0592 istore       6
+1216 035e iload        5
+1217 025a sload        0
+1218 035e iload        6
+1219 0511 push         (2, 'Total skill level: 40 or above')
+1220 0895 gosub        13291
+1221 0717 sstore       0
+1222 0592 istore       5
+1223 0713 branch       363
+1224 0895 gosub        2761
+1225 0511 push         (0, 60)
+1226 0454              1
+1227 0713 branch       2
+1228 0511 push         (0, 1)
+1229 0592 istore       6
+1230 035e iload        5
+1231 025a sload        0
+1232 035e iload        6
+1233 0511 push         (2, 'Total skill level: 60 or above')
+1234 0895 gosub        13291
+1235 0717 sstore       0
+1236 0592 istore       5
+1237 0713 branch       349
+1238 0511 push         (0, 2)
+1239 01f8              0
+1240 0511 push         (0, 60)
+1241 0454              5
+1242 0511 push         (0, 16)
+1243 01f8              0
+1244 0511 push         (0, 60)
+1245 0454              1
+1246 0713 branch       2
+1247 0511 push         (0, 1)
+1248 0592 istore       6
+1249 035e iload        5
+1250 025a sload        0
+1251 035e iload        6
+1252 0511 push         (2, 'Access to the God Wars dungeon')
+1253 0895 gosub        13291
+1254 0717 sstore       0
+1255 0592 istore       5
+1256 0713 branch       330
+1257 0511 push         (0, 37614)
+1258 0895 gosub        259
+1259 0511 push         (0, 0)
+1260 00ab              4
+1261 0030 getvarbit    8347648
+1262 0511 push         (0, 1)
+1263 0647 branch_eq    1
+1264 0713 branch       2
+1265 0511 push         (0, 1)
+1266 0592 istore       6
+1267 035e iload        5
+1268 025a sload        0
+1269 035e iload        6
+1270 0511 push         (2, 'You must have found all parts and assembled the Ancient Sigil')
+1271 0895 gosub        13291
+1272 0717 sstore       0
+1273 0592 istore       5
+1274 0713 branch       312
+1275 0511 push         (0, 13)
+1276 01f8              0
+1277 0511 push         (0, 70)
+1278 0454              5
+1279 0511 push         (0, 22)
+1280 01f8              0
+1281 0511 push         (0, 59)
+1282 0454              1
+1283 0713 branch       2
+1284 0511 push         (0, 1)
+1285 0592 istore       6
+1286 035e iload        5
+1287 025a sload        0
+1288 035e iload        6
+1289 0511 push         (0, 70)
+1290 0511 push         (0, 14)
+1291 0511 push         (0, 59)
+1292 0511 push         (0, 22)
+1293 0895 gosub        13295
+1294 0895 gosub        13291
+1295 0717 sstore       0
+1296 0592 istore       5
+1297 0713 branch       289
+1298 0030 getvarbit    6979840
+1299 0511 push         (0, 35)
+1300 0454              4
+1301 0030 getvarbit    6980096
+1302 0511 push         (0, 45)
+1303 0454              1
+1304 0713 branch       2
+1305 0511 push         (0, 1)
+1306 0592 istore       6
+1307 035e iload        5
+1308 025a sload        0
+1309 035e iload        6
+1310 0511 push         (0, 210)
+1311 0895 gosub        13299
+1312 0895 gosub        13291
+1313 0717 sstore       0
+1314 0592 istore       5
+1315 0713 branch       271
+1316 0511 push         (0, 13)
+1317 01f8              0
+1318 0511 push         (0, 10)
+1319 0454              5
+1320 0511 push         (0, 12)
+1321 01f8              0
+1322 0511 push         (0, 12)
+1323 0454              1
+1324 0713 branch       2
+1325 0511 push         (0, 1)
+1326 0592 istore       6
+1327 035e iload        5
+1328 025a sload        0
+1329 035e iload        6
+1330 0511 push         (0, 10)
+1331 0511 push         (0, 14)
+1332 0511 push         (0, 12)
+1333 0511 push         (0, 11)
+1334 0895 gosub        13295
+1335 0895 gosub        13291
+1336 0717 sstore       0
+1337 0592 istore       5
+1338 0713 branch       248
+1339 0030 getvarbit    6988800
+1340 0511 push         (0, 1)
+1341 0647 branch_eq    1
+1342 0713 branch       2
+1343 0511 push         (0, 1)
+1344 0592 istore       6
+1345 035e iload        5
+1346 025a sload        0
+1347 035e iload        6
+1348 0511 push         (0, 213)
+1349 0895 gosub        13299
+1350 0895 gosub        13291
+1351 0717 sstore       0
+1352 0592 istore       5
+1353 0511 push         (0, 0)
+1354 0592 istore       6
+1355 0511 push         (0, 34394)
+1356 0895 gosub        259
+1357 0511 push         (0, 0)
+1358 00ab              1
+1359 0713 branch       2
+1360 0511 push         (0, 1)
+1361 0592 istore       6
+1362 035e iload        5
+1363 025a sload        0
+1364 035e iload        6
+1365 0511 push         (2, 'Cadava potion')
+1366 0895 gosub        13291
+1367 0717 sstore       0
+1368 0592 istore       5
+1369 0713 branch       217
+1370 0030 getvarbit    6988800
+1371 0511 push         (0, 1)
+1372 0647 branch_eq    1
+1373 0713 branch       2
+1374 0511 push         (0, 1)
+1375 0592 istore       6
+1376 035e iload        5
+1377 025a sload        0
+1378 035e iload        6
+1379 0511 push         (0, 213)
+1380 0895 gosub        13299
+1381 0895 gosub        13291
+1382 0717 sstore       0
+1383 0592 istore       5
+1384 0713 branch       202
+1385 0030 getvarbit    6984704
+1386 0511 push         (0, 25)
+1387 0454              1
+1388 0713 branch       2
+1389 0511 push         (0, 1)
+1390 0592 istore       6
+1391 035e iload        5
+1392 025a sload        0
+1393 035e iload        6
+1394 0511 push         (0, 212)
+1395 0895 gosub        13299
+1396 0895 gosub        13291
+1397 0717 sstore       0
+1398 0592 istore       5
+1399 0713 branch       187
+1400 0030 getvarbit    6986496
+1401 0511 push         (0, 40)
+1402 0454              1
+1403 0713 branch       2
+1404 0511 push         (0, 1)
+1405 0592 istore       6
+1406 035e iload        5
+1407 025a sload        0
+1408 035e iload        6
+1409 0511 push         (0, 213)
+1410 0895 gosub        13299
+1411 0895 gosub        13291
+1412 0717 sstore       0
+1413 0592 istore       5
+1414 0713 branch       172
+1415 0030 getvarbit    6984704
+1416 0511 push         (0, 100)
+1417 0454              1
+1418 0713 branch       2
+1419 0511 push         (0, 1)
+1420 0592 istore       6
+1421 035e iload        5
+1422 025a sload        0
+1423 035e iload        6
+1424 0511 push         (0, 213)
+1425 0895 gosub        13299
+1426 0895 gosub        13291
+1427 0717 sstore       0
+1428 0592 istore       5
+1429 0713 branch       157
+1430 0895 gosub        1432
+1431 035e iload        9
+1432 0511 push         (0, 2233)
+1433 0540              0
+1434 0454              1
+1435 0713 branch       2
+1436 0511 push         (0, 1)
+1437 0592 istore       6
+1438 035e iload        5
+1439 025a sload        0
+1440 035e iload        6
+1441 0511 push         (2, 'You need a combat level of at least ')
+1442 035e iload        9
+1443 0511 push         (0, 2233)
+1444 0540              0
+1445 0511 push         (0, 10)
+1446 02b5              0
+1447 0267              2
+1448 0895 gosub        13291
+1449 0717 sstore       0
+1450 0592 istore       5
+1451 0713 branch       135
+1452 0030 getvarbit    1218304
+1453 0511 push         (0, 3)
+1454 0454              1
+1455 0713 branch       2
+1456 0511 push         (0, 1)
+1457 0592 istore       6
+1458 035e iload        5
+1459 025a sload        0
+1460 035e iload        6
+1461 0511 push         (2, 'You need to find and free Skaldrun from the frozen floors in Daemonheim.')
+1462 0895 gosub        13291
+1463 0717 sstore       0
+1464 0592 istore       5
+1465 0713 branch       121
+1466 0895 gosub        3550
+1467 0511 push         (0, 0)
+1468 0647 branch_eq    1
+1469 0713 branch       3
+1470 0511 push         (0, 1)
+1471 0592 istore       6
+1472 0713 branch       6
+1473 0030 getvarbit    11468800
+1474 0511 push         (0, 1)
+1475 0647 branch_eq    1
+1476 0713 branch       2
+1477 0511 push         (0, 1)
+1478 0592 istore       6
+1479 035e iload        5
+1480 025a sload        0
+1481 035e iload        6
+1482 0511 push         (2, 'You need to pick up coins dropped by a monster defeated by you.')
+1483 0895 gosub        13291
+1484 0717 sstore       0
+1485 0592 istore       5
+1486 0713 branch       100
+1487 0895 gosub        3550
+1488 0511 push         (0, 0)
+1489 0647 branch_eq    1
+1490 0713 branch       3
+1491 0511 push         (0, 1)
+1492 0592 istore       6
+1493 0713 branch       6
+1494 0030 getvarbit    11469056
+1495 0511 push         (0, 1)
+1496 0647 branch_eq    1
+1497 0713 branch       2
+1498 0511 push         (0, 1)
+1499 0592 istore       6
+1500 035e iload        5
+1501 025a sload        0
+1502 035e iload        6
+1503 0511 push         (2, 'You need to pick up bones dropped by a monster defeated by you.')
+1504 0895 gosub        13291
+1505 0717 sstore       0
+1506 0592 istore       5
+1507 0713 branch       79
+1508 0895 gosub        3550
+1509 0511 push         (0, 0)
+1510 0647 branch_eq    1
+1511 0713 branch       3
+1512 0511 push         (0, 1)
+1513 0592 istore       6
+1514 0713 branch       6
+1515 0030 getvarbit    11474688
+1516 0511 push         (0, 1)
+1517 0647 branch_eq    1
+1518 0713 branch       2
+1519 0511 push         (0, 1)
+1520 0592 istore       6
+1521 035e iload        5
+1522 025a sload        0
+1523 035e iload        6
+1524 0511 push         (2, 'You need to complete the Burthorpe introduction path or start a lap of the Burthorpe agility course.')
+1525 0895 gosub        13291
+1526 0717 sstore       0
+1527 0592 istore       5
+1528 0713 branch       58
+1529 0895 gosub        3550
+1530 0511 push         (0, 0)
+1531 0647 branch_eq    1
+1532 0713 branch       3
+1533 0511 push         (0, 1)
+1534 0592 istore       6
+1535 0713 branch       6
+1536 0030 getvarbit    11475456
+1537 0511 push         (0, 1)
+1538 0647 branch_eq    1
+1539 0713 branch       2
+1540 0511 push         (0, 1)
+1541 0592 istore       6
+1542 035e iload        5
+1543 025a sload        0
+1544 035e iload        6
+1545 0511 push         (2, 'You need to complete the Burthorpe introduction path or buy a bird snare.')
+1546 0895 gosub        13291
+1547 0717 sstore       0
+1548 0592 istore       5
+1549 0713 branch       37
+1550 035e iload        9
+1551 0511 push         (0, 1345)
+1552 0540              0
+1553 0511 push         (0, 0)
+1554 00ab              1
+1555 0713 branch       15
+1556 035e iload        9
+1557 0511 push         (0, 1345)
+1558 0540              0
+1559 0895 gosub        13293
+1560 0717 sstore       0
+1561 0511 push         (2, 'Achievement #')
+1562 035e iload        0
+1563 0511 push         (0, 10)
+1564 02b5              0
+1565 0511 push         (2, ' (.quest: ')
+1566 025a sload        0
+1567 0511 push         (2, ') has param=quest_requires_special,true but no case in [proc,cheevo_special_requirements].')
+1568 0267              5
+1569 0895 gosub        12478
+1570 0713 branch       13
+1571 035e iload        9
+1572 0511 push         (0, 6410)
+1573 0540              0
+1574 0717 sstore       0
+1575 0511 push         (2, 'Achievement #')
+1576 035e iload        0
+1577 0511 push         (0, 10)
+1578 02b5              0
+1579 0511 push         (2, ' (')
+1580 025a sload        0
+1581 0511 push         (2, ")'s special requirement case is missing from [proc,cheevo_special_requirements].")
+1582 0267              5
+1583 0895 gosub        12478
+1584 0511 push         (0, 0)
+1585 0511 push         (2, '')
+1586 0495 return       0
+1587 025a sload        0
+1588 025f              0
+1589 0511 push         (0, 0)
+1590 00ab              1
+1591 0713 branch       4
+1592 025a sload        0
+1593 0511 push         (2, '<br>')
+1594 0267              2
+1595 0717 sstore       0
+1596 035e iload        5
+1597 025a sload        0
+1598 0495 return       0
+1599 0511 push         (0, 0)
+1600 0511 push         (2, '')
+1601 0495 return       0
+SWITCHES [{23: 1, 249: 1, 1213: 1, 1094: 1, 167: 1, 961: 1, 147: 1, 294: 1, 1737: 1, 12: 9, 49: 17, 1105: 25, 1107: 46, 1117: 61, 1181: 70, 1146: 85, 1168: 108, 177: 146, 1835: 146, 178: 160, 180: 174, 1795: 174, 316: 188, 321: 202, 322: 216, 323: 230, 417: 244, 107: 324, 980: 346, 982: 375, 991: 390, 990: 404, 248: 434, 1707: 434, 1205: 448, 1210: 448, 1211: 448, 1212: 448, 1219: 448, 1220: 448, 1222: 448, 1223: 448, 1227: 448, 1207: 463, 1209: 478, 1217: 486, 1218: 494, 1224: 494, 1249: 509, 1251: 527, 1253: 535, 1927: 535, 1888: 535, 1258: 544, 1226: 552, 276: 586, 1792: 586, 281: 600, 285: 614, 1704: 622, 1981: 637, 1975: 652, 1973: 681, 1961: 690, 1956: 705, 1955: 722, 1953: 737, 1945: 766, 1944: 791, 1924: 806, 1918: 821, 1917: 836, 1903: 871, 1902: 886, 1863: 901, 1837: 915, 380: 1155, 410: 1169, 3165: 1183, 3167: 1183, 3164: 1183, 3126: 1183, 3135: 1183, 3137: 1183, 3141: 1183, 3146: 1183, 3147: 1183, 3154: 1183, 3157: 1183, 3133: 1202, 3153: 1202, 3184: 1220, 3271: 1243, 3276: 1243, 3281: 1243, 3278: 1261, 3275: 1284, 3288: 1315, 3277: 1330, 3279: 1345, 3287: 1360, 818: 1375, 819: 1375, 820: 1375, 822: 1375, 928: 1397, 933: 1397, 4037: 1411, 4038: 1432, 4039: 1432, 4040: 1432, 4041: 1453, 4042: 1453, 4043: 1453, 4044: 1453, 4045: 1453, 4046: 1453, 4047: 1453, 4051: 1474, 4052: 1474, 4053: 1474}]

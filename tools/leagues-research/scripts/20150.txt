@@ -1,0 +1,49 @@
+// script 20150  args int=3 str=0 callers=2734
+0000 getvar                       3152384 ; varp 12314
+0001 push                         0
+0002 op947_ab                     1
+0003 branch                       39
+0004 iload                        1
+0005 op947_46b                    0
+0006 switch                       0
+0007 branch                       11
+0008 getvarbit                    15761920 ; varbit 61570
+0009 push                         1
+0010 branch_eq                    1
+0011 branch                       6
+0012 push                         1
+0013 iload                        2
+0014 push                         2
+0015 divide                       0
+0016 max                          0
+0017 istore                       2
+0018 branch                       24
+0019 iload                        0
+0020 op947_46b                    0
+0021 switch                       1
+0022 branch                       11
+0023 getvarbit                    14955520 ; varbit 58420
+0024 push                         1
+0025 branch_eq                    1
+0026 branch                       6
+0027 push                         1
+0028 iload                        2
+0029 push                         2
+0030 divide                       0
+0031 max                          0
+0032 istore                       2
+0033 branch                       9
+0034 iload                        0
+0035 switch                       2
+0036 branch                       6
+0037 gosub                        20969
+0038 push                         1
+0039 branch_eq                    1
+0040 branch                       2
+0041 push                         -1
+0042 istore                       2
+0043 iload                        2
+0044 return                       0
+0045 push                         0
+0046 return                       0
+SWITCHES [{"3028":1},{"4609":1},{"55638":1,"55639":1,"55640":1,"55641":1,"55642":1,"55643":1,"55644":1,"55645":1,"55646":1,"55647":1,"55648":1,"55649":1,"55650":1,"55651":1,"55652":1,"55653":1,"55654":1,"55655":1,"55656":1,"55657":1,"55658":1,"55659":1,"55660":1,"55661":1,"55662":1,"55663":1,"55664":1,"55665":1,"55666":1}]

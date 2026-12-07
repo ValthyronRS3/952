@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "ns": 100,
+        "title": "Update:Abyssal Slayer Creatures: Coming February 28th",
+        "missing": true
+      },
+      {
+        "ns": 11,
+        "title": "Template talk:Abyssal Parasite",
+        "missing": true
+      },
+      {
+        "pageid": 1104021,
+        "ns": 0,
+        "title": "Basic attacks",
+        "revisions": [
+          {
+            "revid": 37159835,
+            "parentid": 36969855,
+            "timestamp": "2026-08-20T01:39:47Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "'''Basic attacks''' are a subcategory of [[basic abilities]] in [[combat]]. All basic attacks operate on a fixed 1.8 second [[global cooldown]]. They have no level requirements and are single-target abilities.\n\nBasic attacks are automatically triggered during combat unless this is toggled off in the section [[Settings/Combat & Action Bar/Combat Mode|Combat & Action Bar > Combat Mode]] of the [[Settings#Gameplay|Gameplay settings]].\n\nHowever, during [[Revolution]], basic attacks are never used unless there are no other useable abilities within the [[action bar]]'s specified Revolution size, even if basic attacks are placed first in the action bar.\n\nLike all other basic abilities, they generate 9% [[adrenaline]] per cast. \n\n==List of basic attacks==\n{{AbilityList|type=Basic|cat=Basic attacks}}\n\n==Adrenaline interactions==\nAs they are a subset of [[basic abilities]], any effect that applies to a basic ability will also apply to a basic attack. For example:\n* [[Fury of the Small]] increases the adrenaline gain by +1% for a total of 10%.\n* [[Impatient]] has a chance to increase the adrenaline gain by +3% for a total of 12% (or 13% with Fury of the Small).\n\nHowever, they also have a specific interaction with the [[Invigorating]] perk which increases their adrenaline gain by 5% per rank. This is applied multiplicatively, after any adrenaline gain from the above two effects. Therefore:\n* [[Fury of the Small]] and [[Invigorating]] 4 cause basic attacks to generate 12% adrenaline.\n* An [[Impatient]] proc and [[Invigorating]] 4 cause basic attacks to generate 14.4% adrenaline.\n* [[Fury of the Small]], an [[Impatient]] proc, and [[Invigorating]] 4 cause basic attacks to generate 15.6% adrenaline.\n\n==Development history==\nWith [[Necromancy]] release in [[2023]], a [[Necromancy (ability)|Necromancy basic attack]] was introduced, which is a visible [[basic abilities|basic ability]] that operates within the global cooldown. At the time, the Necromancy basic attack was not considered to be a basic ability, meaning it did not gain increased adrenaline from [[Fury of the Small]] and [[Impatient]].\n\nIn the [[Combat Style Modernisation|2026 Combat Style Modernisation]] update, [[Magic (ability)|Magic]], [[Ranged (ability)|Ranged]], and [[Attack (ability)|Melee]] basic attacks have been added to [[Magic]], [[Ranged]], and [[Melee]] respectively, fully replacing [[auto-attacks]]. All four basic attacks were then considered to be standard basic abilities, allowing them to benefit from effects that involve basic abilities.\n\nWith all basic attacks operating on a fixed 1.8 second global cooldown, individual [[Attack rate#Development history|weapon speeds]] are no longer functionally relevant.\n\n==Update history==\n{{UH|\n* {{UL|type=patch|update=DailyScape Overhaul & Free Runemetrics for Members|date=16 March 2026}}\n** Fixed a small animation issue with the Magic basic attack.\n** Basic attack now lights up when you're unarmed in the ability book/on the action bar\n}}\n\n{{Combat articles}}\n[[Category:Basic attacks| ]]"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

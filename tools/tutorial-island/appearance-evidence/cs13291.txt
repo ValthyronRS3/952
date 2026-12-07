@@ -1,0 +1,33 @@
+0000 025a sload        0
+0001 025f              0
+0002 0511 push         (0, 0)
+0003 00ab              1
+0004 0713 branch       4
+0005 025a sload        0
+0006 0511 push         (2, '<br>')
+0007 0267              2
+0008 0717 sstore       0
+0009 035e iload        1
+0010 0511 push         (0, 1)
+0011 0647 branch_eq    1
+0012 0713 branch       9
+0013 025a sload        0
+0014 0511 push         (2, '<str=FFFFFE>')
+0015 025a sload        1
+0016 0267              3
+0017 0717 sstore       0
+0018 035e iload        0
+0019 025a sload        0
+0020 0495 return       0
+0021 0713 branch       7
+0022 025a sload        0
+0023 025a sload        1
+0024 0267              2
+0025 0717 sstore       0
+0026 0511 push         (0, 0)
+0027 025a sload        0
+0028 0495 return       0
+0029 0511 push         (0, 0)
+0030 0511 push         (2, '')
+0031 0495 return       0
+SWITCHES []

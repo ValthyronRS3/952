@@ -1,0 +1,280 @@
+// script 20244  args int=1 str=0 callers=
+0000 getvar                       3152384 ; varp 12314
+0001 gosub                        20117
+0002 istore                       1
+0003 iload                        1
+0004 gosub                        20132
+0005 push                         0
+0006 branch_eq                    1
+0007 branch                       1
+0008 return                       0
+0009 getvarbit                    14951936 ; varbit 58406
+0010 push                         0
+0011 branch_eq                    4
+0012 getvarbit                    15743488 ; varbit 61498
+0013 push                         0
+0014 branch_eq                    1
+0015 branch                       8
+0016 gosub                        20147
+0017 push                         20244
+0018 iload                        0
+0019 push                         "i"
+0020 iload                        0
+0021 op947_56b                    0
+0022 return                       0
+0023 branch                       4
+0024 push                         -1
+0025 push                         ""
+0026 iload                        0
+0027 op947_56b                    0
+0028 push                         4227654
+0029 istore                       2
+0030 push                         6734126
+0031 istore                       3
+0032 push                         ""
+0033 sstore                       0
+0034 push                         86
+0035 istore                       4
+0036 push                         90
+0037 istore                       5
+0038 push                         2
+0039 istore                       6
+0040 iload                        0
+0041 op947_5                      0
+0042 iload                        1
+0043 push                         1335744
+0044 push                         0
+0045 db_getfield                  0
+0046 istore                       7
+0047 getvarbit                    14951936 ; varbit 58406
+0048 getvarbit                    14951680 ; varbit 58405
+0049 op947_730                    0
+0050 istore                       8
+0051 iload                        7
+0052 op947_891                    0
+0053 getvarbit                    14951680 ; varbit 58405
+0054 op947_730                    0
+0055 istore                       9
+0056 getvarbit                    15742208 ; varbit 61493
+0057 istore                       10
+0058 push                         0
+0059 setvarbit                    15742208 ; varbit 61493
+0060 gosub                        20245
+0061 istore                       11
+0062 iload                        11
+0063 push                         -1
+0064 branch_ne                    1
+0065 branch                       18
+0066 push                         "A relic is ready to unlock!"
+0067 sstore                       0
+0068 iload                        0
+0069 push                         0
+0070 iload                        6
+0071 push                         1
+0072 push                         1
+0073 push                         35251
+0074 sload                        0
+0075 iload                        2
+0076 iload                        3
+0077 gosub                        20246
+0078 op947_7ca                    0
+0079 iload                        6
+0080 push                         26
+0081 add                          0
+0082 istore                       6
+0083 branch                       37
+0084 push                         "Earn "
+0085 iload                        8
+0086 iload                        9
+0087 op947_730                    0
+0088 push                         1
+0089 op947_6a4                    0
+0090 push                         " points to unlock the next relic."
+0091 op947_267                    3
+0092 sstore                       0
+0093 iload                        9
+0094 push                         0
+0095 op947_3f2                    1
+0096 branch                       9
+0097 iload                        4
+0098 push                         28
+0099 op947_730                    0
+0100 istore                       4
+0101 iload                        5
+0102 push                         28
+0103 op947_730                    0
+0104 istore                       5
+0105 branch                       15
+0106 iload                        0
+0107 push                         0
+0108 iload                        6
+0109 iload                        8
+0110 iload                        9
+0111 push                         35251
+0112 sload                        0
+0113 iload                        2
+0114 iload                        3
+0115 gosub                        20246
+0116 op947_7ca                    0
+0117 iload                        6
+0118 push                         26
+0119 add                          0
+0120 istore                       6
+0121 push                         1
+0122 setvarbit                    15742208 ; varbit 61493
+0123 gosub                        3979
+0124 istore                       11
+0125 getvarbit                    15743488 ; varbit 61498
+0126 getvarbit                    427008 ; varbit 1668
+0127 op947_730                    0
+0128 istore                       8
+0129 getvarbit                    15743232 ; varbit 61497
+0130 getvarbit                    427008 ; varbit 1668
+0131 op947_730                    0
+0132 istore                       9
+0133 iload                        11
+0134 push                         -1
+0135 branch_ne                    1
+0136 branch                       18
+0137 push                         "A blessing is ready to unlock!"
+0138 sstore                       0
+0139 iload                        0
+0140 push                         1
+0141 iload                        6
+0142 push                         1
+0143 push                         1
+0144 push                         36309
+0145 sload                        0
+0146 iload                        2
+0147 iload                        3
+0148 gosub                        20246
+0149 op947_7ca                    0
+0150 iload                        6
+0151 push                         28
+0152 add                          0
+0153 istore                       6
+0154 branch                       37
+0155 push                         "Complete "
+0156 iload                        8
+0157 iload                        9
+0158 op947_730                    0
+0159 push                         1
+0160 op947_6a4                    0
+0161 push                         " blessing tasks to unlock the next blessing."
+0162 op947_267                    3
+0163 sstore                       0
+0164 iload                        9
+0165 push                         0
+0166 op947_3f2                    1
+0167 branch                       9
+0168 iload                        4
+0169 push                         28
+0170 op947_730                    0
+0171 istore                       4
+0172 iload                        5
+0173 push                         28
+0174 op947_730                    0
+0175 istore                       5
+0176 branch                       15
+0177 iload                        0
+0178 push                         1
+0179 iload                        6
+0180 iload                        8
+0181 iload                        9
+0182 push                         36309
+0183 sload                        0
+0184 iload                        2
+0185 iload                        3
+0186 gosub                        20246
+0187 op947_7ca                    0
+0188 iload                        6
+0189 push                         28
+0190 add                          0
+0191 istore                       6
+0192 iload                        1
+0193 push                         1335648
+0194 push                         0
+0195 db_getfield                  0
+0196 istore                       12
+0197 push                         0
+0198 istore                       13
+0199 getvarbit                    14947584 ; varbit 58389
+0200 istore                       14
+0201 getvarbit                    14947328 ; varbit 58388
+0202 iload                        12
+0203 gosub                        3977
+0204 push                         1
+0205 branch_eq                    1
+0206 branch                       38
+0207 push                         0
+0208 push                         0
+0209 iload                        12
+0210 getvarbit                    14947328 ; varbit 58388
+0211 op947_67c                    0
+0212 istore                       13
+0213 iload                        14
+0214 iload                        13
+0215 op947_ab                     1
+0216 branch                       3
+0217 push                         "A region is ready to unlock!"
+0218 sstore                       0
+0219 branch                       9
+0220 push                         "Complete "
+0221 iload                        13
+0222 iload                        14
+0223 op947_730                    0
+0224 push                         1
+0225 op947_6a4                    0
+0226 push                         " tasks to unlock the next region."
+0227 op947_267                    3
+0228 sstore                       0
+0229 iload                        0
+0230 push                         2
+0231 iload                        6
+0232 iload                        13
+0233 iload                        14
+0234 push                         8660
+0235 sload                        0
+0236 iload                        2
+0237 iload                        3
+0238 gosub                        20246
+0239 op947_7ca                    0
+0240 iload                        6
+0241 push                         28
+0242 add                          0
+0243 istore                       6
+0244 branch                       8
+0245 iload                        4
+0246 push                         32
+0247 op947_730                    0
+0248 istore                       4
+0249 iload                        5
+0250 push                         32
+0251 op947_730                    0
+0252 istore                       5
+0253 push                         0
+0254 iload                        4
+0255 push                         0
+0256 push                         0
+0257 push                         89194506
+0258 op947_7c5                    0
+0259 push                         0
+0260 iload                        5
+0261 push                         1
+0262 push                         0
+0263 push                         89194507
+0264 op947_7c5                    0
+0265 push                         0
+0266 push                         125
+0267 push                         90
+0268 iload                        5
+0269 op947_730                    0
+0270 op947_730                    0
+0271 push                         1
+0272 push                         1
+0273 push                         89194507
+0274 op947_55                     0
+0275 iload                        10
+0276 setvarbit                    15742208 ; varbit 61493
+0277 return                       0
+SWITCHES []

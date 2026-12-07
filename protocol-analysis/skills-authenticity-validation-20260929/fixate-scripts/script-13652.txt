@@ -1,0 +1,117 @@
+SCRIPT 13652 SWITCHES [{41091: 1, 41090: 3, 41089: 6}]
+0 0511 push         (0, 0)
+1 0592 istore       4
+2 035e iload        3
+3 051a switch       0
+4 0713 branch       7
+5 0495 return       0
+6 0713 branch       5
+7 0511 push         (0, 15)
+8 0592 istore       4
+9 0713 branch       2
+10 0511 push         (0, 10)
+11 0592 istore       4
+12 0511 push         (0, 13653)
+13 0511 push         (0, 7255)
+14 0511 push         (0, 1)
+15 0511 push         (2, 'Y')
+16 035e iload        0
+17 051c              0
+18 035e iload        1
+19 035e iload        2
+20 051e multiply     0
+21 0592 istore       5
+22 035e iload        0
+23 054e              0
+24 035e iload        2
+25 0585 divide       0
+26 0592 istore       6
+27 035e iload        0
+28 087a              0
+29 035e iload        1
+30 0585 divide       0
+31 0592 istore       7
+32 0511 push         (0, 0)
+33 0592 istore       8
+34 0511 push         (2, '')
+35 0717 sstore       0
+36 035e iload        0
+37 07b2              0
+38 0592 istore       9
+39 035e iload        4
+40 035e iload        5
+41 03f2              1
+42 0713 branch       72
+43 035e iload        0
+44 0511 push         (0, 5)
+45 035e iload        9
+46 0691              0
+47 0511 push         (0, 36)
+48 0511 push         (0, 32)
+49 0511 push         (0, 0)
+50 0511 push         (0, 0)
+51 08c3              0
+52 035e iload        7
+53 035e iload        4
+54 035e iload        1
+55 00c2              0
+56 051e multiply     0
+57 0511 push         (0, 2)
+58 001d add          0
+59 035e iload        6
+60 035e iload        4
+61 035e iload        1
+62 0585 divide       0
+63 051e multiply     0
+64 0511 push         (0, 2)
+65 001d add          0
+66 0511 push         (0, 0)
+67 0511 push         (0, 0)
+68 0828              0
+69 035e iload        4
+70 0511 push         (0, 15)
+71 0454              1
+72 0713 branch       12
+73 0511 push         (2, 'You need to manufacture the tier 3 gizmo bag at an inventors workbench to unlock this slot.<br>')
+74 0511 push         (0, 41091)
+75 0511 push         (0, 2645)
+76 0354              0
+77 0511 push         (0, 10)
+78 02b5              0
+79 0511 push         (2, ' Invention required.')
+80 0267              3
+81 0717 sstore       0
+82 0511 push         (0, 31778)
+83 0834              0
+84 0713 branch       15
+85 035e iload        4
+86 0511 push         (0, 10)
+87 0454              1
+88 0713 branch       11
+89 0511 push         (2, 'You need to manufacture the tier 2 gizmo bag at an inventors workbench to unlock this slot.<br>')
+90 0511 push         (0, 41090)
+91 0511 push         (0, 2645)
+92 0354              0
+93 0511 push         (0, 10)
+94 02b5              0
+95 0511 push         (2, ' Invention required.')
+96 0267              3
+97 0717 sstore       0
+98 0511 push         (0, 31779)
+99 0834              0
+100 0511 push         (0, 3876)
+101 025a sload        0
+102 035e iload        0
+103 035e iload        9
+104 0511 push         (2, 'sii')
+105 0321              0
+106 035e iload        4
+107 0511 push         (0, 1)
+108 001d add          0
+109 0592 istore       4
+110 035e iload        9
+111 0511 push         (0, 1)
+112 001d add          0
+113 0592 istore       9
+114 0713 branch       -76
+115 0495 return       0

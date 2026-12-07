@@ -1,0 +1,8 @@
+SWITCHES []
+0 035e iload        1
+1 0511 push         (0, 1)
+2 0647 branch_eq    1
+3 0713 branch       2
+4 035e iload        0
+5 0195 setvar       35698176
+6 0495 return       0

@@ -1,0 +1,64 @@
+// script 18542  args int=1 str=0 callers=
+0000 iload                        0
+0001 gosub                        18543
+0002 istore                       1
+0003 iload                        0
+0004 push                         4153
+0005 branch_ne                    1
+0006 branch                       10
+0007 getvar                       3152384 ; varp 12314
+0008 push                         -1
+0009 branch_eq                    1
+0010 branch                       6
+0011 getvarbit                    15791360 ; varbit 61685
+0012 push                         1
+0013 branch_eq                    1
+0014 branch                       2
+0015 push                         0
+0016 return                       0
+0017 op947_34f                    0
+0018 push                         1
+0019 branch_eq                    1
+0020 branch                       27
+0021 getvarbit                    1105408 ; varbit 4318
+0022 push                         1
+0023 branch_eq                    6
+0024 push                         94
+0025 push                         12
+0026 op947_64                     0
+0027 push                         19669
+0028 branch_eq                    1
+0029 branch                       7
+0030 iload                        0
+0031 push                         4332
+0032 op947_354                    0
+0033 push                         100
+0034 push                         90
+0035 scale                        0
+0036 istore                       1
+0037 iload                        0
+0038 switch                       0
+0039 branch                       8
+0040 push                         0
+0041 iload                        1
+0042 push                         120
+0043 getvar                       2972672 ; varp 11612
+0044 multiply                     0
+0045 op947_730                    0
+0046 max                          0
+0047 istore                       1
+0048 getvarbit                    14977536 ; varbit 58506
+0049 push                         0
+0050 op947_ab                     1
+0051 branch                       6
+0052 getvarbit                    14978816 ; varbit 58511
+0053 push                         0
+0054 branch_eq                    1
+0055 branch                       2
+0056 push                         0
+0057 return                       0
+0058 iload                        1
+0059 return                       0
+0060 push                         0
+0061 return                       0
+SWITCHES [{"52053":1}]

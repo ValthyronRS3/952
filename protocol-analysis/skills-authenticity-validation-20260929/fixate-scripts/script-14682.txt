@@ -1,0 +1,31 @@
+SCRIPT 14682 SWITCHES [{1: 1, 2: 4, 3: 7, 4: 10, 5: 13, 6: 16, 7: 19, 8: 22}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       23
+3 0511 push         (2, 'Increases the amount of materials found')
+4 0495 return       0
+5 0713 branch       20
+6 0511 push         (2, 'Greatly increases the amount of materials found')
+7 0495 return       0
+8 0713 branch       17
+9 0511 push         (2, 'Guarantees the discovery of an artefact (2h+ only)')
+10 0495 return       0
+11 0713 branch       14
+12 0511 push         (2, 'Increases the chance of discovering artefacts')
+13 0495 return       0
+14 0713 branch       11
+15 0511 push         (2, 'Significantly increases the research speed')
+16 0495 return       0
+17 0713 branch       8
+18 0511 push         (2, '10% increase to Archaeology XP')
+19 0495 return       0
+20 0713 branch       5
+21 0511 push         (2, 'Happily works free of charge')
+22 0495 return       0
+23 0713 branch       2
+24 0511 push         (2, 'Gives a chance to obtain a tetracompass piece (research time/24)')
+25 0495 return       0
+26 0511 push         (2, '')
+27 0495 return       0
+28 0511 push         (2, '')
+29 0495 return       0

@@ -1,0 +1,81 @@
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine herring bubble
+|image = [[File:Divine herring bubble.png]]
+|release = [[24 March]] [[2014]]
+|update = Fate of the Gods
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 250
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to fish herring. Others may use your fishing bubble, and have a chance to give you additional fish in noted form when they do. Fishing requires a minimum Fishing level of 10.
+|weight = 0.5
+|leagueRegion = No
+|id = 31081
+|calcvalue = {GETotalqty¦name1=Flickering energy¦qty1=15¦name2=Raw herring¦qty2=20}
+}}
+[[File:Divine herring bubble detail.png|left|100px]]
+The '''Divine herring bubble''' is a [[divine location]] that could be created at level 11 [[Divination]], using 15 [[flickering energy]] and 20 [[raw herring]], giving 3 Divination experience. It can then be fished by anyone with a [[Fishing]] level of 10 or higher for raw herring, giving 30 Fishing experience each time. If anyone other than the owner fishes from it, the owner can randomly be awarded noted raw herring.
+
+==Fishing info==
+{{Fishing info
+|name = Divine herring bubble
+|level = 10
+|xp = 30
+|tool = No
+|bait = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 11
+|skill1boostable = 
+|skill1exp = 3
+|mat1 = Flickering energy
+|mat1img = Flickering energy 1.png
+|mat1qty = 15
+|mat2 = Raw herring
+|mat2qty = 20
+|output1 = Divine herring bubble
+|output1cost = No
+|bucket = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineFish|name=Raw herring|level=10|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Raw herring|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 11
+|category = divination
+|calcvalue = {#expr:{{GEP|Flickering energy|15}} + {{GEP|Raw herring|20}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=update|update=Fate of the Gods|date=24 March 2014}}
+** Added to game.
+}}
+
+{{Divine locations}}

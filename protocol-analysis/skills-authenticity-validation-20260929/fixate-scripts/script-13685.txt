@@ -1,0 +1,20 @@
+SCRIPT 13685 SWITCHES []
+0 0030 getvarbit    11555840
+1 0511 push         (0, 1)
+2 0647 branch_eq    1
+3 0713 branch       3
+4 0511 push         (2, 'Destroy')
+5 0495 return       0
+6 0713 branch       7
+7 0030 getvarbit    11555584
+8 0511 push         (0, 2)
+9 0647 branch_eq    1
+10 0713 branch       3
+11 0511 push         (2, 'Equip')
+12 0895 gosub        13687
+13 0495 return       0
+14 0511 push         (2, 'Withdraw')
+15 0895 gosub        13687
+16 0495 return       0
+17 0511 push         (2, '')
+18 0495 return       0

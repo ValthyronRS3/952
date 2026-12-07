@@ -1,0 +1,40 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 0 of 24 rows are blocked.
+#
+# 24 source rows -> 24 placed rows over 3 distinct ids (0 duplicate id+tile, 0 refused).
+28781	1974	1463	0	5	Abyssal beast	senntisten
+28781	1979	1458	0	5	Abyssal beast	senntisten
+28781	1974	1451	0	5	Abyssal beast	senntisten
+28781	1983	1451	0	5	Abyssal beast	senntisten
+28781	1988	1458	0	5	Abyssal beast	senntisten
+28781	1992	1464	0	5	Abyssal beast	senntisten
+28781	1991	1451	0	5	Abyssal beast	senntisten
+28781	1985	1463	0	5	Abyssal beast	senntisten
+29177	1990	1488	0	0	Abyssal lord	senntisten
+29177	1994	1503	0	0	Abyssal lord	senntisten
+29177	2009	1488	0	0	Abyssal lord	senntisten
+29177	2009	1503	0	0	Abyssal lord	senntisten
+29177	2004	1498	0	0	Abyssal lord	senntisten
+28782	1960	1500	0	5	Abyssal savage	senntisten
+28782	1965	1502	0	5	Abyssal savage	senntisten
+28782	1965	1499	0	5	Abyssal savage	senntisten
+28782	1961	1493	0	5	Abyssal savage	senntisten
+28782	1965	1494	0	5	Abyssal savage	senntisten
+28782	1969	1492	0	5	Abyssal savage	senntisten
+28782	1975	1492	0	5	Abyssal savage	senntisten
+28782	1975	1503	0	5	Abyssal savage	senntisten
+28782	1975	1497	0	5	Abyssal savage	senntisten
+28782	1966	1495	0	5	Abyssal savage	senntisten
+28782	1970	1497	0	5	Abyssal savage	senntisten

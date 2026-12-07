@@ -1,0 +1,85 @@
+SCRIPT 7114 SWITCHES [{2: 1, 3: 6, 4: 11, 5: 16, 6: 21, 7: 26, 8: 31, 9: 36, 10: 41}]
+0 035e iload        0
+1 0511 push         (0, 2655)
+2 0540              0
+3 0592 istore       1
+4 0511 push         (0, 1)
+5 0592 istore       2
+6 035e iload        1
+7 0511 push         (0, -1)
+8 0412 branch_ne    1
+9 0713 branch       70
+10 0511 push         (0, -1)
+11 0511 push         (0, -1)
+12 035e iload        1
+13 0511 push         (0, 0)
+14 0511 push         (0, 0)
+15 0895 gosub        7115
+16 0511 push         (0, 0)
+17 0412 branch_ne    5
+18 035e iload        1
+19 0895 gosub        7089
+20 0511 push         (0, 1)
+21 0647 branch_eq    1
+22 0713 branch       2
+23 0511 push         (0, 1)
+24 0495 return       0
+25 035e iload        2
+26 0511 push         (0, 1)
+27 001d add          0
+28 0592 istore       2
+29 035e iload        2
+30 051a switch       0
+31 0713 branch       45
+32 035e iload        0
+33 0511 push         (0, 2656)
+34 0540              0
+35 0592 istore       1
+36 0713 branch       42
+37 035e iload        0
+38 0511 push         (0, 2657)
+39 0540              0
+40 0592 istore       1
+41 0713 branch       37
+42 035e iload        0
+43 0511 push         (0, 2658)
+44 0540              0
+45 0592 istore       1
+46 0713 branch       32
+47 035e iload        0
+48 0511 push         (0, 2659)
+49 0540              0
+50 0592 istore       1
+51 0713 branch       27
+52 035e iload        0
+53 0511 push         (0, 2660)
+54 0540              0
+55 0592 istore       1
+56 0713 branch       22
+57 035e iload        0
+58 0511 push         (0, 2661)
+59 0540              0
+60 0592 istore       1
+61 0713 branch       17
+62 035e iload        0
+63 0511 push         (0, 2662)
+64 0540              0
+65 0592 istore       1
+66 0713 branch       12
+67 035e iload        0
+68 0511 push         (0, 2663)
+69 0540              0
+70 0592 istore       1
+71 0713 branch       7
+72 035e iload        0
+73 0511 push         (0, 2664)
+74 0540              0
+75 0592 istore       1
+76 0713 branch       2
+77 0511 push         (0, -1)
+78 0592 istore       1
+79 0713 branch       -74
+80 0511 push         (0, 0)
+81 0495 return       0
+82 0511 push         (0, -1)
+83 0495 return       0

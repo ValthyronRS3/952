@@ -1,0 +1,163 @@
+SCRIPT 5768 SWITCHES [{21: 1, 27: 6, 33: 11, 39: 16, 17: 21, 18: 26, 19: 31, 20: 36, 23: 41, 24: 46, 25: 51, 26: 56, 29: 61, 30: 66, 31: 71, 32: 76, 35: 81, 36: 86, 37: 91, 38: 96}]
+0 0511 push         (0, -1)
+1 0592 istore       1
+2 0511 push         (2, '')
+3 0717 sstore       0
+4 0511 push         (0, 0)
+5 0592 istore       2
+6 0511 push         (0, 0)
+7 0592 istore       3
+8 0511 push         (0, 0)
+9 0592 istore       4
+10 035e iload        0
+11 051a switch       0
+12 0713 branch       99
+13 0511 push         (0, 7602315)
+14 0592 istore       1
+15 0511 push         (0, 1)
+16 0592 istore       3
+17 0713 branch       94
+18 0511 push         (0, 7602264)
+19 0592 istore       1
+20 0511 push         (0, 1)
+21 0592 istore       3
+22 0713 branch       89
+23 0511 push         (0, 7602281)
+24 0592 istore       1
+25 0511 push         (0, 1)
+26 0592 istore       3
+27 0713 branch       84
+28 0511 push         (0, 7602310)
+29 0592 istore       1
+30 0511 push         (0, 1)
+31 0592 istore       3
+32 0713 branch       79
+33 0511 push         (0, 7602311)
+34 0592 istore       1
+35 0511 push         (0, 20)
+36 0592 istore       2
+37 0713 branch       74
+38 0511 push         (0, 7602312)
+39 0592 istore       1
+40 0511 push         (0, 50)
+41 0592 istore       2
+42 0713 branch       69
+43 0511 push         (0, 7602313)
+44 0592 istore       1
+45 0511 push         (0, 90)
+46 0592 istore       2
+47 0713 branch       64
+48 0511 push         (0, 7602314)
+49 0592 istore       1
+50 0511 push         (0, 120)
+51 0592 istore       2
+52 0713 branch       59
+53 0511 push         (0, 7602260)
+54 0592 istore       1
+55 0511 push         (0, 20)
+56 0592 istore       2
+57 0713 branch       54
+58 0511 push         (0, 7602261)
+59 0592 istore       1
+60 0511 push         (0, 50)
+61 0592 istore       2
+62 0713 branch       49
+63 0511 push         (0, 7602262)
+64 0592 istore       1
+65 0511 push         (0, 90)
+66 0592 istore       2
+67 0713 branch       44
+68 0511 push         (0, 7602263)
+69 0592 istore       1
+70 0511 push         (0, 120)
+71 0592 istore       2
+72 0713 branch       39
+73 0511 push         (0, 7602277)
+74 0592 istore       1
+75 0511 push         (0, 20)
+76 0592 istore       2
+77 0713 branch       34
+78 0511 push         (0, 7602278)
+79 0592 istore       1
+80 0511 push         (0, 50)
+81 0592 istore       2
+82 0713 branch       29
+83 0511 push         (0, 7602279)
+84 0592 istore       1
+85 0511 push         (0, 90)
+86 0592 istore       2
+87 0713 branch       24
+88 0511 push         (0, 7602280)
+89 0592 istore       1
+90 0511 push         (0, 120)
+91 0592 istore       2
+92 0713 branch       19
+93 0511 push         (0, 7602306)
+94 0592 istore       1
+95 0511 push         (0, 20)
+96 0592 istore       2
+97 0713 branch       14
+98 0511 push         (0, 7602307)
+99 0592 istore       1
+100 0511 push         (0, 50)
+101 0592 istore       2
+102 0713 branch       9
+103 0511 push         (0, 7602308)
+104 0592 istore       1
+105 0511 push         (0, 90)
+106 0592 istore       2
+107 0713 branch       4
+108 0511 push         (0, 7602309)
+109 0592 istore       1
+110 0511 push         (0, 120)
+111 0592 istore       2
+112 035e iload        1
+113 0511 push         (0, -1)
+114 0412 branch_ne    1
+115 0713 branch       45
+116 035e iload        3
+117 0511 push         (0, 1)
+118 0647 branch_eq    1
+119 0713 branch       9
+120 035e iload        0
+121 0895 gosub        6712
+122 0511 push         (0, 0)
+123 0647 branch_eq    1
+124 0713 branch       4
+125 0511 push         (2, 'This slot is only available when a loadout includes a one-handed weapon.')
+126 0717 sstore       0
+127 0511 push         (0, 1)
+128 0592 istore       4
+129 035e iload        2
+130 0511 push         (0, 0)
+131 00ab              1
+132 0713 branch       14
+133 0511 push         (0, 24)
+134 0014              0
+135 035e iload        2
+136 03f2              1
+137 0713 branch       9
+138 0511 push         (2, 'This slot is unlocked at level ')
+139 035e iload        2
+140 0511 push         (0, 10)
+141 02b5              0
+142 0511 push         (2, ' Dungeoneering.')
+143 0267              3
+144 0717 sstore       0
+145 0511 push         (0, 1)
+146 0592 istore       4
+147 035e iload        4
+148 0511 push         (0, 1)
+149 0647 branch_eq    1
+150 0713 branch       10
+151 0511 push         (0, 0)
+152 035e iload        1
+153 00e4              0
+154 0511 push         (0, 8799)
+155 025a sload        0
+156 035e iload        1
+157 0511 push         (0, -1)
+158 0511 push         (2, 'sii')
+159 035e iload        1
+160 054b              0
+161 0495 return       0

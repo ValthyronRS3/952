@@ -1,0 +1,32 @@
+{
+  "verifiedDate": "2026-09-23",
+  "binarySha256": "fc7492548627a4068e88a7a45ba4f0be93004adf246bb4b174b24ae588768b36",
+  "searchOpcode": "0x021c",
+  "searchHandler": "0x1400a5fb0",
+  "searchPredicate": "0x1400a5350: marketflag +219 when arg1; cert+334,lend+33c,bind+344 must -1; hidden/op96 +221 zero",
+  "shardInheritance": "0x14037356b copies marketflag from linked source for template mode3",
+  "witnesses": {
+    "0x1400a6004": "83bc8300010000010fb6442437410f94c0c0e80784c0480f45542420e82bf3ffff",
+    "0x1400a5400": "4084ff740d80b919020000000f84bd01000083b934030000ff0f85b001000083b93c030000ff0f85a301000083b944030000ff0f859601000080b921020000000f8589010000",
+    "0x140373568": "488b070fb68819020000888b19020000488b070fb68820020000888b20020000",
+    "0x14036f4ca": "41c6861902000001e94f0d0000",
+    "0x14036f5ee": "0fb60c0141888e21020000e9280c0000813d"
+  },
+  "marketRows": 7323,
+  "exactNames": 7016,
+  "qualifiedNames": 307,
+  "reciprocalNotes": 5899,
+  "shards": 90,
+  "nativeNonzeroLimits": 4726,
+  "wikiFallbackLimits": 2597,
+  "longGuidePrices": 24,
+  "snapshotStamp": "22 September 2026 12:41:51 (UTC)",
+  "modules": {
+    "GEIDs": "c9ac222aa058bde82087a4aaec2ec79eb0f9c2d78d00b93034476880818c0366",
+    "GEPrices": "0f644277ff6466165caaec6df5d3ecd753e5e3fc6eea08a2e35af28841a6b8ed",
+    "GELimits": "97e81c1ddc49ebf7e1a2952d54613cf7bf226c4cae0cf80cf658e1f459d0be71"
+  },
+  "pins": 13225,
+  "pinsSha256": "4b3668d2b1892fd2810251839b38af240e84c3f2a081ef84520ec0080b62a2e5",
+  "semantics": "Native predicate establishes identity independently of a price; current paired market set exactly equals snapshot7323. Prices may be0 if a future native item has no quote, forbidding autofill. Zero native buy limit uses pinned wiki limit. Notes share canonical limit identity. No unproven cross-item shared-limit buckets."
+}

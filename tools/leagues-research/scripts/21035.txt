@@ -1,0 +1,28 @@
+// script 21035  args int=1 str=0 callers=
+0000 push                         9
+0001 push                         0
+0002 push                         9079
+0003 iload                        0
+0004 op947_67c                    0
+0005 istore                       1
+0006 iload                        1
+0007 push                         -1
+0008 branch_eq                    1
+0009 branch                       3
+0010 push                         "Unrecognised component in enum league_locality_component_to_id"
+0011 op947_164                    0
+0012 return                       0
+0013 push                         0
+0014 push                         36
+0015 push                         9057
+0016 iload                        1
+0017 op947_67c                    0
+0018 sstore                       0
+0019 sload                        0
+0020 iload                        0
+0021 gosub                        21036
+0022 iload                        1
+0023 iload                        0
+0024 gosub                        21037
+0025 return                       0
+SWITCHES []

@@ -1,0 +1,3 @@
+from pathlib import Path
+p=Path('Valthyron952/game/com/rs/game/player/client/Native950InventoryDestroy.java');s=p.read_text();s=s.replace('if (!player.getControlerManager().canDeleteInventoryItem(plan.itemId,1)\n                    || unavailable(player,containers)!=null || change.commit().moved==0)','if (!Native950RunePouches.commit(player,change,new Item[]{new Item(plan.itemId)},new Item[0]))');p.write_text(s)
+p=Path('Valthyron952/game/com/rs/game/player/client/Native950InventoryDrop.java');s=p.read_text().replace('if (!containers.removeInventorySlot(slot, source, expectedId, amount))','if (!Native950ItemState.same(source, originalState) || !containers.removeInventorySlot(slot, source, expectedId, amount))');p.write_text(s)

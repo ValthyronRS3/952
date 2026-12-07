@@ -1,0 +1,20 @@
+SWITCHES [{6: 1, 7: 4, 12: 7, 13: 10}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       12
+3 01ca getvar       35671552
+4 0495 return       0
+5 0713 branch       11
+6 01ca getvar       35672320
+7 0495 return       0
+8 0713 branch       8
+9 01ca getvar       35673088
+10 0495 return       0
+11 0713 branch       5
+12 01ca getvar       35673856
+13 0495 return       0
+14 0713 branch       2
+15 0511 push         (0, -1)
+16 0495 return       0
+17 0511 push         (0, 0)
+18 0495 return       0

@@ -1,0 +1,29 @@
+SCRIPT 10891 SWITCHES []
+0 035e iload        1
+1 0005              0
+2 035e iload        2
+3 0005              0
+4 035e iload        0
+5 0511 push         (0, 1)
+6 0647 branch_eq    1
+7 0713 branch       10
+8 035e iload        1
+9 035e iload        2
+10 0511 push         (0, 28556)
+11 0511 push         (0, 1)
+12 0895 gosub        10898
+13 035e iload        3
+14 0511 push         (0, -1)
+15 0511 push         (0, 3)
+16 0895 gosub        2731
+17 0713 branch       9
+18 035e iload        1
+19 035e iload        2
+20 0511 push         (0, 28556)
+21 0511 push         (0, 0)
+22 0895 gosub        10898
+23 035e iload        3
+24 0511 push         (0, -1)
+25 0511 push         (0, 21)
+26 0895 gosub        2731
+27 0495 return       0

@@ -1,0 +1,24 @@
+# Fourth-pass Cooking: dairy churn products (objects with a "Churn" option).
+# Level and base XP come from the 950 cache production record named by "record"
+# (param 2645 level, param 2697 experience x10); 25634/25635/25636 are hidden record-only
+# items whose real backpack product is the "product" column.
+# Columns (tab separated):
+#   record   cache production record item id (carries level, XP and the 2655 input)
+#   input    consumed backpack item id (must equal the record's 2655 input)
+#   product  real backpack product id
+#   returns  extra output returned with the product, 0 = none
+#   ticks    game ticks per item (RS wiki Dairy churn: 8 ticks = 4.8 seconds)
+#   note
+#
+# record	input	product	returns	ticks	note
+2130	1927	2130	1925	8	Bucket of milk into a pot of cream
+6697	1927	6697	1925	8	Bucket of milk into a pat of butter
+18789	1927	18789	1925	8	Bucket of milk into a cheese wheel
+25634	2130	6697	0	8	Pot of cream into a pat of butter
+25635	2130	18789	0	8	Pot of cream into a cheese wheel
+25636	6697	18789	0	8	Pat of butter into a cheese wheel
+# SKILLS15 cooking: cream cheeses (Cream cheese / Vanilla / Chocolate / Strawberry cream cheese infoboxes: ticks 8, Dairy churn, output2 Bucket; levels 32/35/40/45, 80/90/100/110 XP from the records). Gated in Native950Churning via Chef's Assistant (repair/partial).
+47425	1927	47425	1925	8	Bucket of milk into cream cheese
+47427	44036	47427	1925	8	Vanilla milk into vanilla cream cheese
+47429	1977	47429	1925	8	Chocolatey milk into chocolate cream cheese
+47431	44034	47431	1925	8	Strawberry milk into strawberry cream cheese

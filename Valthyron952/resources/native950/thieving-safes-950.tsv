@@ -1,0 +1,16 @@
+# Thieving fourth pass - crackable safes (RS3 wiki "Wall safe", "Rogues' Den", "Skilling success chance").
+# key<TAB>level<TAB>xp<TAB>low<TAB>high<TAB>stethoscopeLow<TAB>stethoscopeHigh<TAB>attemptTicks<TAB>retryTicks<TAB>spikePercent<TAB>spikeMin<TAB>spikeMax<TAB>objectId<TAB>x<TAB>y<TAB>plane<TAB>lootTable
+#   low/high are the generic skilling-success parameters the wiki publishes for the action
+#   ({{Skilling success chart}} on the "Wall safe" page); the chance is
+#   (low + floor((high-low)*(level-1)/98)) / 255.0001, i.e. the engine's stat_random.
+#   stethoscopeLow/High are the same pair with a Stethoscope (5560) in the backpack.
+#   attemptTicks   = the wiki's action time (3.6 s = 6 ticks).
+#   retryTicks     = "you will automatically attempt to crack the safe again after 2 ticks".
+#   spikePercent   = "there is a 50% chance that floor spikes activate ... and halting your attempt".
+#   spikeMin/Max   = "dealing 20-60 life points of damage".
+#   One row per real map placement; the four Rogues' Den placements are the only Crack-option safes
+#   that exist anywhere in the 950 map (tools/ThievingSafeScan950.java, out/thieving-safescan.log).
+ROGUES_DEN_WALL_SAFE	25	70.0	8	160	16	196	6	2	50	20	60	7235	3041	4957	0	wallsafe
+ROGUES_DEN_WALL_SAFE	25	70.0	8	160	16	196	6	2	50	20	60	7235	3041	4962	0	wallsafe
+ROGUES_DEN_WALL_SAFE	25	70.0	8	160	16	196	6	2	50	20	60	7235	3043	4957	0	wallsafe
+ROGUES_DEN_WALL_SAFE	25	70.0	8	160	16	196	6	2	50	20	60	7235	3043	4962	0	wallsafe

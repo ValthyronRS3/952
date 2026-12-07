@@ -1,0 +1,294 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 36 of 277 rows are blocked.
+#
+# 277 source rows -> 277 placed rows over 139 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS falador-portsarim (29 Sep 2026): hand-edited against the current RS3 wiki; see
+# temp/npcspawns/status/falador-portsarim-report.md. Saradomin 14341 -> 27735 (the WKC throne
+# transform 23775 target with Talk to); + Padomenes 23778 (WKC courtyard since Dec 2016);
+# + Mysterious ghost (Dhalak) 2398, Party Room upstairs.
+130	3039	3338	0	0	Abel	falador
+8338	2989	3342	0	0	Akrisae	falador
+5469	3038	3343	0	0	Aksel	falador
+11642	3011	3348	0	0	Ali Tist	falador
+4581	2984	3342	1	0	Ambassador Spanfipple	falador
+3235	2970	3369	1	0	Apprentice workman	falador
+6997	3048	3429	0	0	Baby raccoon	falador
+6997	3054	3426	0	0	Baby raccoon	falador
+6997	3055	3432	0	0	Baby raccoon	falador
+6997	3059	3421	0	0	Baby raccoon	falador
+6997	3061	3429	0	0	Baby raccoon	falador
+7276	2909	3380	0	0	Baby raccoon	falador
+7275	2911	3372	0	0	Baby Raccoon	falador
+7275	2914	3380	0	0	Baby Raccoon	falador
+6997	2928	3381	0	0	Baby raccoon	falador
+6997	2931	3379	0	0	Baby raccoon	falador
+6200	3010	3353	0	0	Banker	falador
+6200	3011	3353	0	0	Banker	falador
+6200	3012	3353	0	0	Banker	falador
+6200	3013	3353	0	0	Banker	falador
+6200	3014	3353	0	0	Banker	falador
+6200	3015	3353	0	0	Banker	falador
+6200	2945	3366	0	0	Banker	falador
+6200	2946	3366	0	0	Banker	falador
+6200	2947	3366	0	0	Banker	falador
+6200	2948	3366	0	0	Banker	falador
+6200	2949	3366	0	0	Banker	falador
+2310	3029	3309	0	5	Calf	falador
+2310	3031	3312	0	5	Calf	falador
+2310	3042	3312	0	5	Calf	falador
+577	2979	3383	0	0	Cassie	falador
+8949	3038	3366	0	0	Phil	falador
+14881	2896	3442	0	0	Mess Sergeant Ramsey	falador
+2315	3019	3287	0	5	Chicken	falador
+2313	3022	3284	0	5	Chicken	falador
+2314	3022	3287	0	5	Chicken	falador
+2314	3023	3285	0	5	Chicken	falador
+2314	3023	3289	0	5	Chicken	falador
+2313	3026	3286	0	5	Chicken	falador
+2313	3029	3286	0	5	Chicken	falador
+2314	3031	3286	0	5	Chicken	falador
+2315	3031	3288	0	5	Chicken	falador
+41	2966	3346	0	5	Chicken	falador
+16678	3030	3415	0	0	Copernicus Glyph	falador
+16678	2928	3457	0	0	Copernicus Glyph	falador
+81	3027	3307	0	5	Cow	falador
+81	3029	3305	0	5	Cow	falador
+81	3029	3312	0	5	Cow	falador
+81	3033	3305	0	5	Cow	falador
+81	3037	3306	0	5	Cow	falador
+81	3040	3311	0	5	Cow	falador
+3237	2986	3434	0	5	Cuffs	falador
+2167	3008	3354	0	0	Customer	falador
+2167	3008	3355	0	0	Customer	falador
+8279	2997	3340	0	0	Cyrisus	falador
+8948	3040	3366	0	0	Delphie	falador
+98	3022	3288	0	0	Dog	falador
+284	2959	3439	0	0	Doric	falador
+6114	2993	3386	0	5	Drake	falador
+3222	2956	3369	1	5	Drunken man	falador
+2693	2974	3359	0	5	Duck	falador
+2693	2976	3359	0	5	Duck	falador
+46	2977	3357	0	5	Duck	falador
+2693	2979	3359	0	5	Duck	falador
+46	2981	3358	0	5	Duck	falador
+2693	2989	3384	0	5	Duck	falador
+6113	2990	3379	0	5	Duck	falador
+46	2992	3383	0	5	Duck	falador
+2693	2992	3384	0	5	Duck	falador
+46	3019	3284	0	5	Duck	falador
+2693	3020	3284	0	5	Duck	falador
+6112	2975	3359	0	5	Duckling	falador
+6112	2980	3359	0	5	Duckling	falador
+6112	2982	3358	0	5	Duckling	falador
+8275	2994	3339	0	0	Duradel	falador
+56	3019	3339	0	0	Dwarf	falador
+27348	3039	3339	0	0	Egil	falador
+17347	3021	3295	0	0	Eli	falador
+6653	3037	3336	0	0	Elof	falador
+2323	3053	3308	0	0	Elstan	falador
+736	2954	3373	0	0	Emily	falador
+18152	2999	3407	0	0	Enriched flickering wisp	falador
+4247	2900	3369	0	0	Estate agent	falador
+526	2957	3386	0	0	Shopkeeper	falador
+2340	3001	3373	0	0	Heskel	falador
+27596	2984	3341	2	0	Father Frith	falador
+453	2959	3343	1	5	Suit of armour	falador
+453	2988	3341	2	5	Suit of armour	falador
+453	2985	3343	0	5	Suit of armour	falador
+18151	2998	3408	0	0	Flickering wisp	falador
+18151	2998	3407	0	0	Flickering wisp	falador
+18151	2999	3410	0	0	Flickering wisp	falador
+18151	3006	3404	0	0	Flickering wisp	falador
+18151	2991	3417	0	0	Flickering wisp	falador
+18151	2996	3404	0	0	Flickering wisp	falador
+18151	2999	3409	0	0	Flickering wisp	falador
+18151	2998	3412	0	0	Flickering wisp	falador
+18151	3003	3406	0	0	Flickering wisp	falador
+18151	2997	3406	0	0	Flickering wisp	falador
+18151	3000	3404	0	0	Flickering wisp	falador
+18151	2997	3415	0	0	Flickering wisp	falador
+580	2951	3386	0	0	Flynn	falador
+2689	2918	3319	0	0	Frog	falador
+3295	3019	3337	0	0	Gadrin	falador
+4251	3014	3382	0	0	Garden supplier	falador
+1217	3011	3386	0	0	Gardener	falador
+4285	2994	3343	0	0	Ghommal	falador
+17130	3007	3306	0	0	Taw'Paak, Emissary of Armadyl	falador
+17132	3014	3368	0	0	Julienne, Emissary of Saradomin	falador
+15094	2941	3437	0	0	Guard	falador
+15094	2941	3442	0	0	Guard	falador
+9	3006	3321	0	5	Guard	falador
+9	3006	3323	0	5	Guard	falador
+9	3007	3323	0	5	Guard	falador
+9	2964	3391	0	5	Guard	falador
+9	2966	3391	0	5	Guard	falador
+9	2964	3396	0	5	Guard	falador
+9	2965	3398	0	5	Guard	falador
+9	2967	3396	0	5	Guard	falador
+3229	2944	3376	0	5	Guard	falador
+3228	2948	3353	0	5	Guard	falador
+3231	2950	3376	0	5	Guard	falador
+3230	2956	3382	0	5	Guard	falador
+3228	2966	3377	0	5	Guard	falador
+3229	2973	3379	0	5	Guard	falador
+3230	2988	3371	0	5	Guard	falador
+3228	3036	3355	0	5	Guard	falador
+3229	3041	3353	0	5	Guard	falador
+3232	3028	3329	0	5	Guard	falador
+3233	3031	3389	0	5	Guard	falador
+3233	3038	3329	0	5	Guard	falador
+3232	3039	3388	0	5	Guard	falador
+3233	3049	3389	0	5	Guard	falador
+3232	3051	3329	0	5	Guard	falador
+3232	3056	3389	0	5	Guard	falador
+3233	3064	3384	0	5	Guard	falador
+3241	2967	3452	0	5	Guard	falador
+598	2946	3379	0	0	Hairdresser	falador
+669	2997	3341	0	0	Hazelmere	falador
+13939	3036	3356	0	0	Herald of Falador	falador
+584	2944	3334	0	0	Herquin	falador
+180	2933	3312	0	5	Highwayman	falador
+180	2988	3419	0	5	Highwayman	falador
+8879	2928	3322	0	0	Iconis	falador
+12237	3047	3365	0	0	Ikis Krum	falador
+708	2947	3329	0	5	Imp	falador
+708	2951	3360	0	5	Imp	falador
+708	3035	3327	0	5	Imp	falador
+708	3037	3322	0	5	Imp	falador
+708	3044	3324	0	5	Imp	falador
+3240	2978	3443	0	5	Jeff	falador
+8580	3054	3371	0	0	Karma the chameleon	falador
+3217	2957	3370	0	0	Kaylee	falador
+660	3043	3378	0	0	Knight	falador
+660	3044	3378	0	0	Knight	falador
+660	3045	3378	0	0	Knight	falador
+660	3046	3378	0	0	Knight	falador
+660	3047	3378	0	0	Knight	falador
+660	3048	3378	0	0	Knight	falador
+662	3046	3383	1	0	Lucy	falador
+2676	2916	3323	0	0	Makeover Mage	falador
+3223	2990	3365	0	5	Man	falador
+1	3006	3458	0	5	Man	falador
+661	3043	3373	1	0	Megan	falador
+15778	2924	3405	0	0	The Lady of the Lake	falador
+11547	3037	3301	0	0	Milk seller	falador
+1056	3046	3384	0	0	Mime	falador
+29546	3018	3376	0	0	Minerva	falador
+5442	2967	3412	0	0	Musician	falador
+3238	2986	3438	0	5	Narf	falador
+7820	2978	3419	0	0	Ozan	falador
+659	3052	3373	0	0	Party Pete	falador
+16650	3034	3378	0	0	Patch	falador
+30877	2924	3318	0	5	Ram	falador
+30877	2924	3325	0	5	Ram	falador
+47	3019	3289	0	5	Rat	falador
+47	3023	3291	0	5	Rat	falador
+2312	3018	3287	0	5	Rooster	falador
+3239	2979	3436	0	5	Rusty	falador
+454	2916	3438	0	0	Sanfew	falador
+27735	2980	3341	2	0	Saradomin	falador
+2304	3038	3292	0	0	Sarah	falador
+1529	2921	3319	0	0	Sheep	falador
+1529	2923	3325	0	0	Sheep	falador
+1529	2926	3322	0	0	Sheep	falador
+1529	2920	3320	0	0	Sheep	falador
+1529	2922	3320	0	0	Sheep	falador
+1529	2920	3318	0	0	Sheep	falador
+1529	2925	3324	0	0	Sheep	falador
+2311	3035	3295	0	0	Sheepdog	falador
+527	2955	3389	0	0	Shop assistant	falador
+8430	2989	3341	0	0	Silif	falador
+608	2960	3336	2	0	Sir Amik Varze	falador
+26922	2961	3346	0	0	Sir Atcha	falador
+7444	2979	3420	0	0	Sir Owen	falador
+4249	2981	3341	1	0	Sir Renitee	falador
+2290	2997	3373	0	0	Sir Tiffy Cashien	falador
+8848	2960	3350	0	0	Sir Vant	falador
+605	2983	3335	2	0	Sir Vyvin	falador
+606	2975	3343	0	0	Squire Asrol	falador
+6512	2960	3339	0	0	Squire Cerlyn	falador
+3283	2967	3450	0	0	Squirrel	falador
+3284	2970	3441	0	0	Squirrel	falador
+3285	2980	3438	0	0	Squirrel	falador
+3284	3026	3432	0	0	Squirrel	falador
+3285	3033	3436	0	0	Squirrel	falador
+3283	3038	3428	0	0	Squirrel	falador
+3284	3044	3423	0	0	Squirrel	falador
+3285	3048	3418	0	0	Squirrel	falador
+3283	3049	3427	0	0	Squirrel	falador
+3284	3054	3418	0	0	Squirrel	falador
+3283	3063	3423	0	0	Squirrel	falador
+21056	2954	3415	0	0	Stanley Limelight	falador
+69	3046	3345	0	0	Sten	falador
+6654	3059	3344	0	0	Suak	falador
+3296	2958	3358	0	0	Swan	falador
+3296	2961	3360	0	0	Swan	falador
+3296	2967	3361	0	0	Swan	falador
+3296	2970	3359	0	0	Swan	falador
+3296	2975	3358	0	0	Swan	falador
+3296	2978	3358	0	0	Swan	falador
+3296	2989	3383	0	0	Swan	falador
+804	2931	3291	1	0	Tanner	falador
+3218	2956	3373	1	0	Tina	falador
+7559	3004	3376	0	0	Tool leprechaun	falador
+7557	3056	3310	0	0	Tool leprechaun	falador
+6137	2952	3380	0	0	Town crier	falador
+29378	2974	3339	1	0	Anne Dimitri	falador
+8273	2996	3339	0	0	Turael	falador
+581	2973	3312	0	0	Wayne	falador
+23800	2956	3337	0	5	White Knight	falador
+21982	2962	3338	0	5	White Knight	falador
+23800	2968	3341	0	5	White Knight	falador
+21982	2972	3345	0	5	White Knight	falador
+23805	2973	3347	0	5	White Knight	falador
+23802	2976	3339	0	5	White Knight	falador
+23800	2978	3348	0	5	White Knight	falador
+21982	2983	3330	0	5	White Knight	falador
+23800	2983	3334	0	5	White Knight	falador
+21982	2983	3343	0	5	White Knight	falador
+23800	2984	3329	0	5	White Knight	falador
+23800	2996	3342	0	5	White Knight	falador
+23800	2958	3341	1	5	White Knight	falador
+21982	2961	3351	1	5	White Knight	falador
+23805	2963	3336	1	5	White Knight	falador
+21982	2969	3329	1	5	White Knight	falador
+23800	2969	3338	1	5	White Knight	falador
+21982	2974	3337	1	5	White Knight	falador
+23800	2978	3329	1	5	White Knight	falador
+23805	2982	3345	1	5	White Knight	falador
+23802	2983	3335	1	5	White Knight	falador
+23803	2987	3345	1	5	White Knight	falador
+23802	2989	3338	1	5	White Knight	falador
+23805	2957	3341	0	5	White Knight	falador
+23803	2964	3352	0	5	White Knight	falador
+23803	2966	3328	0	5	White Knight	falador
+23805	2972	3329	0	5	White Knight	falador
+23804	2975	3328	0	5	White Knight	falador
+23800	2981	3339	0	5	White Knight	falador
+23802	2984	3350	0	5	White Knight	falador
+23805	2985	3341	0	5	White Knight	falador
+23804	2990	3346	0	5	White Knight	falador
+23806	2982	3352	3	5	White Knight	falador
+4906	2959	3415	0	0	Wilfred	falador
+895	2925	3355	0	0	Harvey	falador
+3226	2990	3384	0	5	Woman	falador
+3236	2973	3369	1	0	Workman	falador
+36	2987	3386	0	0	Wyson the gardener	falador
+23778	2977	3342	0	0	Padomenes	falador
+2398	3053	3378	1	0	Mysterious ghost	falador
+# NPCSPAWNS3 asgarnia-edges (29 Sep 2026): Falador farm (south of the city box). Removed: 6 Bacon addicts 17351 (wiki pins
+# 17359-17365 are morph parents of varbit 18565 that draw nothing at 0 - they appear only during Bringing Home the
+# Bacon; 17351 is not an infobox id), Cow 81 @3030,3300 (pin 397 is a morph parent that draws nothing at the
+# default state), Kilo Duck 29960 (2023 April Fools event), Valerie 31059 (2024 Pride event). 279 -> 270 rows.

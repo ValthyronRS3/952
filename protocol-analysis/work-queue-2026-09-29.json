@@ -1,0 +1,77 @@
+{
+  "updated": "2026-09-29",
+  "tasks": [
+    {
+      "order": 1,
+      "status": "core_pass_complete_with_followups",
+      "task": "RS3 Wiki melee, ranged and magic ability implementation, damage, presentation and action-bar verification",
+      "report": "protocol-analysis/ability-pass-2026-09-29.md",
+      "remaining_fidelity": [
+        "Unverified default visual/audio mappings for Berserk, Dive, Bladed Dive, Death's Swiftness and Frost Surge",
+        "Exact initial impact delays for selected melee abilities",
+        "Dedicated Blood Tithe, Glacial Embrace and Frost Surge status icon/stack publication",
+        "Additional equipment and weapon-special interactions listed in the style reports"
+      ]
+    },
+    {
+      "order": 2,
+      "status": "complete",
+      "task": "Fix reproduced reciprocal melee approach loops between players and bosses",
+      "report": "protocol-analysis/boss-approach-loop-2026-09-29.md"
+    },
+    {
+      "order": 3,
+      "status": "core_pass_complete_with_followups",
+      "task": "Wire every Settings menu category to actual in-game behavior",
+      "requested_by": "user",
+      "report": "protocol-analysis/settings-pass-2026-09-29.md",
+      "validation": "630 JUnit tests, 16 native acceptance suites and packaged-cache preflight passed; local jar built, not deployed",
+      "remaining_fidelity": [
+        "Additional action-bar HUDs, presets 11-18 and sharing require native owners",
+        "Doomsayer counter-backed warning controls and absent retail activity/social services remain incomplete",
+        "Ground loot-beam and stack-popup rendering remains unverified",
+        "Dedicated ritual scene controls, manual Regenerate presentation and remaining combat queue paths are documented in the settings reports"
+      ],
+      "categories": [
+        "Interfaces",
+        "Combat & Action Bar",
+        "Camera",
+        "Skills & XP",
+        "Item Drops",
+        "Chat & Social",
+        "Notifications",
+        "Additional Settings"
+      ],
+      "acceptance": [
+        "Inventory every visible setting against the current cache and existing server/client handlers",
+        "Connect each setting to its intended gameplay or client behavior",
+        "Verify native menu input, immediate effects, persistence and restoration after login",
+        "Document settings that require client-side behavior and any unresolved bindings"
+      ]
+    },
+    {
+      "order": 4,
+      "status": "implemented_pending_live_client_validation",
+      "task": "Persist each player's interface positions, sizes, layout and four custom presets across logout and login",
+      "requested_by": "user",
+      "research": "tools/layout-pass/protocol-proof.json",
+      "report": "protocol-analysis/interface-layout-implementation-2026-09-29.md",
+      "implementation_notes": [
+        "Current native upload is opcode 14 (variable-short length); acknowledgement is empty opcode 136",
+        "Layouts use packed server-permanent VARCs and custom/active/scratch presets; preserve the packed state rather than flattening it to pixel coordinates",
+        "Validate the exact layout variable allowlist and commit complete uploads before acknowledging"
+      ],
+      "acceptance": [
+        "Trace the current native client interface layout and Edit Mode input packets",
+        "Save per-player interface positions, sizes and setup without overwriting an existing layout",
+        "Restore native layout variables before interface on-load scripts and mount the matching visible interface hierarchy",
+        "Verify logout/relogin and interaction with saved layout presets and different window sizes"
+      ],
+      "validation": "56 JUnit tests, packaged layout acceptance (20726 checks), camera/settings regression (19078 checks), packaged cache preflight and Kotlin login probe (28 checks) passed; built locally, not deployed",
+      "remaining_validation": [
+        "In-game visual check of moves, resizing, docking, all four presets and changed window resolutions",
+        "Immediate logout before the client transmits its throttled layout upload can retain the previous completed snapshot"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+At levels below 30, the experience gained will be equal to the difference between the experience required for the next highest level and the current level. For example, if a player has level 10 in the chosen skill, they will receive 204 experience. Refer to the "Difference" column for the next level in the [[Experience/Table|experience table]] article.
+
+At levels above 50, an approximation with error at most 1% for the experience or bonus experience gained can be calculated by taking the level cubed and dividing that by 20.2:
+:<math>\text{experience} = \frac{\text{level}^3}{20.2}</math>
+
+The exact experience or bonus experience is shown in the table below, with levels 30 and above based on the following equation, where the floor function, <math>\lfloor x \rfloor</math>, means to round the value <math>x</math> down to the nearest integer:
+:<math>\text{experience} = \left \lfloor \frac{\text{level}^3 - 2 \times \text{level}^2 + 100 \times \text{level}}{20}\right \rfloor</math>
+
+{| class="wikitable mw-collapsible mw-collapsed" style="text-align: center;"
+|+ Table of experience or bonus experience
+|-
+! Level
+! Experience
+! rowspan="31" |
+! Level
+! Experience
+! rowspan="31" |
+! Level
+! Experience
+! rowspan="31" |
+! Level
+! Experience
+|-
+|1|| 83||31|| 1,548 ||61|| 11,281 
+| 91|| 37,305 
+|-
+|2|| 91||32|| 1,696 ||62|| 11,842 
+| 92|| 38,548 
+|-
+|3|| 102||33|| 1,852 ||63|| 12,420 
+| 93|| 39,817 
+|-
+|4|| 112||34|| 2,019 ||64|| 13,017 
+| 94|| 41,115 
+|-
+|5|| 124||35|| 2,196 ||65|| 13,633 
+| 95|| 42,441 
+|-
+|6|| 138||36|| 2,383 ||66|| 14,269 
+| 96|| 43,795 
+|-
+|7|| 151||37|| 2,580 ||67|| 14,924 
+| 97|| 45,177 
+|-
+|8|| 168||38|| 2,789 ||68|| 15,599 
+| 98|| 46,589 
+|-
+|9|| 185||39|| 3,008 ||69|| 16,294 
+| 99|| 48,029 
+|-
+|10|| 204||40|| 3,240 ||70|| 17,010 
+| 100|| 49,500 
+|-
+|11|| 226||41|| 3,482 ||71|| 17,746 
+| 101|| 50,999 
+|-
+|12|| 249||42|| 3,738 ||72|| 18,504 
+| 102|| 52,530 
+|-
+|13|| 274||43|| 4,005 ||73|| 19,282 
+| 103|| 54,090 
+|-
+|14|| 304||44|| 4,285 ||74|| 20,083 
+| 104|| 55,681 
+|-
+|15|| 335||45|| 4,578 ||75|| 20,906 
+| 105|| 57,303 
+|-
+|16|| 369||46|| 4,885 ||76|| 21,751 
+| 106|| 58,957 
+|-
+|17|| 408||47|| 5,205 ||77|| 22,618 
+| 107|| 60,642 
+|-
+|18|| 450||48|| 5,539 ||78|| 23,509 
+| 108|| 62,359 
+|-
+|19|| 497||49|| 5,887 ||79|| 24,422 
+| 109|| 64,108 
+|-
+|20|| 548||50|| 6,250 ||80|| 25,360 
+| 110|| 65,890 
+|-
+|21|| 606||51|| 6,627 ||81|| 26,320 
+| 111|| 67,704 
+|-
+|22|| 667||52|| 7,020 ||82|| 27,306 
+| 112|| 69,552 
+|-
+|23|| 737||53|| 7,427 ||83|| 28,315 
+| 113|| 71,432 
+|-
+|24|| 814||54|| 7,851 ||84|| 29,349 
+| 114|| 73,347 
+|-
+|25|| 898||55|| 8,291 ||85|| 30,408 
+| 115|| 75,296 
+|-
+|26|| 990||56|| 8,747 ||86|| 31,493 
+| 116|| 77,279 
+|-
+|27|| 1,094||57|| 9,219 ||87|| 32,603 
+| 117|| 79,296 
+|-
+|28|| 1,207||58|| 9,709 ||88|| 33,739 
+| 118|| 81,349 
+|-
+|29|| 1,332||59|| 10,215 ||89|| 34,901 
+| 119|| 83,436 
+|-
+|30|| 1,410||60|| 10,740 ||90|| 36,090 
+| 120|| 85,560 
+|}
+
+The following calculator can be used to quickly determine the experience or bonus experience points earned at a specific level:
+
+<pre class="jcConfig">
+ template = Template:Dragonkin XP calc
+ form = dlf
+ result = dlr
+ param = 1|Level||int|1-120
+</pre>
+{{Calc use|Template:Dragonkin XP calc}}
+{{clear|left}}
+{| class="wikitable"
+! {{PAGENAME}} calculator
+|-
+| id="dlf" |'''''Calculator is loading...'''''
+|-
+! Experience or bonus experience
+|-
+| style="text-align:center" id="dlr" | Please submit the form
+|}
+
+For the number of <includeonly>{{lcfirst:{{PAGENAME}}}}s</includeonly><noinclude>(dragonkin lamps or stars)</noinclude> needed to get from one level to another level, see [[Calculator:Other/Dragonkin XP|the dragonkin XP calculator]].<noinclude>[[Category:Experience lamps]]</noinclude>

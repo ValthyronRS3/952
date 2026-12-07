@@ -1,0 +1,446 @@
+# Crafting RS3-wiki pass (26 Sep 2026) - rows applied after crafting-fourthpass-950.tsv by Native950CraftingWikiPass.
+# Record rows:  family <TAB> record <TAB> animation <TAB> delay|- <TAB> prefer <TAB> tools <TAB> returns <TAB> gate [<TAB> wiki XP]
+#   record    950 item id whose param2640==11 record supplies level, award (own param2696/2697 when it has one),
+#             inputs, tools, secondary requirement/award (2641/2646, 2698/2699); "-" delay = the record's param5446.
+#   gate      quest:KEY (completed) or queststart:KEY (started), enforced when the quest is implemented;
+#             note:TEXT documents a wiki requirement this port cannot check. 2641=61 records gate on quest 2646 by themselves.
+# hand rows:    hand <TAB> family <TAB> output[:n] <TAB> animation <TAB> delay <TAB> level <TAB> xp <TAB> inputs id:n,.. <TAB> tools <TAB> returns <TAB> gate
+# delay rows:   delay <TAB> family <TAB> output <TAB> ticks [<TAB> input]  - wiki cadence for an earlier row
+# drop rows:    drop <TAB> family <TAB> output [<TAB> input]               - removes an earlier row
+# Families pick the trigger: Craft/Sew/Glass/String/Battlestaff/Cut gem = backpack "Craft" and item-on-item; Urn rune/
+# Urn gem = "Add <x>"; Grind/Mould/Facet/Socket/Wrap/Line/Inlay/Sharpen/Smooth/Carve/Chisel/Crush/Combine/Restore/
+# Create book = that backpack option; Spin/Weave/Pottery/Fire pottery/Sand = that station; Jewellery/Silver/Melt glass = furnace.
+
+# ---- Phase 1: corrections
+# Granite 5kg -> 2 x 2kg is production record 41710 (2.5 XP); "this also produces two blocks of granite (500g)".
+Craft	41710	-1	1			6979:2
+# Extra fine sand: pestle and mortar, "Grind" on any sandstone, 7 XP, 10% per kilogram (Native950CraftingWikiPass).
+Grind	48674	364	2	6971,6973,6975,6977	233
+# Clay ring (unfired): moulded from soft clay with a ring mould ("Doesn't require a potter's wheel"); 0 XP below level 4.
+Mould	20052	-1	1		1592
+# Pie dish firing: 6 ticks (Pie dish).
+delay	Fire pottery	2313	6
+# Pre-nature amulet straight from a gem at a furnace (Pre-nature amulet, "Crafting from gem"): level 31, 74 XP, 4 ticks.
+hand	Jewellery	6041	32626	4	31	74	2357:1,1605:1,6038:1	1595
+# Pins for tools added to fourth-pass rows (sandstone cutting needs a knife).
+item	946
+
+# ---- Phase 2: urns (Urns; Soft porcelain clay). Soft porcelain clay is level 100 on the wiki for every method (the
+# container record says 102); clay and porcelain clay also soften at a water source (Native950CraftingWikiPass.water).
+hand	Craft	58998	-1	2	100	1	59205:1,1937:1		1935:1	
+hand	Craft	58998	-1	2	100	1	59205:1,1929:1		1925:1	
+hand	Craft	58998	-1	2	100	1	59205:1,1921:1		1923:1	
+hand	Water	58998	-1	2	100	1	59205:1			
+hand	Water	1761	-1	2	1	1	434:1			
+# Exquisite urns: form at a potter's wheel (2 ticks), fire in a pottery oven (5), add the gem (1), add the rune (1; 1 XP in the urn's skill).
+Pottery	59120	896	2				
+Fire pottery	59122	32626	5				
+Urn gem	59124	-1	1				
+Urn rune	59126	-1	1				
+Pottery	59129	896	2				
+Fire pottery	59131	32626	5				
+Urn gem	59133	-1	1				
+Urn rune	59135	-1	1				
+Pottery	59139	896	2				
+Fire pottery	59141	32626	5				
+Urn gem	59143	-1	1				
+Urn rune	59145	-1	1				
+Pottery	59149	896	2				
+Fire pottery	59151	32626	5				
+Urn gem	59153	-1	1				
+Urn rune	59155	-1	1				
+Pottery	59158	896	2				
+Fire pottery	59160	32626	5				
+Urn gem	59162	-1	1				
+Urn rune	59164	-1	1				
+Pottery	59168	896	2				
+Fire pottery	59170	32626	5				
+Urn gem	59172	-1	1				
+Urn rune	59174	-1	1				
+Pottery	59177	896	2				
+Fire pottery	59179	32626	5				
+Urn gem	59181	-1	1				
+Urn rune	59183	-1	1				
+Pottery	59187	896	2				
+Fire pottery	59189	32626	5				
+Urn gem	59191	-1	1				
+Urn rune	59193	-1	1				
+Pottery	59196	896	2				
+Fire pottery	59198	32626	5				
+Urn gem	59200	-1	1				
+Urn rune	59202	-1	1				
+
+# ---- Phase 3: records the fourth pass did not expose (wiki recipe bucket vs cache census, 26 Sep 2026)
+# Silver casting at a furnace (Crafting#Silver Casting); quest items gate on their quest when this port implements it.
+Silver	2961	32626	3	2355			queststart:80
+Silver	4201	32626	3	2355			queststart:26
+hand	Silver	6748	32626	3	30	50	2355:1	6747		queststart:97
+Silver	7637	32626	3	2355,2359			queststart:64
+Silver	13154	32626	3	2355,2359			queststart:135
+Silver	48681	32626	2	2355,2359,45991			queststart:135
+Silver	35700	32626	3	2355,2359			queststart:216
+# Gold and gem casting at a furnace: moonstone (ensouled bar), platinum (110 Crafting), hydrix brooch, ring of slaying, keystone.
+Jewellery	56406	32626	3				
+Jewellery	56408	32626	3				
+Jewellery	56410	32626	3				
+Jewellery	56402	32626	3				
+Jewellery	59214	32626	3	59210			
+Jewellery	59219	32626	3	59210			
+Jewellery	59224	32626	3	59210			
+Jewellery	59229	32626	3	59210			
+Jewellery	59236	32626	3	59210			
+Jewellery	50460	32626	3	44844			
+Jewellery	13281	32626	3	2357	1592		note:Slayer reward "Ring bling" (unlock 62/46); SKILLS15 crafting: wiki tool Ring mould
+Jewellery	53872	32626	3				quest:8
+# Stringing: moonstone and platinum amulets, the unholy symbol, the monkeyspeak amulet.
+String	56404	-1	1				
+String	59231	-1	1				
+# Wiki over record where they disagree: monkeyspeak 4 XP, essence fragments 0 XP, demonic sigil 50 XP, meteorite dust 80 XP and
+# alchemical hydrix dust 1,000 XP per action (their records hold a per-piece or no award). Blurite keystone stays at the
+# record's level 99: the wiki's 120 is above the 110 Crafting cap.
+hand	String	4021	-1	1	1	4	4022:1,1759:1			queststart:73
+# Glass and other furnace work: blessed molten glass (Menaphos), cured rod of pure essence.
+Melt glass	48676	32626	3				
+Melt glass	48677	32626	5				
+Melt glass	48678	32626	5				
+Melt glass	58893	32626	3				
+# Glassblowing flasks from robust / crystal glass (As a First Resort, Plague's End).
+Glass	23191	884	3		1785		
+Glass	32843	884	3		1785		note:completed As a First Resort and Plague's End
+Glass	38399	884	3				
+# Loom: milestone capes, starbloom cloth. Spinning wheel: starbloom thread.
+Weave	20754	883	-				
+Weave	20755	883	-				
+Weave	20756	883	-				
+Weave	20757	883	-				
+Weave	20758	883	-				
+Weave	20759	883	-				
+Weave	20760	883	-				
+Weave	20761	883	-				
+Weave	20762	883	-				
+Weave	59001	883	3				
+Spin	59000	896	3				
+# Sand pit: sandbags (Sandbag).
+Sand	9943	-1	1				
+# Backpack Craft / item-on-item (Crafting#Weaponry, #Ranged Armour, #Miscellaneous and item pages).
+Craft	21490	-1	-				
+Craft	21491	-1	-				
+Craft	21492	-1	-				
+Craft	21493	-1	-				
+Craft	21494	-1	-				
+Craft	21495	-1	-				
+Craft	21496	-1	-				
+Craft	21497	-1	-				
+Craft	21498	-1	-				
+Craft	21499	-1	-				
+Craft	21500	-1	-				
+Craft	21501	-1	-				
+Craft	21502	-1	-				
+Craft	21503	-1	-				
+Craft	21504	-1	-				
+Craft	21505	-1	-				
+Craft	21506	-1	-				
+Craft	21507	-1	-				
+Add	21777	-1	2				
+Craft	31721	-1	2				
+Craft	31725	-1	3				
+Craft	31729	-1	3				
+Craft	31733	-1	3				
+Craft	32694	-1	1				
+Craft	32697	-1	1				
+Craft	32700	-1	1				
+Craft	32703	-1	1				
+Craft	61114	-1	1				
+Craft	37632	-1	-				
+Craft	37636	-1	17				
+Craft	37640	-1	-				
+Craft	37745	-1	-				
+Craft	37746	-1	2				
+Restore	40652	-1	1				
+Restore	40653	-1	1				
+Restore	40654	-1	1				
+Craft	40655	-1	-				
+Craft	40659	-1	-				
+Craft	41822	-1	-				
+Craft	41823	-1	-				
+Craft	41824	-1	-				
+Craft	41825	-1	-				
+Craft	41826	-1	-				
+Craft	41827	-1	-				
+Craft	41828	-1	-				
+Craft	43155	25594	-				
+Craft	43158	25594	-				
+Craft	43161	25594	-				
+Craft	50349	-1	2				
+Sew	48007	25594	2				
+Sew	48029	25594	-				
+Sew	48033	25594	-				
+Sew	48037	25594	-				
+Sew	48041	25594	-				
+Sew	48043	25594	-				
+Craft	48097	-1	4				
+Craft	49982	-1	5				
+hand	Craft	50459:10	-1	3	90	1000	50457:1	1755		
+Craft	50504	-1	5				
+Craft	50805	-1	5				
+Craft	51467	-1	4				
+Craft	51468	-1	4				
+Craft	51469	-1	4				
+Craft	51470	-1	4				
+Craft	51772	-1	5				
+Craft	52032	-1	6				
+Craft	52041	-1	5				
+Craft	52045	-1	5				
+Craft	52053	-1	5				
+Craft	52057	-1	5				
+Craft	52212	-1	4				
+Craft	52260	-1	-				
+Craft	52264	-1	-				
+Craft	52268	-1	-				
+Craft	52272	-1	-				
+Craft	52278	-1	-				
+Craft	52501	-1	2				
+Craft	52502	-1	2				
+Craft	52503	-1	2				
+Craft	55189	-1	2				
+Sew	56090	25594	-				
+Sew	56096	25594	-				
+Sew	56100	25594	-				
+Sew	56104	25594	-				
+Sew	56108	25594	-				
+Craft	56114	25594	-				
+Craft	56120	25594	-				
+Craft	56124	25594	-				
+Craft	56128	25594	-				
+Craft	56132	25594	-				
+Craft	56323	25594	-				
+Craft	56325	25594	-				
+Craft	56327	25594	-				
+Craft	56328	25594	-				
+Craft	56329	25594	-				
+hand	Crush	59759:10	-1	1	85	80	59757:1	2347		
+Craft	59928	-1	-				
+Craft	59930	-1	-				
+Craft	60396	-1	1				
+Craft	60706	-1	2				
+Craft	60708	-1	2				
+Craft	60710	-1	2				
+Craft	60712	-1	2				
+Craft	60714	-1	2				
+Craft	60716	-1	2				
+Craft	60718	-1	2				
+Craft	60720	-1	2				
+Craft	60722	-1	2				
+Craft	60724	-1	2				
+Craft	60726	-1	2				
+Craft	60739	-1	2				
+hand	Chisel	58471	-1	2	1	0	7936:1	1755		
+Carve	58894	-1	3		1755		
+Craft	21344	-1	-				
+Craft	21347	-1	-				
+Mould	25212	-1	-				
+Craft	25622	-1	1				
+Craft	48679	-1	5				
+Sew	10822	25594	3				queststart:118
+Combine	48105	-1	3				
+Combine	48109	-1	3				
+Combine	48113	-1	3				
+Combine	48117	-1	3				
+Combine	48121	-1	3				
+Combine	48125	-1	3				
+Combine	48129	-1	3				
+Combine	50421	-1	3				
+# Refined anima core armour: "Craft armour" on Serenic/Sliskean essence (God Anima).
+Craft armour	37036	-1	2				
+Craft armour	37039	-1	2				
+Craft armour	37042	-1	2				
+Craft armour	37045	-1	2				
+Craft armour	37048	-1	2				
+Craft armour	37051	-1	2				
+Craft armour	37054	-1	2				
+Craft armour	37057	-1	2				
+Craft armour	37060	-1	2				
+Craft armour	37063	-1	2				
+Craft armour	37066	-1	2				
+Craft armour	37069	-1	2				
+# Book of Death ("Create book" on death notes).
+Create book	39571	-1	1				
+
+# ---- Wiki recipes with no usable Crafting record
+# Polypore armour (Crafting#Polypore): sew flakes onto a mycelium web, one thread consumed per piece.
+hand	Craft	22458	25594	5	25	15	22452:1,22449:300,1734:1			
+hand	Craft	22462	25594	5	25	50	22454:1,22449:1000,1734:1			
+hand	Craft	22466	25594	5	25	125	22456:1,22449:2500,1734:1			
+hand	Craft	22470	25594	4	60	40	22452:1,22450:400,1734:1			
+hand	Craft	22474	25594	5	60	120	22454:1,22450:1200,1734:1			
+hand	Craft	22478	25594	5	60	350	22456:1,22450:3500,1734:1			
+hand	Craft	22482	25594	5	75	100	22452:1,22451:500,1734:1			
+hand	Craft	22486	25594	5	75	300	22454:1,22451:1500,1734:1			
+hand	Craft	22490	25594	5	75	1000	22456:1,22451:5000,1734:1			
+# Blessed flask (Blessed flask): Crafting 96, Herblore 118 needed, 10,000 Crafting XP, 5 ticks.
+hand	Craft	48680	-1	5	96	10000	48679:1,48681:1,13754:1,732:1,32609:5,33246:5,48976:5,38612:500			skill:Herblore:118
+# Robust glass machine (Oo'glog 67968, Prifddinas 94067): "Fill" melts every sandstone carried (up to 28) in 11 ticks;
+# crystal glass only at the Prifddinas machine and at Crafting 75. Both need As a First Resort (not implemented).
+hand	Glass machine	23193	-1	11	1	0	23194:1			note:completed As a First Resort
+hand	Glass machine	32845	-1	11	75	0	32847:1			note:completed As a First Resort and Plague's End
+object	67968
+object	94067
+
+# ---- Tailoring (Native950Tailoring): tailor <TAB> product record <TAB> wiki thread <TAB> XP x10 override (0 = record)
+tailor	59013	171	0	# Starbloom robes (adorned)
+tailor	59014	16	0	# Starbloom boots
+tailor	59016	12	0	# Starbloom boots + 1
+tailor	59018	16	0	# Starbloom boots + 2
+tailor	59020	20	0	# Starbloom boots + 3
+tailor	59022	23	0	# Starbloom boots + 4
+tailor	59024	27	0	# Starbloom boots + 5
+tailor	59026	16	0	# Starbloom gloves
+tailor	59028	12	0	# Starbloom gloves + 1
+tailor	59030	16	0	# Starbloom gloves + 2
+tailor	59032	20	0	# Starbloom gloves + 3
+tailor	59034	23	0	# Starbloom gloves + 4
+tailor	59036	27	0	# Starbloom gloves + 5
+tailor	59038	35	0	# Starbloom hat
+tailor	59040	27	0	# Starbloom hat + 1
+tailor	59042	35	0	# Starbloom hat + 2
+tailor	59044	42	0	# Starbloom hat + 3
+tailor	59046	48	0	# Starbloom hat + 4
+tailor	59048	55	0	# Starbloom hat + 5
+tailor	59050	52	0	# Starbloom robe bottom
+tailor	59052	42	0	# Starbloom robe bottom + 1
+tailor	59054	52	0	# Starbloom robe bottom + 2
+tailor	59056	63	0	# Starbloom robe bottom + 3
+tailor	59058	73	0	# Starbloom robe bottom + 4
+tailor	59060	85	0	# Starbloom robe bottom + 5
+tailor	59062	88	0	# Starbloom robe top
+tailor	59064	71	0	# Starbloom robe top + 1
+tailor	59066	88	0	# Starbloom robe top + 2
+tailor	59068	107	0	# Starbloom robe top + 3
+tailor	59070	124	0	# Starbloom robe top + 4
+tailor	59072	143	0	# Starbloom robe top + 5
+tailor	59096	0	0	# Masterwork magic boots
+tailor	59100	0	0	# Masterwork magic gloves
+tailor	59104	0	0	# Masterwork magic hat
+tailor	59108	0	0	# Masterwork magic robe bottom
+tailor	59114	0	0	# Masterwork magic robe top
+tailor	60551	0	0	# Masterwork ranged boots
+tailor	60558	0	0	# Masterwork ranged vambraces
+tailor	60565	0	0	# Masterwork ranged cowl
+tailor	60572	0	0	# Masterwork ranged chaps
+tailor	60583	0	0	# Masterwork ranged body
+tailor	60589	0	13000	# Masterwork ranged cape
+tailor	60603	171	0	# Apex hide armour (adorned)
+tailor	60604	0	0	# Apex hide boots
+tailor	60606	0	0	# Apex hide boots + 1
+tailor	60608	0	0	# Apex hide boots + 2
+tailor	60610	0	0	# Apex hide boots + 3
+tailor	60612	0	0	# Apex hide boots + 4
+tailor	60614	0	0	# Apex hide boots + 5
+tailor	60616	0	0	# Apex hide vambraces
+tailor	60618	0	0	# Apex hide vambraces + 1
+tailor	60620	0	0	# Apex hide vambraces + 2
+tailor	60622	0	0	# Apex hide vambraces + 3
+tailor	60624	0	0	# Apex hide vambraces + 4
+tailor	60626	0	0	# Apex hide vambraces + 5
+tailor	60628	0	0	# Apex hide cowl
+tailor	60630	0	0	# Apex hide cowl + 1
+tailor	60632	0	0	# Apex hide cowl + 2
+tailor	60634	0	0	# Apex hide cowl + 3
+tailor	60636	0	0	# Apex hide cowl + 4
+tailor	60638	0	0	# Apex hide cowl + 5
+tailor	60640	0	0	# Apex hide chaps
+tailor	60642	0	0	# Apex hide chaps + 1
+tailor	60644	0	0	# Apex hide chaps + 2
+tailor	60646	0	0	# Apex hide chaps + 3
+tailor	60648	0	0	# Apex hide chaps + 4
+tailor	60650	0	0	# Apex hide chaps + 5
+tailor	60652	0	0	# Apex hide body
+tailor	60654	0	0	# Apex hide body + 1
+tailor	60656	0	0	# Apex hide body + 2
+tailor	60658	0	0	# Apex hide body + 3
+tailor	60660	0	0	# Apex hide body + 4
+tailor	60662	0	0	# Apex hide body + 5
+# Tailoring stations in the Crafting Guild (pattern, repairs, drafting tables, tailor's dummy, display) and the damaged items.
+object	133391
+object	133392
+object	133393
+object	133394
+object	133395
+item	59002
+item	59003
+item	59004
+item	1734
+
+# ---- Clockmaker's bench (Crafting#Clockmaker's bench; POH workshop). Family digit = the lowest bench that makes it;
+# a bench makes its own tier and every lower one ("Lesser benches will only be able to make a subset of the items").
+Clockmaker1	2520	-1	3				
+Clockmaker1	2522	-1	3				
+Clockmaker1	2524	-1	3				
+Clockmaker1	2526	-1	3				
+Clockmaker1	10891	-1	3	948,6814,958			queststart:120
+Clockmaker2	8792	-1	3				
+Clockmaker3	7759	-1	3				
+Clockmaker3	7763	-1	3				
+Clockmaker3	7767	-1	3				
+Clockmaker3	7771	-1	3				
+Clockmaker3	10595	-1	3				queststart:117
+Clockmaker4	2574	-1	3				
+Clockmaker4	2575	-1	3				
+Clockmaker4	24863	-1	3				queststart:193
+object	138136
+object	138137
+object	138138
+object	138139
+
+# ---- Wizard Jalarast (Wizards' Tower) makes splitbark armour for bark, fine cloth and coins: Crafting 40 (Runecrafting 40 for
+# the wand and orb), no experience (Wizard Jalarast; recipe bucket facility "Wizard Jalarast"). Her "Trade" option opens the menu.
+Splitbark	3385	-1	1				
+Splitbark	3387	-1	1				
+Splitbark	3389	-1	1				
+Splitbark	3391	-1	1				
+Splitbark	3393	-1	1				
+Splitbark	25640	-1	1				
+Splitbark	25670	-1	1				
+Splitbark	25804	-1	1				
+npc	16172
+
+# ---- Portable crafter (Native950PortableCrafter): the item and its four left-click variants.
+item	35226
+object	106594
+object	106595
+object	106596
+object	106597
+item	50462
+
+# ---- Feather headdresses (Crafting#Feather headdress): 20 coloured feathers on a studded leather coif, level 79, 50 XP.
+hand	Craft	12210	-1	3	79	50	1169:1,10089:20			
+hand	Craft	12213	-1	3	79	50	1169:1,10090:20			
+hand	Craft	12216	-1	3	79	50	1169:1,10088:20			
+hand	Craft	12219	-1	3	79	50	1169:1,10087:20			
+hand	Craft	12222	-1	3	79	50	1169:1,10091:20			
+# ---- Masterwork components (110 Crafting; Masterwork magic/ranged equipment): wiki XP and durations; the records hold a
+# per-step award. Unlocks62/323 and62/324 require the actual earned five-piece +5 production history.
+Weave	59075	883	500					1250
+Weave	59078	883	500					1250
+Weave	59081	883	1000					2500
+Spin	59083	896	3					
+Spin	60537	896	3					
+Craft	60529	25594	500					1250
+Craft	60532	25594	500					1250
+Craft	60535	25594	1000					2500
+Line	59087	-1	500					1250
+Inlay	60540	-1	500					1250
+Line	60541	-1	500					1250
+# Masterwork weapon components crafted in the backpack (Facet/Socket/Wrap/Smooth options; wiki XP and ticks).
+Facet	58121	-1	1000					2500
+Facet	58125	-1	1000					2500
+Socket	58122	-1	1000					2500
+Socket	58126	-1	1000					2500
+Wrap	58128	-1	1000					2500
+Facet	57461	-1	1000					250
+Craft	58142	-1	1					
+Craft	58143	-1	1					
+Craft	58144	-1	1					
+
+# RS3 Wiki Shark's tooth necklace, revision37082000 (30 Sep2026): 91 Crafting,170 XP,5 teeth,1 thread,needle. Wiki gives no cadence; ordinary3-tick fallback.
+hand	Craft	21526	-1	3	91	170	21525:5,1734:1	1733		

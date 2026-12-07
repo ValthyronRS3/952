@@ -1,0 +1,33 @@
+# SKILLS15 woodcutting: per-tree tertiary drops, transcribed from each tree page's "Clue scrolls" and "Drops" rows
+# (RS3 wiki, fetched 4 Oct 2026; raw pages in temp/skills15/wiki). One roll per successful harvest action.
+# clue columns are per 30,000,000 (the pages give easy/medium/hard per 300,000 and elite/master per 30,000,000;
+# e.g. Yew "Sealed clue scroll (easy)|rarity=20/300000" -> 2000). Every row sums to 1/3,000 ("Sealed clue scroll
+# (easy)": "Sealed clue scrolls can be obtained from ... Woodcutting (1/3,000)") or is empty when the page has none.
+# tips = "Splintering arrow tips" per 1000 successful logs while Sana's fyrtorch is used, quantity min-max per log
+# ("If multiple logs are received in a single chop, then any arrow tips ... will also be multiplied").
+# Pages whose tips row has an empty quantity (Dead tree, Evergreen, Dying tree, Jungle Tree, Achey Tree) use 1-1:
+# APPROX (wiki silent). Mahogany's "quantity=6-4" is read as 4-6.
+# family	easy	medium	hard	elite	master	tips1000	tipMin	tipMax	source
+tree	7000	3000	0	0	0	1	1	1	Tree (clues), Dead tree/Evergreen/Dying tree (tips 1/1000)
+jungle_tree	0	0	0	0	0	1	1	1	Jungle Tree (no clue table; tips 1/1000)
+achey	0	0	0	0	0	1	1	1	Achey Tree (no clue table; tips 1/1000)
+oak	7000	3000	0	0	0	7	1	3	Oak
+willow	7000	3000	0	0	0	15	1	3	Willow
+teak	7000	3000	0	0	0	20	2	4	Teak
+maple	7000	3000	0	0	0	22	2	4	Maple Tree
+hollow	0	0	0	0	0	22	2	4	Hollow tree (tips "when successfully cutting bark")
+acadia	5000	4000	1000	0	0	23	2	4	Acadia tree
+arctic_pine	5000	4000	1000	0	0	29	2	4	Arctic Pine
+eucalyptus	5000	4000	1000	0	0	33	3	5	Eucalyptus tree
+mahogany	4000	3000	2000	990	10	45	4	6	Mahogany
+choking_ivy	4000	3000	2000	990	10	0	0	0	Choking ivy
+creeping_ivy	4000	3000	2000	990	10	0	0	0	Creeping ivy
+yew	2000	3000	3000	1980	20	60	7	9	Yew
+chimera	2000	3000	3000	1980	20	0	0	0	Chimera tree
+magic	0	2000	5000	2970	30	80	8	10	Magic tree
+elder	0	0	6000	3960	40	120	12	14	Elder tree
+bamboo	0	0	6000	3960	40	70	7	9	Bamboo (tree)
+crystal	0	0	6000	3960	40	0	0	0	Crystal tree
+eternal_magic	0	0	6000	3960	40	130	13	15	Eternal magic tree
+fenn_ivy	0	0	6000	3960	40	0	0	0	Fenn ivy
+bloodwood	0	2000	5000	2970	30	45	4	6	Bloodwood tree

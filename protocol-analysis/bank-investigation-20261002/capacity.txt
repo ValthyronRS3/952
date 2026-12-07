@@ -1,0 +1,341 @@
+Bank capacity investigation, 2026-10-02
+
+Current paired cache, read-only decoder: Valthyron952/tools/death2/cs2_decode_950.py.
+CS5777 starts from1920. Registered email (CS9308, varc6706=3) avoids the20-slot deduction.
+CS9850 counts17 potential50-slot bank boosters. Its varbits include24930.
+Native950BankPresetUi.publish already enables24930=1 for presets16-18.
+CS6963 switch cases16-18 read24930 and return locked code3 when it is0.
+CS17030's250-slot upgrade and the100-slot premier branch remain disabled.
+Therefore this server's configured native UI capacity is:
+  1920 - 50*(17-1) - 250 - 100 = 770.
+The prior backend limit720 omitted the50 spaces implicitly granted by the preset pack.
+Bank.MAX_BANK_SIZE and Native950Save.BANK_CAPACITY now share770.
+Existing length-prefixed saves remain readable. The boundary test fills770 rows, rejects a new771st row,
+and refills an existing placeholder at row770 while preserving the full save.
+
+Below: exact current-cache disassembly, including CS6963 switch destinations.
+=== script 5777 (78 instructions)
+      1 01ca getvar        2295808
+      7 0511 push          (0, 0)
+     14 00ab               1
+     20 0713 branch        2
+     26 01ca getvar        2295808
+     32 0495 return        0
+     35 0511 push          (0, 1920)
+     42 0592 istore        0
+     48 0895 gosub         9308
+     54 0511 push          (0, 0)
+     61 0647 branch_eq     1
+     67 0713 branch        4
+     73 035e iload         0
+     79 0511 push          (0, 20)
+     86 0730               0
+     89 0592 istore        0
+     95 035e iload         0
+    101 0511 push          (0, 50)
+    108 0511 push          (0, 17)
+    115 0895 gosub         9850
+    121 0730               0
+    124 051e multiply      0
+    127 0730               0
+    130 0592 istore        0
+    136 035e iload         0
+    142 0511 push          (0, 250)
+    149 0511 push          (0, 1)
+    156 0895 gosub         17030
+    162 0730               0
+    165 051e multiply      0
+    168 0730               0
+    171 0592 istore        0
+    177 0895 gosub         20381
+    183 0511 push          (0, 0)
+    190 0647 branch_eq     1
+    196 0713 branch        8
+    202 0895 gosub         20009
+    208 0511 push          (0, 0)
+    215 0647 branch_eq     1
+    221 0713 branch        4
+    227 035e iload         0
+    233 0511 push          (0, 100)
+    240 0730               0
+    243 0592 istore        0
+    249 01ca getvar        3152384
+    255 0511 push          (0, 0)
+    262 00ab               1
+    268 0713 branch        2
+    274 0511 push          (0, 1920)
+    281 0592 istore        0
+    287 035e iload         0
+    293 0511 push          (0, 0)
+    300 00ab               1
+    306 0713 branch        8
+    312 035e iload         0
+    318 0511 push          (0, 1920)
+    325 073d               1
+    331 0713 branch        4
+    337 035e iload         0
+    343 0195 setvar        2295808
+    349 035e iload         0
+    355 0495 return        0
+    358 0511 push          (2, 'Total member slots available calculated to: ')
+    406 035e iload         0
+    412 0511 push          (0, 10)
+    419 02b5               0
+    422 0511 push          (2, ' - expected 0 to ')
+    443 0511 push          (0, 1920)
+    450 0511 push          (0, 10)
+    457 02b5               0
+    460 0267               4
+    466 0895 gosub         12478
+    472 0511 push          (0, 540)
+    479 0195 setvar        2295808
+    485 0511 push          (0, 540)
+    492 0495 return        0
+    495 0511 push          (0, 0)
+    502 0495 return        0
+=== script 5778 (88 instructions)
+      1 01ca getvar        2296064
+      7 0511 push          (0, 0)
+     14 00ab               1
+     20 0713 branch        2
+     26 01ca getvar        2296064
+     32 0495 return        0
+     35 0511 push          (0, 1920)
+     42 0592 istore        0
+     48 0895 gosub         20009
+     54 0592 istore        1
+     60 035e iload         1
+     66 0511 push          (0, 0)
+     73 0647 branch_eq     1
+     79 0713 branch        4
+     85 035e iload         0
+     91 0511 push          (0, 540)
+     98 0730               0
+    101 0592 istore        0
+    107 0895 gosub         9308
+    113 0511 push          (0, 0)
+    120 0647 branch_eq     1
+    126 0713 branch        4
+    132 035e iload         0
+    138 0511 push          (0, 20)
+    145 0730               0
+    148 0592 istore        0
+    154 035e iload         0
+    160 0511 push          (0, 50)
+    167 0511 push          (0, 17)
+    174 0895 gosub         9850
+    180 0730               0
+    183 051e multiply      0
+    186 0730               0
+    189 0592 istore        0
+    195 035e iload         0
+    201 0511 push          (0, 250)
+    208 0511 push          (0, 1)
+    215 0895 gosub         17030
+    221 0730               0
+    224 051e multiply      0
+    227 0730               0
+    230 0592 istore        0
+    236 0895 gosub         20381
+    242 0511 push          (0, 0)
+    249 0647 branch_eq     1
+    255 0713 branch        8
+    261 035e iload         1
+    267 0511 push          (0, 0)
+    274 0647 branch_eq     1
+    280 0713 branch        4
+    286 035e iload         0
+    292 0511 push          (0, 100)
+    299 0730               0
+    302 0592 istore        0
+    308 01ca getvar        3152384
+    314 0511 push          (0, 0)
+    321 00ab               1
+    327 0713 branch        2
+    333 0511 push          (0, 1920)
+    340 0592 istore        0
+    346 035e iload         0
+    352 0511 push          (0, 0)
+    359 00ab               1
+    365 0713 branch        8
+    371 035e iload         0
+    377 0511 push          (0, 1920)
+    384 073d               1
+    390 0713 branch        4
+    396 035e iload         0
+    402 0195 setvar        2296064
+    408 035e iload         0
+    414 0495 return        0
+    417 0511 push          (2, 'Total free slots available calculated to: ')
+    463 035e iload         0
+    469 0511 push          (0, 10)
+    476 02b5               0
+    479 0511 push          (2, '  - expected 0 to ')
+    501 0511 push          (0, 1920)
+    508 0511 push          (0, 10)
+    515 02b5               0
+    518 0267               4
+    524 0895 gosub         12478
+    530 0511 push          (0, 160)
+    537 0195 setvar        2296064
+    543 0511 push          (0, 160)
+    550 0495 return        0
+    553 0511 push          (0, 0)
+    560 0495 return        0
+=== script 9308 (10 instructions)
+      1 01ca getvar        35271168
+      7 0511 push          (0, 2)
+     14 00ab               1
+     20 0713 branch        2
+     26 0511 push          (0, 1)
+     33 0495 return        0
+     36 0511 push          (0, 0)
+     43 0495 return        0
+     46 0511 push          (0, -1)
+     53 0495 return        0
+=== script 9850 (36 instructions)
+      1 0030 getvarbit     241408
+      7 0030 getvarbit     241664
+     13 001d add           0
+     16 0030 getvarbit     241920
+     22 001d add           0
+     25 0030 getvarbit     242176
+     31 001d add           0
+     34 0030 getvarbit     242432
+     40 001d add           0
+     43 0030 getvarbit     4577792
+     49 001d add           0
+     52 0030 getvarbit     6380032
+     58 001d add           0
+     61 0030 getvarbit     6380288
+     67 001d add           0
+     70 0030 getvarbit     6380544
+     76 001d add           0
+     79 0030 getvarbit     6380800
+     85 001d add           0
+     88 0030 getvarbit     6381056
+     94 001d add           0
+     97 0030 getvarbit     6381312
+    103 001d add           0
+    106 0030 getvarbit     6381568
+    112 001d add           0
+    115 0030 getvarbit     6381824
+    121 001d add           0
+    124 0030 getvarbit     6382080
+    130 001d add           0
+    133 0030 getvarbit     15517440
+    139 001d add           0
+    142 0030 getvarbit     6382336
+    148 001d add           0
+    151 0495 return        0
+    154 0511 push          (0, 0)
+    161 0495 return        0
+=== script 17030 (4 instructions)
+      1 0030 getvarbit     13395712
+      7 0495 return        0
+     10 0511 push          (0, 0)
+     17 0495 return        0
+=== script 20381 (22 instructions)
+      1 0030 getvarbit     15373312
+      7 0511 push          (0, 1)
+     14 0647 branch_eq     1
+     20 0713 branch        3
+     26 0511 push          (0, 1)
+     33 0495 return        0
+     36 0713 branch        11
+     42 0895 gosub         15757
+     48 0511 push          (0, 1)
+     55 0647 branch_eq     4
+     61 0895 gosub         702
+     67 0511 push          (0, 1)
+     74 0647 branch_eq     1
+     80 0713 branch        4
+     86 0511 push          (0, 1)
+     93 00a2 setvarbit     15373312
+     99 0511 push          (0, 1)
+    106 0495 return        0
+    109 0511 push          (0, 0)
+    116 0495 return        0
+    119 0511 push          (0, -1)
+    126 0495 return        0
+=== script 20009 (11 instructions)
+      1 0030 getvarbit     14879232
+      7 0511 push          (0, 1)
+     14 0647 branch_eq     1
+     20 0713 branch        3
+     26 0511 push          (0, 1)
+     33 0495 return        0
+     36 0713 branch        2
+     42 0511 push          (0, 0)
+     49 0495 return        0
+     52 0511 push          (0, -1)
+     59 0495 return        0
+=== script 6963: 48 instructions, footer counts [1, 0, 0, 1, 0, 0], 1 switch table(s)
+  switch 0 (instruction 1, 19 case(s)):
+      case 1      -> +1    (instruction 3)
+      case 2      -> +1    (instruction 3)
+      case 3      -> +1    (instruction 3)
+      case 4      -> +1    (instruction 3)
+      case 5      -> +1    (instruction 3)
+      case 6      -> +1    (instruction 3)
+      case 7      -> +1    (instruction 3)
+      case 8      -> +4    (instruction 6)
+      case 9      -> +4    (instruction 6)
+      case 10     -> +4    (instruction 6)
+      case 11     -> +4    (instruction 6)
+      case 12     -> +4    (instruction 6)
+      case 13     -> +4    (instruction 6)
+      case 14     -> +4    (instruction 6)
+      case 15     -> +4    (instruction 6)
+      case 16     -> +13   (instruction 15)
+      case 17     -> +13   (instruction 15)
+      case 18     -> +13   (instruction 15)
+      case 19     -> +22   (instruction 24)
+     0     1 035e iload         0
+     1     7 051a switch        0
+     2    13 0713 branch        30
+     3    19 0511 push          (0, 0)
+     4    26 0495 return        0
+     5    29 0713 branch        40
+     6    35 033a               0
+     7    38 0511 push          (0, 0)
+     8    45 0647 branch_eq     1
+     9    51 0713 branch        2
+    10    57 0511 push          (0, 1)
+    11    64 0495 return        0
+    12    67 0511 push          (0, 0)
+    13    74 0495 return        0
+    14    77 0713 branch        31
+    15    83 0030 getvarbit     6382080
+    16    89 0511 push          (0, 0)
+    17    96 0647 branch_eq     1
+    18   102 0713 branch        2
+    19   108 0511 push          (0, 3)
+    20   115 0495 return        0
+    21   118 0511 push          (0, 0)
+    22   125 0495 return        0
+    23   128 0713 branch        22
+    24   134 034f               0
+    25   137 0511 push          (0, 0)
+    26   144 0647 branch_eq     1
+    27   150 0713 branch        2
+    28   156 0511 push          (0, 2)
+    29   163 0495 return        0
+    30   166 0511 push          (0, 0)
+    31   173 0495 return        0
+    32   176 0713 branch        13
+    33   182 0511 push          (2, 'unknown preset slot being checked ')
+    34   220 035e iload         0
+    35   226 0511 push          (0, 10)
+    36   233 02b5               0
+    37   236 0511 push          (2, ', max is ')
+    38   249 0511 push          (0, 19)
+    39   256 0511 push          (0, 10)
+    40   263 02b5               0
+    41   266 0511 push          (2, ' and min is 1.')
+    42   284 0267               5
+    43   290 0895 gosub         12478
+    44   296 0511 push          (0, 0)
+    45   303 0495 return        0
+    46   306 0511 push          (0, 0)
+    47   313 0495 return        0

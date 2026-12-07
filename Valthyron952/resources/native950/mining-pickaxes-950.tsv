@@ -1,0 +1,65 @@
+# Pickaxes usable by native 950 players. Source: Module:MiningPicks/Data (level, damage min/max, penetration); levels confirmed by item param 750.
+# sequenceId = the 1200 ms swing sequence whose held item is the row's family (reports/mining-audit-evidence/mining-sequences-950.tsv);
+# familyBase = the +0 item of the same smithed family (a +N sequence names the base or top item, never the intermediate id).
+# toolbelt Y = cache inventory option "Add to tool belt" present (dwarven army axe, inferno adze and the 14107/14099 clay variants have none).
+# Excluded: 21405 clan pickaxe (Clan Citadel only), augmented 36537/36539/36541/44835/57196 (Invention-owned), obsolete 1269/1271/1273/1275.
+# itemId	name	level	min	max	penetration	sequenceId	familyBase	toolbelt
+1265	Bronze pickaxe	1	3	7	0	32540	1265	Y
+21340	Dwarven army axe	1	3	7	0	32556	21340	N
+20780	Gilded bronze pickaxe	1	3	7	0	32542	20780	Y
+1267	Iron pickaxe	10	5	15	5	32548	1267	Y
+45952	Iron pickaxe + 1	10	6	16	5	32548	1267	Y
+20781	Gilded iron pickaxe	10	5	15	5	32550	20781	Y
+45467	Steel pickaxe	20	10	30	15	32552	45467	Y
+47063	Steel pickaxe + 1	20	11	31	15	32552	45467	Y
+20782	Gilded steel pickaxe	20	10	30	15	32554	20782	Y
+45494	Mithril pickaxe	30	15	45	30	32558	45494	Y
+46288	Mithril pickaxe + 1	30	16	46	30	32558	45494	Y
+46291	Mithril pickaxe + 2	30	17	47	30	32558	45494	Y
+20784	Gilded mithril pickaxe	30	15	45	30	32560	20784	Y
+45521	Adamant pickaxe	40	20	60	50	32562	45521	Y
+45069	Adamant pickaxe + 1	40	21	61	50	32562	45521	Y
+45072	Adamant pickaxe + 2	40	22	62	50	32562	45521	Y
+20783	Gilded adamant pickaxe	40	20	60	50	32564	20783	Y
+45548	Rune pickaxe	50	25	75	75	32566	45548	Y
+46942	Rune pickaxe + 1	50	26	76	75	32566	45548	Y
+46945	Rune pickaxe + 2	50	27	77	75	32566	45548	Y
+46948	Rune pickaxe + 3	50	28	78	75	32566	45548	Y
+20785	Gilded rune pickaxe	50	25	75	75	32568	20785	Y
+14107	Sacred clay pickaxe	50	25	75	75	32580	14107	N
+29662	Sacred clay pickaxe	50	25	75	75	32584	29662	Y
+14099	Volatile clay pickaxe	50	25	75	75	32582	14099	N
+29654	Volatile clay pickaxe	50	25	75	75	32586	29654	Y
+13661	Inferno adze	50	28	78	75	10222	13661	N
+46578	Orikalkum pickaxe	60	30	90	105	32598	46578	Y
+46581	Orikalkum pickaxe + 1	60	31	91	105	32598	46578	Y
+46584	Orikalkum pickaxe + 2	60	32	92	105	32598	46578	Y
+46587	Orikalkum pickaxe + 3	60	33	93	105	32599	46578	Y
+15259	Dragon pickaxe	60	33	93	105	32588	15259	Y
+20786	Gilded dragon pickaxe	60	33	93	105	32592	20786	Y
+46372	Necronium pickaxe	70	35	105	140	32602	46372	Y
+46374	Necronium pickaxe + 1	70	36	106	140	32602	46372	Y
+46376	Necronium pickaxe + 2	70	37	107	140	32602	46372	Y
+46378	Necronium pickaxe + 3	70	38	108	140	32602	46372	Y
+46380	Necronium pickaxe + 4	70	39	109	140	32603	46372	Y
+32646	Crystal pickaxe	70	39	109	140	32614	32646	Y
+45154	Bane pickaxe	80	40	120	180	32606	45154	Y
+45156	Bane pickaxe + 1	80	41	121	180	32606	45154	Y
+45158	Bane pickaxe + 2	80	42	122	180	32606	45154	Y
+45160	Bane pickaxe + 3	80	43	123	180	32606	45154	Y
+45162	Bane pickaxe + 4	80	44	124	180	32607	45154	Y
+29522	Imcando pickaxe	80	44	124	180	32594	29522	Y
+45642	Elder rune pickaxe	90	45	135	225	32610	45642	Y
+45644	Elder rune pickaxe + 1	90	46	136	225	32610	45642	Y
+45646	Elder rune pickaxe + 2	90	47	137	225	32610	45642	Y
+45648	Elder rune pickaxe + 3	90	48	138	225	32610	45642	Y
+45650	Elder rune pickaxe + 4	90	49	139	225	32610	45642	Y
+45652	Elder rune pickaxe + 5	90	50	140	225	32611	45642	Y
+44834	Pickaxe of earth and song	90	50	140	225	32618	44834	Y
+57391	Primal pickaxe	100	50	150	275	36187	57391	Y
+57393	Primal pickaxe + 1	100	51	151	275	36187	57391	Y
+57395	Primal pickaxe + 2	100	52	152	275	36187	57391	Y
+57397	Primal pickaxe + 3	100	53	153	275	36187	57391	Y
+57399	Primal pickaxe + 4	100	54	154	275	36187	57391	Y
+57401	Primal pickaxe + 5	100	55	155	275	36188	57391	Y
+57195	Pickaxe of life and death	100	55	160	275	36191	57195	Y

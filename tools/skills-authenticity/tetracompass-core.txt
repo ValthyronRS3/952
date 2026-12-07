@@ -1,0 +1,120 @@
+    public static boolean item(Player p, int slot, int itemId, String option) {
+        if(itemId==CASKET)return open(p)!=null;
+        if(!Native950ArchaeologyUi.live(p)||slot<0||slot>=28)return false;
+        Item item=p.getInventory().getItem(slot);if(item==null||item.getId()!=itemId)return false;
+        int op="Excavate".equals(option)?3:1;
+        Object controller=p.getControlerManager().getControler(),channel=p.getRealChannel();WorldTile origin=new WorldTile(p);
+        Native950ItemState state;try{state=Native950ItemState.capture(item);}catch(IllegalArgumentException invalid){return false;}
+        if(!p.getControlerManager().processButtonClick(1473,5,slot,itemId,Native950ActionRouter.packetIdFor(op)))return false;
+        if(!Native950ArchaeologyUi.live(p)||p.getRealChannel()!=channel||p.getControlerManager().getControler()!=controller||!p.matches(origin)
+                ||p.getInventory().getItem(slot)!=item||item.getId()!=itemId||!Native950ItemState.supported(item)||!Native950ItemState.capture(item).equals(state))return false;
+        if(itemId==UNPOWERED)return power(p,slot);
+        if(itemId==POWERED&&"Observe".equals(option))return Native950ArchaeologyCompassUi.open(p,slot);
+        return itemId==POWERED&&startDig(p);
+    }
+
+    /** One-based location index is durable per-item state; zero means a pre-existing unassigned compass. */
+    static boolean compass(Item item){
+        if(item==null||item.getId()!=POWERED||item.getAmount()!=1||item.getCharges()<0||item.getCharges()>locations().size())return false;
+        if(item.getAttributes()!=null)for(com.rs.game.player.TemporaryAttributes.Key key:item.getAttributes().keySet())
+            if(key!=com.rs.game.player.TemporaryAttributes.Key.ITEM_UUID)return false;
+        return Native950ItemState.supported(item);
+    }
+    static int[] legacyTarget(Player p){
+        byte[] raw=Native950FeatureState.stored(p).get(Native950ArchaeologyState.TAG_FIELD);
+        if(raw==null)return new int[]{-1,-1,0};
+        // Read only the stable v1 prefix. Research/bench sections and opaque suffixes are never rewritten here.
+        if(raw.length<21||raw[0]!=1)return null;
+        java.nio.ByteBuffer in=java.nio.ByteBuffer.wrap(raw);int x=in.getInt(12),y=in.getInt(16),plane=raw[20]&255;
+        if(x==-1&&y==-1&&plane==0)return new int[]{-1,-1,0};
+        for(int[] l:locations())if(l[0]==x&&l[1]==y&&plane==0)return new int[]{x,y,0};
+        return null;
+    }
+    static int[] target(Player p,Item item,boolean create){
+        if(!compass(item))return null;int index=item.getCharges();
+        if(index>0){int[] l=locations().get(index-1);return new int[]{l[0],l[1],0};}
+        int[] legacy=legacyTarget(p);if(legacy==null)return null;
+        if(legacy[0]>=0)return legacy;
+        if(!create)return null;int[] l=locations().get(Utils.random(locations().size()));return new int[]{l[0],l[1],0};
+    }
+    static int first(Player p,int id){for(int s=0;s<28;s++){Item item=p.getInventory().getItem(s);if(item!=null&&item.getId()==id)return s;}return -1;}
+    /** Also used by the time-sprite chat cue, independently of the compass window. */
+    static String direction(int dx,int dy){String[] names={"east","north-east","north","north-west","west","south-west","south","south-east"};return names[(int)Math.round(((Math.toDegrees(Math.atan2(dy,dx))+360)%360)/45.0)%8];}
+    static int[] target(Player p,boolean create){int slot=first(p,POWERED);if(slot<0)return null;Item item=create?assigned(p,slot):p.getInventory().getItem(slot);return target(p,item,false);}
+    static int locationIndex(int[] target){if(target!=null)for(int n=0;n<locations().size();n++){int[] l=locations().get(n);if(l[0]==target[0]&&l[1]==target[1]&&target[2]==0)return n+1;}return 0;}
+    static Item powered(int index){Item result=new Item(POWERED,1,false,index);result.generateUUID();return result;}
+    static Item assigned(Player p,int slot){
+        Item item=slot<0||slot>=28?null:p.getInventory().getItem(slot);if(!compass(item))return null;
+        if(item.getCharges()>0)return item;int index=locationIndex(target(p,item,true));if(index==0)return null;
+        Item result=powered(index);if(!replace(p,slot,item,result,()->p.getInventory().getItem(slot)==item))return null;
+        return p.getInventory().getItem(slot);
+    }
+    static boolean replace(Player p,int slot,Item source,Item result,java.util.function.BooleanSupplier guard){
+        Native950Containers containers=Native950Skilling.containers(p);if(containers==null||source==null||!Native950ArchaeologyUi.live(p)||!guard.getAsBoolean())return false;
+        Native950Containers.EquipmentChange exchange=containers.prepareItemExchange(new int[]{slot},new int[]{source.getId()},new int[]{1},new Item[]{result});
+        if(exchange.result.moved==0)return false;Object controller=p.getControlerManager().getControler(),channel=p.getRealChannel();WorldTile origin=new WorldTile(p);
+        Native950FeatureState features=Native950FeatureState.stored(p);
+        if(!p.getControlerManager().canDeleteInventoryItem(source.getId(),1)||!p.getControlerManager().canAddInventoryItem(result.getId(),1))return false;
+        if(!Native950ArchaeologyUi.live(p)||p.getRealChannel()!=channel||p.getControlerManager().getControler()!=controller||!p.matches(origin)
+                ||Native950FeatureState.stored(p)!=features||p.getInventory().getItem(slot)!=source||!guard.getAsBoolean())return false;
+        return exchange.commit().moved>0;
+    }
+    static WorldObject monolith(Player p){
+        for(int dx=-MONOLITH_RANGE;dx<=MONOLITH_RANGE;dx++)for(int dy=-MONOLITH_RANGE;dy<=MONOLITH_RANGE;dy++){
+            WorldObject o=World.getObjectWithType(new WorldTile(p.getX()+dx,p.getY()+dy,p.getPlane()),10);
+            if(Native950ArchaeologyRelics.isMonolith(o))return o;
+        }return null;
+    }
+    static boolean nearMonolith(Player p){return monolith(p)!=null;}
+    public static boolean power(Player p){return power(p,first(p,UNPOWERED));}
+    static boolean power(Player p,int slot){
+        WorldObject source=monolith(p);if(source==null){p.sendMessage("You need to be next to the mysterious monolith to power the tetracompass.");return false;}
+        Item item=slot<0?null:p.getInventory().getItem(slot);
+        if(!Native950ArchaeologyUi.live(p)||item==null||item.getId()!=UNPOWERED||!Native950ItemState.capture(item).isEmpty())return false;
+        p.resetWalkSteps();p.setRouteEvent(null);return p.getActionManager().setAction(new Power(p,slot,item,source));
+    }
+    static final class Claim {
+        final int slot,id;final Item item;final Native950ItemState state;final Object controller,channel;final WorldTile origin;
+        Claim(Player p,int slot,Item item){this.slot=slot;this.item=item;id=item.getId();state=Native950ItemState.capture(item);controller=p.getControlerManager().getControler();channel=p.getRealChannel();origin=new WorldTile(p);}
+        boolean current(Player p){return Native950ArchaeologyUi.live(p)&&p.getRealChannel()==channel&&p.getControlerManager().getControler()==controller&&p.matches(origin)
+            &&!Native950Thieving.underCombat(p)&&p.getInventory().getItem(slot)==item&&item.getId()==id&&Native950ItemState.supported(item)&&Native950ItemState.capture(item).equals(state);}
+    }
+    private static final class Power extends Action {
+        final Claim claim;final WorldObject monolith;
+        Power(Player p,int slot,Item item,WorldObject monolith){claim=new Claim(p,slot,item);this.monolith=monolith;}
+        public boolean start(Player p){if(!process(p))return false;setActionDelay(p,9);return true;}
+        public boolean process(Player p){return claim.current(p)&&World.getObjectWithType(monolith,monolith.getType())==monolith;}
+        public int processWithDelay(Player p){
+            if(process(p)&&replace(p,claim.slot,claim.item,powered(1+Utils.random(locations().size())),()->process(p))){
+                Native950Archaeology.addXp(p,970,false);p.sendMessage("The monolith powers the tetracompass. It begins to point somewhere...");
+            }return -1;
+        }
+        public void stop(Player p){setActionDelay(p,1);}
+    }
+    public static void observe(Player p){int slot=first(p,POWERED);if(slot>=0)Native950ArchaeologyCompassUi.open(p,slot);}
+    static boolean at(Player p,int[] target){return target!=null&&p.getPlane()==target[2]&&p.getX()==target[0]&&p.getY()==target[1];}
+    static int matching(Player p){for(int slot=0;slot<28;slot++)if(at(p,target(p,p.getInventory().getItem(slot),false)))return slot;return -1;}
+    public static boolean atTarget(Player p){return matching(p)>=0;}
+    public static boolean startDig(Player p){
+        if(p.getSkills().getLevel(Skills.ARCHAEOLOGY)<50){p.sendMessage("You need an Archaeology level of 50 to excavate with a tetracompass.");return false;}
+        if(Native950Archaeology.mattock(p)<0){p.sendMessage("You need a mattock to excavate here.");return false;}
+        int slot=matching(p);if(slot<0){p.sendMessage("Nothing seems to be buried here. Observe the tetracompass to find the spot.");return false;}
+        Item item=assigned(p,slot);if(item==null)return false;p.resetWalkSteps();p.setRouteEvent(null);return p.getActionManager().setAction(new Dig(p,slot,item));
+    }
+    static void progress(Player p,int percent){
+        p.getNextHitBars().removeIf(bar->bar instanceof com.rs.game.hitbar.impl.MiningHitBar&&bar.getType()==com.rs.game.hitbar.impl.MiningHitBar.PROGRESS);
+        p.getNextHitBars().add(percent<0?com.rs.game.hitbar.impl.MiningHitBar.removeProgress():com.rs.game.hitbar.impl.MiningHitBar.progress(percent));
+    }
+    private static final class Dig extends Action {
+        final Claim claim;int ticks;
+        Dig(Player p,int slot,Item item){claim=new Claim(p,slot,item);}
+        public boolean start(Player p){if(!process(p))return false;p.setNextAnimation(new Animation(830));progress(p,0);setActionDelay(p,0);p.sendMessage("You begin excavating...");return true;}
+        public boolean process(Player p){return claim.current(p)&&p.getSkills().getLevel(Skills.ARCHAEOLOGY)>=50&&Native950Archaeology.mattock(p)>=0&&at(p,target(p,claim.item,false));}
+        public int processWithDelay(Player p){
+            if(!process(p))return -1;ticks++;progress(p,ticks*100/DIG_TICKS);
+            if(ticks%4==0)p.setNextAnimation(new Animation(830));if(ticks<DIG_TICKS)return 0;
+            if(replace(p,claim.slot,claim.item,new Item(CASKET,1),()->process(p))){p.sendMessage("<col=00ff00>You uncover an ancient casket!</col>");Native950ArchaeologyCompassUi.tick(p);}
+            return -1;
+        }
+        public void stop(Player p){progress(p,-1);p.setNextAnimation(new Animation(-1));setActionDelay(p,1);}
+    }

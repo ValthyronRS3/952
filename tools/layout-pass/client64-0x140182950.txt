@@ -1,0 +1,42 @@
+140182950  push     rbx
+140182952  push     r12
+140182954  push     r14
+140182956  push     r15
+140182958  sub      rsp, 0x48
+14018295c  mov      r14, rdx
+14018295f  mov      r15, r9
+140182962  mov      rdx, qword ptr [rcx + 0x198b8]
+140182969  mov      r12, r8
+14018296c  mov      rax, qword ptr [rdx + 8]
+140182970  mov      ecx, dword ptr [rax + 0x19fa0]
+140182976  cmp      ecx, 0x14
+140182979  je       0x140182980
+14018297b  cmp      ecx, 0x17
+14018297e  jne      0x14018299b
+140182980  mov      rax, qword ptr [rdx + 0x28]
+140182984  lea      rbx, [rdx + 0x28]
+140182988  test     rax, rax
+14018298b  je       0x14018299b
+14018298d  mov      rcx, qword ptr [rax + 8]
+140182991  test     rcx, rcx
+140182994  je       0x14018299b
+140182996  cmp      dword ptr [rcx], 2
+140182999  je       0x1401829cd
+14018299b  mov      rax, qword ptr [rdx + 0x18]
+14018299f  lea      rbx, [rdx + 0x18]
+1401829a3  test     rax, rax
+1401829a6  je       0x1401829b6
+1401829a8  mov      rcx, qword ptr [rax + 8]
+1401829ac  test     rcx, rcx
+1401829af  je       0x1401829b6
+1401829b1  cmp      dword ptr [rcx], 2
+1401829b4  je       0x1401829cd
+1401829b6  mov      rax, qword ptr [rip + 0xd1191b]
+1401829bd  lea      rbx, [rip + 0xd11914]
+1401829c4  test     rax, rax
+1401829c7  je       0x140182c31
+1401829cd  mov      rax, qword ptr [rax + 0x40]
+1401829d1  lea      r9, [rsp + 0x70]
+1401829d6  mov      qword ptr [rsp + 0x70], rax
+1401829db  lea      r8, [rip + 0xd11d02]
+1401829e2  lea      rax, [rip + 0xd11cf7]

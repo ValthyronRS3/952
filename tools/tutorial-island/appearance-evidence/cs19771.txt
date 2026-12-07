@@ -1,0 +1,47 @@
+0000 035e iload        0
+0001 051a switch       0
+0002 0713 branch       33
+0003 035e iload        1
+0004 0511 push         (0, 3)
+0005 00ab              1
+0006 0713 branch       2
+0007 0511 push         (0, 1)
+0008 0495 return       0
+0009 0713 branch       26
+0010 035e iload        1
+0011 0511 push         (0, 4)
+0012 03f2              4
+0013 035e iload        1
+0014 0511 push         (0, 6)
+0015 00ab              1
+0016 0713 branch       2
+0017 0511 push         (0, 1)
+0018 0495 return       0
+0019 0713 branch       16
+0020 035e iload        1
+0021 0511 push         (0, 7)
+0022 03f2              4
+0023 035e iload        1
+0024 0511 push         (0, 9)
+0025 00ab              1
+0026 0713 branch       2
+0027 0511 push         (0, 1)
+0028 0495 return       0
+0029 0713 branch       6
+0030 035e iload        1
+0031 0511 push         (0, 10)
+0032 03f2              1
+0033 0713 branch       2
+0034 0511 push         (0, 1)
+0035 0495 return       0
+0036 035e iload        1
+0037 0511 push         (0, -1)
+0038 0412 branch_ne    1
+0039 0713 branch       2
+0040 0511 push         (0, 2)
+0041 0495 return       0
+0042 0511 push         (0, 1)
+0043 0495 return       0
+0044 0511 push         (0, 0)
+0045 0495 return       0
+SWITCHES [{0: 1, 1: 8, 2: 18, 3: 28}]

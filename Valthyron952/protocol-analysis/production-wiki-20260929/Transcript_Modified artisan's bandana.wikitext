@@ -1,0 +1,58 @@
+{{Dialogue|item}}
+
+==Tooltip==
+Any items not worn as part of the set are shown as greyed out. For example, with only the Artisan's bandana worn, the following would be seen:
+{{Item tooltip|<poem>Item Set: Artisan's outfit
+- Artisan's bandana
+{{Colour|#969696|- Artisan's top}}
+{{Colour|#969696|- Artisan's gloves}}
+{{Colour|#969696|- Artisan's legs}}
+{{Colour|#969696|- Artisan's boots}}
+Set Bonus (1): +1% Crafting XP
+{{Colour|#969696|Set Bonus (2): +2% Crafting XP}}
+{{Colour|#969696|Set Bonus (3): +3% Crafting XP}}
+{{Colour|#969696|Set Bonus (4): +4% Crafting XP}}
+{{Colour|#969696|Set Bonus (5): +6% Crafting XP}}
+</poem>}}
+
+If all of the set was worn, it would instead display as this:
+{{Item tooltip|<poem>Item Set: Artisan's outfit
+- Artisan's bandana
+- Artisan's top
+- Artisan's gloves
+- Artisan's legs
+- Artisan's boots
+Set Bonus (1): +1% Crafting XP
+Set Bonus (2): +2% Crafting XP
+Set Bonus (3): +3% Crafting XP
+Set Bonus (4): +4% Crafting XP
+Set Bonus (5): +6% Crafting XP
+</poem>}}
+
+==Teleport==
+===With charges left===
+* {{Tselect|Teleport to the Crafting Guild?}}
+** {{Topt|Yes, teleport. ([number] remaining)}}
+*** {{qact|Player is teleported just outside the Crafting Guild}}
+*** {{Tcond|With exactly 1 teleport left:}}
+**** {{RSFont|You have 1 teleport left to use today.}}
+*** {{Tcond|With 2 or 0 teleports left:}}
+**** {{RSFont|You have [2 or 0] teleports left to use today.}}
+** {{Topt|No thanks.}}
+*** {{Tact|end}}
+
+===With no charges left===
+* {{RSFont|You have used up all your teleports with this item today. They will automatically recharge tomorrow.}}
+
+==Historical==
+===Receive items===
+====First time without setting made====
+* {{Tselect|How would you like to receive your clay?}}
+** {{Topt|Unnoted.}}
+*** {{Tmissing}}
+** {{Topt|Noted.}}
+*** {{Tbox|If you would like to change this setting in the future, you can do so in the 'Crafting' menu under the Skills & Experience section of the Gameplay settings.}}
+*** {{RSFont|Your items have been placed in your inventory.}}
+
+====Already received all items====
+* {{RSFont|You have already been granted as many items as you can for today.}}

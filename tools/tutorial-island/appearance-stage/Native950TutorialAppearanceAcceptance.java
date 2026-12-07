@@ -1,0 +1,39 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;
+import com.rs.game.player.Player;
+import com.rs.game.player.controllers.Controller;
+import com.rs.network.protocol.modern950.Native950Actions;
+import com.rs.network.protocol.modern950.Native950Packets;
+import com.rs.network.protocol.modern950.Native950Protocol.ServerPacket;
+import io.netty.buffer.ByteBuf;
+import io.netty.buffer.Unpooled;
+import java.io.*;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Paths;
+import java.util.*;
+import java.util.concurrent.TimeUnit;
+public final class Native950TutorialAppearanceAcceptance {
+ private static int checks,inputs,styles,colours,completed;
+ private static void ok(boolean x,String why){checks++;if(!x)throw new AssertionError(why);}
+ public static void main(String[] args)throws Exception{System.setProperty(Native950World.SPAWNS_PROPERTY,"false");System.setProperty(Native950World.LEGACY_SPAWNS_PROPERTY,"false");Cache.initFlatReadOnly(Paths.get(args[0]));Native950TutorialAppearance.verify();Native950World.getInstance().execute(()->{run();return null;}).get(180,TimeUnit.SECONDS);System.out.println("PASS Tutorial appearance: "+checks+" checks; "+inputs+" encrypted inputs; "+styles+" styles; "+colours+" palette rows; "+completed+" saved completions");}
+ private static Native950Save.Appearance look(Player p){return new Native950Save.Appearance(p.getAppearence().isMale(),p.getAppearence().getColoursCopy(),p.getAppearence().getBodyStyleCopy());}
+ private static void open(Native950ProductionUiAcceptance.Fixture f){ok(Native950TutorialAppearance.open(f.player,()->true,()->{completed++;f.player.getInterfaceManager().setWindowsPane(1477);f.channel.write(Native950Packets.openTop(1477));}),"eligible creation opens");f.drain();ok(Native950TutorialAppearance.isOpen(f.player)&&f.output.contains(ServerPacket.IF_OPENTOP)&&f.output.contains(ServerPacket.PLAYER_APPEARANCE_PREVIEW),"original fullscreen and native preview mounted");}
+ private static int tab(int t){return new int[]{91,87,83,79,75,71}[t];}
+ private static void run()throws Exception{try(Native950ProductionUiAcceptance.Fixture f=new Native950ProductionUiAcceptance.Fixture()){
+  Player p=f.player;for(int i=0;i<p.getEquipment().getItems().getSize();i++){p.getEquipment().getItems().set(i,null);p.getEquipment().getCosmeticItems().set(i,null);}
+  List<String[]> rows=new ArrayList<>();try(BufferedReader r=new BufferedReader(new InputStreamReader(Native950TutorialAppearance.class.getResourceAsStream("/native950/tutorial-appearance-950.tsv"),StandardCharsets.UTF_8))){String l;while((l=r.readLine())!=null)if(!l.startsWith("#"))rows.add(l.split("\t"));}
+  for(String[] r:rows){if(!r[0].equals("style"))continue;int gender=Integer.parseInt(r[1]),t=Integer.parseInt(r[2]),row=Integer.parseInt(r[3]),kit=Integer.parseInt(r[4]);Native950Save.Appearance before=look(p);open(f);click(f,gender==0?113:105,-1,-1,1);click(f,tab(t),-1,-1,1);click(f,98,row,-1,1);ok(before.equals(look(p)),"preview remains detached "+Arrays.toString(r));long withheld=p.getAppearence().getNative950WithheldBodies();click(f,51,-1,-1,1);ok(!Native950TutorialAppearance.isOpen(p)&&p.getAppearence().isMale()==(gender==0),"Done applies gender");int part=t==1?0:t==2?2:t==3?5:t==4?6:1;ok(p.getAppearence().getBodyStyleCopy()[part]==kit,"Done applies exact cache kit "+Arrays.toString(r));ok(p.getAppearence().getNative950WithheldBodies()==withheld,"all selectable kits produce valid native bodies");if(t==2){ok(p.getAppearence().getBodyStyleCopy()[3]==Integer.parseInt(r[5])&&p.getAppearence().getBodyStyleCopy()[4]==Integer.parseInt(r[6]),"full tops retain exact sleeves and wrists");}roundTrip(p);styles++;}
+  for(String[] r:rows){if(!r[0].equals("colour"))continue;int t=Integer.parseInt(r[1]),row=Integer.parseInt(r[2]),value=Integer.parseInt(r[3]);Native950Save.Appearance before=look(p);open(f);click(f,113,-1,-1,1);click(f,tab(t),-1,-1,1);click(f,130,row*2,-1,1);ok(before.equals(look(p)),"palette stays detached");click(f,50,-1,-1,1);int part=t==0?4:t==1||t==5?0:t-1;ok(p.getAppearence().getColoursCopy()[part]==value,"palette maps ordered enum "+Arrays.toString(r));colours++;}
+  open(f);Native950TutorialAppearance.State s=Native950TutorialAppearance.view(p);click(f,132,-1,-1,1);ok(s.revision==1,"randomise updates detached state");click(f,105,-1,-1,1);ok(!s.male&&s.kits[1]==-1,"female has no beard");int rev=s.revision;click(f,71,-1,-1,1);ok(s.revision==rev,"female forged beard category refused");
+  click(f,98,999,-1,1);click(f,98,0,995,1);click(f,98,0,-1,2);click(f,130,1,-1,1);click(f,51,0,-1,1);click(f,58,-1,-1,1);ok(s.revision==rev&&Native950TutorialAppearance.isOpen(p),"malformed controls and optional mode cannot advance");
+  Native950Save.Appearance before=look(p);Native950TutorialAppearance.close(p);click(f,51,-1,-1,1);ok(before.equals(look(p)),"retired Done cannot mutate appearance");
+  open(f);s=Native950TutorialAppearance.view(p);p.setLocation(p.transform(1,0,0));click(f,51,-1,-1,1);ok(before.equals(look(p)),"moved player cannot commit");Native950TutorialAppearance.tick(p);ok(Native950TutorialAppearance.view(p)==null,"tick retires invalid custody");
+  final boolean[] eligible={true};ok(Native950TutorialAppearance.open(p,()->eligible[0],()->{throw new AssertionError("ineligible callback");}),"gated open");eligible[0]=false;click(f,51,-1,-1,1);ok(before.equals(look(p)),"eligibility loss refuses completion");Native950TutorialAppearance.close(p);
+  int[] callbacks={0};Controller veto=new Controller(){public void start(){}public boolean processButtonClick(int a,int b,int c,int d,int e){callbacks[0]++;return false;}};p.getControlerManager().startControler(veto);open(f);s=Native950TutorialAppearance.view(p);click(f,105,-1,-1,1);ok(callbacks[0]==1&&s.revision==0,"controller veto preserves preview");Native950TutorialAppearance.close(p);p.getControlerManager().removeControlerWithoutCheck();
+  Controller replace=new Controller(){public void start(){}public boolean processButtonClick(int a,int b,int c,int d,int e){p.getInterfaceManager().setWindowsPane(1477);return true;}};p.getControlerManager().startControler(replace);open(f);click(f,51,-1,-1,1);ok(before.equals(look(p))&&p.getInterfaceManager().getWindowsPane()==1477,"callback replacement root preserved");Native950TutorialAppearance.close(p);p.getControlerManager().removeControlerWithoutCheck();
+  open(f);click(f,113,-1,-1,1);click(f,83,-1,-1,1);click(f,98,15,-1,1);click(f,51,-1,-1,1);int done=completed;click(f,51,-1,-1,1);ok(completed==done,"Done replay cannot complete twice");
+  ok(!Native950TutorialAppearance.open(p,()->false,()->{}),"existing/ineligible account does not enter creator");
+ }}
+ private static void roundTrip(Player p)throws Exception{int[] ids=new int[28];Arrays.fill(ids,-1);Native950Save save=Native950PlayerBinder.capture(p,new Native950Save(p.getUsername(),p.getX(),p.getY(),p.getPlane(),ids,new int[28],new int[0],new int[0]),1234);byte[] b=Native950SaveStore.encode(save);java.lang.reflect.Method m=Native950SaveStore.class.getDeclaredMethod("decode",byte[].class,String.class);m.setAccessible(true);Native950Save restored=(Native950Save)m.invoke(null,b,save.username());ok(save.appearance().equals(restored.appearance()),"saved native appearance survives codec");}
+ private static void click(Native950ProductionUiAcceptance.Fixture f,int component,int slot,int item,int option){int hash=(1420<<16)|component;ByteBuf b=Unpooled.buffer(10);b.writeByte(((option==1?18:122)+f.clientCipher.getAsInt())&255);b.writeMedium(item);b.writeByte(hash>>>16);b.writeByte(hash>>>24);b.writeByte(hash);b.writeByte(hash>>>8);b.writeShort(slot);f.channel.writeInbound(b);f.channel.runPendingTasks();ok(f.transport.drainActions(a->{ok(a instanceof Native950Actions.InterfaceAction,"native button decoder");Native950TutorialAppearance.handle(f.player,(Native950Actions.InterfaceAction)a);})==1,"one encrypted native action");inputs++;f.drain();}
+}

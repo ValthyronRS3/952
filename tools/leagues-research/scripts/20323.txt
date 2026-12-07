@@ -1,0 +1,64 @@
+// script 20323 args int=2 str=0
+0000 push                         0
+0001 push                         0
+0002 iload                        0
+0003 op947_1a2                    0
+0004 iload                        0
+0005 op947_5                      0
+0006 iload                        1
+0007 op947_5                      0
+0008 iload                        1
+0009 push                         96927764
+0010 branch_eq                    1
+0011 branch                       36
+0012 getvar                       35687680 ; varp 139405
+0013 op947_25f                    0
+0014 push                         0
+0015 op947_ab                     1
+0016 branch                       17
+0017 iload                        0
+0018 push                         0
+0019 push                         0
+0020 push                         0
+0021 push                         0
+0022 push                         0
+0023 push                         0
+0024 push                         0
+0025 push                         1
+0026 push                         1
+0027 push                         2195
+0028 push                         "No tasks found matching the '"
+0029 getvar                       35687680 ; varp 139405
+0030 push                         "' search.<br>Please try another search term or update your filters."
+0031 op947_267                    3
+0032 gosub                        2995
+0033 branch                       13
+0034 iload                        0
+0035 push                         0
+0036 push                         0
+0037 push                         0
+0038 push                         0
+0039 push                         0
+0040 push                         0
+0041 push                         0
+0042 push                         1
+0043 push                         1
+0044 push                         2195
+0045 push                         "No tasks found. Please try changing your filters."
+0046 gosub                        2995
+0047 branch                       13
+0048 iload                        0
+0049 push                         0
+0050 push                         0
+0051 push                         0
+0052 push                         0
+0053 push                         0
+0054 push                         0
+0055 push                         0
+0056 push                         1
+0057 push                         1
+0058 push                         2195
+0059 push                         "No tasks found for your current locality."
+0060 gosub                        2995
+0061 return                       0
+SWITCHES []

@@ -1,0 +1,98 @@
+[[File:Dungeoneering Winterface.png|thumb|400px|right|The WINterface indicates the experience earned at the end of a floor.]]
+{{Listen|filename=WINterface.ogg|align=right|title=The music that plays|desc=}}
+The '''WINterface''' is a dialogue box displayed after players complete a [[floor]] while training the [[Dungeoneering]] skill. It indicates how much dungeoneering [[experience]] the player was rewarded, and gives some details about how this was calculated. This system also assigns titles to each team member depending on their actions during the dungeon.
+
+==Experience gained==
+The base XP for completing a floor is the sum of two contributions from the floor number and the player's Dungeoneering level.
+* The floor's contribution to XP is just the floor number <math>\times 100</math>.
+* The level's contribution to XP is a non-linear scaling function: <math>60\times exp(0.05 * level)</math>.
+
+After the base XP is calculated, all the modifiers are summed up:
+
+* '''Dungeon size''' is +0% for a small floor, +250% for a medium floor, or +500% for a larger floor.
+* '''Bonus rooms''' varies for opening rooms that are not necessary for completing the floor. The range is +0% to +60% for small floors, +0% to +110% for medium floors, or +0% to +360% for large floors. 
+* '''Difficulty''' depends on the number of players present for the floor, and the number of players that the floor is scaled for. It is also different for different floor sizes, and for solo floors:
+{| class="wikitable"
+|+ Modifier for number of players and difficulty
+|-
+! #Players - #Difficulty !! Small !! Medium !! Large
+|-
+| Solo || +75% || +150% || +300%
+|-
+| 0 (non-solo) || +20% || +20% || +20%
+|-
+| 1 || -25% || -50% || -100%
+|-
+| 2 || -50% || -100% || -200%
+|-
+| 3 || -75% || -150% || -300%
+|-
+| 4 || -100% || -200% || -400%
+|}
+* '''Mobs Killed''' varies for killing enemies on the floor. 80% of the total monsters that have been spawned (unopened rooms don't count) reaches the maximum modifier for each floor size. The range is -10% to +10% for small floors, -10% to +20% for medium floors, or -10% to +30% for large floors. 
+* '''Complexity''' is -75% for a low complexity floor, or +0% for a high complexity floor.
+* '''Floor XP Boost''' is +25% for each 5 unique floor numbers that have been completed since the last time the players [[floor buffs]] were reset. It is at a maximum of +300%.
+* '''Deaths''' varies from -24% to +0%, with each death (up to 4) giving -6%.
+
+These are then added together (with the exceptions of the Complexity and Deaths modifiers) to give the '''Total Modifier'''. The Complexity and Deaths modifiers are then applied multiplicatively to the total modifier, so the penalty for these is very steep. This total modifier is applied to the base XP to determine the final XP which is awarded to the player. The number of [[Dungeoneering tokens|tokens]] awarded is 20% of this (rounded down).
+
+The maximum total modifier that can be obtained by fully completing a large, high-complexity floor, including opening all optional rooms and killing all optional enemies, is '''1010%'''. If the players instead choose to only kill required enemies, and stop opening rooms once the boss is found, then they will on average have a total modifier of '''810%''' (approx -20% for enemies and -180% for rooms). Since this is only a loss of around 20% of the total XP, it worth opening all side rooms so long as it takes less than 20% more time to do so.
+
+==Titles==
+{{main|Dungeoneering/Titles|l1=Dungeoneering Titles}}
+After each floor has been completed, titles are awarded to some of the players based on their contributions to the team. Better playing will lead to green titles, poor playing to red titles and neutral playing to yellow titles. These titles do not affect experience.
+
+Titles include phrases such as M.V.P, Berserker, Nothing special, Sharpshooter, Master Chef, or Battle Mage.
+
+==Other options==
+The interface displays an animation showing how the various bonuses and penalties affect the amount of experience. This can be skipped by clicking the Skip button at the bottom right of the interface. Players will then be offered two options; Leave or Ready, when players may opt to immediately leave the dungeon or start the next dungeon. The next floor will start once all players have indicated their preference, or after 30 seconds. Players who have not made their choices beyond this point will start the next dungeon.
+
+==Update history==
+{{Update history|
+* {{UL|type=patch|update=Digging up the past at Moonrise|date=15 June 2026}}
+** Increased XP penalties for mismatched difficulties in Dungeoneering, to ensure they're still appropriate for the skill level, and time required, compared to matched difficulty dungeons.
+
+* {{UL|type=patch|update=Uncover the Secrets of Amberfell|date=1 June 2026}}
+** Increased the XP buff for 1:1 Dungeoneering floors:
+*** Small: 20% -> 75%
+*** Medium: 20% -> 150%
+*** Large: 20% -> 300%
+** Increased the Floor XP Boost floor buff from 10% -> 25% per stack.
+
+* {{UL|type=patch|update=Daemonheim Drift - Hiscores now live!|date=18 May 2026}}
+** Experience on completing floors has been rebalanced so that exploration of the dungeon feels more meaningful.
+*** Small floor
+**** Size modifier: 50% → 0%
+**** Bonus rooms: 20% → 60%
+**** Mobs killed: 10% → unchanged
+*** Medium floor
+**** Size modifier: 350% → 250%
+**** Bonus rooms: 20% → 110%
+**** Mobs killed: 10% → 20%
+*** Large floor
+**** Size modifier: 850% → 500%
+**** Bonus rooms: 20% → 360%
+**** Mobs killed: 10% → 30%
+
+* {{UL|type=patch|update=Patch Notes: Dungeoneering Remastered|date=11 May 2026}}
+** Rebalanced floor experience.
+*** The intention here is to make all floors worth doing at all levels, while still feeling a sense of progression from Frozen floors up to Warped floors.
+*** Base experience is now calculated from the floor, combined with your Dungeoneering level - this is then affected by the modifiers visible on the end floor interface, to a maximum of 1020%:
+
+* {{UL|type=patch|update=This Week In RuneScape: Bug Fixes & More|date=17 May 2021}}
+** The death penalty modifier is now shown as expected on the end screen after completing a Daemonheim dungeon.
+
+* {{UL|type=hotfix|update=Patch Notes (26 November 2013)|date=26 November 2013}} 
+** Players can once again interact with the game world correctly when using Ooglog pools, God Statues, and the Dungeoneering floor complete interface.
+}}
+
+==Trivia==
+*The interface has no official name. However Jagex stated in a Developers' Blog that they like to call the interface after completing a dungeon the "WINterface".{{CiteNews|url=https://secure.runescape.com/m=news/dungeoneering-update|title=Dungeoneering Update|newsdate=19 July 2010|author=Mod Mark, Mod Chris L, Mod Liono and Mod Trick}}
+*When first released, there were no options to skip the interface, forcing players to wait. Some players managed to get around this by logging out just as the dungeon ended.
+*It is possible to log out at the exact moment that the dungeon ends, and any other player in the dungeon will be stuck and not be able to finish it, and when trying to click the ladder, a message will appear saying that "You have already voted to leave the dungeon".
+
+==References==
+<references/>
+
+{{Dungeoneering}}
+[[Category:Interface]]

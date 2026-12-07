@@ -1,0 +1,121 @@
+SCRIPT 2459 SWITCHES []
+0 035e iload        0
+1 0511 push         (0, 17)
+2 0412 branch_ne    1
+3 0713 branch       1
+4 0495 return       0
+5 0511 push         (0, 17)
+6 0895 gosub        10405
+7 0592 istore       1
+8 035e iload        1
+9 0511 push         (0, -1)
+10 0647 branch_eq    1
+11 0713 branch       1
+12 0495 return       0
+13 035e iload        1
+14 0511 push         (0, 3505)
+15 0540              0
+16 0592 istore       2
+17 035e iload        2
+18 0511 push         (0, -1)
+19 0647 branch_eq    1
+20 0713 branch       1
+21 0495 return       0
+22 035e iload        2
+23 0511 push         (0, 1247)
+24 01a0              0
+25 0511 push         (0, 1)
+26 0647 branch_eq    86
+27 035e iload        2
+28 0511 push         (0, 223)
+29 01a0              0
+30 0511 push         (0, 1)
+31 0647 branch_eq    81
+32 035e iload        2
+33 0511 push         (0, 1132)
+34 01a0              0
+35 0511 push         (0, 1)
+36 0647 branch_eq    76
+37 035e iload        2
+38 0511 push         (0, 302)
+39 01a0              0
+40 0511 push         (0, 1)
+41 0647 branch_eq    71
+42 035e iload        2
+43 0511 push         (0, 1078)
+44 01a0              0
+45 0511 push         (0, 1)
+46 0647 branch_eq    66
+47 035e iload        2
+48 0511 push         (0, 1275)
+49 01a0              0
+50 0511 push         (0, 1)
+51 0647 branch_eq    61
+52 035e iload        2
+53 0511 push         (0, 551)
+54 01a0              0
+55 0511 push         (0, 1)
+56 0647 branch_eq    56
+57 035e iload        2
+58 0511 push         (0, 4)
+59 01a0              0
+60 0511 push         (0, 1)
+61 0647 branch_eq    51
+62 035e iload        2
+63 0511 push         (0, 923)
+64 01a0              0
+65 0511 push         (0, 1)
+66 0647 branch_eq    46
+67 035e iload        2
+68 0511 push         (0, 1425)
+69 01a0              0
+70 0511 push         (0, 1)
+71 0647 branch_eq    41
+72 035e iload        2
+73 0511 push         (0, 1330)
+74 01a0              0
+75 0511 push         (0, 1)
+76 0647 branch_eq    36
+77 035e iload        2
+78 0511 push         (0, 1212)
+79 01a0              0
+80 0511 push         (0, 1)
+81 0647 branch_eq    31
+82 035e iload        2
+83 0511 push         (0, 783)
+84 01a0              0
+85 0511 push         (0, 1)
+86 0647 branch_eq    26
+87 035e iload        2
+88 0511 push         (0, 838)
+89 01a0              0
+90 0511 push         (0, 1)
+91 0647 branch_eq    21
+92 035e iload        2
+93 0511 push         (0, 1117)
+94 01a0              0
+95 0511 push         (0, 1)
+96 0647 branch_eq    16
+97 035e iload        2
+98 0511 push         (0, 1429)
+99 01a0              0
+100 0511 push         (0, 1)
+101 0647 branch_eq    11
+102 035e iload        2
+103 0511 push         (0, 411)
+104 01a0              0
+105 0511 push         (0, 1)
+106 0647 branch_eq    6
+107 035e iload        2
+108 0511 push         (0, 1579)
+109 01a0              0
+110 0511 push         (0, 1)
+111 0647 branch_eq    1
+112 0713 branch       3
+113 0511 push         (2, "You can't close this window.")
+114 062c              0
+115 0495 return       0
+116 035e iload        0
+117 0511 push         (0, 0)
+118 0895 gosub        8323
+119 0495 return       0

@@ -1,0 +1,42 @@
+struct.53444 {2793: 265, 2794: 'Sanguine offering', 2806: 4, 2807: 96, 2795: 'Sacrifice health for power.', 2802: 36573, 4030: 36574, 4649: 36594, 2809: 1, 2796: 150, 2799: 7, 2800: 0, 2819: 1, 3394: 0, 6528: 1, 5542: 7, 5550: 1, 4499: 1, 8018: 1, 8019: 1, 8170: 3, 2871: 3, 2880: 5, 2872: 1, 9408: 1, 4650: 'Unlocked by reading the Sanguine offering ability codex.', 9487: 16839357, 9488: 13709, 9489: 13710, 9490: 13656}
+struct.53444 420f49ab44a6981932f2999d56460d770f2212316b032c9305e3206896220ffe 
+varbit.62141 2efe69b5e703393c57023c82dda35a3a8771fd7f0c1b79d9536f0b24f880b20f 010025cf021f1f00
+item.63964 35cffd250bf96480d276c0e4fa8bff3ca1027a9180b323f75a87dd064f566d29 
+1400a9482  dec      dword ptr [rdx + 0x10a0]
+1400a9488  mov      rbx, rdx
+1400a948b  mov      eax, dword ptr [rdx + 0x10a0]
+1400a9491  mov      byte ptr [rbp + 0x78], 0
+1400a9495  mov      r9d, dword ptr [rdx + rax*4 + 0x100]
+1400a949d  lea      rdx, [rsp + 0x30]
+1400a94a2  mov      rax, qword ptr [rcx + 0x19980]
+1400a94a9  mov      rcx, rbx
+1400a94ac  mov      r8, qword ptr [rax + 8]
+1400a94b0  lea      rax, [rsp + 0x50]
+1400a94b5  mov      qword ptr [rsp + 0x20], rax
+1400a94ba  mov      r8, qword ptr [r8 + 0x18d68]
+1400a94c1  call     0x140339f40
+140339fce  mov      r15d, ebx
+140339fd1  sar      edi, 0x18
+140339fd4  and      r15d, 0xfe000000
+140339fdb  jne      0x14033a202
+140339fe1  test     dil, 1
+14033a11a  mov      rax, qword ptr [r8 + 0x230]
+14033a121  mov      edx, ebx
+14033a123  and      edx, 0xffffff
+14033a129  xor      r8d, r8d
+14033a12c  mov      rcx, qword ptr [rax + 0x38]
+14033a130  mov      rax, qword ptr [rcx]
+14033a133  call     qword ptr [rax + 0x38]
+14033a265  test     dil, 1
+14033a269  jne      0x14033a287
+14033a26b  movzx    eax, bx
+14033a26e  lea      r8, [rip + 0x83ebbb]
+14033a275  sar      ebx, 0x10
+14033a278  movzx    r9d, bl
+14033a27c  mov      dword ptr [rsp + 0x20], eax
+14033a280  call     0x1400b00f0
+14033a285  jmp      0x14033a29c
+14033a287  and      ebx, 0xffffff
+14033a28d  lea      r8, [rip + 0x83ebe4]
+14033a294  mov      r9d, ebx
+{Var reference pointing to a VARBIT with varBitId=%d.}

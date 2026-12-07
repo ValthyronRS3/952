@@ -1,0 +1,67 @@
+{{Infobox Item
+|name = Divine cavefish bubble
+|image = [[File:Divine cavefish bubble.png]]
+|release = [[24 March]] [[2014]]
+|update = Fate of the Gods
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 6060
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to fish cavefish. Others may use your fishing bubble, and have a chance to give you additional fish in noted form when they do. Fishing requires a minimum Fishing level of 85.
+|weight = 0.5
+|leagueRegion = Asgarnia,Wilderness
+|calcvalue = {GETotalqty¦name1=Radiant energy¦qty1=70¦name2=Raw cavefish¦qty2=15}
+|id = 31087
+}}
+[[File:Divine cavefish bubble detail.png|left|100px]]
+A '''divine cavefish bubble''' is a [[divine location]] that can be found as a possible reward from [[mahogany casket]]s. It can be placed on the ground and fished by anyone with a [[Fishing]] level of 85 or higher for raw cavefish, giving 300 Fishing experience each time. If anyone other than the owner fishes from it, the owner can randomly be awarded noted raw cavefish. Cavefish gleaned from the divine bubble will count as three resources towards the daily divine location limit.
+
+Fishing from divine cavefish bubbles yields up to {{NoCoins|{{GEP|Raw cavefish|83}}|c}} per day with a total level of at least 2500, without using [[vis wax]].
+
+==Fishing info==
+{{Fishing info
+|name = Divine cavefish bubble
+|level = 85
+|xp = 300
+|tool = No
+|bait = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineFish|name=Raw cavefish|level=85|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Raw cavefish|level=1|quantity=1 (noted)|rarity=Common|raritynotes={{DropNote|Only if you placed the divine location and other players interact with it.}}}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 89
+|category = divination
+|calcvalue = {#expr:{{GEP|Radiant energy|70}} + {{GEP|Raw cavefish|15}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=update|update=Fate of the Gods|date=24 March 2014}}
+** Added to game.
+}}
+
+== Trivia ==
+
+* Before the [[DailyScape Overhaul|Dailyscape Overhaul]] of [[16 March]] [[2026]] that removed the ability to create divine locations, divine cavefish bubbles could be created at level 89 [[Divination]], using 70 [[radiant energy]] and 15 [[raw cavefish]], giving 20 Divination experience. They are now exclusively obtained from [[Mahogany casket|mahogany caskets]]. Despite this, the destroy text still states that divine locations can only be created once a day.
+{{Divine locations}}

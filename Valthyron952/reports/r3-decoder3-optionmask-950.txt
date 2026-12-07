@@ -1,0 +1,18 @@
+950 component option mask / version extension census (read-only)
+components decoded exactly: 104285; with a version extension: 45881
+
+option mask bits above 24 (lost by the previous 24-bit reading): 10 components
+  365:2 type=13 format=11 optionMask=0x01000000 extension=0000018f00
+  590:7 type=16 format=11 optionMask=0x01000000 extension=0000007200
+  590:8 type=16 format=11 optionMask=0x01000000 extension=0000007200
+  1401:42 type=13 format=11 optionMask=0x01000000 extension=0000007500
+  1438:18 type=16 format=11 optionMask=0x01000000 extension=0000007200
+  1438:19 type=16 format=11 optionMask=0x01000000 extension=0000007200
+  1442:29 type=13 format=11 optionMask=0x01000000 extension=0000007600
+  1475:32 type=13 format=11 optionMask=0x01000000 extension=0000018f00
+  1479:13 type=13 format=11 optionMask=0x01000000 extension=0000018f00
+  1498:6 type=13 format=11 optionMask=0x01000000 extension=0000018f00
+
+extension field 1 (discarded high half of the 32-bit integer): [(65535, 43228), (255, 2095), (0, 558)]
+extension field 2 (kept u16, registry id; 65535 = unset): 28 distinct, top [(65535, 45323), (312, 145), (309, 104), (87, 80), (1, 49), (329, 32), (315, 30), (13, 19), (12, 19), (96, 18)]
+extension field 3 (format >= 9 byte at component+0x40): [(0, 43786), (255, 2095)]

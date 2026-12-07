@@ -1,0 +1,35 @@
+140156bfa  mov      qword ptr [rsp + 0x88], r12
+140156c02  mov      rax, qword ptr [r10 + 8]
+140156c06  mov      ecx, dword ptr [rax + 0x19fa0]
+140156c0c  cmp      ecx, 0x14
+140156c0f  je       0x140156c16
+140156c11  cmp      ecx, 0x17
+140156c14  jne      0x140156c31
+140156c16  mov      rax, qword ptr [r10 + 0x28]
+140156c1a  lea      r12, [r10 + 0x28]
+140156c1e  test     rax, rax
+140156c21  je       0x140156c31
+140156c23  mov      rcx, qword ptr [rax + 8]
+140156c27  test     rcx, rcx
+140156c2a  je       0x140156c31
+140156c2c  cmp      dword ptr [rcx], 2
+140156c2f  je       0x140156c65
+140156c31  mov      rax, qword ptr [r10 + 0x18]
+140156c35  test     rax, rax
+140156c38  je       0x140156c4e
+140156c3a  mov      rcx, qword ptr [rax + 8]
+140156c3e  test     rcx, rcx
+140156c41  je       0x140156c4e
+140156c43  cmp      dword ptr [rcx], 2
+140156c46  jne      0x140156c4e
+140156c48  lea      r12, [r10 + 0x18]
+140156c4c  jmp      0x140156c65
+140156c4e  mov      rax, qword ptr [rip + 0xd3d683]
+140156c55  lea      r12, [rip + 0xd3d67c]
+140156c5c  test     rax, rax
+140156c5f  je       0x140156ee0
+140156c65  mov      rax, qword ptr [rax + 0x40]
+140156c69  lea      r9, [rsp + 0x70]
+140156c6e  mov      qword ptr [rsp + 0x70], rax
+140156c73  lea      r8, [rip + 0xd3ddfa]
+140156c7a  lea      rax, [rip + 0xd3ddef]

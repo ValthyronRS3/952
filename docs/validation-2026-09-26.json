@@ -1,0 +1,862 @@
+{
+  "date": "2026-09-26",
+  "sourceFilesAdded": 814,
+  "filesUpdated": 195,
+  "unitTests": {
+    "tests": 2958,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "suites": 314
+  },
+  "acceptance": [
+    {
+      "program": "Native950BossRosterAcceptance",
+      "exit": 0,
+      "seconds": 12.39,
+      "summary": [
+        "PASS Native950BossRosterAcceptance: all41 active families loaded, complete registry data/cache/hook audit and global pet bindings; Soul Wars deferred"
+      ]
+    },
+    {
+      "program": "Native950BossDataAcceptance",
+      "exit": 0,
+      "seconds": 1.88,
+      "summary": [
+        "PASS boss data: KBD profile + 33 cache pins + presentation manifest; wiki accuracy, foreign/scopeless graphic refusal, five attacks"
+      ]
+    },
+    {
+      "program": "Native950BossWorldAcceptance",
+      "exit": 0,
+      "seconds": 3.69,
+      "summary": [
+        "PASS Native950BossWorldAcceptance: 23 cache/state checks: verified standing identities, order-independent remapped placements, registry-generation invalidation, pinned arena replacement/expiry/close/deferred cancellation, region-loaded footprint and quest identities."
+      ]
+    },
+    {
+      "program": "Native950BossRewardsAcceptance",
+      "exit": 0,
+      "seconds": 2.49,
+      "summary": [
+        "PASS Native950BossRewardsAcceptance: 266 reward, persistence, per-NPC credit, duplicate, practice, pet and viewer-specific lair checks"
+      ]
+    },
+    {
+      "program": "Native950BossSeamAcceptance",
+      "exit": 0,
+      "seconds": 16.17,
+      "summary": [
+        "PASS: seam module ids verified by name and SHA-256 pins (/native950/boss-seam-acceptance-950.properties); Thrower then Seam registered; bootstrap preload ok",
+        "PASS: H43: the Slayer placement index (17680 placements) skips the SUPPRESS rows of a Cities table row and a legacy row, keeps their ADOPT twins",
+        "PASS: H18: session.ready calls onLogin for each of two admitted sessions (the thrower's onLogin isolated): [login seama @3226,3218,0, login seamb @3222,3245,0]",
+        "PASS: H23: each production tick runs worldTick once and playerTick once per native player; the thrower's worldTick/playerTick isolated",
+        "PASS: H3/H4/H9: object options 1-5 on statue 36749 (no cache options) claimed and dispatched once each after the walk; option 5 at the module's approach tile; unclaimed it is refused",
+        "PASS: H8: encrypted object examine answers the module's text (MESSAGE_GAME)",
+        "PASS: H17: a click on multiloc 133867 by its drawn form 45283 resolves through the module's matches (refused without it)",
+        "PASS: H13/H14: encrypted Beer-on-statue walked and dispatched in mode 61 with the backpack slot and item id",
+        "PASS: H5/H7: encrypted Talk-to on Doric claimed by the module and dispatched after the walk ([ 3226, 3222, 0 ])",
+        "PASS: H10: encrypted NPC examine answers the module's text",
+        "PASS: H6/H15: encrypted Beer-on-Doric claimed and dispatched with the backpack slot and id",
+        "PASS: H25: visible() false unpublishes Doric (a Talk-to is refused as not visible); visible again, the Talk-to reaches the module",
+        "PASS: H16: encrypted backpack option 1 (Drink) on Beer reaches the module with its slot and option name",
+        "PASS: H12: encrypted item-on-item Beer->Bones reaches the module's combine",
+        "PASS: H2: every tile change reached afterMovement (39 calls)",
+        "PASS: H11/H42: IF_BUTTON on the module's interface reaches handleButton, also during a quest scene where the home-teleport button is refused",
+        "PASS: H1: encrypted string input (opcode 17) answers the module's pending prompt: [seam join name]",
+        "PASS: H31: encrypted 1465:34 then 1092:17 (Lumbridge) is refused with the module's text; without it HomeTeleport starts",
+        "PASS: H33: an encrypted Attack on the goblin is refused with the module's attackRefusal text",
+        "PASS: H41/H19: a walk-refusing test status held an encrypted Attack approach for six ticks and rejected an encrypted walk; cleared, the Attack walked to the goblin",
+        "PASS: H29/H28/H27 melee path: the module's safe death kept everything (no first-death office), the character stood up at the module's respawn tile [ 3225, 3214, 0 ]",
+        "PASS: H30/H28/H27 melee path: an unsafe death escrowed 4 stacks, the gravestone stands at the module's grave tile [ 3227, 3225, 0 ], the character stood up at the module's respawn tile [ 3232, 3225, 0 ]",
+        "PASS: H29/H28/H27 sendDeath path: the module's safe death kept everything, the character stood up at [ 3225, 3214, 0 ]",
+        "PASS: H30/H28/H27 sendDeath path: an unsafe death's gravestone stands at the module's grave tile [ 3224, 3226, 0 ], the character stood up at [ 3232, 3225, 0 ]",
+        "PASS: H21/H22/H24 with live spawn flags: region 10802 populated (cities 6, legacy 5, module 1, other 0); the SUPPRESS Cities row 108@[ 2715, 3218, 0 ] and both matching legacy rows (including the city duplicate) placed nothing; the ADOPT rows were adopted after placement: [108@2719,3223 inWorld=true roster=true cities=true authored=true, 1587@2695,3216 inWorld=true roster=true cities=false authored=false]",
+        "PASS: H40: the encrypted Exit UI logout (1477:99, 1433:72, 1433:86) is refused with the module's text, then allowed: LOGOUT_FULL on the wire",
+        "PASS: H20: the disconnected session's close ran onLogout while the character was still inside its instance, then the instance was released; B stays online and nothing is cleared",
+        "PASS: H39: releaseForTest of the last session ran clearNativeNpcs -> worldCleared on both modules (thrower isolated); every NPC removed",
+        "PASS: H18 relog: the saved profile restored A outside the instance and onLogin saw that tile; its release cleared the world again",
+        "PASS: login/logout order: [login seama @3226,3218,0, login seamb @3222,3245,0, death seama @3215,3232, death seama @3215,3232, death seama @3226,3216, death seama @3226,3216, logout seama instance=true inside=true @87,88,0, logout seamb instance=false inside=false @3222,3245,0, login seama @3232,3225,0, logout seama instance=false inside=false @3232,3225,0]",
+        "PASS: R2/R6: the thrower was isolated and counted at 27 hooks (1260 calls) - [Thrower#test:boss-thrower.standing, Thrower#test:boss-thrower.onLogin, Thrower#test:boss-thrower.worldTick, Thrower#test:boss-thrower.playerTick, Thrower#test:boss-thrower.acceptsObject, Thrower#test:boss-thrower.afterMovement, Thrower#test:boss-thrower.examineObject, Thrower#test:boss-thrower.matches, Thrower#test:boss-thrower.acceptsItemOnObject, Thrower#test:boss-thrower.visible, Thrower#test:boss-thrower.handlesNpc, Thrower#test:boss-thrower.examineNpc, Thrower#test:boss-thrower.acceptsItemOnNpc, Thrower#test:boss-thrower.handleButton, Thrower#test:boss-thrower.handlesItem, Thrower#test:boss-thrower.handlesPair, Thrower#test:boss-thrower.text, Thrower#test:boss-thrower.teleportRefusal, Thrower#test:boss-thrower.attackRefusal, Thrower#test:boss-thrower.safeDeath, Thrower#test:boss-thrower.onPlayerDeath, Thrower#test:boss-thrower.respawnTile, Thrower#test:boss-thrower.graveTile, Thrower#test:boss-thrower.populateRegion, Thrower#test:boss-thrower.logoutRequest, Thrower#test:boss-thrower.onLogout, Thrower#test:boss-thrower.worldCleared] - while both sessions stayed healthy and the seam module behind it answered every one; H37 verifyModules names it",
+        "PASS: R6 (child JVM): Native950BossStanding and Native950BossPresentation made to throw at class initialisation - the ExceptionInInitializerError and every later NoClassDefFoundError isolated at the hooks, the session open, region 10802 population and the Slayer index complete",
+        "PASS Native950BossSeamAcceptance: 229 checks, 33 encrypted inputs, 178 production ticks. Two test modules (one throwing at every hook) reached through encrypted input at every router hook: object options 1-5 claimed and dispatched, a module approach tile, object examine, a multiloc form, item-on-object mode 61, NPC Talk-to, NPC examine, item-on-NPC, per-viewer visibility, backpack option, item-on-item, interface buttons incl. during a quest scene, string input, a lodestone teleport refused, an attack refused, a walk-refusing status holding an Attack approach and a walk; grave/respawn/safe-death answers honoured on both lethal paths with onPlayerDeath once per death; SUPPRESS of a legacy and a Cities table row with live spawn flags, ADOPT rows adopted after placement, the module's own population, the Slayer placement index skipping the suppressed rows; the Exit UI logout refused then allowed, onLogout before the instance evacuation, worldCleared on every module at the last session's release, a relog whose onLogin sees the restored tile; the throwing module isolated and counted with both sessions healthy; and in a child JVM whose Native950BossStanding and Native950BossPresentation throw at class initialisation, the session stays open and population and the Slayer index stay complete."
+      ]
+    },
+    {
+      "program": "Native950BossFamiliarDevourAcceptance",
+      "exit": 0,
+      "seconds": 2.12,
+      "summary": [
+        "PASS Corp familiar custody: 12 actual-cache checks, live entity removal and encoded save restoration"
+      ]
+    },
+    {
+      "program": "Native950BeastsAcceptance",
+      "exit": 0,
+      "seconds": 2.76,
+      "summary": [
+        "PASS:58 boss rows,48 collection rows, native achievement/Summary/Combat Mastery/AreaTasks/Tracker mounts, close/stale/invalid input, truthful kill/drop credit and bounded save roundtrip; 37636 decoded950 frames."
+      ]
+    },
+    {
+      "program": "Native950BGwd1Acceptance",
+      "exit": 0,
+      "seconds": 6.49,
+      "summary": [
+        "PASS Native950BGwd1Acceptance 121 checks"
+      ]
+    },
+    {
+      "program": "Native950NexAcceptance",
+      "exit": 0,
+      "seconds": 6.28,
+      "summary": [
+        "PASS Native950NexAcceptance: 68 checks"
+      ]
+    },
+    {
+      "program": "Native950AodAcceptance",
+      "exit": 0,
+      "seconds": 6.59,
+      "summary": [
+        "PASS Native950AodAcceptance: 63 checks"
+      ]
+    },
+    {
+      "program": "Native950BHeartAcceptance",
+      "exit": 0,
+      "seconds": 6.98,
+      "summary": [
+        "PASS Native950BHeartAcceptance 126 checks"
+      ]
+    },
+    {
+      "program": "Native950BTelosAcceptance",
+      "exit": 0,
+      "seconds": 7.58,
+      "summary": [
+        "PASS Native950BTelosAcceptance: 74 checks"
+      ]
+    },
+    {
+      "program": "Native950BTelosRewardsAcceptance",
+      "exit": 0,
+      "seconds": 3.98,
+      "summary": [
+        "PASS Native950BTelosRewardsAcceptance: 39 checks"
+      ]
+    },
+    {
+      "program": "Native950BVoragoAcceptance",
+      "exit": 0,
+      "seconds": 11.89,
+      "summary": [
+        "PASS Native950BVoragoAcceptance: 102 checks"
+      ]
+    },
+    {
+      "program": "Native950BAraxxorAcceptance",
+      "exit": 0,
+      "seconds": 7.7,
+      "summary": [
+        "PASS Native950BAraxxorAcceptance: 85 checks"
+      ]
+    },
+    {
+      "program": "Native950BossMagisterAcceptance",
+      "exit": 0,
+      "seconds": 4.45,
+      "summary": [
+        "PASS native Magister: 31 checks; encrypted gate/obelisk, key priority, phases, soul drain, restore, corruption, death, rewards and repeat"
+      ]
+    },
+    {
+      "program": "Native950BLegionesAcceptance",
+      "exit": 0,
+      "seconds": 4.56,
+      "summary": [
+        "PASS Native950BLegionesAcceptance: 144 checks; six encrypted entrances, exact key debits, wiki profiles, damage gates, threshold mechanics, shared KC, restart and copied exits."
+      ]
+    },
+    {
+      "program": "Native950SolakAcceptance",
+      "exit": 0,
+      "seconds": 5.34,
+      "summary": [
+        "PASS Native950SolakAcceptance: 75 checks"
+      ]
+    },
+    {
+      "program": "Native950BossKingBlackDragonAcceptance",
+      "exit": 0,
+      "seconds": 6.05,
+      "summary": [
+        "PASS native KBD module: 42 checks; real encrypted public/private entry, adopted profile, breath wire output, instance exit/rejoin and death rewards"
+      ]
+    },
+    {
+      "program": "Native950BKalphiteQueenAcceptance",
+      "exit": 0,
+      "seconds": 6.27,
+      "summary": [
+        "PASS Native950BKalphiteQueenAcceptance: 65 checks; encrypted ropes and public/private entrances, real phase transition and immunity matrix, final kill credit, independent Exiled identity, mapped exits and 950 decoded packets."
+      ]
+    },
+    {
+      "program": "Native950BKalphiteKingAcceptance",
+      "exit": 0,
+      "seconds": 5.69,
+      "summary": [
+        "PASS Native950BKalphiteKingAcceptance: 50 checks"
+      ]
+    },
+    {
+      "program": "Native950KingQueenLifecycleAcceptance",
+      "exit": 0,
+      "seconds": 6.11,
+      "summary": [
+        "PASS KK/QBD lifecycle: 62 native checks"
+      ]
+    },
+    {
+      "program": "Native950BossCorpChaosAcceptance",
+      "exit": 0,
+      "seconds": 4.64,
+      "summary": [
+        "PASS native Corp/Chaos: 26 checks; encrypted entrances, attack/death, authored profiles and special effects"
+      ]
+    },
+    {
+      "program": "Native950BossMoleAcceptance",
+      "exit": 0,
+      "seconds": 6.51,
+      "summary": [
+        "PASS native Mole: 77 checks; encrypted mode choice, full lair, five digs, chamber specials, normal/hard drops, respawn and rejoin"
+      ]
+    },
+    {
+      "program": "Native950BDagannothKingsAcceptance",
+      "exit": 0,
+      "seconds": 4.99,
+      "summary": [
+        "PASS Native950BDagannothKingsAcceptance: 53 checks. Encrypted public ladder, two Attack inputs on one Supreme, per-King style immunities including Necromancy, independent HP, private three-King lair and encrypted exit; cache pins and 950 frames decoded. Spinolyps and exact secondary target/flight geometry are declared limits."
+      ]
+    },
+    {
+      "program": "Native950BossBorkAcceptance",
+      "exit": 0,
+      "seconds": 4.58,
+      "summary": [
+        "PASS native Bork: 22 checks; solo entry, Elite immunity, 50% legions, drops, collapse and repeat access"
+      ]
+    },
+    {
+      "program": "Native950BQueenBlackDragonAcceptance",
+      "exit": 0,
+      "seconds": 5.51,
+      "summary": [
+        "PASS Native950BQueenBlackDragonAcceptance: 45 checks"
+      ]
+    },
+    {
+      "program": "Native950BarrowsAcceptance",
+      "exit": 0,
+      "seconds": 5.49,
+      "summary": [
+        "PASS Native950BarrowsAcceptance: 57 checks"
+      ]
+    },
+    {
+      "program": "Native950RotsAcceptance",
+      "exit": 0,
+      "seconds": 6.86,
+      "summary": [
+        "PASS Native950RotsAcceptance: 165 checks"
+      ]
+    },
+    {
+      "program": "Native950BossWavesAcceptance",
+      "exit": 0,
+      "seconds": 5.41,
+      "summary": [
+        "PASS Native950BossWavesAcceptance: 77 checks"
+      ]
+    },
+    {
+      "program": "Native950BossDemonFlashMobAcceptance",
+      "exit": 0,
+      "seconds": 6.03,
+      "summary": [
+        "PASS native Demon Flash Mob: 257 checks; native14locations, appearance, gates, siphon, multiplayer eligibility and rewards"
+      ]
+    },
+    {
+      "program": "Native950BossAminishiAcceptance",
+      "exit": 0,
+      "seconds": 8.69,
+      "summary": [
+        "PASS native Aminishi: 166 checks"
+      ]
+    },
+    {
+      "program": "Native950LaboratoryAcceptance",
+      "exit": 0,
+      "seconds": 5.33,
+      "summary": [
+        "PASS Laboratory prototype: 77 native checks"
+      ]
+    },
+    {
+      "program": "Native950ShadowReefAcceptance",
+      "exit": 0,
+      "seconds": 6.08,
+      "summary": [
+        "PASS Shadow Reef: 98 native checks"
+      ]
+    },
+    {
+      "program": "Native950ShadowReefLootAcceptance",
+      "exit": 0,
+      "seconds": 3.89,
+      "summary": [
+        "PASS Shadow Reef loot: 65 native checks"
+      ]
+    },
+    {
+      "program": "Native950DgBossAcceptance",
+      "exit": 0,
+      "seconds": 7.28,
+      "summary": [
+        "PASS Native950DgBossAcceptance: 183 checks"
+      ]
+    },
+    {
+      "program": "Native950DgOccultAcceptance",
+      "exit": 0,
+      "seconds": 6.0,
+      "summary": [
+        "PASS Native950DgOccultAcceptance 62 checks"
+      ]
+    },
+    {
+      "program": "Native950DgWarpedAcceptance",
+      "exit": 0,
+      "seconds": 5.97,
+      "summary": [
+        "PASS Native950DgWarpedAcceptance 93 checks"
+      ]
+    },
+    {
+      "program": "Native950DgLifecycleAcceptance",
+      "exit": 0,
+      "seconds": 4.12,
+      "summary": [
+        "PASS Native950DgLifecycleAcceptance 22 checks"
+      ]
+    },
+    {
+      "program": "Native950DgRewardsAcceptance",
+      "exit": 0,
+      "seconds": 4.5,
+      "summary": [
+        "PASS Native950DgRewardsAcceptance 101 checks"
+      ]
+    },
+    {
+      "program": "Native950DgCostsAcceptance",
+      "exit": 0,
+      "seconds": 4.22,
+      "summary": [
+        "PASS Native950DgCostsAcceptance 43 checks"
+      ]
+    },
+    {
+      "program": "Native950DungeoneeringAcceptance",
+      "exit": 0,
+      "seconds": 2.33,
+      "summary": [
+        "PASS: sixty floors, six themes, level=2*floor-1, published theme token bonuses.",
+        "PASS: 37 Daemonheim guardians decode against the cache, are pinned, and every one of the sixty floors resolves a melee-admitted guardian that never weakens.",
+        "PASS: this data root authors a melee combat row for all 37 Daemonheim guardian versions.",
+        "PASS: 21/21 sampled published Level-XP rows, floor*100 base, 20% tokens, and the summed -75% complexity / -6%-per-death penalty.",
+        "PASS: all16 frozen room chunks resolve area115; index23/3 membership and config2/83 area identities match the selected950 cache.",
+        "PASS: 19 resource dungeon entrances stand at their pinned tiles and total the published 282,600 XP.",
+        "PASS: level gate, unlock-in-order, floor bounds, the high-complexity gate and the medium/large high-complexity rule refuse without reserving a chamber.",
+        "PASS: resource dungeon entry is level-gated, paid exactly once, and survives a snapshot round-trip.",
+        "PASS: small/medium/large objective counts, unlock-in-order and the five-buff cycle (Large Floor XP Boost on the fifth floor).",
+        "PASS: a death costs 6% of the floor reward (47980 of a clean 51042), keeps the guardians and returns the owner to the chamber.",
+        "PASS: schema-5 Dungeoneering block round-trips and rejects out-of-range values.",
+        "PASS: actual950 ring/entrance/exit pins, sixty-floor table, Daemonheim guardian ladder, wiki floor XP/token math, all four room footprints, registered native guardians, solo ownership, credited objectives, exactly-once completion, floor buffs, death penalty, resource dungeons, save round-trip, abort/death/logout cleanup."
+      ]
+    },
+    {
+      "program": "Native950DungeoneeringRoutingAcceptance",
+      "exit": 0,
+      "seconds": 2.8,
+      "summary": [
+        "PASS: all16 frozen room chunks resolve area115; index23/3 membership and config2/83 area identities match the selected950 cache.",
+        "PASS: encrypted950 ring/entrance/exit, the floor/complexity/size dialogue chain, a small floor-1 run and a large nine-target three-wave floor-2 run through production combat, wiki floor XP and 20% tokens exactly once (boss state accelerated in this guardian-focused harness), and abort cleanup; 165 ticks and 830 decoded encrypted frames."
+      ]
+    },
+    {
+      "program": "Native950DaemonheimResourcesAcceptance",
+      "exit": 0,
+      "seconds": 2.73,
+      "summary": [
+        "PASS: 147 cache pins; four chamber footprints; full-backpack/cancellation/ownership gates; encrypted finite Woodcutting/Mining/Fishing, bait, smelting/arrowheads, range Firemaking/Cooking, eating and logout cleanup."
+      ]
+    },
+    {
+      "program": "Native950DominionAcceptance",
+      "exit": 0,
+      "seconds": 4.66,
+      "summary": [
+        "PASS Native950DominionAcceptance 87 checks"
+      ]
+    },
+    {
+      "program": "Native950DominionNormalAcceptance",
+      "exit": 0,
+      "seconds": 5.73,
+      "summary": [
+        "PASS Native950DominionNormalAcceptance 96 checks"
+      ]
+    },
+    {
+      "program": "Native950NomadAcceptance",
+      "exit": 0,
+      "seconds": 4.2,
+      "summary": [
+        "PASS Native950NomadAcceptance 53 checks"
+      ]
+    },
+    {
+      "program": "Native950BarrelchestAcceptance",
+      "exit": 0,
+      "seconds": 4.41,
+      "summary": [
+        "PASS Native950BarrelchestAcceptance 29 checks"
+      ]
+    },
+    {
+      "program": "Native950CulinaromancerAcceptance",
+      "exit": 0,
+      "seconds": 5.16,
+      "summary": [
+        "PASS Native950CulinaromancerAcceptance 88 checks"
+      ]
+    },
+    {
+      "program": "Native950DreamMentorAcceptance",
+      "exit": 0,
+      "seconds": 4.81,
+      "summary": [
+        "PASS Native950DreamMentorAcceptance 58 checks"
+      ]
+    },
+    {
+      "program": "Native950PestQueenAcceptance",
+      "exit": 0,
+      "seconds": 5.67,
+      "summary": [
+        "PASS Native950PestQueenAcceptance 69 checks"
+      ]
+    },
+    {
+      "program": "Native950AbilityBarAcceptance",
+      "exit": 1,
+      "seconds": 1.98,
+      "summary": [],
+      "failureTail": [
+        "Exception in thread \"main\" java.util.concurrent.ExecutionException: java.lang.AssertionError: unregistered Defence row leaves the slot alone",
+        "\tat java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345)",
+        "\tat java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440)",
+        "\tat java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)",
+        "\tat com.rs.game.player.client.Native950AbilityBarAcceptance.main(Native950AbilityBarAcceptance.java:46)",
+        "Caused by: java.lang.AssertionError: unregistered Defence row leaves the slot alone",
+        "\tat com.rs.game.player.client.Native950AbilityBarAcceptance.check(Native950AbilityBarAcceptance.java:33)",
+        "\tat com.rs.game.player.client.Native950AbilityBarAcceptance.bar(Native950AbilityBarAcceptance.java:224)",
+        "\tat com.rs.game.player.client.Native950AbilityBarAcceptance.lambda$main$0(Native950AbilityBarAcceptance.java:46)",
+        "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:419)",
+        "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1280)",
+        "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+      ]
+    },
+    {
+      "program": "Native950DefensiveAcceptance",
+      "exit": 0,
+      "seconds": 5.05,
+      "summary": [
+        "PASS Native950UtilityAcceptance 38 checks",
+        "PASS Native950DefensiveAcceptance 68 checks"
+      ]
+    },
+    {
+      "program": "Native950UtilityAcceptance",
+      "exit": 1,
+      "seconds": 3.78,
+      "summary": [],
+      "failureTail": [
+        "\tat java.base/java.util.concurrent.CompletableFuture.wrapInExecutionException(CompletableFuture.java:345)",
+        "\tat java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:440)",
+        "\tat java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)",
+        "\tat com.rs.game.player.client.Native950DefensiveAcceptance.main(Native950DefensiveAcceptance.java:6)",
+        "\tat com.rs.game.player.client.Native950UtilityAcceptance.main(Native950UtilityAcceptance.java:11)",
+        "Caused by: java.lang.AssertionError: standard protection active before encounter suppression",
+        "\tat com.rs.game.player.client.Native950DefensiveAcceptance.check(Native950DefensiveAcceptance.java:5)",
+        "\tat com.rs.game.player.client.Native950DefensiveAcceptance.run(Native950DefensiveAcceptance.java:14)",
+        "\tat com.rs.game.player.client.Native950DefensiveAcceptance.lambda$main$1(Native950DefensiveAcceptance.java:6)",
+        "\tat com.rs.game.player.client.Native950World.lambda$execute$0(Native950World.java:419)",
+        "\tat com.rs.game.player.client.Native950World.run(Native950World.java:1276)",
+        "\tat java.base/java.lang.Thread.run(Thread.java:1474)"
+      ]
+    },
+    {
+      "program": "Native950CombatImpactsAcceptance",
+      "exit": 0,
+      "seconds": 2.03,
+      "summary": [
+        "PASS combat impacts: 74 native checks. No rendered-client assertion."
+      ]
+    },
+    {
+      "program": "Native950CombatPresentationAcceptance",
+      "exit": 0,
+      "seconds": 2.66,
+      "summary": [
+        "PASS combat presentation: 56 native/cache/save checks"
+      ]
+    },
+    {
+      "program": "Native950CombatToolsAcceptance",
+      "exit": 0,
+      "seconds": 2.38,
+      "summary": [
+        "PASS Native950CombatToolsAcceptance: 40 checks; real-cache boss/ordinary/passive inspection, ten-preset equipment transaction switching, guarded row input, opaque preference preservation, atomic profile roundtrip, opt-in bounded recorder and observational state comparison. No client rendering."
+      ]
+    },
+    {
+      "program": "Native950NecromancyAcceptance",
+      "exit": 0,
+      "seconds": 2.36,
+      "summary": [
+        "PASS necromancy fourth pass: 164 actual-cache checks."
+      ]
+    },
+    {
+      "program": "Native950CookingFourthPassAcceptance",
+      "exit": 0,
+      "seconds": 2.2,
+      "summary": [
+        "PASS: 116 cooking rows match the 950 cache level and base XP records",
+        "PASS: every 950 Cook option spelling and the natural stations route",
+        "PASS: 116 rows cooked at their correct station and refused at the wrong one",
+        "PASS: base XP without the 0.4 multiplier, +10% on a player fire, none for burnt food",
+        "PASS: per-station burn stops, Cooking gauntlets, Cooking cape and the Lumbridge range",
+        "PASS: the wiki 4 tick cooking cadence",
+        "PASS: all 6 dairy churn rows, bucket return, full backpack and stale object safety",
+        "PASS: cheese wheel slicing, level gate, belt knife, 4 XP per wedge and the three lives",
+        "PASS: wine fermentation timer, per jug roll, 200 XP each and the level 68 stop",
+        "PASS: wiki healing values, overheal foods, jellyfish portions and pie bites",
+        "PASS: walking cancellation and full backpack safety for a two output bake",
+        "PASS: wikiPass experience - beltfish 180/165, sea turtle 211.3, oomlie wrap 36.5, bird meat 20",
+        "PASS: wikiPass table - snail ticks/cook-o-matic, stew and fishcake range-only, 30 new station rows",
+        "PASS: wikiPass charts - chicken 128/512, shrimps/bread/stew range charts, nettle tea 78/412, chompy 200/254",
+        "PASS: wikiPass raw oomlie and raw chompy always burn, cape or not",
+        "PASS: wikiPass Cook's Assistant gates the Cook-o-Matic 25",
+        "PASS: wikiPass measured cadence - bacon 2, snail 5, pie shell 2, pizza base 1, meat pizza 3 ticks",
+        "PASS: wikiPass preparation - skewers, cup of tea, chocolatey milk, minced meat, chilli con carne 0 XP, fruit, god wine 30-tick fermentation",
+        "PASS: wikiPass Sous chef's outfit 1% per piece + 1% set, gauntlets as mitts when owned",
+        "PASS: wikiPass duplicate food - modified toque 5%, portable range 5% (10% with the Brooch of the Gods), banked",
+        "PASS: wikiPass portable range deploys from the backpack, cooks as a range for +21% XP",
+        "PASS: wikiPass cooking urns - a fifth of base XP, level limit, fill at 2,000, leftover, teleport 400 XP",
+        "PASS: wikiPass eating - bacon, pork pie, dinosaur meats, undead chicken, turkey, minced meat",
+        "PASS: wikiPass - wiki XP/ticks/stations/charts, Cook's Assistant range gate, prep cadence and rows, Sous chef's outfit, duplicate food, portable range, cooking urns and the new foods",
+        "PASS: fourth-pass Cooking tables, stations, burn model, churn, cheese, wine and eating"
+      ]
+    },
+    {
+      "program": "Native950DivinationFourthPassAcceptance",
+      "exit": 0,
+      "seconds": 2.92,
+      "summary": [
+        "PASS: 13 colony energy rifts (2571 x11, 87306, 66522->89975) admitted with the full five-option retail menu; four decorative clickspots and a rune altar refused; conversion runs at every colony",
+        "PASS: 106 weave rows across13 tier grids verified against the cache (level, XP, output count, no tools); 106 completed with exact consumption and reward, 36 interchangeable materials accepted, 0 rows too large for one backpack",
+        "PASS: weaving each of the13 energies opens that tier's native Make-X grid (7814-7825 and3300) with every cache row present, and an unlocked boon disappears from its grid",
+        "PASS: Boon of elder energy (31325, level75, 1375 Elder or Lustrous, 16 XP) unlocks in the appended slot12, refuses duplicates and level74, and boosts elder conversion by exactly10percent",
+        "PASS: wisps transform into their springs on the first harvest, keep the Harvest option and their tier, expire after the retail60-second life, revert to the wisp, stop the harvester, and enriched springs guarantee enriched memories",
+        "PASS: per-tier conversion experience matches the post-rebalance memory pages, enhanced is exactly x1.25, enriched exactly x2, Memories to Energy stays inside the1-5 band, and level75 always harvests3 energy (8 harvests, 24 energy)",
+        "PASS: Elder tier (wisp13614, spring13616, energy31312, memory31326/31327) harvests and converts at level75 through the Elder Halls rift66522, and is refused at level74",
+        "PASS: 13 Elder Halls wisps spawn from divination-elder-spawns-950.tsv when region 16994 loads, once only, wandering five tiles",
+        "PASS: rift Empower/Check power/Progress; 30 regular or15 enhanced chronicle fragments fill a rift, overflow spawns the tier's enriched wisp and loses the excess charge; the published per-level chronicle XP table; backpack Offer-1/Offer-All; capture inside6 seconds yields an enhanced fragment and Hunter XP",
+        "PASS: skill-progress version5 appends one tail byte for the Elder boon, round-trips exactly, and still reads a version-4 payload with the Elder slot cleared",
+        "PASS: all13 ;;nxt divination tiles are walkable and beside their colony's rift",
+        "PASS: Divination boosts - cape +30s once per spring, Memory Overflow buff and expiry, divination/elder outfit procs, Diviner's outfit XP"
+      ]
+    },
+    {
+      "program": "Native950FarmingWikiPassAcceptance",
+      "exit": 0,
+      "seconds": 2.25,
+      "summary": [
+        "PASS: disease persists until cured; cured crops grow again; the last window can disease",
+        "PASS: per-harvest life rolls (15 potatoes from 4 lives), outfit save never on the last life, compost adds lives",
+        "PASS: additive low/high modifiers (secateurs 10/10, amulet 0/8, ring 1/1) and +3 invisible levels",
+        "PASS: weeds regrow one per 5-minute window on an empty patch; partial raking; weedless special patches",
+        "PASS: 8 crops of the 120 update (values, check, 2-per-pick fruit), no harvest XP below the level",
+        "PASS: Taverley potato, Wilderness limpwurt, Trollheim immunity, spirit tree limit + travel morph, money tree, crystal tree daily blossom, evil turnip, Herblore Habitat vines",
+        "PASS: willow branches (0 at check, 1/5 min, max 6, no XP), farmed oak logs + WC XP (7 logs), stump roots",
+        "PASS: supreme growth potions by type, ultra-growth once for two stages, patch bomb noted harvest",
+        "PASS: noted gardener payments, the three-item spirit tree payment, tree farmer discount, gardeners' Pay and 200-coin tree removal",
+        "PASS: farmer's outfit 6%, Falador shield 10%, master outfit, master cape supercompost, Farming cape noted harvest, farming urns, modified farmer's hat, juju farming potion",
+        "PASS: wikiPass farming - 565 checks; disease persists, per-harvest lives + outfit save, additive modifiers, weeds regrow, 120-level crops, special patches, trees (logs/roots/branches), growth items, payments, boosts."
+      ]
+    },
+    {
+      "program": "Native950FiremakingAcceptance",
+      "exit": 0,
+      "seconds": 3.39,
+      "summary": [
+        "PASS: 25 verified log rows, per-row level/XP/fire/burn-time/cadence, bonfire XP scaling and the group bonus table",
+        "PASS: level gate without consumption, then six log rows lit for their exact base XP, fire object, burn time and ashes",
+        "PASS: per-log bonfire XP and cadence on five rows, the add-to-bonfire choice list, its level gate and stale-fire refusal",
+        "PASS: five-in-a-row rule, log-type reset, 5.0 %/5.6 % boost sizes, applied life points, save round-trip and stale-expiry rejection",
+        "PASS: gnomish firelighter conversion and its coloured fire, ground Light on an owned pile, damaged driftwood on cancel",
+        "PASS: fire spirit spawn beside a bonfire, owner-only Collect reward, its reward items and the 50 % base-XP boost countdown",
+        "PASS: incense sticks cut, coated (with Prayer experience) and finished with a herb, every value read from the cache",
+        "PASS: measured cadence - line lighting 4, bonfire (magic) 6, incense cut 5 and herb 6 ticks per item",
+        "PASS: corrected values - cursed magic lit at level 75, blisterwood 303.5, acadia bonfire 180 at level 47",
+        "PASS: dwarven army axe carried (+3 lit and on a bonfire), brawling gloves x1.5 with charges and disintegration, Firemaking cape family",
+        "PASS: fire-spirit table (32 main rows, 4 separate charms, per-log clue fractions, cape -75), brooch/firelighter x1.5, bank-first delivery",
+        "PASS: firelighter Strike (encrypted option) - 5 minutes each, 60-minute cap, spirits auto-collected",
+        "PASS: crystal tinderbox 28 spirits (200/5600 each) then a crystal tool seed; augmented keeps the x5 without degrading",
+        "PASS: buff bar - Bonfire Boost Active 31989 and firelighter 6957 published through 10624/4252 and cleared on expiry",
+        "PASS: reborn phoenix double log (two logs, two experience drops) and its single-log miss",
+        "PASS: portable brazier - Deploy/Extend (encrypted options), x1.144 XP, 10 %/20 % saved logs with full XP, 66-minute refreshed boost, Bonfire action, expiry",
+        "PASS: protean logs - Light (encrypted option) for the level band, fire 96599, bonfire band and 8-tick cadence",
+        "PASS: light sources - twelve verified unlit/lit pairs, level gate (bullseye 49), encrypted Light option, no experience",
+        "PASS: wikiPass",
+        "PASS: 4392 original engine ticks, 10649 parsed encrypted 950 frames; no account save, listener or authentication"
+      ]
+    },
+    {
+      "program": "Native950FishingCookingAcceptance",
+      "exit": 0,
+      "seconds": 2.03,
+      "summary": [
+        "PASS: fourth-pass Fishing tables match the wiki catch table, attempt order, bait priority and spot identity",
+        "PASS: Fishing boosts - fishing outfit 5%, shark x1.05 / fury x1.07 with extra fish and bait saving, Ring of Whispers invisible levels",
+        "PASS:stopped fishing callback, controller change and combat cannot grant catches or XP",
+        "PASS: 134 fishing methods, 49 cooking recipes admitted by actual950 assets (45 catches, 134 spot rows, 159 spawn rows in 40 regions)",
+        "PASS: crayfish, big net, great white toggle, bare-handed, barbarian rod, karambwan vessel, Menaphos, Piscatoris, Prifddinas, minnow, shoals and wielded tool substitutes",
+        "PASS: version-5 Fishing flag byte captures, encodes, decodes, restores and stays bounded",
+        "PASS: paired950 Fishing/Cooking assets, originalActionManager catches/consumption/XP, no-tool/bait/level/full-bag checks, cooking full-bag exchange and scene cancellation"
+      ]
+    },
+    {
+      "program": "Native950FletchingFourthPassAcceptance",
+      "exit": 0,
+      "seconds": 3.0,
+      "summary": [
+        "PASS: 248 pinned cache-driven Fletching rows, none from the 2017 enum",
+        "PASS: ten shaft tiers with wiki levels, yields and XP; level gate, 3-tick carving and alias XP",
+        "PASS: acadia/elder/eternal bow and stock rows, bowstring or fungal bowstring, 2-tick stringing",
+        "PASS: stock+limbs joining and main-hand/off-hand/2h stringing at the record's level and XP",
+        "PASS: 15/10-per-action ammunition with per-item XP, any feather, off-hand darts and 4-tick bolt tips",
+        "PASS: the eleven wood boxes upgrade in sequence at 4 ticks per box",
+        "PASS: broad ammunition is bought, persisted and rechecked; The Knight's Sword enforced, three unimplemented quest requirements stay documented",
+        "PASS: 60-batch bound, full-backpack stop, walking cancellation and retained materials",
+        "PASS: all 242 ungated Fletching rows complete one real atomic batch and keep their tool; 6 blurite rows refuse without The Knight's Sword",
+        "PASS: wiki pass - 6 new records, XP corrections, Knight's Sword gate, crystal knife (double shafts, strung bows, 56 charges -> tool seed) and the Fletching cape's extra ammunition bundle",
+        "PASS: fourth-pass Fletching, 248 cache-driven rows on the real router and ActionManager; no account file, listener or authentication."
+      ]
+    },
+    {
+      "program": "Native950HunterTrapsAcceptance",
+      "exit": 0,
+      "seconds": 1.81,
+      "summary": [
+        "PASS: 33 creature rows and 10 trap definitions verified against the 950 cache; wiki trap-count and lay-level tables",
+        "PASS: bird snaring - Lay routing, level-1 cap of two, catch morph, exact 22 XP, rewards, reset, dismantle, full-backpack refusal and cancellation",
+        "PASS: box trapping - Hunter 27 gate, Summoning gates, bait recorded on lay and spent only on a catch, rebuild, exact 115.2 XP, catch-chance curve and Agility multi-catch",
+        "PASS: deadfall trapping - Set-trap routing, knife and lowest-log rule, single trap, exact 128 XP, claws and bones, and boulder recovery after a menu-less collapse",
+        "PASS: net trapping - young-tree Set-trap, backpack-only rope and net, exact 204 XP, salamander reward and returned materials",
+        "PASS: world tick - only qualified adjacent creatures spring a trap, the level gate holds inside the tick, out-of-range creatures are ignored and traps collapse on their lifetime",
+        "PASS: falconry - glove in the weapon slot, both-hands-free rule, 43/57/69 gates, exact 42 XP, fur and bones, respawn and controller veto",
+        "PASS: barehanded butterfly catching - net-sheathed selection, 80 Hunter and 75 Agility gates, 276 Hunter and 50 Agility XP, no jar and no item",
+        "PASS: Hunter boosts - Ring of Vitur, trapper/volcanic outfits (success, extra trap, double loot), Hunter's outfit and yaktwee stick XP; shared trap allowance across trap kinds",
+        "PASS: bird snaring, box trapping, deadfall trapping, net trapping, falconry and barehanded butterfly catching on actual 950 identities; lay gates, trap caps, materials, bait spend, catch/XP/rewards, reset/dismantle, ownership, collapse, cancellation and controller veto"
+      ]
+    },
+    {
+      "program": "Native950MiningFourthPassAcceptance",
+      "exit": 0,
+      "seconds": 3.86,
+      "summary": [
+        "PASS: 45 rock rows, 59 pickaxes, 11 ore boxes and 47 ore box items verified against the pinned 950 definitions",
+        "PASS: every rock output, ore box, geode and stackable corrupted ore resolves through the item catalog",
+        "PASS: retail damage formula on copper (mithril capped at 40 durability, bronze 36-40) and equipped-first pickaxe order",
+        "PASS: hardness subtraction (bronze on iron 31-35) and full penetration (mithril on iron 48-78)",
+        "PASS: rockertunity spawn within six squares, x4 swing, single consumption and 24-36s cooldown",
+        "PASS: ore box autofill, capacity by tier and level, Fill/Empty/Inspect, refused metal bank and second box, version-5 save round-trip",
+        "PASS: one stone spirit per base ore grants one extra ore and no extra experience",
+        "PASS: geode Open/Open-all, mining interruption, reward tables and full-backpack safety",
+        "PASS: cache option 4 Prospect reports the rock without mining it, option 1 still mines",
+        "PASS: common gem rock at Mining 1 yields only its unlocked gems; uncommon gem rock refuses below 20",
+        "PASS: limestone rock (level 10, 150/5, 0.68) yields limestone 3211 and never depletes",
+        "PASS: rune essence rock yields 4 rune essence, and 4 pure essence from Mining 30",
+        "PASS: Seren stone (89, 2000/140, x1.2) yields stackable corrupted ore with no stamina bar",
+        "PASS: concentrated coal deposit (70, 500/140, x0.80) yields five coal per ore",
+        "PASS: 32 wall-shaped (type 0) veins admitted with their rock's statistics",
+        "PASS: dwarven army axe uses bronze statistics, is refused by the tool belt and adds a fixed 3 experience per strike on copper and tin only",
+        "PASS: Mining equipment - golden suit 6% (Varrock armour as its top), Varrock armour double-ore tiers, golem/corehammer crits, Ring of Whispers, rockertunity +1s, glory and Ring of Wealth geodes; real swing paid +6%",
+        "PASS: 79 fourth-pass mining checks over 729 engine ticks; no account save, listener or authentication"
+      ]
+    },
+    {
+      "program": "Native950ThievingFourthPassAcceptance",
+      "exit": 0,
+      "seconds": 2.42,
+      "summary": [
+        "PASS: 68 pickpocket rows over 263 NPC ids, 49 stall rows, 26 chest rows admitted by the 950 cache",
+        "PASS: wiki success curve, fresh-target decay, multiple-loot tiers and respawn conversion",
+        "PASS: slot-1 Pickpocket targets start, reward and award XP; worn success bonuses apply",
+        "PASS: stall level gate, wiki XP, empty-variant depletion, 12-tick respawn and weighted loot",
+        "PASS: chest level gate, six-step lock-picking, wiki XP split, loot and respawn",
+        "PASS: 18 pickable door placements, level and lockpick gates, failure experience and the wiki open/failure XP ratio",
+        "PASS: 4 Rogues' Den wall safes, stat_random chance, stethoscope, floor-spike failure, retry cadence and the drop-log loot table",
+        "PASS: 4 blackjack knock-out rows, level/blackjack gates, 100 life-point failure and the automatic post-knock-out pickpockets",
+        "PASS: RS3-wiki pass - 109 reachable loot tables / 907 rows admitted; drop-log weights, independent and bundled rows; black ibis XP, Thieving cape noting, camouflage double loot and the stun-dodge chain",
+        "PASS: fourth-pass Thieving tables, chance curve, stall respawn/empty variant and multi-step chests"
+      ]
+    },
+    {
+      "program": "Native950WoodcuttingAcceptance",
+      "exit": 0,
+      "seconds": 3.16,
+      "summary": [
+        "PASS: tables, wiki levels/XP, loc and stump footprints, wood box capacity curve",
+        "PASS: wiki integer success formula, 15 fixtures including levels above 99",
+        "PASS: 20 hatchet tiers by cutting power, level gates, proficiency and belt admission",
+        "PASS: encrypted Chop down -> collision approach -> logs + wiki XP -> retail stump -> wiki respawn -> cancellation and full-backpack refusal",
+        "PASS loc 38731 (oak) level 10 xp 37.5 produce 1521",
+        "PASS loc 38616 (willow) level 20 xp 67.5 produce 1519",
+        "PASS loc 9036 (teak) level 30 xp 85.0 produce 6333",
+        "PASS loc 51843 (maple) level 40 xp 100.0 produce 1517",
+        "PASS loc 109003 (acadia) level 50 xp 80.0 produce 40285",
+        "PASS loc 70057 (arctic_pine) level 54 xp 145.0 produce 10810",
+        "PASS loc 70068 (eucalyptus) level 58 xp 165.0 produce 12581",
+        "PASS loc 70076 (mahogany) level 60 xp 125.0 produce 6332",
+        "PASS loc 38755 (yew) level 70 xp 187.5 produce 1515",
+        "PASS loc 63176 (magic) level 80 xp 365.0 produce 1513",
+        "PASS loc 104007 (bamboo) level 90 xp 202.5 produce 37770",
+        "PASS loc 131907 (eternal_magic) level 100 xp 635.0 produce 58250",
+        "PASS loc 69554 (achey) level 1 xp 25.0 produce 2862",
+        "PASS loc 2289 (hollow) level 45 xp 82.5 produce 3239",
+        "PASS loc 137016 (creeping_ivy) level 35 xp 162.5 produce -1",
+        "PASS: choking ivy on a real wall loc, 68/332.5, XP without logs",
+        "PASS: elder tree via transform parent 87528, varbit 20602 cycle, 5 min active / 10 min regrow",
+        "PASS: bird's nest tables, ground drop and Search reward exchange",
+        "PASS: wood box fill, per-log capacity, inspect and bank-only empty",
+        "PASS: version-5 wood box save block round trip and bounded validation",
+        "PASS: woodcutting boosts - lumberjack 1%/5%, sentinel 1.05/1.07 + nests, ring, fyrtorch, brooch, headband tiers; real chop with headband 4 + 3 lumberjack pieces gave 2 logs and 51.5 XP",
+        "PASS Woodcutting: 18 families, 216 verified locs, 20 hatchets, 28483 checks."
+      ]
+    },
+    {
+      "program": "Native950FourFeaturesAcceptance",
+      "exit": 0,
+      "seconds": 2.89,
+      "summary": [
+        "PASS: 57 four-feature acceptance checks; paired cache, encrypted siphon/preset menus, item identity, checkpoint, on-task helmets and pet reward paths. No account files or listener."
+      ]
+    },
+    {
+      "program": "Native950InventionItemsAcceptance",
+      "exit": 0,
+      "seconds": 2.84,
+      "summary": [
+        "PASS: durable charge pack, selected refills, capacity, fractional drain,10tick ownership, empty power gate, stale/replay/cancel and corruption preservation",
+        "PASS: encrypted pack Add to tool belt, Add 1/Add X/Add all, replay, stale source, Escape, overflow and negative quantity",
+        "PASS: encrypted augmented wear and powered combat admission; actual native central hits award fractional per-item XP/Enlightened, exclude reflection/conjures/misses, persist and obey research/one-million caps",
+        "PASS: nine cache-derived augmented tool profiles and native animation masks; encrypted wear/Mine/Chop drive original gathering Actions, selected tool drain/XP and Enlightened; stale/empty/backpack XP refused",
+        "PASS: generated perks/materials survive native bank/save; reciprocal augmentation, research, compatible installation, UUID retention and capacity/refusal rules",
+        "PASS: 215 paired-cache Invention checks, 153 real entity ticks, 37 encrypted inputs, 960 parsed output frames; no account save/listener."
+      ]
+    },
+    {
+      "program": "Native950SlayerAcceptance",
+      "exit": 0,
+      "seconds": 3.17,
+      "summary": [
+        "PASS: actual950 Slayer pins, retail master/assignment tables, category-credited kills with wiki XP, level and protective-gear gates, reward-shop cancel/block/prefer/extend, level-scaled XP purchase and isolated save restore; 116 combat ticks, 314 encrypted native frames, 3 Slayer stat updates"
+      ]
+    },
+    {
+      "program": "Native950ProductionUiAcceptance",
+      "exit": 0,
+      "seconds": 2.69,
+      "summary": [
+        "PASS: real Crafting/Fletching Make-X, alias context, quantities, batch output, close/walk cancellation, stale/forged packets, changed materials and semantic dialogue fallback",
+        "PASS: native Make-X routes, 102 ticks, 924 decoded encrypted950 frames; no account write, listener or authentication."
+      ]
+    },
+    {
+      "program": "Native950GrandExchangeBackendAcceptance",
+      "exit": 0,
+      "seconds": 4.2,
+      "summary": []
+    }
+  ],
+  "acceptanceRetries": [
+    {
+      "program": "Native950UtilityAcceptance",
+      "exit": 0,
+      "summary": [
+        "PASS Native950UtilityAcceptance 38 checks",
+        "PASS Native950DefensiveAcceptance 68 checks"
+      ]
+    }
+  ],
+  "acceptanceFinalPassed": 72,
+  "checks": [
+    {
+      "summary": [
+        "PASS IF_OPENTOP (19 bytes)",
+        "PASS IF_OPENSUB (23 bytes)",
+        "PASS IF_SETHIDE (5 bytes)",
+        "PASS RUNCLIENTSCRIPT mixed arguments (16 bytes)",
+        "PASS RUNCLIENTSCRIPT lobby init (5 bytes)",
+        "PASS REBUILD_NORMAL 950 header (18 bytes)",
+        "PASS REBUILD_NORMAL raw header matches the codec",
+        "PASS PLAYER_INFO 950 appearance mask, length and body bias",
+        "PASS wearpos slot LEB128 vectors",
+        "PASS PLAYER_INFO walk step vectors",
+        "PASS walk request decode vectors",
+        "PASS IF_SETEVENTS backpack (12 bytes)",
+        "PASS IF_SETEVENTS run orb 1465:15 (12 bytes)",
+        "PASS IF_SETEVENTS 950 wire vectors",
+        "PASS actual950 backpack bootstrap Use source and target masks",
+        "PASS actual950 bank single modal-anchor mount and matching close",
+        "PASS interface button decode against live captures",
+        "PASS varbit and varc payload vectors",
+        "PASS collision group key and fail-closed behaviour",
+        "PASS actual950 twelve-icon ribbon, unsigned selections, terminator and eight management actors",
+        "PASS expanded ribbon pins against paired950 cache"
+      ],
+      "exit": 0,
+      "program": "Verify950Kt"
+    },
+    {
+      "summary": [
+        "PASS 950 cache preflight: 950 identity table, UI table, toolbelt, native Make-X and Smithing/Smelting, settings (including pending controls), dialogue, quantity input, world map, lodestone network and teleport effects, ordinary HP bars, melee hitmarks, animations, starter equipment, melee weapon/armour tables, training creatures, ranged weapon/ammunition tables, Runecrafting, Divination, Thieving, Hunter, Crafting, Summoning Smithing, Slayer masters, three Agility courses, and the fourth-pass Prayer, Fletching, Mining, Herblore, Cooking, Firemaking, Ranged and Necromancy bindings, and the level-up fireworks and jingles, the destroy prompt, the money pouch and its backpack counter, and Cook's Assistant, and the modern-area NPC population, and the eleven wiki city/town NPC overlay tables"
+      ],
+      "exit": 0,
+      "program": "com.rs.tools.modern.Native950CachePreflight"
+    }
+  ],
+  "js5PayloadChecks": 5145,
+  "engineSha256": "dafcd6e2f4605d7f306779799b32cf3e0713ba2e071b17c7f5e3294fed5dd56f",
+  "cacheIncluded": false,
+  "liveClientTested": false
+}

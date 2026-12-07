@@ -1,0 +1,359 @@
+# Stream npccombat (round 6): NATIVE combat rows for placed creatures, authored from the RS3 wiki
+# {{Infobox Monster}} of each creature and checked against the 950 cache at startup
+# (Native950NativeCombatRows.verifyCacheBindings). Pins: npccombat-950.properties (SHA-256 of the
+# raw index-18 definition of every row). Evidence: reports/r6-npccombat-audit-2026-09-22.md.
+#
+# Unlike npcanim-combat-rows-950.tsv (which only fills holes), a row here is AUTHORITATIVE for the
+# numbers it carries: life points, the maximum hit in life points, the four levels, the damage type
+# and aggression replace whatever data/npcs/*.json or the combat2/training corrections said. It
+# keeps the inherited attack/block/death animation ids and death/respawn delays when the creature's
+# 910 identity is safe and an inherited row exists; otherwise the animations are -1 (only the
+# param-2816 struct chain or a drawn-weapon row may give it one - nothing is guessed here) and the
+# delays are the ordinary small-creature 1 and 60 the inherited table uses for White wolf and Jackal.
+#
+# Columns
+#   reach       MELEE (one tile) / RANGE / MAGE (seven tiles): the engine's reach class. Nothing on
+#               this revision publishes a per-creature reach, so ranged-typed biters stay MELEE.
+#   damage      MELEE / RANGE / MAGE: the combat-triangle damage type (hit look, protection prayer,
+#               which level attacks). The loader requires cache param 26 to agree (1/2/3).
+#   lifePoints  wiki life points (engine stores a tenth; must be a multiple of 10).
+#   maxHitLp    maximum hit in life points. Where maxStore names a cache store (641 melee, 643
+#               ranged, 965 magic) the verifier requires store/10 == maxHitLp: the cache value is
+#               retail for this revision; a wiki disagreement is written in the notes column.
+#   attack ranged magic defence   wiki levels (0 where the wiki publishes 0).
+#   accParam/accuracy   the cache accuracy parameter for the damage type (29 melee, 4 ranged,
+#               3 magic) and its value, re-checked at startup (the catalogue reads the cache).
+#   armour      cache param 2865, re-checked (the wiki "armour" field; disagreements in notes).
+#   speed       cache param 14 (ticks), re-checked (the wiki "speed" field).
+#   class26     cache param 26 (combat class), re-checked.
+#   aggressive  wiki "aggressive".
+#   wikiPage    page#version the numbers were read from; "~" prefix = the infobox does not list this
+#               id, the version was matched by name, level and every cache-stored figure (see notes).
+#
+# The engine max hit is max(1, maxHitLp/10): the same floor the existing cache-store rows use
+# (Guard 72 LP -> 7), lifted to one unit so a creature the wiki says can hit is never disarmed while
+# the engine's damage unit is 10 LP. The exact life-point figure is published on the profile as
+# maxHitLifePoints() for the round-6 LP-resolution roll (stream combatmath).
+#
+# Woman/Warrior/Archer/Monk/Wizard 32424-32436 are NOT here: their 950 definitions carry no Attack
+# option. Ram 30877 is not here: its wiki page (Ram (Blooming Burrow)) is an Infobox NPC for an
+# unreleased NPC with no combat statistics. Dark wizard 8874 is not here: the wiki publishes no
+# Necromancy max hit for it and the engine has no Necromancy damage type (see the report).
+#
+# npcId	name	level	reach	damage	lifePoints	maxHitLp	maxStore	attack	ranged	magic	defence	accParam	accuracy	armour	speed	class26	aggressive	wikiPage	notes
+8638	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin#Level 2 (1)
+11232	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin (Lumbridge)#1	Lumbridge east field; definition byte-identical to 8638
+11233	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin#Level 2 (2)
+11234	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin (Lumbridge)#2	Lumbridge east field; the live log's refused goblin; definition byte-identical to 11233
+11235	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin#Level 2 (3)
+11236	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin (Lumbridge)#3	definition byte-identical to 11235
+11237	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin#Level 2 (4)
+11238	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin (Lumbridge)#4
+11239	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin#Level 2 (5)
+11240	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin (Lumbridge)#5	definition byte-identical to 11239
+11241	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin#Level 2 (6)
+12353	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin (Lumbridge)#6	corrects the inherited Attack 8 (npcstats.json) to the wiki 2
+12354	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin#Level 2 (7)	corrects the inherited Attack 8 to the wiki 2
+12355	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin (Lumbridge)#7	corrects the inherited Attack 8 to the wiki 2
+12356	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin#Level 2 (8)	corrects the inherited Attack/Defence 8/8 to the wiki 2/2
+12357	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin (Lumbridge)#8	corrects the inherited Attack 8 to the wiki 2
+13247	Goblin	5	MELEE	MELEE	1300	80	641	4	1	1	4	29	40	140	4	1	no	Goblin#Level 5 (9)
+13248	Goblin	5	MELEE	MELEE	1300	80	641	4	1	1	4	29	40	140	4	1	no	Goblin#Level 5 (10)
+13249	Goblin	5	MELEE	MELEE	1300	80	641	4	1	1	4	29	40	140	4	1	no	Goblin#Level 5 (11)
+13250	Goblin	5	MELEE	MELEE	1300	80	641	4	1	1	4	29	40	140	4	1	no	Goblin#Level 5 (12)
+20500	Giant rat	4	MELEE	MELEE	1100	40	641	4	1	1	2	29	40	110	4	1	no	Giant rat#Level 4 (grey)	wiki acc_melee 50, cache param 29 = 40 (cache kept)
+20501	Giant rat	4	MELEE	MELEE	1100	40	641	4	1	1	2	29	40	110	4	1	no	Giant rat#Level 4 (brown)	wiki acc_melee 50, cache param 29 = 40 (cache kept)
+20499	Giant spider	4	MELEE	RANGE	1000	40	643	3	3	1	3	4	30	120	4	2	no	Giant spider#Level 4	wiki primary style ranged; bites from one tile
+27733	Swamp frog	4	MELEE	MELEE	650	40	641	5	1	1	2	29	50	120	4	1	no	Swamp frog
+61	Spider	1	MELEE	RANGE	50	4	643	0	1	0	1	4	110	110	4	2	no	Spider#Common	wiki primary style ranged; inherited npcstats attack 0 made the 910 row invalid
+708	Imp	5	MELEE	MELEE	200	16	641	4	0	0	4	29	140	140	4	1	no	Imp
+14999	Cow	2	MELEE	MELEE	1000	20	641	2	1	1	1	29	20	110	4	1	no	Cow#Standard (3)
+9234	Guard	25	MELEE	MELEE	900	72	641	18	1	1	18	29	292	292	4	1	no	Guard (Varrock)#Female
+9213	Lumbridge guardsman	9	MELEE	MELEE	350	28	641	7	1	1	7	29	171	171	4	1	no	Lumbridge guardsman (Lumbridge Market)
+2310	Calf	1	MELEE	MELEE	500	20	641	1	1	1	1	29	10	110	4	1	no	Calf#1
+2694	Duckling	1	MELEE	MELEE	50	20	641	1	1	1	1	29	10	110	4	1	no	Duckling#Yellow
+6112	Duckling	1	MELEE	MELEE	50	20	641	1	1	1	1	29	10	110	4	1	no	Duckling#Yellow/Brown
+6114	Drake	1	MELEE	MELEE	250	20	641	1	1	1	1	29	10	110	4	1	no	Drake
+27566	Squiggles	1	MELEE	MELEE	250	20	641	1	1	1	1	29	10	110	4	1	no	Squiggles
+16208	Spellwisp	18	MAGE	MAGE	650	104	965	1	1	13	13	3	234	234	4	3	no	Spellwisp	Draynor / Wizards' Tower
+8339	Shady stranger	56	MELEE	MELEE	2000	160	641	40	1	1	40	29	628	628	4	1	no	Shady stranger#1	Draynor; members on the wiki
+16207	Lesser demon	70	MAGE	MAGE	5000	200	965	1	1	50	50	3	850	850	4	3	no	Lesser demon (Wizards' Tower)	wiki attack blank, carried as 1
+7873	Man	2	MELEE	MELEE	100	8	641	2	1	1	2	29	120	120	4	1	no	Man#Lumbridge (1)	was the 910 max 10 on the old-HP roll: 0 or 100 LP
+7874	Man	2	MELEE	MELEE	100	8	641	2	1	1	2	29	120	120	4	1	no	Man#Lumbridge (2)
+7875	Man	2	MELEE	MELEE	100	8	641	2	1	1	2	29	120	120	4	1	no	Man#Lumbridge (3)
+7876	Man	2	MELEE	MELEE	100	8	641	2	1	1	2	29	120	120	4	1	no	Man#Lumbridge (4)
+7877	Man	2	MELEE	MELEE	100	8	641	2	1	1	2	29	120	120	4	1	no	Man#Lumbridge (5)
+7878	Man	2	MELEE	MELEE	100	8	641	2	1	1	2	29	120	120	4	1	no	Man#Lumbridge (6)
+7879	Man	2	MELEE	MELEE	100	8	641	2	1	1	2	29	120	120	4	1	no	Man#Lumbridge (7)
+7880	Woman	2	MELEE	MELEE	100	8	641	2	1	1	2	29	120	120	4	1	no	Woman#Lumbridge (1)
+7881	Woman	2	MELEE	MELEE	100	8	641	2	1	1	2	29	120	120	4	1	no	Woman#Lumbridge (2)
+7882	Woman	2	MELEE	MELEE	100	8	641	2	1	1	2	29	120	120	4	1	no	Woman#Lumbridge (3)
+7883	Woman	2	MELEE	MELEE	100	8	641	2	1	1	2	29	120	120	4	1	no	Woman#Lumbridge (4)
+7884	Woman	2	MELEE	MELEE	100	8	641	2	1	1	2	29	120	120	4	1	no	Woman#Lumbridge (5)
+12345	Man	4	MELEE	MELEE	150	12	641	3	1	1	3	29	130	130	4	1	no	~Man#Blue	no infobox lists 12345; matches the wiki level-4 Man line (ids 1,2,3,16,170,3223,3225,5923) on level, 641, 29, 2865 and 14
+12346	Man	4	MELEE	MELEE	150	12	641	3	1	1	3	29	130	130	4	1	no	~Man#Blue	no infobox lists 12346; matched as 12345
+12347	Man	4	MELEE	MELEE	150	12	641	3	1	1	3	29	130	130	4	1	no	~Man#Blue	no infobox lists 12347; matched as 12345
+41	Chicken	1	MELEE	MELEE	250	15	641	1	1	1	1	29	10	110	3	1	no	Chicken	one stat line for both versions
+1017	Chicken	1	MELEE	MELEE	250	15	641	1	1	1	1	29	10	110	3	1	no	Chicken
+2313	Chicken	1	MELEE	MELEE	250	15	641	1	1	1	1	29	10	110	3	1	no	Chicken	corrects the inherited 300 LP to the wiki 250
+2314	Chicken	1	MELEE	MELEE	250	15	641	1	1	1	1	29	10	110	3	1	no	Chicken	corrects the inherited 300 LP to the wiki 250
+2315	Chicken	1	MELEE	MELEE	250	15	641	1	1	1	1	29	10	110	3	1	no	Chicken	corrects the inherited 300 LP to the wiki 250
+47	Rat	1	MELEE	MELEE	50	4	641	1	1	1	1	29	110	110	4	1	no	Rat#Common
+2682	Rat	1	MELEE	MELEE	50	4	641	1	1	1	1	29	110	110	4	1	no	Rat#Stronghold of Security
+6088	Zombie rat	2	MELEE	MELEE	100	8	641	2	0	0	2	29	120	120	4	1	no	Zombie rat#Small with normal tail
+6089	Zombie rat	2	MELEE	MELEE	100	8	641	2	0	0	2	29	120	120	4	1	no	Zombie rat#Large
+6090	Zombie rat	2	MELEE	MELEE	100	8	641	2	0	0	2	29	120	120	4	1	no	Zombie rat#Small with cut tail
+2674	Thief	14	MELEE	MELEE	850	40	641	9	0	0	8	29	202	202	4	1	no	Thief#Port Sarim	wiki acc_melee 191 and armour 181; cache 29 = 202 and 2865 = 202 (cache kept)
+5926	Thief	12	MELEE	MELEE	850	43	641	9	0	0	8	29	191	191	4	1	no	Thief#Varrock (1)	wiki max_melee 40 and armour 181; cache 641 = 432 (43.2 LP, kept as 43) and 2865 = 191 (cache kept)
+3264	Goblin	11	MELEE	MELEE	1750	160	641	8	1	1	8	29	81	181	4	1	no	Goblin#1
+3265	Goblin	11	MELEE	MELEE	1750	160	641	8	1	1	8	29	81	181	4	1	no	Goblin#2
+3266	Goblin	11	MELEE	MELEE	1750	160	641	8	1	1	8	29	81	181	4	1	no	Goblin#3
+3267	Goblin	11	MELEE	MELEE	1750	160	641	8	1	1	8	29	81	181	4	1	no	Goblin#4
+182	Pirate	26	MELEE	MELEE	950	76	641	19	0	0	19	29	304	304	4	1	no	~Pirate#Level 26 (Brimhaven)	no infobox lists 182; matches the wiki line of id 3189 on level, 641, 29, 2865 and 14. The inherited row was aggressive; the wiki line says No
+# --- breadth (Falador, Port Sarim, Varrock, Barbarian Village): the remaining refused placements with an RS3
+# infobox line, by placement count. Quest NPCs (Wormbrain, Anja, Lucien, Jonny the beard), Mugger 23131 (cache
+# level 1 with no combat parameters, wiki level 15) and Rooster 2312 (no Infobox Monster) are left refused.
+21982	White Knight	35	MELEE	MELEE	1250	175	641	25	1	1	25	29	381	381	7	1	no	White Knight#Initiate (female)	Falador; cache param 2816 names weapon struct 14930 but no npcanim row carries it, so no animation is shipped
+23800	White Knight	35	MELEE	MELEE	1250	175	641	25	1	1	25	29	381	381	7	1	no	White Knight#Initiate (male)	Falador; cache param 2816 names weapon struct 14930 but no npcanim row carries it, so no animation is shipped
+23802	White Knight	35	MELEE	MELEE	1250	175	641	25	1	1	25	29	381	381	7	1	no	White Knight#Proselyte (female)	Falador; cache param 2816 names weapon struct 14930 but no npcanim row carries it, so no animation is shipped
+23803	White Knight	35	MELEE	MELEE	1250	175	641	25	1	1	25	29	381	381	7	1	no	White Knight#Acolyte (male)	Falador; cache param 2816 names weapon struct 14930 but no npcanim row carries it, so no animation is shipped
+23804	White Knight	35	MELEE	MELEE	1250	175	641	25	1	1	25	29	381	381	7	1	no	White Knight#Acolyte (female)	Falador; cache param 2816 names weapon struct 14930 but no npcanim row carries it, so no animation is shipped
+23805	White Knight	35	MELEE	MELEE	1250	175	641	25	1	1	25	29	381	381	7	1	no	White Knight#Partisan (male)	Falador; cache param 2816 names weapon struct 14930 but no npcanim row carries it, so no animation is shipped
+23806	White Knight	35	MELEE	MELEE	1250	175	641	25	1	1	25	29	381	381	7	1	no	White Knight#Partisan (female)	Falador; cache param 2816 names weapon struct 14930 but no npcanim row carries it, so no animation is shipped
+3246	Barbarian	23	MELEE	MELEE	2900	425	641	17	1	1	17	29	180	280	5	1	no	Barbarian#Alberich	corrects the inherited Attack/Defence 22/22
+3248	Barbarian	23	MELEE	MELEE	2900	425	641	17	1	1	17	29	180	280	5	1	no	Barbarian#Fasolt	corrects the inherited Attack/Defence 22/22
+3249	Barbarian	23	MELEE	MELEE	2900	425	641	17	1	1	17	29	180	280	5	1	no	Barbarian#Siegmund	corrects the inherited Attack/Defence 22/22
+3253	Barbarian	23	MELEE	MELEE	2900	425	641	17	1	1	17	29	180	280	5	1	no	Barbarian#Minarch	corrects the inherited Attack/Defence 22/22
+3260	Barbarian	23	MELEE	MELEE	2900	425	641	17	1	1	17	29	180	280	5	1	no	Barbarian#Brunnhilde	corrects the inherited Attack/Defence 22/22
+3247	Barbarian	14	MELEE	MELEE	2000	250	641	10	1	1	10	29	102	202	5	1	no	Barbarian#Fafner	corrects the inherited Attack/Defence 22/22
+3250	Barbarian	14	MELEE	MELEE	2000	250	641	10	1	1	10	29	102	202	5	1	no	Barbarian#Siegfried	corrects the inherited Attack/Defence 22/22
+3251	Barbarian	14	MELEE	MELEE	2000	250	641	10	1	1	10	29	102	202	5	1	no	Barbarian#Lydspor	corrects the inherited Attack/Defence 22/22
+3252	Barbarian	14	MELEE	MELEE	2000	250	641	10	1	1	10	29	102	202	5	1	no	Barbarian#Hagen	corrects the inherited Attack/Defence 22/22
+3255	Barbarian	14	MELEE	MELEE	2000	250	641	10	1	1	10	29	102	202	5	1	no	Barbarian#Wotan	corrects the inherited Attack/Defence 22/22
+3256	Barbarian	14	MELEE	MELEE	2000	250	641	10	1	1	10	29	102	202	5	1	no	Barbarian#Acelin	corrects the inherited Attack/Defence 22/22
+3257	Barbarian	14	MELEE	MELEE	2000	250	641	10	1	1	10	29	102	202	5	1	no	Barbarian#Adelino	corrects the inherited Attack/Defence 22/22
+3258	Barbarian	14	MELEE	MELEE	2000	250	641	10	1	1	10	29	102	202	5	1	no	Barbarian#Adolpho	corrects the inherited Attack/Defence 22/22
+3261	Barbarian	14	MELEE	MELEE	2000	250	641	10	1	1	10	29	102	202	5	1	no	Barbarian#Gutrune	corrects the inherited Attack/Defence 22/22
+3262	Barbarian	14	MELEE	MELEE	2000	250	641	10	1	1	10	29	102	202	5	1	no	Barbarian#Edelschwarz	corrects the inherited Attack/Defence 22/22
+3263	Barbarian	12	MELEE	MELEE	1900	225	641	9	1	1	9	29	91	191	5	1	no	Barbarian#Sieglinde	corrects the inherited Attack/Defence 22/22
+2685	Hobgoblin	15	MELEE	MELEE	2000	240	641	12	1	1	10	29	123	202	4	1	no	Hobgoblin#Level 15	Port Sarim
+2686	Hobgoblin	15	MELEE	MELEE	2000	240	641	12	1	1	10	29	123	202	4	1	no	Hobgoblin#Level 15	Port Sarim
+2687	Hobgoblin	15	MELEE	MELEE	2000	240	641	12	1	1	10	29	123	202	4	1	no	Hobgoblin#Level 15	Port Sarim
+2688	Hobgoblin	18	MELEE	MELEE	2250	280	641	14	1	1	12	29	145	223	4	1	no	Hobgoblin#Level 18	Port Sarim
+26662	Rabbit	1	MELEE	MELEE	250	20	641	1	1	1	1	29	10	110	4	1	no	Rabbit (Burthorpe)	Varrock placements; the wiki page is the Burthorpe rabbit, same definition
+3219	Dwarf	39	MELEE	MELEE	1400	140	641	28	0	0	28	29	424	424	5	1	no	Dwarf#Mining Guild (1)	wiki acc_melee 202; cache param 29 = 424 (cache kept)
+3220	Dwarf	44	MELEE	MELEE	1600	160	641	32	0	0	32	29	486	486	5	1	no	Dwarf#Mining Guild (2)	wiki acc_melee 202; cache param 29 = 486 (cache kept)
+3221	Dwarf	39	MELEE	MELEE	1400	140	641	28	0	0	28	29	424	424	5	1	no	Dwarf#Mining Guild (3)	wiki acc_melee 202; cache param 29 = 424 (cache kept)
+6091	Skeleton	12	MELEE	MELEE	450	36	641	9	0	0	9	29	191	191	4	1	no	Skeleton (Melzar's Maze)#Round shield	Port Sarim (Melzar's Maze)
+6093	Skeleton	12	MELEE	MELEE	450	36	641	9	0	0	9	29	191	191	4	1	no	Skeleton (Melzar's Maze)#Square shield	the infobox lists 6093 under two versions with one stat line
+453	Suit of armour	7	MELEE	MELEE	250	20	641	5	0	0	5	29	150	150	4	1	no	Suit of armour (Taverley Dungeon)	Falador placements
+14998	Cow	2	MELEE	MELEE	1000	20	641	2	1	1	1	29	20	110	4	1	no	Cow#Standard (2)	Falador farm; size 2
+50	King Black Dragon	276	MELEE	MELEE	45000	864	641	60	60	60	60	29	1924	1132	4	1	yes	King Black Dragon	BOSSES KBD: primary melee row only; the four dragonfire breaths are the encounter script (Native950KingBlackDragon). Cache melee accuracy 1924 (pinned here) disagrees with the wiki 1132; the script rolls 1132
+# --- big8 arc pass: the Arc's monsters (Aminishi acolytes of Seiryu, Waiko pekins, Goshima undead pekins), from
+# tools/npccombat/wiki_infobox.py on the RS3 wiki pages and the 950 facts of tools/npccombat/NpcFactsProbe.java.
+23069	Sotapanna	111	MELEE	MELEE	18000	1966	641	88	1	1	72	29	2343	1566	6	1	no	Sotapanna#1	big8 arc: Aminishi acolyte (Ling/Sojobo contracts); wiki 1966 = cache 641 19668/10
+23070	Sotapanna	111	MELEE	MELEE	18000	1966	641	88	1	1	72	29	2343	1566	6	1	no	Sotapanna#2	big8 arc
+23071	Sakadagami	118	MAGE	MAGE	21250	1296	965	1	1	90	80	3	2458	1924	4	3	no	Sakadagami#1	big8 arc: Aminishi acolyte; wiki style Magic
+23072	Sakadagami	118	MAGE	MAGE	21250	1296	965	1	1	90	80	3	2458	1924	4	3	no	Sakadagami#2	big8 arc
+23073	Anagami	124	MAGE	MAGE	22000	1324	965	1	1	95	83	3	2765	2074	4	3	no	Anagami	big8 arc: Aminishi acolyte; wiki style 'magic, melee' - primary magic row only
+23074	Anagami	124	MAGE	MAGE	22000	1324	965	1	1	95	83	3	2765	2074	4	3	no	Anagami	big8 arc
+23362	Pekin	1	MELEE	MELEE	250	15	641	1	1	1	1	29	10	110	3	1	no	Pekin	big8 arc: Waiko pekins (chime drops sold to Tang)
+23363	Pekin	1	MELEE	MELEE	250	15	641	1	1	1	1	29	10	110	3	1	no	Pekin	big8 arc
+23364	Pekin	1	MELEE	MELEE	250	15	641	1	1	1	1	29	10	110	3	1	no	Pekin	big8 arc
+23365	Pekin	1	MELEE	MELEE	250	15	641	1	1	1	1	29	10	110	3	1	no	Pekin	big8 arc
+23366	Undead pekin	7	MELEE	MELEE	700	75	641	5	1	1	5	29	50	150	3	1	no	Undead pekin	big8 arc: Goshima undead pekins
+
+# SKILLS11 slayer (28 Sep 2026): append-only rows for Slayer task families the masters assign but no
+# creature could be fought (tools/slayer11/SlayerKillabilityProbe). Numbers: RS3 wiki Bucket infobox_monster
+# (tools/slayer11/draft_rows.py), every cache-stored figure re-checked; pins appended to npccombat-950.properties.
+941	Green dragon	63	MELEE	MAGE	4500	297	965	45	1	45	45	3	732	732	4	3	no	Green dragon#1	SKILLS11 slayer: generic row, no dragonfire (engine); wiki speed 6, cache param 14 = 4 kept; melee reach (the dragon closes to bite), cache damage class kept
+4680	Green dragon	63	MELEE	MAGE	4500	297	965	45	1	45	45	3	732	732	4	3	no	Green dragon#3	SKILLS11 slayer: generic row, no dragonfire; wiki speed 6, cache 4 kept; melee reach (the dragon closes to bite), cache damage class kept
+5362	Brutal green dragon	105	MELEE	MAGE	15000	1250	965	75	1	75	75	3	1829	1694	4	3	no	Brutal green dragon	SKILLS11 slayer: generic row, no dragonfire; melee reach (the dragon closes to bite), cache damage class kept
+53	Red dragon	84	MELEE	MAGE	6000	396	965	60	1	60	60	3	1132	1132	4	3	no	Red dragon#1	Brimhaven Dungeon: wiki infobox (6,000 LP, 396 magic max, levels 60/1/60/60, armour 1,132); generic row, no dragonfire; melee reach, cache damage class kept
+1590	Bronze dragon	86	MELEE	MELEE	5000	409	641	62	1	62	62	29	1197	1197	4	1	no	Bronze dragon	SKILLS11 slayer: generic row, no dragonfire
+1591	Iron dragon	98	MELEE	MELEE	7500	488	641	70	1	70	70	29	1650	1486	4	1	no	Iron dragon	SKILLS11 slayer: generic row, no dragonfire
+1592	Steel dragon	100	MELEE	MELEE	10000	508	641	72	1	1	72	29	1783	1566	4	1	no	Steel dragon	SKILLS11 slayer: generic row, no dragonfire
+5363	Mithril dragon	112	MELEE	MELEE	17800	1068	641	80	80	80	85	29	1924	2178	4	1	yes	Mithril dragon	SKILLS11 slayer: generic row, no dragonfire/ranged switch
+19109	Celestial dragon	127	MAGE	MAGE	22750	1168	965	91	1	91	91	3	2517	2517	5	3	no	Celestial dragon	SKILLS11 slayer: generic row, no dragonfire
+21135	Adamant dragon	116	MELEE	MELEE	32810	1120	641	85	85	85	87	29	2178	2343	4	1	yes	Adamant dragon	SKILLS11 slayer: generic row, no poison pool/dragonfire; APPROX wiki 32,812 LP rounded to 32,810 (the engine stores life points in tens)
+21136	Rune dragon	127	MELEE	MELEE	68250	1820	641	92	92	92	90	29	2577	2458	4	1	no	Rune dragon#Armoured	SKILLS11 slayer: generic row, no electric/dragonfire
+24170	Dragonstone dragon	119	MAGE	MAGE	40000	1561	965	85	85	85	85	3	2178	2178	5	3	no	Dragonstone dragon	SKILLS11 slayer: generic row, no gem mechanic
+24171	Onyx dragon	126	MAGE	MAGE	50000	1653	965	90	90	90	90	3	2458	2458	5	3	yes	Onyx dragon	SKILLS11 slayer: generic row, no gem mechanic
+24172	Hydrix dragon	133	MAGE	MAGE	60000	1745	965	95	95	95	95	3	2765	2765	5	3	yes	Hydrix dragon	SKILLS11 slayer: generic row, no gem mechanic
+1631	Rock slug	28	MELEE	MELEE	4050	375	641	15	1	1	25	29	157	381	5	1	no	Rock slug	SKILLS11 slayer: Slayer family row
+1632	Rock slug	28	MELEE	MELEE	4050	375	641	15	1	1	25	29	157	381	5	1	no	Rock slug	SKILLS11 slayer: Slayer family row
+7823	Wall beast	45	MELEE	MELEE	5450	600	641	30	1	1	34	29	354	519	4	1	yes	Wall beast	SKILLS11 slayer: Slayer family row
+1993	Crocodile	77	MELEE	MELEE	2900	116	641	55	0	0	55	29	439	439	4	1	no	Crocodile#Level 77	SKILLS11 slayer: Slayer family row
+6779	Crocodile	40	MELEE	MELEE	1450	116	641	29	0	0	29	29	439	439	4	1	no	Crocodile#Level 40	SKILLS11 slayer: Slayer family row
+4355	Cave horror	77	MELEE	MELEE	5000	220	641	55	1	1	55	29	983	983	4	1	yes	Cave horror	SKILLS11 slayer: Slayer family row
+25286	Unspeakable horror	105	MELEE	MELEE	13000	720	641	75	1	1	75	29	1694	1694	4	1	yes	Unspeakable horror	SKILLS11 slayer: Slayer family row
+4527	Suqah	74	MELEE	MELEE	2650	349	641	53	1	53	53	29	3498	928	4	1	yes	Suqah#Level 74 (Magic)	SKILLS11 slayer: Slayer family row
+4528	Suqah	74	MELEE	MELEE	2650	349	641	53	1	53	53	29	3498	928	4	1	yes	Suqah#Level 74	SKILLS11 slayer: Slayer family row
+4529	Suqah	74	MELEE	MELEE	2650	349	641	53	1	53	53	29	3498	928	4	1	yes	Suqah#Level 74	SKILLS11 slayer: Slayer family row
+4530	Suqah	73	MELEE	MELEE	2650	380	641	55	1	55	50	29	1040	850	4	1	yes	Suqah#Level 73 (Dual wielding swords)	SKILLS11 slayer: Slayer family row
+4531	Suqah	73	MELEE	MELEE	2650	380	641	55	1	55	50	29	1040	850	4	1	yes	Suqah#Level 73 (Dual wielding swords)	SKILLS11 slayer: Slayer family row
+4532	Suqah	79	MELEE	MELEE	2650	349	641	53	1	53	60	29	3498	1132	4	1	yes	Suqah#Level 79	SKILLS11 slayer: Slayer family row
+4533	Suqah	74	MELEE	MELEE	2650	349	641	53	1	53	53	29	3498	928	4	1	yes	Suqah#Level 74	SKILLS11 slayer: Slayer family row
+14973	Kal'gerion demon	126	MELEE	MELEE	33750	1653	641	90	1	90	90	29	2458	2458	5	1	no	Kal'gerion demon#Bloodchiller	SKILLS11 slayer: Slayer family row
+14974	Kal'gerion demon	126	MELEE	MELEE	33750	1653	641	90	1	90	90	29	2458	2458	5	1	no	Kal'gerion demon#Riftsplitter	SKILLS11 slayer: Slayer family row
+14975	Kal'gerion demon	126	MELEE	MELEE	33750	1653	641	90	1	90	90	29	2458	2458	5	1	no	Kal'gerion demon#Pummeller	SKILLS11 slayer: Slayer family row
+14976	Kal'gerion demon	126	MELEE	MELEE	33750	1653	641	90	1	90	90	29	2458	2458	5	1	no	Kal'gerion demon#Thunderous	SKILLS11 slayer: Slayer family row
+14977	Kal'gerion demon	126	MELEE	MELEE	33750	1653	641	90	1	90	90	29	2458	2458	5	1	no	Kal'gerion demon#Warmonger	SKILLS11 slayer: Slayer family row
+14301	Glacor	112	MELEE	MELEE	40000	1266	641	80	80	80	80	29	2178	1829	8	1	no	Glacor#Regular	SKILLS11 slayer: generic row; the glacyte split needs an encounter script (engine)
+28348	Glacyte	105	MELEE	MELEE	5000	672	641	70	1	1	80	29	1486	1694	4	1	yes	Glacyte#Melee	SKILLS11 slayer: Slayer family row
+28349	Glacyte	105	MAGE	MAGE	5000	672	965	1	1	70	80	3	1486	1694	4	3	yes	Glacyte#Magic	SKILLS11 slayer: Slayer family row
+8349	Tormented demon	119	MELEE	MELEE	20000	950	641	85	85	85	70	29	2178	1694	7	1	yes	Tormented demon#Standard	SKILLS11 slayer: generic melee row (cache class 1); the three-style switching and the darklight shield need an encounter script (engine)
+20290	Edimmu	122	MAGE	MAGE	32000	350	965	90	1	90	85	3	2458	1486	4	3	yes	Edimmu	SKILLS11 slayer: wiki primary style magic, cache class 3
+20265	Truthful shadow	98	MELEE	MELEE	15000	1008	641	70	1	1	70	29	1694	1486	4	1	no	Truthful shadow	SKILLS11 slayer: Slayer family row
+20266	Blissful shadow	112	MELEE	MELEE	15000	1152	641	80	1	1	80	29	2178	1924	4	1	no	Blissful shadow	SKILLS11 slayer: Slayer family row
+20267	Manifest shadow	126	MELEE	MELEE	15000	1296	641	90	1	1	90	29	2765	2458	4	1	no	Manifest shadow	SKILLS11 slayer: Slayer family row
+21812	Wyvern	122	MELEE	MELEE	22500	1310	641	91	91	91	85	29	2517	2178	4	1	yes	Wyvern	SKILLS11 slayer: Slayer family row
+22001	Camel Warrior	132	RANGE	RANGE	20120	931	643	95	95	97	93	4	2895	2639	4	2	no	Camel Warrior	SKILLS11 slayer: cache ranged store 9312 (931 LP) is retail; the wiki infobox says 912; APPROX wiki 20,125 LP rounded to 20,120 (engine stores tens)
+18373	Chaos Giant	126	RANGE	RANGE	22500	450	643	90	90	1	90	4	2458	2458	5	2	yes	Chaos Giant	SKILLS11 slayer: Slayer family row
+23696	Nightmare	128	MELEE	MELEE	35000	1324	641	92	92	92	92	29	2577	2577	4	1	no	Nightmare	SKILLS11 slayer: Slayer family row
+25124	Seeker	86	MAGE	MAGE	24000	250	965	1	1	70	55	3	1486	983	4	3	no	Seeker	SKILLS11 slayer: Slayer family row
+25125	Soulgazer	128	MAGE	MAGE	40000	410	965	99	1	99	85	3	3031	1924	4	3	yes	Soulgazer	SKILLS11 slayer: Slayer family row
+13465	Revenant imp	14	MELEE	MELEE	1500	225	641	10	10	10	10	29	202	202	5	1	yes	Revenant imp	SKILLS11 slayer: Slayer family row
+13466	Revenant goblin	16	MELEE	MELEE	1800	270	641	12	12	12	12	29	223	223	5	1	yes	Revenant goblin#16	SKILLS11 slayer: Slayer family row
+13467	Revenant goblin	19	MELEE	MELEE	2100	315	641	14	14	14	14	29	245	245	5	1	yes	Revenant goblin#19	SKILLS11 slayer: Slayer family row
+13468	Revenant goblin	22	MELEE	MELEE	2400	360	641	16	16	16	16	29	268	268	5	1	yes	Revenant goblin#22	SKILLS11 slayer: Slayer family row
+13469	Revenant goblin	28	MELEE	MELEE	3000	450	641	20	20	20	20	29	316	316	5	1	yes	Revenant goblin#28	SKILLS11 slayer: Slayer family row
+13470	Revenant icefiend	37	MELEE	MELEE	4050	607	641	27	27	27	27	29	409	409	5	1	yes	Revenant icefiend	SKILLS11 slayer: Slayer family row
+13471	Revenant pyrefiend	40	MELEE	MELEE	4350	652	641	29	29	29	29	29	439	439	5	1	yes	Revenant pyrefiend	SKILLS11 slayer: Slayer family row
+13472	Revenant hobgoblin	44	MELEE	MELEE	4800	720	641	32	32	32	32	29	486	486	5	1	yes	Revenant hobgoblin	SKILLS11 slayer: Slayer family row
+13473	Revenant vampyre	47	MELEE	MELEE	5100	765	641	34	34	34	34	29	519	519	5	1	yes	Revenant vampyre	SKILLS11 slayer: Slayer family row
+13474	Revenant werewolf	53	MELEE	MELEE	5700	855	641	38	38	38	38	29	590	590	5	1	yes	Revenant werewolf	SKILLS11 slayer: Slayer family row
+13475	Revenant cyclops	60	MELEE	MELEE	6450	967	641	43	43	43	43	29	689	689	5	1	yes	Revenant cyclops	SKILLS11 slayer: Slayer family row
+13476	Revenant hellhound	70	MELEE	MELEE	7050	1057	641	50	50	50	50	29	850	850	5	1	yes	Revenant hellhound	SKILLS11 slayer: Slayer family row
+13477	Revenant demon	84	MELEE	MELEE	7500	1125	641	60	60	60	60	29	1132	1132	5	1	yes	Revenant demon	SKILLS11 slayer: Slayer family row
+13478	Revenant ork	98	MELEE	MELEE	8250	1237	641	70	70	70	70	29	1486	1486	5	1	yes	Revenant ork	SKILLS11 slayer: Slayer family row
+13479	Revenant dark beast	112	MELEE	MELEE	8850	1327	641	80	80	80	80	29	1924	1924	5	1	yes	Revenant dark beast	SKILLS11 slayer: Slayer family row
+13480	Revenant knight	119	MELEE	MELEE	9750	1462	641	85	85	85	85	29	2178	1694	5	1	yes	Revenant knight	SKILLS11 slayer: wiki armour 2178, cache 1694 kept
+28172	Nodon guard	120	MELEE	MELEE	30000	1598	641	87	1	1	94	29	2287	2701	4	1	yes	Nodon guard	SKILLS11 slayer: Slayer family row
+28173	Nodon hunter	120	RANGE	RANGE	30000	1598	643	87	87	1	94	4	2287	2701	4	2	yes	Nodon hunter	SKILLS11 slayer: Slayer family row
+28174	Nodon artificer	120	MAGE	MAGE	30000	1598	965	87	1	87	94	3	2287	2701	4	3	yes	Nodon artificer	SKILLS11 slayer: Slayer family row
+28175	Nodon engineer	150	MELEE	MELEE	50000	1506	641	95	95	95	95	29	2178	2895	5	1	yes	Nodon engineer	SKILLS11 slayer: wiki armour 2765, cache 2895 kept
+28176	Nodon enforcer	200	MELEE	MELEE	100000	1561	641	99	99	99	99	29	2458	3031	5	1	yes	Nodon enforcer	SKILLS11 slayer: Slayer family row
+28178	Siege engine	150	RANGE	RANGE	30000	1653	643	1	90	1	90	4	2458	2458	5	2	no	Siege engine	SKILLS11 slayer: Slayer family row
+30019	Risen ghost	101	MAGE	MAGE	30000	1117	965	1	1	75	70	3	1694	1486	6	3	yes	Risen ghost	SKILLS11 slayer: Slayer family row
+30023	Armoured phantom	150	MELEE	MELEE	52500	1745	641	95	95	95	87	29	2765	2287	5	1	yes	Armoured phantom#1	SKILLS11 slayer: Slayer family row
+31433	Profane Scabarite	125	MELEE	MELEE	45000	1500	641	85	1	1	94	29	2078	2701	4	1	yes	Profane Scabarite#Normal	SKILLS11 slayer: Slayer family row
+32798	Sanguine crawler	43	MAGE	MAGE	7050	500	965	1	1	35	27	3	528	454	4	3	no	Sanguine crawler	SKILLS11 slayer: Slayer family row
+9463	Ice strykewyrm	106	RANGE	RANGE	25000	729	643	76	76	76	76	4	2125	1566	4	2	no	Ice strykewyrm	SKILLS11 slayer: Slayer family row
+9465	Desert strykewyrm	103	RANGE	RANGE	10000	710	643	74	74	74	74	4	2023	1526	4	2	no	Desert strykewyrm	SKILLS11 slayer: Slayer family row
+9467	Jungle strykewyrm	93	RANGE	RANGE	8500	643	643	67	67	67	67	4	1486	1372	4	2	no	Jungle strykewyrm	SKILLS11 slayer: Slayer family row
+4677	Green dragon	63	MELEE	MAGE	4500	297	965	45	1	45	45	3	732	732	4	3	no	~Green dragon#1	SKILLS11 slayer: id not in the infobox; matched by name, level 63 and every cache figure of 941 (armour 732, accuracy 732, store 2970, speed 4, class 3); melee reach (the dragon closes to bite), cache damage class kept
+4678	Green dragon	63	MELEE	MAGE	4500	297	965	45	1	45	45	3	732	732	4	3	no	~Green dragon#1	SKILLS11 slayer: id not in the infobox; matched by name, level 63 and every cache figure of 941 (armour 732, accuracy 732, store 2970, speed 4, class 3); melee reach (the dragon closes to bite), cache damage class kept
+4679	Green dragon	63	MELEE	MAGE	4500	297	965	45	1	45	45	3	732	732	4	3	no	~Green dragon#1	SKILLS11 slayer: id not in the infobox; matched by name, level 63 and every cache figure of 941 (armour 732, accuracy 732, store 2970, speed 4, class 3); melee reach (the dragon closes to bite), cache damage class kept
+51	Frost dragon	112	MELEE	RANGE	8500	500	643	80	80	80	80	4	1783	1694	4	2	yes	~Frost dragon#1	SKILLS11 slayer: id 51 not in the infobox (lists 2862, 14405-14413); matched by name, level 112, armour 1694, speed 4 and max hit 500; generic row, no dragonfire; melee reach (the dragon closes to bite), cache damage class kept
+28781	Abyssal beast	119	MELEE	MELEE	39000	1415	641	85	1	1	85	29	2178	2178	6	1	yes	Abyssal beast	SKILLS11 slayer: Slayer family row
+28782	Abyssal savage	111	MAGE	MAGE	15000	816	965	1	1	85	75	3	1924	1694	4	3	no	Abyssal savage#Asylum	SKILLS11 slayer: Abyss/Wilderness savage (versions share every figure)
+28783	Abyssal lord	133	MAGE	MAGE	74000	1163	965	1	1	95	95	3	3465	2765	5	3	no	Abyssal lord	SKILLS11 slayer: generic row; wiki armour 3465, cache 2765 kept
+29360	Greater demon ash lord	149	MAGE	MAGE	110000	2570	965	70	70	115	100	3	4292	3100	6	3	yes	Greater demon ash lord	SKILLS11 slayer: generic row; wiki armour 4292, cache 3100 kept
+29363	Greater demon berserker	159	MELEE	MELEE	110000	2793	641	125	70	70	104	29	5256	3390	6	1	yes	Greater demon berserker	SKILLS11 slayer: generic row; wiki armour 5256, cache 3390 kept
+32221	Beastmaster's hound	68	MELEE	MELEE	7050	860	641	48	1	1	50	29	589	689	4	1	no	Beastmaster's hound	SKILLS11 slayer: placed by slayer-spawns-950.tsv (Mazcab)
+3069	Skeletal Wyvern	109	MELEE	MELEE	12500	1100	641	78	78	78	78	29	1829	1608	4	1	yes	~Skeletal Wyvern#1	SKILLS11 slayer: id not in the infobox; matched by name, level 109 and every cache figure of 3068
+3070	Skeletal Wyvern	109	MELEE	MELEE	12500	1100	641	78	78	78	78	29	1829	1608	4	1	yes	~Skeletal Wyvern#1	SKILLS11 slayer: id not in the infobox; matched by name, level 109 and every cache figure of 3068
+3071	Skeletal Wyvern	109	MELEE	MELEE	12500	1100	641	78	78	78	78	29	1829	1608	4	1	yes	Skeletal Wyvern#4	SKILLS11 slayer: Slayer family row
+16983	Automaton Generator	115	MAGE	MAGE	20000	510	965	1	1	85	80	3	2178	1924	6	3	no	Automaton Generator#Post-quest	SKILLS11 slayer: Slayer family row
+16984	Automaton Tracer	115	RANGE	RANGE	20000	510	643	1	85	1	80	4	2178	1924	6	2	no	Automaton Tracer#Post-quest	SKILLS11 slayer: Slayer family row
+16985	Automaton Guardian	115	MELEE	MELEE	20000	810	641	85	85	85	80	29	2178	1924	6	1	no	Automaton Guardian#Post-quest	SKILLS11 slayer: Slayer family row
+20630	Lava strykewyrm	115	MELEE	MELEE	30000	1788	641	85	85	85	80	29	2178	1924	4	1	no	Lava strykewyrm	SKILLS11 slayer: emerges from mound 2417 (Native950SlayerStrykewyrms); the burrow attack needs an encounter script (engine)
+# SKILLS11P2 slayer (29 Sep 2026): append-only rows for the Slayer families pass 1 left unkillable (placements:
+# slayer-spawns-950.tsv; mogres: Native950SlayerMogres). Numbers: RS3 wiki Bucket infobox_monster (29 Sep) via
+# tools/slayer11/draft_rows.py against tools/slayer11/SlayerRowDraftProbe (no disagreement with any cache store).
+114	Mogre	45	MELEE	MELEE	6300	625	641	25	1	1	39	29	281	609	5	1	yes	Mogre	SKILLS11P2 slayer: lured from the Mudskipper Point ominous fishing spots
+4404	Minotaur	12	MELEE	MELEE	1750	200	641	10	1	1	8	29	102	181	4	1	no	Minotaur#Level 12	SKILLS11P2 slayer: Stronghold of Security (Vault of War)
+4406	Minotaur	15	MELEE	MELEE	2000	240	641	12	1	1	10	29	123	202	4	1	no	Minotaur#Level 15	SKILLS11P2 slayer: Stronghold of Security (Vault of War)
+4389	Flesh Crawler	26	MELEE	RANGE	3600	320	643	1	16	1	22	4	168	341	4	2	no	Flesh Crawler	SKILLS11P2 slayer: Stronghold of Security (Catacomb of Famine); melee reach kept from the combat2 correction (wiki style ranged, damage class kept)
+4390	Flesh Crawler	26	MELEE	RANGE	3600	320	643	1	16	1	22	4	168	341	4	2	no	Flesh Crawler	SKILLS11P2 slayer: Stronghold of Security (Catacomb of Famine); melee reach kept from the combat2 correction (wiki style ranged, damage class kept)
+4391	Flesh Crawler	26	MELEE	RANGE	3600	320	643	1	16	1	22	4	168	341	4	2	no	Flesh Crawler	SKILLS11P2 slayer: Stronghold of Security (Catacomb of Famine); melee reach kept from the combat2 correction (wiki style ranged, damage class kept)
+4397	Catablepon	43	MAGE	MAGE	4500	700	965	24	1	35	28	3	436	424	4	3	no	Catablepon	SKILLS11P2 slayer: Stronghold of Security (Pit of Pestilence)
+4398	Catablepon	43	MAGE	MAGE	4500	700	965	24	1	35	28	3	436	424	4	3	no	Catablepon	SKILLS11P2 slayer: Stronghold of Security (Pit of Pestilence)
+4399	Catablepon	43	MAGE	MAGE	4500	700	965	24	1	35	28	3	436	424	4	3	no	Catablepon	SKILLS11P2 slayer: Stronghold of Security (Pit of Pestilence)
+8645	Shade	52	MELEE	MELEE	7250	600	641	30	1	1	44	29	354	710	4	1	no	Shade	SKILLS11P2 slayer: Stronghold of Security (Sepulchre of Death)
+14849	Gelatinous abomination	2	MAGE	MAGE	500	60	965	1	1	3	1	3	30	110	4	3	no	Gelatinous abomination	SKILLS11P2 slayer: Burthorpe Slayer Cave
+
+# Ice the Icy671, Wiki Ice giant revision37164944; all cache fields verified.
+3072	Ice giant	47	MELEE	MELEE	7450	750	641	30	1	1	37	29	354	571	5	1	yes	Ice giant#1	Wiki37164944; cache14/26/29/641/2865 and fire weakness verified
+4687	Ice giant	47	MELEE	MELEE	7450	750	641	30	1	1	37	29	354	571	5	1	yes	Ice giant#2	Wiki37164944; cache14/26/29/641/2865 and fire weakness verified
+# Slayer120: current RS3 Wiki and paired-cache verified additions, 2026-10-03.
+95	Wolf	11	MELEE	MELEE	1550	200	641	10	1	1	6	29	102	160	4	1	no	Wolf#Level 11 (1)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+99	Guard dog	33	MELEE	MELEE	1200	96	641	24	1	1	24	29	368	368	4	1	yes	Guard dog	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+131	Penguin	8	MELEE	MELEE	1550	120	641	6	1	1	6	29	60	160	4	1	no	Penguin (monster)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+132	Monkey	8	MELEE	MELEE	300	24	641	6	1	1	6	29	160	160	4	1	no	Monkey	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+745	Wormbrain	5	MELEE	MELEE	1300	80	641	4	1	1	4	29	40	140	4	1	no	Wormbrain	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+1095	Rock	88	MELEE	MELEE	27900	1890	641	63	1	1	63	29	1130	1230	6	1	no	Rock (monster)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+1198	Dire Wolf	43	MELEE	MELEE	4650	660	641	33	1	1	29	29	402	439	4	1	no	Dire Wolf	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+1220	Feral vampyre	61	MELEE	MELEE	2200	176	641	44	1	1	44	29	710	710	4	1	yes	Feral vampyre#Spider	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+1223	Feral vampyre	61	MELEE	MELEE	2200	176	641	44	1	1	44	29	710	710	4	1	no	Feral vampyre#Standard	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+1327	Bear cub	21	MELEE	MELEE	1300	300	641	15	1	1	15	29	157	257	4	1	no	Bear cub	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+1475	Bird	7	MELEE	MELEE	700	100	641	5	1	1	5	29	50	150	4	1	no	Bird#Black	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+1476	Bird	7	MELEE	MELEE	700	100	641	5	1	1	5	29	50	150	4	1	no	Bird#Green	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+1937	Ice troll	84	MELEE	MELEE	10500	1200	641	60	1	1	60	29	1032	1132	4	1	no	Ice troll#Ice Path (2)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+1939	Ice troll	84	MELEE	MELEE	10500	1200	641	60	1	1	60	29	1032	1132	4	1	no	Ice troll#Ice Path (4)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+1942	Ice troll	84	MELEE	MELEE	10500	1200	641	60	1	1	60	29	1032	1132	4	1	no	Ice troll#Ice Path (7)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+2130	Black Guard	47	MELEE	MELEE	1700	136	641	34	1	1	34	29	519	519	4	1	no	Black Guard#Keldagrim (1)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+2131	Black Guard	47	MELEE	MELEE	1700	136	641	34	1	1	34	29	519	519	4	1	no	Black Guard#Keldagrim (2)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+2132	Black Guard	47	MELEE	MELEE	1700	136	641	34	1	1	34	29	519	519	4	1	no	Black Guard#Keldagrim (3)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+2133	Black Guard	47	MELEE	MELEE	1700	136	641	34	1	1	34	29	519	519	4	1	no	Black Guard#Keldagrim (4)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+2359	Elf warrior	84	MELEE	MELEE	3000	240	641	60	1	1	60	29	1132	1132	4	1	no	Elf warrior#Melee	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+2360	Elf warrior	84	MELEE	MELEE	3000	240	641	60	1	1	60	29	1132	1132	4	1	no	Elf warrior#Melee	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+2803	Lizard	40	MELEE	MELEE	4650	580	641	29	1	1	29	29	339	439	4	1	yes	Lizard	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+4344	Monkey	5	MELEE	MELEE	200	16	641	4	1	1	4	29	140	140	4	1	no	Monkey (Mos Le'Harmless)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+4386	Skeleton	51	MELEE	MELEE	5950	740	641	37	1	1	37	29	471	571	4	1	no	Skeleton#Level 51	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+4898	Hobgoblin	18	MELEE	MELEE	2250	280	641	14	1	1	12	29	145	223	4	1	no	Hobgoblin#Level 18	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5332	Skeleton	15	MELEE	MELEE	550	44	641	11	1	1	11	29	213	213	4	1	yes	Skeleton#Level 15	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5335	Skeleton	16	MELEE	MELEE	600	48	641	12	1	1	12	29	223	223	4	1	no	Skeleton#Level 16	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5336	Skeleton	16	MELEE	MELEE	600	48	641	12	1	1	12	29	223	223	4	1	no	Skeleton#Level 16	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5337	Skeleton	32	MELEE	MELEE	1150	92	641	23	1	1	23	29	354	354	4	1	yes	Skeleton#Level 32	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5338	Skeleton	32	MELEE	MELEE	1150	92	641	23	1	1	23	29	354	354	4	1	yes	Skeleton#Level 32	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5339	Skeleton	32	MELEE	MELEE	1150	92	641	23	1	1	23	29	354	354	4	1	yes	Skeleton#Level 32	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5340	Skeleton	32	MELEE	MELEE	1150	92	641	23	1	1	23	29	354	354	4	1	yes	Skeleton#Level 32	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5341	Skeleton	58	MELEE	MELEE	2100	168	641	42	1	1	42	29	668	668	4	1	no	Skeleton#Level 58	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5367	Skeleton	51	MELEE	MELEE	5950	740	641	37	1	1	37	29	471	571	4	1	no	Skeleton#Level 51	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5368	Skeleton	51	MELEE	MELEE	5950	740	641	37	1	1	37	29	471	571	4	1	no	Skeleton#Level 51	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5384	Giant skeleton	84	MELEE	MELEE	3000	240	641	60	1	1	60	29	1132	1132	4	1	yes	Giant skeleton (Tarn's Lair)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5387	Skeleton	77	MELEE	MELEE	2750	220	641	55	1	1	55	29	983	983	4	1	yes	Skeleton (Tarn's Lair)#Level 77 (hatchet)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5388	Skeleton	70	MELEE	MELEE	2500	200	641	50	1	1	50	29	850	850	4	1	yes	Skeleton (Tarn's Lair)#Level 70	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5389	Skeleton	71	MELEE	MELEE	2550	204	641	51	1	1	51	29	875	875	4	1	yes	Skeleton (Tarn's Lair)#Level 71	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5391	Skeleton	77	MELEE	MELEE	2750	220	641	55	1	1	55	29	983	983	4	1	yes	Skeleton (Tarn's Lair)#Level 77 (warhammer)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5408	Zombie	85	MELEE	MELEE	3050	244	641	61	1	1	61	29	1164	1164	4	1	yes	Zombie (Lair of Tarn Razorlor)#85 (1)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+5409	Zombie	85	MELEE	MELEE	3050	244	641	61	1	1	61	29	1164	1164	4	1	yes	Zombie (Lair of Tarn Razorlor)#85 (2)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+6047	Wolf	11	MELEE	MELEE	1550	200	641	10	1	1	6	29	102	160	4	1	yes	Wolf#Level 11 (2)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+6108	Entranan firebird	1	MELEE	MELEE	500	20	641	1	1	1	1	29	10	110	4	1	no	Entranan firebird	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+8637	Goblin	2	MELEE	MELEE	550	40	641	2	1	1	2	29	20	120	4	1	no	Goblin#1	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+13095	Goblin	5	MELEE	MELEE	1300	80	641	4	1	1	4	29	40	140	4	1	no	Goblin#3	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+13097	Goblin	11	MELEE	MELEE	1750	160	641	8	1	1	8	29	81	181	4	1	no	Goblin#4	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+13100	Hobgoblin	15	MELEE	MELEE	2000	240	641	12	1	1	10	29	123	202	4	1	no	Hobgoblin#Level 15	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+13246	Hobgoblin	18	MELEE	MELEE	2250	280	641	14	1	1	12	29	145	223	4	1	no	Hobgoblin#Level 18	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+81	Cow	2	MELEE	MELEE	1000	20	641	2	1	1	1	29	20	110	4	1	no	Cow	Falador and Lumbridge pens; cache combat parameters match 14997
+14997	Cow	2	MELEE	MELEE	1000	20	641	2	1	1	1	29	20	110	4	1	no	Cow#Standard (1)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+15051	Chicken	1	MELEE	MELEE	250	15	641	1	1	1	1	29	10	110	3	1	no	Chicken#Brown	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+15052	Chicken	1	MELEE	MELEE	250	15	641	1	1	1	1	29	10	110	3	1	no	Chicken#Brown	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+15053	Chicken	1	MELEE	MELEE	250	15	641	1	1	1	1	29	10	110	3	1	no	Chicken#Brown	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+15054	Chicken	1	MELEE	MELEE	250	15	641	1	1	1	1	29	10	110	3	1	no	Chicken#Brown	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+20929	Undead chicken	7	MELEE	MELEE	700	75	641	5	1	1	5	29	50	150	3	1	no	Undead chicken (New Varrock)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+21768	Seagull	1	MELEE	MELEE	250	20	641	1	1	1	1	29	10	110	4	1	no	Seagull#Icyene graveyard	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+22487	Hellhound	108	MELEE	MELEE	8000	768	641	80	80	80	75	29	1924	1694	4	1	yes	Hellhound (Heart of Gielinor)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+22531	Ghoul	50	MELEE	MELEE	6500	620	641	31	1	1	40	29	370	628	4	1	yes	Ghoul#Blue	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+22544	Ravenous ghoul	105	MELEE	MELEE	14500	595	641	75	1	1	75	29	1694	1694	4	1	no	Ravenous ghoul	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+29342	Abyssal demon	98	MELEE	MELEE	8500	672	641	70	1	1	70	29	1486	1608	4	1	no	Abyssal demon	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+29357	Hellhound	105	MELEE	MELEE	9500	1080	641	75	1	1	75	29	1694	1335	4	1	yes	Hellhound#Level 105	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+30017	Fetid zombie	66	MELEE	MELEE	5000	480	641	50	1	1	45	29	850	732	4	1	yes	Fetid zombie#1	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+30869	Rooster	3	MELEE	MELEE	600	45	641	1	1	1	1	29	30	120	3	1	no	Rooster#Blooming Burrow and Marigold Farm	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+30870	Chick	1	MELEE	MELEE	50	15	641	1	1	1	1	29	10	110	3	1	no	Chick (monster)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+30873	Bull	5	MELEE	MELEE	1300	60	641	4	1	1	4	29	40	140	3	1	no	Bull (monster)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+30874	Calf	1	MELEE	MELEE	500	20	641	1	1	1	1	29	10	110	4	1	no	Calf#4	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+32653	Wolf	11	MELEE	MELEE	1550	200	641	10	1	1	6	29	102	160	4	1	no	Wolf (Havenhythe)	Slayer120 2026-10-03: exact wiki id and cache combat parameters
+7727	Monk	16	MELEE	MELEE	600	48	641	12	1	1	12	29	223	223	4	1	no	Monk (Edgeville Monastery)#Current	Edgeville monastery; cache params match the wiki, unarmed human sequences 422/425/836
+15953	Brokeface	7	MELEE	MELEE	1800	150	641	5	1	1	5	29	50	150	6	1	yes	Brokeface	Goblin Village raider boss; cache param 29 = 50, store 641 = 1500
+15954	Lumpnose	7	RANGE	RANGE	1800	150	643	1	5	1	5	4	50	150	6	2	yes	Lumpnose	Goblin Village raider boss; cache param 4 = 50, store 643 = 1500
+15955	Stinkears	7	MAGE	MAGE	1800	150	965	1	1	5	5	3	50	150	6	3	yes	Stinkears	Goblin Village raider boss; cache param 3 = 50, store 965 = 1500
+2709	Fire wizard	25	MAGE	MAGE	900	72	965	1	1	18	18	3	292	292	4	3	no	Fire wizard	Elemental wizard; cache param 3 = 292, store 965 = 720, wiki life 900
+2710	Water wizard	19	MAGE	MAGE	700	56	965	1	1	14	14	3	245	245	4	3	no	Water wizard	Elemental wizard; cache param 3 = 245, store 965 = 560, wiki life 700
+2711	Earth wizard	22	MAGE	MAGE	800	64	965	1	1	16	16	3	268	268	4	3	no	Earth wizard	Elemental wizard; cache param 3 = 268, store 965 = 640, wiki life 800
+2712	Air wizard	16	MAGE	MAGE	600	48	965	1	1	12	12	3	223	223	4	3	no	Air wizard	Elemental wizard; cache param 3 = 223, store 965 = 480, wiki life 600
+128	Snake	5	MELEE	MELEE	200	16	641	4	1	1	4	29	140	140	4	1	no	Snake	Karamja and Ardougne Zoo. Cache param 29 is 140 and store 641 is 160. Not venomous.
+1479	Snake	9	MELEE	RANGE	350	28	643	1	7	1	7	4	171	171	4	2	no	Snake (Ape Atoll)	Ranged-typed bite. Cache param 4 is 171 and store 643 is 280. Melee store 641 is 210.
+4343	Snake	7	MELEE	MELEE	250	15	641	5	1	1	5	29	150	150	3	1	no	Snake (Mos Le'Harmless)	Cache param 29 is 150 and store 641 is 150. Attack speed is 3 ticks. Infobox poisonous 30.

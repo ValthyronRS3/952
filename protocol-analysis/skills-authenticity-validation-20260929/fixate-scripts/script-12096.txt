@@ -1,0 +1,240 @@
+SCRIPT 12096 SWITCHES [{5: 1, 86: 22, 88: 28, 94: 32, 235: 43, 370: 47}]
+0 0511 push         (2, '')
+1 0717 sstore       0
+2 0511 push         (0, 0)
+3 0592 istore       2
+4 035e iload        0
+5 0511 push         (0, -1)
+6 0412 branch_ne    1
+7 0713 branch       12
+8 035e iload        0
+9 0511 push         (0, 6569)
+10 0540              0
+11 0592 istore       1
+12 035e iload        0
+13 0511 push         (0, 2211)
+14 0540              0
+15 0717 sstore       0
+16 035e iload        0
+17 0511 push         (0, 5442)
+18 0540              0
+19 0592 istore       2
+20 035e iload        1
+21 0511 push         (0, -1)
+22 0412 branch_ne    1
+23 0713 branch       53
+24 035e iload        1
+25 079a              0
+26 051a switch       0
+27 0713 branch       49
+28 035e iload        1
+29 0511 push         (0, 20528)
+30 0511 push         (0, 0)
+31 07a3              0
+32 0717 sstore       0
+33 035e iload        0
+34 0511 push         (0, 5443)
+35 0540              0
+36 0511 push         (0, 0)
+37 0647 branch_eq    1
+38 0713 branch       7
+39 025a sload        0
+40 0511 push         (2, '<br>')
+41 035e iload        0
+42 0511 push         (0, 2211)
+43 0540              0
+44 0267              3
+45 0717 sstore       0
+46 0511 push         (0, 1)
+47 0592 istore       2
+48 0713 branch       28
+49 035e iload        1
+50 0511 push         (0, 352304)
+51 0511 push         (0, 0)
+52 07a3              0
+53 0717 sstore       0
+54 0713 branch       22
+55 035e iload        1
+56 0895 gosub        14789
+57 0717 sstore       0
+58 0713 branch       18
+59 0511 push         (2, "Offering this to the Monolith at the Archaeology campus will unlock the '")
+60 035e iload        1
+61 0511 push         (0, 385040)
+62 0511 push         (0, 0)
+63 07a3              0
+64 0511 push         (2, "' relic power.<br><br>Power: ")
+65 035e iload        1
+66 0895 gosub        14610
+67 0267              4
+68 0717 sstore       0
+69 0713 branch       7
+70 035e iload        1
+71 0895 gosub        17817
+72 0717 sstore       0
+73 0713 branch       3
+74 035e iload        1
+75 0895 gosub        20815
+76 0717 sstore       0
+77 035e iload        2
+78 0511 push         (0, 0)
+79 0647 branch_eq    1
+80 0713 branch       2
+81 025a sload        0
+82 0495 return       0
+83 035e iload        0
+84 0511 push         (0, 2213)
+85 0540              0
+86 0592 istore       3
+87 035e iload        0
+88 0511 push         (0, 8875)
+89 0540              0
+90 0592 istore       4
+91 0511 push         (0, -1)
+92 0592 istore       5
+93 0511 push         (2, '<br>')
+94 0717 sstore       1
+95 035e iload        3
+96 0511 push         (0, -1)
+97 0412 branch_ne    1
+98 0713 branch       14
+99 035e iload        0
+100 0511 push         (0, 5443)
+101 0540              0
+102 0511 push         (0, 1)
+103 0647 branch_eq    1
+104 0713 branch       8
+105 025a sload        0
+106 0511 push         (2, 'Ingredients: ')
+107 035e iload        3
+108 035e iload        4
+109 025a sload        1
+110 0895 gosub        12104
+111 0267              3
+112 0717 sstore       0
+113 035e iload        3
+114 0511 push         (0, -1)
+115 0412 branch_ne    1
+116 0713 branch       118
+117 035e iload        0
+118 0511 push         (0, 8876)
+119 0540              0
+120 0511 push         (0, 1)
+121 0647 branch_eq    1
+122 0713 branch       112
+123 035e iload        3
+124 0511 push         (0, 3203)
+125 0354              0
+126 0592 istore       5
+127 025a sload        0
+128 0511 push         (2, 'Ingredients:')
+129 0267              2
+130 0717 sstore       0
+131 035e iload        5
+132 0511 push         (0, 3205)
+133 0540              0
+134 0511 push         (0, -1)
+135 0412 branch_ne    1
+136 0713 branch       7
+137 025a sload        0
+138 035e iload        5
+139 0511 push         (0, 3205)
+140 0540              0
+141 035e iload        4
+142 0895 gosub        17670
+143 0717 sstore       0
+144 035e iload        5
+145 0511 push         (0, 3210)
+146 0540              0
+147 0511 push         (0, -1)
+148 0412 branch_ne    1
+149 0713 branch       7
+150 025a sload        0
+151 035e iload        5
+152 0511 push         (0, 3210)
+153 0540              0
+154 035e iload        4
+155 0895 gosub        17670
+156 0717 sstore       0
+157 035e iload        5
+158 0511 push         (0, 3215)
+159 0540              0
+160 0511 push         (0, -1)
+161 0412 branch_ne    1
+162 0713 branch       7
+163 025a sload        0
+164 035e iload        5
+165 0511 push         (0, 3215)
+166 0540              0
+167 035e iload        4
+168 0895 gosub        17670
+169 0717 sstore       0
+170 035e iload        5
+171 0511 push         (0, 3220)
+172 0540              0
+173 0511 push         (0, -1)
+174 0412 branch_ne    1
+175 0713 branch       7
+176 025a sload        0
+177 035e iload        5
+178 0511 push         (0, 3220)
+179 0540              0
+180 035e iload        4
+181 0895 gosub        17670
+182 0717 sstore       0
+183 035e iload        5
+184 0511 push         (0, 3225)
+185 0540              0
+186 0511 push         (0, -1)
+187 0412 branch_ne    1
+188 0713 branch       7
+189 025a sload        0
+190 035e iload        5
+191 0511 push         (0, 3225)
+192 0540              0
+193 035e iload        4
+194 0895 gosub        17670
+195 0717 sstore       0
+196 035e iload        5
+197 0511 push         (0, 5559)
+198 0540              0
+199 0511 push         (0, -1)
+200 0412 branch_ne    1
+201 0713 branch       7
+202 025a sload        0
+203 035e iload        5
+204 0511 push         (0, 5559)
+205 0540              0
+206 035e iload        4
+207 0895 gosub        17670
+208 0717 sstore       0
+209 035e iload        5
+210 0511 push         (0, 5564)
+211 0540              0
+212 0511 push         (0, -1)
+213 0412 branch_ne    1
+214 0713 branch       7
+215 025a sload        0
+216 035e iload        5
+217 0511 push         (0, 5564)
+218 0540              0
+219 035e iload        4
+220 0895 gosub        17670
+221 0717 sstore       0
+222 035e iload        5
+223 0511 push         (0, 5569)
+224 0540              0
+225 0511 push         (0, -1)
+226 0412 branch_ne    1
+227 0713 branch       7
+228 025a sload        0
+229 035e iload        5
+230 0511 push         (0, 5569)
+231 0540              0
+232 035e iload        4
+233 0895 gosub        17670
+234 0717 sstore       0
+235 025a sload        0
+236 0495 return       0
+237 0511 push         (2, '')
+238 0495 return       0

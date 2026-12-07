@@ -1,0 +1,124 @@
+opcode947	opcode950	name	handler947	handler950
+0x0029		cam_movealong	0x140094c50	
+0x002e		cam2_setpositionspline_spline	0x140095ae0	
+0x0030		push_varbit	0x1400a6840	
+0x004c		append_char	0x14017ac70	
+0x00a2		pop_varbit	0x1400a6990	
+0x00be		quest_questreq_met	0x1400a4dc0	
+0x00df		player_group_member_get_same_world_var	0x1401fd320	
+0x00eb		activechatphrase_send	0x14009a5b0	
+0x00ed		lc_get_multivar	0x1400a35a0	
+0x0121		quest_questreq	0x1400a4ce0	
+0x013e		chatphrase_getdynamiccommandparam	0x14009b930	
+0x0172		cam2_setlookatacceleration	0x1400955a0	
+0x0188		quest_varpreq_met	0x1400a5560	
+0x0195		pop_var	0x1400a5fe0	
+0x01ca		push_var	0x1400a5dd0	
+0x01e9		db_find_with_count	0x14009f140	
+0x0207		enum_hasoutput	0x1400a1d80	
+0x0212		quest_statreq_stat	0x1400a50c0	
+0x0221		chatphrase_getdynamiccommand	0x14009b760	
+0x022e		cam2_setpositionacceleration	0x140095640	
+0x0234		activeclanchannel_getuserdisplayname	0x14009c400	
+0x02e5		rs_shop	0x140178d90	
+0x0382		enum_getreverseindex	0x1400a23c0	
+0x03b2		enum_string	0x1400a1b10	
+0x03ba		chatphrase_getautoresponse	0x14009b5a0	
+0x03c3		highlight_set_loc_show_as_important	0x1401bbad0	
+0x0415		array_sort	0x1401fae40	
+0x0429		cam2_getpositionentity_lookatdistance	0x1400961c0	
+0x0463		enum_getreversecount_string	0x1400a2290	
+0x04b8		cam2_updateeffect_ztilt	0x140097a50	
+0x04f1		cam2_setlookatentity_player	0x140096880	
+0x0511		push_constant_string	0x1400a6430	
+0x0522		db_listall	0x14009edb0	
+0x05f7		cam2_setpositionentity_npc	0x140096750	
+0x0607		highlight_set_npc_show_as_important	0x1401bba20	
+0x0616		enum_getreverseindex_string	0x1400a2630	
+0x0620		enum_getreversecount	0x1400a2090	
+0x0633		quest_varbitreq_desc	0x1400a5750	
+0x0639		define_array	0x1400a7100	
+0x0641		cam2_setpositionmaxspeed	0x140095750	
+0x065e		quest_varbitreq_met	0x1400a5890	
+0x0661		cam2_getpositionentity_angleoffsets	0x140096300	
+0x06dd		if_debug_getcomcount	0x1401f01b0	
+0x06ff		mec_param	0x1400a2af0	
+0x070c		cam2_setlookatentity_npc	0x1400969d0	
+0x0715		cam2_setlookatspline_spline	0x140095a60	
+0x074d		cam2_getpositionentity_lookatangle	0x140096080	
+0x0758		cam2_getpositionentity_lookatangleoffsets	0x140095b60	
+0x07a3		db_getfield	0x14009f3f0	
+0x07a6		quest_varpreq_desc	0x1400a5420	
+0x07af		cam2_setlookatmaxspeed	0x1400956e0	
+0x07cb		activechatphrase_sendprivate	0x14009a900	
+0x07f1		cam2_setpositionentity_player	0x140096580	
+0x07f6		get_npc_name	0x1401fcfb0	
+0x07ff		emoji_add	0x14009bb60	
+0x0827		activeclanchannel_getuserworld	0x14009c600	
+0x0865		enum_hasoutput_string	0x1400a1ef0	
+0x088f		quest_statreq_level	0x1400a51a0	
+0x0895		gosub_with_params	0x1400a6da0	
+0x08a3		nc_get_multivar	0x1400a32e0	
+0x08b1		if_setopkey	0x1401e68f0	
+	0x0008	define_array		0x1400a8c00
+	0x0012	highlight_set_npc_show_as_important		0x1401c14b0
+	0x0029	cam2_setpositionentity_npc		0x140098080
+	0x005d	player_group_member_get_same_world_var		0x1402047a0
+	0x008d	cam2_setpositionmaxspeed		0x140097080
+	0x00a0	enum_string		0x1400a34a0
+	0x00a2	quest_varbitreq_met		0x1400a7390
+	0x013f	cc_if_triggerop		0x1401ed8e0
+	0x017e	cam2_setpositionspline_spline		0x140097410
+	0x01a7	pop_varbit		0x1400a8490
+	0x01c1	enum_getreversecount_string		0x1400a3c20
+	0x01f6	cam2_getpositionentity_lookatangle		0x1400979b0
+	0x0212	array_sort		0x140202290
+	0x02ae	lc_get_multivar		0x1400a4f50
+	0x02cc	quest_questreq		0x1400a67e0
+	0x02e0	if_debug_getcomcount		0x1401f7650
+	0x0317	quest_statreq_stat		0x1400a6bc0
+	0x032c	activechatphrase_send		0x14009bee0
+	0x032f	enum_hasoutput_string		0x1400a3880
+	0x0332	db_listall		0x1400a0740
+	0x0334	push_constant_string		0x1400a7f30
+	0x033a	chatphrase_getdynamiccommand		0x14009d090
+	0x0368	quest_varbitreq_desc		0x1400a7250
+	0x0377	cam2_setlookatacceleration		0x140096ed0
+	0x039d	enum_getreversecount		0x1400a3a20
+	0x03c0	chatphrase_getdynamiccommandparam		0x14009d260
+	0x03c4	quest_questreq_met		0x1400a68c0
+	0x03e5	pop_var		0x1400a7ae0
+	0x03e8	db_find_with_count		0x1400a0ad0
+	0x03f1	cam2_getpositionentity_angleoffsets		0x140097c30
+	0x042a	activechatphrase_sendprivate		0x14009c230
+	0x0461	append_char		0x14017ff40
+	0x04a4	quest_varpreq_desc		0x1400a6f20
+	0x04c8	activeclanchannel_getuserworld		0x14009df30
+	0x04cd	cam2_setlookatentity_npc		0x140098300
+	0x04ef	cam2_getpositionentity_lookatangleoffsets		0x140097490
+	0x051d	enum_hasoutput		0x1400a3710
+	0x0534	cam2_setpositionacceleration		0x140096f70
+	0x0577	rs_shop		0x14017e060
+	0x05d6	quest_varpreq_met		0x1400a7060
+	0x05d7	push_var		0x1400a78d0
+	0x05e8	activeclanchannel_getuserdisplayname		0x14009dd30
+	0x061c	push_varbit		0x1400a8340
+	0x063f	cam2_getpositionentity_lookatdistance		0x140097af0
+	0x065a	nc_get_multivar		0x1400a4c90
+	0x0669	cam_movealong		0x140096570
+	0x066d	get_npc_name		0x140204410
+	0x067c	mec_param		0x1400a44a0
+	0x06bb	cam2_setlookatspline_spline		0x140097390
+	0x06c8	emoji_add		0x14009d490
+	0x06f9	enum_getreverseindex		0x1400a3d50
+	0x070e	highlight_set_loc_show_as_important		0x1401c1560
+	0x070f	enum_getreverseindex_string		0x1400a3fd0
+	0x075f	cam2_setpositionentity_player		0x140097eb0
+	0x077b	db_getfield		0x1400a0d80
+	0x07d3	chatphrase_getautoresponse		0x14009ced0
+	0x087a	gosub_with_params		0x1400a88a0
+	0x0892	cam2_setlookatentity_player		0x1400981b0
+	0x08c5	cam2_updateeffect_ztilt		0x140099380
+	0x08df	quest_statreq_level		0x1400a6ca0
+	0x08e0	cam2_setlookatmaxspeed		0x140097010
+	0x08e9	if_setopkey		0x1401eddc0

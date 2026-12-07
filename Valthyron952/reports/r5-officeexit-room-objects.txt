@@ -1,0 +1,15 @@
+REGION 257 (map square 1,1)
+OWNER at 86,82,0
+OBJECTS 559
+OBJ id=92113 name=War's Retreat type=10 rot=0 at 78,85,0 opts=[Enter|-|-|-|-] route=2 sizeXY=1x1 clip=2
+OBJ id=92118 name=Death's door type=10 rot=0 at 84,92,0 opts=[Enter|-|-|-|-] route=-1 sizeXY=4x1 clip=0
+OBJ id=83634 name=Bank chest type=10 rot=0 at 87,85,0 opts=[-|Use|Collect|Load Last Preset from|-] route=2 sizeXY=1x1 clip=2
+OBJ id=109558 name=Boss collection log type=10 rot=0 at 88,88,0 opts=[Pick-up|-|-|-|-] route=4 sizeXY=1x1 clip=0
+OBJ id=119121 name=Closure's Study type=10 rot=0 at 94,85,0 opts=[Enter|-|-|-|-] route=2 sizeXY=1x1 clip=2
+LANDMARK Death's door id=92118 at 84,92 type=10 rot=0 opts=[Enter|-|-|-|-] route=-1
+LANDMARK War's Retreat id=92113 at 78,85 type=10 rot=0 opts=[Enter|-|-|-|-] route=2
+LANDMARK Closure's Study id=119121 at 94,85 type=10 rot=0 opts=[Enter|-|-|-|-] route=2
+LANDMARK Death's note id=92112 at 86,85 type=10 rot=0 opts=[-|-|-|-|-] route=1
+LANDMARK Bank chest id=83634 at 87,85 type=10 rot=0 opts=[-|Use|Collect|Load Last Preset from|-] route=2
+LANDMARK Collection log id=109558 at 88,88 type=10 rot=0 opts=[Pick-up|-|-|-|-] route=4
+PROBE DONE

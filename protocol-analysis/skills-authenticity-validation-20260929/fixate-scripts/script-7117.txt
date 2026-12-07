@@ -1,0 +1,80 @@
+SCRIPT 7117 SWITCHES []
+0 0511 push         (0, -1)
+1 0592 istore       0
+2 0511 push         (0, 0)
+3 0895 gosub        15532
+4 0511 push         (0, 0)
+5 0647 branch_eq    1
+6 0713 branch       41
+7 01ca getvar       299008
+8 0511 push         (0, -1)
+9 0412 branch_ne    1
+10 0713 branch       37
+11 01ca getvar       2017536
+12 0511 push         (0, -1)
+13 0412 branch_ne    1
+14 0713 branch       33
+15 01ca getvar       299264
+16 0511 push         (0, -1)
+17 0412 branch_ne    1
+18 0713 branch       29
+19 0511 push         (0, 26)
+20 01ca getvar       299008
+21 01ca getvar       299264
+22 0207              0
+23 0511 push         (0, 1)
+24 0647 branch_eq    1
+25 0713 branch       22
+26 0511 push         (0, 0)
+27 0511 push         (0, 89849867)
+28 00e4              0
+29 0511 push         (0, 1)
+30 0511 push         (0, 89849864)
+31 00e4              0
+32 0511 push         (0, 26)
+33 0511 push         (0, 0)
+34 01ca getvar       299008
+35 01ca getvar       299264
+36 0511 push         (0, 0)
+37 0382              0
+38 0592 istore       0
+39 0511 push         (0, 89849883)
+40 0511 push         (0, 89849884)
+41 01ca getvar       2017536
+42 0511 push         (0, -1)
+43 0511 push         (2, 'Select a category')
+44 035e iload        0
+45 0511 push         (0, 0)
+46 0895 gosub        10428
+47 0495 return       0
+48 0511 push         (0, 1)
+49 0511 push         (0, 89849867)
+50 00e4              0
+51 0511 push         (0, 0)
+52 0511 push         (0, 89849864)
+53 00e4              0
+54 01ca getvar       34166272
+55 0511 push         (2, '')
+56 003f              0
+57 0511 push         (0, 0)
+58 0412 branch_ne    1
+59 0713 branch       12
+60 01ca getvar       34166272
+61 0511 push         (2, 'null')
+62 003f              0
+63 0511 push         (0, 0)
+64 0412 branch_ne    1
+65 0713 branch       6
+66 0511 push         (0, 89849865)
+67 0511 push         (0, -1)
+68 0511 push         (0, 38566)
+69 01ca getvar       34166272
+70 0895 gosub        13969
+71 0713 branch       5
+72 0511 push         (0, 89849865)
+73 0511 push         (0, -1)
+74 0511 push         (0, 38566)
+75 0511 push         (2, 'Create Item')
+76 0895 gosub        13969
+77 0495 return       0
+78 0495 return       0

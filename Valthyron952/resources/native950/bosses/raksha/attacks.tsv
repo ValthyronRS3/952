@@ -1,0 +1,71 @@
+attack	form	type	hardness	minLp	maxLp	prayer	accuracy	resolve	telegraphTicks	cooldownTicks	weights	splash	effects	page	section	revid	quote	approx
+Melee	27352	MELEE	-	0	2570	0.5	ROLL	LANDING	1	5	inMelee:1	-	-	Raksha, the Shadow Colossus	Infobox Monster	37182356	max_melee = 2,570; speed = 5	APX-raksha-1
+Ranged	27352	RANGED	-	0	2570	0.5	ROLL	LANDING	2	5	inMelee:1,outOfMelee:1	-	-	Raksha, the Shadow Colossus	Infobox Monster	37182356	max_ranged = 2,570; speed = 5	APX-raksha-1
+Magic	27352	MAGIC	-	0	2570	0.5	ROLL	LANDING	2	5	inMelee:1,outOfMelee:1	-	-	Raksha, the Shadow Colossus	Infobox Monster	37182356	max_magic = 2,570; speed = 5	APX-raksha-1
+Tail sweep	27352	TYPELESS	SOFT	5000	5000	0	ALWAYS	LANDING	2	5	-	-	stun:5;bind:5	Raksha, the Shadow Colossus/Strategies	Attacks: Tail sweep/trampling charge	37179725	around 5,000 (at 0% shadow absorbed) soft typeless damage, disabling protection prayers, stunning and binding the player for 3 seconds	APX-raksha-2
+Trampling charge	27352	TYPELESS	SOFT	5000	5000	0	ALWAYS	LANDING	2	5	-	-	stun:5;bind:5	Raksha, the Shadow Colossus/Strategies	Attacks: Tail sweep/trampling charge	37179725	around 5,000 (at 0% shadow absorbed) soft typeless damage, disabling protection prayers, stunning and binding the player for 3 seconds	APX-raksha-2
+Shadow bomb	27352	MAGIC	-	6000	6000	0.5	ALWAYS	LANDING	3	5	-	1:SAME	stun:10;bind:10	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow bomb & shadow bombardment	37179725	applying a 6 second stun and bind ... it will simply deal around 6,000 magic damage	APX-raksha-3
+Shadow anima cloud	27352	TYPELESS	HARD	800	2000	0	ALWAYS	LANDING	0	1	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow bomb & shadow bombardment	37179725	800 hard typeless damage, increasing by 400 every tick it persists, capping at 2,000 damage	-
+Energy wave	27352	MAGIC	-	3000	3000	0.5	ALWAYS	LANDING	0	2	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Energy waves	37179725	five waves of shadow energy that deal around 3,000 magic damage per hit	APX-raksha-4
+Shadow anima pool	27352	TYPELESS	SOFT	1500	1500	0	ALWAYS	LANDING	0	2	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow anima	37179725	Pools will deal around 1,500 damage if the player is standing on top of them	APX-raksha-5
+Colossal stomp rock	27352	TYPELESS	SOFT	3000	3000	0	ALWAYS	LANDING	3	2	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Colossal stomp	37179725	causing the ceiling to collapse from above (damage unpublished; 3,000 placeholder)	APX-raksha-6
+Mind flay	27352	TYPELESS	SOFT	600	600	0	ALWAYS	LANDING	0	1	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Mind flay	37179725	will start dealing approximately 600 typeless damage per tick	-
+Mind flay explosion	27352	TYPELESS	SOFT	3000	3000	0	ALWAYS	LANDING	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Mind flay	37179725	any shadow energy still remaining will deal approximately 3,000 typeless damage each	-
+Shadow detonation	27352	TYPELESS	HARD	1000000	1000000	0	ALWAYS	LANDING	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow detonation	37179725	unleash a blast of shadow anima that causes instant death if not dealt with properly (1,000,000 = instant death)	-
+Shadow manifestation	27355	MELEE	-	0	768	0.5	ROLL	LANDING	0	4	-	-	-	Shadow manifestation	Infobox Monster	37144441	max_melee = 768; speed = 4	-
+Shadow manifestation frenzy	27355	MELEE	-	0	768	0.5	ROLL	LANDING	0	1	-	-	-	Shadow manifestation	Description	37144441	a series of melee attacks that also apply an Armour Break debuff (max_melee = 768 per hit)	APX-raksha-7
+const:soloLifePoints	27352	-	-	800000	800000	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Phases	37179725	In a solo encounter Raksha has 800,000 health	-
+const:duoLifePoints	27352	-	-	1600000	1600000	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Phases	37179725	in duo encounters he possesses 1,600,000 health	-
+const:phase1Floor	27352	-	-	600000	600000	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Phase 1	37179725	Raksha (damage cap) 600,000 - Begins next phase	-
+const:phase2Floor	27352	-	-	400000	400000	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Phase 2	37179725	Raksha (damage cap) 400,000 - Begins next phase	-
+const:phase3Floor	27352	-	-	200000	200000	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Phase 3	37179725	Raksha (damage cap) 200,000 - Begins next phase	-
+const:phase4Health	27352	-	-	400000	400000	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Phase 4	37179725	heal himself back to phase 3's initial starting health, meaning that he begins with 400,000	-
+const:autosPerBlock	27352	-	-	4	4	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attack rotation	37179725	4 auto-attacks	-
+const:autosPhase4	27352	-	-	2	2	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Phase 4	37179725	Raksha will cycle between firing two auto attacks, then one of the special attacks	-
+const:poolsPerDrip	27352	-	-	3	3	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow anima	37179725	three pools of shadow anima (six in duo mode)	-
+const:poolsPerDripDuo	27352	-	-	6	6	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow anima	37179725	three pools of shadow anima (six in duo mode)	-
+const:transitionPools	27352	-	-	8	8	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow anima	37179725	Eight of these will form around the arena during phase transitions to phase 2 and 3	-
+const:poolsVisiblePerCluster	27352	-	-	5	5	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow anima	37179725	Pools take priority on clear spots, with five visible at most	-
+const:poolHealEarly	27352	-	-	5000	5000	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow anima	37179725	heals him for 5,000 health from each pool siphoned	-
+const:poolHealPhase3	27352	-	-	2500	2500	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow anima	37179725	this rush only heals him for half as much health	-
+const:animaPerPool	27352	-	-	5	5	-	-	-	0	0	-	-	-	Shadow infused power	Status effect info	37027744	gaining life points and 5% shadow anima per pool	-
+const:powerAtFull	27352	-	-	100	100	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus	Update history	37182356	resulting in 100% increased damage at 100% energy	-
+const:hideAtFull	27352	-	-	25	25	-	-	-	0	0	-	-	-	Shadow infused hide	Status effect info	36202162	At the maximum of 100% shadow anima, shadow infused hide will be at 25%	-
+const:bombardBase	27352	-	-	3	3	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow bomb & shadow bombardment	37179725	starting with 3 and adding one bomb for every 25% shadow anima siphoned	-
+const:bombardMax	27352	-	-	7	7	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow bomb & shadow bombardment	37179725	capping at a maximum of 7 bombs	-
+const:animaPerExtra	27352	-	-	25	25	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow bomb & shadow bombardment	37179725	adding one bomb for every 25% shadow anima siphoned	-
+const:bombardInterval	27352	-	-	2	2	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow bomb & shadow bombardment	37179725	bombard the player with several shadow bombs in a row (interval unpublished)	APX-raksha-8
+const:cloudRadius	27352	-	-	2	2	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow bomb & shadow bombardment	37179725	a 3 tile radius (5x5 AoE) of dangerous shadow anima	-
+const:cloudStep	27352	-	-	400	400	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow bomb & shadow bombardment	37179725	increasing by 400 every tick it persists	-
+const:cloudTicks	27352	-	-	50	50	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow bomb & shadow bombardment	37179725	These clouds of shadow anima dissipate about 30 seconds upon being spread	-
+const:stunBind	27352	-	-	5	5	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Tail sweep/trampling charge	37179725	disabling protection prayers, stunning and binding the player for 3 seconds	-
+const:bombStun	27352	-	-	10	10	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow bomb & shadow bombardment	37179725	applying a 6 second stun and bind	-
+const:sweepReach	27352	-	-	3	3	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Tail sweep/trampling charge	37179725	The tail sweep has a range of 2 squares from Raksha's max melee range	-
+const:waveCount	27352	-	-	5	5	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Energy waves	37179725	discharge five waves of shadow energy	-
+const:waveInterval	27352	-	-	2	2	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Energy waves	37179725	five waves of shadow energy (interval unpublished)	APX-raksha-10
+const:waveDelay	27352	-	-	6	6	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Energy waves	37179725	Raksha siphons health from the pools and then sends out energy waves (siphon length unpublished; cache siphon sequence 33713 lasts 180 client cycles = 6 ticks)	APX-raksha-20
+const:waveDamageTakenPercent	27352	-	-	10	10	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Energy waves	37179725	damage dealt to Raksha is reduced by 90%, apart from reflected damage	-
+const:rocksPerPlayer	27352	-	-	4	4	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Colossal stomp	37179725	there are four of these rocks per player during the transition	-
+const:rockRadius	27352	-	-	2	2	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus	Update history	37182356	Rockfall AoE decreased from 7x7 to 5x5	-
+const:rockInterval	27352	-	-	2	2	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Colossal stomp	37179725	Rocks will continually fall around the player's position (interval unpublished)	APX-raksha-11
+const:rockScatter	27352	-	-	3	3	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Colossal stomp	37179725	Rocks will continually fall around the player's position (scatter radius unpublished)	APX-raksha-11
+const:orbBase	27352	-	-	2	2	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Mind flay	37179725	between 2-5 orbs of shadow energy (2 by default, +1 for every 25% anima absorbed	-
+const:orbMax	27352	-	-	5	5	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Mind flay	37179725	between 2-5 orbs of shadow energy	-
+const:mindFlayTicks	27352	-	-	13	13	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Mind flay	37179725	Raksha will stop using auto-attacks for 8 seconds during this time	-
+const:manifestDrain	27352	-	-	3	3	-	-	-	0	0	-	-	-	Shadow manifestation	Description	37144441	each of their attacks draining combat stats by 3 levels each	-
+const:manifestFrenzyAfter	27352	-	-	4	4	-	-	-	0	0	-	-	-	Shadow manifestation	Description	37144441	If they are able to attack multiple times, they will use a wild frenzy attack (count unpublished)	APX-raksha-12
+const:manifestFrenzyHits	27352	-	-	5	5	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Phase 3	37179725	They will also perform a frenzy attack that hits five times	-
+const:manifestOverloadTicks	27352	-	-	25	25	-	-	-	0	0	-	-	-	Shadow manifestation	Description	37144441	shortening the duration of any applicable overload variant instead (amount unpublished)	APX-raksha-13
+const:armourBreakTicks	27352	-	-	50	50	-	-	-	0	0	-	-	-	Shadow manifestation	Description	37144441	reduces the player's total armour rating by 1% per hit (duration unpublished)	APX-raksha-14
+const:shieldBase	27352	-	-	10000	10000	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow detonation	37179725	with a minimum of 10,000 damage in solo if not empowered at all	-
+const:shieldPerPercent	27352	-	-	500	500	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow detonation	37179725	Each percentage point from filling up on anima increases the dome's durability by 400 or 500 health	APX-raksha-15
+const:detonationTicks	27352	-	-	30	30	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow detonation	37179725	if it fills he will unleash a blast of shadow anima (charge time unpublished)	APX-raksha-16
+const:fragmentsSolo	27352	-	-	15	15	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow detonation	37179725	for a total of fifteen (solo) or thirty (duo)	-
+const:fragmentsDuo	27352	-	-	30	30	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow detonation	37179725	for a total of fifteen (solo) or thirty (duo)	-
+const:fragmentRadius	27352	-	-	3	3	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Shadow detonation	37179725	The scattered anima will be automatically collected when the player is within 3 tiles of one	-
+const:innerPowerTicks	27352	-	-	50	50	-	-	-	0	0	-	-	-	Inner Power (status)	Status effect info	36201921	30 seconds after activating the extra action button	-
+const:innerPowerPercent	27352	-	-	10	10	-	-	-	0	0	-	-	-	Inner Power (status)	Status effect info	36201921	Damage is increased by 10% per stack	-
+const:innerPowerMax	27352	-	-	15	15	-	-	-	0	0	-	-	-	Extra action button	Boss-specific	37059244	max 15 stacks for +150% bonus damage	-
+const:wakeRange	27352	-	-	10	10	-	-	-	0	0	-	-	-	Raksha, the Shadow Colossus/Strategies	Attacks: Entrance	37179725	When the player moves towards Raksha's platform, he will break free (distance unpublished)	APX-raksha-17
+const:phase4Delay	27352	-	-	50	50	-	-	-	0	0	-	-	-	Transcript:Raksha, the Shadow Colossus	Phase 4	35819855	It's too dangerous. I'll open the gates. Lure him through! (wait before the charge unpublished; 50 ticks walks the oubliette to the antechamber)	APX-raksha-18
+const:confinementDelay	27352	-	-	10	10	-	-	-	0	0	-	-	-	Transcript:Raksha, the Shadow Colossus	Upon defeating Raksha	35819855	Well done. I will return Raksha to his confinement. (delay unpublished)	APX-raksha-19

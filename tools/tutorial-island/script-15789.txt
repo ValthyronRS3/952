@@ -1,0 +1,11 @@
+SCRIPT 15789 SWITCHES []
+0 0030 getvarbit    12555264
+1 0511 push         (0, 15)
+2 0647 branch_eq    1
+3 0713 branch       5
+4 0511 push         (0, 15790)
+5 01ca getvar       34059008
+6 0511 push         (2, 'i')
+7 0511 push         (0, 55377927)
+8 056b              0
+9 0495 return       0

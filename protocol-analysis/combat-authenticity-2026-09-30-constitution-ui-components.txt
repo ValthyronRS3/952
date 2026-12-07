@@ -1,0 +1,77 @@
+1430 0 {"parent": -1, "onLoad": [8109, 1003], "_consumed": 88}
+1430 1 {"_consumed": 78}
+1430 2 {"parent": 1, "optionMask": 2, "ops": ["Select"], "opCursor1": [0, 46], "_consumed": 88}
+1430 3 {"parent": 1, "optionMask": 2, "ops": ["Select"], "opCursor1": [0, 46], "_consumed": 88}
+1430 4 {"parent": 1, "optionMask": 20482, "ops": ["Target"], "opCursor1": [0, 42], "_consumed": 100}
+1430 5 {"parent": 1, "optionMask": 6, "ops": ["Next-Target", "Prev-Target"], "_consumed": 102}
+1430 6 {"_consumed": 78}
+1430 7 {"parent": 6, "_consumed": 78}
+1430 8 {"type": 5, "parent": 7, "_consumed": 94}
+1430 9 {"parent": 7, "onVarpTransmit": [8118, -2147483645], "onStatTransmit": [8118, -2147483645], "_consumed": 130}
+1430 10 {"parent": 7, "onLoad": [11338, 93716493, 93716492], "onVarpTransmit": [11338, 93716493, 93716492], "_consumed": 136}
+1430 11 {"parent": 7, "onLoad": [10584, -2147483645, 2, -1], "_consumed": 98}
+1430 12 {"parent": 7, "onMouseLeave": [8805], "onVarpTransmit": [10590, 93716491], "onMouseRepeat": [8799, "Regenerate", -2147483645, -2147483643], "_consumed": 128}
+1430 13 {"type": 5, "parent": 12, "optionMask": 6, "ops": ["Regenerate", "Cure Poison"], "onMouseOver": [73, -2147483645, 18852, 20241, 93716488, 18615, 20238], "onMouseLeave": [73, -2147483645, 18851, 20240, 93716488, 18615, 20238], "onVarpTransmit": [73, -2147483645, 18851, 20240, 93716488, 18615, 20238], "_consumed": 226}
+1430 14 {"parent": 6, "_consumed": 78}
+1430 15 {"type": 5, "parent": 14, "_consumed": 94}
+1430 16 {"parent": 14, "onVarpTransmit": [8119, -2147483645], "onStatTransmit": [8119, -2147483645], "_consumed": 106}
+1430 17 {"parent": 14, "onMouseLeave": [8805], "onVarpTransmit": [8050, 93716498], "_consumed": 109}
+1430 18 {"parent": 17, "optionMask": 6, "ops": ["Turn Quick Prayers On", "Select Quick Prayers"], "onLoad": [8050, -2147483645], "onVarpTransmit": [2299, 93716495, -2147483645, 18620, 18619], "onOp": [2300, -2147483644, 93716495, -2147483645, 18620, 18619], "onVarcTransmit": [2299, 93716495, -2147483645, 18620, 18619], "_consumed": 227}
+1430 19 {"type": 5, "parent": 18, "onMouseOver": [44, -2147483645, 18858], "onMouseLeave": [44, -2147483645, 18857], "_consumed": 124}
+1430 20 {"parent": 6, "_consumed": 78}
+1430 21 {"type": 5, "parent": 20, "_consumed": 94}
+1430 22 {"parent": 20, "optionMask": 2, "ops": ["Toggle Display"], "onLoad": [4406, -2147483645, 1, 46], "onVarpTransmit": [8120, -2147483645], "onStatTransmit": [8120, -2147483645], "_consumed": 149}
+1430 23 {"parent": 20, "onMouseLeave": [8805], "onVarpTransmit": [751], "onMouseRepeat": [8799, "Familiar Options", -2147483645, -2147483643], "_consumed": 133}
+1430 24 {"parent": 23, "optionMask": 2, "ops": ["Restore Points"], "_consumed": 93}
+1430 25 {"parent": 23, "optionMask": 64, "ops": ["", "", "", "", "", "Restore Points"], "_consumed": 98}
+1430 26 {"type": 5, "parent": 23, "onMouseOver": [44, -2147483645, 18856], "onMouseLeave": [44, -2147483645, 18855], "_consumed": 124}
+1430 27 {"parent": 23, "optionMask": 1024, "ops": ["", "", "", "", "", "", "", "", "", "Settings"], "onVarpTransmit": [751], "_consumed": 105}
+1430 28 {"parent": 23, "_consumed": 78}
+1430 29 {"parent": 28, "_consumed": 78}
+1430 30 {"parent": 29, "optionMask": 64, "ops": ["", "", "", "", "", "Take BoB"], "_consumed": 92}
+1430 31 {"parent": 29, "optionMask": 64, "ops": ["", "", "", "", "", "Give BoB"], "_consumed": 92}
+1430 32 {"parent": 29, "optionMask": 64, "ops": ["", "", "", "", "", "Renew Familiar"], "_consumed": 98}
+1430 33 {"parent": 29, "optionMask": 20480, "onTargetLeave": [18, 93716506], "onTargetEnter": [17, 93716506], "_consumed": 117}
+1430 34 {"parent": 29, "optionMask": 64, "ops": ["", "", "", "", "", "Interact"], "_consumed": 92}
+1430 35 {"parent": 29, "_consumed": 78}
+1430 36 {"parent": 35, "_consumed": 78}
+1430 37 {"type": 5, "parent": 36, "optionMask": 2, "opBase": "Spell", "ops": ["Cast"], "_consumed": 104}
+1430 38 {"parent": 29, "onLoad": [211, -1], "onVarpTransmit": [211, -1], "onVarcstrTransmit": [211, -1], "_consumed": 116}
+1430 39 {"parent": 29, "optionMask": 2, "ops": ["Cast"], "_consumed": 83}
+1430 40 {"parent": 29, "optionMask": 2, "ops": ["Take BoB"], "_consumed": 87}
+1430 41 {"parent": 29, "optionMask": 2, "ops": ["Give BoB"], "_consumed": 87}
+1430 42 {"parent": 29, "optionMask": 2, "ops": ["Renew Familiar"], "_consumed": 93}
+1430 43 {"parent": 29, "optionMask": 20480, "onTargetLeave": [18, 93716506], "onTargetEnter": [17, 93716506], "_consumed": 110}
+1430 44 {"parent": 29, "optionMask": 2, "ops": ["Interact"], "_consumed": 87}
+1430 45 {"parent": 29, "optionMask": 64, "ops": ["", "", "", "", "", "Follower Details"], "onOp": [1229], "_consumed": 105}
+1430 46 {"parent": 29, "optionMask": 2, "ops": ["Follower Details"], "onOp": [1229], "_consumed": 100}
+1430 47 {"parent": 28, "_consumed": 78}
+1430 48 {"parent": 47, "optionMask": 64, "ops": ["", "", "", "", "", "Call Follower"], "_consumed": 97}
+1430 49 {"parent": 47, "optionMask": 64, "ops": ["", "", "", "", "", "Dismiss"], "_consumed": 91}
+1430 50 {"parent": 47, "optionMask": 2, "ops": ["Call Follower"], "_consumed": 92}
+1430 51 {"parent": 47, "optionMask": 2, "ops": ["Dismiss"], "_consumed": 86}
+1430 52 {"parent": 23, "optionMask": 512, "ops": ["", "", "", "", "", "", "", "", "Open Pet Interface"], "_consumed": 105}
+1430 53 {"parent": 23, "optionMask": 128, "ops": ["", "", "", "", "", "", "Summon Pet"], "_consumed": 95}
+1430 54 {"parent": 23, "optionMask": 512, "ops": ["", "", "", "", "", "", "", "", "Call Pet"], "_consumed": 95}
+1430 55 {"parent": 6, "_consumed": 78}
+1430 56 {"type": 5, "parent": 55, "onVarpTransmit": [8130, -2147483645], "_consumed": 108}
+1430 57 {"parent": 55, "optionMask": 2, "ops": ["Toggle Special Attack"], "onLoad": [4406, -2147483645, 1, 46], "onVarpTransmit": [8121, -2147483645], "_consumed": 134}
+1430 58 {"parent": 55, "onMouseLeave": [8805], "onMouseRepeat": [8799, "Toggle Auto-Retaliate", -2147483645, -2147483643], "_consumed": 121}
+1430 59 {"type": 5, "parent": 58, "optionMask": 2, "ops": ["Toggle"], "onMouseOver": [44, -2147483645, 18854], "onMouseLeave": [44, -2147483645, 18853], "onOp": [8129, 93716536], "_consumed": 141}
+1430 60 {"parent": 6, "_consumed": 78}
+1430 61 {"onLoad": [6986, 1430], "onVarpTransmit": [11810, 1430], "onInvTransmit": [11634, 1430], "_consumed": 116}
+1430 62 {"parent": 61, "_consumed": 78}
+1430 63 {"parent": 62, "onLoad": [7793, -2147483645, 21363], "_consumed": 93}
+1430 64 {"type": 5, "parent": 62, "_consumed": 94}
+1882 0 {"parent": 8, "_consumed": 64}
+1882 1 {"parent": 8, "_consumed": 64}
+1882 2 {"parent": 8, "_consumed": 64}
+1882 3 {"parent": 6, "_consumed": 64}
+1882 4 {"parent": 6, "_consumed": 64}
+1882 5 {"parent": 6, "_consumed": 64}
+1882 6 {"parent": -1, "onLoad": [8422, 123338759, 123338760, 123338763, 13], "_consumed": 89}
+1882 7 {"parent": 4, "_consumed": 64}
+1882 8 {"parent": 4, "_consumed": 64}
+1882 9 {"parent": 8, "_consumed": 64}
+1882 10 {"parent": 8, "_consumed": 64}
+1882 11 {"parent": 4, "_consumed": 64}

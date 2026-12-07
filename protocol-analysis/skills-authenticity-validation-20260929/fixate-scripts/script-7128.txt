@@ -1,0 +1,78 @@
+SCRIPT 7128 SWITCHES [{61: 1, 62: 12, 64: 16, 63: 20, 65: 24, 66: 29, 67: 34}]
+0 0511 push         (0, -1)
+1 0592 istore       3
+2 0511 push         (2, 'null')
+3 0717 sstore       0
+4 035e iload        1
+5 0511 push         (0, 0)
+6 0647 branch_eq    1
+7 0713 branch       3
+8 0511 push         (2, '')
+9 0495 return       0
+10 0713 branch       22
+11 035e iload        1
+12 0511 push         (0, 61)
+13 03f2              1
+14 0713 branch       18
+15 0511 push         (0, 0)
+16 0511 push         (0, 17)
+17 0511 push         (0, 681)
+18 035e iload        1
+19 067c              0
+20 0592 istore       3
+21 035e iload        3
+22 0511 push         (0, -1)
+23 0412 branch_ne    1
+24 0713 branch       8
+25 0511 push         (0, 0)
+26 0511 push         (0, 36)
+27 0511 push         (0, 108)
+28 035e iload        1
+29 067c              0
+30 0511 push         (2, ' Level')
+31 0267              2
+32 0495 return       0
+33 035e iload        1
+34 051a switch       0
+35 0713 branch       37
+36 0511 push         (2, "Complete Quest: '")
+37 0511 push         (0, 0)
+38 0511 push         (0, 3)
+39 0511 push         (0, 2252)
+40 035e iload        2
+41 067c              0
+42 0895 gosub        2103
+43 0511 push         (2, "'")
+44 0267              3
+45 0495 return       0
+46 0713 branch       26
+47 035e iload        2
+48 0895 gosub        7164
+49 0495 return       0
+50 0713 branch       22
+51 035e iload        2
+52 0895 gosub        14718
+53 0495 return       0
+54 0713 branch       18
+55 035e iload        2
+56 0895 gosub        12162
+57 0495 return       0
+58 0713 branch       14
+59 035e iload        2
+60 0895 gosub        14625
+61 0895 gosub        14632
+62 0495 return       0
+63 0713 branch       9
+64 035e iload        2
+65 0895 gosub        14685
+66 0895 gosub        14687
+67 0495 return       0
+68 0713 branch       4
+69 035e iload        0
+70 0895 gosub        11652
+71 0895 gosub        12263
+72 0495 return       0
+73 0511 push         (2, '')
+74 0495 return       0
+75 0511 push         (2, '')
+76 0495 return       0

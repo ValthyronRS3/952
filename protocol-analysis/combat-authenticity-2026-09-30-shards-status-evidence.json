@@ -1,0 +1,116 @@
+{
+  "6570": {
+    "hash": "96b6a06122c617e8ff3244090b59383eed717b9054c96ad934106fc8d16944bd",
+    "matches": [
+      {
+        "struct": 31982,
+        "role": "switchcase",
+        "body": [
+          "035e iload        3",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       2",
+          "0389              0",
+          "0195 setvar       35544576",
+          "035e iload        4",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       8",
+          "035e iload        2",
+          "035e iload        1",
+          "0730              0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "0389              0",
+          "001d add          0",
+          "0195 setvar       35544832",
+          "0713 branch       1839"
+        ]
+      },
+      {
+        "struct": 31983,
+        "role": "switchcase",
+        "body": [
+          "035e iload        3",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       2",
+          "0389              0",
+          "0195 setvar       35545088",
+          "035e iload        4",
+          "0511 push         (0, 1)",
+          "0647 branch_eq    1",
+          "0713 branch       8",
+          "035e iload        2",
+          "035e iload        1",
+          "0730              0",
+          "0511 push         (0, 30)",
+          "051e multiply     0",
+          "0389              0",
+          "001d add          0",
+          "0195 setvar       35545344",
+          "0713 branch       1820"
+        ]
+      }
+    ]
+  },
+  "11077": {
+    "hash": "ac191d3c08dd9d3599f02d3153025b53207fa47852908fc6221d435af7657e7b",
+    "matches": [
+      {
+        "struct": 14675,
+        "role": "switchcase",
+        "body": [
+          "0030 getvarbit    7349248",
+          "0495 return       0",
+          "0713 branch       665"
+        ]
+      },
+      {
+        "struct": 31982,
+        "role": "switchcase",
+        "body": [
+          "0030 getvarbit    7331840",
+          "0495 return       0",
+          "0713 branch       668"
+        ]
+      }
+    ]
+  },
+  "7962": {
+    "hash": "c538faae37297af41b122e6eb7e7adead0be4d17a8ff159fadf9ee86ef3a27e5",
+    "matches": [
+      {
+        "struct": 31982,
+        "role": "push",
+        "body": [
+          "0713 branch       976",
+          "0511 push         (0, 0)",
+          "0592 istore       7",
+          "0030 getvarbit    7331584",
+          "0592 istore       4",
+          "0511 push         (0, 31982)",
+          "0592 istore       5",
+          "0713 branch       969",
+          "0511 push         (0, 0)",
+          "0592 istore       7",
+          "0030 getvarbit    7628032"
+        ]
+      },
+      {
+        "struct": 31982,
+        "role": "switchcase",
+        "body": [
+          "0030 getvarbit    7331840",
+          "0592 istore       8",
+          "0713 branch       53"
+        ]
+      }
+    ]
+  },
+  "variables": {
+    "28639": "0100169f02010100",
+    "28640": "0100169f02020600",
+    "28708": "0100169202020600"
+  }
+}

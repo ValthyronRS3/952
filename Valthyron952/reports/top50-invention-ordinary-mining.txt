@@ -1,0 +1,45 @@
+[19 Sep 2026, 7:30:31 AM] [INFO] Modern read-only cache initiated from <project>\cache
+[19 Sep 2026, 7:30:31 AM] [INFO] ServiceProvider active and waiting for requests.
+[19 Sep 2026, 7:30:31 AM] [INFO] ServiceProvider => native 947 tick wheel installed; legacy WorldThread and pools are not started.
+[Valthyron952] Toolbelt default tools are unverified without the legacy enum chain (13730 -> 6979/6980 -> 2433); starting every belt on this cache empty
+[Valthyron952] UI bindings: loaded 11 slots, 15 interfaces, 119 vars, 139 scripts, 7 ops against the 950 cache
+[Valthyron952] Installed the allow-list id resolver from the 950 binding table
+[Valthyron952] M3 skills slot opens interface 1466 (binding 'skills')
+[Valthyron952] UI bindings: varp 10348 has no 950 binding (not declared in the binding table); rejected
+[Valthyron952] Dropped sendConfig(10348, 1): writer rejected varp 10348: id is not bound in the 947 table
+[Valthyron952] Dropped sendConfig(10348, 3): writer rejected varp 10348: id is not bound in the 947 table
+[Valthyron952] Dropped sendConfig(10348, 7): writer rejected varp 10348: id is not bound in the 947 table
+[Valthyron952] Dropped sendConfig(10348, 15): writer rejected varp 10348: id is not bound in the 947 table
+[Valthyron952] Object action id=113146 option=1 tile=3229,3148
+[Valthyron952] Object action id=113146 option=1 tile=3229,3148
+PASS: rock 113146, running=false, 10 approach ticks -> final movement without action/gauges -> stationary mining -> adjacent restart
+[Valthyron952] Object action id=113148 option=1 tile=3230,3147
+[Valthyron952] Object action id=113148 option=1 tile=3230,3147
+PASS: rock 113148, running=false, 10 approach ticks -> final movement without action/gauges -> stationary mining -> adjacent restart
+[Valthyron952] Object action id=113146 option=1 tile=3229,3148
+PASS: cancellation after final arrival frame, running=false
+[Valthyron952] Object action id=113146 option=1 tile=3229,3148
+[Valthyron952] Object action id=113146 option=1 tile=3229,3148
+PASS: rock 113146, running=true, 5 approach ticks -> final movement without action/gauges -> stationary mining -> adjacent restart
+[Valthyron952] Object action id=113148 option=1 tile=3230,3147
+[Valthyron952] Object action id=113148 option=1 tile=3230,3147
+PASS: rock 113148, running=true, 5 approach ticks -> final movement without action/gauges -> stationary mining -> adjacent restart
+[Valthyron952] Object action id=113146 option=1 tile=3229,3148
+PASS: cancellation after final arrival frame, running=true
+PASS: all 59 current pickaxes, held-tool sequence identities, paired gauge/sprite bindings
+Using actual950 rock 113027 shape=10 at 3288,3369
+[Valthyron952] Object action id=113027 option=1 tile=3288,3369
+[Valthyron952] Interface action 1473:5 option=2 slot=0 item=1265
+[Valthyron952] Equipment equipped id=1265 through the cache-driven equipment transaction
+[Valthyron952] Object action id=113027 option=1 tile=3288,3369
+[Valthyron952] Object action id=113027 option=1 tile=3288,3369
+PASS: encrypted Mine -> collision approach -> tool refusal -> Wield -> original action -> two gauges -> cancellation -> copper and XP; core rock remains
+PASS: full-bag and distant-start animation gates
+[Valthyron952] Write of sendGameMessage failed after being counted as sent: java.nio.channels.ClosedChannelException
+Using actual950 rock 113039 shape=10 at 3180,3370
+[Valthyron952] Object action id=113039 option=1 tile=3180,3370
+Using actual950 rock 113033 shape=10 at 3140,3316
+[Valthyron952] Object action id=113033 option=1 tile=3140,3316
+PASS: full-bag and level gates, distant-start animation refusal, repeated clay yield without depletion -> save capture
+PASS: 153 original engine skill ticks, 1532 parsed encrypted950 frames; no account save, listener or authentication
+LIMIT: real client rendering remains a manual check.

@@ -1,0 +1,79 @@
+SWITCHES [{27: 1, 17: 30, 28: 42}, {4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 2, 12: 3}]
+0 0511 push         (2, '')
+1 0717 sstore       0
+2 0511 push         (0, -1)
+3 0592 istore       3
+4 035e iload        0
+5 051a switch       0
+6 0713 branch       67
+7 0030 getvarbit    7737088
+8 0511 push         (0, 105)
+9 03f2              1
+10 0713 branch       24
+11 0511 push         (0, 12)
+12 0014              0
+13 0511 push         (0, 80)
+14 0454              1
+15 0713 branch       19
+16 0511 push         (0, 25)
+17 0014              0
+18 0511 push         (0, 80)
+19 0454              1
+20 0713 branch       14
+21 0511 push         (0, 13)
+22 0014              0
+23 0511 push         (0, 80)
+24 0454              1
+25 0713 branch       9
+26 0511 push         (0, 26544)
+27 0592 istore       3
+28 0511 push         (2, 'Visit the <col=FFFFFF>Invention Guild</col> north-east of the <col=FFFFFF>Falador lodestone</col> to get started.')
+29 0717 sstore       0
+30 035e iload        2
+31 025a sload        0
+32 035e iload        3
+33 0895 gosub        8790
+34 0495 return       0
+35 0713 branch       38
+36 035e iload        1
+37 0511 push         (0, 4)
+38 0647 branch_eq    1
+39 0713 branch       7
+40 0511 push         (2, "Potency of an incense affects how powerful its effect is. Potency starts at 1 when incense is lit and will increase every 10 minutes, capping at 4, as long as the incense doesn't run out. Overloading incense means it starts at full potency, but uses 6 incense sticks in the process.")
+41 0717 sstore       0
+42 035e iload        2
+43 025a sload        0
+44 035e iload        3
+45 0895 gosub        8790
+46 0495 return       0
+47 0713 branch       26
+48 0030 getvarbit    11894528
+49 0511 push         (0, 100)
+50 03f2              1
+51 0713 branch       10
+52 0511 push         (0, 10785)
+53 0592 istore       3
+54 0511 push         (2, 'Visit the <col=FFFFFF>Archaeology campus</col> east of the <col=FFFFFF>Varrock lodestone</col> to get started.')
+55 0717 sstore       0
+56 035e iload        2
+57 025a sload        0
+58 035e iload        3
+59 0895 gosub        8790
+60 0495 return       0
+61 0713 branch       12
+62 035e iload        1
+63 051a switch       1
+64 0713 branch       9
+65 0713 branch       8
+66 0713 branch       7
+67 0511 push         (2, 'Relics are objects of immense power which can be found on your archaeological journey.<br>The power that is contained within these relics can be harnessed by offering them to the <col=FFFFFF>Monolith</col> at the <col=FFFFFF>Archaeology campus</col>.')
+68 0717 sstore       0
+69 035e iload        2
+70 025a sload        0
+71 035e iload        3
+72 0895 gosub        8790
+73 0495 return       0
+74 035e iload        2
+75 0495 return       0
+76 0511 push         (0, 0)
+77 0495 return       0

@@ -1,0 +1,78 @@
+{{Havenhythe content}}
+{{Infobox Achievement
+|id = 4937
+|name = It Should Have Been Called Chinskin
+|image = Crafting.png
+|description = Unlock the ability to craft masterwork ranged armour by making and upgrading to +5 a full set of apex hide armour.
+|release = [[23 March]] [[2026]]
+|update = Havenhythe Out Now
+|members = Yes
+|score = 20
+|maincategory = Skills
+|subcategory = Crafting
+|comp = yes
+|grants benefits = Yes
+|requirements =
+* {{Skillreq|Crafting|100}}
+}}
+'''It Should Have Been Called Chinskin''' is an [[achievement]] which requires the player to make and upgrade a full set of [[apex hide armour]] to +5. Upgrading all single pieces from +4 to +5 will unlock this achievement. Completing this achievement corresponds to unlocking the ability to craft [[masterwork ranged equipment]].
+
+To craft this set of equipment from scratch, the following materials are required:
+{| class="wikitable align-center-3 align-center-4 align-center-5"
+! colspan="2" | Item
+! [[Apex leather]] required
+! [[Apex sinew]] required
+! Other
+|-
+| {{plinkt|Apex hide cowl + 5}}
+| {{+=|leather|64}}
+| {{+=|sinew|2}}
+| {{NA}}
+|-
+| {{plinkt|Apex hide body + 5}}
+| {{+=|leather|160}}
+| {{+=|sinew|5}}
+| 1 × {{plink|Steel studs}}<br>1 × {{plink|Steel bar}}
+|-
+| {{plinkt|Apex hide chaps + 5}}
+| {{+=|leather|96}}
+| {{+=|sinew|3}}
+| 1 × {{plink|Steel studs}}
+|-
+| {{plinkt|Apex hide vambraces + 5}}
+| {{+=|leather|32}}
+| {{+=|sinew|1}}
+| 1 × {{plink|Steel studs}}
+|-
+| {{plinkt|Apex hide boots + 5}}
+| {{+=|leather|32}}
+| {{+=|sinew|1}}
+| {{NA}}
+|-
+! colspan="2" | Total materials required
+| style="text-align:center" | {{#var:leather}}
+| style="text-align:center" | {{#var:sinew}}
+| style="text-align:center" | 3 × {{plink|Steel studs}}<br>1 × {{plink|Steel bar}}
+|-
+! colspan="2" | Cost of materials
+| style="text-align:center" | {{Coins|{{GEP|Apex leather|{{#var:leather}}}}}}
+| style="text-align:center" | {{Coins|{{GEP|Apex sinew|{{#var:sinew}}}}}}
+| style="text-align:center" | {{coins|{{GEP|Steel studs|3}}+{{GEP|Steel bar}}}}
+|-
+! colspan="2" | Value of full set
+| style="text-align:center" colspan="3" | {{Coins|{{#vardefineecho:fullset|{{GETotal|Apex hide cowl + 5|Apex hide body + 5|Apex hide chaps + 5|Apex hide vambraces + 5|Apex hide boots + 5}}}}}}
+|-
+! colspan="2" | Profit after selling back to GE
+| colspan="3" style="text-align:center" | {{Coins|{{#var:fullset}} - ({{GEP|Apex sinew|{{#var:sinew}}}} + {{GEP|Apex leather|{{#var:leather}}}} + {{GEP|Steel studs|2}}+{{GEP|Steel bar}})}}
+|}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Havenhythe Out Now|date=23 March 2026}}
+** Added to game.
+}}
+
+==Trivia==
+* The name is a play on the older achievement [[It Should Have Been Called Aetherium]], which corresponds to unlocking the ability to craft [[Masterwork melee armour]] and [[It Should Have Been Called Ancestral]], which corresponds to unlocking the ability to craft [[Masterwork magic armour]]. However, unlike for the two previous achievements, the word 'chinskin' was not proposed as an armour name before the content introduction.
+
+{{Masterwork unlocks}}

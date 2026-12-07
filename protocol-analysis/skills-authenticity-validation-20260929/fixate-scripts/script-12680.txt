@@ -1,0 +1,16 @@
+SCRIPT 12680 SWITCHES []
+0 01ca getvar       815360
+1 0511 push         (0, 3)
+2 0647 branch_eq    4
+3 01ca getvar       815360
+4 0511 push         (0, 6)
+5 0647 branch_eq    1
+6 0713 branch       3
+7 0511 push         (0, 2507)
+8 0895 gosub        15230
+9 0713 branch       4
+10 0511 push         (0, 4013)
+11 0895 gosub        380
+12 0511 push         (0, 2503)
+13 0895 gosub        15230
+14 0495 return       0

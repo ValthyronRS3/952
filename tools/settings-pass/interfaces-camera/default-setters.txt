@@ -1,0 +1,162 @@
+SCRIPT 2990 SET 4 VARC 2827
+0 01ca getvar       2092544
+1 051a switch       0
+2 0713 branch       20
+3 035e iload        0
+4 0195 setvar       34278144
+5 0713 branch       17
+6 035e iload        0
+7 0195 setvar       34278400
+8 0713 branch       14
+SCRIPT 2990 SET 7 VARC 2828
+0 01ca getvar       2092544
+1 051a switch       0
+2 0713 branch       20
+3 035e iload        0
+4 0195 setvar       34278144
+5 0713 branch       17
+6 035e iload        0
+7 0195 setvar       34278400
+8 0713 branch       14
+9 035e iload        0
+10 0195 setvar       34278656
+11 0713 branch       11
+SCRIPT 2990 SET 10 VARC 2829
+0 01ca getvar       2092544
+1 051a switch       0
+2 0713 branch       20
+3 035e iload        0
+4 0195 setvar       34278144
+5 0713 branch       17
+6 035e iload        0
+7 0195 setvar       34278400
+8 0713 branch       14
+9 035e iload        0
+10 0195 setvar       34278656
+11 0713 branch       11
+12 035e iload        0
+13 0195 setvar       34278912
+14 0713 branch       8
+SCRIPT 2990 SET 13 VARC 2830
+1 051a switch       0
+2 0713 branch       20
+3 035e iload        0
+4 0195 setvar       34278144
+5 0713 branch       17
+6 035e iload        0
+7 0195 setvar       34278400
+8 0713 branch       14
+9 035e iload        0
+10 0195 setvar       34278656
+11 0713 branch       11
+12 035e iload        0
+13 0195 setvar       34278912
+14 0713 branch       8
+15 035e iload        0
+16 0195 setvar       35334656
+17 0713 branch       5
+SCRIPT 2990 SET 22 VARC 6565
+10 0195 setvar       34278656
+11 0713 branch       11
+12 035e iload        0
+13 0195 setvar       34278912
+14 0713 branch       8
+15 035e iload        0
+16 0195 setvar       35334656
+17 0713 branch       5
+18 035e iload        0
+19 0195 setvar       35334912
+20 0713 branch       2
+21 035e iload        0
+22 0195 setvar       35235072
+23 0495 return       0
+SCRIPT 8764 SET 36 VARC 2827
+24 03f2              4
+25 01ca getvar       34278144
+26 0511 push         (0, 250)
+27 00ab              1
+28 0713 branch       8
+29 0511 push         (0, 100)
+30 0511 push         (0, 250)
+31 0511 push         (0, 100)
+32 0730              0
+33 0511 push         (0, 2)
+34 0585 divide       0
+35 001d add          0
+36 0195 setvar       34278144
+37 01ca getvar       34278400
+38 0511 push         (0, 70)
+39 03f2              4
+40 01ca getvar       34278400
+SCRIPT 8764 SET 51 VARC 2828
+39 03f2              4
+40 01ca getvar       34278400
+41 0511 push         (0, 200)
+42 00ab              1
+43 0713 branch       8
+44 0511 push         (0, 70)
+45 0511 push         (0, 200)
+46 0511 push         (0, 70)
+47 0730              0
+48 0511 push         (0, 2)
+49 0585 divide       0
+50 001d add          0
+51 0195 setvar       34278400
+52 01ca getvar       34278656
+53 0511 push         (0, 4)
+54 03f2              4
+55 01ca getvar       34278656
+SCRIPT 8764 SET 66 VARC 2829
+54 03f2              4
+55 01ca getvar       34278656
+56 0511 push         (0, 24)
+57 00ab              1
+58 0713 branch       8
+59 0511 push         (0, 4)
+60 0511 push         (0, 24)
+61 0511 push         (0, 4)
+62 0730              0
+63 0511 push         (0, 2)
+64 0585 divide       0
+65 001d add          0
+66 0195 setvar       34278656
+67 01ca getvar       34278912
+68 0511 push         (0, 3)
+69 03f2              4
+70 01ca getvar       34278912
+SCRIPT 8764 SET 81 VARC 2830
+69 03f2              4
+70 01ca getvar       34278912
+71 0511 push         (0, 23)
+72 00ab              1
+73 0713 branch       8
+74 0511 push         (0, 3)
+75 0511 push         (0, 23)
+76 0511 push         (0, 3)
+77 0730              0
+78 0511 push         (0, 2)
+79 0585 divide       0
+80 001d add          0
+81 0195 setvar       34278912
+82 01ca getvar       35235072
+83 0511 push         (0, 0)
+84 03f2              4
+85 01ca getvar       35235072
+SCRIPT 8764 SET 96 VARC 6565
+84 03f2              4
+85 01ca getvar       35235072
+86 0511 push         (0, 350)
+87 00ab              1
+88 0713 branch       8
+89 0511 push         (0, 0)
+90 0511 push         (0, 350)
+91 0511 push         (0, 0)
+92 0730              0
+93 0511 push         (0, 2)
+94 0585 divide       0
+95 001d add          0
+96 0195 setvar       35235072
+97 01ca getvar       35334656
+98 0511 push         (0, 4)
+99 03f2              4
+100 01ca getvar       35334656

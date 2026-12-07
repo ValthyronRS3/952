@@ -1,0 +1,18 @@
+package com.rs.game.player.client;
+import com.rs.cache.Cache;import com.rs.game.*;import com.rs.game.player.*;import com.rs.game.player.controllers.Controller;import java.nio.file.Paths;import java.util.concurrent.TimeUnit;
+import static com.rs.game.player.client.Native950ConstructionOutfitTravelAcceptance.*;
+/** Exact Wiki XY, paired map planes, append-only saved destination IDs and real worn-menu transport. */
+public final class Native950ConstructionOutfitArrivalsAcceptance {
+ static int n,inputs;static void require(boolean b,String m){n++;if(!b)throw new AssertionError(m);}
+ public static void main(String[]a)throws Exception{System.setProperty(Native950World.SPAWNS_PROPERTY,"false");System.setProperty(Native950World.LEGACY_SPAWNS_PROPERTY,"false");Cache.initFlatReadOnly(Paths.get(a[0]));Native950World.getInstance().execute(()->{run();return null;}).get(240,TimeUnit.SECONDS);System.out.println("PASS Constructor outfit arrivals: "+n+" checks / "+inputs+" encrypted inputs; exact Otot and Prifddinas planes, saved-index compatibility and policy custody.");System.exit(0);}
+ static void run()throws Exception{Native950QuestTestFixture f=new Native950QuestTestFixture("hatarrival",new WorldTile(3217,3258,0));try{wear(f);f.level(Skills.CONSTRUCTION,99);
+  require(Native950ConstructionMasterOutfit.PORTALS.length==9,"All nine portals exposed without changing prior saved IDs");
+  int[][] rows={{8,2166,3336,1},{9,4196,920,0},{104,2166,3337,1}};
+  for(int[] row:rows){outside(f);String name=Native950ConstructionMasterOutfit.name(row[0]);WorldTile wanted=new WorldTile(row[1],row[2],row[3]);require(Native950ConstructionMasterOutfit.tile(f.player,row[0]).matches(wanted),"Exact source destination "+name);World.getRegion(wanted.getRegionId(),true);require(World.isFloorFree(row[3],row[1],row[2],1),"Paired map free landing "+name);worn(f,"Teleport");select(f,name);require(wanted.matches(f.player),"Encrypted selector arrives at exact tile/plane "+name);require(Native950ConstructionOutfitTravel.configured(f.player)==-1,"Normal travel does not change quick destination");}
+  require(!World.isFloorFree(0,2166,3336,1)&&!World.isFloorFree(0,2166,3337,1),"Old Prifddinas plane is actually blocked, not interchangeable");
+  outside(f);Native950FeatureState.put(f.player,214,new byte[]{1,0,8});worn(f,"Quick teleport");require(new WorldTile(2166,3336,1).matches(f.player),"Existing saved destination8 remains Prifddinas with corrected plane");
+  outside(f);worn(f,"Configure");select(f,"Otot house portal");require(Native950ConstructionOutfitTravel.configured(f.player)==9,"New Otot appends stable destination9");inputs+=f.inputs;f=f.relog("hatarrival");wear(f);require(Native950ConstructionOutfitTravel.configured(f.player)==9,"Otot quick selection survives real relog");worn(f,"Quick teleport");require(new WorldTile(4196,920,0).matches(f.player),"Restored Otot quick teleport reaches exact landing");
+  outside(f);f.player.getControlerManager().startControler(new Controller(){public void start(){}public boolean processItemTeleport(WorldTile t){player.getEquipment().getItems().set(Equipment.SLOT_HAT,null);return true;}});worn(f,"Teleport");select(f,"Otot house portal");require(new WorldTile(3217,3258,0).matches(f.player)&&f.player.getNextWorldTile()==null,"New destination retains exact source guard after callback");
+  outside(f);require(Native950ConstructionMasterOutfit.tile(f.player,100).matches(new WorldTile(3241,3475,0)),"Earlier agent100 unchanged");require(Native950ConstructionMasterOutfit.tile(f.player,1).matches(new WorldTile(2954,3225,0)),"Earlier portal1 unchanged");
+ }finally{inputs+=f.inputs;f.close();}}
+}

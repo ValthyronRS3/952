@@ -1,0 +1,64 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 921056,
+        "ns": 0,
+        "title": "Dodge",
+        "revisions": [
+          {
+            "revid": 37024477,
+            "parentid": 36924393,
+            "timestamp": "2026-04-19T15:49:53Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "Some effects allow the player to '''dodge''' incoming attacks, causing them to be treated as a miss. This produces a [[hitsplat]] with the text \"Dodged\". Only attacks that have a chance to miss can be dodged, and the dodge hitsplat takes priority over the miss hitsplat; if an attack that would have missed is dodged, the dodge hitsplat is shown. Any attack that cannot miss, such as boss special attacks, cannot be dodged even if the damage is not typeless. Anything that relies on the player taking damage does not trigger the effect of it when the dodge successfully rolls. This includes, but is not limited to: [[Resonance]], [[Divert]], [[Vengeance]], [[Reflect]], [[Disruption Shield]], [[Reprisal]], [[Transfigure]], the effect of [[deathtouch bracelet]], and various [[Weapon Special Attack]]s that deal reflection damage or stockpile damage.\n\n==Sources==\nSources of dodge chance include:\n* [[Darkness]]: a 20% dodge chance with a limited duration\n* [[Set bonus]]es of high tier [[deathwarden robes]]: Tier 70, 80, and 90 have a 1%, 1.5%, and 2% chance respectively per piece equipped, for a maximum of 5%, 7.5%, and 10% dodge chance\n\n==Exceptions==\nMost [[auto-attack]]s from [[monster]]s can miss (even if their [[hit chance]] currently is 100%). However, bosses that do not check accuracy on their regular attacks are not affected by dodge chance. These bosses include:\n\n* [[The Ambassador]]\n* Blood spells cast by [[Nex]] during her blood phase (third phase)\n** This includes blood spells cast by her minion, [[Cruor]].\n* [[Rasial, the First Necromancer]]\n* [[Solak]]'s attacks against his primary target\n* [[Arch-Glacor]]'s melee attack in Hard Mode\n\nSome bosses deal half damage of a hit that would otherwise miss. These are unaffected by dodge. Examples include:\n* [[Beastmaster Durzag]]\n* [[Yakamaru]]\n* [[Vorago]]'s blue bombs\n\nDamage inflicted in [[PvP]] situations can't be dodged.\n\n{{Combat articles}}\n[[Category:Mechanics]]"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 1015104,
+        "ns": 0,
+        "title": "Primal armour spikes",
+        "revisions": [
+          {
+            "revid": 37157057,
+            "parentid": 37132154,
+            "timestamp": "2026-08-16T04:04:02Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "{{Infobox Item\n|name = Primal armour spikes\n|image = [[File:Primal armour spikes.png]]\n|release = [[12 August]] [[2024]]\n|update = Mining & Smithing 110 Launching Today! - This Week In RuneScape\n|members = Yes\n|quest = No\n|restriction = surface\n|tradeable = Yes\n|equipable = Yes\n|stackable = Yes\n|disassembly = No\n|value = 333\n|alchable = No\n|destroy = No\n|options = Wield, Use, Drop, Examine\n|options_bank = Wield\n|kept = reclaimable\n|exchange = gemw\n|examine = When carried in the backpack or ammo slot and wearing melee equipment, these spikes deal damage to enemies who attack you from adjacent tiles or using a melee attack. \n|weight = 0\n|id = 57389\n}}\n[[File:Primal armour spikes detail.png|75px|left]]\n'''Primal armour spikes''' are a consumable item that can inflict damage to enemies attacking from adjacent tiles. 1,000 armour spikes can be smithed from one [[primal bar]], requiring level 100 [[Smithing]] and 550 Smithing progress, and awarding 700 Smithing experience. The smithing of armour spikes is not assistable. They can be equipped in the ammunition slot, although this is not necessary for the activation of their effect.\n\nThey function the same as [[armour spikes (alloy)]], with increased damage; unlike alloy spikes, they are not an upgrade. They can be combined with [[abyssal flesh]] to upgrade them to [[Primal abyssal armour spikes]].\n\n==Combat stats==\n{{Infobox Bonuses\n|requirements = None\n|class = all\n|slot = ammo\n|tier = n/a\n|damage = 0.0\n|style = none\n}}\n==Effect==\nPrimal armour spikes can be carried in the inventory or equipped in the ammo slot. They can be added to a [[Nodon spike harness]], but not to a [[Tirannwn quiver]] or [[Pernix's quiver]]. \n\nOne armour spike is consumed per activation and inflicts typeless damage to the opponent equal to 1.25x the player's current Smithing level (including boosts). If the player has any shield equipped, the damage the spikes deal is doubled, and if a defender is equipped, the damage is increased by 50%, rounded down. Primal armour spikes have a 10% chance to instead deal 11x the normal amount of damage (i.e. 1.25*11 = 13.75x Smithing level); thus, at level 110 Smithing, they maximally deal 1512 damage; 2268 damage with a defender equipped, or 3025 damage with a shield equipped. On average this is 250% of your smithing level, or 2.5 times the damage output of regular armour spikes.\n\nFor Primal armour spikes' effect to activate, all of the following conditions must be met:\n\n* Primal armour spikes are carried in the inventory or equipped in the ammo slot.\n* Only melee weapons are equipped.\n* Melee torso and leg armour are worn.\n* The player is attacked by an enemy (both successful and blocked hits suffice).\n* The enemy is directly adjacent to the player with no [[game square]]s in between, or the enemy is using melee at any range (e.g. [[Araxxor]], [[Moss golem]]s, [[Devil's snare]]s, or [[Ripper dinosaur]]s).\n\nIf a monster dies to armour spike damage without having taken damage from any other source, the player '''will''' receive credit for the kill and receive appropriate experience.\n\n==Creation==\n{{Infobox Recipe\n|members = Yes\n|ticks = varies\n|ticksnote = See [[Smithing#Forging items|smithing page]] for details.\n|tool = Hammer\n|facility = Anvil\n|skill1 = Smithing\n|skill1lvl = 100\n|skill1boostable = Yes\n|skill1exp = 700.0\n|mat1 = Primal bar\n|output1 = Primal armour spikes\n|output1qty = 1000\n}}\n\n==Combat stats==\n{{Infobox Bonuses\n|requirements = {{sc|smithing|100}}\n|class = melee\n|slot = ammo\n|tier = n/a\n|damage = 0.0\n|style = none\n}}\n\n==Products==\n{{Uses material list}}\n\n==Update history==\n{{UH|\n* {{UL|type=patch|update=New Necromancy Conjure - This Week In RuneScape|date=2 September 2024}}\n** Corrected progress needed by primal armour spikes from 1,100 to 550 so they're smithed at a similar rate to elder rune armour spikes. Also adjusted elder rune armour spikes XP from 1,000 to 500, and primal armour spikes XP from 1,400 to 700, to account for their creation speed being twice that of typical 1-bar items.\n\n* {{UL|type=update|update=Mining & Smithing 110 Launching Today! - This Week In RuneScape|date=12 August 2024}}\n** Added to game.\n}}\n\n{{Armour spikes}}\n{{Primal equipment}}"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 1015350,
+        "ns": 0,
+        "title": "Armour spikes (disambiguation)",
+        "revisions": [
+          {
+            "revid": 36972086,
+            "parentid": 36885087,
+            "timestamp": "2026-03-18T15:40:05Z",
+            "slots": {
+              "main": {
+                "contentmodel": "wikitext",
+                "contentformat": "text/x-wiki",
+                "content": "'''Armour spikes''' are a group of [[Ammunition slot|ammo slot]] items that provide additional damage output while using [[melee]].\n\nArmour spikes may be placed in a [[Nodon spike harness]], which can also be equipped in the ammo slot and may be used to increase the damage of the held armour spikes proportional to the damage bonus of equipped melee power armour.\n\n==Regular armour spikes==\nArmour spikes can be carried in the inventory or equipped in the ammo slot. They cannot be placed in a [[Tirannwn quiver]] or [[Pernix's quiver]].\n\nOne armour spike is consumed per activation and inflicts damage to the opponent based on the player's current Smithing level (including boosts). If the player has any shield equipped, the damage they deal is doubled, and if a defender is equipped, the damage is increased by 50% (rounded down). Damage is dealt every 2 ticks (1.2 secs), and up to 8 enemies can be damaged at a time, with usage of up to 8 spikes per instance.\n\nEquipment that directly boosts damage output such as [[Demon slayer equipment]] and [[Dragon Slayer (ability)]] will also increase the damage dealt by spikes.\n\nFor armour spikes' effect to activate, all of the following conditions must be met:\n\n* Armour spikes are carried in the inventory or equipped in the ammo slot.\n* Only melee weapons are equipped.\n* Melee torso and leg armour are worn.\n* The required [[Smithing]] level is met.\n* The player is attacked by an enemy (both successful and blocked hits suffice).  \n* One of:\n** The enemy is directly adjacent to the player with no [[game square]]s in between. Armour spikes do not work at a [[Attack range|range]] of 2 (halberds). The enemy only needs to be adjacent; their combat style is irrelevant (i.e. they do not need to attack with melee).\n** The enemy uses melee combat, at any distance. This does not apply to basic armour spikes.\n\nIf a monster dies to armour spike damage without having taken damage from any other source, the player '''will''' receive credit for the kill and receive appropriate experience.\n\n===Types===\n{| class=\"wikitable\"\n! Type\n! {{Scm|Smithing}} level\n! Materials (to produce 1000 spikes)\n! Damage\n! Damage at {{Scm|Smithing|110}} (average)\n|-\n| {{plink|Armour spikes}}\n| 90\n| {{plink|Elder rune bar}}\n| 100% of {{Scm|Smithing}} level.\n| 110\n|-\n| {{plink|Armour spikes (alloy)}}\n| 99\n| {{plink|Concentrated alloy bar}}, 1000 {{plink|Armour spikes}} \n| 100% of {{Scm|Smithing}} level; 10% chance to deal 10x normal damage (10x {{Scm|Smithing}} level).\n| 209\n|-\n| {{plink|Primal armour spikes}}\n| 100\n| {{plink|Primal bar}} \n| 125% of {{Scm|Smithing}} level; 10% chance to deal 11x normal damage (13.75x {{Scm|Smithing}} level).\n| 275\n|}\n\n==Abyssal armour spikes==\nAll types of armour spikes can be upgraded by adding [[abyssal flesh]]. The usual Smithing level for that spike is required. 10 flesh is added to 100 spikes to make 100 abyssal spikes.\n{{Abyssal Parasite}}\n\n===Types===\n{| class=\"wikitable\"\n! Type\n! {{Scm|Smithing}} level\n! Materials (to produce 100 abyssal spikes)\n|-\n| {{plink|Abyssal armour spikes}}\n| 90\n| 100 {{plink|armour spikes}}, 10 {{plink|abyssal flesh}}\n|-\n| {{plink|Abyssal armour spikes (alloy)}}\n| 99\n| 100 {{plink|armour spikes (alloy)}}, 10 {{plink|abyssal flesh}} \n|-\n| {{plink|Primal abyssal armour spikes}}\n| 100\n| 100 {{plink|primal armour spikes}}, 10 {{plink|abyssal flesh}}\n|}\n\n{{Armour spikes}}"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

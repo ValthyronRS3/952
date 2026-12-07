@@ -1,0 +1,13 @@
+CS2 950 self-check (decoded instruction count vs footer for every script)
+947 scripts 20577 decoded 20577 refused 0
+950 scripts 21098 decoded 21098 refused 0
+every decoded script consumed its code block exactly and matched its footer instruction count (decode() refuses otherwise)
+opcode mappings 1187 (exact operand/metadata seed pairs 19484, ambiguous 0)
+operand widths from the client registration tables: 947 2244 opcodes (37 wide), 950 2282 opcodes (37 wide)
+corpus cross-check: 60 950 widths solved from the footers/positional alignment, 0 disagreements with the client table
+registration alignment: 1187 anchors, strictly increasing in both True, 1057 forced new pairs, 1186 of 1187 anchors reproduced leave-one-out, 0 contradicted, new in 950 38
+client operation names: 61 in 947, 62 in 950, 61 opcodes named in both and paired, 61 carry the same name, 0 differ
+script 6793: 159 instructions decoded, footer 159, sha256 e27c0ddee4502d816c836a1c47ac5aa5806cdd0a882958f84daf3baa0eeb4f6a
+947 refused: []
+950 refused: []
+RESULT PASS

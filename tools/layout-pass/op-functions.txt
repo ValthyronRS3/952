@@ -1,0 +1,168 @@
+NORMALIZED 0x285 RAW 0x687 VA 0x1401df7e0
+1401df7e0  push     rbx
+1401df7e2  sub      rsp, 0x60
+1401df7e6  lea      rax, [rip + 0x98265b]
+1401df7ed  mov      qword ptr [rsp + 0x20], rax
+1401df7f2  lea      r8, [rsp + 0x20]
+1401df7f7  lea      rax, [rip - 0x1050e]
+1401df7fe  mov      qword ptr [rsp + 0x28], rax
+1401df803  lea      rax, [rsp + 0x20]
+1401df808  mov      qword ptr [rsp + 0x58], rax
+1401df80d  call     0x1401f6460
+1401df812  mov      rcx, qword ptr [rsp + 0x58]
+1401df817  mov      rbx, rax
+1401df81a  test     rcx, rcx
+1401df81d  je       0x1401df834
+1401df81f  mov      r8, qword ptr [rcx]
+1401df822  lea      rax, [rsp + 0x20]
+1401df827  cmp      rcx, rax
+1401df82a  setne    dl
+1401df82d  call     qword ptr [r8 + 0x20]
+1401df831  mov      rax, rbx
+1401df834  add      rsp, 0x60
+1401df838  pop      rbx
+1401df839  ret      
+NORMALIZED 0x308 RAW 0x2b4 VA 0x1401df4e0
+1401df4e0  push     rbx
+1401df4e2  sub      rsp, 0x60
+1401df4e6  lea      rax, [rip + 0x98295b]
+1401df4ed  mov      qword ptr [rsp + 0x20], rax
+1401df4f2  lea      r8, [rsp + 0x20]
+1401df4f7  lea      rax, [rip - 0x1035e]
+1401df4fe  mov      qword ptr [rsp + 0x28], rax
+1401df503  lea      rax, [rsp + 0x20]
+1401df508  mov      qword ptr [rsp + 0x58], rax
+1401df50d  call     0x1401f6460
+1401df512  mov      rcx, qword ptr [rsp + 0x58]
+1401df517  mov      rbx, rax
+1401df51a  test     rcx, rcx
+1401df51d  je       0x1401df534
+1401df51f  mov      r8, qword ptr [rcx]
+1401df522  lea      rax, [rsp + 0x20]
+1401df527  cmp      rcx, rax
+1401df52a  setne    dl
+1401df52d  call     qword ptr [r8 + 0x20]
+1401df531  mov      rax, rbx
+1401df534  add      rsp, 0x60
+1401df538  pop      rbx
+1401df539  ret      
+NORMALIZED 0x687 RAW 0x3b2 VA 0x1401fb700
+1401fb700  push     rbx
+1401fb702  sub      rsp, 0x20
+1401fb706  mov      rax, qword ptr [rip + 0xa86ee3]
+1401fb70d  lea      rbx, [rdx + 0x100]
+1401fb714  mov      rcx, qword ptr [rax + 0x1b8]
+1401fb71b  add      rcx, 0x10
+1401fb71f  call     0x1406f4a40
+1401fb724  mov      edx, dword ptr [rbx + 0xfa0]
+1401fb72a  lea      ecx, [rdx + 1]
+1401fb72d  mov      dword ptr [rbx + 0xfa0], ecx
+1401fb733  mov      dword ptr [rbx + rdx*4], eax
+1401fb736  mov      rax, qword ptr [rip + 0xa86eb3]
+1401fb73d  mov      rcx, qword ptr [rax + 0x1b8]
+1401fb744  add      rcx, 0x10
+1401fb748  call     0x1406f4aa0
+1401fb74d  mov      edx, dword ptr [rbx + 0xfa0]
+1401fb753  lea      ecx, [rdx + 1]
+1401fb756  mov      dword ptr [rbx + 0xfa0], ecx
+1401fb75c  mov      dword ptr [rbx + rdx*4], eax
+1401fb75f  lea      rax, [rip + 0xa72f0a]
+1401fb766  add      rsp, 0x20
+1401fb76a  pop      rbx
+1401fb76b  ret      
+NORMALIZED 0xd0 RAW 0x6cd VA 0x1401deee0
+1401deee0  push     rbx
+1401deee2  sub      rsp, 0x60
+1401deee6  lea      rax, [rip + 0x982f5b]
+1401deeed  mov      qword ptr [rsp + 0x20], rax
+1401deef2  lea      r8, [rsp + 0x20]
+1401deef7  lea      rax, [rip - 0x100ae]
+1401deefe  mov      qword ptr [rsp + 0x28], rax
+1401def03  lea      rax, [rsp + 0x20]
+1401def08  mov      qword ptr [rsp + 0x58], rax
+1401def0d  call     0x1401f6460
+1401def12  mov      rcx, qword ptr [rsp + 0x58]
+1401def17  mov      rbx, rax
+1401def1a  test     rcx, rcx
+1401def1d  je       0x1401def34
+1401def1f  mov      r8, qword ptr [rcx]
+1401def22  lea      rax, [rsp + 0x20]
+1401def27  cmp      rcx, rax
+1401def2a  setne    dl
+1401def2d  call     qword ptr [r8 + 0x20]
+1401def31  mov      rax, rbx
+1401def34  add      rsp, 0x60
+1401def38  pop      rbx
+1401def39  ret      
+NORMALIZED 0x166 RAW 0x37f VA 0x1401defa0
+1401defa0  push     rbx
+1401defa2  sub      rsp, 0x60
+1401defa6  lea      rax, [rip + 0x982e9b]
+1401defad  mov      qword ptr [rsp + 0x20], rax
+1401defb2  lea      r8, [rsp + 0x20]
+1401defb7  lea      rax, [rip - 0x1013e]
+1401defbe  mov      qword ptr [rsp + 0x28], rax
+1401defc3  lea      rax, [rsp + 0x20]
+1401defc8  mov      qword ptr [rsp + 0x58], rax
+1401defcd  call     0x1401f6460
+1401defd2  mov      rcx, qword ptr [rsp + 0x58]
+1401defd7  mov      rbx, rax
+1401defda  test     rcx, rcx
+1401defdd  je       0x1401deff4
+1401defdf  mov      r8, qword ptr [rcx]
+1401defe2  lea      rax, [rsp + 0x20]
+1401defe7  cmp      rcx, rax
+1401defea  setne    dl
+1401defed  call     qword ptr [r8 + 0x20]
+1401deff1  mov      rax, rbx
+1401deff4  add      rsp, 0x60
+1401deff8  pop      rbx
+1401deff9  ret      
+NORMALIZED 0x87a RAW 0x4b1 VA 0x1401df2a0
+1401df2a0  push     rbx
+1401df2a2  sub      rsp, 0x60
+1401df2a6  lea      rax, [rip + 0x982b9b]
+1401df2ad  mov      qword ptr [rsp + 0x20], rax
+1401df2b2  lea      r8, [rsp + 0x20]
+1401df2b7  lea      rax, [rip - 0x1023e]
+1401df2be  mov      qword ptr [rsp + 0x28], rax
+1401df2c3  lea      rax, [rsp + 0x20]
+1401df2c8  mov      qword ptr [rsp + 0x58], rax
+1401df2cd  call     0x1401f6460
+1401df2d2  mov      rcx, qword ptr [rsp + 0x58]
+1401df2d7  mov      rbx, rax
+1401df2da  test     rcx, rcx
+1401df2dd  je       0x1401df2f4
+1401df2df  mov      r8, qword ptr [rcx]
+1401df2e2  lea      rax, [rsp + 0x20]
+1401df2e7  cmp      rcx, rax
+1401df2ea  setne    dl
+1401df2ed  call     qword ptr [r8 + 0x20]
+1401df2f1  mov      rax, rbx
+1401df2f4  add      rsp, 0x60
+1401df2f8  pop      rbx
+1401df2f9  ret      
+NORMALIZED 0x54e RAW 0x420 VA 0x1401df360
+1401df360  push     rbx
+1401df362  sub      rsp, 0x60
+1401df366  lea      rax, [rip + 0x982adb]
+1401df36d  mov      qword ptr [rsp + 0x20], rax
+1401df372  lea      r8, [rsp + 0x20]
+1401df377  lea      rax, [rip - 0x102ce]
+1401df37e  mov      qword ptr [rsp + 0x28], rax
+1401df383  lea      rax, [rsp + 0x20]
+1401df388  mov      qword ptr [rsp + 0x58], rax
+1401df38d  call     0x1401f6460
+1401df392  mov      rcx, qword ptr [rsp + 0x58]
+1401df397  mov      rbx, rax
+1401df39a  test     rcx, rcx
+1401df39d  je       0x1401df3b4
+1401df39f  mov      r8, qword ptr [rcx]
+1401df3a2  lea      rax, [rsp + 0x20]
+1401df3a7  cmp      rcx, rax
+1401df3aa  setne    dl
+1401df3ad  call     qword ptr [r8 + 0x20]
+1401df3b1  mov      rax, rbx
+1401df3b4  add      rsp, 0x60
+1401df3b8  pop      rbx
+1401df3b9  ret      

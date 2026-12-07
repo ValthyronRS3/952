@@ -1,0 +1,77 @@
+SCRIPT 15787 SWITCHES []
+0 0511 push         (0, -1)
+1 0592 istore       0
+2 0511 push         (0, 0)
+3 0592 istore       1
+4 0511 push         (0, 1)
+5 0592 istore       2
+6 0511 push         (0, 0)
+7 0592 istore       3
+8 0511 push         (0, 0)
+9 0592 istore       4
+10 0030 getvarbit    12555264
+11 0511 push         (0, 88)
+12 0454              1
+13 0713 branch       3
+14 0511 push         (0, 3935)
+15 0592 istore       0
+16 0713 branch       35
+17 0030 getvarbit    12555264
+18 0511 push         (0, 60)
+19 00ab              4
+20 0030 getvarbit    12556288
+21 0511 push         (0, 1)
+22 0647 branch_eq    1
+23 0713 branch       3
+24 0511 push         (0, 3934)
+25 0592 istore       0
+26 0713 branch       25
+27 0030 getvarbit    12555264
+28 0511 push         (0, 60)
+29 00ab              4
+30 0030 getvarbit    12556032
+31 0511 push         (0, 1)
+32 0647 branch_eq    1
+33 0713 branch       3
+34 0511 push         (0, 3933)
+35 0592 istore       0
+36 0713 branch       15
+37 0030 getvarbit    12555264
+38 0511 push         (0, 20)
+39 0454              1
+40 0713 branch       7
+41 035e iload        1
+42 0511 push         (0, 1)
+43 0647 branch_eq    1
+44 0713 branch       3
+45 0511 push         (0, 3932)
+46 0592 istore       0
+47 0713 branch       4
+48 0511 push         (0, 3931)
+49 0592 istore       0
+50 0511 push         (0, 0)
+51 0592 istore       1
+52 0030 getvarbit    12555264
+53 0511 push         (0, 48)
+54 0454              1
+55 0713 branch       2
+56 0511 push         (0, 1)
+57 0592 istore       3
+58 0030 getvarbit    12555264
+59 0511 push         (0, 95)
+60 0454              1
+61 0713 branch       2
+62 0511 push         (0, 1)
+63 0592 istore       4
+64 035e iload        0
+65 035e iload        1
+66 035e iload        2
+67 035e iload        3
+68 035e iload        4
+69 0495 return       0
+70 0511 push         (0, -1)
+71 0511 push         (0, -1)
+72 0511 push         (0, -1)
+73 0511 push         (0, -1)
+74 0511 push         (0, -1)
+75 0495 return       0

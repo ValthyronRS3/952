@@ -1,0 +1,23 @@
+kind	id	sha256	evidence	quoteOrLink	note
+SEQ	37737	8cd13855c7e7e684444dcaed731cdfd4401bb17a1eb69d14fb5bdee0c4e51975	a	render 4890 standAnimation (skeleton 5240, modernInt25 2766)	stand / enter reset
+SEQ	37736	f6aff43be4efc2a21b8202789be75f2f8b870c33ae025fdbcb09ffad95fe4898	a	render 4890 walkAnimation (skeleton 5240, modernInt25 2769)	walk
+SEQ	37742	99700bdfdc85da3956712a9e33e3de26cf93c4d4b3ab6c0c8359e8c71931c9cd	a	boss-band club swing (m25 2762); retail right-hand club	melee auto / Bludgeon
+SEQ	37743	44863a3c295e511ff6cc0ca056e4eabbcb4c362a0aa922ef3aa30d17d46589ba	a	skeleton 5240 boss-band death (modernInt25 2763, dur 270)	death
+SEQ	37740	5434c47d34d0d83621357cd0d78c0027d6639a0c4ea69dd1ce48ec8f1ab44d36	a	boss-band spit gesture modernInt25 2764	documented; magic body unused (proj-only)
+SEQ	37741	1e71a6595e1893a5da30ebec503e76b63e87780eb5c89d608d3869859d718a3a	a	boss-band short club gesture modernInt25 2765	documented prior fallback
+SEQ	37734	40cd4b4a29f79e6494cfb2c9534f9ef6bec8f862bab5639b89ca33c32b05ba3a	a	boss-band magic swing (m25 2762) — blanks model on this client	documented unsafe
+SEQ	37738	5d14887b305f7d303e1f406de233eebe3bdc42d14f56808a77a86c13851756a9	a	render 4889 loop idle — flashes combat model	documented non-combat
+SOUND	31810	39b9236d67c79950cd06e4f8ef59a71a9adc52568d4c7f452fa4d2fa1bb30826	a	37742 handledSounds club whoosh primary (8143402>>>8)	melee / Bludgeon / Shrapnel wind-up
+SOUND	52275	e289453e0d310fa0f3bfd0ab76f3d99a88474aac6f01157bf99fbfd644b2e5c9	a	37742/37734 handledSounds bone impact primary @52	impact
+SOUND	59514	404e8467d19a491bd85b1c5c6778171f947d7d2c1ba6a6c39e71e09878dceecb	a	37742/37734 handledSounds bone crunch primary @60	special impact
+SOUND	57036	88b7302958abcaff665cfe484b71fe92bed02b3315cc838b300e807f7d35aa29	a	37742/37734 handledSounds heavy hit primary @63	Bludgeon impact
+SOUND	19362	37cb92a8e0e5c68dd3cad8a6311244d2d391d9977094b554b80875fd85cdb29b	a	37734 handledSounds spit primary @39 (4956719>>>8)	magic auto / Conk wind-up
+SPOT	8914	65c10de1aa082e70a9c105d77c4f78124434d879794a63cd082f1e08fd57a35a	a	generic 1x1 telegraph fill (framebase 5259); Flesh-hatcher square uses the same id	APX-ivar-7: 3x3 special telegraph
+SPOT	8911	c65c386f7c6e920d280727a4b3649cd8cd0d6f41b7fea6728a65219015c2a7b3	a	Flesh-hatcher square blast (model 138190, seq 18444); same Havenhythe release block as 8914	APX-ivar-7: special land impact on telegraphed tiles
+PROJ	8909	c0bf3516a633a1ebce95e1230f246e44d4f708460d18eb958a41218c63299757	a	Flesh-hatcher projectile orb (model 138186, seq 37001, skel 5073)	APX-ivar-8: Skeletal Shrapnel stand-in
+PROJ	8910	9ecadc05e37305503965e2cfe461aa5c5da64437ca6c609423d7991c6e3c1d0b	a	Flesh-hatcher thin blue projectile (model 138187, seq 37001, skel 5073)	APX-ivar-8: Conk / magic-auto blast
+
+BAR	43	42e2e169e7b7b86b94ce4ed5b0f63a88ac51a736de2ddd6d2787ccc2e1473240	c	Ivar, King of Bones/Strategies rev 37208650: ability bar above head	ability bar fills across 4 autos
+HUD	52841	b02b0aedbb8d579c0eaf193f1ed01a9202887ccd8cba6b17360ebc1dc0d3bb26	a	struct 52841 param 8849 = Ivar; param 8866 = beasts 53047	boss fight health HUD
+LOC	136533	1d277df0a0c0f0e858fb663913b20a5076627b1e8e5292471b52e55f86f44e7a	c	Bone pile (Hollow Hill) @ 3644,1635	instance entrance
+LOC	136534	e0a39736a2aae142bd00b1092af612b8431cd3b11e42607dfad4f67c782616e1	c	Bone pile companion loc	instance access sibling (unbound)

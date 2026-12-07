@@ -1,0 +1,59 @@
+SCRIPT 10698 SWITCHES []
+0 0511 push         (0, 0)
+1 0592 istore       3
+2 035e iload        1
+3 0511 push         (0, 50)
+4 00c2              0
+5 0511 push         (0, 0)
+6 0647 branch_eq    1
+7 0713 branch       37
+8 01ca getvar       34738176
+9 0389              0
+10 00ab              1
+11 0713 branch       16
+12 01ca getvar       34738176
+13 0389              0
+14 0730              0
+15 0592 istore       3
+16 035e iload        3
+17 0511 push         (0, 50)
+18 0585 divide       0
+19 0592 istore       3
+20 025a sload        0
+21 035e iload        3
+22 0511 push         (0, 10)
+23 02b5              0
+24 0129              0
+25 0511 push         (0, 101253137)
+26 03c8              0
+27 0713 branch       17
+28 0511 push         (0, -1)
+29 0511 push         (2, '')
+30 0511 push         (0, 46268417)
+31 056b              0
+32 035e iload        0
+33 0511 push         (0, 1)
+34 0647 branch_eq    1
+35 0713 branch       5
+36 0511 push         (2, '')
+37 0511 push         (0, 101253137)
+38 03c8              0
+39 0495 return       0
+40 0713 branch       3
+41 0511 push         (2, 'Cres statue cooldown: Ready')
+42 0511 push         (0, 101253137)
+43 03c8              0
+44 0495 return       0
+45 035e iload        1
+46 0511 push         (0, 1)
+47 001d add          0
+48 0592 istore       1
+49 0511 push         (0, 10698)
+50 035e iload        0
+51 025a sload        0
+52 035e iload        1
+53 035e iload        2
+54 0511 push         (2, 'isii')
+55 0511 push         (0, 46268417)
+56 056b              0
+57 0495 return       0

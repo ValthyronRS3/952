@@ -1,0 +1,169 @@
+Native widget block boundaries: feasible opaque-block lengths per record
+records: 143
+
+type 11 format 9   records 6    k feasible for EVERY record of this (type,format): [6]
+    records with a unique k: 6 [6]
+    feasible sets: [((6,), 6)]
+type 11 format 11  records 48   k feasible for EVERY record of this (type,format): [6]
+    records with a unique k: 48 [6]
+    feasible sets: [((6,), 48)]
+type 12 format 11  records 16   k feasible for EVERY record of this (type,format): []
+    records with a unique k: 16 [47, 57, 58, 59, 60, 61, 62, 65, 86]
+    feasible sets: [((47,), 1), ((57,), 1), ((58,), 5), ((59,), 1), ((60,), 1), ((61,), 2), ((62,), 2), ((65,), 1), ((86,), 2)]
+type 13 format 11  records 8    k feasible for EVERY record of this (type,format): [129]
+    records with a unique k: 8 [129]
+    feasible sets: [((129,), 8)]
+type 15 format 9   records 4    k feasible for EVERY record of this (type,format): [10]
+    records with a unique k: 1 [10]
+    feasible sets: [((0, 10), 3), ((10,), 1)]
+type 15 format 11  records 53   k feasible for EVERY record of this (type,format): [10]
+    records with a unique k: 17 [10]
+    feasible sets: [((0, 10), 36), ((10,), 17)]
+type 16 format 11  records 8    k feasible for EVERY record of this (type,format): []
+    records with a unique k: 5 [188, 238]
+    feasible sets: [((180, 188), 2), ((188,), 3), ((230, 238), 1), ((238,), 2)]
+
+Per-record detail (interface:component type format feasible-k length):
+  24:3 type=11 format=11 k=[6] len=76
+  24:5 type=11 format=11 k=[6] len=76
+  24:6 type=11 format=11 k=[6] len=76
+  24:9 type=11 format=11 k=[6] len=76
+  105:225 type=13 format=11 k=[129] len=264
+  190:17 type=12 format=11 k=[58] len=222
+  190:18 type=12 format=11 k=[61] len=201
+  190:19 type=12 format=11 k=[58] len=191
+  190:20 type=12 format=11 k=[62] len=187
+  280:3 type=11 format=9 k=[6] len=76
+  300:14 type=15 format=9 k=[0, 10] len=80
+  365:2 type=13 format=11 k=[129] len=219
+  485:55 type=15 format=11 k=[0, 10] len=80
+  485:57 type=15 format=11 k=[0, 10] len=80
+  488:35 type=11 format=11 k=[6] len=76
+  488:44 type=11 format=11 k=[6] len=76
+  488:45 type=11 format=11 k=[6] len=76
+  590:7 type=16 format=11 k=[188] len=293
+  590:8 type=16 format=11 k=[188] len=288
+  590:12 type=15 format=11 k=[10] len=112
+  590:17 type=11 format=11 k=[6] len=76
+  631:74 type=15 format=11 k=[0, 10] len=80
+  635:13 type=15 format=9 k=[10] len=80
+  635:17 type=11 format=9 k=[6] len=76
+  707:15 type=13 format=11 k=[129] len=264
+  744:358 type=16 format=11 k=[188] len=288
+  760:7 type=15 format=11 k=[10] len=80
+  760:72 type=15 format=11 k=[0, 10] len=80
+  760:74 type=15 format=11 k=[0, 10] len=80
+  760:84 type=15 format=11 k=[0, 10] len=80
+  760:86 type=15 format=11 k=[0, 10] len=80
+  828:4 type=11 format=11 k=[6] len=76
+  828:6 type=15 format=11 k=[10] len=80
+  853:2 type=11 format=11 k=[6] len=76
+  853:6 type=15 format=11 k=[10] len=80
+  862:3 type=16 format=11 k=[180, 188] len=268
+  862:6 type=12 format=11 k=[60] len=145
+  862:7 type=12 format=11 k=[65] len=150
+  907:10 type=11 format=11 k=[6] len=76
+  907:16 type=11 format=11 k=[6] len=76
+  914:12 type=12 format=11 k=[86] len=176
+  915:8 type=11 format=11 k=[6] len=76
+  915:33 type=12 format=11 k=[86] len=188
+  959:14 type=15 format=11 k=[0, 10] len=80
+  981:10 type=15 format=11 k=[0, 10] len=80
+  981:14 type=11 format=11 k=[6] len=76
+  981:16 type=11 format=11 k=[6] len=76
+  981:17 type=11 format=11 k=[6] len=76
+  981:21 type=11 format=11 k=[6] len=76
+  981:28 type=11 format=11 k=[6] len=76
+  981:29 type=11 format=11 k=[6] len=76
+  981:30 type=11 format=11 k=[6] len=76
+  981:33 type=11 format=11 k=[6] len=76
+  981:34 type=11 format=11 k=[6] len=76
+  981:38 type=11 format=11 k=[6] len=76
+  981:46 type=11 format=11 k=[6] len=76
+  981:47 type=11 format=11 k=[6] len=76
+  981:51 type=11 format=11 k=[6] len=76
+  997:3 type=11 format=9 k=[6] len=76
+  997:5 type=11 format=9 k=[6] len=76
+  997:15 type=15 format=9 k=[0, 10] len=80
+  1023:9 type=15 format=11 k=[10] len=80
+  1023:21 type=15 format=11 k=[0, 10] len=80
+  1023:86 type=15 format=11 k=[0, 10] len=80
+  1026:3 type=11 format=9 k=[6] len=96
+  1026:8 type=11 format=9 k=[6] len=76
+  1055:11 type=11 format=11 k=[6] len=91
+  1056:16 type=11 format=11 k=[6] len=91
+  1082:64 type=15 format=11 k=[0, 10] len=80
+  1082:65 type=15 format=11 k=[0, 10] len=80
+  1082:76 type=15 format=11 k=[10] len=80
+  1082:77 type=15 format=11 k=[0, 10] len=80
+  1082:78 type=15 format=11 k=[0, 10] len=80
+  1120:72 type=15 format=11 k=[0, 10] len=80
+  1143:5 type=11 format=11 k=[6] len=76
+  1147:4 type=15 format=11 k=[0, 10] len=80
+  1147:82 type=15 format=11 k=[0, 10] len=80
+  1147:107 type=15 format=11 k=[0, 10] len=80
+  1154:13 type=15 format=11 k=[0, 10] len=80
+  1223:17 type=12 format=11 k=[47] len=137
+  1224:49 type=12 format=11 k=[58] len=153
+  1264:34 type=11 format=11 k=[6] len=76
+  1278:39 type=15 format=11 k=[0, 10] len=80
+  1288:155 type=15 format=11 k=[0, 10] len=80
+  1290:20 type=15 format=11 k=[10] len=80
+  1290:72 type=15 format=11 k=[10] len=80
+  1290:78 type=15 format=11 k=[0, 10] len=80
+  1290:86 type=15 format=11 k=[0, 10] len=80
+  1290:87 type=15 format=11 k=[0, 10] len=80
+  1290:151 type=15 format=11 k=[0, 10] len=80
+  1290:189 type=15 format=11 k=[10] len=80
+  1302:56 type=11 format=11 k=[6] len=76
+  1302:57 type=11 format=11 k=[6] len=76
+  1302:58 type=11 format=11 k=[6] len=76
+  1302:68 type=11 format=11 k=[6] len=76
+  1302:72 type=11 format=11 k=[6] len=76
+  1302:94 type=11 format=11 k=[6] len=76
+  1320:114 type=15 format=11 k=[10] len=80
+  1320:189 type=15 format=11 k=[10] len=80
+  1320:212 type=15 format=11 k=[10] len=80
+  1320:230 type=15 format=11 k=[10] len=80
+  1329:17 type=15 format=11 k=[0, 10] len=80
+  1329:37 type=15 format=11 k=[0, 10] len=80
+  1329:144 type=15 format=11 k=[10] len=80
+  1329:185 type=15 format=11 k=[10] len=80
+  1337:5 type=15 format=11 k=[0, 10] len=80
+  1340:5 type=15 format=11 k=[0, 10] len=80
+  1340:8 type=15 format=11 k=[0, 10] len=80
+  1340:13 type=15 format=11 k=[0, 10] len=80
+  1340:16 type=15 format=11 k=[0, 10] len=80
+  1361:21 type=11 format=11 k=[6] len=76
+  1397:3 type=11 format=11 k=[6] len=76
+  1401:42 type=13 format=11 k=[129] len=231
+  1438:5 type=11 format=11 k=[6] len=76
+  1438:13 type=15 format=11 k=[10] len=90
+  1438:18 type=16 format=11 k=[238] len=343
+  1438:19 type=16 format=11 k=[238] len=338
+  1442:17 type=11 format=11 k=[6] len=76
+  1442:29 type=13 format=11 k=[129] len=231
+  1443:20 type=11 format=11 k=[6] len=76
+  1475:14 type=12 format=11 k=[59] len=134
+  1475:23 type=11 format=11 k=[6] len=76
+  1475:32 type=13 format=11 k=[129] len=209
+  1475:41 type=16 format=11 k=[230, 238] len=323
+  1475:42 type=16 format=11 k=[180, 188] len=273
+  1479:13 type=13 format=11 k=[129] len=231
+  1479:20 type=11 format=11 k=[6] len=76
+  1485:3 type=15 format=11 k=[0, 10] len=80
+  1494:17 type=11 format=11 k=[6] len=76
+  1495:25 type=11 format=11 k=[6] len=76
+  1495:36 type=11 format=11 k=[6] len=76
+  1498:6 type=13 format=11 k=[129] len=209
+  1499:36 type=11 format=11 k=[6] len=76
+  1511:6 type=11 format=11 k=[6] len=76
+  1512:14 type=12 format=11 k=[57] len=149
+  1783:10 type=12 format=11 k=[58] len=222
+  1783:11 type=12 format=11 k=[61] len=201
+  1783:12 type=12 format=11 k=[58] len=191
+  1783:13 type=12 format=11 k=[62] len=187
+  1802:270 type=15 format=11 k=[0, 10] len=80
+  1802:293 type=15 format=11 k=[10] len=80
+  1804:18 type=15 format=9 k=[0, 10] len=80
+  1851:43 type=15 format=11 k=[0, 10] len=80

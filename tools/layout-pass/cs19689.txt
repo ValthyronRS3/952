@@ -1,0 +1,23 @@
+SWITCHES [{18: 1, 6: 4, 7: 7, 12: 10, 13: 13}]
+0 035e iload        0
+1 051a switch       0
+2 0713 branch       15
+3 0030 getvarbit    14611712
+4 0495 return       0
+5 0713 branch       14
+6 0030 getvarbit    14611968
+7 0495 return       0
+8 0713 branch       11
+9 0030 getvarbit    14612224
+10 0495 return       0
+11 0713 branch       8
+12 0030 getvarbit    14612480
+13 0495 return       0
+14 0713 branch       5
+15 0030 getvarbit    14612736
+16 0495 return       0
+17 0713 branch       2
+18 0511 push         (0, 0)
+19 0495 return       0
+20 0511 push         (0, 0)
+21 0495 return       0

@@ -1,0 +1,2 @@
+import com.rs.cache.Cache;import com.rs.cache.loaders.NPCDefinitions;import com.rs.cache.loaders.ItemDefinitions;import java.nio.file.*;import java.util.*;
+public final class ShopCoverageProbe950{public static void main(String[]a)throws Exception{Cache.initFlatReadOnly(Paths.get(a[0]));for(int id:new int[]{5913,14746,20777,25107,27443,12261,11699,7721,30853,14854,14872,575}){NPCDefinitions n=NPCDefinitions.getNPCDefinitions(id);System.out.println(id+" "+n.name+" "+Arrays.toString(n.menuOptions)+" morph="+Arrays.toString(n.transformTo));}}}

@@ -1,0 +1,76 @@
+# Lumbridge wiki-overlay NPC population for revision 950.
+# npcId	x	y	plane	wanderRadius	cacheName	area
+#
+# GENERATED - edit tools/npcplace/LumbridgeTableGenerator.java and re-run, do not hand-edit.
+# Source: RuneScape Wiki {{LocLine}} / {{NPC map}} pins under a Lumbridge location,
+# harvested and name-resolved in temp/skills4/npcpass/probes/lumbridge/. Wiki is current
+# RS3 and this cache is ~2024, so every wiki id was resolved by NAME against dumps/npcs.txt;
+# a wiki id was kept only when the cache's id for that number still carries the same name.
+#
+# The wiki publishes pins, never wander radii. wanderRadius is 5 for a definition with an
+# Attack option and 0 otherwise - a data-driven rule, not a guess.
+#
+# Tiles are never shifted: a blocked tile keeps the wiki's coordinate and is listed in
+# the generator report. 8 of 62 rows are blocked.
+#
+# 62 source rows -> 62 placed rows over 45 distinct ids (0 duplicate id+tile, 0 refused).
+# NPCSPAWNS varrock-edgeville (29 Sep 2026): hand-edited after generation against the current RS3 wiki; see temp/npcspawns/status/varrock-edgeville-report.md.
+801	3058	3484	0	0	Abbot Langley	edgeville
+553	3096	3489	0	0	Banker	edgeville
+553	3096	3491	0	0	Banker	edgeville
+2759	3096	3493	0	0	Banker	edgeville
+2759	3097	3494	0	0	Banker	edgeville
+6537	3091	3495	0	0	Mandrith	edgeville
+2588	3049	3504	0	0	Brother Althric	edgeville
+7724	3049	3505	0	0	Brother Bordiss	edgeville
+16725	3058	3497	0	0	Brother Celerity	edgeville
+802	3046	3488	1	0	Brother Jered	edgeville
+25568	3087	3505	0	0	Bruce	edgeville
+1597	3091	3478	0	0	Vannaka	edgeville
+3381	3079	3492	0	0	Doris	edgeville
+23163	3103	3520	0	0	Erskine	edgeville
+2909	3077	3493	0	0	Evil Dave	edgeville
+8050	3089	3515	0	0	Gjalp	edgeville
+17135	3105	3509	0	0	Moldark, Emissary of Zamorak	edgeville
+296	3084	3518	0	5	Guard	edgeville
+297	3093	3518	0	5	Guard	edgeville
+298	3114	3515	0	5	Guard	edgeville
+299	3114	3510	0	5	Guard	edgeville
+3407	3114	3517	0	5	Guard	edgeville
+3408	3114	3512	0	5	Guard	edgeville
+708	3073	3498	0	5	Imp	edgeville
+708	3078	3499	0	5	Imp	edgeville
+3323	3108	3500	0	0	Jeffery	edgeville
+387	3058	3488	1	0	Kharid Scorpion	edgeville
+15234	3058	3517	0	0	Mami Rimba	edgeville
+1	3093	3512	0	5	Man	edgeville
+1	3097	3512	0	5	Man	edgeville
+1	3100	3509	0	5	Man	edgeville
+2	3100	3511	0	5	Man	edgeville
+3	3092	3510	0	5	Man	edgeville
+3	3097	3508	0	5	Man	edgeville
+3	3101	3509	0	5	Man	edgeville
+7727	3045	3484	0	5	Monk	edgeville
+7727	3045	3497	0	5	Monk	edgeville
+7727	3050	3491	0	5	Monk	edgeville
+7727	3054	3491	0	5	Monk	edgeville
+7727	3045	3492	1	5	Monk	edgeville
+7727	3056	3497	1	5	Monk	edgeville
+3709	3088	3507	0	0	Mr Ex	edgeville
+175	3072	3501	0	5	Mugger	edgeville
+8698	3057	3472	0	0	Musician	edgeville
+747	3068	3516	0	0	Oziach	edgeville
+30877	3052	3516	0	5	Ram	edgeville
+1783	3099	3519	0	0	Richard	edgeville
+1529	3052	3519	0	0	Sheep	edgeville
+1529	3050	3518	0	0	Sheep	edgeville
+1529	3054	3517	0	0	Sheep	edgeville
+529	3081	3511	0	0	Shop assistant	edgeville
+528	3080	3511	0	0	Shopkeeper	edgeville
+18022	3051	3502	0	0	Sir Owen	edgeville
+90	3072	3531	0	5	Skeleton	edgeville
+5334	3074	3532	0	5	Skeleton	edgeville
+5334	3107	3528	0	5	Skeleton	edgeville
+6537	3096	3478	0	0	Mandrith	edgeville
+27020	3091	3509	1	0	Annette Kadaan	edgeville
+27533	3091	3509	1	0	Caelyn Kadaan	edgeville

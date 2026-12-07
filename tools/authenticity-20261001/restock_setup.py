@@ -1,0 +1,2 @@
+from pathlib import Path
+s=Path('tools/authenticity-20261001/fetch_meilyr.py').read_text();a=s.index('titles=');b=s.index('\nq=',a);s=s[:a]+'''titles=['Shop','General stores','Update:Patch Notes: Dailyscape Overhaul',"Aubury's Rune Shop","Baba Yaga's Magic Shop","TzHaar-Mej-Roh's Rune Store"]'''+s[b:];s=s.replace("'meilyr-wiki.json'","'restock-wiki.json'");Path('tools/authenticity-20261001/fetch_restock.py').write_text(s)
